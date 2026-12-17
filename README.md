@@ -57,13 +57,25 @@ sources (revisión exacta de cada página)   validation · crosscheck · discrep
    - si falta en una y está en la otra, se agrega solo cuando el torneo está incompleto, y luego se
      valida contra la tabla como cualquier otro partido (así se recuperaron 2007 y 2015–16 completos:
      sus 210 y 120 partidos reproducen las tablas publicadas).
-4. **Identidad de clubes por artículo, no por texto.** Cada nombre se resuelve al artículo de Wikipedia
+4. **Tercera fuente, solo para verificar: RSSSF.** Las páginas por temporada de la
+   [RSSSF](https://www.rsssf.org/tablesc/chilehist.html) (Eduardo Espina, Juan Pablo Andrés y otros
+   autores) se comparan partido a partido con la base (`python -m scraper.rsssf`). ~18.000 partidos
+   coinciden exactamente. Como sus páginas son "todos los derechos reservados" (se permite copiar con
+   crédito), **no se incorporan a la base**: solo se publica el contraste (`crosscheck_rsssf*.csv`,
+   con crédito al autor de cada página) y su "voto" en cada discrepancia en/es
+   (`discrepancies_rsssf_vote.csv`). En todos los casos en que la tabla oficial decidió una
+   discrepancia y la RSSSF tiene el partido, la RSSSF coincide con esa decisión.
+5. **Partidos adjudicados.** Cuando en trae un 3-0 oficial, es el marcador jugado y la tabla confirma el
+   3-0, el partido queda con `awarded = 1`, el oficial en `home_goals/away_goals` y el jugado en
+   `played_home/played_away` (confirmado en prensa, p. ej. Everton–La Calera 2026, Colo-Colo–Cobresal 2011).
+   Para análisis de arbitraje usa el marcador jugado.
+6. **Identidad de clubes por artículo, no por texto.** Cada nombre se resuelve al artículo de Wikipedia
    al que enlaza (siguiendo redirecciones y enlaces entre idiomas), así "Magallanes", "C.D. Magallanes"
    y "Deportes Magallanes" son el mismo `club_id`. Las decisiones manuales van en
    [`config/teams.yaml`](config/teams.yaml).
-5. **Árbitros unificados** de forma conservadora (tildes, iniciales, segundos nombres, erratas); los
+7. **Árbitros unificados** de forma conservadora (tildes, iniciales, segundos nombres, erratas); los
    casos ambiguos (J. Toro) quedan separados. Ver `scraper/referees.py`.
-6. **Tests** sobre wikitext real y sintético de cada formato (`tests/`).
+8. **Tests** sobre wikitext real y sintético de cada formato (`tests/`).
 
 ## Limitaciones conocidas (léelas antes de sacar conclusiones)
 
@@ -89,6 +101,7 @@ sources (revisión exacta de cada página)   validation · crosscheck · discrep
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m scraper.fetch          # baja en + es (o --pin para las revisiones fijadas)
 .venv/bin/python -m scraper.build          # genera data/ (CSV, SQLite, datapackage) y la validación
+.venv/bin/python -m scraper.rsssf          # contraste con RSSSF (baja sus páginas a raw/rsssf/, no versionado)
 .venv/bin/python -m pytest -q tests
 # sitio local:
 mkdir -p _site/data && cp -r site/* _site/ && cp data/* _site/data/ && python -m http.server -d _site
@@ -122,7 +135,7 @@ sobre `config/teams.yaml` o el parser.
 
 - Página de análisis: ventaja de local, penales y arbitraje por club y época, con intervalos de
   confianza (los datos de árbitros y penales ya están).
-- Una tercera fuente para 1935–1991 (p. ej. RSSSF, solo para contraste, por su licencia).
+- Resolver con prensa (o CFDB, consulta puntual) las discrepancias que ni la tabla ni la RSSSF deciden.
 - Primera B y Copa Chile con el mismo esquema. Rating Elo histórico.
 
 ## Citar

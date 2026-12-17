@@ -5,3 +5,4 @@ site/data/
 _site/
 .venv/
 data/primera.sqlite
+raw/rsssf/

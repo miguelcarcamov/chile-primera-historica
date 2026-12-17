@@ -293,9 +293,14 @@ def main():
                          _score_from="es")
             elif after > before:
                 d["table_supports"] = "en"
+                # official 3-0/0-3 in en, a different score in es, and the table counts the 3-0:
+                # a match awarded by the disciplinary tribunal; es reports the score played on the pitch
+                if d["kind"] == "score" and (e["home_goals"], e["away_goals"]) in ((3, 0), (0, 3)):
+                    d["kind"] = "awarded"
+                    e.update(awarded=1, played_home=hg, played_away=ag)
             else:
                 d["table_supports"] = "neither"
-        print("arbitration:", Counter(d["table_supports"] for d in discrepancies if d["kind"] in ("score", "opponent")))
+        print("arbitration:", Counter((d["kind"], d["table_supports"]) for d in discrepancies))
 
     # validation: each standings table vs the matches in the same page + section
     by_sec = defaultdict(list)

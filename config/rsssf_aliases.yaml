@@ -1,0 +1,18 @@
+# RSSSF spellings that the automatic matcher (accent/abbreviation folding against club_names)
+# cannot resolve on its own. Value: club_id, or {"first-last": club_id} when it depends on the year.
+Unión Calera: union-la-calera
+Union Calera: union-la-calera
+Stgo. Morning: santiago-morning
+Stgo Morning: santiago-morning
+Stgo. Wanderers: santiago-wanderers
+Pto. Montt: deportes-puerto-montt
+Prov. Curicó Unido: curico-unido
+Dep. Copiapó SA: deportes-copiapo
+Deportes Copiapó S.A.: deportes-copiapo
+Univ. Concepción: c-d-universidad-de-concepcion
+Dep. Concpeción: deportes-concepcion
+Transandino: trasandino-de-los-andes
+Palestina: club-deportivo-palestino
+# Green Cross (Santiago) merged with Deportes Temuco in 1965; RSSSF keeps writing "Green Cross"
+# for Green Cross-Temuco, which Wikipedia files under Deportes Temuco.
+Green Cross: {"1933-1964": club-de-deportes-green-cross, "1965-1984": deportes-temuco}

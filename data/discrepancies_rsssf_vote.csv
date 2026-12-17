@@ -1,0 +1,41 @@
+match_id,kind,en_score,es_score,table_supports,published,rsssf_supports,rsssf_page,author
+1934-0021,score,4-2,3-4,en,en,en,chile34,Eduardo Espina
+1934-0065,score,2-3,4-2,en,en,en,chile34,Eduardo Espina
+1934-0064,score,2-0,5-0,en,en,en,chile34,Eduardo Espina
+1992-0165,score,1-0,0-1,es,es,none,,
+1995-0032,score,5-2,5-3,es,es,none,,
+1995-0122,score,4-3,5-4,es,es,none,,
+1997-0112,opponent,1-1,1-1,neither,en,none,,
+1997-0086,opponent,2-0,2-0,neither,en,none,,
+1997-0005,opponent,1-0,1-0,neither,en,none,,
+1997-0033,opponent,1-0,1-0,neither,en,none,,
+1997-0044,opponent,1-1,1-1,es,es,es,chile97,Juan Pablo Andrés
+1997-0234,score,0-2,1-2,es,es,es,chile97,Juan Pablo Andrés
+2002-0014,score,1-3,3-1,en,en,en,chile02,Juan Pablo Andrés
+2002-0016,score,1-1,3-3,neither,en,es,chile02,Juan Pablo Andrés
+2003-0216,score,0-3,2-2,neither,en,en,chile03,Juan Pablo Andrés
+2005-0052,score,1-0,0-0,es,es,es,chile05,Juan Pablo Andrés
+2005-0059,score,1-0,1-1,neither,en,es,chile05,Juan Pablo Andrés
+2005-0296,opponent,4-0,4-0,es,es,none,,
+2006-0045,score,0-1,1-0,es,es,es,chile06,Juan Pablo Andrés
+2006-0122,score,1-3,1-2,es,es,es,chile06,Juan Pablo Andrés
+2006-0267,opponent,2-4,2-4,es,es,es,chile06,Juan Pablo Andrés
+2008-0177,score,3-1,1-3,neither,en,es,chile08,Juan Pablo Andrés
+2008-0062,score,2-0,3-1,es,es,es,chile08,Juan Pablo Andrés
+2008-0089,opponent,2-4,2-4,neither,en,none,,
+2008-0202,score,1-2,2-1,es,es,es,chile08,Juan Pablo Andrés
+2009-0091,score,1-1,1-0,es,es,es,chile09,Juan Pablo Andrés
+2009-0276,score,3-1,3-0,es,es,none,,
+2009-0214,score,2-0,1-0,en,en,none,,
+2010-0035,score,2-1,3-1,es,es,es,chile2010,Juan Pablo Andrés
+2011-0025,awarded,0-3,2-2,en,en,none,,
+2011-0067,score,3-3,3-0,es,es,es,chile2011,Juan Pablo Andrés
+2011-0022,score,2-2,1-2,es,es,es,chile2011,Juan Pablo Andrés
+2013-14-0105,awarded,0-3,2-2,en,en,none,,
+2014-15-0205,score,1-0,3-2,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
+2014-15-0164,score,0-0,2-2,es,es,none,,
+2014-15-0168,score,0-0,1-1,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
+2014-15-0271,score,0-0,2-2,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
+2020-0305,score,2-1,1-2,es,es,es,chile2020,Karel Stokkermans
+2026-0117,awarded,3-0,0-1,en,en,none,,
+2026-0182,awarded,0-3,3-1,en,en,none,,

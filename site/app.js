@@ -3,7 +3,7 @@
 
 const S = { matches: [], standings: [], clubs: [], seasons: [], name: {}, raw: {}, base: "data/", current: {} };
 const TABLES = ["matches", "stages", "tournaments", "seasons", "clubs", "standings", "sources", "validation", "club_names",
-  "crosscheck", "discrepancies"];
+  "crosscheck", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote"];
 const LAZY = ["referees", "goals"];   // only for the SQL tab
 const $ = (s) => document.querySelector(s);
 const NUM = new Set(["year", "home_goals", "away_goals", "leg", "pos", "pld", "w", "d", "l", "gf", "ga", "pts",
@@ -11,7 +11,8 @@ const NUM = new Set(["year", "home_goals", "away_goals", "leg", "pos", "pld", "w
   "ord", "pen_home", "pen_away", "attendance", "n_mismatched", "first_season", "last_season", "n_rows", "round",
   "ht_home", "ht_away", "n_en", "n_es", "agree", "score_conflict", "opponent_conflict", "venue_conflict",
   "en_duplicate_dropped", "es_internal_conflict", "only_en", "only_es", "only_es_no_en", "only_es_not_added",
-  "unresolved_club", "minute_int", "n"]);
+  "unresolved_club", "minute_int", "n", "n_rsssf", "n_db", "agree_other_venue", "score_differs", "only_rsssf",
+  "only_db_league", "unresolved"]);
 const BOOL = new Set(["venue_known", "aet", "has_note"]);
 const fmt1 = (x) => (isFinite(x) ? x.toFixed(2) : "–");
 const pct = (x) => (isFinite(x) ? (100 * x).toFixed(1) + "%" : "–");
@@ -224,11 +225,18 @@ function viewDatos() {
     { k: "agree", label: "Coinciden" }, { k: "conflicts", label: "Difieren" },
     { k: "added", label: "Agregados desde es" }, { k: "only_en", label: "Solo en" },
   ], S.cross, { sort: "tournament_id", dir: 1 });
+  table($("#d-rsssf"), [
+    { k: "years", label: "Temporada", cls: "l" }, { k: "n_rsssf", label: "RSSSF" }, { k: "n_db", label: "Base" },
+    { k: "agree", label: "Coinciden" }, { k: "agree_other_venue", label: "Coinciden (localía invertida)" },
+    { k: "score_differs", label: "Marcador distinto" }, { k: "only_rsssf", label: "Solo RSSSF" },
+    { k: "author", label: "Autor RSSSF", cls: "l" },
+  ], S.rsssf, { sort: "years", dir: 1 });
   table($("#d-disc"), [
     { k: "match_id", label: "Partido", cls: "l" }, { k: "season", label: "Temp.", cls: "l" },
     { k: "home", label: "Local (en)", cls: "l" }, { k: "en_score", label: "en" }, { k: "es_score", label: "es" },
     { k: "away", label: "Visita (en)", cls: "l" }, { k: "kind", label: "Tipo", cls: "l" },
-    { k: "table_supports", label: "La tabla oficial apoya", cls: "l" }, { k: "published", label: "Publicado", cls: "l" },
+    { k: "table_supports", label: "La tabla oficial apoya", cls: "l" }, { k: "rsssf", label: "RSSSF apoya", cls: "l" },
+    { k: "published", label: "Publicado", cls: "l" },
   ], S.disc, { sort: "match_id", dir: 1 });
   table($("#d-seasons"), [
     { k: "season_id", label: "Temporada", cls: "l" }, { k: "tournaments", label: "Torneos", cls: "l" },
@@ -329,8 +337,10 @@ async function init() {
   S.cross = D.crosscheck.map((c) => ({ ...c, conflicts: (c.score_conflict || 0) + (c.opponent_conflict || 0) + (c.venue_conflict || 0),
     added: (c.only_es || 0) + (c.only_es_no_en || 0) }));
   const mById = by(S.matches, "match_id");
+  S.rsssf = D.crosscheck_rsssf_summary;
+  const vote = by(D.discrepancies_rsssf_vote, "match_id");
   S.disc = D.discrepancies.map((d) => { const m = mById[d.match_id] || {};
-    return { ...d, season: m.season_id, home: tn(m.home_id), away: tn(m.away_id) }; });
+    return { ...d, season: m.season_id, home: tn(m.home_id), away: tn(m.away_id), rsssf: vote[d.match_id]?.rsssf_supports || "" }; });
   const years = [...new Set(S.matches.map((m) => m.year))].sort((a, b) => a - b);
   const opts = years.map((y) => `<option>${y}</option>`).join("");
   $("#f-from").innerHTML = opts; $("#f-to").innerHTML = opts;

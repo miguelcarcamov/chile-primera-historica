@@ -29,11 +29,11 @@ match_id,en_score,kind,es_home_club_id,es_away_club_id,es_score,es_date,table_su
 2009-0276,3-1,score,union-espanola,curico-unido,3-0,2009-11-01,es,es,es-anexo-torneo-clausura-2009-resultados-de-la-fase-regular
 2009-0214,2-0,score,huachipato-fc,club-universidad-de-chile,1-0,2009-11-08,en,en,es-anexo-torneo-clausura-2009-resultados-de-la-fase-regular
 2010-0035,2-1,score,cobresal,audax-italiano,3-1,2010-04-11,es,es,es-anexo-primera-division-de-chile-2010-detalle-de-resultados
-2011-0025,0-3,score,colo-colo,cobresal,2-2,2011-01-30,en,en,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
+2011-0025,0-3,awarded,colo-colo,cobresal,2-2,2011-01-30,en,en,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
 2011-0067,3-3,score,o-higgins-f-c,cobresal,3-0,2011-03-05,es,es,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
 2011-0022,2-2,score,cobresal,union-san-felipe,1-2,2011-05-15,es,es,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
 2011-0129,0-0,en_duplicate,union-espanola,club-deportivo-universidad-catolica,,,,en,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
-2013-14-0105,0-3,score,santiago-wanderers,o-higgins-f-c,2-2,2013-08-24,en,en,es-anexo-torneo-apertura-2013-detalle-de-resultados
+2013-14-0105,0-3,awarded,santiago-wanderers,o-higgins-f-c,2-2,2013-08-24,en,en,es-anexo-torneo-apertura-2013-detalle-de-resultados
 2013-14-0091,2-1,en_duplicate,cobresal,rangers-de-talca,,,,en,es-anexo-torneo-apertura-2013-detalle-de-resultados
 2014-15-0205,1-0,score,deportes-iquique,audax-italiano,3-2,2015-03-07,es,es,es-anexo-torneo-clausura-2015-detalle-de-resultados
 2014-15-0164,0-0,score,audax-italiano,huachipato-fc,2-2,2015-03-15,es,es,es-anexo-torneo-clausura-2015-detalle-de-resultados
@@ -41,5 +41,5 @@ match_id,en_score,kind,es_home_club_id,es_away_club_id,es_score,es_date,table_su
 2014-15-0271,0-0,score,union-la-calera,audax-italiano,2-2,2015-04-04,es,es,es-anexo-torneo-clausura-2015-detalle-de-resultados
 2014-15-0192,1-1,en_duplicate,union-la-calera,cobresal,,,,en,es-anexo-torneo-clausura-2015-detalle-de-resultados
 2020-0305,2-1,score,c-d-universidad-de-concepcion,club-deportivo-universidad-catolica,1-2,2021-02-14,es,es,es-anexo-primera-division-de-chile-2020-detalle-de-resultados
-2026-0117,3-0,score,everton-de-vina-del-mar,union-la-calera,0-1,2026-02-02,en,en,es-anexo-liga-de-primera-2026-detalle-de-resultados
-2026-0182,0-3,score,union-la-calera,cobresal,3-1,2026-02-09,en,en,es-anexo-liga-de-primera-2026-detalle-de-resultados
+2026-0117,3-0,awarded,everton-de-vina-del-mar,union-la-calera,0-1,2026-02-02,en,en,es-anexo-liga-de-primera-2026-detalle-de-resultados
+2026-0182,0-3,awarded,union-la-calera,cobresal,3-1,2026-02-09,en,en,es-anexo-liga-de-primera-2026-detalle-de-resultados

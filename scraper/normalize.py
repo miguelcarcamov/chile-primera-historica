@@ -94,6 +94,9 @@ SCHEMA: dict[str, dict] = {
             ("venue_known", "INTEGER", "1 si la fuente dice quién fue local; 0 en matrices triangulares, listas sin encabezado y partidos únicos"),
             ("ht_home", "INTEGER", "Goles del local al entretiempo (es.wikipedia)"),
             ("ht_away", "INTEGER", ""),
+            ("awarded", "INTEGER", "1 si el resultado oficial fue dado por secretaría (p. ej. 3-0 por alinear extranjeros de más); home_goals/away_goals es el oficial"),
+            ("played_home", "INTEGER", "Goles del local en cancha, cuando difiere del oficial (partidos adjudicados)"),
+            ("played_away", "INTEGER", ""),
             ("aet", "INTEGER", "1 si hubo alargue"),
             ("pen_home", "INTEGER", "Penales del local en una definición a penales"),
             ("pen_away", "INTEGER", ""),
@@ -140,7 +143,7 @@ SCHEMA: dict[str, dict] = {
         "cols": [
             ("match_id", "TEXT", "FK matches"),
             ("en_score", "TEXT", "Marcador en en.wikipedia"),
-            ("kind", "TEXT", "score (mismo cruce, otro marcador) | opponent (mismo local o visita y marcador, otro rival) | venue (es invierte local/visita o da otro marcador para un cruce que en ya tiene) | en_duplicate (en lista el partido dos veces, invertido; se eliminó la copia y match_id apunta al que se conservó)"),
+            ("kind", "TEXT", "awarded (en trae el 3-0 oficial adjudicado, es el marcador jugado; la tabla confirma el oficial) | score (mismo cruce, otro marcador) | opponent (mismo local o visita y marcador, otro rival) | venue (es invierte local/visita o da otro marcador para un cruce que en ya tiene) | en_duplicate (en lista el partido dos veces, invertido; se eliminó la copia y match_id apunta al que se conservó)"),
             ("es_home_club_id", "TEXT", "Local según es"),
             ("es_away_club_id", "TEXT", "Visita según es"),
             ("es_score", "TEXT", "Marcador en es.wikipedia"),
@@ -221,7 +224,7 @@ VIEWS = {
     "v_matches": """
 SELECT m.match_id, s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage,
        m.home_club_id, hc.name AS home, m.home_goals, m.away_goals, ac.name AS away, m.away_club_id,
-       m.leg, m.round, m.venue_known, m.ht_home, m.ht_away, m.aet, m.pen_home, m.pen_away, m.date, m.stadium,
+       m.leg, m.round, m.venue_known, m.awarded, m.played_home, m.played_away, m.ht_home, m.ht_away, m.aet, m.pen_home, m.pen_away, m.date, m.stadium,
        m.city, m.referee_id, r.name AS referee, m.var, m.attendance, m.has_note, m.crosscheck, m.source_block, src.url AS source_url
 FROM matches m
 JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id)
@@ -309,7 +312,8 @@ def normalize(pages: list[dict], standings: list[dict], matches: list[dict], val
             "home_club_id": m["home_id"], "away_club_id": m["away_id"],
             "home_goals": m["home_goals"], "away_goals": m["away_goals"], "leg": m["leg"],
             "round": to_int(m.get("round")), "ht_home": m.get("ht_home"), "ht_away": m.get("ht_away"),
-            "venue_known": int(bool(m["venue_known"])), "aet": aet, "pen_home": ph, "pen_away": pa,
+            "venue_known": int(bool(m["venue_known"])), "awarded": int(bool(m.get("awarded"))),
+            "played_home": m.get("played_home"), "played_away": m.get("played_away"), "aet": aet, "pen_home": ph, "pen_away": pa,
             "date": m.get("date", ""), "stadium": m.get("stadium", ""), "city": m.get("city", ""),
             "referee": m.get("referee", ""), "var": m.get("var", ""),
             "attendance": to_int(m.get("attendance")), "has_note": int(bool(m.get("has_note"))),

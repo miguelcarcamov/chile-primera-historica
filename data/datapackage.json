@@ -343,6 +343,20 @@
       "type": "integer"
      },
      {
+      "name": "awarded",
+      "type": "integer",
+      "description": "1 si el resultado oficial fue dado por secretaría (p. ej. 3-0 por alinear extranjeros de más); home_goals/away_goals es el oficial"
+     },
+     {
+      "name": "played_home",
+      "type": "integer",
+      "description": "Goles del local en cancha, cuando difiere del oficial (partidos adjudicados)"
+     },
+     {
+      "name": "played_away",
+      "type": "integer"
+     },
+     {
       "name": "aet",
       "type": "integer",
       "description": "1 si hubo alargue"
@@ -579,7 +593,7 @@
      {
       "name": "kind",
       "type": "string",
-      "description": "score (mismo cruce, otro marcador) | opponent (mismo local o visita y marcador, otro rival) | venue (es invierte local/visita o da otro marcador para un cruce que en ya tiene) | en_duplicate (en lista el partido dos veces, invertido; se eliminó la copia y match_id apunta al que se conservó)"
+      "description": "awarded (en trae el 3-0 oficial adjudicado, es el marcador jugado; la tabla confirma el oficial) | score (mismo cruce, otro marcador) | opponent (mismo local o visita y marcador, otro rival) | venue (es invierte local/visita o da otro marcador para un cruce que en ya tiene) | en_duplicate (en lista el partido dos veces, invertido; se eliminó la copia y match_id apunta al que se conservó)"
      },
      {
       "name": "es_home_club_id",

@@ -235,6 +235,55 @@
    }
   },
   {
+   "name": "club_eras",
+   "path": "club_eras.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Nombre oficial de un club en cada época (curado a mano en config/club_history.yaml, solo clubes con cambios conocidos).",
+   "schema": {
+    "fields": [
+     {
+      "name": "club_id",
+      "type": "string",
+      "description": "FK clubs"
+     },
+     {
+      "name": "first_season",
+      "type": "integer",
+      "description": "Primer año con este nombre"
+     },
+     {
+      "name": "last_season",
+      "type": "integer",
+      "description": "Último año con este nombre"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Nombre del club en esa época"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Fusiones y otros hechos del club"
+     }
+    ],
+    "primaryKey": [
+     "club_id",
+     "first_season"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "club_id",
+      "reference": {
+       "resource": "clubs",
+       "fields": "club_id"
+      }
+     }
+    ]
+   }
+  },
+  {
    "name": "club_names",
    "path": "club_names.csv",
    "format": "csv",

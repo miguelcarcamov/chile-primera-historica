@@ -166,6 +166,9 @@ def parse_es_page(title: str, text: str) -> list[EsMatch]:
     out: list[EsMatch] = []
     for sec in split_sections(text):
         path = " > ".join(sec.path)
+        if sec.prev and sec.path and re.fullmatch(r"partidos|resultados|encuentros", sec.path[-1], re.I) \
+                and re.search(r"promoci|play-?offs?|liguilla|repechaje|descenso|final", sec.prev, re.I):
+            path = f"{sec.prev} > {path}"      # "== Liguilla de Promoción ==" (no text) followed by "== Partidos =="
         code = mwp.parse(sec.text)
         for t in code.filter_templates(recursive=False):
             if str(t.name).strip().lower() not in SHEETS:
@@ -284,6 +287,22 @@ class EsClubs:
         from .teams import slug
         return slug(self.reg.canonical(en, label).replace("unlinked:", ""))
 
+    def by_label_only(self, label) -> str | None:
+        c = self.by_label.get(fold(label))
+        return c.most_common(1)[0][0] if c else None
+
+    def pair(self, hl, hlab, al, alab) -> tuple[str | None, str | None]:
+        """Both sides of a match. es.wikipedia sometimes links the wrong article (a copy-paste error);
+        when both sides land on the same club, the labels decide."""
+        h, a = self.club(hl, hlab), self.club(al, alab)
+        if h and h == a:
+            hb, ab = self.by_label_only(hlab), self.by_label_only(alab)
+            if ab and ab != h:
+                a = ab
+            elif hb and hb != a:
+                h = hb
+        return h, a
+
     def club(self, link, label) -> str | None:
         cid = self._from_link(link, label)
         if cid:
@@ -349,7 +368,7 @@ def crosscheck(en: list[dict], es: list[EsMatch], clubs: EsClubs, classify_phase
         ph = classify_phase(m.section + " " + m.page.replace("fase regular", ""))
         if ph not in ("league", "group"):
             continue
-        h, a = clubs.club(m.home_link, m.home_label), clubs.club(m.away_link, m.away_label)
+        h, a = clubs.pair(m.home_link, m.home_label, m.away_link, m.away_label)
         es_by_t[(tg[0], tg[2])].append((m, h, a, tg))
     es_internal = {}
     for key, rows in list(es_by_t.items()):        # same match under two spellings of a club name

@@ -90,7 +90,7 @@
 
   <section id="tab-sql" class="tab" hidden>
     <h2>Consulta SQL</h2>
-    <p class="muted">DuckDB en tu navegador. Tablas: <code>matches</code>, <code>stages</code>, <code>tournaments</code>, <code>seasons</code>, <code>clubs</code>, <code>club_names</code>, <code>referees</code>, <code>goals</code>, <code>discrepancies</code>, <code>crosscheck</code>, <code>standings</code>, <code>validation</code>, <code>sources</code>; vistas con nombres: <code>v_matches</code>, <code>v_standings</code>. La primera consulta descarga el motor (~5 MB).</p>
+    <p class="muted">DuckDB en tu navegador. Tablas: <code>matches</code>, <code>stages</code>, <code>tournaments</code>, <code>seasons</code>, <code>clubs</code>, <code>club_names</code>, <code>club_eras</code>, <code>referees</code>, <code>goals</code>, <code>discrepancies</code>, <code>crosscheck</code>, <code>standings</code>, <code>validation</code>, <code>sources</code>; vistas con nombres: <code>v_matches</code>, <code>v_standings</code>. La primera consulta descarga el motor (~5 MB).</p>
     <select id="q-examples" aria-label="Ejemplos"></select>
     <textarea id="q-text" rows="8" spellcheck="false"></textarea>
     <div><button id="q-run">Ejecutar</button> <span id="q-status" class="muted"></span></div>
@@ -99,16 +99,35 @@
 
   <section id="tab-datos" class="tab" hidden>
     <h2>Datos y fuentes</h2>
-    <p>Los datos se extraen de English Wikipedia (una página por temporada) y de Wikipedia en español (temporadas y anexos de resultados), con el número de revisión exacto de cada página para que cualquiera pueda reproducirlos. Licencia de los datos: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, como el texto de Wikipedia.</p>
-    <p>Descargas: <a href="data/primera.sqlite">primera.sqlite</a> (todo, con claves foráneas y vistas) · CSV: <a href="data/matches.csv">matches</a> · <a href="data/standings.csv">standings</a> · <a href="data/stages.csv">stages</a> · <a href="data/tournaments.csv">tournaments</a> · <a href="data/seasons.csv">seasons</a> · <a href="data/clubs.csv">clubs</a> · <a href="data/club_names.csv">club_names</a> · <a href="data/referees.csv">referees</a> · <a href="data/goals.csv">goals</a> · <a href="data/discrepancies.csv">discrepancies</a> · <a href="data/crosscheck.csv">crosscheck</a> · <a href="data/validation.csv">validation</a> · <a href="data/sources.csv">sources</a> · <a href="data/datapackage.json">datapackage.json</a> (diccionario de datos)</p>
+    <p>Todo lo que se publica sale de Wikipedia (CC BY-SA 4.0) o de una corrección puntual verificada; ningún dato de las demás fuentes se copia a la base. Cada página de Wikipedia se fija a un número de revisión exacto para que cualquiera pueda reproducir la extracción.</p>
+    <p>Descargas: <a href="data/primera.sqlite">primera.sqlite</a> (todo, con claves foráneas y vistas) · CSV: <a href="data/matches.csv">matches</a> · <a href="data/standings.csv">standings</a> · <a href="data/stages.csv">stages</a> · <a href="data/tournaments.csv">tournaments</a> · <a href="data/seasons.csv">seasons</a> · <a href="data/clubs.csv">clubs</a> · <a href="data/club_eras.csv">club_eras</a> · <a href="data/club_names.csv">club_names</a> · <a href="data/referees.csv">referees</a> · <a href="data/goals.csv">goals</a> · <a href="data/discrepancies.csv">discrepancies</a> · <a href="data/crosscheck.csv">crosscheck</a> · <a href="data/validation.csv">validation</a> · <a href="data/sources.csv">sources</a> · <a href="data/crosscheck_rsssf_summary.csv">crosscheck_rsssf_summary</a> · <a href="data/crosscheck_rsssf.csv">crosscheck_rsssf</a> · <a href="data/discrepancies_rsssf_vote.csv">discrepancies_rsssf_vote</a> · <a href="data/datapackage.json">datapackage.json</a> (diccionario de datos)</p>
+
+    <h3>Qué fuente se usa para qué</h3>
+    <div class="table-wrap"><table class="plain"><thead><tr><th class="l">Fuente</th><th class="l">Uso</th><th class="l">Licencia / condiciones</th></tr></thead><tbody>
+      <tr><td class="l"><a href="https://en.wikipedia.org" target="_blank" rel="noopener">English Wikipedia</a></td><td class="l">Base: una página por temporada (resultados y tablas) desde 1933.</td><td class="l">CC BY-SA 4.0. Se incorpora.</td></tr>
+      <tr><td class="l"><a href="https://es.wikipedia.org" target="_blank" rel="noopener">Wikipedia en español</a></td><td class="l">Segunda lectura de cada partido y fuente de fecha, estadio, árbitro, público y goles con minuto; completa temporadas que faltan.</td><td class="l">CC BY-SA 4.0. Se incorpora.</td></tr>
+      <tr><td class="l"><a href="https://www.cfdb.cl" target="_blank" rel="noopener">CFDB</a></td><td class="l">Árbitro de desempate en consultas puntuales, partido a partido (no se extrae su base).</td><td class="l">Sus términos prohíben la extracción masiva y la redistribución: solo se publica el veredicto y la evidencia.</td></tr>
+      <tr><td class="l"><a href="https://www.rsssf.org/tablesc/chilehist.html" target="_blank" rel="noopener">RSSSF</a></td><td class="l">Contraste partido a partido de ~18.000 resultados; no se copia.</td><td class="l">"Todos los derechos reservados"; se permite copiar con crédito. Solo se publica el contraste, con el autor de cada página.</td></tr>
+      <tr><td class="l">FBref, Soccerway, ANFP</td><td class="l">No se usan.</td><td class="l">Protegidos contra bots o con términos restrictivos; no se evaden.</td></tr>
+    </tbody></table></div>
+
+    <h3>Orden de confianza cuando las fuentes discrepan</h3>
+    <p><b>1.</b> verificación externa puntual (CFDB, a veces junto con RSSSF) &gt; <b>2.</b> tabla oficial de la temporada (se prueba qué marcador la reproduce) &gt; <b>3.</b> es.wikipedia &gt; <b>4.</b> en.wikipedia. Cada veredicto manual queda con su evidencia en <code>config/external_checks.yaml</code>, y el partido corregido marca su fuente en la columna <code>matches.correction</code>. Los partidos adjudicados en secretaría (<code>awarded = 1</code>) conservan el marcador oficial y el jugado.</p>
+
     <h3>Dos fuentes: English vs Spanish Wikipedia</h3>
-    <p>Desde 1992 (y 1933–34) cada partido de fase regular se contrasta con la Wikipedia en español, que además aporta fecha, estadio, árbitro, público y goles con minuto. Cuando las dos difieren, se prueba cuál marcador reproduce la tabla oficial publicada y se publica ese; todas las diferencias quedan abajo y en <code>discrepancies.csv</code>.</p>
+    <p>Desde 1992 (y 1933–34) cada partido de fase regular se contrasta con la Wikipedia en español. Cuando las dos difieren, se aplica el orden de confianza de arriba; todas las diferencias quedan abajo y en <code>discrepancies.csv</code>.</p>
     <div class="table-wrap"><table id="d-cross"></table></div>
-    <h3>Tercera fuente: RSSSF (solo verificación)</h3>
-    <p>Las páginas de la <a href="https://www.rsssf.org/tablesc/chilehist.html" target="_blank" rel="noopener">RSSSF</a> (Rec.Sport.Soccer Statistics Foundation), compiladas por autores independientes, se usan para contrastar partido a partido desde 1933. No se copian a la base (sus páginas son "todos los derechos reservados"): solo se publica el resultado del contraste, con crédito a cada autor. Cuando en y es discrepan y la tabla oficial decide, la RSSSF ha coincidido con esa decisión en todos los casos verificables.</p>
+    <h3>Verificación con RSSSF (solo contraste)</h3>
+    <p>Las páginas de la <a href="https://www.rsssf.org/tablesc/chilehist.html" target="_blank" rel="noopener">RSSSF</a> (Rec.Sport.Soccer Statistics Foundation), compiladas por autores independientes, se usan para contrastar partido a partido desde 1933. En todas las discrepancias en/es en que tiene el partido, la RSSSF coincide con la versión publicada (<code>discrepancies_rsssf_vote.csv</code>). Los partidos en que RSSSF y la base difieren se revisan uno a uno con CFDB; la mayoría de los errores restantes están en las páginas de temporada de en.wikipedia anteriores a 1992.</p>
     <div class="table-wrap"><table id="d-rsssf"></table></div>
     <h3>Partidos en que las fuentes no coinciden</h3>
     <div class="table-wrap"><table id="d-disc"></table></div>
+    <h3>Marcadores corregidos con verificación externa</h3>
+    <p class="muted">Partidos en que ninguna Wikipedia traía el marcador correcto y CFDB (y a veces RSSSF) lo confirma. Conviene corregir también el artículo de Wikipedia, con cita.</p>
+    <div class="table-wrap"><table id="d-corr"></table></div>
+    <h3>Historia de los clubes</h3>
+    <p class="muted">Un <code>club_id</code> se mantiene a través de los cambios de nombre; las vistas <code>v_matches</code> y <code>v_standings</code> muestran el nombre de la época (p. ej. Badminton hasta 1949, Ferrobádminton desde 1950). Solo están curados los clubes con cambios conocidos: <code>club_eras.csv</code>.</p>
+    <div class="table-wrap"><table id="d-eras"></table></div>
     <h3>Validación por temporada</h3>
     <p class="muted"><b>ok</b>: los partidos reproducen exactamente la tabla publicada · <b>mismatch</b>: hay diferencias (ver <code>validation.csv</code>) · <b>goals_only</b>: ganados/empatados/perdidos cuadran, los goles no · <b>partial</b>: algunas fases cuadran y otras no tienen partidos · <b>unverified</b>: no hay partidos con los que comparar.</p>
     <div class="table-wrap"><table id="d-seasons"></table></div>
@@ -116,7 +135,7 @@
 </main>
 
 <footer class="wrap muted">
-  Datos: English y Spanish Wikipedia (CC BY-SA 4.0). Código: MIT. ¿Un error? Corrígelo en Wikipedia o abre un issue en el repositorio.
+  Datos: English y Spanish Wikipedia (CC BY-SA 4.0), con verificación de CFDB y RSSSF. Código: MIT. ¿Un error? Corrígelo en Wikipedia o abre un issue en el repositorio.
 </footer>
 <script src="app.js"></script>
 </body>

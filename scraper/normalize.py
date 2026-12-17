@@ -13,6 +13,8 @@ import sqlite3
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import yaml
+
 from .teams import slug
 
 # --------------------------------------------------------------------------- schema
@@ -67,6 +69,17 @@ SCHEMA: dict[str, dict] = {
             ("first_season", "INTEGER", "Primer año con datos"),
             ("last_season", "INTEGER", "Último año con datos"),
             ("n_seasons", "INTEGER", "Temporadas con datos"),
+        ],
+    },
+    "club_eras": {
+        "desc": "Nombre oficial de un club en cada época (curado a mano en config/club_history.yaml, solo clubes con cambios conocidos).",
+        "pk": ["club_id", "first_season"],
+        "cols": [
+            ("club_id", "TEXT", "FK clubs"),
+            ("first_season", "INTEGER", "Primer año con este nombre"),
+            ("last_season", "INTEGER", "Último año con este nombre"),
+            ("name", "TEXT", "Nombre del club en esa época"),
+            ("note", "TEXT", "Fusiones y otros hechos del club"),
         ],
     },
     "club_names": {
@@ -212,6 +225,7 @@ FKS = {
     "tournaments": [("season_id", "seasons", "season_id"), ("source_id", "sources", "source_id")],
     "stages": [("tournament_id", "tournaments", "tournament_id")],
     "club_names": [("club_id", "clubs", "club_id")],
+    "club_eras": [("club_id", "clubs", "club_id")],
     "standings": [("stage_id", "stages", "stage_id"), ("club_id", "clubs", "club_id"),
                   ("source_id", "sources", "source_id")],
     "validation": [("stage_id", "stages", "stage_id")],
@@ -226,21 +240,24 @@ FKS = {
 VIEWS = {
     "v_matches": """
 SELECT m.match_id, s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage,
-       m.home_club_id, hc.name AS home, m.home_goals, m.away_goals, ac.name AS away, m.away_club_id,
+       m.home_club_id, COALESCE(he.name, hc.name) AS home, m.home_goals, m.away_goals, COALESCE(ae.name, ac.name) AS away, m.away_club_id,
        m.leg, m.round, m.venue_known, m.awarded, m.played_home, m.played_away, m.ht_home, m.ht_away, m.aet, m.pen_home, m.pen_away, m.date, m.stadium,
        m.city, m.referee_id, r.name AS referee, m.var, m.attendance, m.has_note, m.crosscheck, m.source_block, src.url AS source_url
 FROM matches m
 JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id)
 JOIN clubs hc ON hc.club_id = m.home_club_id JOIN clubs ac ON ac.club_id = m.away_club_id
+LEFT JOIN club_eras he ON he.club_id = m.home_club_id AND s.year BETWEEN he.first_season AND he.last_season
+LEFT JOIN club_eras ae ON ae.club_id = m.away_club_id AND s.year BETWEEN ae.first_season AND ae.last_season
 JOIN sources src ON src.source_id = m.source_id
 LEFT JOIN referees r ON r.referee_id = m.referee_id""",
     "v_standings": """
 SELECT s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage, x.table_idx, x.table_kind,
-       x.pos, x.club_id, c.name AS club, x.pld, x.w, x.d, x.l, x.gf, x.ga, x.pts, x.win_points,
+       x.pos, x.club_id, COALESCE(ce.name, c.name) AS club, x.pld, x.w, x.d, x.l, x.gf, x.ga, x.pts, x.win_points,
        x.adjust_points, x.status
 FROM standings x
 JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id)
-JOIN clubs c USING (club_id)""",
+JOIN clubs c USING (club_id)
+LEFT JOIN club_eras ce ON ce.club_id = x.club_id AND s.year BETWEEN ce.first_season AND ce.last_season""",
 }
 
 
@@ -415,6 +432,17 @@ def normalize(pages: list[dict], standings: list[dict], matches: list[dict], val
                           | {"club_id": t["team_id"]})
     T["club_names"] = [{"club_id": c, "name": n, "first_season": min(d["years"]), "last_season": max(d["years"]),
                         "n_rows": d["n"]} for (c, n), d in sorted(names.items()) if n]
+    hist = yaml.safe_load((Path(__file__).resolve().parent.parent / "config" / "club_history.yaml").read_text()) or {}
+    T["club_eras"] = []
+    known = {c["club_id"] for c in T["clubs"]}
+    for cid, h in sorted(hist.items()):
+        if cid not in known:          # partial builds (tests, fixtures) don't contain every club
+            continue
+        if h.get("short_name"):
+            next(c for c in T["clubs"] if c["club_id"] == cid)["name"] = h["short_name"]
+        for e in h["eras"]:
+            T["club_eras"].append({"club_id": cid, "first_season": e["from"], "last_season": e["to"],
+                                   "name": e["name"], "note": " ".join(h.get("note", "").split())})
     return T
 
 
@@ -437,7 +465,7 @@ def write(T: dict[str, list[dict]], out: Path, sqlite_name: str = "primera.sqlit
         cols = [f'"{c}" {t}' for c, t, _ in spec["cols"]]
         fks = [f'FOREIGN KEY ("{c}") REFERENCES {rt}("{rc}")' for c, rt, rc in FKS.get(name, [])]
         con.execute(f"CREATE TABLE {name} ({', '.join(cols + [f'PRIMARY KEY ({', '.join(pk)})'] + fks)})")
-    for name in ["sources", "seasons", "tournaments", "stages", "clubs", "club_names", "referees", "matches",
+    for name in ["sources", "seasons", "tournaments", "stages", "clubs", "club_names", "club_eras", "referees", "matches",
                  "standings", "validation", "goals", "discrepancies", "crosscheck"]:
         cols = [c for c, _, _ in SCHEMA[name]["cols"]]
         con.executemany(f"INSERT INTO {name} VALUES ({','.join('?' * len(cols))})",

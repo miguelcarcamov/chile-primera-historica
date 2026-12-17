@@ -93,6 +93,7 @@ def team_ref(cell: str) -> tuple[str | None, str]:
 class Section:
     path: tuple[str, ...]
     text: str
+    prev: str = ""      # title of the heading right before this one (even if that section has no text)
 
 
 def split_sections(wikitext: str) -> list[Section]:
@@ -101,8 +102,9 @@ def split_sections(wikitext: str) -> list[Section]:
     stack: list[tuple[int, str]] = []
     pos = 0
     cur_path: tuple[str, ...] = ()
+    prev, last = "", ""
     for m in HEADING_RE.finditer(wikitext):
-        out.append(Section(cur_path, wikitext[pos:m.start()]))
+        out.append(Section(cur_path, wikitext[pos:m.start()], prev))
         level = len(m.group(1))
         title = clean(m.group(2))
         while stack and stack[-1][0] >= level:
@@ -110,7 +112,8 @@ def split_sections(wikitext: str) -> list[Section]:
         stack.append((level, title))
         cur_path = tuple(t for _, t in stack)
         pos = m.end()
-    out.append(Section(cur_path, wikitext[pos:]))
+        prev, last = last, title
+    out.append(Section(cur_path, wikitext[pos:], prev))
     return [s for s in out if s.text.strip()]
 
 

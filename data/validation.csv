@@ -194,7 +194,7 @@ stage_id,table_idx,status,scope,n_teams,n_matches,n_mismatched,detail
 2010-campeonato--internationals-qualification-pre-copa-libertadores-liguilla-finals,15,ok,section,2,2,0,
 2011-apertura--torneo-apertura-classification-stage,3,ok,tournament,18,153,0,
 2011-apertura--torneo-apertura-copa-sudamericana-playoff,20,ok,section,2,2,0,
-2011-clausura--torneo-clausura-classification-stage,23,ok,tournament,18,154,0,
+2011-clausura--torneo-clausura-classification-stage,23,ok,tournament,18,153,0,
 2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-a,25,ok,section,2,2,0,
 2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-b,28,ok,section,2,2,0,
 2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-c,31,ok,section,2,2,0,

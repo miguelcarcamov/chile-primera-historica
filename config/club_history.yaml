@@ -1,0 +1,37 @@
+# Nombre de cada club en cada época y fusiones relevantes. Fuentes: artículos de English Wikipedia de cada club
+# (Bádminton F.C., Club Deportivo Ferroviarios, Santiago Morning, Deportes Temuco), contrastados con CFDB y RSSSF.
+# Un club_id se mantiene a través de los cambios de nombre; las fusiones se anotan en `note`.
+# short_name: nombre corto para clubs.name cuando el de Wikipedia es ambiguo o cambia en el tiempo.
+# Solo están curados los clubes con cambios de nombre conocidos; el resto usa clubs.name en todas las épocas.
+badminton-f-c:
+  short_name: Badminton / Ferrobádminton
+  eras:
+    - {from: 1933, to: 1949, name: Badminton}
+    - {from: 1950, to: 1966, name: Ferrobádminton}
+  note: >
+    Fundado en 1912. El 23 de febrero de 1950 se fusionó con Ferroviarios (club-deportivo-ferroviarios, que solo
+    jugó la Primera en 1934) y pasó a llamarse Ferrobádminton hasta 1969. Campeón de la Segunda División 1965
+    (por eso no figura ese año); última temporada en Primera: 1966.
+santiago-morning:
+  eras:
+    - {from: 1934, to: 1935, name: Santiago F.C.}
+    - {from: 1936, to: 2011, name: Santiago Morning}
+  note: >
+    Santiago Morning nace en marzo de 1936 de la fusión de Santiago F.C. (1903) y Morning Star (1907). En esta base
+    Santiago F.C. (1934-35) se registra bajo este club y Morning Star (1933-34) figura aparte (morning-star-sport-club).
+deportes-temuco:
+  eras:
+    - {from: 1965, to: 1984, name: Green Cross-Temuco}
+    - {from: 1985, to: 2006, name: Deportes Temuco}
+    - {from: 2007, to: 2007, name: Deportivo Temuco}
+    - {from: 2008, to: 2026, name: Deportes Temuco}
+  note: >
+    Deportes Temuco (1960) se fusionó con Green Cross (Santiago, club-de-deportes-green-cross, hasta 1964) el
+    20 de marzo de 1965 y se llamó Green Cross-Temuco hasta 1984.
+deportes-naval:
+  short_name: Deportes Naval
+  eras:
+    - {from: 2003, to: 2003, name: Deportes Talcahuano}
+    - {from: 2004, to: 2026, name: Deportes Naval}
+  note: >
+    Club distinto de Naval de Talcahuano (naval-de-talcahuano, 1972-1990), que desapareció; comparten ciudad y nombre corto.

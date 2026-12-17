@@ -6523,6 +6523,8 @@ match_id,n,club_id,player,minute,minute_int,penalty,own_goal
 2009-0196,1,curico-unido,Flores,34,34,0,0
 2009-0196,2,curico-unido,Ortega,44,44,0,0
 2009-0196,3,club-deportivo-palestino,L. Núñez,39,39,0,0
+2009-0197,1,curico-unido,Fuentes,73,73,0,0
+2009-0197,2,santiago-morning,Rivarola,64,64,0,0
 2009-0198,1,everton-de-vina-del-mar,Rojas,13,13,0,0
 2009-0198,2,audax-italiano,Roberval,54,54,0,0
 2009-0198,3,audax-italiano,Reynero,57,57,0,0
@@ -19590,8 +19592,6 @@ match_id,n,club_id,player,minute,minute_int,penalty,own_goal
 2007-0423,2,club-deportivo-universidad-catolica,Fuertes,36,36,0,0
 2007-0423,3,club-deportivo-universidad-catolica,Medel,59,59,0,0
 2008-0373,1,deportes-melipilla,Fernández,75,75,0,0
-2009-0312,1,curico-unido,Fuentes,73,73,0,0
-2009-0312,2,curico-unido,Rivarola,64,64,0,0
 2011-0327,1,cobreloa,Méndez,6,6,0,0
 2011-0327,2,cobreloa,Pineda,52,52,0,0
 2011-0328,1,union-la-calera,Muñoz,39,39,0,0
@@ -19621,10 +19621,6 @@ match_id,n,club_id,player,minute,minute_int,penalty,own_goal
 2011-0334,2,c-d-universidad-de-concepcion,Ramos,57,57,0,0
 2011-0335,1,club-universidad-de-chile,Castro,58,58,0,0
 2011-0336,1,cobreloa,Lusardi,58,58,0,0
-2011-0337,1,deportes-naval,Rusculleda,3,3,0,0
-2011-0337,2,deportes-naval,Ubilla,55,55,0,0
-2011-0337,3,deportes-naval,,28,28,0,0
-2011-0337,4,deportes-naval,,45,45,0,0
 2012-0339,1,huachipato-fc,Cortés,60,60,0,0
 2012-0339,2,club-deportivo-palestino,Chaves,16,16,0,0
 2013-0155,1,santiago-wanderers,Robles,58,58,0,0

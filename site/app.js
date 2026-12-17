@@ -1,8 +1,8 @@
 /* Primera División de Chile · datos abiertos — static front-end, no build step. */
 "use strict";
 
-const S = { matches: [], standings: [], clubs: [], seasons: [], name: {}, raw: {}, base: "data/", current: {} };
-const TABLES = ["matches", "stages", "tournaments", "seasons", "clubs", "standings", "sources", "validation", "club_names",
+const S = { matches: [], standings: [], clubs: [], seasons: [], name: {}, eras: {}, raw: {}, base: "data/", current: {} };
+const TABLES = ["matches", "stages", "tournaments", "seasons", "clubs", "standings", "sources", "validation", "club_names", "club_eras",
   "crosscheck", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote"];
 const LAZY = ["referees", "goals"];   // only for the SQL tab
 const $ = (s) => document.querySelector(s);
@@ -51,7 +51,8 @@ function filtered() {
   const f = filters();
   return S.matches.filter((m) => m.year >= f.from && m.year <= f.to && f.phases.has(m.phase) && (!f.venue || m.venue_known));
 }
-const tn = (id) => S.name[id] || id;
+// club name in a given season (e.g. Badminton until 1949, Ferrobádminton from 1950); without a year, the short name
+const tn = (id, year) => (year && (S.eras[id] || []).find((e) => year >= e.first_season && year <= e.last_season)?.name) || S.name[id] || id;
 
 /* ------------------------------------------------------------------ aggregation */
 function aggregate(ms, wp, keyFn = null) {
@@ -176,9 +177,9 @@ function viewEquipo() {
 const MATCH_COLS = [
   { k: "season_label", label: "Temp.", cls: "l" }, { k: "tournament", label: "Torneo", cls: "l" },
   { k: "phase", label: "Fase", cls: "l" },
-  { k: "home_id", label: "Local", cls: "l", f: (v, r) => tn(v) + (r.venue_known ? "" : " *") },
+  { k: "home_id", label: "Local", cls: "l", f: (v, r) => tn(v, r.year) + (r.venue_known ? "" : " *") },
   { k: "score", label: "", html: (r) => `<b>${r.home_goals}–${r.away_goals}</b>${r.extra ? ` <span class="muted">${esc(r.extra)}</span>` : ""}` },
-  { k: "away_id", label: "Visita", cls: "l", f: tn },
+  { k: "away_id", label: "Visita", cls: "l", f: (v, r) => tn(v, r.year) },
   { k: "date", label: "Fecha", cls: "l" },
 ];
 
@@ -231,6 +232,16 @@ function viewDatos() {
     { k: "score_differs", label: "Marcador distinto" }, { k: "only_rsssf", label: "Solo RSSSF" },
     { k: "author", label: "Autor RSSSF", cls: "l" },
   ], S.rsssf, { sort: "years", dir: 1 });
+  table($("#d-corr"), [
+    { k: "season_label", label: "Temp.", cls: "l" }, { k: "home_n", label: "Local", cls: "l" },
+    { k: "score", label: "", html: (r) => `<b>${r.home_goals}–${r.away_goals}</b>` }, { k: "away_n", label: "Visita", cls: "l" },
+    { k: "correction", label: "Fuente y evidencia", cls: "l" },
+  ], S.matches.filter((m) => m.correction).map((m) => ({ ...m, home_n: tn(m.home_id, m.year), away_n: tn(m.away_id, m.year) })),
+  { sort: "season_label", dir: 1 });
+  table($("#d-eras"), [
+    { k: "club", label: "Club", cls: "l" }, { k: "first_season", label: "Desde" }, { k: "last_season", label: "Hasta" },
+    { k: "name", label: "Nombre", cls: "l" }, { k: "note", label: "Nota", cls: "l" },
+  ], S.eraRows, { sort: "first_season", dir: 1 });
   table($("#d-disc"), [
     { k: "match_id", label: "Partido", cls: "l" }, { k: "season", label: "Temp.", cls: "l" },
     { k: "home", label: "Local (en)", cls: "l" }, { k: "en_score", label: "en" }, { k: "es_score", label: "es" },
@@ -274,12 +285,16 @@ async function duck() {
     await conn.query(`CREATE TABLE ${t} AS SELECT * FROM read_csv_auto('${t}.csv', header=true, all_varchar=false)`);
   }
   await conn.query(`CREATE VIEW v_matches AS SELECT m.*, s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage,
-    hc.name AS home, ac.name AS away, r.name AS referee_name FROM matches m JOIN stages st USING (stage_id)
-    JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id) JOIN clubs hc ON hc.club_id = m.home_club_id
-    JOIN clubs ac ON ac.club_id = m.away_club_id LEFT JOIN referees r ON r.referee_id = m.referee_id`);
+    COALESCE(he.name, hc.name) AS home, COALESCE(ae.name, ac.name) AS away, r.name AS referee_name FROM matches m
+    JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id)
+    JOIN clubs hc ON hc.club_id = m.home_club_id JOIN clubs ac ON ac.club_id = m.away_club_id
+    LEFT JOIN club_eras he ON he.club_id = m.home_club_id AND s.year BETWEEN he.first_season AND he.last_season
+    LEFT JOIN club_eras ae ON ae.club_id = m.away_club_id AND s.year BETWEEN ae.first_season AND ae.last_season
+    LEFT JOIN referees r ON r.referee_id = m.referee_id`);
   await conn.query(`CREATE VIEW v_standings AS SELECT x.*, s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage,
-    c.name AS club FROM standings x JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id)
-    JOIN seasons s USING (season_id) JOIN clubs c USING (club_id)`);
+    COALESCE(ce.name, c.name) AS club FROM standings x JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id)
+    JOIN seasons s USING (season_id) JOIN clubs c USING (club_id)
+    LEFT JOIN club_eras ce ON ce.club_id = x.club_id AND s.year BETWEEN ce.first_season AND ce.last_season`);
   DB = conn;
   return DB;
 }
@@ -335,13 +350,15 @@ async function init() {
       sources: [...new Set(ts.map((t) => t.source_id))].map((id) => src[id]) };
   });
   S.clubs.forEach((t) => (S.name[t.club_id] = t.name));
+  for (const e of D.club_eras) (S.eras[e.club_id] ||= []).push(e);
+  S.eraRows = D.club_eras.map((e) => ({ ...e, club: S.name[e.club_id] || e.club_id }));
   S.cross = D.crosscheck.map((c) => ({ ...c, conflicts: (c.score_conflict || 0) + (c.opponent_conflict || 0) + (c.venue_conflict || 0),
     added: (c.only_es || 0) + (c.only_es_no_en || 0) }));
   const mById = by(S.matches, "match_id");
   S.rsssf = D.crosscheck_rsssf_summary;
   const vote = by(D.discrepancies_rsssf_vote, "match_id");
   S.disc = D.discrepancies.map((d) => { const m = mById[d.match_id] || {};
-    return { ...d, season: m.season_id, home: tn(m.home_id), away: tn(m.away_id), rsssf: vote[d.match_id]?.rsssf_supports || "" }; });
+    return { ...d, season: m.season_id, home: tn(m.home_id, m.year), away: tn(m.away_id, m.year), rsssf: vote[d.match_id]?.rsssf_supports || "" }; });
   const years = [...new Set(S.matches.map((m) => m.year))].sort((a, b) => a - b);
   const opts = years.map((y) => `<option>${y}</option>`).join("");
   $("#f-from").innerHTML = opts; $("#f-to").innerHTML = opts;

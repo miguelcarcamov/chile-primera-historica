@@ -75,9 +75,9 @@ season_id,year,n_tournaments,n_matches,validation
 2006,2006,2,349,partial
 2007,2007,2,423,partial
 2008,2008,3,374,mismatch
-2009,2009,2,313,goals_only
+2009,2009,2,312,goals_only
 2010,2010,1,314,partial
-2011,2011,3,337,ok
+2011,2011,3,336,ok
 2012,2012,3,339,mismatch
 2013,2013,2,155,ok
 2013-14,2013,3,319,goals_only

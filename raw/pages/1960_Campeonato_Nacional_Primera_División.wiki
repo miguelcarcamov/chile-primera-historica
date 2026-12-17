@@ -1,0 +1,369 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates=14 May 1960 – 10 December 1960
+|champions=[[Colo-Colo]] (8th title)
+|relegated=[[Deportes Magallanes|Magallanes]]
+|matches=182
+|goals=577
+|continental_cup1=[[1961 Copa Libertadores|Copa de Campeones]]
+|continental_cup1_qualifiers=[[Colo-Colo]]
+|top_goalscorer=Juan Falcón<br />(21 goals)
+|biggest_home_win= 
+|biggest_away_win= {{nowrap|[[Rangers de Talca|Rangers]] 1–6 [[San Luis de Quillota|San Luis]]<br />(15 May)}}
+|highest_attendance=44,614 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 2–1 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(26 November)}} 
+|lowest_attendance=
+|total_attendance=1,180,166
+|average_attendance=6,484
+|prev_season=[[1959 Primera División de Chile|1959]]
+|next_season=[[1961 Primera División de Chile|1961]]
+}}
+
+[[File:Colo-Colo,_Estadio,_1960-06-09_(889).jpg | thumb | right | Colo-Colo on June 9, 1960]]
+The '''1960 Campeonato Nacional de Fútbol Profesional''', was the 28th season of top-flight football in Chile. [[Colo-Colo]] won their eighth title following a 5–2 win against [[Rangers de Talca|Rangers]] in the championship last match day on 10 December 1960, also qualifying to the [[1961 Copa Libertadores|1961 Copa de Campeones de America]].<ref>{{cite web |url = http://www.colocolo.cl/historicos/a1960/ |title = 1960: De atrás pica el indio | publisher = Colocolo.cl | access-date = 4 March 2018}}</ref>
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=SWA|name_SWA=[[Santiago Wanderers]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team5=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team6=UES|name_UES=[[Unión Española]]
+|team7=SMO|name_SMO=[[Santiago Morning]]
+|team8=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team9=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team10=AUD|name_AUD=[[Audax Italiano]]
+|team11=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team12=SLU|name_SLU=[[San Luis de Quillota|San Luis]]
+|team13=FEB|name_FEB=[[Ferrobádminton]]
+|team14=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|win_COL=14|draw_COL=7|loss_COL=5|gf_COL=52|ga_COL=31
+|win_SWA=12|draw_SWA=8|loss_SWA=6|gf_SWA=43|ga_SWA=28
+|win_UCH=14|draw_UCH=3|loss_UCH=9|gf_UCH=46|ga_UCH=40
+|win_EVE=13|draw_EVE=4|loss_EVE=9|gf_EVE=48|ga_EVE=39
+|win_PAL=11|draw_PAL=7|loss_PAL=8|gf_PAL=50|ga_PAL=42
+|win_UES=11|draw_UES=5|loss_UES=10|gf_UES=40|ga_UES=48
+|win_SMO=9|draw_SMO=7|loss_SMO=10|gf_SMO=36|ga_SMO=37
+|win_OHI=8|draw_OHI=9|loss_OHI=9|gf_OHI=40|ga_OHI=44
+|win_MAG=11|draw_MAG=2|loss_MAG=13|gf_MAG=42|ga_MAG=38
+|win_AUD=7|draw_AUD=10|loss_AUD=9|gf_AUD=27|ga_AUD=32
+|win_RAN=10|draw_RAN=4|loss_RAN=12|gf_RAN=32|ga_RAN=46
+|win_SLU=9|draw_SLU=4|loss_SLU=13|gf_SLU=40|ga_SLU=45
+|win_FEB=8|draw_FEB=2|loss_FEB=16|gf_FEB=40|ga_FEB=49
+|win_UCA=5|draw_UCA=8|loss_UCA=13|gf_UCA=41|ga_UCA=58
+
+|col_C=#ffd700|text_C=Champions and qualified for the [[1961 Copa Libertadores|Copa de Campeones]]
+|result1=C
+|update=complete|source=
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=COL|team3=EVE|team4=FEB|team5=MAG
+|team6=OHI|team7=PAL|team8=RAN|team9=SLU|team10=SMO
+|team11=UES|team12=UCA|team13=UCH|team14=SWA
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_COL=0–0
+|match_AUD_EVE=3–1
+|match_AUD_FEB=1–1
+|match_AUD_MAG=2–1
+|match_AUD_OHI=0–0
+|match_AUD_PAL=0–3
+|match_AUD_RAN=1–1
+|match_AUD_SLU=1–1
+|match_AUD_SMO=2–1
+|match_AUD_UES=2–3
+|match_AUD_UCA=2–2
+|match_AUD_UCH=0–1
+|match_AUD_SWA=0–2
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=0–0
+|match_COL_EVE=0–4
+|match_COL_FEB=4–1
+|match_COL_MAG=2–1
+|match_COL_OHI=4–0
+|match_COL_PAL=3–1
+|match_COL_RAN=5–2
+|match_COL_SLU=4–2
+|match_COL_SMO=0–0
+|match_COL_UES=1–2
+|match_COL_UCA=2–2
+|match_COL_UCH=1–2
+|match_COL_SWA=0–0
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=0–0
+|match_EVE_COL=1–2
+|match_EVE_FEB=1–0
+|match_EVE_MAG=1–3
+|match_EVE_OHI=2–1
+|match_EVE_PAL=0–0
+|match_EVE_RAN=2–0
+|match_EVE_SLU=3–2
+|match_EVE_SMO=2–1
+|match_EVE_UES=3–4
+|match_EVE_UCA=3–2
+|match_EVE_UCH=3–2
+|match_EVE_SWA=1–3
+
+|name_FEB=[[Ferrobádminton]]
+|match_FEB_AUD=3–0
+|match_FEB_COL=1–3
+|match_FEB_EVE=3–2
+|match_FEB_MAG=2–4
+|match_FEB_OHI=1–2
+|match_FEB_PAL=2–3
+|match_FEB_RAN=4–1
+|match_FEB_SLU=2–1
+|match_FEB_SMO=1–2
+|match_FEB_UES=0–1
+|match_FEB_UCA=3–0
+|match_FEB_UCH=0–2
+|match_FEB_SWA=0–1
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_AUD=1–0
+|match_MAG_COL=0–1
+|match_MAG_EVE=0–4
+|match_MAG_FEB=4–2
+|match_MAG_OHI=2–2
+|match_MAG_PAL=1–0
+|match_MAG_RAN=1–3
+|match_MAG_SLU=1–2
+|match_MAG_SMO=3–0
+|match_MAG_UES=2–3
+|match_MAG_UCA=4–2
+|match_MAG_UCH=2–3
+|match_MAG_SWA=2–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_AUD=4–2
+|match_OHI_COL=2–2
+|match_OHI_EVE=2–0
+|match_OHI_FEB=1–2
+|match_OHI_MAG=1–0
+|match_OHI_PAL=3–3
+|match_OHI_RAN=1–0
+|match_OHI_SLU=0–0
+|match_OHI_SMO=4–2
+|match_OHI_UES=2–4
+|match_OHI_UCA=1–1
+|match_OHI_UCH=1–1
+|match_OHI_SWA=2–2
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=1–1
+|match_PAL_COL=2–1
+|match_PAL_EVE=1–1
+|match_PAL_FEB=3–2
+|match_PAL_MAG=0–4
+|match_PAL_OHI=2–3
+|match_PAL_RAN=2–1
+|match_PAL_SLU=2–1
+|match_PAL_SMO=1–1
+|match_PAL_UES=4–1
+|match_PAL_UCA=3–2
+|match_PAL_UCH=2–3
+|match_PAL_SWA=3–0
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=1–2
+|match_RAN_COL=1–4
+|match_RAN_EVE=0–1
+|match_RAN_FEB=1–1
+|match_RAN_MAG=0–2
+|match_RAN_OHI=5–2
+|match_RAN_PAL=1–0
+|match_RAN_SLU=1–6
+|match_RAN_SMO=1–1
+|match_RAN_UES=2–1
+|match_RAN_UCA=2–1
+|match_RAN_UCH=2–1
+|match_RAN_SWA=2–1
+
+|name_SLU=[[San Luis de Quillota|San Luis]]
+|match_SLU_AUD=0–4
+|match_SLU_COL=3–1
+|match_SLU_EVE=1–3
+|match_SLU_FEB=0–2
+|match_SLU_MAG=1–0
+|match_SLU_OHI=2–0
+|match_SLU_PAL=0–4
+|match_SLU_RAN=1–2
+|match_SLU_SMO=1–3
+|match_SLU_UES=1–0
+|match_SLU_UCA=2–2
+|match_SLU_UCH=3–1
+|match_SLU_SWA=1–2
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_AUD=0–1
+|match_SMO_COL=1–2
+|match_SMO_EVE=2–0
+|match_SMO_FEB=2–0
+|match_SMO_MAG=2–0
+|match_SMO_OHI=1–0
+|match_SMO_PAL=1–3
+|match_SMO_RAN=1–2
+|match_SMO_SLU=3–1
+|match_SMO_UES=1–1
+|match_SMO_UCA=0–0
+|match_SMO_UCH=3–1
+|match_SMO_SWA=1–3
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=2–0
+|match_UES_COL=1–1
+|match_UES_EVE=1–5
+|match_UES_FEB=3–1
+|match_UES_MAG=1–0
+|match_UES_OHI=1–1
+|match_UES_PAL=1–1
+|match_UES_RAN=3–0
+|match_UES_SLU=0–4
+|match_UES_SMO=2–4
+|match_UES_UCA=0–1
+|match_UES_UCH=2–1
+|match_UES_SWA=1–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=1–1
+|match_UCA_COL=2–5
+|match_UCA_EVE=3–1
+|match_UCA_FEB=3–2
+|match_UCA_MAG=1–3
+|match_UCA_OHI=0–2
+|match_UCA_PAL=3–2
+|match_UCA_RAN=0–0
+|match_UCA_SLU=2–3
+|match_UCA_SMO=2–2
+|match_UCA_UES=4–1
+|match_UCA_UCH=2–4
+|match_UCA_SWA=2–6
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_AUD=2–1
+|match_UCH_COL=0–3
+|match_UCH_EVE=1–2
+|match_UCH_FEB=2–3
+|match_UCH_MAG=1–0
+|match_UCH_OHI=3–2
+|match_UCH_PAL=4–2
+|match_UCH_RAN=0–1
+|match_UCH_SLU=1–0
+|match_UCH_SMO=1–1
+|match_UCH_UES=4–1
+|match_UCH_UCA=2–1
+|match_UCH_SWA=1–0
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_AUD=0–1
+|match_SWA_COL=0–1
+|match_SWA_EVE=2–2
+|match_SWA_FEB=2–1
+|match_SWA_MAG=1–1
+|match_SWA_OHI=2–1
+|match_SWA_PAL=2–2
+|match_SWA_RAN=2–0
+|match_SWA_SLU=1–1
+|match_SWA_SMO=3–0
+|match_SWA_UES=2–0
+|match_SWA_UCA=2–0
+|match_SWA_UCH=2–2
+
+|update=complete|source=
+}}
+
+== Relegation table ==
+
+{|
+! Pos
+! Team 
+! 1958
+! 1959
+! 1960
+! Average
+|- align=center
+||'''1'''|| align=left | [[Colo-Colo]]
+||33||38||35||'''35,33'''
+|- align=center 
+||'''2'''|| align=left | [[Santiago Wanderers]]
+||34||34||32||'''33,33'''
+|- align=center
+||'''2'''|| align=left | [[Club Universidad de Chile|Universidad de Chile]]
+||31||38||31||'''33,33'''
+|- align=center
+||'''4'''|| align=left | [[O'Higgins F.C.|O'Higgins]]
+||23||34||25||'''27,33'''
+|- align=center
+||'''5'''|| align=left | [[Club Deportivo Palestino|Palestino]]
+||31||19||29||'''26,33'''
+|- align=center
+||'''6'''|| align=left | [[Everton de Viña del Mar|Everton]]
+||24||22||30||'''25,33'''
+|- align=center
+||'''7'''|| align=left | [[Unión Española]]
+||22||26||27||'''25,00'''
+|- align=center
+||'''7'''|| align=left | [[Santiago Morning]]
+||--||--||25||'''25,00'''
+|- align=center
+||'''9'''|| align=left | [[Ferrobádminton]]
+||24||27||18||'''23,00'''
+|- align=center
+||'''10'''|| align=left | [[Club Deportivo Universidad Católica|Universidad Católica]]
+||27||23||18||'''22,67'''
+|- align=center
+||'''11'''|| align=left | [[Audax Italiano]]
+||22||20||24||'''22,00'''
+|- align=center
+||'''11'''|| align=left | [[Rangers de Talca|Rangers]]
+||21||21||24||'''22,00'''
+|- align=center
+||'''11'''|| align=left | [[San Luis de Quillota|San Luis]]
+||--||22||22||'''22,00'''
+|- align=center style="background:#F08080;"
+||'''14'''|| align=left | '''[[Deportes Magallanes|Magallanes]]'''
+||18||23||24||'''21,67'''
+|}
+
+{| class="wikitable" style="font-size:95%; text-align:center;"
+| style="background: #F08080;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Relegated to [[1961 Segunda División de Chile]]
+|}
+
+{{winners||[[Primera División de Chile]]<br />1960 champion|[[Colo-Colo]]|8th}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[:es:Juan Falcón (Argentinian footballer)|Juan Falcón]]||[[Club Deportivo Palestino|Palestino]]||'''21'''
+|}
+
+==See also==
+*[[1960 Copa Preparación]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile60.html RSSSF Chile 1960]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1960 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1960 in South American football leagues|Chile]]
+[[Category:1960 in Chilean football|Prim]]

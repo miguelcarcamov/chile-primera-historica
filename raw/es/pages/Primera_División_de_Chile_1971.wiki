@@ -1,0 +1,326 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1971
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = {{fecha|10|4|1971}}
+|fecha de cierre = {{fecha|22|12|1971}}
+|edición = 39.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Deportivo Unión San Felipe|Unión San Felipe]]''' (1)
+|subcampeón = [[Club Universidad de Chile|Universidad de Chile]]
+|participantes = 18 equipos
+|partidos = 307
+|goles = 853 (2,78 goles por partido)
+|goleador = {{bandera|PAR|1954|tamaño=15px}} [[Eladio Zárate]] ([[Club Universidad de Chile|Universidad de Chile]]) (25 goles)
+|torneo1 = [[Copa Libertadores 1972|Copa Libertadores]]
+|clasificado1 = [[Club Deportivo Unión San Felipe|Unión San Felipe]]<br>[[Club Universidad de Chile|Universidad de Chile]]
+|descendidos = [[Audax Italiano]]
+|anterior = [[Primera División de Chile 1970|1970]]
+|actual = 1971
+|siguiente = [[Primera División de Chile 1972|1972]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1971''' fue el torneo disputado en la 39.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]], con la participación de 18 equipos.
+
+El torneo volvió al campeonato de dos rondas con un [[sistema de todos-contra-todos]].
+
+El campeón fue [[Unión San Felipe]] que logró el primer y único campeonato de su historia.
+Además, ostenta el récord de ser el único club chileno en ganar consecutivamente los torneos de segunda y primera división en la actualidad.
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1971|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|{{abbr|'''Rep.'''|Repechaje}}
+|'''[[Club Deportivo Palestino|Palestino]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1970|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|}
+{{Final columnas}}
+
+=== Equipos por provincia ===
+{| class="wikitable sortable"
+|-
+!|Provincia
+!|N.º
+!|Equipos
+|-
+|[[Provincia de Santiago (1826-1976)|Santiago]]
+|align=center| 6
+|align=center| [[Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]],  [[Club Deportivo Magallanes|Magallanes]],  [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Provincia de Valparaíso (1842-1976)|Valparaíso]]
+|align=center| 3
+|align=center| [[Everton de Viña del Mar|Everton]], [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] y [[Club de Deportes Unión La Calera|Unión La Calera]]
+|-
+|[[Provincia de Concepción (Chile, 1826-1974)|Concepción]]
+|align=center| 3
+|align=center| [[Club Social y de Deportes Concepción|Deportes Concepción]], [[Club Deportivo Huachipato|Huachipato]] y [[Club de Deportes Lota Schwager|Lota Schwager]]
+|-
+|[[Provincia de Antofagasta (1888-1974)|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Antofagasta|Antofagasta Portuario]] 
+|-
+|[[Provincia de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Provincia de Aconcagua|Aconcagua]]
+|align=center| 1
+|align=center| [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|-
+|[[Provincia de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Provincia de Talca (1833-1976)|Talca]]
+|align=center| 1
+|align=center| [[Club Social de Deportes Rangers|Rangers]]
+|-
+|[[Provincia de Cautín (1887-1976)|Cautín]]
+|align=center| 1
+|align=center| [[Club de Deportes Temuco|Green Cross-Temuco]]
+|-
+|}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px bisection vertical White HEX-0033CC.svg}} [[Club de Deportes Antofagasta|Antofagasta Portuario]]
+|[[Antofagasta]]
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|[[Concepción (Chile)|Concepción]]
+|-
+|{{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Bianco e Verde.svg}} [[Club de Deportes Temuco|Green Cross-Temuco]]
+|[[Temuco]]
+|-
+|{{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]]
+|[[Talcahuano]]
+|-
+|{{flagbdr|600px Bianco Rosso Nero Verde e Bianco.png}} [[Club de Deportes Lota Schwager|Lota Schwager]]
+|[[Coronel (Chile)|Coronel]]
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-FF0000 White.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]]
+|[[La Calera (Chile)|La Calera]]
+|-
+|{{flagbdr|Bisection vertical White HEX-FF0000.svg}} [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|[[San Felipe (Chile)|San Felipe]]
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile71.html RSSSF]
+|puntos_ganado=2
+
+|nombre_ANT=[[Club de Deportes Antofagasta|Antofagasta Portuario]]
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_LOT=[[Club de Deportes Lota Schwager|Lota Schwager]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UNI=[[Unión Española]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_ANT=10|empates_ANT=12|perdidos_ANT=12|gf_ANT=42|gc_ANT=51
+|ganados_AUD=7|empates_AUD=12|perdidos_AUD=15|gf_AUD=33|gc_AUD=54
+|ganados_COL=16|empates_COL=9|perdidos_COL=9|gf_COL=62|gc_COL=42
+|ganados_CON=15|empates_CON=7|perdidos_CON=12|gf_CON=40|gc_CON=41
+|ganados_SER=11|empates_SER=12|perdidos_SER=11|gf_SER=45|gc_SER=50
+|ganados_EVE=10|empates_EVE=9|perdidos_EVE=15|gf_EVE=43|gc_EVE=52
+|ganados_GRE=10|empates_GRE=10|perdidos_GRE=14|gf_GRE=45|gc_GRE=51
+|ganados_HUA=10|empates_HUA=11|perdidos_HUA=13|gf_HUA=43|gc_HUA=45
+|ganados_LOT=9|empates_LOT=8|perdidos_LOT=17|gf_LOT=42|gc_LOT=52
+|ganados_MAG=13|empates_MAG=4|perdidos_MAG=17|gf_MAG=50|gc_MAG=55
+|ganados_OHI=12|empates_OHI=8|perdidos_OHI=14|gf_OHI=36|gc_OHI=47
+|ganados_RAN=11|empates_RAN=10|perdidos_RAN=13|gf_RAN=40|gc_RAN=43
+|ganados_SWA=12|empates_SWA=10|perdidos_SWA=12|gf_SWA=43|gc_SWA=47
+|ganados_UNI=14|empates_UNI=14|perdidos_UNI=6|gf_UNI=52|gc_UNI=40
+|ganados_ULC=12|empates_ULC=12|perdidos_ULC=10|gf_ULC=51|gc_ULC=47
+|ganados_USF=18|empates_USF=10|perdidos_USF=6|gf_USF=61|gc_USF=40
+|ganados_UCA=13|empates_UCA=4|perdidos_UCA=17|gf_UCA=49|gc_UCA=51
+|ganados_UCH=17|empates_UCH=10|perdidos_UCH=7|gf_UCH=73|gc_UCH=42
+
+|orden_equipo= USF, UCH, UNI, COL, CON, ULC, SWA, SER, RAN, ANT, OHI, HUA, UCA, MAG, GRE, EVE, LOT, AUD
+
+|estado_USF=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón y [[Copa Libertadores 1972|Copa Libertadores]]
+|color_L=amarillo1|texto_L=[[Copa Libertadores 1972|Copa Libertadores]]
+|color_D=rojo2|texto_D=[[#Repechaje por el descenso|Repechaje por el descenso]]
+
+|resultado1=C|resultado2=L|resultado17=D|resultado18=D
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Bisection vertical White HEX-FF0000.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Deportivo Unión San Felipe|Unión San Felipe]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Repechaje por el descenso ==
+{{Partido
+|local = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|resultado = 2:1''' (1:0)
+|visita = [[Audax Italiano]]
+|fecha = {{fecha|22|12|1971}}
+|hora = 18:00
+|estadio = [[Estadio Bicentenario Iván Azócar Bernales|Fiscal]]
+|ciudad = [[Talca]]
+|asistencia = 10{{esd}}000
+|árbitro = Walter Krausse
+|goleslocal = 
+* Galleguillos {{gol|43}}
+* García {{gol|66}}
+|golesvisita = 
+* [[Adolfo Olivares|Olivares]] {{gol|54}}
+|reporte = https://arpa.udp.cl/index.php/la-nacion-23-de-diciembre-de-1971
+}}
+
+Audax Italiano descendió a [[Liga de Ascenso de Chile|Segunda División]].
+
+== Estadísticas ==
+=== Goleadores ===
+La tabla de goleadores fue la siguiente:<ref>{{cita web|título=Goleadores Campeonato Nacional 1971|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Goleadores/Goleadores%201971.htm|sitioweb=Solofutbol.cl|fechaacceso=2 de diciembre de 2026}}</ref>
+
+{| class="wikitable"  style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{Bandera|PAR|1954}} [[Eladio Zárate]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align="center" |25
+|-
+|align="center" |2
+|{{Bandera|CHI}} [[Fernando Espinoza Moreira|Fernando Espinoza]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|align="center" |24
+|-
+|align="center" |3
+|{{Bandera|CHI}} [[Julio Crisosto]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|align="center" |21
+|-
+|align="center" |4
+|{{Bandera|CHI}} [[Sergio Ahumada]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|align="center" |17
+|-
+|align="center" |5
+|{{Bandera|CHI}} [[Manuel Núñez (futbolista)|Manuel Núñez]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|align="center" |15
+|-
+|align="center" |6
+|{{Bandera|URU}} [[Uruguay Graffigna]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|align="center" |14
+|-
+|rowspan="4" align="center" |7
+|{{Bandera|CHI}} [[Osvaldo Castro]]
+|[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|rowspan="4" align="center" |12
+|-
+|{{Bandera|CHI}} [[Héctor Barría (futbolista)|Héctor Barría]]
+|[[Club Social de Deportes Rangers|Rangers]]
+|-
+|{{Bandera|ARG|alt}} [[Osvaldo González Cardozo|Osvaldo González]]
+|[[Unión Española]]
+|-
+|{{Bandera|CHI}} [[Jaime Barrera (futbolista chileno)|Jaime Barrera]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|rowspan="2" align="center" |8
+|{{Bandera|CHI}} [[Arturo Salah]]
+|[[Audax Italiano]]
+|rowspan="2" align="center" |11
+|-
+|{{Bandera|CHI}} [[Pedro Araya Toro|Pedro Araya]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1971|Segunda División 1971]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile71.html RSSSF Chile 1971]
+* [http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201971/Campeonato%201971.html Campeonato 1971]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1970|1970]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1971
+| sucesor = [[Primera División de Chile 1972|1972]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1971]]
+[[Categoría:Temporada 1971 de fútbol en Chile|1]]

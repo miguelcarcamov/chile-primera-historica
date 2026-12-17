@@ -1,0 +1,266 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1946
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Audax Italiano, Estadio, 1946-07-13 (165).jpg
+|imagen_pie = Audax Italiano, campeón de la Primera División 1946
+|fecha de inicio = {{fecha|13|4|1946}}
+|fecha de cierre = {{fecha|22|12|1946}}
+|edición = 14.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Audax Italiano]]''' (2)
+|subcampeón = [[Club Deportivo Magallanes|Magallanes]]
+|participantes = 13 equipos
+|goles = 780 {{small|(4,06 por partido)}}
+|goleador = {{bandera|URU|tamaño=15px}} [[Ubaldo Cruche]] ([[Club Universidad de Chile|Universidad de Chile]]) (25 goles)
+|anterior = [[Primera División de Chile 1945|1945]]
+|actual = 1946
+|siguiente = [[Primera División de Chile 1947|1947]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1946''' fue la 14.º edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 13 de abril y terminó el 22 de diciembre.
+
+Contó con la participación de trece equipos, los doce que participaron en la [[Primera División de Chile 1945|temporada pasada]], más [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]], campeón de la [[División de Ascenso de Chile|División de Ascenso]]. Los equipos disputaron dos etapas, cada una de ellas jugadas con un [[sistema de todos contra todos]]. En la primera etapa, jugada en dos rondas, los primeros seis equipos clasificaron a una liguilla por el campeonato, mientras que el resto jugó en la liguilla por el descenso. Los resultados de la segunda etapa, jugada en una ronda, fueron agregados a los de la primera, para definir la posición final.
+
+El campeón fue [[Audax Italiano]], que logró su segundo campeonato.<ref>{{cita noticia|título=Su triunfo de ayer sobre Green Cross le significa al Audax la obtención del torneo profesional de fútbol de 1946|url=https://arpa.udp.cl/index.php/la-nacion-16-de-diciembre-1946|fechaacceso=20 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=16 de diciembre de 1946|páginas=1, 8}}</ref>
+
+== Equipos participantes ==
+=== Ascensos ===
+A comienzos de la temporada, el consejo de la división decidió aumentar el número de equipos participantes a trece al aceptar a [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]], campeón de la División de Ascenso 1945, y decidir no descender a [[Club de Deportes Badminton|Badminton]], que había ocupado el último puesto del [[Primera División de Chile 1945|campeonato de 1945]].<ref>{{cita noticia|título=Iberia quedó en la División de Honor|url=https://arpa.udp.cl/index.php/la-nacion-2-de-abril-1946|fechaacceso=19 de octubre de 2026|obra=La Nación|fecha=2 de abril de 1946|página=12}}</ref>
+
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de la [[División de Ascenso de Chile 1945|División de Ascenso]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]'''
+|}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px 3 stripes Black Yellow HEX-FFFF00.svg}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|Blu Con Striscia Bianca.svg}} [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px pentasection HEX-E42B2E White.svg}} [[Santiago National Football Club|Santiago National]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Primera etapa ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile46.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=13|empates_AUD=4|perdidos_AUD=7|gf_AUD=59|gc_AUD=46
+|ganados_BAD=6|empates_BAD=9|perdidos_BAD=9|gf_BAD=52|gc_BAD=63
+|ganados_COL=9|empates_COL=11|perdidos_COL=4|gf_COL=50|gc_COL=38
+|ganados_EVE=8|empates_EVE=5|perdidos_EVE=11|gf_EVE=41|gc_EVE=46
+|ganados_GRE=11|empates_GRE=5|perdidos_GRE=8|gf_GRE=61|gc_GRE=59
+|ganados_IBE=5|empates_IBE=5|perdidos_IBE=14|gf_IBE=38|gc_IBE=54
+|ganados_MAG=11|empates_MAG=9|perdidos_MAG=4|gf_MAG=60|gc_MAG=41
+|ganados_SMO=8|empates_SMO=6|perdidos_SMO=10|gf_SMO=50|gc_SMO=52
+|ganados_SNA=4|empates_SNA=6|perdidos_SNA=14|gf_SNA=47|gc_SNA=79
+|ganados_SWA=10|empates_SWA=6|perdidos_SWA=8|gf_SWA=47|gc_SWA=42
+|ganados_UCA=9|empates_UCA=6|perdidos_UCA=9|gf_UCA=37|gc_UCA=39
+|ganados_UCH=11|empates_UCH=7|perdidos_UCH=6|gf_UCH=55|gc_UCH=40
+|ganados_UNI=8|empates_UNI=7|perdidos_UNI=9|gf_UNI=45|gc_UNI=43
+
+|orden_equipo= MAG, AUD, UCH, COL, GRE, SWA, UCA, UNI, SMO, EVE, BAD, IBE, SNA
+
+|encabezado_notas=Clasificación
+|color_C=verde3 |texto_C=[[#Liguilla por el campeonato|Liguilla por el campeonato]]
+|color_D=rojo2 |texto_D=[[#Liguilla por el descenso|Liguilla por el descenso]]
+
+|resultado1=C|resultado2=C|resultado3=C|resultado4=C|resultado5=C|resultado6=C
+|resultado7=D|resultado8=D|resultado9=D|resultado10=D|resultado11=D|resultado12=D|resultado13=D
+}}
+
+== Liguilla por el campeonato ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile46.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=3|empates_AUD=2|perdidos_AUD=0|gf_AUD=7|gc_AUD=4
+|ganados_COL=0|empates_COL=1|perdidos_COL=4|gf_COL=3|gc_COL=9
+|ganados_GRE=2|empates_GRE=1|perdidos_GRE=2|gf_GRE=12|gc_GRE=10
+|ganados_MAG=2|empates_MAG=1|perdidos_MAG=2|gf_MAG=9|gc_MAG=8
+|ganados_SWA=2|empates_SWA=2|perdidos_SWA=1|gf_SWA=6|gc_SWA=6
+|ganados_UCH=0|empates_UCH=5|perdidos_UCH=0|gf_UCH=7|gc_UCH=7
+
+|orden_equipo= AUD, SWA, GRE, MAG, UCH, COL
+
+}}
+
+=== Tabla agregada ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile46.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=16|empates_AUD=6|perdidos_AUD=7|gf_AUD=66|gc_AUD=50
+|ganados_COL=9|empates_COL=12|perdidos_COL=8|gf_COL=53|gc_COL=47
+|ganados_GRE=13|empates_GRE=6|perdidos_GRE=10|gf_GRE=73|gc_GRE=69
+|ganados_MAG=13|empates_MAG=10|perdidos_MAG=6|gf_MAG=69|gc_MAG=49
+|ganados_SWA=12|empates_SWA=8|perdidos_SWA=9|gf_SWA=53|gc_SWA=48
+|ganados_UCH=11|empates_UCH=12|perdidos_UCH=6|gf_UCH=62|gc_UCH=47
+
+|orden_equipo= AUD, MAG, UCH, SWA, GRE, COL
+
+|estado_AUD=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Verde e Bianco.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Audax Italiano]]'''
+|-
+|align=center|'''{{Ord|2.|do}} título'''
+|}
+
+== Liguilla por el descenso ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile46.html RSSSF]
+|puntos_ganado=2
+
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_BAD=3|empates_BAD=3|perdidos_BAD=0|gf_BAD=15|gc_BAD=10
+|ganados_EVE=3|empates_EVE=2|perdidos_EVE=1|gf_EVE=15|gc_EVE=12
+|ganados_IBE=2|empates_IBE=2|perdidos_IBE=2|gf_IBE=13|gc_IBE=10
+|ganados_SMO=0|empates_SMO=2|perdidos_SMO=4|gf_SMO=10|gc_SMO=17
+|ganados_SNA=2|empates_SNA=0|perdidos_SNA=4|gf_SNA=12|gc_SNA=19
+|ganados_UCA=1|empates_UCA=0|perdidos_UCA=5|gf_UCA=9|gc_UCA=17
+|ganados_UNI=5|empates_UNI=1|perdidos_UNI=0|gf_UNI=20|gc_UNI=9
+
+|orden_equipo= UNI, BAD, EVE, IBE, SNA, SMO, UCA
+}}
+
+=== Tabla agregada ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile46.html RSSSF]
+|puntos_ganado=2
+
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_BAD=9|empates_BAD=12|perdidos_BAD=9|gf_BAD=67|gc_BAD=73
+|ganados_EVE=11|empates_EVE=7|perdidos_EVE=12|gf_EVE=56|gc_EVE=58
+|ganados_IBE=7|empates_IBE=7|perdidos_IBE=16|gf_IBE=51|gc_IBE=64
+|ganados_SMO=8|empates_SMO=8|perdidos_SMO=14|gf_SMO=60|gc_SMO=69
+|ganados_SNA=6|empates_SNA=6|perdidos_SNA=18|gf_SNA=59|gc_SNA=98
+|ganados_UCA=10|empates_UCA=6|perdidos_UCA=14|gf_UCA=46|gc_UCA=56
+|ganados_UNI=13|empates_UNI=8|perdidos_UNI=9|gf_UNI=65|gc_UNI=52
+
+|orden_equipo= UNI, BAD, EVE, UCA, SMO, IBE, SNA
+
+|color_D=amarillo3|texto_D={{nowrap|[[#Descenso|Descenso suspendido]]}}
+
+|resultado6=D|resultado7=D
+}}
+
+== Descenso ==
+A principios de la temporada 1947, el consejo de la liga debía decidir si tanto [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]], que en los estatutos de la [[Federación de Fútbol de Chile|Federación de Football de Chile]] no figuraba como participante de la Primera División, como [[Santiago National Football Club|Santiago National]], último de la tabla de posiciones, debían bajar a la [[División de Ascenso de Chile|División de Ascenso]].<ref name=descenso>{{cita noticia|título=El C. Iberia quedó incorporado en definitiva a la División de Honor|url=https://arpa.udp.cl/index.php/la-nacion-22-de-abril-de-1947|fechaacceso=19 de octubre de 2026|obra=La Nación|fecha=22 de abril de 1947|página=16}}</ref>
+
+El directorio de la liga determinó que Santiago National no podía descender, debido a que el sistema de ascensos y descensos con la [[Asociación de Football de Santiago]], que era la institución organizadora de la División de Ascenso, no estaba reglamentado. En el caso de Iberia, el consejo de los clubes acordó que debido a sus méritos deportivos no debía descender, y luego de una votación, decretó su ingreso definitivo a la categoría.<ref name=descenso/>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile46.html RSSSF Chile 1946]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1945|1945]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1946
+| sucesor = [[Primera División de Chile 1947|1947]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1946]]
+[[Categoría:Temporada 1946 de fútbol en Chile|1]]

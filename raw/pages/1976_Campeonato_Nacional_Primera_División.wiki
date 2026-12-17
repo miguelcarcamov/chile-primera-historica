@@ -1,0 +1,606 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1976
+|dates=4 April 1976 – 27 November 1976
+|champions=[[Everton de Viña del Mar|Everton]] (3rd title)
+|relegated=[[Deportes La Serena]]<br />[[Naval de Talcahuano|Naval]]<br />[[Rangers de Talca|Rangers]] (Promotion Lig.)
+|matches=308
+|goals=968
+|continental_cup1=[[1977 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Everton de Viña del Mar|Everton]]<br />[[Club Universidad de Chile|Universidad de Chile]]
+|top_goalscorer=[[Oscar Fabbiani]]<br>(23 goals)
+|biggest_home_win= {{nowrap|[[Deportes Antofagasta|Regional Antofagasta]] 7–1 [[Rangers de Talca|Rangers]]<br />(4 April)}}<br />{{nowrap|[[Deportes Concepción (Chile)|Deportes Concepción]] 7–1 [[Santiago Morning]]<br />(8 August)}}
+|biggest_away_win= 
+|highest_attendance= 69,526 {{nowrap|[[Colo-Colo]] 2–1 [[Club Universidad de Chile|Universidad de Chile]]<br />(4 July)}} 
+|lowest_attendance=
+|total_attendance=2,120,784
+|average_attendance=6,931
+|prev_season=[[1975 Primera División de Chile|1975]]
+|next_season=[[1977 Primera División de Chile|1977]]
+}}
+The '''1976 Campeonato Nacional de Fútbol Profesional''' was Chilean top tier's 44th season. [[Everton de Viña del Mar|Everton]] was the tournament's champion, winning its third title.<ref>{{cite web |url = http://charlatecnica.cl/2009/04/23/futbol-clasico-everton-campeon-1976/ |title = Fútbol Clásico: Everton Campeón 1976 |publisher = Charlatecnica.cl |access-date = 1 September 2018 |archive-url = https://web.archive.org/web/20180902011840/http://charlatecnica.cl/2009/04/23/futbol-clasico-everton-campeon-1976/ |archive-date = 2 September 2018 |url-status = dead }}</ref>
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team6=GCT|name_GCT=[[Deportes Temuco|Green Cross Temuco]]
+|team7=UCA|name_UCA=[[CDUC|Universidad Católica]]
+|team8=SWA|name_SWA=[[Santiago Wanderers]]
+|team9=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team10=DOV|name_DOV=[[Deportes Ovalle]]
+|team11=ANT|name_ANT=[[Deportes Antofagasta|Regional Antofagasta]]
+|team12=AVI|name_AVI=[[Deportes Aviación|Aviación]]
+|team13=LOT|name_LOT=[[Lota Schwager]]
+|team14=SMO|name_SMO=[[Santiago Morning]]
+|team15=HUA|name_HUA=[[Huachipato]]
+|team16=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team17=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team18=LSE|name_LSE=[[Deportes La Serena]]
+|win_UES=21|draw_UES=11|loss_UES=2|gf_UES=69|ga_UES=28
+|win_EVE=22|draw_EVE=9|loss_EVE=3|gf_EVE=77|ga_EVE=44
+|win_UCH=17|draw_UCH=11|loss_UCH=6|gf_UCH=70|ga_UCH=41
+|win_COL=16|draw_COL=12|loss_COL=6|gf_COL=57|ga_COL=36
+|win_PAL=16|draw_PAL=10|loss_PAL=8|gf_PAL=67|ga_PAL=53
+|win_GCT=16|draw_GCT=9|loss_GCT=9|gf_GCT=57|ga_GCT=38
+|win_UCA=14|draw_UCA=10|loss_UCA=10|gf_UCA=48|ga_UCA=39
+|win_SWA=11|draw_SWA=11|loss_SWA=12|gf_SWA=53|ga_SWA=61
+|win_DCO=12|draw_DCO=7|loss_DCO=15|gf_DCO=61|ga_DCO=59
+|win_DOV=9|draw_DOV=12|loss_DOV=13|gf_DOV=46|ga_DOV=48
+|win_ANT=12|draw_ANT=6|loss_ANT=16|gf_ANT=51|ga_ANT=70
+|win_AVI=9|draw_AVI=10|loss_AVI=15|gf_AVI=49|ga_AVI=70
+|win_LOT=7|draw_LOT=13|loss_LOT=14|gf_LOT=48|ga_LOT=62
+|win_SMO=10|draw_SMO=7|loss_SMO=17|gf_SMO=41|ga_SMO=57
+|win_HUA=10|draw_HUA=6|loss_HUA=18|gf_HUA=49|ga_HUA=64
+|win_RAN=7|draw_RAN=11|loss_RAN=16|gf_RAN=41|ga_RAN=62
+|win_NAV=7|draw_NAV=8|loss_NAV=19|gf_NAV=39|ga_NAV=56
+|win_LSE=6|draw_LSE=5|loss_LSE=23|gf_LSE=41|ga_LSE=76
+
+|col_CP=#ACE1AF|text_CP=Qualified to Championship play-off
+|result1=CP|result2=CP
+|col_PP=#D0F0C0|text_PP= Qualified to Liguilla Pre-Libertadores
+|result3=PP|result4=PP|result5=PP
+|col_RP=#FFCCCC|text_RP=Qualified to promotion/relegation Liguilla
+|result15=RP|result16=RP
+|col_R=#F08080|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result17=R|result18=R
+|update=complete|source=
+}}
+
+==Scores==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANT|team2=AVI|team3=COL|team4=DCO|team5=EVE
+|team6=GCT|team7=HUA|team8=LSE|team9=LOT|team10=NAV
+|team11=DOV|team12=PAL|team13=RAN|team14=SMO|team15=UCA
+|team16=UCH|team17=UES|team18=SWA
+
+|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|match_ANT_AVI=1–2
+|match_ANT_COL=1–3
+|match_ANT_DCO=2–2
+|match_ANT_EVE=2–3
+|match_ANT_GCT=1–1
+|match_ANT_HUA=1–0
+|match_ANT_LSE=1–0
+|match_ANT_LOT=2–3
+|match_ANT_NAV=2–1
+|match_ANT_DOV=3–2
+|match_ANT_PAL=1–2
+|match_ANT_RAN=7–1
+|match_ANT_SMO=2–1
+|match_ANT_UCA=1–1
+|match_ANT_UCH=1–0
+|match_ANT_UES=1–0
+|match_ANT_SWA=2–1
+
+|name_AVI=[[Deportes Aviación|Aviación]]
+|match_AVI_ANT=3–3
+|match_AVI_COL=1–1
+|match_AVI_DCO=1–2
+|match_AVI_EVE=1–2
+|match_AVI_GCT=1–1
+|match_AVI_HUA=0–3
+|match_AVI_LSE=3–1
+|match_AVI_LOT=2–0
+|match_AVI_NAV=2–2
+|match_AVI_DOV=0–1
+|match_AVI_PAL=3–1
+|match_AVI_RAN=2–1
+|match_AVI_SMO=0–3
+|match_AVI_UCA=0–0
+|match_AVI_UCH=3–7
+|match_AVI_UES=1–1
+|match_AVI_SWA=1–3
+
+|name_COL=[[Colo-Colo]]
+|match_COL_ANT=1–0
+|match_COL_AVI=3–1
+|match_COL_DCO=2–1
+|match_COL_EVE=2–0
+|match_COL_GCT=1–1
+|match_COL_HUA=4–1
+|match_COL_LSE=5–1
+|match_COL_LOT=2–2
+|match_COL_NAV=2–2
+|match_COL_DOV=1–1
+|match_COL_PAL=1–1
+|match_COL_RAN=4–1
+|match_COL_SMO=4–2
+|match_COL_UCA=0–1
+|match_COL_UCH=2–1
+|match_COL_UES=0–0
+|match_COL_SWA=2–2
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_ANT=5–0
+|match_DCO_AVI=4–3
+|match_DCO_COL=0–1
+|match_DCO_EVE=3–2
+|match_DCO_GCT=1–3
+|match_DCO_HUA=0–3
+|match_DCO_LSE=2–2
+|match_DCO_LOT=1–1
+|match_DCO_NAV=3–2
+|match_DCO_DOV=3–2
+|match_DCO_PAL=0–1
+|match_DCO_RAN=0–1
+|match_DCO_SMO=7–1
+|match_DCO_UCA=2–1
+|match_DCO_UCH=1–3
+|match_DCO_UES=0–1
+|match_DCO_SWA=3–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_ANT=4–3
+|match_EVE_AVI=2–2
+|match_EVE_COL=2–3
+|match_EVE_DCO=3–3
+|match_EVE_GCT=2–2
+|match_EVE_HUA=3–0
+|match_EVE_LSE=3–1
+|match_EVE_LOT=2–1
+|match_EVE_NAV=3–1
+|match_EVE_DOV=1–0
+|match_EVE_PAL=3–2
+|match_EVE_RAN=2–1
+|match_EVE_SMO=5–1
+|match_EVE_UCA=3–1
+|match_EVE_UCH=2–1
+|match_EVE_UES=3–0
+|match_EVE_SWA=3–1
+
+|name_GCT=[[Deportes Temuco|Green Cross T.]]
+|match_GCT_ANT=4–0
+|match_GCT_AVI=2–0
+|match_GCT_COL=2–1
+|match_GCT_DCO=2–1
+|match_GCT_EVE=1–1
+|match_GCT_HUA=4–1
+|match_GCT_LSE=1–0
+|match_GCT_LOT=6–2
+|match_GCT_NAV=1–0
+|match_GCT_DOV=4–1
+|match_GCT_PAL=1–1
+|match_GCT_RAN=1–0
+|match_GCT_SMO=1–0
+|match_GCT_UCA=0–1
+|match_GCT_UCH=2–2
+|match_GCT_UES=1–4
+|match_GCT_SWA=5–2
+
+|name_HUA=[[Huachipato]]
+|match_HUA_ANT=4–2
+|match_HUA_AVI=2–3
+|match_HUA_COL=2–2
+|match_HUA_DCO=1–3
+|match_HUA_EVE=1–3
+|match_HUA_GCT=1–2
+|match_HUA_LSE=1–0
+|match_HUA_LOT=2–2
+|match_HUA_NAV=1–0
+|match_HUA_DOV=2–1
+|match_HUA_PAL=3–1
+|match_HUA_RAN=0–2
+|match_HUA_SMO=0–1
+|match_HUA_UCA=3–2
+|match_HUA_UCH=2–3
+|match_HUA_UES=1–2
+|match_HUA_SWA=1–5
+
+|name_LSE=[[Deportes La Serena|La Serena]]
+|match_LSE_ANT=0–2
+|match_LSE_AVI=2–4
+|match_LSE_COL=1–2
+|match_LSE_DCO=2–2
+|match_LSE_EVE=1–4
+|match_LSE_GCT=0–1
+|match_LSE_HUA=1–2
+|match_LSE_LOT=5–3
+|match_LSE_NAV=5–0
+|match_LSE_DOV=2–1
+|match_LSE_PAL=1–1
+|match_LSE_RAN=2–1
+|match_LSE_SMO=2–1
+|match_LSE_UCA=0–0
+|match_LSE_UCH=0–4
+|match_LSE_UES=1–3
+|match_LSE_SWA=1–2
+
+|name_LOT=[[Lota Schwager|Lota S.]]
+|match_LOT_ANT=1–1
+|match_LOT_AVI=1–2
+|match_LOT_COL=2–2
+|match_LOT_DCO=3–1
+|match_LOT_EVE=1–1
+|match_LOT_GCT=0–0
+|match_LOT_HUA=0–0
+|match_LOT_LSE=2–0
+|match_LOT_NAV=2–1
+|match_LOT_DOV=1–2
+|match_LOT_PAL=0–0
+|match_LOT_RAN=4–1
+|match_LOT_SMO=2–3
+|match_LOT_UCA=2–2
+|match_LOT_UCH=0–0
+|match_LOT_UES=0–1
+|match_LOT_SWA=2–2
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_ANT=5–1
+|match_NAV_AVI=2–2
+|match_NAV_COL=1–0
+|match_NAV_DCO=1–2
+|match_NAV_EVE=0–1
+|match_NAV_GCT=1–0
+|match_NAV_HUA=2–1
+|match_NAV_LSE=4–0
+|match_NAV_LOT=2–2
+|match_NAV_DOV=1–1
+|match_NAV_PAL=2–0
+|match_NAV_RAN=1–1
+|match_NAV_SMO=0–1
+|match_NAV_UCA=0–1
+|match_NAV_UCH=0–1
+|match_NAV_UES=0–4
+|match_NAV_SWA=1–2
+
+|name_DOV=[[Deportes Ovalle|Ovalle]]
+|match_DOV_ANT=2–0
+|match_DOV_AVI=0–0
+|match_DOV_COL=3–1
+|match_DOV_DCO=2–1
+|match_DOV_EVE=2–3
+|match_DOV_GCT=0–0
+|match_DOV_HUA=3–1
+|match_DOV_LSE=1–1
+|match_DOV_LOT=0–1
+|match_DOV_NAV=5–2
+|match_DOV_PAL=1–3
+|match_DOV_RAN=0–0
+|match_DOV_SMO=2–1
+|match_DOV_UCA=2–2
+|match_DOV_UCH=0–0
+|match_DOV_UES=0–2
+|match_DOV_SWA=4–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_ANT=7–2
+|match_PAL_AVI=3–0
+|match_PAL_COL=1–1
+|match_PAL_DCO=2–1
+|match_PAL_EVE=2–3
+|match_PAL_GCT=1–0
+|match_PAL_HUA=2–0
+|match_PAL_LSE=4–3
+|match_PAL_LOT=2–2
+|match_PAL_NAV=3–1
+|match_PAL_DOV=5–2
+|match_PAL_RAN=2–1
+|match_PAL_SMO=0–0
+|match_PAL_UCA=4–2
+|match_PAL_UCH=2–0
+|match_PAL_UES=0–6
+|match_PAL_SWA=1–2
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_ANT=2–2
+|match_RAN_AVI=1–2
+|match_RAN_COL=0–0
+|match_RAN_DCO=1–1
+|match_RAN_EVE=0–2
+|match_RAN_GCT=1–3
+|match_RAN_HUA=3–2
+|match_RAN_LSE=3–4
+|match_RAN_LOT=2–1
+|match_RAN_NAV=0–0
+|match_RAN_DOV=0–0
+|match_RAN_PAL=2–2
+|match_RAN_SMO=2–1
+|match_RAN_UCA=1–0
+|match_RAN_UCH=0–0
+|match_RAN_UES=2–3
+|match_RAN_SWA=2–0
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_ANT=1–2
+|match_SMO_AVI=1–0
+|match_SMO_COL=1–2
+|match_SMO_DCO=1–0
+|match_SMO_EVE=1–2
+|match_SMO_GCT=2–0
+|match_SMO_HUA=1–1
+|match_SMO_LSE=3–1
+|match_SMO_LOT=2–3
+|match_SMO_NAV=1–1
+|match_SMO_DOV=1–1
+|match_SMO_PAL=0–3
+|match_SMO_RAN=1–0
+|match_SMO_UCA=1–2
+|match_SMO_UCH=1–2
+|match_SMO_UES=0–2
+|match_SMO_SWA=2–2
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_ANT=1–0
+|match_UCA_AVI=2–1
+|match_UCA_COL=1–0
+|match_UCA_DCO=0–1
+|match_UCA_EVE=1–1
+|match_UCA_GCT=3–2
+|match_UCA_HUA=1–1
+|match_UCA_LSE=4–1
+|match_UCA_LOT=3–1
+|match_UCA_NAV=0–1
+|match_UCA_DOV=3–2
+|match_UCA_PAL=1–1
+|match_UCA_RAN=3–1
+|match_UCA_SMO=3–0
+|match_UCA_UCH=3–4
+|match_UCA_UES=0–1
+|match_UCA_SWA=2–0
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_ANT=2–1
+|match_UCH_AVI=6–0
+|match_UCH_COL=0–1
+|match_UCH_DCO=4–2
+|match_UCH_EVE=1–1
+|match_UCH_GCT=2–1
+|match_UCH_HUA=3–1
+|match_UCH_LSE=1–0
+|match_UCH_LOT=6–1
+|match_UCH_NAV=2–1
+|match_UCH_DOV=1–1
+|match_UCH_PAL=2–2
+|match_UCH_RAN=6–3
+|match_UCH_SMO=0–2
+|match_UCH_UCA=0–0
+|match_UCH_UES=0–0
+|match_UCH_SWA=2–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_ANT=5–0
+|match_UES_AVI=3–2
+|match_UES_COL=1–0
+|match_UES_DCO=3–3
+|match_UES_EVE=1–1
+|match_UES_GCT=2–1
+|match_UES_HUA=1–1
+|match_UES_LSE=2–0
+|match_UES_LOT=2–1
+|match_UES_NAV=2–1
+|match_UES_DOV=1–0
+|match_UES_PAL=4–1
+|match_UES_RAN=2–2
+|match_UES_SMO=1–1
+|match_UES_UCA=0–0
+|match_UES_UCH=2–2
+|match_UES_SWA=5–0
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_ANT=0–1
+|match_SWA_AVI=1–1
+|match_SWA_COL=1–1
+|match_SWA_DCO=1–0
+|match_SWA_EVE=1–1
+|match_SWA_GCT=2–1
+|match_SWA_HUA=0–3
+|match_SWA_LSE=3–0
+|match_SWA_LOT=2–1
+|match_SWA_NAV=2–0
+|match_SWA_DOV=0–0
+|match_SWA_PAL=2–4
+|match_SWA_RAN=2–2
+|match_SWA_SMO=2–2
+|match_SWA_UCA=2–1
+|match_SWA_UCH=1–2
+|match_SWA_UES=2–2
+
+|update=complete|source=
+}}
+
+==Championship play-off==
+{{football box
+|date       = 25 November 1976
+|team1      = [[Unión Española]]
+|score      = 0 – 0
+|report     = <!--match report link goes here -->
+|team2      = [[Everton de Viña del Mar|Everton]]
+|goals1     = 
+|goals2     = 
+|stadium    = [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 68,515
+|referee    = R. Hormazábal
+}}
+
+{{football box
+|date       = 27 November 1976
+|team1      = [[Unión Española]]
+|score      = 1 – 3
+|report     = <!--match report link goes here -->
+|team2      = [[Everton de Viña del Mar|Everton]]
+|goals1     = [[:es:Luis Miranda (futbolista)|Miranda]] {{goal|86|pen.}}
+|goals2     = {{goal|45}} [[Sergio Ahumada|Ahumada]]<br/>{{goal|58}} Salinas<br/>{{goal|90}} [[José Luis Ceballos|Ceballos]] 
+|stadium    = [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 44,229 
+|referee    = G. Castro
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Nacional]]<br />1976 champions|[[Everton de Viña del Mar|Everton]]|3rd}}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =1 December 1976
+|team1 =[[Club Universidad de Chile|Universidad de Chile]]
+|score = 4 – 2
+|report = 
+|team2 =[[Club Deportivo Palestino|Palestino]]
+|goals1 =Barrera {{goal|14}}<br>[[Jorge Socías|Socías]] {{goal|63}}<br>[[Héctor Pinto|Pinto]] {{goal|65}}<br>[[Jorge Luis Ghiso|Ghiso]] {{goal|88}}
+|goals2 ={{goal|8}} [[Óscar Fabbiani|Fabbiani]]<br>{{goal|28}} [[Leonardo Zamora|Zamora]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =39,957
+|referee =L. Cantillana
+}}
+{{football box collapsible
+|date =1 December 1976
+|team1 =[[Colo-Colo]]
+|score = 0 – 2
+|report = 
+|team2 =[[Unión Española]]
+|goals1 =
+|goals2 ={{goal|36}} [[Leonel Herrera Rojas|Herrera]]<br>{{gol|41|pen.}} [[:es:Luis Miranda (futbolista)|Miranda]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =39,957
+|referee =N. Mondría
+}}
+----
+{{football box collapsible
+|date =4 December 1976
+|team1 =[[Club Deportivo Palestino|Palestino]]
+|score = 3 – 2
+|report = 
+|team2 =[[Unión Española]]
+|goals1 =[[Own-goal]] {{goal|8}}<br>[[Leonardo Zamora|Zamora]] {{goal|68}}<br>[[:es:Fernando Cavalleri|Cavalleri]] {{goal|88}}
+|goals2 ={{goal|10}} [[:es:Luis Miranda (futbolista)|Miranda]]<br>{{goal|50}} [[Víctor Pizarro|Pizarro]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =30,822
+|referee =J. Carvajal
+}}
+{{football box collapsible
+|date =4 December 1976
+|team1 =[[Colo-Colo]]
+|score = 2 – 2
+|report = 
+|team2 =[[Club Universidad de Chile|Universidad de Chile]]
+|goals1 = [[Juan Carlos Orellana|Orellana]] {{goal|60|pen.}}<br>[[Julio Crisosto|Crisosto]] {{goal|70}}
+|goals2 = {{goal|9}} [[Vladimir Bigorra|Bigorra]]<br>{{goal|89}} [[Héctor Pinto|Pinto]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =30,822
+|referee =G. Castro
+}}
+----
+{{football box collapsible
+|date =7 December 1976
+|team1 =[[Colo-Colo]]
+|score = 1 – 3
+|report = 
+|team2 =[[Club Deportivo Palestino|Palestino]]
+|goals1 = Caballero {{goal|52}}
+|goals2 = {{goal|35}}, {{goal|73}} [[:es:Alberto Hidalgo Silva|Silva]] <br>{{goal|45|pen.}} [[Óscar Fabbiani|Fabbiani]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =32,818
+|referee =P. Andrade
+}}
+{{football box collapsible
+|date =7 December 1976
+|team1 =[[Club Universidad de Chile|Universidad de Chile]]
+|score = 2 – 2
+|report = 
+|team2 =[[Unión Española]]
+|goals1 =[[Jorge Luis Ghiso|Ghiso]] {{goal|80}}<br>Soto {{goal| 86}}
+|goals2 = {{goal|63}} [[:es:Waldo Quiroz|Quiroz]]<br>{{goal|70}} [[Víctor Pizarro|Pizarro]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =32,818
+|referee =J. Silvagno
+}}
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team3=UES|name_UES=[[Unión Española]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|win_UCH=1|draw_UCH=2|loss_UCH=0|gf_UCH=8|ga_UCH=6
+|win_PAL=2|draw_PAL=0|loss_PAL=1|gf_PAL=8|ga_PAL=7
+|win_UES=1|draw_UES=1|loss_UES=1|gf_UES=6|ga_UES=5
+|win_COL=0|draw_COL=1|loss_COL=2|gf_COL=3|ga_COL=7
+
+|col_Q=#ACE1AF|text_Q=Qualified to Liguilla play-off match
+|result1=Q|result2=Q
+|update=complete|source=
+}}
+=== Play-off match ===
+{{football box collapsible
+|date       = 10 December 1976
+|team1      =  [[Club Universidad de Chile|Universidad de Chile]]
+|score      = 2 – 2
+|report     = <!--match report link goes here -->
+|team2      = [[Club Deportivo Palestino|Palestino]]
+|goals1     = [[Jorge Luis Ghiso|Ghiso]] {{goal|6}}<br/> [[Jorge Socías|Socías]] {{goal|48}}
+|goals2     = {{goal|18}} [[Leonardo Zamora|Zamora]]<br/>{{goal|43}} [[:es:Sergio Messen|Messen]] 
+|stadium    = [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 32,713 
+|referee    = S. Vásquez
+}}
+Universidad de Chile qualified to [[1977 Copa Libertadores]] due to its better Liguilla's goal difference
+
+==Promotion/relegation Liguilla==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=HUA|name_HUA=[[Huachipato]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=TRA|name_TRA=[[Trasandino de Los Andes|Trasandino]]
+|team4=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|win_HUA=2|draw_HUA=0|loss_HUA=1|gf_HUA=9|ga_HUA=4
+|win_AUD=2|draw_AUD=0|loss_AUD=1|gf_AUD=7|ga_AUD=4
+|win_TRA=2|draw_TRA=0|loss_TRA=1|gf_TRA=7|ga_TRA=7
+|win_RAN=0|draw_RAN=0|loss_RAN=3|gf_RAN=2|ga_RAN=10
+
+|col_PD=#ACE1AF|text_PD=Promoted to [[1977 Primera División de Chile|Primera División]]
+|result2=PD
+|col_SD=#F08080|text_SD=Relegated to [[Primera B (Chile)|Segunda División]]
+|result4=SD
+|update=complete|source=
+}}
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[Óscar Fabbiani]]||Palestino||23
+|}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile76.html RSSSF Chile 1976]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1976 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1976 in Chilean football|Prim]]
+[[Category:1976 in South American football leagues|Chile]]

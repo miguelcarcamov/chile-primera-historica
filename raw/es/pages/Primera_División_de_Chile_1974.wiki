@@ -1,0 +1,363 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1974
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = {{fecha|1|9|1974}}
+|fecha de cierre = {{fecha|2|2|1975}}
+|edición = 42.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Deportivo Huachipato|Huachipato]]''' (1)
+|subcampeón = [[Club Deportivo Palestino|Palestino]]
+|participantes = 18 equipos
+|partidos = 306
+|goles = 962 (3,14 goles por partido)
+|goleador = {{bandera|CHI|tamaño=15px}} [[Julio Crisosto]] ([[Club Social y Deportivo Colo-Colo|Colo-Colo]]) (28 goles)
+|torneo1 = [[Copa Libertadores 1975|Copa Libertadores]]
+|clasificado1 = [[Club Deportivo Huachipato|Huachipato]]<br>[[Unión Española]] (Liguilla)
+|descendidos = [[Club de Deportes Unión La Calera|Unión La Calera]]<br>[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|anterior = [[Primera División de Chile 1973|1973]]
+|actual = 1974
+|siguiente = [[Primera División de Chile 1975|1975]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1974''' fue el torneo disputado en la 42ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]], con la participación de 18 equipos.
+
+El torneo se jugó en dos rondas con un [[sistema de todos-contra-todos]], siendo además la primera temporada en la que se disputó la [[Liguilla Pre-Libertadores (Chile)|Liguilla Pre-Libertadores]].
+
+El campeón fue [[Club Deportivo Huachipato|Huachipato]], que logró su primer campeonato en la historia.
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1974|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''18.º'''
+|'''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1973|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club de Deportes Aviación|Deportes Aviación]]
+|}
+{{Final columnas}}
+
+=== Equipos por provincia ===
+{| class="wikitable sortable"
+|-
+!|Provincia
+!|N.º
+!|Equipos
+|-
+|[[Provincia de Santiago (1826-1976)|Santiago]]
+|align=center| 6
+|align=center| [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club de Deportes Aviación|Deportes Aviación]], [[Club Deportivo Magallanes|Magallanes]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Provincia de Concepción (Chile, 1826-1974)|Concepción]]
+|align=center| 4
+|align=center| [[Club Social y de Deportes Concepción|Deportes Concepción]], [[Club Deportivo Huachipato|Huachipato]], [[Club de Deportes Lota Schwager|Lota Schwager]] y [[Deportes Naval de Talcahuano|Naval]]
+|-
+|[[Provincia de Valparaíso (1842-1976)|Valparaíso]]
+|align=center| 2
+|align=center| [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] y [[Club de Deportes Unión La Calera|Unión La Calera]]
+|-
+|[[Provincia de Antofagasta (1888-1974)|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Antofagasta|Regional Antofagasta]] 
+|-
+|[[Provincia de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Provincia de Aconcagua|Aconcagua]]
+|align=center| 1
+|align=center| [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|-
+|[[Provincia de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Provincia de Talca (1833-1976)|Talca]]
+|align=center| 1
+|align=center| [[Club Social de Deportes Rangers|Rangers]]
+|-
+|[[Provincia de Cautín (1887-1976)|Cautín]]
+|align=center| 1
+|align=center| [[Club de Deportes Temuco|Green Cross-Temuco]]
+|-
+|}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Azzurro e Blu.svg}} [[Club de Deportes Aviación|Deportes Aviación]]
+|Santiago
+|-
+|{{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|[[Concepción (Chile)|Concepción]]
+|-
+|{{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|-
+|{{flagbdr|Bianco e Verde.svg}} [[Club de Deportes Temuco|Green Cross-Temuco]]
+|[[Temuco]]
+|-
+|{{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]]
+|[[Talcahuano]]
+|-
+|{{flagbdr|600px Bianco Rosso Nero Verde e Bianco.png}} [[Club de Deportes Lota Schwager|Lota Schwager]]
+|[[Coronel (Chile)|Coronel]]
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco e Blu3.svg}} [[Deportes Naval de Talcahuano|Naval]]
+|[[Talcahuano]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|600px bisection vertical White HEX-0033CC.svg}} [[Club de Deportes Antofagasta|Regional Antofagasta]]{{refn|group="nota"|El 18 de julio de 1974 Antofagasta Portuario cambió su nombre a Regional Antofagasta.{{harvnp|Gatica Wiermann|2019|p=62}}}}
+|[[Antofagasta]]
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-FF0000 White.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]]
+|[[La Calera (Chile)|La Calera]]
+|-
+|{{flagbdr|Bisection vertical White HEX-FF0000.svg}} [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|[[San Felipe (Chile)|San Felipe]]
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile74.html RSSSF]
+|puntos_ganado=2
+
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_AVI=[[Club de Deportes Aviación|Deportes Aviación]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_LOT=[[Club de Deportes Lota Schwager|Lota Schwager]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_NAV=[[Deportes Naval de Talcahuano|Naval]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_ANT=[[Club de Deportes Antofagasta|Regional Antofagasta]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UNI=[[Unión Española]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_COL=21|empates_COL=9|perdidos_COL=4|gf_COL=78|gc_COL=43
+|ganados_AVI=10|empates_AVI=12|perdidos_AVI=12|gf_AVI=51|gc_AVI=59
+|ganados_CON=13|empates_CON=10|perdidos_CON=11|gf_CON=47|gc_CON=45
+|ganados_SER=8|empates_SER=12|perdidos_SER=14|gf_SER=55|gc_SER=56
+|ganados_GRE=9|empates_GRE=16|perdidos_GRE=9|gf_GRE=36|gc_GRE=40
+|ganados_HUA=24|empates_HUA=6|perdidos_HUA=4|gf_HUA=63|gc_HUA=30
+|ganados_LOT=8|empates_LOT=14|perdidos_LOT=12|gf_LOT=49|gc_LOT=48
+|ganados_MAG=16|empates_MAG=7|perdidos_MAG=11|gf_MAG=61|gc_MAG=47
+|ganados_NAV=11|empates_NAV=11|perdidos_NAV=12|gf_NAV=43|gc_NAV=43
+|ganados_OHI=11|empates_OHI=10|perdidos_OHI=13|gf_OHI=44|gc_OHI=45
+|ganados_PAL=21|empates_PAL=10|perdidos_PAL=3|gf_PAL=74|gc_PAL=41
+|ganados_RAN=9|empates_RAN=7|perdidos_RAN=18|gf_RAN=45|gc_RAN=72
+|ganados_ANT=11|empates_ANT=8|perdidos_ANT=15|gf_ANT=45|gc_ANT=64
+|ganados_SWA=9|empates_SWA=10|perdidos_SWA=15|gf_SWA=55|gc_SWA=61
+|ganados_UNI=18|empates_UNI=10|perdidos_UNI=6|gf_UNI=68|gc_UNI=42
+|ganados_ULC=5|empates_ULC=9|perdidos_ULC=20|gf_ULC=43|gc_ULC=87
+|ganados_USF=4|empates_USF=7|perdidos_USF=23|gf_USF=42|gc_USF=76
+|ganados_UCH=11|empates_UCH=6|perdidos_UCH=17|gf_UCH=63|gc_UCH=63
+
+|orden_equipo= HUA, PAL, COL, UNI, MAG, CON, GRE, NAV, OHI, AVI, LOT, ANT, UCH, SER, SWA, RAN, ULC, USF
+
+|estado_HUA=C
+|estado_ULC=D
+|estado_USF=D
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón y [[Copa Libertadores 1975|Copa Libertadores]]
+|color_L=verde3|texto_L=[[Liguilla Pre-Libertadores 1974 (Chile)|Liguilla Pre-Libertadores]]
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1975|Segunda División]]
+
+|resultado1=C|resultado2=L|resultado3=L|resultado4=L|resultado15=L|resultado17=D|resultado18=D
+
+|nota_SWA=Clasificado a la [[Liguilla Pre-Libertadores 1974 (Chile)|Liguilla Pre-Libertadores]] como subcampeón de la [[Copa Chile 1974]].
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px pentasection vertical Black HEX-0753CB.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Deportivo Huachipato|Huachipato]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores 1974 (Chile)|l1=Liguilla Pre-Libertadores 1974}}
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile74.html RSSSF]
+|puntos_ganado=2
+
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_COL=2|empates_COL=0|perdidos_COL=1|gf_COL=9|gc_COL=4
+|ganados_PAL=0|empates_PAL=2|perdidos_PAL=1|gf_PAL=4|gc_PAL=6
+|ganados_SWA=0|empates_SWA=2|perdidos_SWA=1|gf_SWA=3|gc_SWA=8
+|ganados_UNI=1|empates_UNI=2|perdidos_UNI=0|gf_UNI=5|gc_UNI=3
+
+|orden_equipo= COL, UNI, PAL, SWA
+
+|encabezado_notas=Clasificación
+|color_F=amarillo3|texto_F=[[#Final de desempate|Final de desempate]]
+
+|resultado1=F|resultado2=F
+}}
+
+=== Final de desempate ===
+{{Partido
+|local = [[Unión Española]]
+|resultado = 2:1''' (1:1)
+|visita = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha = {{fecha|13|2|1975}}
+|estadio = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 48{{esd}}886
+|árbitro = Mario Lira
+|goleslocal = [[Mario Galindo|Galindo]] {{gol|14|a.g.}}<br />[[Jorge Américo Spedaletti|Spedaletti]] {{gol|75}}
+|golesvisita = {{gol|8}} [[Luis Araneda Jorquera|Araneda]]
+|reporte = 
+}}
+
+Unión Española clasificó a la [[Copa Libertadores 1975]].
+
+== Estadísticas ==
+=== Goleadores ===
+La tabla de goleadores fue la siguiente:<ref>{{cita web|título=Goleadores Campeonato Nacional 1974|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Goleadores/Goleadores%201974.htm|sitioweb=Solofutbol.cl|fechaacceso=6 de diciembre de 2026}}</ref>
+
+{| class="wikitable"  style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{Bandera|CHI}} [[Julio Crisosto]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|align="center" |28
+|-
+|align="center" |2
+|{{Bandera|ARG|alt}} [[Juan Carlos Sarnari]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align="center" |24
+|-
+|align="center" |3
+|{{Bandera|URU}} [[Carlos Sintas]]
+|[[Club Deportivo Huachipato|Huachipato]]
+|align="center" |23
+|-
+|align="center" |4
+|{{Bandera|CHI}} [[Alberto Hidalgo Silva|Alberto Hidalgo]]
+|[[Club Deportivo Palestino|Palestino]]
+|align="center" |20
+|-
+|align="center" |5
+|{{Bandera|CHI}} [[Sergio Ahumada]]
+|[[Unión Española]]
+|align="center" |17
+|-
+|rowspan="4" align="center" |6
+|{{Bandera|CHI}} [[Jaime Barrera]]
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|rowspan="4" align="center" |15
+|-
+|{{Bandera|CHI}} [[Fernando Pérez (futbolista)|Fernando Pérez]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|-
+|{{Bandera|ARG|alt}} [[Jorge Dubanced]]
+|[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|-
+|{{Bandera|ARG|alt}} [[Jorge Américo Spedaletti|Jorge Spedaletti]]
+|[[Unión Española]]
+|-
+|align="center" |7
+|{{Bandera|CHI}} [[Alejandro Trujillo]]
+|[[Club Deportivo O'Higgins|O'Higgins]]
+|align="center" |14
+|-
+|rowspan="4" align="center" |8
+|{{Bandera|CHI}} [[Miguel Ángel Gamboa]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|rowspan="4" align="center" |13
+|-
+|{{Bandera|ARG|alt}} [[Pedro Gallina]]
+|[[Club de Deportes Lota Schwager|Lota Schwager]]
+|-
+|{{Bandera|CHI}} [[Fernando Espinoza Moreira|Fernando Espinoza]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|-
+|{{Bandera|CHI}} [[Pedro Pinto Jara|Pedro Pinto]]
+|[[Club Deportivo Palestino|Palestino]]
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1974|Segunda División 1974]]
+* [[Copa Chile 1974]]
+
+== Notas ==
+{{listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro|apellido={{Versalita|Gatica Wiermann}}|nombre=Héctor|título=Almanaque del fútbol chileno. Clubes|editorial=Hueders|ubicación=Santiago|año=2019|isbn=978-956-365-114-0}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile74.html RSSSF Chile 1974]
+* [http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201974/Campeonato%201974.html Campeonato 1974]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1973|1973]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1974
+| sucesor = [[Primera División de Chile 1975|1975]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1974]]
+[[Categoría:Temporada 1974 de fútbol en Chile|1]]

@@ -1,0 +1,541 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] Copa Banco del Estado
+|dates=7 May – 18 December 1994
+|champions=[[Club Universidad de Chile|Universidad de Chile]] (8th title)
+|relegated=[[Cobresal]]<br>[[Rangers de Talca|Rangers]]
+|matches=240
+|goals=727
+|continental_cup1=[[1995 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Club Universidad de Chile|Universidad de Chile]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]] (Liguilla winners)
+|continental_cup2=[[1994 Copa CONMEBOL]]
+|continental_cup2_qualifiers=[[Club Universidad de Chile|Universidad de Chile]]  (Play-off winners)
+|top_goalscorer=[[Alberto Acosta]]<br>(33 goals)
+|biggest_home_win= {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]] 10–1 [[C.D. Palestino|Palestino]]<br />(3 September)}}
+|biggest_away_win= {{nowrap|[[Rangers de Talca|Rangers]] 1–7 [[C.D. Palestino|Palestino]]<br />(17 December)}}
+|highest_attendance=73,128 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 1–0 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(4 December)}} 
+|lowest_attendance=
+|total_attendance=1,768,185
+|average_attendance=7,367
+|prev_season=[[1993 Primera División de Chile|1993]]
+|next_season=[[1995 Primera División de Chile|1995]]
+}}
+
+The '''Campeonato Nacional Copa Banco del Estado 1994''', was the 62nd season of top-flight football in Chile. [[Club Universidad de Chile|Universidad de Chile]] won their eight title following a 1–1 away tie at [[Cobresal]] on 18 December. [[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the next [[1995 Copa Libertadores|Copa Libertadores]] as Liguilla winners.
+
+==Final table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+|ptsfirst=y
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=CLO|name_CLO=[[Cobreloa]]
+|team6=RAT|name_RAT=[[Regional Atacama]]
+|team7=UES|name_UES=[[Unión Española]]
+|team8=DTE|name_DTE=[[Deportes Temuco]]
+|team9=DAN|name_DAN=[[Deportes Antofagasta]]
+|team10=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team11=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team12=DLS|name_DLS=[[Deportes La Serena]]
+|team13=COQ|name_COQ=[[Coquimbo Unido]]
+|team14=POS|name_POS=[[Provincial Osorno]]
+|team15=CSA|name_CSA=[[Cobresal]]
+|team16=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|win_UCH=21|draw_UCH=7|loss_UCH=2|gf_UCH=71|ga_UCH=28
+|win_UCA=21|draw_UCA=6|loss_UCA=3|gf_UCA=84|ga_UCA=26
+|win_OHI=13|draw_OHI=13|loss_OHI=4|gf_OHI=45|ga_OHI=38
+|win_COL=12|draw_COL=12|loss_COL=6|gf_COL=52|ga_COL=34
+|win_CLO=10|draw_CLO=13|loss_CLO=7|gf_CLO=61|ga_CLO=48
+|win_RAT=13|draw_RAT=5|loss_RAT=12|gf_RAT=51|ga_RAT=41
+|win_UES=14|draw_UES=3|loss_UES=13|gf_UES=55|ga_UES=49
+|win_DTE=10|draw_DTE=11|loss_DTE=9|gf_DTE=44|ga_DTE=38
+|win_DAN=11|draw_DAN=6|loss_DAN=13|gf_DAN=36|ga_DAN=45
+|win_EVE=11|draw_EVE=6|loss_EVE=13|gf_EVE=36|ga_EVE=55
+|win_PAL=10|draw_PAL=5|loss_PAL=15|gf_PAL=41|ga_PAL=55
+|win_DLS=7|draw_DLS=11|loss_DLS=12|gf_DLS=32|ga_DLS=47
+|win_COQ=8|draw_COQ=9|loss_COQ=13|gf_COQ=30|ga_COQ=45
+|win_POS=6|draw_POS=9|loss_POS=15|gf_POS=30|ga_POS=57
+|win_CSA=3|draw_CSA=9|loss_CSA=18|gf_CSA=32|ga_CSA=52
+|win_RAN=2|draw_RAN=11|loss_RAN=17|gf_RAN=27|ga_RAN=69
+
+|col_C=gold|text_C=Champions and qualified for the [[1995 Copa Libertadores]]
+|result1=C
+|col_LPCL=#ccffff|text_LPCL=Qualified for the Liguilla Pre-Copa Libertadores
+|result2=LPCL|result3=LPCL|result4=LPCL|result5=LPCL
+|col_RP=#FFCCFF|text_RP=Promotion/relegation play-offs
+|result13=RP|result14=RP
+|col_R=#FFCCCC|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R
+|update=complete|source=
+}}
+
+{{winners||Primera División Chilena <br />1994 champions|[[File:UdeChileLogo.png|70px|Universidad de Chile]]<br>[[Club Universidad de Chile|Universidad de Chile]]|8th}}
+==Results==
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DAN|team2=RAT|team3=CLO|team4=CSA|team5=COL
+|team6=COQ|team7=EVE|team8=DLS|team9=OHI|team10=POS
+|team11=PAL|team12=RAN|team13=DTE|team14=UCA|team15=UCH
+|team16=UES
+
+|name_DAN=[[Deportes Antofagasta|Antofagasta]]
+|match_DAN_RAT=1–0
+|match_DAN_CLO=2–2
+|match_DAN_CSA=1–0
+|match_DAN_COL=2–2
+|match_DAN_COQ=0–1
+|match_DAN_EVE=4–1
+|match_DAN_DLS=2–0
+|match_DAN_OHI=1–1
+|match_DAN_POS=1–0
+|match_DAN_PAL=1–2
+|match_DAN_RAN=3–1
+|match_DAN_DTE=2–1
+|match_DAN_UCA=2–1
+|match_DAN_UCH=2–3
+|match_DAN_UES=2–1
+
+|name_RAT=[[Regional Atacama|Atacama]]
+|match_RAT_DAN=0–1
+|match_RAT_CLO=1–1
+|match_RAT_CSA=3–2
+|match_RAT_COL=1–3
+|match_RAT_COQ=1–1
+|match_RAT_EVE=1–0
+|match_RAT_DLS=4–2
+|match_RAT_OHI=1–2
+|match_RAT_POS=4–1
+|match_RAT_PAL=3–0
+|match_RAT_RAN=4–0
+|match_RAT_DTE=2–0
+|match_RAT_UCA=2–1
+|match_RAT_UCH=1–1
+|match_RAT_UES=1–1
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_DAN=5–0
+|match_CLO_RAT=4–2
+|match_CLO_CSA=3–0
+|match_CLO_COL=0–0
+|match_CLO_COQ=1–1
+|match_CLO_EVE=2–1
+|match_CLO_DLS=2–1
+|match_CLO_OHI=8–1
+|match_CLO_POS=7–2
+|match_CLO_PAL=0–0
+|match_CLO_RAN=2–2
+|match_CLO_DTE=2–2
+|match_CLO_UCA=1–1
+|match_CLO_UCH=2–4
+|match_CLO_UES=0–1
+
+|name_CSA=[[Cobresal]]
+|match_CSA_DAN=2–2
+|match_CSA_RAT=1–3
+|match_CSA_CLO=2–3
+|match_CSA_COL=0–1
+|match_CSA_COQ=4–0
+|match_CSA_EVE=0–2
+|match_CSA_DLS=3–3
+|match_CSA_OHI=1–1
+|match_CSA_POS=0–0
+|match_CSA_PAL=2–2
+|match_CSA_RAN=0–2
+|match_CSA_DTE=0–0
+|match_CSA_UCA=2–3
+|match_CSA_UCH=1–1
+|match_CSA_UES=1–2
+
+|name_COL=[[Colo-Colo]]
+|match_COL_DAN=2–0
+|match_COL_RAT=1–1
+|match_COL_CLO=2–3
+|match_COL_CSA=2–1
+|match_COL_COQ=1–1
+|match_COL_EVE=4–0
+|match_COL_DLS=5–1
+|match_COL_OHI=2–2
+|match_COL_POS=5–0
+|match_COL_PAL=2–2
+|match_COL_RAN=5–0
+|match_COL_DTE=1–2
+|match_COL_UCA=0–2
+|match_COL_UCH=0–0
+|match_COL_UES=2–1
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_DAN=1–0
+|match_COQ_RAT=0–2
+|match_COQ_CLO=3–2
+|match_COQ_CSA=1–2
+|match_COQ_COL=1–2
+|match_COQ_EVE=2–3
+|match_COQ_DLS=1–1
+|match_COQ_OHI=3–1
+|match_COQ_POS=1–0
+|match_COQ_PAL=0–0
+|match_COQ_RAN=1–1
+|match_COQ_DTE=0–0
+|match_COQ_UCA=0–3
+|match_COQ_UCH=0–1
+|match_COQ_UES=1–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_DAN=1–1
+|match_EVE_RAT=1–0
+|match_EVE_CLO=3–2
+|match_EVE_CSA=0–0
+|match_EVE_COL=1–1
+|match_EVE_COQ=1–2
+|match_EVE_DLS=2–1
+|match_EVE_OHI=2–2
+|match_EVE_POS=1–0
+|match_EVE_PAL=1–0
+|match_EVE_RAN=1–0
+|match_EVE_DTE=1–0
+|match_EVE_UCA=2–5
+|match_EVE_UCH=1–2
+|match_EVE_UES=0–2
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_DAN=1–0
+|match_DLS_RAT=3–7
+|match_DLS_CLO=0–0
+|match_DLS_CSA=2–1
+|match_DLS_COL=0–0
+|match_DLS_COQ=0–0
+|match_DLS_EVE=0–1
+|match_DLS_OHI=0–0
+|match_DLS_POS=1–0
+|match_DLS_PAL=2–0
+|match_DLS_RAN=1–1
+|match_DLS_DTE=3–1
+|match_DLS_UCA=2–2
+|match_DLS_UCH=1–1
+|match_DLS_UES=0–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_DAN=2–1
+|match_OHI_RAT=1–0
+|match_OHI_CLO=0–0
+|match_OHI_CSA=1–0
+|match_OHI_COL=1–1
+|match_OHI_COQ=3–0
+|match_OHI_EVE=5–2
+|match_OHI_DLS=1–0
+|match_OHI_POS=1–1
+|match_OHI_PAL=1–0
+|match_OHI_RAN=4–1
+|match_OHI_DTE=0–0
+|match_OHI_UCA=1–1
+|match_OHI_UCH=3–0
+|match_OHI_UES=2–2
+
+|name_POS=[[Provincial Osorno|Osorno]]
+|match_POS_DAN=1–2
+|match_POS_RAT=0–1
+|match_POS_CLO=2–1
+|match_POS_CSA=1–1
+|match_POS_COL=3–1
+|match_POS_COQ=1–2
+|match_POS_EVE=3–3
+|match_POS_DLS=0–0
+|match_POS_OHI=1–2
+|match_POS_PAL=1–0
+|match_POS_RAN=1–0
+|match_POS_DTE=2–2
+|match_POS_UCA=1–1
+|match_POS_UCH=0–5
+|match_POS_UES=1–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_DAN=3–1
+|match_PAL_RAT=2–1
+|match_PAL_CLO=0–0
+|match_PAL_CSA=4–1
+|match_PAL_COL=0–2
+|match_PAL_COQ=3–1
+|match_PAL_EVE=2–0
+|match_PAL_DLS=0–2
+|match_PAL_OHI=1–3
+|match_PAL_POS=3–1
+|match_PAL_RAN=3–2
+|match_PAL_DTE=2–1
+|match_PAL_UCA=1–5
+|match_PAL_UCH=1–3
+|match_PAL_UES=0–3
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_DAN=1–1
+|match_RAN_RAT=1–4
+|match_RAN_CLO=2–2
+|match_RAN_CSA=1–3
+|match_RAN_COL=0–0
+|match_RAN_COQ=0–2
+|match_RAN_EVE=1–3
+|match_RAN_DLS=1–2
+|match_RAN_OHI=0–0
+|match_RAN_POS=1–1
+|match_RAN_PAL=1–7
+|match_RAN_DTE=1–1
+|match_RAN_UCA=2–4
+|match_RAN_UCH=0–5
+|match_RAN_UES=2–1
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_DAN=2–0
+|match_DTE_RAT=2–0
+|match_DTE_CLO=6–2
+|match_DTE_CSA=3–0
+|match_DTE_COL=1–1
+|match_DTE_COQ=2–0
+|match_DTE_EVE=1–0
+|match_DTE_DLS=2–2
+|match_DTE_OHI=1–1
+|match_DTE_POS=4–2
+|match_DTE_PAL=1–0
+|match_DTE_RAN=1–1
+|match_DTE_UCA=0–0
+|match_DTE_UCH=0–1
+|match_DTE_UES=5–2
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_DAN=1–0
+|match_UCA_RAT=2–0
+|match_UCA_CLO=5–1
+|match_UCA_CSA=1–0
+|match_UCA_COL=3–0
+|match_UCA_COQ=2–1
+|match_UCA_EVE=8–1
+|match_UCA_DLS=3–0
+|match_UCA_OHI=5–1
+|match_UCA_POS=1–1
+|match_UCA_PAL=10–1
+|match_UCA_RAN=4–1
+|match_UCA_DTE=3–0
+|match_UCA_UCH=1–0
+|match_UCA_UES=4–1
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_DAN=5–1
+|match_UCH_RAT=3–0
+|match_UCH_CLO=0–0
+|match_UCH_CSA=2–1
+|match_UCH_COL=3–1
+|match_UCH_COQ=3–1
+|match_UCH_EVE=1–1
+|match_UCH_DLS=1–0
+|match_UCH_OHI=3–1
+|match_UCH_POS=5–1
+|match_UCH_PAL=2–1
+|match_UCH_RAN=1–1
+|match_UCH_DTE=4–2
+|match_UCH_UCA=1–0
+|match_UCH_UES=5–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_DAN=2–0
+|match_UES_RAT=3–1
+|match_UES_CLO=2–3
+|match_UES_CSA=2–1
+|match_UES_COL=2–3
+|match_UES_COQ=4–2
+|match_UES_EVE=3–0
+|match_UES_DLS=5–1
+|match_UES_OHI=0–1
+|match_UES_POS=1–2
+|match_UES_PAL=2–1
+|match_UES_RAN=2–0
+|match_UES_DTE=3–1
+|match_UES_UCA=1–2
+|match_UES_UCH=2–5
+
+|update=complete|source=
+}}
+
+==Topscorers==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||1||{{flagicon|ARG}} '''[[Alberto Acosta]]'''||[[Club Deportivo Universidad Católica|Universidad Católica]]||33
+|-bgcolor="#F0F0F0"
+||2||{{flagicon|CHI}} [[Marcelo Salas]]||[[Club Universidad de Chile|Universidad de Chile]]||'''27'''
+|-
+||3||{{flagicon|ARG}} [[Alejandro Glaría]]||[[Cobreloa]]||'''24'''
+|-bgcolor="#F0F0F0"
+||4||{{flagicon|CHI}} [[:es:Malcom Moyano|Malcom Moyano]]||[[O'Higgins F.C.|O'Higgins]]||'''15'''
+|-
+||5||{{flagicon|CHI}} [[Lukas Tudor]]||[[Club Deportivo Universidad Católica|Universidad Católica]]||'''14'''
+|-bgcolor="#F0F0F0"
+||6||{{flagicon|ARG}} [[Gustavo De Luca]]||[[O'Higgins F.C.|O'Higgins]]||'''13'''
+|-
+|| ||{{flagicon|ARG}} [[Juan Carlos Ibañez]]||[[Club Universidad de Chile|Universidad de Chile]]||'''13'''
+|}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =20 December 1994
+|team1 = [[Colo-Colo]]
+|score = 2 – 2
+|report = <!--match report link goes here -->
+|team2 = [[O'Higgins F.C.|O'Higgins]]
+|goals1 =Castillo {{goal|26}}<br>[[Gabriel Mendoza|Mendoza]] {{goal|30}}
+|goals2 =[[Jaime Riveros|Riveros]] {{goal|18}}<br>J. Díaz {{goal|47}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =25,154
+|referee =F. Lamolina
+}}
+{{football box collapsible
+|date =20 December 1994
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 4 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Alberto Acosta|Acosta]] {{goal|22}}, {{goal|41}}, {{goal|58}}<br>[[Andrés Romero (Chilean footballer)|Romero]] {{goal|90}}|
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =25,154
+|referee =J. Bava
+}}
+----
+{{football box collapsible
+|date =23 December 1994
+|team1 = [[Cobreloa]]
+|score = 4 – 1
+|report = <!--match report link goes here -->
+|team2 = [[O'Higgins F.C.|O'Higgins]]
+|goals1 =Álvarez {{goal|19}}<br>[[Alejandro Glaría|Glaría]] {{goal|62}}<br>[[Fernando Cornejo (footballer, born 1969)|Cornejo]] {{goal|67}}<br>[[José Milton Melgar|Melgar]] {{goal|75}}
+|goals2 =[[Jaime Riveros|Riveros]] {{goal|80}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =41,785
+|referee =J. Bava
+}}
+{{football box collapsible
+|date =23 December 1994
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Colo-Colo]]
+|goals1 =[[Raimundo Tupper|Tupper]] {{goal|70}}<br>[[Rodrigo Barrera|Barrera]] {{goal|80}}
+|goals2 =[[Patricio Yáñez|Yáñez]] {{goal|86}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =41,785
+|referee =F. Lamolina
+}}
+----
+{{football box collapsible
+|date =27 December 1994
+|team1 = [[Colo-Colo]]
+|score = 1 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Patricio Yáñez|Yáñez]] {{goal|24}}
+|goals2 =[[Alejandro Glaría|Glaría]] {{goal|4}}<br>Álvarez {{goal|44}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =21,065
+|referee =A. Sánchez
+}}
+{{football box collapsible
+|date =27 December 1994
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 3 – 3
+|report = <!--match report link goes here -->
+|team2 = [[O'Higgins F.C.|O'Higgins]]
+|goals1 =[[Rodrigo Barrera|Barrera]] {{goal|27}}, {{goal|44}}<br>[[Alberto Acosta|Acosta]] {{goal|76}}
+|goals2 =[[Hugo Brizuela|Brizuela]] {{goal|66}}<br>Meléndez {{goal|75|pen.}}, {{goal|80|pen.}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =21,065
+|referee =J. Castrilli
+}}
+<small>[[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the [[1995 Copa Libertadores]]</small>
+
+==Copa CONMEBOL 1994 play-off==
+{{football box collapsible
+|date =16 September 1994
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[O'Higgins F.C.|O'Higgins]]
+|goals1 =[[Juan Carlos Ibáñez|Ibáñez]] {{goal|50}}
+|goals2 = 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 15,411
+|referee =I. Guerrero
+}}
+<small>[[Club Universidad de Chile|Universidad de Chile]] qualified for the [[1994 Copa CONMEBOL]]</small>
+
+==Promotion/relegation play-offs==
+{{football box collapsible
+|date=December 20, 1994
+|team1 = [[Deportes Colchagua]]
+|score = 1 – 1
+|report=
+|team2 = [[Coquimbo Unido]]
+|goals1=Sepúlveda {{goal|24}}
+|goals2=[[Jorge Cerino|Cerino]] {{goal|38|pen.}}
+|stadium=[[:es:Estadio Municipal Jorge Silva Valenzuela|Municipal Jorge Silva]], [[San Fernando, Chile|San Fernando]]
+|attendance=2,757
+|referee=E. Marín}}
+----
+{{football box collapsible
+|date=December 23, 1994
+|team1 = [[Coquimbo Unido]]
+|score = 3 – 1
+|report=
+|team2 = [[Deportes Colchagua]]
+|goals1=[[Jorge Cerino|Cerino]] {{goal|25}}, {{goal|45}}<br />[[Luis Fuentes (footballer, born 1971)|Fuentes]] {{goal|26}}
+|goals2=Dos Santos {{goal|50}}
+|stadium=[[Estadio Municipal Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]], [[Coquimbo]]
+|attendance=4,620
+|referee=[[Mario Sanchez Yanten|M. Sanchez]]}}
+
+{{football box collapsible
+|date=December 20, 1994
+|team1 = [[Fernández Vial]]
+|score = 0 – 0
+|report=
+|team2 = [[Provincial Osorno]]
+|goals1=
+|goals2=
+|stadium=[[Estadio Municipal de Concepción|Municipal de Concepción]], [[Concepción, Chile|Concepción]]
+|attendance=6,248
+|referee=R. Hormazábal}}
+----
+{{football box collapsible
+|date=December 23, 1994
+|team1 = [[Provincial Osorno]]
+|score = 3 – 0
+|report=
+|team2 = [[Fernández Vial]]
+|goals1=Azás {{goal|40}}, {{goal|46}}<br />Ortega {{goal|43|pen.}}
+|goals2=
+|stadium=[[Estadio Rubén Marcos Peralta|Parque Schott]], [[Osorno, Chile|Osorno]]
+|attendance=6,500
+|referee=E. Gamboa}}
+<small>[[Coquimbo Unido]] and [[Provincial Osorno]] stayed in the [[Primera División Chilena 1995|Primera División Chilena]]</small>
+
+==See also==
+*[[1994 Copa Chile]]
+
+==Notes==
+{{reflist}}
+
+==References==
+*[https://www.rsssf.org/tablesc/chile94.html RSSSF Page]
+*[http://www.national-football-teams.com/v2/club.php?id=435&year=1994&rythm=2 national-football-teams]
+*[https://web.archive.org/web/20071123022448/http://www.geocities.com/Colosseum/7673/anuarios/ca1994.html Statistics]
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1994 Chilean Primera Division season}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1994 in South American football leagues|Chile]]
+[[Category:1994 in Chilean football]]

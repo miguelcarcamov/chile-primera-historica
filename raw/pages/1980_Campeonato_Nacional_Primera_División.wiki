@@ -1,0 +1,669 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1980
+|dates=18 April 1980 – 7 December 1980
+|champions=[[Cobreloa]] (1st title)
+|relegated=[[Deportes Temuco|Green Cross Temuco]]<br />[[Santiago Wanderers]]<br />[[Lota Schwager]]<br />[[Coquimbo Unido]]<br />[[Deportes Aviación|Aviación]] (Promotion Lig.)
+|matches=306
+|goals=783
+|continental_cup1=[[1981 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Cobreloa]]<br />[[Club Universidad de Chile|Universidad de Chile]] (Liguilla winners)
+|top_goalscorer=[[Carlos Caszely]]<br />(26 goals)
+|biggest_home_win= {{nowrap|[[Colo-Colo]] 8–0 [[Naval de Talcahuano|Naval]]<br />(8 November)}} 
+|biggest_away_win= 
+|highest_attendance= 76,556 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 2–4 [[Colo-Colo]]<br />(27 September)}} 
+|lowest_attendance=
+|total_attendance=2,317,257
+|average_attendance=7,598
+|prev_season=[[1979 Primera División de Chile|1979]]
+|next_season=[[1981 Primera División de Chile|1981]]
+}}
+The '''1980 Campeonato Nacional''' was Chilean football top tier's 48th season. [[Cobreloa]] was the tournament's champion, winning its first ever title, and became the first team from Northern Chile to become national champions.<ref>{{cite web |url = http://www.t13.cl/noticia/deportes13/futbol-nacional/cobreloa-la-historia-de-cuadro-de-provincia-mas-exitoso-de-chile | title = Cobreloa: La historia del cuadro de provincia más exitoso de Chile | publisher = [[Canal 13 (Chile)|Canal 13]] | date = 30 April 2015 | access-date = 1 September 2018}}</ref>
+
+==League table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=CLO|name_CLO=[[Cobreloa]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team5=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team6=UES|name_UES=[[Unión Española]]
+|team7=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team8=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team9=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team10=UCA|name_UCA=[[CDUC|Universidad Católica]]
+|team11=AUD|name_AUD=[[Audax Italiano]]
+|team12=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team13=AVI|name_AVI=[[Deportes Aviación|Aviación]]
+|team14=DIQ|name_DIQ=[[Deportes Iquique]]
+|team15=COQ|name_COQ=[[Coquimbo Unido]]
+|team16=LOT|name_LOT=[[Lota Schwager]]
+|team17=SWA|name_SWA=[[Santiago Wanderers]]
+|team18=GCT|name_GCT=[[Deportes Temuco|Green Cross Temuco]]
+|win_CLO=17|draw_CLO=13|loss_CLO=4|gf_CLO=51|ga_CLO=25
+|win_UCH=16|draw_UCH=12|loss_UCH=6|gf_UCH=38|ga_UCH=21
+|win_COL=16|draw_COL=10|loss_COL=8|gf_COL=76|ga_COL=40
+|win_DCO=15|draw_DCO=11|loss_DCO=8|gf_DCO=64|ga_DCO=49
+|win_OHI=15|draw_OHI=10|loss_OHI=9|gf_OHI=47|ga_OHI=32
+|win_UES=14|draw_UES=11|loss_UES=9|gf_UES=57|ga_UES=40
+|win_EVE=13|draw_EVE=10|loss_EVE=11|gf_EVE=53|ga_EVE=43
+|win_MAG=11|draw_MAG=14|loss_MAG=9|gf_MAG=31|ga_MAG=32
+|win_PAL=12|draw_PAL=11|loss_PAL=11|gf_PAL=47|ga_PAL=42
+|win_UCA=12|draw_UCA=11|loss_UCA=11|gf_UCA=48|ga_UCA=48
+|win_AUD=11|draw_AUD=12|loss_AUD=11|gf_AUD=40|ga_AUD=40
+|win_NAV=12|draw_NAV=10|loss_NAV=12|gf_NAV=35|ga_NAV=45
+|win_AVI=9|draw_AVI=13|loss_AVI=12|gf_AVI=38|ga_AVI=53
+|win_DIQ=7|draw_DIQ=14|loss_DIQ=13|gf_DIQ=32|ga_DIQ=51
+|win_COQ=5|draw_COQ=15|loss_COQ=14|gf_COQ=30|ga_COQ=52
+|win_LOT=7|draw_LOT=10|loss_LOT=17|gf_LOT=35|ga_LOT=57
+|win_SWA=5|draw_SWA=13|loss_SWA=16|gf_SWA=35|ga_SWA=52
+|win_GCT=5|draw_GCT=8|loss_GCT=21|gf_GCT=26|ga_GCT=61
+
+|adjust_points_CLO=1|hth_CLO=1 bonus point awarded.
+|adjust_points_UCH=1|hth_UCH=CLO
+|adjust_points_COL=1|hth_COL=CLO
+|adjust_points_DIQ=2|hth_DIQ=2 bonus points awarded.
+
+|col_CQ=#ffd700|text_CQ=Champions; Qualified to [[1981 Copa Libertadores]]
+|result1=CQ
+|col_Q=#D0F0C0|text_Q=Qualified to Liguilla Pre-Copa Libertadores
+|result2=Q|result3=Q|result4=Q|result5=Q
+|col_RP=#FFCCCC|text_RP=To Promotion/relegation Liguilla
+|result13=RP|result14=RP
+|col_R=#F8A6A6|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R|result17=R|result18=R
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Nacional]]<br />1980 champions|[[Cobreloa]]|1st}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=AVI|team3=CLO|team4=COL|team5=DCO
+|team6=COQ|team7=EVE|team8=GCT|team9=DIQ|team10=LOT
+|team11=MAG|team12=NAV|team13=OHI|team14=PAL|team15=UCA
+|team16=UCH|team17=UES|team18=SWA
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_AVI=1–1
+|match_AUD_CLO=1–0
+|match_AUD_COL=2–5
+|match_AUD_DCO=1–0
+|match_AUD_COQ=2–1
+|match_AUD_EVE=1–1
+|match_AUD_GCT=4–2
+|match_AUD_DIQ=2–1
+|match_AUD_LOT=2–0
+|match_AUD_MAG=0–0
+|match_AUD_NAV=2–0
+|match_AUD_OHI=0–1
+|match_AUD_PAL=2–2
+|match_AUD_UCA=1–3
+|match_AUD_UCH=0–0
+|match_AUD_UES=0–0
+|match_AUD_SWA=4–0
+
+|name_AVI=[[Deportes Aviación|Aviación]]
+|match_AVI_AUD=0–1
+|match_AVI_CLO=1–0
+|match_AVI_COL=0–2
+|match_AVI_DCO=2–0
+|match_AVI_COQ=0–0
+|match_AVI_EVE=2–2
+|match_AVI_GCT=1–0
+|match_AVI_DIQ=1–1
+|match_AVI_LOT=4–2
+|match_AVI_MAG=2–2
+|match_AVI_NAV=0–3
+|match_AVI_OHI=0–1
+|match_AVI_PAL=1–1
+|match_AVI_UCA=3–1
+|match_AVI_UCH=0–3
+|match_AVI_UES=1–1
+|match_AVI_SWA=3–3
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_AUD=2–1
+|match_CLO_AVI=1–1
+|match_CLO_COL=3–1
+|match_CLO_DCO=1–1
+|match_CLO_COQ=3–0
+|match_CLO_EVE=5–1
+|match_CLO_GCT=2–0
+|match_CLO_DIQ=0–0
+|match_CLO_LOT=3–0
+|match_CLO_MAG=2–1
+|match_CLO_NAV=1–0
+|match_CLO_OHI=4–1
+|match_CLO_PAL=1–0
+|match_CLO_UCA=2–2
+|match_CLO_UCH=0–0
+|match_CLO_UES=1–1
+|match_CLO_SWA=1–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=0–0
+|match_COL_AVI=4–0
+|match_COL_CLO=2–1
+|match_COL_DCO=3–3
+|match_COL_COQ=1–1
+|match_COL_EVE=2–1
+|match_COL_GCT=6–0
+|match_COL_DIQ=5–1
+|match_COL_LOT=3–0
+|match_COL_MAG=1–0
+|match_COL_NAV=8–0
+|match_COL_OHI=1–1
+|match_COL_PAL=4–0
+|match_COL_UCA=4–1
+|match_COL_UCH=1–2
+|match_COL_UES=0–2
+|match_COL_SWA=0–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_AUD=2–1
+|match_DCO_AVI=4–2
+|match_DCO_CLO=0–0
+|match_DCO_COL=3–2
+|match_DCO_COQ=4–1
+|match_DCO_EVE=0–2
+|match_DCO_GCT=5–1
+|match_DCO_DIQ=6–2
+|match_DCO_LOT=1–0
+|match_DCO_MAG=3–0
+|match_DCO_NAV=0–1
+|match_DCO_OHI=1–2
+|match_DCO_PAL=2–2
+|match_DCO_UCA=3–3
+|match_DCO_UCH=1–1
+|match_DCO_UES=2–0
+|match_DCO_SWA=4–2
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_AUD=2–2
+|match_COQ_AVI=1–1
+|match_COQ_CLO=0–2
+|match_COQ_COL=1–1
+|match_COQ_DCO=0–1
+|match_COQ_EVE=2–0
+|match_COQ_GCT=0–1
+|match_COQ_DIQ=1–0
+|match_COQ_LOT=1–1
+|match_COQ_MAG=0–0
+|match_COQ_NAV=1–0
+|match_COQ_OHI=1–1
+|match_COQ_PAL=1–1
+|match_COQ_UCA=1–1
+|match_COQ_UCH=1–1
+|match_COQ_UES=1–2
+|match_COQ_SWA=0–5
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=0–0
+|match_EVE_AVI=2–0
+|match_EVE_CLO=2–2
+|match_EVE_COL=4–3
+|match_EVE_DCO=2–1
+|match_EVE_COQ=2–2
+|match_EVE_GCT=3–0
+|match_EVE_DIQ=5–0
+|match_EVE_LOT=2–1
+|match_EVE_MAG=0–1
+|match_EVE_NAV=3–0
+|match_EVE_OHI=2–3
+|match_EVE_PAL=2–0
+|match_EVE_UCA=0–1
+|match_EVE_UCH=1–2
+|match_EVE_UES=1–1
+|match_EVE_SWA=2–0
+
+|name_GCT=[[Deportes Temuco|Green Cross T.]]
+|match_GCT_AUD=2–1
+|match_GCT_AVI=1–3
+|match_GCT_CLO=1–2
+|match_GCT_COL=2–3
+|match_GCT_DCO=2–2
+|match_GCT_COQ=0–0
+|match_GCT_EVE=0–2
+|match_GCT_DIQ=0–0
+|match_GCT_LOT=3–1
+|match_GCT_MAG=1–1
+|match_GCT_NAV=0–1
+|match_GCT_OHI=0–0
+|match_GCT_PAL=1–4
+|match_GCT_UCA=1–1
+|match_GCT_UCH=0–1
+|match_GCT_UES=0–0
+|match_GCT_SWA=0–2
+
+|name_DIQ=[[Deportes Iquique|Iquique]]
+|match_DIQ_AUD=3–2
+|match_DIQ_AVI=0–1
+|match_DIQ_CLO=0–2
+|match_DIQ_COL=1–1
+|match_DIQ_DCO=2–0
+|match_DIQ_COQ=0–1
+|match_DIQ_EVE=5–2
+|match_DIQ_GCT=2–1
+|match_DIQ_LOT=1–1
+|match_DIQ_MAG=0–1
+|match_DIQ_NAV=1–1
+|match_DIQ_OHI=0–2
+|match_DIQ_PAL=1–1
+|match_DIQ_UCA=1–1
+|match_DIQ_UCH=1–0
+|match_DIQ_UES=0–0
+|match_DIQ_SWA=2–1
+
+|name_LOT=[[Lota Schwager|Lota S.]]
+|match_LOT_AUD=3–1
+|match_LOT_AVI=0–1
+|match_LOT_CLO=1–1
+|match_LOT_COL=2–2
+|match_LOT_DCO=0–1
+|match_LOT_COQ=3–3
+|match_LOT_EVE=0–3
+|match_LOT_GCT=1–1
+|match_LOT_DIQ=0–0
+|match_LOT_MAG=3–1
+|match_LOT_NAV=1–2
+|match_LOT_OHI=2–0
+|match_LOT_PAL=1–2
+|match_LOT_UCA=1–0
+|match_LOT_UCH=1–1
+|match_LOT_UES=3–4
+|match_LOT_SWA=1–0
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_AUD=1–1
+|match_MAG_AVI=1–1
+|match_MAG_CLO=0–1
+|match_MAG_COL=1–1
+|match_MAG_DCO=1–2
+|match_MAG_COQ=1–0
+|match_MAG_EVE=1–1
+|match_MAG_GCT=2–1
+|match_MAG_DIQ=0–0
+|match_MAG_LOT=1–0
+|match_MAG_NAV=1–1
+|match_MAG_OHI=0–0
+|match_MAG_PAL=1–0
+|match_MAG_UCA=1–0
+|match_MAG_UCH=0–1
+|match_MAG_UES=1–0
+|match_MAG_SWA=2–2
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_AUD=1–0
+|match_NAV_AVI=3–2
+|match_NAV_CLO=0–0
+|match_NAV_COL=3–1
+|match_NAV_DCO=2–3
+|match_NAV_COQ=2–2
+|match_NAV_EVE=1–1
+|match_NAV_GCT=0–1
+|match_NAV_DIQ=0–0
+|match_NAV_LOT=0–1
+|match_NAV_MAG=1–0
+|match_NAV_OHI=1–0
+|match_NAV_PAL=3–2
+|match_NAV_UCA=1–2
+|match_NAV_UCH=0–0
+|match_NAV_UES=3–2
+|match_NAV_SWA=0–0
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_AUD=2–1
+|match_OHI_AVI=1–1
+|match_OHI_CLO=2–1
+|match_OHI_COL=0–0
+|match_OHI_DCO=1–2
+|match_OHI_COQ=2–0
+|match_OHI_EVE=1–1
+|match_OHI_GCT=3–1
+|match_OHI_DIQ=2–0
+|match_OHI_LOT=5–1
+|match_OHI_MAG=3–0
+|match_OHI_NAV=0–1
+|match_OHI_PAL=0–0
+|match_OHI_UCA=3–1
+|match_OHI_UCH=1–2
+|match_OHI_UES=0–1
+|match_OHI_SWA=3–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=1–1
+|match_PAL_AVI=4–0
+|match_PAL_CLO=1–1
+|match_PAL_COL=2–1
+|match_PAL_DCO=2–2
+|match_PAL_COQ=0–2
+|match_PAL_EVE=1–0
+|match_PAL_GCT=1–0
+|match_PAL_DIQ=2–4
+|match_PAL_LOT=2–0
+|match_PAL_MAG=0–1
+|match_PAL_NAV=1–1
+|match_PAL_OHI=1–0
+|match_PAL_UCA=1–0
+|match_PAL_UCH=0–2
+|match_PAL_UES=3–2
+|match_PAL_SWA=5–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=3–0
+|match_UCA_AVI=2–0
+|match_UCA_CLO=0–1
+|match_UCA_COL=0–2
+|match_UCA_DCO=1–1
+|match_UCA_COQ=3–2
+|match_UCA_EVE=2–0
+|match_UCA_GCT=1–0
+|match_UCA_DIQ=3–1
+|match_UCA_LOT=2–2
+|match_UCA_MAG=1–1
+|match_UCA_NAV=2–2
+|match_UCA_OHI=2–4
+|match_UCA_PAL=2–1
+|match_UCA_UCH=0–1
+|match_UCA_UES=2–1
+|match_UCA_SWA=1–1
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_AUD=0–1
+|match_UCH_AVI=0–1
+|match_UCH_CLO=1–2
+|match_UCH_COL=2–4
+|match_UCH_DCO=3–0
+|match_UCH_COQ=3–1
+|match_UCH_EVE=0–0
+|match_UCH_GCT=1–0
+|match_UCH_DIQ=1–1
+|match_UCH_LOT=0–0
+|match_UCH_MAG=1–2
+|match_UCH_NAV=2–1
+|match_UCH_OHI=0–0
+|match_UCH_PAL=1–0
+|match_UCH_UCA=2–0
+|match_UCH_UES=0–0
+|match_UCH_SWA=2–1
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=0–1
+|match_UES_AVI=2–2
+|match_UES_CLO=2–2
+|match_UES_COL=1–0
+|match_UES_DCO=2–2
+|match_UES_COQ=4–0
+|match_UES_EVE=2–1
+|match_UES_GCT=4–1
+|match_UES_DIQ=5–1
+|match_UES_LOT=3–0
+|match_UES_MAG=2–2
+|match_UES_NAV=4–0
+|match_UES_OHI=4–2
+|match_UES_PAL=0–3
+|match_UES_UCA=1–2
+|match_UES_UCH=0–2
+|match_UES_SWA=2–1
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_AUD=1–1
+|match_SWA_AVI=3–0
+|match_SWA_CLO=1–1
+|match_SWA_COL=0–2
+|match_SWA_DCO=2–2
+|match_SWA_COQ=2–0
+|match_SWA_EVE=1–2
+|match_SWA_GCT=1–2
+|match_SWA_DIQ=0–0
+|match_SWA_LOT=1–2
+|match_SWA_MAG=0–3
+|match_SWA_NAV=1–0
+|match_SWA_OHI=0–0
+|match_SWA_PAL=1–1
+|match_SWA_UCA=2–2
+|match_SWA_UCH=0–0
+|match_SWA_UES=0–2
+
+|update=complete|source=
+}}
+
+== Topscorers ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Carlos Caszely]]||[[Colo-Colo]]||26
+|-
+||{{flagicon|CHI}} [[:es:Víctor Estay|Víctor Estay]]||[[Unión Española]]||19
+|-
+||{{flagicon|CHI}} Leonardo Zamora||[[Everton de Viña del Mar|Everton]]||18
+|-
+||{{flagicon|CHI}} [[Miguel Ángel Neira]]||[[O'Higgins F.C.|O'Higgins]]||16
+|}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =11 December 1980
+|team1 =[[O'Higgins F.C.|O'Higgins]]
+|score = 2 – 1
+|report = 
+|team2 =[[Colo-Colo]]
+|goals1 = [[:es:Waldo Quiroz|Quiroz]] {{goal|13}}<br />[[:es:Juvenal Vargas|Vargas]] {{goal|31}} 
+|goals2 = {{goal|64|pen.}} [[Carlos Rivas (footballer, born 1953)|Rivas]]
+|stadium =[[Estadio El Teniente]], [[Rancagua]]
+|attendance =14,542
+|referee =J. Silvagno
+}}
+{{football box collapsible
+|date =11 December 1980
+|team1 =[[Deportes Concepción (Chile)|Deportes Concepción]]
+|score = 0 – 1
+|report = 
+|team2 =[[Club Universidad de Chile|Universidad de Chile]]
+|goals1 = 
+|goals2 ={{goal|69}} [[Jorge Socías|Socías]] 
+|stadium =[[Estadio Municipal de Concepción|Estadio Municipal]], [[Concepción, Chile|Concepción]]
+|attendance =12,000
+|referee =G. Castro
+}}
+-----
+{{football box collapsible
+|date =14 December 1980
+|team1 =[[Deportes Concepción (Chile)|Deportes Concepción]]
+|score = 1 – 2
+|report = 
+|team2 =[[O'Higgins F.C.|O'Higgins]]
+|goals1 =[[:es:Rodrigo Santander|Santander]] {{goal|35}} 
+|goals2 ={{goal|40}} [[Washington Olivera|Olivera]]<br />{{goal|79}} [[:es:Juvenal Vargas|Vargas]] 
+|stadium =[[Estadio Municipal de Concepción|Estadio Municipal]], [[Concepción, Chile|Concepción]]
+|attendance = 5,494
+|referee =G. Budge
+}}
+{{football box collapsible
+|date =14 December 1980
+|team1 =[[Colo-Colo]]
+|score = 2 – 2
+|report = 
+|team2 =[[Club Universidad de Chile|Universidad de Chile]]
+|goals1 =[[:es:Luis Miranda (futbolista)|Miranda]] {{goal|49}}<br />[[Severino Vasconcelos|Vasconcelos]] {{goal|85}}
+|goals2 = {{goal|25|pen.}} [[Leonardo Montenegro|Montenegro]] <br />{{goal|56}} [[:es:Orlando Mondaca|Mondaca]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 38,224
+|referee =S. Vásquez
+}}
+-----
+{{football box collapsible
+|date =17 December 1980
+|team1 =[[O'Higgins F.C.|O'Higgins]]
+|score = 3 – 0
+|report = 
+|team2 =[[Club Universidad de Chile|Universidad de Chile]]
+|goals1 =[[Miguel Angel Neira|Neira]] {{goal|34}}<br />Núñez {{goal|65}}, {{goal|86}}
+|goals2 =
+|stadium =[[Estadio El Teniente]], [[Rancagua]]
+|attendance =15,669
+|referee =M. Lira
+}}
+{{football box collapsible
+|date =17 December 1980
+|team1 =[[Deportes Concepción (Chile)|Deportes Concepción]]
+|score = 2 – 5
+|report = 
+|team2 =[[Colo-Colo]]
+|goals1 =[[Jorge Spedaletti|Spedaletti]] {{goal|51}}, {{goal|74}}
+|goals2 ={{goal|6}} [[Leonardo Véliz|Véliz]]<br />{{goal|16}} [[Severino Vasconcelos|Vasconcelos]]<br />{{goal|66}} [[Carlos Rivas (footballer, born 1953)|Rivas]]<br />{{goal|81}} [[Ramón Héctor Ponce|Ponce]]<br />{{goal|85}} [[:es:Alfonso Neculñir|Neculñir]]
+|stadium =[[Estadio Municipal de Concepción|Estadio Municipal]], [[Concepción, Chile|Concepción]]
+|attendance =8,060
+|referee =V. Ojeda
+}}
+-----
+{{football box collapsible
+|date =20 December 1980
+|team1 =[[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 – 0
+|report = 
+|team2 =[[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1 =[[:es:Sandrino Castec|Castec]] {{goal|43}} 
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =40,689
+|referee =G. Budge
+}}
+{{football box collapsible
+|date =20 December 1980
+|team1 =[[Colo-Colo]]
+|score = 3 – 0
+|report = 
+|team2 =[[O'Higgins F.C.|O'Higgins]]
+|goals1 = [[Severino Vasconcelos|Vasconcelos]] {{goal|65}}, {{goal|85}}<br />[[Ramón Héctor Ponce|Ponce]] {{goal|76}} 
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 40,689
+|referee =G. Castro
+}}
+-----
+{{football box collapsible
+|date =27 December 1980
+|team1 =[[O'Higgins F.C.|O'Higgins]]
+|score = 1 – 1
+|report = 
+|team2 =[[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1 =[[Nelson Acosta|Acosta]] {{goal|20}}
+|goals2 ={{goal|59}} [[Jorge Spedaletti|Spedaletti]]
+|stadium =[[Estadio El Teniente]], [[Rancagua]]
+|attendance =8,840 
+|referee =J. Silvagno
+}}
+{{football box collapsible
+|date =27 December 1980
+|team1 =[[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 – 1
+|report = 
+|team2 =[[Colo-Colo]]
+|goals1 = [[Manuel Pellegrini|Pellegrini]] {{goal|56}} 
+|goals2 ={{goal|61|pen.}} [[Carlos Rivas (footballer, born 1953)|Rivas]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 70,261
+|referee =S. Vásquez
+}}
+-----
+{{football box collapsible
+|date =30 December 1980
+|team1 =[[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 – 0
+|report = 
+|team2 =[[O'Higgins F.C.|O'Higgins]]
+|goals1 =[[Luis Alberto Ramos|Ramos]] {{goal|58}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =46,146
+|referee =G. Castro
+}}
+{{football box collapsible
+|date =30 December 1980
+|team1 =[[Colo-Colo]]
+|score = 2 – 0
+|report = 
+|team2 =[[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1 = [[Juan Carlos Orellana|Orellana]] {{goal|10}}<br />[[Leonardo Véliz|Véliz]] {{goal|56}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 46,146
+|referee =G. Budge
+}}
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team4=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|win_COL=3|draw_COL=2|loss_COL=1|gf_COL=14|ga_COL=7
+|win_UCH=3|draw_UCH=2|loss_UCH=1|gf_UCH=6|ga_UCH=6
+|win_OHI=3|draw_OHI=1|loss_OHI=2|gf_OHI=8|ga_OHI=7
+|win_DCO=0|draw_DCO=1|loss_DCO=5|gf_DCO=4|ga_DCO=12
+
+|col_QP=#ACE1AF|text_QP=Qualified to Liguilla Play-off match
+|result1=QP|result2=QP
+|update=complete|source=
+}}
+
+=== Liguilla Play-off match ===
+{{football box collapsible
+|date       = 3 January 1981
+|team1      = [[Colo-Colo]]
+|score      = 1 – 2
+|report     = <!--match report link goes here -->
+|team2      = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1     = [[Severino Vasconcelos|Vasconcelos]] {{goal|42}}
+|goals2     = [[:es:Sandrino Castec|Castec]] {{goal|60}}<br />[[Arturo Salah|Salah]] {{goal|86}}
+|stadium    = [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 74,747
+|referee    = Hernán Silva
+}}
+Universidad de Chile qualified to [[1981 Copa Libertadores]]
+
+==Promotion/relegation Liguilla==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=DIQ|name_DIQ=[[Deportes Iquique]]
+|team2=DLS|name_DLS=[[Deportes La Serena]]
+|team3=AVI|name_AVI=[[Deportes Aviación|Aviación]]
+|team4=SMO|name_SMO=[[Santiago Morning]]
+|win_DIQ=2|draw_DIQ=1|loss_DIQ=0|gf_DIQ=4|ga_DIQ=2
+|win_DLS=0|draw_DLS=3|loss_DLS=0|gf_DLS=4|ga_DLS=4
+|win_AVI=0|draw_AVI=2|loss_AVI=1|gf_AVI=6|ga_AVI=7
+|win_SMO=0|draw_SMO=2|loss_SMO=1|gf_SMO=2|ga_SMO=3
+
+|col_PD=#ACE1AF|text_PD=Remains in [[Primera División de Chile|Primera División]]
+|result1=PD|result2=PD
+|col_SD=#F8A6A6|text_SD=Relegated to [[Primera B (Chile)|Segunda División]]
+|result3=SD|result4=SD
+|update=complete|source=[https://www.rsssf.org/tablesc/chile80.html rsssf.com]
+}}
+
+== See also ==
+* [[1980 Copa Polla Gol]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile80.html RSSSF Chile 1980]
+
+{{Primera División de Chile}}
+{{DEFAULTSORT:1980 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1980 in South American football leagues|Chile]]
+[[Category:1980 in Chilean football|Pri]]

@@ -1,0 +1,832 @@
+{{Infobox football league season
+|name= [[Liga de Primera|Liga de Primera Itaú]]
+|season= 2025
+|dates= 14 February – 7 December 2025
+|champions= [[Coquimbo Unido]] (1st title)
+|relegated= [[Deportes Iquique]]<br/>[[Unión Española]]
+|matches= 240
+|goals= 635
+|continental_cup1= [[2026 Copa Libertadores|Copa Libertadores]]
+|continental_cup1_qualifiers= Coquimbo Unido<br/>[[Club Deportivo Universidad Católica|Universidad Católica]]<br/>[[O'Higgins F.C.|O'Higgins]]<br/>[[Huachipato FC|Huachipato]] (via [[2025 Copa Chile|Copa Chile]])
+|continental_cup2= [[2026 Copa Sudamericana|Copa Sudamericana]]
+|continental_cup2_qualifiers= [[Club Universidad de Chile|Universidad de Chile]]<br/>[[Audax Italiano]]<br/>[[Club Deportivo Palestino|Palestino]]<br/>[[C.D. Cobresal|Cobresal]]
+|top_goalscorer= [[Fernando Zampedri]] (16 goals)
+|biggest_home_win= U. Católica 6–0 [[Everton de Viña del Mar|Everton]]<br/>(25 April)<br/>U. de Chile 6–0 O'Higgins<br/>(31 May)
+|biggest_away_win= Dep. Iquique 0–4 Unión Española<br/>(16 March)<br/>[[Unión La Calera]] 0–4 U. de Chile<br/>(28 July)
+|highest_scoring= Audax Italiano 4–3 Huachipato<br/>(26 May)<br/>{{nowrap|Unión Española 3–4 Audax Italiano}}<br/>(13 September)<br/>{{nowrap|Audax Italiano 4–3 Unión La Calera}}<br/>(17 October)<br/>U. de Chile 4–3 [[Deportes Limache|Dep. Limache]]<br/>(9 November)
+|longest_winning_run =
+|longest_unbeaten_run =
+|longest_winless_run =
+|longest_losing_run =
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=1,759,565<ref>{{cite web |url=https://bolavip.com/cl/nacional/colo-colo-la-u-o-la-uc-asi-quedo-el-ranking-de-publico-del-futbol-chileno-2025|title=¿Colo Colo, la U o la UC? Así quedó el ranking de público del fútbol chileno 2025 |trans-title= |language=es|publisher=Bolavip.cl|date=13 December 2025|access-date=19 January 2026}}</ref>
+|average_attendance=7,332
+|prev_season= [[2024 Chilean Primera División|2024]]
+|next_season= [[2026 Liga de Primera|2026]]
+}}
+
+The '''2025 Liga de Primera''', known as '''Liga de Primera Itaú 2025''' for sponsorship purposes,<ref>{{cite web |url=https://redgol.cl/campeonato-nacional/el-campeonato-nacional-del-futbol-chileno-cambia-de-nombre-y-logo |title=Una nueva era: El Campeonato Nacional del fútbol chileno cambia de nombre y logo para el 2025 |trans-title=A new era: the Chilean football's Campeonato Nacional changes name and logo for 2025 |language=es |publisher=RedGol |date=26 January 2025 |access-date=4 February 2025}}</ref> was the 95th season of the [[Liga de Primera]], [[Chile]]'s top-flight football league. The season began on 14 February and ended on 7 December 2025.<ref>{{cite web |url=https://www.adnradio.cl/2024/11/18/calendario-del-futbol-chileno-cuando-comenzaria-el-campeonato-nacional-2025/ |title=Calendario del fútbol chileno: ¿cuándo comenzaría el Campeonato Nacional 2025? |trans-title=Chilean football's calendar: when would the 2025 Campeonato Nacional start? |language=es |publisher=[[ADN Radio Chile|ADN Radio]] |date=18 November 2024 |access-date=21 November 2024}}</ref><ref>{{cite web |url=https://www.anfp.cl/institucional/hay-fixture-del-campeonato-itau-2025/ |title=¡Hay Fixture del Campeonato Itaú 2025! |trans-title=There is the 2025 Campeonato Itaú's Fixture! |language=es |publisher=[[Asociación Nacional de Fútbol Profesional|ANFP]] |date=20 January 2025 |access-date=20 January 2025}}</ref>
+
+[[Coquimbo Unido]] were the champions, winning their first Primera División title in this season. They clinched the championship with four matches to go after defeating [[Unión La Calera]] 2–0 on 2 November 2025.<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/el-tesoro-mas-grande-de-los-piratas-coquimbo-unido-es-el-campeon-del-futbol-chileno-por-primera-vez-en-su-historia/ |title=El tesoro más grande de los piratas: Coquimbo Unido es el campeón del fútbol chileno por primera vez en su historia |trans-title=The greatest treasure of pirates: Coquimbo Unido are the champions of Chilean football for the first time in their history |language=es |publisher=[[La Tercera]] |date=2 November 2025 |access-date=2 November 2025}}</ref> [[Colo-Colo]] were the defending champions.
+
+==Teams==
+{{location map+ |Chile |float=right |width=300 |caption=Locations of the 2025 Liga de Primera teams. |places=
+{{location map~ |Chile |lat=-26.25 |long=-69.616667 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[C.D. Cobresal|Cobresal]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-29.953056 |long=-71.343333 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|[[Coquimbo Unido]]}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-20.216667|long=-70.15|label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|[[Deportes Iquique]]}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-29.9 |long=-71.25 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|[[Deportes La Serena]]}}</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-33.012223|long=-71.25756|label=<div style="font-size:80%;position:relative;left:3px;top:10px">{{nowrap|[[Deportes Limache|Dep. Limache]]}}</div> |position=left |mark=Arrows 12x12 ne.svg}}
+{{location map~ |Chile |lat=-33.014444 |long=-71.535 |label=<div style="font-size:80%;position:relative;left:3px;top:-5px">[[Everton de Viña del Mar|Everton]]</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Chile |lat=-36.755072|long=-73.107662|label=<div style="font-size:80%;position:relative;right:0px;top:0px">[[Huachipato FC|Huachipato]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-36.618056 |long=-72.1075 |label=<div style="font-size:80%;position:relative;right:0px;top:0px">[[Ñublense]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-34.177761|long=-70.737555|label=<div style="font-size:80%;position:relative;right:0px;top:0px">[[O'Higgins F.C.|O'Higgins]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{Location map~ |Chile |lat=-33.45|long=-70.666667|label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''Santiago'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-32.786667|long=-71.197222|label=<div style="font-size:80%;position:relative;right:2px;top:0px">{{nowrap|[[Unión La Calera]]}}</div> |position=right |mark=Arrows 12x12 w.svg}}
+}}
+{{location map+ |Chile Santiago |float=right |width=300 |caption=Locations of the 2025 Liga de Primera teams – Santiago.|places=
+{{location map~ |Chile Santiago |lat=-33.54047|long=-70.57839|label=<div style="font-size:80%;position:relative;right:2px;top:0px">{{nowrap|[[Audax Italiano]]}}</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.505735|long=-70.606828|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Colo-Colo]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.521468|long=-70.673246|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Deportivo Palestino|Palestino]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.404242|long=-70.658943|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Unión Española]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.395954|long=-70.500507|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Deportivo Universidad Católica|U. Católica]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.464503|long=-70.610708|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Universidad de Chile|U. de Chile]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+}}
+Sixteen teams take part in the league in this season: the top 14 teams from the [[2024 Chilean Primera División|2024 tournament]], plus the [[2024 Primera B de Chile|2024 Primera B]] champions [[Deportes La Serena]] and [[Deportes Limache]], winners of the [[2024 Primera B de Chile#Promotion playoff|promotion play-offs]]. La Serena secured promotion to the top tier after two years on 29 September 2024, winning the Primera B tournament with a 1–0 win over Deportes Recoleta.<ref>{{cite web |url=https://www.adnradio.cl/2024/09/29/fiesta-en-la-portada-deportes-la-serena-vence-a-recoleta-grita-campeon-y-logra-su-ascenso-a-primera-division/|title=Fiesta en La Portada: Deportes La Serena vence a Recoleta, grita campeón y logra su ascenso a Primera División|trans-title=Party at La Portada: Deportes La Serena beat Recoleta, shout champion, and clinch their promotion to Primera División|language=es|publisher=ADN Radio|date=29 September 2024|access-date=21 November 2024}}</ref> Meanwhile, Deportes Limache achieved a first-ever promotion to Primera División on 7 December 2024, after defeating Rangers on penalties in the promotion play-offs finals.<ref>{{cite web |url=https://www.alairelibre.cl/noticias/deportes/futbol/primera-b/limache-y-un-ascenso-historico-a-la-primera-division-en-una-final/2024-12-07/193210.html|title=Limache y un ascenso histórico a la Primera División en una final inolvidable con Rangers|trans-title=Limache and a historical promotion to Primera División in an unforgettable final against Rangers|language=es|publisher=Al Aire Libre|date=7 December 2024|access-date=7 December 2024}}</ref> The promoted teams replaced [[C.D. Cobreloa|Cobreloa]] and [[Deportes Copiapó]], who were relegated to Primera B at the end of the 2024 season.
+
+===Stadia and locations===
+{| class="wikitable sortable"
+! Team
+! City
+! Stadium
+! Capacity
+|-
+|[[Audax Italiano]] || [[Santiago]] ([[La Florida, Chile|La Florida]]) || [[Estadio Bicentenario de La Florida|Bicentenario de La Florida]] || 11,637
+|-
+|[[C.D. Cobresal|Cobresal]] || [[El Salvador, Chile|El Salvador]] || [[Estadio El Cobre de El Salvador|El Cobre]] || 11,240
+|-
+|[[Colo-Colo]] || Santiago ([[Macul]]) || [[Estadio Monumental David Arellano|Monumental David Arellano]] || 43,667
+|-
+|[[Coquimbo Unido]] || [[Coquimbo]] || [[Estadio Municipal Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]] || 15,809
+|-
+|[[Deportes Iquique]] || [[Iquique]] || [[Estadio Tierra de Campeones|Tierra de Campeones]] || 13,171
+|-
+|[[Deportes La Serena]] || [[La Serena, Chile|La Serena]] || [[Estadio La Portada|La Portada]] || 17,134
+|-
+|[[Deportes Limache]] || [[Limache]] || [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]{{efn-lr|Deportes Limache played their home matches at Estadio Municipal Nicolás Chahuán Nazar in [[La Calera, Chile|La Calera]] since their regular stadium [[Estadio Gustavo Ocaranza]] in Limache did not meet ANFP requirements.}} || 8,353
+|-
+|[[Everton de Viña del Mar|Everton]] || [[Viña del Mar]] ||[[Estadio Sausalito|Sausalito]] || 21,754
+|-
+|[[Huachipato FC|Huachipato]] || [[Talcahuano]] || [[Estadio CAP|Huachipato-CAP Acero]] || 10,032
+|-
+|[[Ñublense]] || [[Chillán]] || [[Estadio Municipal Nelson Oyarzún Arenas|Nelson Oyarzún Arenas]] || 11,319
+|-
+|[[O'Higgins F.C.|O'Higgins]] || [[Rancagua]] ||[[Estadio El Teniente|El Teniente]]{{efn-lr|O'Higgins played most of their home matches in this season at [[Estadio Municipal Jorge Silva Valenzuela]] in [[San Fernando, Chile|San Fernando]] since Estadio El Teniente was refurbished to host the [[2025 FIFA U-20 World Cup]].<ref>{{cite web |url=https://redgol.cl/chile/el-humilde-estadio-donde-ohiggins-hara-de-local-en-este-2025|title=El humilde estadio donde O'Higgins jugará en el 2025 por remodelaciones en El Teniente|trans-title=The humble stadium where O'Higgins will play in 2025 for remodeling works at El Teniente|language=es|publisher=RedGol|date=10 January 2025|access-date=26 January 2025}}</ref>}} || 12,476
+|-
+|[[Club Deportivo Palestino|Palestino]] || Santiago ([[La Cisterna]]) || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] || 8,000
+|-
+|[[Unión Española]] || Santiago [[Independencia, Chile|(Independencia]]) || [[Estadio Santa Laura|Santa Laura-Universidad SEK]] || 19,887
+|-
+|[[Unión La Calera]] || [[La Calera, Chile|La Calera]] || [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]] || 8,353
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || Santiago ([[Las Condes]]) || [[Claro Arena]]{{efn-lr|Universidad Católica played their home matches until mid-August at [[Estadio Santa Laura|Estadio Santa Laura-Universidad SEK]] in Santiago since Estadio San Carlos de Apoquindo was closed for remodeling works.<ref name="UC stadium">{{cite web |url=https://www.latercera.com/el-deportivo/noticia/la-u-y-la-uc-aseguran-la-localia-en-el-estadio-santa-laura-para-la-temporada-2023/XFVA3TKPTRCAHF7NNVBEOSV2CY/|title=La U y la UC aseguran la localía en el estadio Santa Laura para la temporada 2023|trans-title=The U and UC secure Santa Laura stadium as their home venue for the 2023 season|language=es|publisher=La Tercera|date=3 January 2023|access-date=13 January 2023}}</ref>}} || 20,249
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || Santiago ([[Ñuñoa]]) || [[Estadio Nacional Julio Martínez Prádanos|Nacional Julio Martínez Prádanos]] || 46,190
+|}
+;Notes
+{{notelist-lr}}
+
+===Personnel and kits===
+{| class="wikitable sortable"
+! Team
+! Manager
+! Kit manufacturer
+! Main shirt sponsors
+|-
+| [[Audax Italiano]]
+| {{flagicon|ARG}} [[Gustavo Lema]]
+| [[Macron (sportswear)|Macron]]
+| Traverso
+|-
+| [[C.D. Cobresal|Cobresal]]
+| {{flagicon|CHI}} [[Gustavo Huerta]]
+| KS7
+| Pullman Bus
+|-
+| [[Colo-Colo]]
+| {{flagicon|ARG}} [[Fernando Ortiz (footballer, born 1977)|Fernando Ortiz]]
+| [[Adidas]]
+| JugaBet
+|-
+| [[Coquimbo Unido]]
+| {{flagicon|CHI}} [[Esteban González (Chilean footballer)|Esteban González]]
+| [[Capelli Sport]]
+| RojaBet
+|-
+| [[Deportes Iquique]]
+| {{flagicon|CHI}} [[Rodrigo Gabriel Guerrero Gutiérrez|Rodrigo Guerrero]]<br/>{{flagicon|CHI}} [[Manuel Villalobos]]<br/>(caretakers)
+| Rete
+| [[Collahuasi mine|Collahuasi]]
+|-
+| [[Deportes La Serena]]
+| {{flagicon|ARG}} [[Mario Sciacqua]]
+| Fiume
+| Estelarbet
+|-
+| [[Deportes Limache]]
+| {{flagicon|CHI}} [[Víctor Rivero]]
+| Claus-7
+| Pin-Up Casino, Transportes CVU
+|-
+| [[Everton de Viña del Mar|Everton]]
+| {{flagicon|ARG}} [[Javier Torrente]]
+| Charly
+| Terrawind
+|-
+| [[Huachipato FC|Huachipato]]
+| {{flagicon|CHI}} [[Jaime García (footballer)|Jaime García]]
+| [[Marathon Sports|Marathon]]
+| [[1xBet|1XBET]]
+|-
+| [[Ñublense]]
+| {{flagicon|CHI}} [[Ronald Fuentes]]
+| Capelli Sport
+| [[Stake (online casino)|Stake]]
+|-
+| [[O'Higgins F.C.|O'Higgins]]
+| {{flagicon|ARG}} [[Francisco Meneghini]]
+| [[Joma]]
+| BC.GAME
+|-
+| [[Club Deportivo Palestino|Palestino]]
+| {{flagicon|ARG}} [[Lucas Bovaglio]]
+| Capelli Sport
+| [[Bank of Palestine]]
+|-
+| [[Unión Española]]
+| {{flagicon|CHI}} [[Gonzalo Villagra]]
+| [[Reebok]]
+| [[Universidad SEK]]
+|-
+| [[Unión La Calera]]
+| {{flagicon|ARG}} [[Martín Cicotello]]
+| [[Givova]]
+| Estelarbet, [[Great Wall Motor|GWM]], Suzuval
+|-
+| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| {{flagicon|ARG}} [[Daniel Garnero]]
+| [[Puma (brand)|Puma]]
+| [[Banco BICE|BICE]]
+|-
+| [[Club Universidad de Chile|Universidad de Chile]]
+| {{flagicon|ARG}} [[Gustavo Álvarez]]
+| Adidas
+| JugaBet
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+|O'Higgins
+|{{flagicon|CHI}} [[Víctor Fuentes (Chilean footballer)|Víctor Fuentes]]
+|Return to the youth setup
+|10 November 2024
+|rowspan=4|''Pre-season''
+|{{flagicon|ARG}} [[Francisco Meneghini]]
+|23 November 2024<ref>{{cite web|url=https://cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-oficializo-a-francisco-meneghini-como-su-nuevo-tecnico/2024-11-23/125746.html|title=O'Higgins oficializó a Francisco Meneghini como su nuevo técnico|trans-title=O'Higgins turned Francisco Meneghini official as their new manager|publisher=[[Radio Cooperativa]]|language=es|date=23 November 2024|access-date=29 November 2024}}</ref>
+|-
+|Huachipato
+|{{flagicon|ESP}} [[Igor Oca]]
+|rowspan=2|End of contract
+|14 November 2024<ref>{{cite web |url=https://cooperativa.cl/noticias/deportes/futbol/huachipato/huachipato-anuncio-la-salida-del-entrenador-igor-oca/2024-11-14/142502.html|title=Huachipato anunció la salida del entrenador Igor Oca|trans-title=Huachipato announced the exit of coach Igor Oca|language=es|publisher=[[Radio Cooperativa]]|date=14 November 2024|access-date=21 November 2024}}</ref>
+|{{flagicon|CHI}} [[Jaime García (footballer)|Jaime García]]
+|20 November 2024<ref>{{cite web|url=https://www.encancha.cl/futbol-chileno/primera/2024/11/20/jaime-garcia-fue-presentado-como-dt-de-huachipato-y-ya-hizo-sus-primeras-promesas-lo-haremos-increible/|title=Jaime García fue presentado como DT de Huachipato y ya hizo sus primeras promesas: "Lo haremos increíble"|trans-title=Jaime García was presented as manager of Huachipato and already made his first promises: "We will do amazing"|publisher=En Cancha|language=es|date=20 November 2024|access-date=21 November 2024}}</ref>
+|-
+|Ñublense
+|{{flagicon|CHI}} [[Mario Salas (footballer)|Mario Salas]]
+|20 November 2024<ref>{{cite web|url=https://www.encancha.cl/futbol-chileno/primera/2024/11/21/pese-a-clasificar-a-copa-libertadores-se-acabo-el-ciclo-de-mario-salas-en-nublense/|title=Pese a clasificar a Copa Libertadores: se acabó el ciclo de Mario Salas en Ñublense|trans-title=Despite qualifying for the Copa Libertadores: Mario Salas's cycle at Ñublense ended|publisher=En Cancha|language=es|date=21 November 2024|access-date=21 November 2024}}</ref>
+|{{flagicon|CHI}} [[Francisco Arrué]]
+|11 December 2024<ref>{{cite web|url=https://cooperativa.cl/noticias/deportes/futbol/nublense/nublense-anuncio-a-francisco-arrue-como-su-nuevo-entrenador/2024-12-11/122722.html|title=Ñublense anunció a Francisco Arrué como su nuevo entrenador|trans-title=Ñublense announced Francisco Arrué as their new manager|publisher=[[Radio Cooperativa]]|language=es|date=11 December 2024|access-date=11 December 2024}}</ref>
+|-
+|Everton
+|{{flagicon|ARG}} [[Esteban Solari]]
+|Sacked
+|26 November 2024<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/everton-se-queda-sin-dt-esteban-solari-no-continua-en-vina-del-mar-pese-a-clasificar-a-la-copa-sudamericana/S6URD4BWSZH7PGUEWU2NWQWMPA/|title=Everton se queda sin DT: Esteban Solari no continúa en Viña del Mar pese a clasificar a la Copa Sudamericana|trans-title=Everton end up without a manager: Esteban Solari does not continue in Viña del Mar despite qualifying for the Copa Sudamericana|publisher=[[La Tercera]]|language=es|date=26 November 2024|access-date=29 November 2024}}</ref>
+|{{flagicon|BRA}} [[Gustavo Leal (football manager)|Gustavo Leal]]
+|13 December 2024<ref>{{cite web|url=https://cooperativa.cl/noticias/deportes/futbol/everton/everton-oficializo-al-brasileno-gustavo-leal-como-su-nuevo-tecnico/2024-12-13/174551.html|title=Everton oficializó al brasileño Gustavo Leal como su nuevo técnico|trans-title=Everton made the Brazilian Gustavo Leal official as their new manager|publisher=[[Radio Cooperativa]]|language=es|date=13 December 2024|access-date=13 December 2024}}</ref>
+|-
+|Ñublense
+|{{flagicon|CHI}} [[Francisco Arrué]]
+|Mutual agreement
+|27 February 2025<ref name="ÑUB">{{cite web|url=https://www.latercera.com/el-deportivo/noticia/apenas-siete-partidos-francisco-arrue-deja-la-banca-de-nublense-y-es-el-primer-dt-despedido-del-futbol-chileno-en-2025/7XXUSO5HLJGTFCF2QQPBEOQA2E/|title=Apenas siete partidos: Francisco Arrué deja la banca de Ñublense y es el primer DT despedido del fútbol chileno en 2025|trans-title=Just seven matches: Francisco Arrué leaves Ñublense's bench and is Chilean football's first sacked manager in 2025|publisher=[[La Tercera]]|language=es|date=27 February 2025|access-date=1 March 2025}}</ref>
+|13th
+|{{flagicon|CHI}} [[Alejandro Gaete]]{{efn-lr|name=CM|Caretaker manager.}}
+|27 February 2025<ref name="ÑUB"/>
+|-
+|rowspan=2|Everton
+|{{flagicon|BRA}} [[Gustavo Leal (football manager)|Gustavo Leal]]
+|Sacked
+|10 March 2025<ref name="EVE">{{cite web|url=https://www.latercera.com/el-deportivo/noticia/el-segundo-tecnico-que-cae-en-la-liga-everton-despide-a-gustavo-leal-y-julio-barroso-asume-como-interino/|title=El segundo técnico que cae en la liga: Everton despide a Gustavo Leal y Julio Barroso asume como interino|trans-title=The second manager who is sacked in the league: Everton fire Gustavo Leal and Julio Barroso takes over as interim|publisher=[[La Tercera]]|language=es|date=10 March 2025|accessdate=12 March 2025}}</ref>
+|14th
+|{{flagicon|ARG}} [[Gustavo Dalsasso]]{{efn-lr|[[Julio Barroso]] was originally appointed as caretaker manager on 10 March,<ref name="EVE"/> but since he did not fulfill the requirements to be registered as manager, Gustavo Dalsasso was appointed as caretaker and Barroso became an assistant to Dalsasso instead.}}
+|13 March 2025<ref>{{cite web|url=https://cooperativa.cl/noticias/deportes/futbol/everton/everton-confirmo-que-dalsasso-sera-el-dt-ante-coquimbo/2025-03-14/100236.html|title=Everton confirmó que Dalsasso será el DT ante Coquimbo|trans-title=Everton confirmed that Dalsasso will be the manager against Coquimbo|publisher=[[Radio Cooperativa]]|language=es|date=14 March 2025|access-date=13 April 2025}}</ref>
+|-
+|{{flagicon|ARG}} [[Gustavo Dalsasso]]
+|End of caretaker spell
+|19 March 2025
+|15th
+|{{flagicon|URU}} [[Mauricio Larriera]]
+|19 March 2025<ref>{{cite web|url=https://espndeportes.espn.com/futbol/chile/nota/_/id/14935019/mauricio-larriera-uruguayo-nuevo-entrenador-everton-vina-del-mar|title=Mauricio Larriera, nuevo entrenador de Everton de Viña del Mar|trans-title=Mauricio Larriera, new manager of Everton de Viña del Mar|publisher=[[ESPN Deportes]]|language=es|date=19 March 2025|accessdate=25 March 2025}}</ref>
+|-
+|rowspan=2|Deportes Iquique
+|{{flagicon|CHI}} [[Miguel Ramírez (footballer, born 1970)|Miguel Ramírez]]
+|Mutual agreement
+|2 April 2025<ref>{{cite web|url=https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2025/04/02/caida-ante-caracas-fue-fulminante-iquique-revela-salida-de-miguel-ramirez-como-dt-por-mutuo-acuerdo.shtml|title=Caída ante Caracas fue fulminante: Iquique revela salida de Miguel Ramírez como DT por "mutuo acuerdo"|trans-title=Loss to Caracas was fulminating: Iquique reveal Miguel Ramírez's departure by "mutual agreement"|publisher=[[Radio Bío-Bío]]|language=es|date=2 April 2025|access-date=2 April 2025}}</ref>
+|rowspan=2|16th
+|{{flagicon|CHI}} [[Rodrigo Gabriel Guerrero Gutiérrez|Rodrigo Guerrero]]{{efn-lr|name=CM}}
+|4 April 2025<ref>{{cite web|url=https://chile.as.com/futbol/iquique-tiene-nuevo-entrenador-n/|title=Iquique tiene ‘nuevo’ entrenador|trans-title=Iquique have a 'new' manager|publisher=[[Diario AS]]|language=es|date=4 April 2025|accessdate=5 April 2025}}</ref>
+|-
+|{{flagicon|CHI}} [[Rodrigo Gabriel Guerrero Gutiérrez|Rodrigo Guerrero]]
+|rowspan=2|End of caretaker spell
+|17 April 2025
+|{{flagicon|CHI}} [[Fernando Díaz (footballer)|Fernando Díaz]]
+|17 April 2025<ref>{{cite web|url=https://chile.as.com/futbol/oficial-iquique-tiene-nuevo-dt-n/|title=Oficial: Iquique tiene nuevo DT|trans-title=Official: Iquique have a new manager|publisher=[[Diario AS]]|language=es|date=17 April 2025|accessdate=18 April 2025}}</ref>
+|-
+|Ñublense
+|{{flagicon|CHI}} [[Alejandro Gaete]]
+|27 April 2025
+|rowspan=2|12th
+|{{flagicon|CHI}} [[Ronald Fuentes]]
+|27 April 2025<ref>{{cite web|url=https://www.emol.com/noticias/Deportes/2025/04/27/1164730/nublense-nuevo-tecnico-ronald-fuentes.html|title=Ñublense anuncia a Ronald Fuentes como su nuevo entrenador|trans-title=Ñublense announce Ronald Fuentes as their new coach|publisher=[[El Mercurio|Emol]]|language=es|date=27 April 2025|access-date=30 April 2025}}</ref>
+|-
+|Deportes La Serena
+|{{flagicon|CHI}} [[Erwin Durán]]
+|Sacked
+|12 May 2025<ref>{{cite web|url=https://redgol.cl/chile/erdwin-duran-no-va-mas-en-la-serena-llegara-dt-campeon-con-universidad-catolica|title=Erdwin Durán no va más en La Serena: llegará DT campeón con Universidad Católica|trans-title=Erwin Durán is no more at La Serena: champion manager with Universidad Católica will arrive|publisher=RedGol|language=es|date=12 May 2025|access-date=15 May 2025}}</ref>
+|{{flagicon|ARG}} [[Cristian Paulucci]]
+|15 May 2025<ref>{{cite web|url=https://cooperativa.cl/noticias/deportes/futbol/la-serena/cristian-paulucci-fue-presentado-como-nuevo-dt-de-deportes-la-serena/2025-05-15/195410.html|title=Cristián Paulucci fue presentado como nuevo DT de Deportes La Serena|trans-title=Cristian Paulucci was presented as new manager of Deportes La Serena|publisher=[[Radio Cooperativa]]|language=es|date=15 May 2025|access-date=15 May 2025}}</ref>
+|-
+|Universidad Católica
+|{{flagicon|BRA}} [[Tiago Nunes]]
+|Mutual agreement
+|25 May 2025<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/fin-de-ciclo-tiago-nunes-deja-de-ser-el-entrenador-de-universidad-catolica/|title=Fin de ciclo: Tiago Nunes deja de ser el entrenador de Universidad Católica|trans-title=End of cycle: Tiago Nunes ceases to be Universidad Católica's coach|publisher=[[La Tercera]]|language=es|date=25 May 2025|access-date=28 May 2025}}</ref>
+|8th
+|{{flagicon|CHI}} [[Rodrigo Valenzuela]]{{efn-lr|name=CM}}
+|27 May 2025<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/con-un-historico-en-el-cuerpo-tecnico-la-uc-anuncia-a-su-tecnico-interino-tras-la-salida-de-tiago-nunes/|title=Con un histórico en el cuerpo técnico: la UC anuncia a su entrenador interino tras la salida de Tiago Nunes|trans-title=With a historic player on the coaching staff: UC announce their interim coach following the departure of Tiago Nunes|publisher=[[La Tercera]]|language=es|date=27 May 2025|access-date=28 May 2025}}</ref>
+|-
+|rowspan=2|Unión Española
+|{{flagicon|CHI}} [[José Luis Sierra (footballer, born 1968)|José Luis Sierra]]
+|Resigned
+|26 May 2025<ref>{{cite web|url=https://www.encancha.cl/futbol-chileno/u-espanola/2025/05/26/se-acabo-jose-luis-sierra-dejo-de-ser-el-tecnico-de-union-espanola/|title=Se acabó: José Luis Sierra dejó de ser el técnico de Unión Española|trans-title=It's over: José Luis Sierra ceased to be the manager of Unión Española|publisher=En Cancha|language=es|date=26 May 2025|access-date=28 May 2025}}</ref>
+|rowspan=2|15th
+|{{flagicon|CHI}} [[Gonzalo Villagra]]{{efn-lr|name=CM}}
+|26 May 2025<ref>{{cite web|url=https://redgol.cl/chile/ya-esta-dirigiendo-union-espanola-define-al-reemplazante-del-coto-sierra|title=Ya está dirigiendo: U. Española define al reemplazante del Coto Sierra|trans-title=He's already managing: U. Española define ''Coto'' Sierra's replacement|publisher=RedGol|language=es|date=27 May 2025|access-date=28 May 2025}}</ref>
+|-
+|{{flagicon|CHI}} [[Gonzalo Villagra]]
+|rowspan=2|End of caretaker spell
+|3 June 2025
+|{{flagicon|CHI}} [[Miguel Ramírez (footballer, born 1970)|Miguel Ramírez]]
+|3 June 2025<ref>{{cite web|url=https://www.emol.com/noticias/Deportes/2025/06/03/1168240/miguel-cheito-ramirez-union-espanola.html|title=Oficial: Miguel Ramírez es nuevo entrenador de la Unión Española|trans-title=Official: Miguel Ramírez is Unión Española's new coach|publisher=[[El Mercurio|Emol]]|language=es|date=3 June 2025|access-date=6 June 2025}}</ref>
+|-
+|Universidad Católica
+|{{flagicon|CHI}} [[Rodrigo Valenzuela]]
+|14 June 2025
+|6th
+|{{flagicon|ARG}} [[Daniel Garnero]]
+|12 June 2025<ref>{{cite web|url=https://tntsports.cl/nacional/Nuevo-entrenador-Universidad-Catolica-Daniel-Garnero-oficial-reemplazante-Tiago-Nunes-Liga-de-Primera-2025-20250612-0017.html|title=Oficial: Daniel Garnero es el nuevo entrenador de Universidad Católica|trans-title=Official: Daniel Garnero is Universidad Católica's new manager|publisher=[[TNT Sports (Chile)|TNT Sports]]|language=es|date=12 June 2025|access-date=12 June 2025}}</ref>
+|-
+|Colo-Colo
+|{{flagicon|ARG}} [[Jorge Almirón]]
+|rowspan=2|Sacked
+|19 August 2025<ref name="CC">{{cite web|url=https://www.emol.com/noticias/Deportes/2025/08/19/1175428/almiron-colo-colo-reemplazante-interino.html|title=Colo Colo oficializa la salida de Jorge Almirón|trans-title=Colo-Colo make Jorge Almirón's departure official|publisher=[[El Mercurio|Emol]]|language=es|date=19 August 2025|access-date=19 August 2025}}</ref>
+|9th
+|{{flagicon|CHI}} [[Luis Pérez (footballer, born 1965)|Luis Pérez]]<br/>{{flagicon|CHI}} [[Hugo González (Chilean footballer)|Hugo González]]{{efn-lr|name=CMs|Caretaker managers.}}
+|19 August 2025<ref name="CC"/>
+|-
+|Deportes La Serena
+|{{flagicon|ARG}} [[Cristian Paulucci]]
+|25 August 2025<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/deportes-la-serena-despide-a-cristian-paulucci-ante-la-amenaza-del-descenso/|title=Deportes La Serena despide a Cristian Paulucci ante la amenaza del descenso|trans-title=Deportes La Serena sack Cristian Paulucci amid threat of relegation|publisher=[[La Tercera]]|language=es|date=25 August 2025|access-date=25 August 2025}}</ref>
+|13th
+|{{flagicon|CHI}} [[Francisco Bozán]]{{efn-lr|name=CM}}
+|25 August 2025<ref>{{cite web|url=https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2025/08/25/tras-adios-de-paulucci-la-serena-nombra-a-francisco-bozan-como-dt-interino-para-liderar-transicion.shtml|title=Tras adiós de Paulucci: La Serena nombra a Francisco Bozán como DT interino para "liderar transición"|trans-title=After Paulucci's farewell: La Serena appoint Francisco Bozán as caretaker manager to "lead transition"|publisher=[[Radio Bío-Bío]]|language=es|date=25 August 2025|access-date=25 August 2025}}</ref>
+|-
+|Colo-Colo
+|{{flagicon|CHI}} [[Luis Pérez (footballer, born 1965)|Luis Pérez]]<br/>{{flagicon|CHI}} [[Hugo González (Chilean footballer)|Hugo González]]
+|End of caretaker spell
+|31 August 2025
+|8th
+|{{flagicon|ARG}} [[Fernando Ortiz (footballer, born 1977)|Fernando Ortiz]]
+|30 August 2025<ref>{{cite web|url=https://tntsports.cl/nacional/Fernando-Ortiz-Colo-Colo-nuevo-entrenador-anuncio-oficial-Liga-de-Primera-2025-tecnico-del-Albo-20250829-0028.html|title=Oficial: Fernando Ortiz es el nuevo técnico de Colo Colo|trans-title=Official: Fernando Ortiz is the new manager of Colo Colo|publisher=[[TNT Sports (Chile)|TNT Sports]]|language=es|date=30 August 2025|access-date=31 August 2025}}</ref>
+|-
+|Unión La Calera
+|{{flagicon|ARG}} [[Walter Lemma]]
+|Mutual agreement
+|2 September 2025<ref>{{cite web|url=https://www.emol.com/noticias/Deportes/2025/09/02/1176784/la-calera-dt-walter-lemma.html|title=Oficial: La Calera desvinculó al DT Walter Lemma y quién suena para reemplazarlo|trans-title=Official: La Calera dismissed manager Walter Lemma and who is being considered as his replacement|publisher=[[El Mercurio|Emol]]|language=es|date=2 September 2025|access-date=26 September 2025}}</ref>
+|11th
+|{{flagicon|ARG}} [[Martín Cicotello]]
+|3 September 2025<ref>{{cite web|url=https://chile.as.com/futbol/union-la-calera-da-la-sorpresa-y-anuncia-a-su-nuevo-dt-nadie-lo-esperaba-n/|title=Unión La Calera da la sorpresa y anuncia a su nuevo DT: nadie lo esperaba|trans-title=Unión La Calera deliver a surprise and announce their new manager: no one expected it|publisher=[[Diario AS]]|language=es|date=3 September 2025|access-date=26 September 2025}}</ref>
+|-
+|Deportes La Serena
+|{{flagicon|CHI}} [[Francisco Bozán]]
+|End of caretaker spell
+|11 September 2025
+|13th
+|{{flagicon|ARG}} [[Mario Sciacqua]]
+|11 September 2025<ref>{{cite web|url=https://redgol.cl/chile/para-salvarlos-del-descenso-deportes-la-serena-oficializa-a-su-nuevo-entrenador|title=Para salvarlos del descenso: Deportes La Serena oficializa a su nuevo entrenador|trans-title=To save them from relegation: Deportes La Serena make official their new coach|publisher=RedGol|language=es|date=11 September 2025|access-date=15 September 2025}}</ref>
+|-
+|Deportes Iquique
+|{{flagicon|CHI}} [[Fernando Díaz (footballer)|Fernando Díaz]]
+|Mutual agreement
+|14 October 2025<ref name="IQQ">{{cite web|url=https://chile.as.com/futbol/un-dt-de-primera-deja-su-club-f202510-n/|title=Oficial: Iquique anuncia la salida de su DT y ya hay reemplazante|trans-title=Official: Iquique announce the departure of their coach and there is already a replacement|publisher=[[Diario AS]]|language=es|date=14 October 2025|access-date=14 October 2025}}</ref>
+|16th
+|{{flagicon|CHI}} [[Rodrigo Gabriel Guerrero Gutiérrez|Rodrigo Guerrero]]<br/>{{flagicon|CHI}} [[Manuel Villalobos]]{{efn-lr|name=CMs}}
+|14 October 2025<ref name="IQQ"/>
+|-
+|Everton
+|{{flagicon|URU}} [[Mauricio Larriera]]
+|rowspan=2|Resigned
+|25 October 2025<ref>{{cite web|url=https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2025/10/26/everton-se-queda-sin-dt-caida-ante-palestino-precipita-salida-de-larriera-y-ya-hay-reemplazo-interino.shtml|title=Everton se queda sin DT: caída ante Palestino precipita salida de Larriera y ya hay reemplazo interino|trans-title=Everton end up without a manager: loss to Palestino precipitates Larriera's departure, and an interim replacement is already in place|publisher=[[Radio Bío-Bío]]|language=es|date=26 October 2025|access-date=26 October 2025}}</ref>
+|13th
+|{{flagicon|ARG}} [[Javier Torrente]]
+|28 October 2025<ref>{{cite web|url=https://tntsports.cl/nacional/Javier-Torrente-nuevo-entrenador-Everton-lucha-por-no-descender-en-la-Liga-de-Primera-2025-20251028-0015.html|title=Oficial: Everton llama de vuelta a Javier Torrente para la misión salvación|trans-title=Official: Everton recall Javier Torrente for the salvation mission|publisher=[[TNT Sports (Chile)|TNT Sports]]|language=es|date=28 October 2025|access-date=29 October 2025}}</ref>
+|-
+|Unión Española
+|{{flagicon|CHI}} [[Miguel Ramírez (footballer, born 1970)|Miguel Ramírez]]
+|8 November 2025<ref>{{cite web|url=https://cooperativa.cl/noticias/deportes/futbol/union-espanola/miguel-ramirez-dejo-de-ser-tecnico-de-union-espanola/2025-11-08/183531.html|title=Miguel Ramírez dejó de ser técnico de Unión Española|trans-title=Miguel Ramírez ceased to be manager of Unión Española|publisher=[[Radio Cooperativa]]|language=es|date=8 November 2025|access-date=9 November 2025}}</ref>
+|15th
+|{{flagicon|CHI}} [[Gonzalo Villagra]]
+|8 November 2025<ref>{{cite web|url=https://redgol.cl/chile/vuelve-un-viejo-conocido-union-espanola-tiene-nuevo-dt-tras-la-salida-de-miguel-ramirez|title=Vuelve un viejo conocido: Unión Española tiene nuevo DT tras la salida de Miguel Ramírez|trans-title=An old acquaintance is back: Unión Española have a new manager after the departure of Miguel Ramírez|publisher=RedGol|language=es|date=8 November 2025|access-date=8 November 2025}}</ref>
+|-
+|Audax Italiano
+|{{flagicon|CHI}} [[Juan José Ribera]]
+|Sacked
+|13 November 2025<ref>{{cite web|url=https://www.encancha.cl/futbol-chileno/2025/11/14/terremoto-en-la-florida-juan-jose-ribera-dejo-de-ser-dt-de-audax-italiano/|title=Terremoto en La Florida: Juan José Ribera dejó de ser DT de Audax Italiano|trans-title=Earthquake in La Florida: Juan José Ribera ceased to be manager of Audax Italiano|publisher=En Cancha|language=es|date=14 November 2025|access-date=3 December 2025}}</ref>
+|7th
+|{{flagicon|ARG}} [[Gustavo Lema]]
+|17 November 2025<ref>{{cite web|url=https://www.encancha.cl/futbol-chileno/2025/11/14/terremoto-en-la-florida-juan-jose-ribera-dejo-de-ser-dt-de-audax-italiano/|title=Oficial: Audax Italiano anuncia al reemplazo de Juan José Ribera|trans-title=Official: Audax Italiano announce Juan José Ribera's replacement|publisher=En Cancha|language=es|date=17 November 2025|access-date=3 December 2025}}</ref>
+|}
+;Notes
+{{notelist-lr}}
+
+==Standings==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.campeonatochileno.cl/ligas/liga-de-primera-itau/ Campeonato Chileno], [https://www.soccerway.com/chile/liga-de-primera-2025/standings/ Soccerway]
+
+<!-- Update team positions here -->
+|team_order=COQ, UC, OHI, UCH, AUD, PAL, CSL, CC, HUA, ÑUB, LIM, ULC, DLS, EVE, IQQ, UE
+
+<!-- Update team qualifications here (defined below) -->
+|result1=CLGS |result2=CLGS |result3=CL2S |result4=CS |result5=CS |result6=CS |result7=CS |result9=CL-CC |result15=R |result16=R
+
+<!-- Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter) -->
+|update=complete
+|win_AUD=16|draw_AUD=4 |loss_AUD=10|gf_AUD=51|ga_AUD=43
+|win_CSL=14|draw_CSL=5 |loss_CSL=11|gf_CSL=38|ga_CSL=38
+|win_CC=12 |draw_CC=8  |loss_CC=10 |gf_CC=46 |ga_CC=36
+|win_COQ=23|draw_COQ=6 |loss_COQ=1 |gf_COQ=49|ga_COQ=17|status_COQ=C
+|win_IQQ=6 |draw_IQQ=6 |loss_IQQ=18|gf_IQQ=34|ga_IQQ=60|status_IQQ=R
+|win_DLS=7 |draw_DLS=6 |loss_DLS=17|gf_DLS=32|ga_DLS=52
+|win_LIM=8 |draw_LIM=7 |loss_LIM=15|gf_LIM=36|ga_LIM=43
+|win_EVE=6 |draw_EVE=8 |loss_EVE=16|gf_EVE=27|ga_EVE=44
+|win_HUA=12|draw_HUA=7 |loss_HUA=11|gf_HUA=43|ga_HUA=42
+|win_ÑUB=8 |draw_ÑUB=9 |loss_ÑUB=13|gf_ÑUB=31|ga_ÑUB=40
+|win_OHI=16|draw_OHI=8 |loss_OHI=6 |gf_OHI=43|ga_OHI=34
+|win_PAL=14|draw_PAL=7 |loss_PAL=9 |gf_PAL=42|ga_PAL=31
+|win_UE=6  |draw_UE=3  |loss_UE=21 |gf_UE=33 |ga_UE=58 |status_UE=R
+|win_ULC=8 |draw_ULC=5 |loss_ULC=17|gf_ULC=28|ga_ULC=39
+|win_UC=17 |draw_UC=7  |loss_UC=6  |gf_UC=44 |ga_UC=26
+|win_UCH=17|draw_UCH=4 |loss_UCH=9 |gf_UCH=58|ga_UCH=32
+
+<!-- Team definitions (wikilinks in table) -->
+|name_AUD=[[Audax Italiano]]
+|name_CSL=[[C.D. Cobresal|Cobresal]]
+|name_CC=[[Colo-Colo]]
+|name_COQ=[[Coquimbo Unido]]
+|name_IQQ=[[Deportes Iquique]]
+|name_DLS=[[Deportes La Serena]]
+|name_LIM=[[Deportes Limache]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato FC|Huachipato]]
+|name_ÑUB=[[Ñublense]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_UE=[[Unión Española]]
+|name_ULC=[[Unión La Calera]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+<!-- Table settings and rules -->
+|show_limit=5
+|class_rules=1) Points, 2) Playoff game (only if needed to decide championship between two teams), 3) Goal difference, 4) Matches won, 5) Goals for, 6) Away goals for, 7) Red cards, 8) Yellow cards, 9) Drawing of lots.
+
+<!-- Qualification column definitions -->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for [[2026 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_CL2S=green2 |text_CL2S={{nowrap|Qualification for [[2026 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CL-CC=green2 |text_CL-CC={{nowrap|Qualification for [[2026 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CS=blue1    |text_CS=Qualification for [[2026 Copa Sudamericana#First stage|Copa Sudamericana first stage]]
+|col_R=red1      |text_R=Relegation to [[Primera B de Chile|Primera B]]
+|status_text_X=Assured of Copa Sudamericana, but may still qualify for Copa Libertadores
+|note_res_CL-CC=Huachipato qualified for the Copa Libertadores second stage by winning the [[2025 Copa Chile]].
+}}</onlyinclude>
+
+==Results==
+{{#invoke:Sports results|main
+|update=complete
+|source=[https://www.campeonatochileno.cl/ligas/liga-de-primera-itau/ Campeonato Chileno], [https://www.soccerway.com/chile/liga-de-primera-2025/fixtures/ Soccerway]
+|matches_style=FBR
+
+|team1=AUD |team2=CSL |team3=CC |team4=COQ |team5=IQQ |team6=DLS |team7=LIM |team8=EVE |team9=HUA |team10=ÑUB |team11=OHI |team12=PAL |team13=UE |team14=ULC |team15=UC |team16=UCH
+
+|name_AUD=[[Audax Italiano]]
+|name_CSL=[[C.D. Cobresal|Cobresal]]
+|name_CC=[[Colo-Colo]]
+|name_COQ=[[Coquimbo Unido]]
+|name_IQQ=[[Deportes Iquique]]
+|name_DLS=[[Deportes La Serena]]
+|name_LIM=[[Deportes Limache]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato FC|Huachipato]]
+|name_ÑUB=[[Ñublense]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_UE=[[Unión Española]]
+|name_ULC=[[Unión La Calera]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH={{nowrap|[[Club Universidad de Chile|Universidad de Chile]]}}
+
+|match_AUD_CSL=1–2
+|match_AUD_CC=2–1
+|match_AUD_COQ=0–1
+|match_AUD_IQQ=4–2
+|match_AUD_DLS=2–1
+|match_AUD_LIM=3–1
+|match_AUD_EVE=2–0
+|match_AUD_HUA=4–3
+|match_AUD_ÑUB=1–0
+|match_AUD_OHI=1–0
+|match_AUD_PAL=1–1
+|match_AUD_UE=2–0
+|match_AUD_ULC=4–3
+|match_AUD_UC=1–1
+|match_AUD_UCH=1–1
+
+|match_CSL_AUD=0–1
+|match_CSL_CC=3–0
+|match_CSL_COQ=1–2
+|match_CSL_IQQ=2–1
+|match_CSL_DLS=3–1
+|match_CSL_LIM=3–1
+|match_CSL_EVE=1–2
+|match_CSL_HUA=3–2
+|match_CSL_ÑUB=1–1
+|match_CSL_OHI=0–0
+|match_CSL_PAL=2–1
+|match_CSL_UE=1–0
+|match_CSL_ULC=1–0
+|match_CSL_UC=1–1
+|match_CSL_UCH=2–1
+
+|match_CC_AUD=1–2
+|match_CC_CSL=4–0
+|match_CC_COQ=2–0
+|match_CC_IQQ=4–0
+|match_CC_DLS=2–1
+|match_CC_LIM=2–2
+|match_CC_EVE=2–0
+|match_CC_HUA=2–2
+|match_CC_ÑUB=2–2
+|match_CC_OHI=0–1
+|match_CC_PAL=1–1
+|match_CC_UE=4–1
+|match_CC_ULC=4–1
+|match_CC_UC=[[Colo Colo–Universidad Católica rivalry|1–4]]
+|match_CC_UCH=[[Chilean Superclásico|1–0]]
+
+|match_COQ_AUD=2–1
+|match_COQ_CSL=1–1
+|match_COQ_CC=1–0
+|match_COQ_IQQ=4–1
+|match_COQ_DLS=2–1
+|match_COQ_LIM=2–1
+|match_COQ_EVE=2–1
+|match_COQ_HUA=0–0
+|match_COQ_ÑUB=2–1
+|match_COQ_OHI=2–0
+|match_COQ_PAL=0–0
+|match_COQ_UE=4–2
+|match_COQ_ULC=2–0
+|match_COQ_UC=1–0
+|match_COQ_UCH=1–0
+
+|match_IQQ_AUD=1–0
+|match_IQQ_CSL=2–1
+|match_IQQ_CC=2–2
+|match_IQQ_COQ=0–3
+|match_IQQ_DLS=1–2
+|match_IQQ_LIM=2–1
+|match_IQQ_EVE=1–2
+|match_IQQ_HUA=3–0
+|match_IQQ_ÑUB=0–2
+|match_IQQ_OHI=2–3
+|match_IQQ_PAL=1–3
+|match_IQQ_UE=0–4
+|match_IQQ_ULC=0–1
+|match_IQQ_UC=2–2
+|match_IQQ_UCH=2–3
+
+|match_DLS_AUD=2–1
+|match_DLS_CSL=0–2
+|match_DLS_CC=1–3
+|match_DLS_COQ=2–4
+|match_DLS_IQQ=2–1
+|match_DLS_LIM=1–1
+|match_DLS_EVE=2–1
+|match_DLS_HUA=0–2
+|match_DLS_ÑUB=1–1
+|match_DLS_OHI=3–3
+|match_DLS_PAL=0–3
+|match_DLS_UE=1–0
+|match_DLS_ULC=1–0
+|match_DLS_UC=0–1
+|match_DLS_UCH=1–1
+
+|match_LIM_AUD=4–0
+|match_LIM_CSL=2–0
+|match_LIM_CC=1–0
+|match_LIM_COQ=1–2
+|match_LIM_IQQ=2–0
+|match_LIM_DLS=1–0
+|match_LIM_EVE=1–1
+|match_LIM_HUA=2–3
+|match_LIM_ÑUB=0–1
+|match_LIM_OHI=2–2
+|match_LIM_PAL=0–1
+|match_LIM_UE=1–0
+|match_LIM_ULC=0–1
+|match_LIM_UC=0–1
+|match_LIM_UCH=2–0
+
+|match_EVE_AUD=1–1
+|match_EVE_CSL=2–2
+|match_EVE_CC=1–1
+|match_EVE_COQ=0–0
+|match_EVE_IQQ=0–1
+|match_EVE_DLS=3–1
+|match_EVE_LIM=0–0
+|match_EVE_HUA=4–1
+|match_EVE_ÑUB=1–2
+|match_EVE_OHI=0–1
+|match_EVE_PAL=1–2
+|match_EVE_UE=0–0
+|match_EVE_ULC=1–1
+|match_EVE_UC=0–3
+|match_EVE_UCH=2–0
+
+|match_HUA_AUD=2–1
+|match_HUA_CSL=0–1
+|match_HUA_CC=2–1
+|match_HUA_COQ=0–1
+|match_HUA_IQQ=1–1
+|match_HUA_DLS=3–1
+|match_HUA_LIM=4–0
+|match_HUA_EVE=4–0
+|match_HUA_ÑUB=0–1
+|match_HUA_OHI=2–1
+|match_HUA_PAL=2–2
+|match_HUA_UE=2–1
+|match_HUA_ULC=1–0
+|match_HUA_UC=0–0
+|match_HUA_UCH=1–0
+
+|match_ÑUB_AUD=2–3
+|match_ÑUB_CSL=5–0
+|match_ÑUB_CC=0–1
+|match_ÑUB_COQ=0–0
+|match_ÑUB_IQQ=1–1
+|match_ÑUB_DLS=2–0
+|match_ÑUB_LIM=1–1
+|match_ÑUB_EVE=1–0
+|match_ÑUB_HUA=0–1
+|match_ÑUB_OHI=0–1
+|match_ÑUB_PAL=1–0
+|match_ÑUB_UE=1–2
+|match_ÑUB_ULC=1–1
+|match_ÑUB_UC=1–1
+|match_ÑUB_UCH=2–2
+
+|match_OHI_AUD=3–2
+|match_OHI_CSL=1–0
+|match_OHI_CC=1–1
+|match_OHI_COQ=0–1
+|match_OHI_IQQ=2–2
+|match_OHI_DLS=1–1
+|match_OHI_LIM=3–1
+|match_OHI_EVE=1–0
+|match_OHI_HUA=0–0
+|match_OHI_ÑUB=4–2
+|match_OHI_PAL=1–0
+|match_OHI_UE=1–0
+|match_OHI_ULC=1–0
+|match_OHI_UC=2–0
+|match_OHI_UCH=0–1
+
+|match_PAL_AUD=0–2
+|match_PAL_CSL=2–1
+|match_PAL_CC=0–0
+|match_PAL_COQ=1–2
+|match_PAL_IQQ=2–0
+|match_PAL_DLS=2–1
+|match_PAL_LIM=2–1
+|match_PAL_EVE=2–1
+|match_PAL_HUA=2–2
+|match_PAL_ÑUB=2–0
+|match_PAL_OHI=1–2
+|match_PAL_UE=1–0
+|match_PAL_ULC=1–0
+|match_PAL_UC=1–1
+|match_PAL_UCH=2–3
+
+|match_UE_AUD=3–4
+|match_UE_CSL=0–1
+|match_UE_CC=1–2
+|match_UE_COQ=0–2
+|match_UE_IQQ=2–2
+|match_UE_DLS=1–0
+|match_UE_LIM=2–2
+|match_UE_EVE=0–3
+|match_UE_HUA=4–2
+|match_UE_ÑUB=3–0
+|match_UE_OHI=2–4
+|match_UE_PAL=0–3
+|match_UE_ULC=3–1
+|match_UE_UC=1–2
+|match_UE_UCH=0–2
+
+|match_ULC_AUD=1–0
+|match_ULC_CSL=2–1
+|match_ULC_CC=0–1
+|match_ULC_COQ=0–1
+|match_ULC_IQQ=1–2
+|match_ULC_DLS=1–1
+|match_ULC_LIM=0–1
+|match_ULC_EVE=1–0
+|match_ULC_HUA=1–0
+|match_ULC_ÑUB=3–0
+|match_ULC_OHI=2–2
+|match_ULC_PAL=1–2
+|match_ULC_UE=4–0
+|match_ULC_UC=1–1
+|match_ULC_UCH=0–4
+
+|match_UC_AUD=3–1
+|match_UC_CSL=2–1
+|match_UC_CC=[[Colo Colo–Universidad Católica rivalry|2–0]]
+|match_UC_COQ=0–3
+|match_UC_IQQ=1–0
+|match_UC_DLS=1–3
+|match_UC_LIM=2–1
+|match_UC_EVE=6–0
+|match_UC_HUA=1–0
+|match_UC_ÑUB=1–0
+|match_UC_OHI=0–2
+|match_UC_PAL=2–1
+|match_UC_UE=2–0
+|match_UC_ULC=2–1
+|match_UC_UCH=[[Clásico Universitario|1–0]]
+
+|match_UCH_AUD=1–3
+|match_UCH_CSL=0–1
+|match_UCH_CC=[[Chilean Superclásico|2–1]]
+|match_UCH_COQ=1–1
+|match_UCH_IQQ=3–1
+|match_UCH_DLS=3–1
+|match_UCH_LIM=4–3
+|match_UCH_EVE=2–0
+|match_UCH_HUA=5–1
+|match_UCH_ÑUB=5–0
+|match_UCH_OHI=6–0
+|match_UCH_PAL=2–1
+|match_UCH_UE=4–1
+|match_UCH_ULC=1–0
+|match_UCH_UC=[[Clásico Universitario|1–0]]
+}}
+
+==Top scorers==
+{| class="wikitable" border="1"
+|-
+! Rank
+! Player
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|CHI}} [[Fernando Zampedri]]
+|Universidad Católica
+| align=center | 16
+|-
+| align=center | 2
+|{{flagicon|CHI}} [[Leonardo Valencia]]
+|Audax Italiano
+| align=center | 15
+|-
+| rowspan=4 align=center | 3
+|{{flagicon|CHI}} [[Daniel Castro (footballer)|Daniel Castro]]
+|Deportes Limache
+| rowspan=4 align=center | 12
+|-
+|{{flagicon|URU}} [[Diego Coelho]]
+|Cobresal
+|-
+|{{flagicon|ARG}} [[Lucas Di Yorio]]
+|Universidad de Chile
+|-
+|{{flagicon|ARG}} [[Lionel Altamirano]]
+|Huachipato
+|-
+| rowspan=5 align=center | 7
+|{{flagicon|CHI}} [[Jeisson Vargas]]
+|Deportes La Serena
+| rowspan=5 align=center | 11
+|-
+|{{flagicon|ARG}} [[Javier Correa (footballer)|Javier Correa]]
+|Colo-Colo
+|-
+|{{flagicon|CHI}} [[Álvaro Ramos (footballer)|Álvaro Ramos]]
+|Deportes Iquique
+|-
+|{{flagicon|CHI}} [[Pablo Aránguiz]]
+|Unión Española
+|-
+|{{flagicon|ARG}} [[Sebastián Sáez]]
+|Unión La Calera
+|}
+
+<small>Source: [https://www.besoccer.com/competition/rankings/primera_chile_one_league/2025/top-scorers Besoccer]</small>
+
+==Attendances==
+{|class="wikitable sortable" style="text-align: center;"
+!width=25| Rank
+!width=200| Club
+! Average attendance<ref>https://www.worldfootball.net/competition/co98/chile-primera-division/se84023/2025/attendance/</ref>
+|-
+| 1 || align="left"| Universidad de Chile || 29,632
+|-
+| 2 || align="left"| Colo-Colo || 24,332
+|-
+| 3 || align="left"| Universidad Católica || 10,787
+|-
+| 4 || align="left"| Coquimbo Unido || 7,786
+|-
+| 5 || align="left"| Ñublense || 4,821
+|-
+| 6 || align="left"| Everton || 4,803
+|-
+| 7 || align="left"| Deportes Iquique || 4,097
+|-
+| 8 || align="left"| O'Higgins || 3,520
+|-
+| 9 || align="left"| Unión Española || 3,115
+|-
+| 10 || align="left"| Deportes La Serena || 3,065
+|-
+| 11 || align="left"| Audax Italiano || 2,883
+|-
+| 12 || align="left"| Huachipato || 2,708
+|-
+| 13 || align="left"| Deportes Limache || 2,254
+|-
+| 14 || align="left"| Unión La Calera || 1,962
+|-
+| 15 || align="left"| Palestino || 1,832
+|-
+| 16 || align="left"| Cobresal || 611
+|}
+
+==See also==
+*[[2025 Primera B de Chile]]
+*[[2025 Copa Chile]]
+*[[2025 Supercopa de Chile]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.campeonatochileno.cl/ligas/liga-de-primera-itau/ Primera División on ANFP's website] {{in lang|es}}
+
+{{Chilean Primera División}}
+{{2025 in Chilean football}}
+{{2025 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2025 Liga de Primera}}
+[[Category:Primera División de Chile seasons]]
+[[Category:2025 in Chilean football|1]]
+[[Category:2025 in South American football leagues|Chile]]

@@ -1,0 +1,206 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 30 May 1941 – 8 November 1941
+|champions=[[Colo-Colo]] (3rd title)
+|relegated=
+|matches=90
+|goals=407
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= José Profetta<br />(19 goals)
+|biggest_home_win= {{nowrap|[[Audax Italiano]] 6–1 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(15 June)}}<br />{{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 6–1 [[Santiago National|Santiago National J.]]<br />(27 July)}}
+|biggest_away_win= 
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=320,029
+|average_attendance=3,636
+|prev_season=[[1940 Primera División de Chile|1940]]
+|next_season=[[1942 Primera División de Chile|1942]]
+}}
+The '''1941 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 9th season. [[Colo-Colo]] was the tournament’s champion, winning its 3rd title.<ref>{{cite web |url =http://www.colocolo.cl/historicos/a1941/ |title = 1941: Otra vez, invictos | publisher = Colocolo.cl | access-date = 28 February 2018}}</ref>
+
+[[File:Colo-Colo en 1941, Estadio, 1946-06-15 (161).jpg|thumb|Colo-Colo's 1941 champion team]]
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNJ]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|3–1
+|0–3
+|1–0
+|2–2
+|2–3
+|3–1
+|6–2
+|6–1
+|4–1
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|3–1
+|bgcolor="#CCCCCC"|
+|0–1
+|2–5
+|3–3
+|2–2
+|2–1
+|2–5
+|4–5
+|1–5
+|-
+!<small>[[Colo-Colo]]</small>
+|3–3
+|<ref name="np1">Not played</ref>
+|bgcolor="#CCCCCC"|
+|3–1
+|5–1
+|2–2
+|6–3
+|2–2
+|5–1
+|2–1
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|3–2
+|1–3
+|1–5
+|bgcolor="#CCCCCC"|
+|2–0
+|2–3
+|2–3
+|1–4
+|2–3
+|4–2
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|0–3
+|2–1
+|2–2
+|5–1
+|bgcolor="#CCCCCC"|
+|2–2
+|4–1
+|1–3
+|3–2
+|4–2
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|1–1
+|5–4
+|0–3
+|2–0
+|2–2
+|bgcolor="#CCCCCC"|
+|2–0
+|4–2
+|4–2
+|3–1
+|-
+!<small>[[Santiago National|S. National J.]]</small>
+|1–1
+|5–4
+|2–3
+|5–3
+|1–1
+|4–1
+|bgcolor="#CCCCCC"|
+|1–1
+|3–4
+|1–6
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|2–2
+|4–2
+|0–3
+|<ref name="np2">Not played</ref>
+|1–5
+|5–3
+|1–1
+|bgcolor="#CCCCCC"|
+|4–2
+|4–1
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|4–8
+|1–0
+|2–3
+|1–2
+|4–3
+|3–1
+|3–1
+|2–0
+|bgcolor="#CCCCCC"|
+|2–1
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|4–3
+|4–2
+|2–4
+|0–1
+|0–1
+|0–2
+|1–2
+|3–3
+|3–2
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=SMO|name_SMO=[[Santiago Morning]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team5=UES|name_UES=[[Unión Española]]
+|team6=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team7=SNA|name_SNA=[[Santiago National|Santiago National Juventus]]
+|team8=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team9=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team10=BAD|name_BAD=[[Bádminton F.C.|Badminton]]
+|win_COL=13|draw_COL=4|loss_COL=0|gf_COL=59|ga_COL=27
+|win_SMO=8|draw_SMO=6|loss_SMO=4|gf_SMO=38|ga_SMO=34
+|win_AUD=8|draw_AUD=5|loss_AUD=5|gf_AUD=51|ga_AUD=35
+|win_MAG=7|draw_MAG=6|loss_MAG=5|gf_MAG=41|ga_MAG=37
+|win_UES=7|draw_UES=5|loss_UES=5|gf_UES=43|ga_UES=41
+|win_UCA=9|draw_UCA=0|loss_UCA=9|gf_UCA=40|ga_UCA=49
+|win_SNA=5|draw_SNA=4|loss_SNA=9|gf_SNA=36|ga_SNA=48
+|win_GCR=6|draw_GCR=0|loss_GCR=11|gf_GCR=31|ga_GCR=44
+|win_UCH=5|draw_UCH=1|loss_UCH=12|gf_UCH=37|ga_UCH=45
+|win_BAD=3|draw_BAD=3|loss_BAD=11|gf_BAD=33|ga_BAD=49
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile]]<br />1941 champions|[[Colo-Colo]]|3rd}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} José Profetta||[[Santiago National]]||'''19'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile41.html RSSSF Chile 1941]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1941 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1941 in Chilean football|Primera]]
+[[Category:1941 in South American football leagues|Chile]]

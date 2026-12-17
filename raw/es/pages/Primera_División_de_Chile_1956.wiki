@@ -1,0 +1,171 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1956
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = {{fecha|5|5|1956}}
+|fecha de cierre = {{fecha|18|11|1956}}
+|edición = 24.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' (7)
+|subcampeón = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|participantes = 14 equipos
+|goleador = {{bandera|CHI|tamaño=15px}} [[Guillermo Villarroel Muñoz|Guillermo Villarroel]] ([[Club Deportivo O'Higgins|O'Higgins]]) (19 goles)
+|descendidos = [[Club de Deportes Santiago Morning|Santiago Morning]]
+|anterior = [[Primera División de Chile 1955|1955]]
+|actual = 1956
+|siguiente = [[Primera División de Chile 1957|1957]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1956''' fue la 24.º edición de la máxima categoría del [[fútbol]] de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 5 de mayo y terminó el 18 de noviembre de 1956.
+
+Contó con la participación de catorce equipos, que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]].
+
+El campeón del torneo fue [[Club Social y Deportivo Colo-Colo|Colo-Colo]], que logró su séptimo título de la categoría.<ref>{{cita noticia|título=¡Colo Colo, siete veces campeón!|url=https://arpa.udp.cl/index.php/la-nacion-5-de-noviembre-de-1956|fechaacceso=28 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=5 de noviembre de 1956|página=1}}</ref>
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1956|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''14.º'''
+|'''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1955|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[San Luis de Quillota|San Luis]]
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[San Luis de Quillota|San Luis]]
+|[[Quillota]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile56.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=9|empates_AUD=8|perdidos_AUD=9|gf_AUD=40|gc_AUD=41
+|ganados_COL=17|empates_COL=4|perdidos_COL=5|gf_COL=60|gc_COL=34
+|ganados_EVE=8|empates_EVE=11|perdidos_EVE=7|gf_EVE=49|gc_EVE=47
+|ganados_FER=5|empates_FER=9|perdidos_FER=12|gf_FER=33|gc_FER=51
+|ganados_GRE=6|empates_GRE=11|perdidos_GRE=9|gf_GRE=34|gc_GRE=39
+|ganados_MAG=9|empates_MAG=11|perdidos_MAG=6|gf_MAG=44|gc_MAG=39
+|ganados_OHI=8|empates_OHI=10|perdidos_OHI=8|gf_OHI=41|gc_OHI=43
+|ganados_PAL=10|empates_PAL=5|perdidos_PAL=11|gf_PAL=52|gc_PAL=52
+|ganados_RAN=11|empates_RAN=9|perdidos_RAN=6|gf_RAN=39|gc_RAN=31
+|ganados_SLU=6|empates_SLU=7|perdidos_SLU=13|gf_SLU=28|gc_SLU=35
+|ganados_SMO=6|empates_SMO=5|perdidos_SMO=15|gf_SMO=36|gc_SMO=56
+|ganados_SWA=12|empates_SWA=9|perdidos_SWA=5|gf_SWA=44|gc_SWA=32
+|ganados_UCH=8|empates_UCH=5|perdidos_UCH=13|gf_UCH=38|gc_UCH=45
+|ganados_UNI=12|empates_UNI=6|perdidos_UNI=8|gf_UNI=48|gc_UNI=41
+
+|orden_equipo= COL, SWA, RAN, UNI, MAG, EVE, AUD, OHI, PAL, GRE, UCH, SLU, FER, SMO
+
+|estado_COL=C
+|estado_SMO=D
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1957|Segunda División]]
+
+|resultado1=C|resultado14=D
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Bianco e Nero.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+|-
+|align=center|'''{{Ord|7.|mo}} título'''
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1956|Segunda División 1956]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile56.html RSSSF Chile 1956]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1955|1955]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1956
+| sucesor = [[Primera División de Chile 1957|1957]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1956]]
+[[Categoría:Temporada 1956 de fútbol en Chile|1]]

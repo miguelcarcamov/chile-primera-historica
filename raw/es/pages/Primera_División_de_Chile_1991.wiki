@@ -1,0 +1,647 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1991
+|tipo = LIX Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1991
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 27 de abril de 1991<br>22 de diciembre de 1991
+|edición = 59º
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1990]]
+|actual = Primera División de Chile 1991
+|siguiente = [[Primera División de Chile 1992]]
+|página web = https://www.anfp.cl
+|primero = [[Archivo:Bianco e Nero.svg|20px]] [[Colo-Colo ]]
+|segundo = [[File:Nero e Giallo (Quadrati).svg|20px]] [[Coquimbo Unido]]
+|tercero = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|cuarto =  [[Archivo:600px Celeste.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|mayor_anotador = {{Bandera|Chile}} [[Rubén Martínez Núñez|Rubén Martínez]] de [[Club Social y Deportivo Colo-Colo|Colo-Colo]] (23 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes = 1.759.454{{harvnp|Marín Méndez|1995|p = 297}} (7.331 por partido)
+|participantes = 16
+|partidos = 240
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 658 (2,74 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]<br>[[Archivo:600px bisection vertical striped HEX-0B6238 White.svg|18px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+}}
+El '''Campeonato Nacional de [[Primera División de Chile|Primera División]] de 1991''' fue la 59ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]].
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 16 equipos, entre los que finalmente se consagró campeón [[Club Social y Deportivo Colo-Colo|Colo-Colo]], club que obtuvo el décimo octavo título en su historia y el tercero de manera consecutiva, igualando, de esta forma, lo hecho por [[Club Deportivo Magallanes|Magallanes]], entre los años 1933 y 1935. Además, el dato curioso es que en ese mismo año, [[Club Social y Deportivo Colo-Colo|Colo-Colo]] obtuvo la [[Copa Libertadores 1991]], siendo el único título de Copa Libertadores de América para el Fútbol Chileno y ese motivo, hizo que el subcampeón del torneo nacional [[Coquimbo Unido]], obtuvo un cupo directo para la [[Copa Libertadores 1992]], por lo que Chile tuvo 3 cupos directos para dicho certamen.<ref>{{Cita web|url=https://asifuch.cl/a-30-anos-del-subcampeonato-de-coquimbo-unido/|título=A 30 años del subcampeonato de Coquimbo Unido|fechaacceso=2023-02-07|apellido=Fernández|nombre=Felipe|fecha=2021-12-22|sitioweb=[[Asociación de Investigadores e Investigadoras del Fútbol Chileno]] |idioma=es}}</ref>
+
+En la parte baja de la tabla de posiciones, descendieron a [[Primera B de Chile|Segunda División]] [[Club Deportivo Provincial Osorno|Provincial Osorno]] y [[Club de Deportes Santiago Wanderers|Santiago Wanderers]].
+== Ascensos y descensos ==
+<center>
+{|
+|- style="vertical-align: top"
+|
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{creciente}} Ascendidos de la [[Segunda División de Chile 1990]]
+|- style="background: #ACE1AF" 
+|align=center|'''1°
+|'''[[Club Deportivo Provincial Osorno|Provincial Osorno]] 
+|- style="background: #ACE1AF" 
+|align=center|'''2°
+|'''[[Coquimbo Unido]]
+|- style="background: #CCFFCC"
+|align=center|'''[[Primera División de Chile 1990#Liguilla de Promoción|LIG.]]
+|'''[[Deportes Antofagasta]]{{refn|group=n.|name=DES|A comienzos de ese año, Naval fue disuelto por la [[Armada de Chile]], por lo que perdió su cupo en la Primera División y en el fútbol profesional y su cupo fue ocupado por Deportes Antofagasta, que fue el tercero de la liguilla de promoción 1990.}}
+|}
+
+</td><td valign=top>
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{decreciente}} Descendidos en la [[Primera División de Chile 1990|temporada 1990]]
+|- style="background: #FF8888" 
+|align=center|'''15º
+|'''[[Deportes Iquique]]
+|- style="background: #FF8888" 
+|align=center|'''16º
+|'''[[Club Deportivo Huachipato|Huachipato]]
+|- style="background: #FFCCCC"
+|align=center|'''[[Primera División de Chile 1990#Liguilla de Promoción|LIG.]]
+|'''[[Club de Deportes Naval de Talcahuano|Naval]]{{refn|group=n.|name=DES}}
+|}
+|}
+</center>
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 5
+|align=center| [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 2
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] y [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 2
+|align=center| [[Coquimbo Unido]] y [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 2
+|align=center| [[Club Deportes Concepción|Deportes Concepción]] y [[Club Deportivo Arturo Fernandez Vial]]
+|-
+|[[Archivo:Flag of Atacama, Chile.svg|25x25px|border|link=]] [[Región de Atacama|Atacama]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobresal|Cobresal]]
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Archivo:Flag of Los Lagos Region, Chile.svg|25x25px|border|link=]] [[Región de Los Lagos|Los Lagos]]
+|align=center| 1
+|align=center| [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|-
+|}
+</center>
+
+== Tabla de posiciones ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo Colo]]
+|nombre_COQ=[[Coquimbo Unido]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_FVI=[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_CON=[[Club Deportes Concepción|Deportes Concepción]]
+|nombre_ANT=[[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_UES=[[Unión Española]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_OSO=[[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+
+<!-- Estadísticas -->
+|ganados_COL=18|empates_COL=8 |perdidos_COL=4 |gf_COL=57|gc_COL=25 <!-- Colo Colo -->
+|ganados_COQ=15|empates_COQ=9 |perdidos_COQ=6 |gf_COQ=41|gc_COQ=31 <!-- Coquimbo Unido -->
+|ganados_UCA=16|empates_UCA=6 |perdidos_UCA=8 |gf_UCA=54|gc_UCA=38 <!-- Universidad Católica -->
+|ganados_OHI=15|empates_OHI=7 |perdidos_OHI=8 |gf_OHI=50|gc_OHI=33 <!-- O'Higgins -->
+|ganados_FVI=13|empates_FVI=6 |perdidos_FVI=11|gf_FVI=28|gc_FVI=33 <!-- Fernández Vial -->
+|ganados_CLO=13|empates_CLO=5 |perdidos_CLO=12|gf_CLO=57|gc_CLO=40 <!-- Cobreloa -->
+|ganados_CON=11|empates_CON=9 |perdidos_CON=10|gf_CON=43|gc_CON=49 <!-- Deportes Concepción -->
+|ganados_ANT=8 |empates_ANT=13|perdidos_ANT=9 |gf_ANT=22|gc_ANT=24 <!-- Deportes Antofagasta -->
+|ganados_PAL=7 |empates_PAL=15|perdidos_PAL=8 |gf_PAL=39|gc_PAL=43 <!-- Palestino -->
+|ganados_SER=11|empates_SER=6 |perdidos_SER=13|gf_SER=42|gc_SER=56 <!-- Deportes La Serena -->
+|ganados_CSL=8 |empates_CSL=11|perdidos_CSL=11|gf_CSL=43|gc_CSL=35 <!-- Cobresal -->
+|ganados_UES=10|empates_UES=7 |perdidos_UES=13|gf_UES=50|gc_UES=49 <!-- Unión Española -->
+|ganados_EVE=10|empates_EVE=7 |perdidos_EVE=13|gf_EVE=35|gc_EVE=39 <!-- Everton -->
+|ganados_UCH=7 |empates_UCH=9 |perdidos_UCH=14|gf_UCH=36|gc_UCH=39 <!-- Universidad de Chile -->
+|ganados_OSO=5 |empates_OSO=9 |perdidos_OSO=16|gf_OSO=35|gc_OSO=66 <!-- Provincial Osorno -->
+|ganados_SWA=3 |empates_SWA=13|perdidos_SWA=14|gf_SWA=26|gc_SWA=58 <!-- Santiago Wanderers -->
+
+<!-- Ubicaciones -->
+|orden_equipo= COL, COQ, UCA, OHI, FVI, CLO, CON, ANT, PAL, SER, CSL, UES, EVE, UCH, OSO, SWA
+
+<!-- Notas -->
+|estado_COL=C
+
+<!-- Colores -->
+|color_CHA = #FFD700
+|color_LIB = #ACE1AF
+|color_PRE = #D0F0C0
+|color_PRO = #FFCCCC
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado2  = LIB
+|resultado3  = PRE
+|resultado4  = PRE
+|resultado5  = PRE
+|resultado6  = PRE
+|resultado7  = PRE
+|resultado8  = PRE
+|resultado13 = PRO
+|resultado14 = PRO
+|resultado15 = REL
+|resultado16 = REL
+
+|nota_COQ= {{small|[[Coquimbo Unido]] clasificó a la [[Copa Libertadores 1992]], debido a que [[Club Social y Deportivo Colo-Colo|Colo-Colo]] ganó la [[Copa Libertadores 1991]].}}
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFD700|border=white|Campeón. Clasifica a la [[Copa Libertadores 1992]].}}
+{{Leyenda|#ACE1AF|border=white|Clasifica a la Copa Libertadores 1992.}}
+{{Leyenda|#D0F0C0|border=white|Clasifica a la [[Liguilla Pre-Libertadores 1991 (Chile)|Liguilla Pre-Libertadores]].}}
+{{Leyenda|#FFCCCC|border=white|Juega la Liguilla de promoción.}}
+{{Leyenda|#F08080|border=white|Desciende a la [[Segunda División de Chile 1992|Segunda División]].}}
+
+== Campeón ==
+{| cellspacing="0" width="100%"
+|-
+| align=center| 
+|-
+| align="center" |'''Tricampeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]<br> 18.º título
+|-
+| align=center width=500|[[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]]
+|}
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores (Chile) 1991}}
+=== Pre-Liguilla Libertadores ===
+
+{| class="wikitable center" style="text-align:center"
+! Equipo Ida
+! Equipo Vuelta
+! Resultado Ida
+! Resultado Vuelta
+! Resultado Global
+|- 
+|'''[[Club de Deportes Antofagasta|Deportes Antofagasta]]'''
+|[[Club de Deportes Cobreloa|Cobreloa]]
+| 0-0 
+| 3-1 
+|'''3-1''' 
+|- 
+|'''[[Club Deportes Concepción|Deportes Concepción]]'''
+|[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|1-0 
+|2-2
+|'''3-2'''
+|-  
+|'''[[Club Deportivo O'Higgins|O'Higgins]]'''
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]{{refn|group=n.|name=UC|Universidad Católica clasifica a la Liguilla Pre - Libertadores como mejor perdedor debido a su posición en la tabla.}}
+|1-0
+|1-1
+|'''2-1'''
+|}
+=== Liguilla Pre-Libertadores ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_ANT=[[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|nombre_CON=[[Club Deportes Concepción|Deportes Concepción]]
+
+<!-- Estadísticas -->
+|ganados_UCA=3|empates_UCA=0|perdidos_UCA=0|gf_UCA=8|gc_UCA=2 <!-- Universidad Católica -->
+|ganados_OHI=1|empates_OHI=1|perdidos_OHI=1|gf_OHI=2|gc_OHI=3 <!-- O'Higgins -->
+|ganados_ANT=1|empates_ANT=0|perdidos_ANT=2|gf_ANT=3|gc_ANT=4 <!-- Deportes Antofagasta -->
+|ganados_CON=0|empates_CON=1|perdidos_CON=2|gf_CON=2|gc_CON=6 <!-- Deportes Concepción -->
+
+<!-- Ubicaciones -->
+|orden_equipo= UCA, OHI, ANT, CON
+
+<!-- Colores -->
+|color_LIB = #ACE1AF
+|color_CCO = #D0F0C0
+
+<!-- Claves -->
+|resultado1 = LIB
+|resultado2 = CCO
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Copa Libertadores 1992]].}}
+{{Leyenda|#D0F0C0|border=white|Clasifica a la [[Copa Conmebol 1992]].}}
+
+{| class="wikitable center" style="text-align:center"
+!colspan=10 align=center|Liguilla Pre-Libertadores
+|- align=center bgcolor=#D0E7FF style="color:black;"
+! Fecha
+! Lugar
+! Local
+! Resultado
+! Visita
+|- 
+!colspan=6|Fecha 1
+|-
+| rowspan="2" |{{fecha|2|1|1992}}
+| rowspan="2" |Estadio Nacional, Santiago
+|bgcolor=#def|'''Universidad Católica'''
+|3-1
+|Deportes Concepción
+|-align=center
+|bgcolor=#def|'''O'Higgins'''
+|1-0
+|Deportes Antofagasta
+|-
+!colspan=6|Fecha 2
+|-
+| rowspan="2" |{{fecha|4|1|1992}}
+| rowspan="2" |Estadio Nacional, Santiago
+|Deportes Concepción
+|bgcolor=#def|'''1-1'''
+|O'Higgins
+|-
+|bgcolor=#def|'''Universidad Católica'''
+|3-1
+|Deportes Antofagasta
+|-
+!colspan=6|Fecha 3
+|-
+| rowspan="2" |{{fecha|6|1|1992}}
+| rowspan="2" |Estadio Nacional, Santiago
+|bgcolor=#def|'''Deportes Concepción'''
+|2-0
+|Deportes Antofagasta
+|-
+|bgcolor=#def|'''Universidad Católica'''
+|2-0
+|O'Higgins
+|}
+
+== Liguilla de Promoción ==
+Los 4 equipos que participaron en esa liguilla, tenían que jugar en una sola sede, en este caso en la capital [[Santiago de Chile|Santiago]], teniendo como escenario al [[Estadio Nacional de Chile|Estadio Nacional]] y lo disputaron en un formato de todos contra todos en 3 fechas. Los 2 primeros jugarán en [[Primera División de Chile 1992|Primera División]] para el año 1992, mientras que los 2 últimos jugarán en [[Segunda División de Chile 1992|Segunda División]] para el mismo año mencionado.
+
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_SOI=[[Club Deportivo Soinca Bata|Soinca Bata]]
+|nombre_PMO=[[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+
+<!-- Estadísticas -->
+|ganados_EVE=2|empates_EVE=1|perdidos_EVE=0|gf_EVE=4|gc_EVE=1  <!-- Everton -->
+|ganados_UCH=2|empates_UCH=0|perdidos_UCH=1|gf_UCH=7|gc_UCH=2  <!-- Universidad de Chile -->
+|ganados_SOI=1|empates_SOI=1|perdidos_SOI=1|gf_SOI=4|gc_SOI=3  <!-- Soinca Bata -->
+|ganados_PMO=0|empates_PMO=0|perdidos_PMO=3|gf_PMO=1|gc_PMO=10 <!-- Deportes Puerto Montt -->
+
+<!-- Ubicaciones -->
+|orden_equipo= EVE, UCH, SOI, PMO
+
+<!-- Colores -->
+|color_PER = #ACE1AF
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1 = PER
+|resultado2 = PER
+|resultado3 = REL
+|resultado4 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Jugarán en la [[Primera División de Chile 1992]].}}
+{{Leyenda|#F08080|border=white|Jugarán en la [[Segunda División de Chile 1992]].}}
+
+;Fecha 1
+
+{{Partidos|	
+fecha     = 26 de diciembre de 1991 |
+local     = [[Everton de Viña del Mar|Everton]] | 	
+resultado = 2:1''' (0:0)|
+visita    = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] |
+estadio   = [[Estadio Nacional de Santiago|Estadio Nacional]] | 	  	
+ciudad    = [[Santiago de Chile|Santiago]] |
+refe        =  Sergio Vásquez|
+goleslocal  = [[Jaime Baeza]] {{gol|54}} <br> [[Eduardo Cofré]] {{gol|69}} |
+golesvisita =  {{gol|73}} Sergio Casas |
+}}
+
+{{Partidos|
+fecha     = 26 de diciembre de 1991 |
+local     = [[Club Universidad de Chile|Universidad de Chile]] | 
+resultado = 3:0''' (2:0)|
+visita    = [[Club Deportivo Soinca Bata|Soinca Bata]] |
+estadio   = [[Estadio Nacional de Santiago|Estadio Nacional]] | 	  	
+ciudad    = [[Santiago de Chile|Santiago]] |
+refe        =  Enrique Marín|
+goleslocal  = [[Franz Arancibia]] {{gol|2}} <br> [[Christian Torres Hidalgo|Christian Torres]] {{gol|6}} <br> [[Mariano Puyol]] {{gol|74}} |
+golesvisita =  |
+}}
+
+;Fecha 2
+
+{{Partidos|
+fecha     = 28 de diciembre de 1991 |
+local     = [[Everton de Viña del Mar|Everton]] | 	
+resultado = 0:0| 	
+visita    = [[Club Deportivo Soinca Bata|Soinca Bata]] |
+estadio   = [[Estadio Nacional de Santiago|Estadio Nacional]] | 	  	
+ciudad    = [[Santiago de Chile|Santiago]] |
+refe        =  [[Víctor Ojeda]]|
+goleslocal  =  |
+golesvisita =  |
+}}
+
+{{Partidos|
+fecha     = 28 de diciembre de 1991 |
+local     = [[Club Universidad de Chile|Universidad de Chile]] |
+resultado = 4:0''' (0:0)| 	
+visita    = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] |
+estadio   = [[Estadio Nacional de Santiago|Estadio Nacional]] | 	  	
+ciudad    = [[Santiago de Chile|Santiago]] |
+refe        =  |
+goleslocal  = [[Carlos Morales Santos|Carlos Morales]] {{gol|45}} <br> [[Cristián Mora]] {{gol|50}} <br> [[Franz Arancibia]] {{gol|63}} <br> [[Christian Torres Hidalgo|Christian Torres]] {{gol|69}} |
+golesvisita =  |
+}}
+
+;Fecha 3
+
+{{Partidos| 	
+fecha     = 30 de diciembre de 1991 |
+local     = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] |
+resultado = 0:4''' (0:3)|
+visita    = [[Club Deportivo Soinca Bata|Soinca Bata]] |	
+estadio   = [[Estadio Nacional de Santiago|Estadio Nacional]] | 	  	
+ciudad    = [[Santiago de Chile|Santiago]] |
+refe        =  Eduardo Gamboa|
+goleslocal  =  |
+golesvisita = {{gol|7||35}} Ariel Fabbiani <br>{{gol|26}} Juan Carlos Puga<br>{{gol|46|pen.}} [[Luis Cueto Ortiz|Luis Cueto]] |
+}}
+
+{{Partidos|
+fecha     = 30 de diciembre de 1991 |
+local     = [[Everton de Viña del Mar|Everton]] | 	
+resultado = 2:0''' (2:0)|
+visita    = [[Club Universidad de Chile|Universidad de Chile]] |
+estadio   = [[Estadio Nacional de Santiago|Estadio Nacional]] | 	  	
+ciudad    = [[Santiago de Chile|Santiago]] |
+refe        =  Iván Guerrero|
+goleslocal  = [[Eduardo Cofré]] {{gol|32}} <br> [[Juan Carlos Guarda]] {{gol|45}} |
+golesvisita =  |
+}}
+* Los 4 equipos participantes en esta liguilla, mantienen sus puestos en sus respectivas categorías para el año 1992.
+
+== Goleadores ==
+
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left|'''{{bandera|tamaño=15px|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]]'''
+|'''Colo-Colo'''
+|'''23'''
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|Unión Española
+|22
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Marco Antonio Figueroa]]
+|Cobreloa
+|21
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Juan Carlos Almada]]
+|Deportes Concepción
+|21
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|O'Higgins
+|21
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Pedro González Vera|Pedro González]]
+|Coquimbo
+|12
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Covarrubias]]
+|Cobreloa
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Andrés Roldán Brito|Andrés Roldán]]
+|Provincial Osorno
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[José Antonio Castro]]
+|Universidad de Chile
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[José Luis Sánchez Moretti|José Luis Sánchez]]
+|Provincial Osorno
+|10
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Cristián Olguín]]
+|Coquimbo Unido
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Castillo Balcázar|Juan Castillo]] 
+|Deportes La Serena
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Jorge Contreras Lira|Jorge Contreras]]
+|Universidad Católica
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Gerardo Reinoso]]
+|Universidad Católica
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Sergio Salgado]]
+|Deportes Antofagasta
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Pedro Pablo Díaz]]
+|Everton
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Álvaro Vergara]]
+|Fernández Vial
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|PAR}} [[Gabriel Díaz (futbolista paraguayo)|Gabriel Díaz]]
+|Deportes La Serena
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|PER}} [[Fidel Suárez]]
+|Cobresal
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Rodrigo Barrera]] 
+|Universidad Católica
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Mariano Puyol]]
+|Universidad de Chile
+|8
+|}
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=15%|Goles
+!width=200|Partido
+|-
+|{{fecha|28|4|1991}}
+|{{Bandera|tamaño=15px|ARG}} [[Gerardo Reinoso]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad Católica''' vs. Santiago Wanderers
+|-
+|{{fecha|12|5|1991}}
+|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|{{gol}} {{gol}} {{gol}} 
+|align=left|'''O'Higgins''' vs Santiago Wanderers
+|-
+|{{fecha|27|7|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Unión Española''' vs Universidad Católica
+|-
+|{{fecha|1|8|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Colo-Colo''' vs Unión Española
+|-
+|{{fecha|15|9|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Marco Antonio Figueroa]]
+|{{gol}} {{gol}} {{gol}} 
+|align=left|'''Cobreloa''' vs Deportes La Serena
+|-
+|{{fecha|22|9|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|Unión Española vs '''Colo-Colo''' 
+|-
+|{{fecha|20|10|1991}}
+|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|{{gol}} {{gol}} {{gol}} 
+|align=left|'''O'Higgins''' vs Palestino
+|-
+|{{fecha|20|10|1991}}
+|{{Bandera|tamaño=15px|ARG}} [[Juan Carlos Almada]]
+|{{gol}} {{gol}} {{gol}} 
+|align=left|'''Deportes Concepción''' vs Unión Española
+|-
+|{{fecha|10|11|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|{{gol}} {{gol}} {{gol}} 
+|align=left|'''Unión Española''' vs Deportes La Serena
+|-
+|{{fecha|1|12|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Carlos Ramos Rivera|Carlos Ramos]]
+|{{gol}} {{gol}} {{gol}} 
+|align=left|'''Cobresal''' vs Provincial Osorno
+|-
+|{{fecha|1|12|1991}}
+|{{Bandera|tamaño=15px|PER}} [[Fidel Suárez Becerra|Fidel Suárez]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Cobresal''' vs Provincial Osorno
+|-
+|{{fecha|8|12|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|{{gol}} {{gol}} {{gol}} 
+|align=left|Provincial Osorno vs '''Unión Española'''
+|}
+
+== Entrenadores ==
+{| class="wikitable collapsible collapsed" style="margin: auto; margin-top: 2%; font-size: 90%; text-align: left;" width="750"
+|-
+! colspan="4"  style="with:100%; text-align:center;"|<center>Listado de Entrenadores
+|-
+!width="300"|<center>Equipo
+!width="300"|<center>Entrenador
+!width="300"|<center>Jornadas
+|}
+
+== Véase también ==
+* [[Temporada 1991 del fútbol chileno]]
+* [[Copa Chile 1991]]
+* [[Segunda División de Chile 1991]]
+* [[Tercera División de Chile 1991]]
+
+== Notas ==
+{{listaref|group=n.}}
+
+== Bibliografía ==
+* {{cita libro | apellido = Marín Méndez | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile91.html Chile 1991]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1990]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1991
+| sucesor = [[Primera División de Chile 1992]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1991]]
+[[Categoría:Temporada 1991 de fútbol en Chile|1ra. división]]
+[[Categoría:Fútbol en 1991]]

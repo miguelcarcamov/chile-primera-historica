@@ -1,0 +1,559 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1986
+|dates=5 July 1986 – 28 January 1987
+|champions=[[Colo-Colo]] (15th title)
+|relegated=[[Unión San Felipe]]<br />[[Audax Italiano]]<br />[[Deportes Magallanes|Magallanes]]
+|matches=307
+|goals=770
+|continental_cup1=[[1987 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Colo-Colo]]<br />[[Cobreloa]] (Liguilla winners)
+|top_goalscorer=[[Sergio Salgado]]<br />(28 goals)
+|biggest_home_win= {{nowrap|[[Colo-Colo]] 6–0 [[Audax Italiano]]<br />(21 September)}} 
+|biggest_away_win= 
+|highest_attendance= 77,848 {{nowrap|[[Colo-Colo]] 1–1 [[Club Universidad de Chile|Universidad de Chile]]<br />(16 November)}} 
+|lowest_attendance=
+|total_attendance=2,067,431
+|average_attendance=6,756
+|prev_season=[[1985 Primera División de Chile|1985]]
+|next_season=[[1987 Primera División de Chile|1987]]
+}}
+
+The '''1986 Campeonato Nacional''' was Chilean football league top tier's 54th season. [[Colo-Colo]] was the tournament's champion, winning its fifteenth title.<ref>{{cite web |url = http://www.colocolo.cl/historicos/a1987/ | title = 1986: El Cóndor mostró el camino | publisher = [[Colo-Colo]] Official Web Site | access-date = 1 September 2018}}</ref>
+
+==League table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team3=CLO|name_CLO=[[Cobreloa]]
+|team4=CSA|name_CSA=[[Cobresal]]
+|team5=HUA|name_HUA=[[Huachipato]]
+|team6=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team7=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team8=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team9=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team10=SLU|name_SLU=[[San Luis de Quillota|San Luis]]
+|team11=DIQ|name_DIQ=[[Deportes Iquique]]
+|team12=FVI|name_FVI=[[C.D. Arturo Fernández Vial|Fernández Vial]]
+|team13=UES|name_UES=[[Unión Española]]
+|team14=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team15=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team16=SFE|name_SFE=[[Unión San Felipe]]
+|team17=AUD|name_AUD=[[Audax Italiano]]
+|team18=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|win_COL=19|draw_COL=10|loss_COL=5|gf_COL=49|ga_COL=23
+|win_PAL=18|draw_PAL=12|loss_PAL=4|gf_PAL=63|ga_PAL=42
+|win_CLO=15|draw_CLO=14|loss_CLO=5|gf_CLO=53|ga_CLO=28
+|win_CSA=13|draw_CSA=14|loss_CSA=7|gf_CSA=53|ga_CSA=35
+|win_HUA=15|draw_HUA=10|loss_HUA=9|gf_HUA=50|ga_HUA=38
+|win_UCA=15|draw_UCA=8|loss_UCA=11|gf_UCA=56|ga_UCA=41
+|win_NAV=12|draw_NAV=14|loss_NAV=8|gf_NAV=41|ga_NAV=35
+|win_UCH=14|draw_UCH=7|loss_UCH=13|gf_UCH=41|ga_UCH=40
+|win_DCO=10|draw_DCO=15|loss_DCO=9|gf_DCO=40|ga_DCO=44
+|win_SLU=7|draw_SLU=17|loss_SLU=10|gf_SLU=39|ga_SLU=43
+|win_DIQ=8|draw_DIQ=15|loss_DIQ=11|gf_DIQ=35|ga_DIQ=44
+|win_FVI=7|draw_FVI=16|loss_FVI=11|gf_FVI=34|ga_FVI=37
+|win_UES=9|draw_UES=12|loss_UES=13|gf_UES=45|ga_UES=51
+|win_EVE=6|draw_EVE=17|loss_EVE=11|gf_EVE=33|ga_EVE=38
+|win_RAN=6|draw_RAN=17|loss_RAN=11|gf_RAN=33|ga_RAN=42
+|win_SFE=8|draw_SFE=13|loss_SFE=13|gf_SFE=37|ga_SFE=50
+|win_AUD=4|draw_AUD=11|loss_AUD=19|gf_AUD=28|ga_AUD=70
+|win_MAG=5|draw_MAG=8|loss_MAG=21|gf_MAG=38|ga_MAG=67
+
+|col_CP=#ACE1AF|text_CP=Championship Play-off
+|result1=CP|result2=CP
+|col_Q=#D0F0C0|text_Q=Qualified to Liguilla Pre-Copa Libertadores
+|result3=Q|result4=Q|result5=Q
+|col_R=#F8A6A6|text_R=Relegated to [[1987 Segunda División de Chile|1987 Segunda División]]
+|result16=R|result17=R|result18=R
+|update=complete|source=
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=CLO|team3=CSA|team4=COL|team5=DCO
+|team6=EVE|team7=FVI|team8=HUA|team9=DIQ|team10=MAG
+|team11=NAV|team12=PAL|team13=RAN|team14=SFE|team15=SLU
+|team16=UCA|team17=UCH|team18=UES
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_CLO=0–2
+|match_AUD_CSA=1–0
+|match_AUD_COL=1–2
+|match_AUD_DCO=1–1
+|match_AUD_EVE=0–0
+|match_AUD_FVI=1–1
+|match_AUD_HUA=2–4
+|match_AUD_DIQ=2–2
+|match_AUD_MAG=1–1
+|match_AUD_NAV=0–2
+|match_AUD_PAL=3–4
+|match_AUD_RAN=2–3
+|match_AUD_SFE=2–1
+|match_AUD_SLU=1–1
+|match_AUD_UCA=0–3
+|match_AUD_UCH=1–0
+|match_AUD_UES=1–1
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_AUD=4–1
+|match_CLO_CSA=0–0
+|match_CLO_COL=2–0
+|match_CLO_DCO=5–1
+|match_CLO_EVE=2–1
+|match_CLO_FVI=2–1
+|match_CLO_HUA=1–0
+|match_CLO_DIQ=2–1
+|match_CLO_MAG=4–0
+|match_CLO_NAV=1–2
+|match_CLO_PAL=1–1
+|match_CLO_RAN=1–0
+|match_CLO_SFE=3–0
+|match_CLO_SLU=1–1
+|match_CLO_UCA=2–2
+|match_CLO_UCH=2–0
+|match_CLO_UES=4–0
+
+|name_CSA=[[Cobresal]]
+|match_CSA_AUD=4–0
+|match_CSA_CLO=2–2
+|match_CSA_COL=1–3
+|match_CSA_DCO=3–1
+|match_CSA_EVE=0–0
+|match_CSA_FVI=1–0
+|match_CSA_HUA=0–0
+|match_CSA_DIQ=3–0
+|match_CSA_MAG=2–0
+|match_CSA_NAV=1–0
+|match_CSA_PAL=3–3
+|match_CSA_RAN=4–2
+|match_CSA_SFE=1–0
+|match_CSA_SLU=1–1
+|match_CSA_UCA=3–0
+|match_CSA_UCH=3–0
+|match_CSA_UES=3–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=6–0
+|match_COL_CLO=2–0
+|match_COL_CSA=2–1
+|match_COL_DCO=1–0
+|match_COL_EVE=0–0
+|match_COL_FVI=1–0
+|match_COL_HUA=1–1
+|match_COL_DIQ=2–0
+|match_COL_MAG=1–0
+|match_COL_NAV=2–1
+|match_COL_PAL=1–3
+|match_COL_RAN=1–0
+|match_COL_SFE=3–0
+|match_COL_SLU=0–0
+|match_COL_UCA=2–0
+|match_COL_UCH=1–1
+|match_COL_UES=1–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_AUD=0–0
+|match_DCO_CLO=1–1
+|match_DCO_CSA=1–1
+|match_DCO_COL=1–1
+|match_DCO_EVE=0–0
+|match_DCO_FVI=1–2
+|match_DCO_HUA=3–2
+|match_DCO_DIQ=0–1
+|match_DCO_MAG=2–1
+|match_DCO_NAV=0–0
+|match_DCO_PAL=1–2
+|match_DCO_RAN=0–0
+|match_DCO_SFE=3–1
+|match_DCO_SLU=4–1
+|match_DCO_UCA=1–0
+|match_DCO_UCH=2–1
+|match_DCO_UES=3–3
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=1–2
+|match_EVE_CLO=1–2
+|match_EVE_CSA=0–0
+|match_EVE_COL=0–1
+|match_EVE_DCO=1–1
+|match_EVE_FVI=1–1
+|match_EVE_HUA=1–3
+|match_EVE_DIQ=1–1
+|match_EVE_MAG=4–2
+|match_EVE_NAV=1–0
+|match_EVE_PAL=2–2
+|match_EVE_RAN=3–0
+|match_EVE_SFE=0–2
+|match_EVE_SLU=2–1
+|match_EVE_UCA=0–0
+|match_EVE_UCH=0–2
+|match_EVE_UES=2–0
+
+|name_FVI=[[C.D. Arturo Fernández Vial|F. Vial]]
+|match_FVI_AUD=1–1
+|match_FVI_CLO=1–1
+|match_FVI_CSA=1–1
+|match_FVI_COL=1–0
+|match_FVI_DCO=0–0
+|match_FVI_EVE=1–0
+|match_FVI_HUA=1–1
+|match_FVI_DIQ=1–1
+|match_FVI_MAG=0–1
+|match_FVI_NAV=0–0
+|match_FVI_PAL=0–1
+|match_FVI_RAN=0–0
+|match_FVI_SFE=2–0
+|match_FVI_SLU=1–1
+|match_FVI_UCA=3–1
+|match_FVI_UCH=2–1
+|match_FVI_UES=3–3
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=5–0
+|match_HUA_CLO=1–0
+|match_HUA_CSA=1–4
+|match_HUA_COL=1–1
+|match_HUA_DCO=2–3
+|match_HUA_EVE=2–1
+|match_HUA_FVI=1–1
+|match_HUA_DIQ=1–1
+|match_HUA_MAG=1–0
+|match_HUA_NAV=1–1
+|match_HUA_PAL=4–0
+|match_HUA_RAN=0–0
+|match_HUA_SFE=3–0
+|match_HUA_SLU=2–0
+|match_HUA_UCA=4–1
+|match_HUA_UCH=1–0
+|match_HUA_UES=1–1
+
+|name_DIQ=[[Deportes Iquique|Iquique]]
+|match_DIQ_AUD=3–2
+|match_DIQ_CLO=2–1
+|match_DIQ_CSA=1–1
+|match_DIQ_COL=1–2
+|match_DIQ_DCO=2–2
+|match_DIQ_EVE=0–0
+|match_DIQ_FVI=1–0
+|match_DIQ_HUA=2–0
+|match_DIQ_MAG=1–0
+|match_DIQ_NAV=1–2
+|match_DIQ_PAL=0–0
+|match_DIQ_RAN=0–0
+|match_DIQ_SFE=2–0
+|match_DIQ_SLU=2–0
+|match_DIQ_UCA=0–1
+|match_DIQ_UCH=0–0
+|match_DIQ_UES=2–2
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_AUD=2–0
+|match_MAG_CLO=2–2
+|match_MAG_CSA=1–2
+|match_MAG_COL=0–3
+|match_MAG_DCO=0–1
+|match_MAG_EVE=1–1
+|match_MAG_FVI=0–1
+|match_MAG_HUA=2–0
+|match_MAG_DIQ=2–2
+|match_MAG_NAV=1–2
+|match_MAG_PAL=2–2
+|match_MAG_RAN=2–2
+|match_MAG_SFE=0–3
+|match_MAG_SLU=1–4
+|match_MAG_UCA=2–5
+|match_MAG_UCH=2–3
+|match_MAG_UES=3–2
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_AUD=1–0
+|match_NAV_CLO=1–1
+|match_NAV_CSA=1–1
+|match_NAV_COL=3–1
+|match_NAV_DCO=2–0
+|match_NAV_EVE=3–3
+|match_NAV_FVI=3–3
+|match_NAV_HUA=3–0
+|match_NAV_DIQ=2–0
+|match_NAV_MAG=0–0
+|match_NAV_PAL=1–2
+|match_NAV_RAN=1–1
+|match_NAV_SFE=2–2
+|match_NAV_SLU=1–1
+|match_NAV_UCA=1–0
+|match_NAV_UCH=1–0
+|match_NAV_UES=1–3
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=0–0
+|match_PAL_CLO=1–1
+|match_PAL_CSA=2–1
+|match_PAL_COL=1–4
+|match_PAL_DCO=1–1
+|match_PAL_EVE=1–1
+|match_PAL_FVI=3–2
+|match_PAL_HUA=3–0
+|match_PAL_DIQ=3–0
+|match_PAL_MAG=3–2
+|match_PAL_NAV=1–0
+|match_PAL_RAN=2–1
+|match_PAL_SFE=5–1
+|match_PAL_SLU=2–0
+|match_PAL_UCA=0–1
+|match_PAL_UCH=0–1
+|match_PAL_UES=1–0
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=2–0
+|match_RAN_CLO=0–1
+|match_RAN_CSA=0–0
+|match_RAN_COL=1–1
+|match_RAN_DCO=2–1
+|match_RAN_EVE=2–2
+|match_RAN_FVI=1–1
+|match_RAN_HUA=0–1
+|match_RAN_DIQ=1–1
+|match_RAN_MAG=3–1
+|match_RAN_NAV=1–2
+|match_RAN_PAL=1–1
+|match_RAN_SFE=1–1
+|match_RAN_SLU=1–1
+|match_RAN_UCA=2–2
+|match_RAN_UCH=1–0
+|match_RAN_UES=0–2
+
+|name_SFE=[[Unión San Felipe|San Felipe]]
+|match_SFE_AUD=2–0
+|match_SFE_CLO=0–0
+|match_SFE_CSA=1–1
+|match_SFE_COL=1–1
+|match_SFE_DCO=1–1
+|match_SFE_EVE=2–1
+|match_SFE_FVI=1–1
+|match_SFE_HUA=1–1
+|match_SFE_DIQ=1–1
+|match_SFE_MAG=3–3
+|match_SFE_NAV=3–0
+|match_SFE_PAL=0–0
+|match_SFE_RAN=1–1
+|match_SFE_SLU=1–0
+|match_SFE_UCA=2–2
+|match_SFE_UCH=0–1
+|match_SFE_UES=1–0
+
+|name_SLU=[[San Luis de Quillota|San Luis]]
+|match_SLU_AUD=3–1
+|match_SLU_CLO=0–0
+|match_SLU_CSA=1–1
+|match_SLU_COL=0–0
+|match_SLU_DCO=1–1
+|match_SLU_EVE=0–0
+|match_SLU_FVI=1–0
+|match_SLU_HUA=0–1
+|match_SLU_DIQ=2–0
+|match_SLU_MAG=3–1
+|match_SLU_NAV=2–2
+|match_SLU_PAL=3–3
+|match_SLU_RAN=2–2
+|match_SLU_SFE=1–3
+|match_SLU_UCA=1–1
+|match_SLU_UCH=2–1
+|match_SLU_UES=1–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=3–0
+|match_UCA_CLO=2–1
+|match_UCA_CSA=4–2
+|match_UCA_COL=1–2
+|match_UCA_DCO=5–1
+|match_UCA_EVE=3–0
+|match_UCA_FVI=2–1
+|match_UCA_HUA=2–0
+|match_UCA_DIQ=2–0
+|match_UCA_MAG=2–0
+|match_UCA_NAV=0–0
+|match_UCA_PAL=2–3
+|match_UCA_RAN=2–1
+|match_UCA_SFE=5–1
+|match_UCA_SLU=1–1
+|match_UCA_UCH=1–1
+|match_UCA_UES=1–0
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_AUD=3–0
+|match_UCH_CLO=1–1
+|match_UCH_CSA=4–1
+|match_UCH_COL=1–0
+|match_UCH_DCO=0–1
+|match_UCH_EVE=1–1
+|match_UCH_FVI=2–1
+|match_UCH_HUA=1–2
+|match_UCH_DIQ=1–1
+|match_UCH_MAG=1–3
+|match_UCH_NAV=2–0
+|match_UCH_PAL=0–3
+|match_UCH_RAN=1–1
+|match_UCH_SFE=1–0
+|match_UCH_SLU=3–2
+|match_UCH_UCA=1–0
+|match_UCH_UES=3–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=2–2
+|match_UES_CLO=0–0
+|match_UES_CSA=1–1
+|match_UES_COL=0–0
+|match_UES_DCO=0–0
+|match_UES_EVE=0–2
+|match_UES_FVI=2–0
+|match_UES_HUA=1–3
+|match_UES_DIQ=5–3
+|match_UES_MAG=1–0
+|match_UES_NAV=0–0
+|match_UES_PAL=2–4
+|match_UES_RAN=3–0
+|match_UES_SFE=2–2
+|match_UES_SLU=1–0
+|match_UES_UCA=2–0
+|match_UES_UCH=2–3
+
+|update=complete|source=
+}}
+==Championship play-off==
+{{football box
+|date       = 28 January 1987
+|team1      = [[Colo-Colo]]
+|score      = 2 – 0
+|report     = <!--match report link goes here -->
+|team2      = [[Club Deportivo Palestino|Palestino]]
+|goals1     = [[Jaime Vera|Vera]] {{goal|66}}<br />[[Hugo Eduardo Rubio|Rubio]] {{goal|89}}
+|goals2     = 
+|stadium    = [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 73,967
+|referee    = Salvador Imperatore
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Nacional]]<br />1986 champion|[[Colo-Colo]]|15th}}
+
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Sergio Salgado]]||[[Cobresal]]||28
+|}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =1 February 1987
+|team1 = [[Cobreloa]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 =[[Juan Carlos Letelier|Letelier]] {{goal|11}} 
+|goals2 ={{goal|71}} Pedetti
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =7,264
+|referee =E. Marín
+}}
+{{football box collapsible
+|date =1 February 1987
+|team1 = [[C.D. Palestino|Palestino]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Huachipato]]
+|goals1 =[[Alfredo Núñez|Núñez]] {{goal|88}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =7,264
+|referee =S. Vásquez
+}}
+----
+{{football box collapsible
+|date =4 February 1987
+|team1 = [[Cobreloa]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Huachipato]]
+|goals1 =[[Juan Carlos Letelier|Letelier]] {{goal|36}}<br />[[:es:Víctor Merello|Merello]] {{goal|40|pen.}}
+|goals2 = 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =7,208
+|referee =V. Ojeda
+}}
+{{football box collapsible
+|date =4 February 1987
+|team1 = [[C.D. Palestino|Palestino]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 =[[Leonardo Montenegro|Montenegro]] {{goal|33}} 
+|goals2 ={{goal|14}} [[Rubén Martínez (footballer, born 1964)|Martínez]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =7,208
+|referee =G. Castro
+}}
+----
+{{football box collapsible
+|date =7 February 1987
+|team1 = [[Huachipato]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 =Navarrete {{goal|9}}<br />Bustos {{goal|90}}
+|goals2 ={{goal|27}} [[Sergio Salgado|Salgado]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =7,643
+|referee =S. Imperatore
+}}
+{{football box collapsible
+|date =7 February 1987
+|team1 = [[C.D. Palestino|Palestino]]
+|score = 2 – 3
+|report = 
+|team2 = [[Cobreloa]]
+|goals1 =[[:es:Cristián Olguín Acuña|Olguín]] {{goal|8}}, {{goal|52}}
+|goals2 ={{goal|1}}, {{goal|42}} [[Juan Covarrubias|Covarrubias]]<br />{{goal|16}} [[Juan Carlos Letelier|Letelier]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =7,643
+|referee = G. Bugde
+}}
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=CLO|name_CLO=[[Cobreloa]]
+|team2=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team3=CSA|name_CSA=[[Cobresal]]
+|team4=HUA|name_HUA=[[Huachipato]]
+|win_CLO=2|draw_CLO=1|loss_CLO=0|gf_CLO=5|ga_CLO=3
+|win_PAL=1|draw_PAL=1|loss_PAL=1|gf_PAL=4|ga_PAL=4
+|win_CSA=0|draw_CSA=2|loss_CSA=1|gf_CSA=3|ga_CSA=4
+|win_HUA=1|draw_HUA=0|loss_HUA=2|gf_HUA=2|ga_HUA=3
+
+|col_Q=#ACE1AF|text_Q=Qualified to [[1987 Copa Libertadores]]
+|result1=Q
+|update=complete|source=[http://www.rsssf.com/tablesc/chile86.html rsssf.com]{{dead link|date=January 2025|bot=medic}}{{cbignore|bot=medic}}
+}}
+
+==See also==
+*[[1986 Copa Polla Lan Chile]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[http://www.rsssf.com/tablesc/chile86.html RSSSF Chile 1986]{{dead link|date=January 2025|bot=medic}}{{cbignore|bot=medic}}
+
+{{Primera División de Chile}}
+{{DEFAULTSORT:1986 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1986 in South American football leagues|Chile]]
+[[Category:1986 in Chilean football|Primera]]

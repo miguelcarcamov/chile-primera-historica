@@ -1,0 +1,813 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1990
+|tipo = LVIII Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1990
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = {{fecha|14|7|1990}}<br>{{fecha|13|1|1991}}
+|edición = 58.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1989]]
+|actual = Primera División de Chile 1990
+|siguiente = [[Primera División de Chile 1991]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:Bianco e Nero.svg|20px]] [[Colo-Colo]]
+|segundo = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|tercero = [[Archivo:Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|cuarto =  [[Archivo:Flag blue HEX-99CBFF.svg|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|mayor_anotador = {{Bandera|Chile}} [[Rubén Martínez Núñez|Rubén Martínez]] de [[Club Social y Deportivo Colo-Colo|Colo-Colo]] (22 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes = 1.820.790{{harvnp|Marín Méndez|1995|p = 297}} (7.587 por partido)
+|participantes = 16
+|partidos = 240
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 685 (2,85 por partido)
+|Ascendidos =
+|Descendidos =[[Archivo:Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]<br>[[Archivo:600px Nero e Azzurro (Strisce)2.png|20px|borde]] [[Club Deportivo Huachipato|Huachipato]]
+}}
+El '''Campeonato Nacional de [[Primera División de Chile|Primera División]] de 1990''' fue la 58.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]].
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 16 equipos, entre los que finalmente se consagró campeón [[Colo-Colo]], club que obtuvo el décimo séptimo título en su historia y el segundo de manera consecutiva, siendo el primer equipo en conseguir tal marca desde 1965. 
+
+En la parte baja de la tabla de posiciones, descendieron a [[Primera B de Chile|Segunda División]] [[Club Deportivo Huachipato|Huachipato]] y [[Municipal Iquique|Deportes Iquique]]. Adicionalmente, pese a lograr la permanencia en Primera División, [[Deportes Naval de Talcahuano|Naval]] fue disuelto por la [[Armada de Chile]], a comienzos de 1991.
+
+En este torneo existieron acusaciones de soborno, las cuales involucraron al cuadro de [[Santiago Wanderers]], dirigido por [[Luis Santibáñez]], que se encontraba peleando para no descender, y debía ganar en la última fecha ante [[Deportes Naval de Talcahuano|Naval]], partido que terminó con un resultado de 4-1 a favor del cuadro de [[Valparaíso]]. Los jugadores del cuadro caturro José Gutiérrez y [[Alejandro Arancibia]] fueron acusados por los jugadores del cuadro chorero [[Óscar Lee-Chong]] y [[Héctor Roco]] que se les ofreció dinero en efectivo, así como contratos con el cuadro caturro.<ref>{{cita libro|apellidos1=Abarzúa Alarcón|nombre1=Esteban|título=Secretos de Camarín|fecha=Noviembre de 2002|editorial=Edebé|isbn=956-18-0566-9|página=98}}</ref><ref>{{Cita web|url=https://www.diarioconcepcion.cl/deportes/2020/04/18/sacar-a-naval-del-futbol-fue-como-sacar-a-arturo-prat-de-nuestra-historia.html|título=“Sacar a Naval del fútbol fue como sacar a Arturo Prat de nuestra historia”|fechaacceso=2023-02-10|apellido=Concepción|nombre=Diario|sitioweb=Diario Concepción|idioma=es}}</ref> Gutiérrez fue castigado por un año sin poder jugar, mientas que Arancibia por 30 fechas;<ref>{{Cita web|url=https://g5noticias.cl/2020/12/10/los-tramposos-por-eduardo-poblete-araya-periodista/|título=Los tramposos… Por Eduardo Poblete Araya, periodista|fechaacceso=2023-02-10|fecha=2020-12-10|sitioweb=G5noticias|idioma=es}}</ref>sin embargo, en junio de 1991 las sanciones a Gutiérrez y Arancibia se redujeron a 15 partidos.<ref name=":02">{{cita publicación|título=7 días|fecha=2 al 18 de julio de 1991|publicación=[[Minuto 90]]|número=204|página=36}}</ref>
+
+== Bases del torneo ==
+
+=== Participantes y plantel ===
+Cada club podía inscribir hasta 23 profesionales por plantel. No había límite en la inscripción de jugadores cadetes y excadetes, profesionales jóvenes y amateur, siempre que estuvieran debidamente registrados ante la [[Asociación Nacional de Fútbol Profesional de Chile|ANFP]]. Dentro de los 23 profesionales se podían inscribir hasta cuatro extranjeros; para estos efectos se consideraban chilenos los extranjeros que cumplieran los requisitos del artículo 21 del Código del Trabajo (hijos o esposas chilenos).
+
+El plazo de inscripciones cerraba a las 21:00 horas del día hábil anterior a la primera fecha (viernes 13 de julio de 1990). Si un club no cubría la cuota asignada, podía completarla hasta las 21:00 horas del día hábil anterior al inicio de la segunda rueda (19 de octubre). Ningún club podía hacer actuar en el campeonato a un jugador que ya hubiese jugado por otro club dentro del mismo torneo.
+
+=== Desarrollo del torneo ===
+El campeonato se jugó todos contra todos, en dos ruedas, y se dividió en tres fases para clasificar equipos a la liguilla final que definiría al subcampeón de 1990, quien además representaría a Chile en la siguiente edición de la [[Copa Libertadores 1991|Copa Libertadores]].
+
+El equipo que finalizara en el segundo lugar al término de las dos ruedas ganaba el derecho a participar en la liguilla del subcampeonato. Los clubes que finalizaran en los dos últimos lugares (15.º y 16.º) descendían automáticamente; los ubicados 13.º y 14.º disputaban la liguilla de promoción junto a los equipos que finalizaran segundos en la competencia de [[Liga de Ascenso de Chile|Segunda División]]. El campeón del Torneo de Apertura 1990 ([[Club Social y Deportivo Colo-Colo|Colo-Colo]]) comenzaría su participación en el campeonato con dos puntos y los otros tres semifinalistas ([[Club Deportivo Universidad Católica|Universidad Católica]], [[Club Deportivo Unión Española|Unión Española]] y [[Club Deportivo O'Higgins|O'Higgins]]) con un punto cada uno.
+
+La condición de local dispuesta en el calendario de partidos era irrenunciable y no podía cederse a ningún club.
+
+Si dos equipos igualaban en el primer lugar al término de las dos ruedas, el título se resolvía mediante un partido único, dentro de las 72 horas siguientes, en el lugar designado por el directorio de la ANFP. Si este finalizaba empatado en los 90 minutos reglamentarios, se jugaban 30 minutos más, divididos en dos tiempos de 15 minutos, con un descanso de cinco minutos entre ambos. Persistiendo la igualdad, el partido se definía por los siguientes criterios:
+# Mejor diferencia de goles en toda la primera etapa (dos ruedas).
+# Mayor cantidad de goles marcados en las dos ruedas.
+# Mejor diferencia de goles considerando solo los partidos entre ambos clubes.
+# Mayor cantidad de goles anotados como visitante.
+
+Si aún así persistía el empate, se recurría a los lanzamientos penales, conforme a las normas de la International Board.
+
+En caso de igualdad entre más de dos equipos en el primer lugar se aplicaba la definición por diferencia de goles indicada arriba; si no fuera suficiente, se haría un sorteo. En otras posiciones, los empates se resolvían por el sistema de diferencia de goles y, de mantenerse la igualdad, por sorteo.
+
+=== Liguilla del subcampeón ===
+Se jugaría los días 15 al 23 de enero de 1991 en un mini torneo de eliminación rápida de todos contra todos, a disputarse en el Estadio Nacional o en el lugar que designara el directorio, con partidos dobles.
+
+Se jugaría el segundo del campeonato al término de las dos ruedas, más los ganadores de las tres fases del torneo, que estaría dividido en tres tramos: primera fase (fechas 1.ª a 10.ª), segunda fase (fechas 11.ª a 20.ª) y tercera fase (fechas 21.ª a 30.ª). En caso de empate en el primer lugar de cada una de las fases, el ganador se dirimiría según los siguientes criterios: a) mejor diferencia de goles en la fase; b) mayor cantidad de goles marcados en la fase; y c) sorteo.
+
+En caso de que un equipo clasificado en las fases se coronara campeón, su lugar lo ocuparía el segundo de la fase en que se clasificó. Del mismo modo, si un equipo clasificado en cualquiera de las fases terminara segundo en la tabla general, ingresaría a la liguilla por este concepto y cedería su lugar al que hubiese obtenido la segunda colocación en la fase.
+
+En caso de que en alguna fase el equipo ganador ya estuviera clasificado por una instancia anterior, ocuparía su lugar el segundo de la fase en que se acabe de jugar o el que le suceda en esta última, en caso de que el segundo también esté clasificado, y así sucesivamente.
+
+Si un club clasificado quedara bajo el octavo lugar al término de las dos ruedas, su lugar sería ocupado por quien hubiera alcanzado la segunda ubicación en la fase respectiva y que cumpliera con los requisitos para ingresar a la liguilla.
+
+=== Reglas ===
+* La puntuación fue 2 puntos para el ganador, 1 punto para el empate y 0 para el perdedor.
+* Los equipos debían jugar al menos con 7 profesionales registrados, salvo expresa autorización de la ANFP. De lo contrario el club infractor se vería obligado a perder los puntos, de haberlos logrado (no se recibirá el rival), o a una multa de hasta el 30% del borderó del partido.
+* Durante el campeonato se implementaría el control antidopaje, siempre y cuando los clubes aportaran para su funcionamiento.
+* Los jugadores estarían obligados al uso de canilleras. El árbitro podrá amonestar a quien infrinja esta norma y deberá impedirle su ingreso a la cancha mientras no cumpla su orden. De la misma forma podría hacerlo con quienes lleven las camisetas afuera del pantalón o las medias abajo.
+* El entrenador debería tener cartón visado por la ANFP. Este organismo, además, no registraría contrato de técnicos que hayan dirigido otro club en el torneo. Los equipos están obligados a tener, a lo menos, un entrenador titulado o reconocido por la Federación de Fútbol. Si un club, excepcionalmente, quedara sin entrenador titulado, el equipo podrá dirigirlo un profesional de inferior nivel hasta por cuatro fechas. Si a la quinta no se presenta un técnico con cartón, el club perderá los puntos y así sucesivamente hasta que no regularice la situación.
+* El club que no hiciera llegar a la ANFP las planillas de sueldos pagados y firmadas dentro de los 25 días posteriores al mes en que fueron devengados, perdería dos puntos de los que tuviere acumulados. Mientras no se pusiera al día en este cumplimiento, dicho club perdería los puntos en los partidos siguientes que le correspondiera actuar.
+
+== Relevos ==
+
+{{columnas}}
+{|
+|- style="vertical-align: top;"
+|
+{| class="wikitable sortable" border="1" style="font-size: 85%;"
+! align="center"|Pos
+! width=320     |{{creciente}} a Primera División 1990
+|- style="background: #CCFFCC;"
+|align=center|'''1°
+|'''[[Club Universidad de Chile|Universidad de Chile]] 
+|- style="background: #ACE1AF" 
+|align=center|'''2°
+|'''[[Club Deportivo Palestino|Palestino]]
+|- style="background: #CCFFCC"
+|align=center|'''[[Primera División de Chile 1989#Liguilla de Promoción|LIG.]]
+|'''[[Santiago Wanderers]] 
+|}
+
+</td><td valign=top>
+
+{| class="wikitable sortable" border="1" style="font-size: 85%;"
+! align="center"|Pos
+! width=320     |{{decreciente}} a Segunda División 1990
+|- style="background: #FFCCCC"
+|align=center|'''15º
+|'''[[Club Social de Deportes Rangers|Rangers]]
+|- style="background: #FF8888" 
+|align=center|'''16º
+|'''[[Deportes Valdivia]]
+|- style="background: #FFCCCC"
+|align=center|'''[[Primera División de Chile 1989#Liguilla de Promoción|LIG.]]
+|'''[[Unión San Felipe]] 
+|}
+|}
+</center>
+
+== Equipos participantes ==
+{| class="wikitable sortable" style="font-size:90%;"
+! width=180|Equipo
+! width=180|Entrenador
+! width=110|Ciudad
+! width=230|Patrocinador
+|-
+| {{flagbdr|600px solid HEX-FF8000.svg}} [[Club de Deportes Cobreloa|Cobreloa]]
+| {{bandera|CHI}} [[Andrés Prieto]]
+| [[Calama]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|600px Bianco Arancio e Bianco.svg}} [[Club de Deportes Cobresal|Cobresal]]
+| {{bandera|CHI}} [[Reynaldo Hoffmann]]
+| [[El Salvador (Chile)|El Salvador]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|Bianco e Nero.svg}}  [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| {{bandera|CRO}} [[Mirko Jozić]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|GER}} [[Puma (marca)|Puma]]
+|-
+| {{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]]
+| {{bandera|CHI}} [[Luis Vera Avendaño|Luis Vera]] 
+| [[Concepción (Chile)|Concepción]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club de Deportes Iquique|Deportes Iquique]]
+| {{bandera|CHI}} [[Ramón Estay]]
+| [[Iquique]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+| {{bandera|CHI}} [[José Santos Arias]]
+| [[La Serena (Chile)|La Serena]]
+| {{Bandera|CHI}} Garda
+|-
+| {{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+| {{bandera|CHI}} [[Miguel Ángel Leyes]] 
+| [[Viña del Mar]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|600px Nero e Giallo (Strisce).svg}} [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+| {{bandera|CHI}} [[Germán Cornejo]]
+| [[Concepción (Chile)|Concepción]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]]
+| {{bandera|CHI}} Carlos Pedemonte
+| [[Talcahuano]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|600px Bianco e Blu3.svg}} [[Deportes Naval de Talcahuano|Naval]]
+| {{bandera|CHI}} [[Eduardo de la Barra]]
+| [[Talcahuano]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+| {{Bandera|URU}} [[Nelson Acosta]]
+| [[Rancagua]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+| {{bandera|CHI}} [[Manuel Pellegrini]] 
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|CHI}} [[Deportes Player]]
+|-
+| {{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] 
+| {{bandera|CHI}} [[Luis Santibáñez]]
+| [[Valparaíso]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|Rosso e Giallo 2.svg}} [[Unión Española]]
+| {{bandera|CHI}} [[Manuel Rodríguez Araneda]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+| {{bandera|CHI}} [[Fernando Carvallo]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|GER}} [[Puma (marca)|Puma]]
+|-
+| {{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+| {{bandera|CHI}} [[Manuel Rodríguez Vega]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|GER}} [[Adidas]]
+|}
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 5
+|align=center| [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 4
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Arturo Fernández Vial|Fernández Vial]], [[Club Deportivo Huachipato|Huachipato]] y [[Deportes Naval de Talcahuano|Naval]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|-
+|[[Archivo:Flag of Tarapaca, Chile.svg|25x25px|border|link=]] [[Región de Tarapacá|Tarapacá]]
+|align=center| 1
+|align=center| [[Club de Deportes Iquique|Deportes Iquique]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Atacama, Chile.svg|25x25px|border|link=]] [[Región de Atacama|Atacama]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobresal|Cobresal]]
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|}
+</center>
+
+== Tabla de posiciones ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_COL=[[Club Social y Deportivo Colo Colo|Colo Colo]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UES=[[Unión Española]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_CON=[[Club Deportes Concepción|Deportes Concepción]]
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_FVI=[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_NAV=[[Club de Deportes Naval de Talcahuano|Naval]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_IQU=[[Club de Deportes Iquique|Deportes Iquique]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+
+<!-- Estadísticas -->
+|ganados_COL=17|empates_COL=10|perdidos_COL=3 |gf_COL=60|gc_COL=22 <!-- Colo Colo -->
+|ganados_UCA=13|empates_UCA=11|perdidos_UCA=6 |gf_UCA=64|gc_UCA=41 <!-- Universidad Católica -->
+|ganados_UES=13|empates_UES=10|perdidos_UES=7 |gf_UES=60|gc_UES=37 <!-- Unión Española -->
+|ganados_OHI=15|empates_OHI=4 |perdidos_OHI=11|gf_OHI=52|gc_OHI=45 <!-- O'Higgins -->
+|ganados_PAL=12|empates_PAL=9 |perdidos_PAL=9 |gf_PAL=52|gc_PAL=45 <!-- Palestino -->
+|ganados_CON=12|empates_CON=9 |perdidos_CON=9 |gf_CON=41|gc_CON=45 <!-- Deportes Concepción -->
+|ganados_CLO=11|empates_CLO=9 |perdidos_CLO=10|gf_CLO=44|gc_CLO=42 <!-- Cobreloa -->
+|ganados_SER=9 |empates_SER=12|perdidos_SER=9 |gf_SER=44|gc_SER=41 <!-- Deportes La Serena -->
+|ganados_CSL=9 |empates_CSL=11|perdidos_CSL=10|gf_CSL=34|gc_CSL=38 <!-- Cobresal -->
+|ganados_FVI=7 |empates_FVI=13|perdidos_FVI=10|gf_FVI=29|gc_FVI=49 <!-- Fernández Vial -->
+|ganados_UCH=7 |empates_UCH=12|perdidos_UCH=11|gf_UCH=37|gc_UCH=39 <!-- Universidad de Chile -->
+|ganados_SWA=7 |empates_SWA=12|perdidos_SWA=11|gf_SWA=39|gc_SWA=53 <!-- Santiago Wanderers -->
+|ganados_NAV=8 |empates_NAV=9 |perdidos_NAV=13|gf_NAV=32|gc_NAV=47 <!-- Naval -->
+|ganados_EVE=7 |empates_EVE=10|perdidos_EVE=13|gf_EVE=30|gc_EVE=42 <!-- Everton -->
+|ganados_IQU=9 |empates_IQU=6 |perdidos_IQU=15|gf_IQU=43|gc_IQU=56 <!-- Deportes Iquique -->
+|ganados_HUA=3 |empates_HUA=15|perdidos_HUA=12|gf_HUA=24|gc_HUA=43 <!-- Huachipato -->
+
+<!-- Ubicaciones -->
+|orden_equipo= COL, UCA, UES, OHI, PAL, CON, CLO, SER, CSL, FVI, UCH, SWA, NAV, EVE, IQU, HUA
+
+<!-- Ajustes -->
+|ajustar_puntos_COL=2
+|ajustar_puntos_UCA=1
+|ajustar_puntos_UES=1
+|ajustar_puntos_OHI=1
+
+<!-- Notas -->
+|estado_COL=C
+
+<!-- Colores -->
+|color_CHA = #FFD700
+|color_PRE = #ACE1AF
+|color_PRO = #FFCCCC
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado2  = PRE
+|resultado3  = PRE
+|resultado4  = PRE
+|resultado6  = PRE
+|resultado13 = PRO
+|resultado14 = PRO
+|resultado15 = REL
+|resultado16 = REL
+
+|nota_UCA= {{small|Clasificado a la Liguilla Pre-Libertadores como subcampeón.}}
+|nota_OHI= {{small|Clasificado a la Liguilla Pre-Libertadores como tercer lugar del primer tramo.}}
+|nota_CON= {{small|Clasificado a la Liguilla Pre-Libertadores como segundo lugar del segundo tramo.}}
+|nota_UES= {{small|Clasificado a la Liguilla Pre-Libertadores como segundo lugar del tercer tramo.}}
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFD700|border=white|Campeón. Clasifica a la [[Copa Libertadores 1991]].}}
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Liguilla Pre-Libertadores 1990 (Chile)|Liguilla Pre-Libertadores]].}}
+{{Leyenda|#FFCCCC|border=white|Juega la Liguilla de promoción.}}
+{{Leyenda|#F08080|border=white|Desciende a [[Segunda División de Chile 1991|Segunda División]].}}
+
+{| style="background:transparent; font-size:smaller; margin:auto; width:100%; color:gray;"
+|- 
+! Sanciones
+|- 
+|
+* Bonificación de 2 puntos para Colo-Colo tras ganar la [[Copa Chile 1990]].
+* Bonificación de 1 punto para Universidad Católica tras alcanzar semifinales de la Copa Chile 1990.
+* Bonificación de 1 punto para Unión Española tras alcanzar semifinales de la Copa Chile 1990.
+* Bonificación de 1 punto para O'Higgins tras alcanzar semifinales de la Copa Chile 1990.
+|}
+
+== Campeón ==
+{| cellspacing="0" width="100%"
+|-
+| align=center| 
+|-
+| align="center" |'''Bicampeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]<br> 17.º título
+|-
+| align=center width=500|[[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]]
+|}
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores 1990 (Chile)}}
+
+=== Liguilla Pre-Libertadores ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_CON=[[Deportes Concepción]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_UES=[[Unión Española]]
+
+<!-- Estadísticas -->
+|ganados_CON=2|empates_CON=0|perdidos_CON=1|gf_CON=5|gc_CON=4 <!-- Deportes Concepción -->
+|ganados_UCA=1|empates_UCA=1|perdidos_UCA=1|gf_UCA=6|gc_UCA=5 <!-- Universidad Católica -->
+|ganados_OHI=1|empates_OHI=1|perdidos_OHI=1|gf_OHI=3|gc_OHI=5 <!-- O'Higgins -->
+|ganados_UES=1|empates_UES=0|perdidos_UES=2|gf_UES=3|gc_UES=3 <!-- Unión Española -->
+
+<!-- Ubicaciones -->
+|orden_equipo= CON, UCA, OHI, UES
+
+<!-- Colores -->
+|color_LIB = #ACE1AF
+
+<!-- Claves -->
+|resultado1 = LIB
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Copa Libertadores 1991]].}}
+
+{| class="wikitable center" style="text-align:center"
+!colspan=10 align=center|Liguilla Pre-Libertadores''
+|- align=center bgcolor=#D0E7FF style="color:black;"
+! Fecha
+! Lugar
+! Local
+! Resultado
+! Visita
+|- 
+!colspan=6|Fecha 1
+|-
+| rowspan="2" |{{fecha|15|1|1991}}
+| rowspan="2" |Estadio Nacional, Santiago
+|bgcolor=#def|'''O'Higgins'''
+|1-0
+|Unión Española
+|-align=center
+|bgcolor=#def|'''Universidad Católica'''
+|4-0
+|Deportes Concepción
+|-
+!colspan=6|Fecha 2
+|-
+| rowspan="2" |{{fecha|17|1|1991}}
+| rowspan="2" |Estadio Nacional, Santiago
+|bgcolor=#def|'''Deportes Concepción'''
+|3-0
+|O'Higgins
+|-
+|bgcolor=#def|'''Unión Española'''
+|3-0
+|Universidad Católica
+|-
+!colspan=6|Fecha 3
+|-
+| rowspan="2" |{{fecha|20|1|1991}}
+| rowspan="2" |Estadio Nacional, Santiago
+|Unión Española
+|0-2
+|bgcolor=#def|'''Deportes Concepción'''
+|-
+|Universidad Católica
+|bgcolor=#def|'''2-2'''
+|O'Higgins
+|}
+
+== Liguilla de Promoción ==
+
+Los 4 equipos que participaron en esa liguilla, tenían que jugar en una sola sede, en este caso en [[Antofagasta]] y lo disputaron en un formato de todos contra todos en 3 fechas. Los 2 ganadores jugarán en [[Primera División de Chile 1991|Primera División]] para el año 1991, mientras que los 2 perdedores jugarán en [[Segunda División de Chile 1991|Segunda División]] para el mismo año mencionado.<ref>{{cita web|título=Liguilla de Promoción 1990: Los últimos pasos de Naval en Primera División.|url=https://asifuch.cl/los-ultimos-pasos-de-naval-en-primera-division-liguilla-de-promocion-1990/|obra=asifuch.cl}}</ref>
+
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_NAV=[[Club de Deportes Naval de Talcahuano|Naval]]
+|nombre_ANT=[[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+
+<!-- Estadísticas -->
+|ganados_EVE=1|empates_EVE=2|perdidos_EVE=0|gf_EVE=6|gc_EVE=4 <!-- Everton -->
+|ganados_NAV=1|empates_NAV=2|perdidos_NAV=0|gf_NAV=5|gc_NAV=3 <!-- Naval -->
+|ganados_ANT=0|empates_ANT=2|perdidos_ANT=1|gf_ANT=7|gc_ANT=9 <!-- Deportes Antofagasta -->
+|ganados_RAN=0|empates_RAN=2|perdidos_RAN=1|gf_RAN=4|gc_RAN=6 <!-- Rangers -->
+
+<!-- Ubicaciones -->
+|orden_equipo= EVE, NAV, ANT, RAN
+
+<!-- Colores -->
+|color_PER = #ACE1AF
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1 = PER
+|resultado2 = PER
+|resultado3 = REL
+|resultado4 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Jugarán en la [[Primera División de Chile 1991]].}}
+{{Leyenda|#F08080|border=white|Jugarán en la [[Segunda División de Chile 1991]].}}
+
+;Fecha 1
+
+{{Partidos|
+fecha       = 17 de enero de 1991 |
+local       = [[Club de Deportes Naval de Talcahuano|Naval]] |
+resultado   = 1:1''' (1:1) | 	
+visita      = [[Club Social de Deportes Rangers|Rangers]] |
+estadio     = [[Estadio Regional Calvo y Bascuñán|Estadio Regional]] | 	  	
+ciudad      = [[Antofagasta]] |
+asistencia  = 20.920 |
+refe        = Segundo Toledo |
+goleslocal  = [[Héctor Francino]] {{gol|20|a.g.}} |
+golesvisita = {{gol|37|a.g.}} Nelson Figueroa|
+}}
+
+{{Partidos| 	
+fecha       = 17 de enero de 1991 |
+local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] | 	
+resultado   = 3:3''' (1:3) |
+visita      = [[Everton de Viña del Mar|Everton]] |	
+estadio     = [[Estadio Regional Calvo y Bascuñán|Estadio Regional]] | 	  	
+ciudad      = [[Antofagasta]] |
+asistencia  = 20.920 |
+refe        = [[Gastón Castro]] |
+goleslocal  = [[Sergio Marchant]] {{gol|37|pen.|48||57|pen.}} |
+golesvisita = {{gol|17}} [[Luis Guarda]] <br>{{gol|29}} [[Juan Carlos Guarda]]<br>{{gol|42}} [[Juan Carlos Segovia]] |
+}}
+
+;Fecha 2
+
+{{Partidos|
+fecha       = 19 de enero de 1991 |
+local       = [[Everton de Viña del Mar|Everton]] |	
+resultado   = 1:1''' (1:0) | 	
+visita      = [[Club de Deportes Naval de Talcahuano|Naval]] |
+estadio     = [[Estadio Regional Calvo y Bascuñán|Estadio Regional]] | 	  	
+ciudad      = [[Antofagasta]] |
+asistencia  = 21.222 |
+refe        = Sergio Vásquez |
+goleslocal  = [[Luis Guarda]] {{gol|21}} |
+golesvisita = {{gol|48}} [[Óscar Lee-Chong]] |
+}}
+
+{{Partidos| 	
+fecha       = 19 de enero de 1991 |
+local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] | 	
+resultado   = 3:3''' (1:1) | 	
+visita      = [[Club Social de Deportes Rangers|Rangers]] |	
+estadio     = [[Estadio Regional Calvo y Bascuñán|Estadio Regional]] | 	  	
+ciudad      = [[Antofagasta]] |
+asistencia  = 21.222 |
+refe        = Luis Navarrete |
+goleslocal  = [[Sergio Marchant]] {{gol|35}} <br> Hermes Navarro {{gol|57||91}} |
+golesvisita = {{gol|32}} [[Patricio Marzán]] <br>{{gol|81}} [[José Ortega Retamal|José Ortega]] <br>{{gol|89}} [[Pablo Prieto]] 
+}}
+
+;Fecha 3
+
+{{Partidos| 	
+fecha       = 22 de enero de 1991 |
+local       = [[Everton de Viña del Mar|Everton]] |	
+resultado   = 2:0''' (1:0) | 	
+visita      = [[Club Social de Deportes Rangers|Rangers]] |
+estadio     = [[Estadio Regional Calvo y Bascuñán|Estadio Regional]] | 	  	
+ciudad      = [[Antofagasta]] |
+asistencia  = 26.066 |
+refe        = Sergio Vásquez |
+goleslocal  = [[Edgardo Arasa]] {{gol|15}} <br> [[Luis Guarda]] {{gol|84}} |
+golesvisita =  |
+}}
+
+{{Partidos| 	
+fecha       = 22 de enero de 1991|
+local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] | 	
+resultado   = 1:3''' (1:0) | 	
+visita      = [[Club de Deportes Naval de Talcahuano|Naval]] |
+estadio     = [[Estadio Regional Calvo y Bascuñán|Estadio Regional]] | 	  	
+ciudad      = [[Antofagasta]] |
+asistencia  = 26.066 |
+refe        = [[Gastón Castro]] |
+goleslocal  = Félix Araos {{gol|3}} |
+golesvisita = {{gol|55}} [[Juan Carreño López|Juan Carreño]] <br>{{gol|65}} Mario Pérez<br>{{gol|80}} [[Héctor Francino]] |
+}}
+
+* Los 4 equipos participantes en esta liguilla, mantienen sus puestos en sus respectivas categorías para el año 1991. Pero a comienzos de ese año, [[Club de Deportes Naval de Talcahuano|Naval]] fue disuelto por la [[Armada de Chile]], por lo que perdió su cupo en la Primera División y en el fútbol profesional y su cupo fue ocupado por [[Club de Deportes Antofagasta|Deportes Antofagasta]], que fue el tercero de esa liguilla y dejó a [[Club Social de Deportes Rangers|Rangers]], como el único equipo de la Segunda División, que se mantiene en dicha categoría, para ese año mencionado.
+
+== Goleadores ==
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left|'''{{bandera|tamaño=15px|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]]'''
+|'''Colo Colo'''
+|'''22'''
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|Deportes La Serena
+|19
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|O'Higgins
+|17
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Gerardo Reinoso]]
+|Universidad Católica
+|17
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan González Aliaga|Juan González]]
+|Unión Española
+|16
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Richard Zambrano]]
+|Unión Española
+|16
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Adrián Czornomaz]]
+|Cobreloa
+|14
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Juan Carlos Almada]]
+|Deportes Concepción
+|13
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Ricardo Dabrowski]]
+|Colo-Colo
+|12
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Ariel Bravo]]
+|Palestino
+|12
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Jorge Pérez Vega|Jorge Pérez]]
+|Santiago Wanderers
+|12
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Héctor Francino]]
+|Naval
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Ramón Garrido]]
+|Palestino
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Rodrigo Barrera]]
+|Universidad Católica
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[José Percudani]]
+|Universidad Católica
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|PAR}} [[Gabriel Díaz (futbolista paraguayo)|Gabriel Díaz]]
+|Universidad de Chile
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|PER}} [[Fidel Suárez]]
+|Deportes Iquique
+|10
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} Daniel Fuentes
+|O'Higgins
+|10
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Alejandro Glaría]]
+|Santiago Wanderers
+|10
+|-
+|align=left|{{Bandera|tamaño=15px|PAR}} [[Javier Aráujo]]
+|Deportes Iquique
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Sandro Navarrete]]
+|Huachipato
+|9
+|}
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=15%|Goles
+!width=200|Partido
+|-
+|{{fecha|22|9|1990}}
+|{{Bandera|tamaño=15px|CHI}} [[Richard Zambrano]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Naval vs '''Unión Española'''
+|-
+|{{fecha|29|9|1990}}
+|{{Bandera|tamaño=15px|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Colo-Colo''' vs Everton
+|-
+|{{fecha|14|10|1990}}
+|{{Bandera|tamaño=15px|ARG}} [[Alejandro Glaría]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Santiago Wanderers''' vs. Naval
+|-
+|{{fecha|27|10|1990}}
+|{{Bandera|tamaño=15px|ARG}} [[Ariel Bravo]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Palestino''' vs Cobresal
+|-
+|{{fecha|28|10|1990}}
+|{{Bandera|tamaño=15px|ARG}} [[Adrián Czornomaz]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Cobreloa''' vs Deportes La Serena
+|-
+|{{fecha|1|11|1990}}
+|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''O'Higgins''' vs Everton
+|-
+|{{fecha|11|11|1990}}
+|{{Bandera|tamaño=15px|ARG}} [[Adrián Czornomaz]]
+|{{gol}} {{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|O'Higgins vs '''Cobreloa''' 
+|-
+|{{fecha|11|11|1990}}
+|{{Bandera|tamaño=15px|ARG}} [[Marcelo Barticciotto]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Colo-Colo''' vs Santiago Wanderers
+|-
+|{{fecha|5|12|1990}}
+|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes La Serena''' vs Fernández Vial
+|-
+|{{fecha|9|12|1990}}
+|{{Bandera|tamaño=15px|CHI}} [[Richard Zambrano]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Unión Española''' vs Palestino
+|-
+|{{fecha|5|1|1991}}
+|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes La Serena''' vs Universidad Católica
+|-
+|{{fecha|6|1|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Huachipato  vs '''O'Higgins'''
+|-
+|{{fecha|6|1|1991}}
+|{{Bandera|tamaño=15px|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Colo-Colo''' vs Deportes Concepción
+|}
+
+== Árbitros ==
+{|align="center" cellpadding="2" cellspacing="0" style="background:#F9F9F9; border:1px #aaa solid; border-collapse:collapse; text-align: center; font-size:90%" width="500"
+|-style="background:#BCD; color:#000;"
+!width=300 align=center|Árbitros
+|-style="background:#EFF0F3;"
+|align=center|Javier Campos
+|-
+|align=center|[[Gastón Castro]]
+|-style="background:#EFF0F3;"
+|align=center|Jorge Cruz
+|-
+|align=center|Eduardo Gamboa
+|-style="background:#EFF0F3;"
+|align=center|[[Iván Guerrero (árbitro)|Iván Guerrero]]
+|-
+|align=center|Francisco Heller
+|-style="background:#EFF0F3;"
+|align=center|[[Salvador Imperatore]]
+|-
+|align=center|Mario Maldonado
+|-style="background:#EFF0F3;"
+|align=center|Enrique Marín
+|-
+|align=center|Jorge Massardo
+|-style="background:#EFF0F3;"
+|align=center|Luis Navarrete
+|-
+|align=center|[[Víctor Ojeda]]
+|-style="background:#EFF0F3;"
+|align=center|Carlos Robles
+|-
+|align=center|[[Mario Sánchez Yantén|Mario Sánchez]]
+|-style="background:#EFF0F3;"
+|align=center|[[Hernán Silva Arce|Hernán Silva]]
+|-
+|align=center|Segundo Toledo
+|-style="background:#EFF0F3;"
+|align=center|Juan Pablo Torrens
+|-
+|align=center|Sergio Vásquez
+|-style="background:#EFF0F3;"
+|align=center|Manuel Zúñiga
+|}
+
+== Véase también ==
+
+* [[Temporada 1990 del fútbol chileno]]
+* [[Segunda División de Chile 1990]]
+* [[Tercera División de Chile 1990]]
+* [[Cuarta División de Chile 1990]]
+* [[Copa Digeder 1990]]
+
+== Bibliografía ==
+* {{cita libro | apellido = Mᴀʀíɴ Méɴᴅᴇᴢ | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile90.html Chile 1990]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1989]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1990
+| sucesor = [[Primera División de Chile 1991]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1990]]
+[[Categoría:Temporada 1990 de fútbol en Chile|1ra. división]]
+[[Categoría:Fútbol en 1990]]

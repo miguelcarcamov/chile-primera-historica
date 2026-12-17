@@ -1,0 +1,676 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1999
+|tipo = LXVIII Campeonato Nacional de Fútbol Profesional «Banco del Estado de Chile» de la Primera División de Chile 1999
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 27 de febrero de 1999<br>16 de diciembre de 1999
+|edición = 68.ª
+|inicio =
+|promoción =
+|marca =
+|premio = Copa [[Banco del Estado de Chile]]
+|recaudación =
+|anterior = [[Primera División de Chile 1998]]
+|actual = Primera División de Chile 1999
+|siguiente = [[Primera División de Chile 2000]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|segundo = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|tercero = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|cuarto = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|mayor_anotador =
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes =
+|participantes = 16
+|partidos = 352
+|victorias =
+|derrotas =
+|est_nombre1 = Goleador
+|est1 = {{Bandera|Chile}} [[Mario Antonio Núñez|Mario Núñez]] de [[Club Deportivo O'Higgins|O'Higgins]] (34 goles)
+|est_nombre2 = Socio de TV
+|est2 = [[Fox Sports (Latinoamérica)|Fox Sports]]<br>[[SKY (sistemas de televisión)|SKY]]<br>[[Televisión Nacional de Chile|TVN]]
+|anotaciones =
+|goles = 1126 (3,2 por partido)
+|Ascendidos = [[Archivo:Rosso e Giallo.png|18px]] [[Club Unión Española|Unión Española]]<br>[[Archivo:600px Verde e Bianco2.svg|18px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]<br>[[Archivo:600px Blu con striscia Gialla.png|18px]] [[Everton de Viña del Mar|Everton]] <small>(Promoción)</small><br>[[Archivo:600px Blu e Bianco4.png|18px]] [[Provincial Osorno]] <small>(Promoción)</small>
+|Descendidos = [[Archivo:600px Bianco Arancio e Bianco.png|18px]] [[Club de Deportes Cobresal|Cobresal]] <small>(Promoción)</small><br>[[Archivo:Azzurro e Nero2.svg|18px]] [[Club de Deportes Iquique|Deportes Iquique]] <small>(Promoción)</small><br>[[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]<br>[[Archivo:Flag maroon HEX-7B1C20.svg|18px]] [[Club de Deportes La Serena|Deportes La Serena]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la Primera División de Chile de 1999''' fue el torneo disputado de la [[Primera División de Chile|primera categoría del fútbol profesional chileno]] en el año 1999.
+
+El campeón del torneo fue [[Club de Fútbol Universidad de Chile|Universidad de Chile]], que logró su décima estrella. Además, tuvo una racha de 33 fechas invicto, abarcadas desde la 3º fecha de la etapa inicial hasta la 5º fecha del octagonal o liguilla por el campeonato. Es, hasta la fecha, el récord de partidos invicto en un solo torneo de Primera División.
+
+El torneo se dividió en dos etapas, cada una jugadas con un sistema de todos-contra-todos. En la primera etapa, jugada en dos rondas, los primeros ocho equipos clasificarían a la liguilla por el campeonato, mientras que el resto de los equipos, jugarían en la liguilla por el descenso. Las liguillas por el campeonato y por el descenso, se jugaron en una única ronda. En el caso de la liguilla del campeonato, se dividió por 4 el puntaje de la primera etapa y se sumó con el puntaje de la liguilla, para decidir al campeón. En cambio para la liguilla de descenso, se sumó el puntaje de la primera etapa, para decidir a los equipos que descendían y a los que disputarían la Liguilla de Promoción, contra 2 equipos de la Primera B.
+
+== Ascensos y descensos ==
+<center>
+{|
+|- style="vertical-align: top"
+|
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{creciente}} Ascendidos de la [[Primera B de Chile 1998|Primera B 1998]]
+|- style="background: #ACE1AF" 
+|align=center|[[Primera B de Chile 1998|'''1º]]
+|'''[[Club de Deportes Cobresal|Cobresal]]
+|- style="background: #ACE1AF" 
+|align=center|[[Primera B de Chile 1998|'''2º]]
+|'''[[Club Deportivo O'Higgins|O'Higgins]]
+|- style="background: #CCFFCC" 
+|align=center|[[Primera División de Chile 1998#Liguilla de Promoción|'''Lig.]]
+|'''[[Club de Deportes Santiago Morning|Santiago Morning]]  
+|}
+
+</td><td valign=top>
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{decreciente}} Descendidos en la [[Primera División de Chile 1998|temporada 1998]]
+|- style="background: #FFCCCC" 
+|align=center|[[Primera División de Chile 1998#Liguilla de Promoción|'''Lig.]]
+|'''[[Club Deportivo Provincial Osorno|Provincial Osorno]] 
+|- style="background: #FF8888" 
+|align=center|[[Primera División de Chile 1998#Tabla Descenso|'''15º]]
+|'''[[Santiago Wanderers]]
+|- style="background: #FF8888" 
+|align=center|[[Primera División de Chile 1998#Tabla Descenso|'''16º]]
+|'''[[Club de Deportes Temuco|Deportes Temuco]]
+|}
+|}
+</center>
+
+== Equipos por región ==
+{{cuadro imagen|
+{{Etiqueta imagen inicio|imagen=Chile loc map.svg|ancho=300|posición=center}}
+{{Etiqueta imagen pequeña|x=-80.51|y=-72.25|escala=-1|texto='''[[Club de Deportes Iquique|Deportes Iquique]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-135.0|y=-101.0|escala=-1|texto='''[[Club de Deportes Cobreloa|Cobreloa]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-170.70|y=-162.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes Cobresal|Cobresal]]'''}}
+{{Etiqueta imagen pequeña|x=-145.70|y=-228.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes La Serena|Deportes La Serena]]'''}}
+{{Etiqueta imagen pequeña|x=-64.0|y=-233.0|escala=-1|texto='''[[Coquimbo Unido]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-152.0|y=-278.0|escala=-1|texto=[[Archivo:Red pog.svg|10px]]}}
+{{Etiqueta imagen pequeña|x=-152.0|y=-288.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo O'Higgins|O'Higgins]]'''}}
+{{Etiqueta imagen pequeña|x=-98.0|y=-308.0|escala=-1|texto='''[[Club Social de Deportes Rangers|Rangers]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-70.0|y=-330.0|escala=-1|texto='''[[Club Deportivo Huachipato|Huachipato]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-125.0|y=-333.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Social y de Deportes Concepción|Deportes Concepción]]''' }}
+{{Etiqueta imagen pequeña|x=-55.0|y=-405.0|escala=-1|texto='''[[Club de Deportes Puerto Montt|D. Puerto Montt]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-150.01|y=-500|escala=-1|texto=}}
+{{Etiqueta imagen fin}}}}
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 6
+|align=center| [[Audax Italiano La Florida|Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Palestino|Palestino]], [[Club de Deportes Santiago Morning|Santiago Morning]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 2
+|align=center| [[Coquimbo Unido]] y [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 2
+|align=center| [[Club Deportes Concepción|Deportes Concepción]] y [[Club Deportivo Huachipato|Huachipato]]
+|-
+|[[Archivo:Flag of Tarapaca, Chile.svg|25x25px|border|link=]] [[Región de Tarapacá|Tarapacá]]
+|align=center| 1
+|align=center| [[Club de Deportes Iquique|Deportes Iquique]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Atacama, Chile.svg|25x25px|border|link=]] [[Región de Atacama|Atacama]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobresal|Cobresal]] 
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Archivo:Flag of Maule, Chile.svg|25x25px|border|link=]] [[Región del Maule|Maule]]
+|align=center| 1
+|align=center| [[Club Social de Deportes Rangers|Rangers]]
+|-
+|[[Archivo:Flag of Los Lagos Region, Chile.svg|25x25px|border|link=]] [[Región de Los Lagos|Los Lagos]]
+|align=center| 1
+|align=center| [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|-
+|}
+</center>
+
+{{nueva columna}}
+<center>
+{| border=0
+| <div style="position:relative;">
+[[Archivo:Comunas de Santiago (plain).svg|thumb|310px|Ubicación de los clubes del [[Gran Santiago]].]]
+{{Etiqueta imagen|x=0.87 |y=0.81 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Audax Italiano La Florida|Audax Italiano]]</small>}}
+{{Etiqueta imagen|x=0.76 |y=0.57 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Universidad de Chile|Universidad de Chile]]</small>}}
+{{Etiqueta imagen|x=0.78 |y=0.70 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]</small>}}
+{{Etiqueta imagen|x=0.66 |y=0.32 |escala=250|texto=<small>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.61 |y=0.77 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]][[Club Deportivo Palestino|Palestino]]</small>}}
+{{Etiqueta imagen|x=0.60 |y=0.79 |escala=300|texto=<small>[[Archivo:ButtonRed.svg|5px]][[Club de Deportes Santiago Morning|Santiago Morning]]</small>}}
+</center>
+{{fin columnas}}
+{{fin columnas}}
+{{espacio}}
+
+== Fase regular ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_AUD=[[Audax Italiano La Florida|Audax Italiano]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_PMO=[[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_IQU=[[Club de Deportes Iquique|Deportes Iquique]]
+|nombre_COQ=[[Coquimbo Unido]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+
+<!-- Estadísticas -->
+|ganados_UCH=23|empates_UCH=6 |perdidos_UCH=1 |gf_UCH=66|gc_UCH=27 <!-- Universidad de Chile -->
+|ganados_UCA=19|empates_UCA=7 |perdidos_UCA=4 |gf_UCA=67|gc_UCA=31 <!-- Universidad Católica -->
+|ganados_CLO=16|empates_CLO=8 |perdidos_CLO=6 |gf_CLO=62|gc_CLO=29 <!-- Cobreloa -->
+|ganados_COL=13|empates_COL=10|perdidos_COL=7 |gf_COL=45|gc_COL=37 <!-- Colo-Colo -->
+|ganados_AUD=11|empates_AUD=8 |perdidos_AUD=11|gf_AUD=42|gc_AUD=37 <!-- Audax Italiano -->
+|ganados_HUA=11|empates_HUA=8 |perdidos_HUA=11|gf_HUA=46|gc_HUA=47 <!-- Huachipato -->
+|ganados_PAL=11|empates_PAL=6 |perdidos_PAL=13|gf_PAL=48|gc_PAL=53 <!-- Palestino -->
+|ganados_SMO=10|empates_SMO=8 |perdidos_SMO=12|gf_SMO=41|gc_SMO=41 <!-- Santiago Morning -->
+|ganados_PMO=10|empates_PMO=8 |perdidos_PMO=12|gf_PMO=52|gc_PMO=55 <!-- Deportes Puerto Montt -->
+|ganados_OHI=11|empates_OHI=5 |perdidos_OHI=14|gf_OHI=47|gc_OHI=59 <!-- O'Higgins -->
+|ganados_CON=9 |empates_CON=8 |perdidos_CON=13|gf_CON=38|gc_CON=41 <!-- Deportes Concepción -->
+|ganados_CSL=9 |empates_CSL=8 |perdidos_CSL=13|gf_CSL=39|gc_CSL=45 <!-- Cobresal -->
+|ganados_IQU=8 |empates_IQU=8 |perdidos_IQU=14|gf_IQU=37|gc_IQU=47 <!-- Deportes Iquique -->
+|ganados_COQ=6 |empates_COQ=10|perdidos_COQ=14|gf_COQ=44|gc_COQ=70 <!-- Coquimbo Unido -->
+|ganados_RAN=6 |empates_RAN=6 |perdidos_RAN=18|gf_RAN=26|gc_RAN=52 <!-- Rangers -->
+|ganados_SER=4 |empates_SER=12|perdidos_SER=14|gf_SER=30|gc_SER=59 <!-- Deportes La Serena -->
+
+<!-- Ubicaciones -->
+|orden_equipo= UCH, UCA, CLO, COL, AUD, HUA, PAL, SMO, PMO, OHI, CON, CSL, IQU, COQ, RAN, SER
+
+<!-- Colores -->
+|color_LIG = #ACE1AF
+|color_DES = #FFCCCC
+
+<!-- Claves -->
+|resultado1  = LIG
+|resultado2  = LIG
+|resultado3  = LIG
+|resultado4  = LIG
+|resultado5  = LIG
+|resultado6  = LIG
+|resultado7  = LIG
+|resultado8  = LIG
+|resultado9  = DES
+|resultado10 = DES
+|resultado11 = DES
+|resultado12 = DES
+|resultado13 = DES
+|resultado14 = DES
+|resultado15 = DES
+|resultado16 = DES
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Clasifica a la liguilla por el campeonato.}}
+{{Leyenda|#FFCCCC|border=white|Juega la Liguilla de Descenso.}}
+
+== Liguillas ==
+
+=== Por el campeonato ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_AUD=[[Audax Italiano La Florida|Audax Italiano]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+
+<!-- Estadísticas -->
+|ganados_UCH=8|empates_UCH=4|perdidos_UCH=2|gf_UCH=90 |gc_UCH=43 <!-- Universidad de Chile -->
+|ganados_UCA=8|empates_UCA=4|perdidos_UCA=2|gf_UCA=102|gc_UCA=50 <!-- Universidad Católica -->
+|ganados_CLO=8|empates_CLO=2|perdidos_CLO=4|gf_CLO=94 |gc_CLO=49 <!-- Cobreloa -->
+|ganados_COL=5|empates_COL=3|perdidos_COL=6|gf_COL=62 |gc_COL=57 <!-- Colo-Colo -->
+|ganados_SMO=3|empates_SMO=6|perdidos_SMO=5|gf_SMO=65 |gc_SMO=66 <!-- Santiago Morning -->
+|ganados_PAL=4|empates_PAL=3|perdidos_PAL=7|gf_PAL=73 |gc_PAL=88 <!-- Palestino -->
+|ganados_AUD=3|empates_AUD=4|perdidos_AUD=7|gf_AUD=59 |gc_AUD=60 <!-- Audax Italiano -->
+|ganados_HUA=2|empates_HUA=4|perdidos_HUA=8|gf_HUA=62 |gc_HUA=79 <!-- Huachipato -->
+
+<!-- Ubicaciones -->
+|orden_equipo= UCH, UCA, CLO, COL, SMO, PAL, AUD, HUA
+
+<!-- Ajustes (puntos de bonificación) -->
+|ajustar_puntos_UCH=19
+|ajustar_puntos_UCA=16
+|ajustar_puntos_CLO=14
+|ajustar_puntos_COL=12
+|ajustar_puntos_SMO=10
+|ajustar_puntos_PAL=10
+|ajustar_puntos_AUD=10
+|ajustar_puntos_HUA=10
+
+<!-- Notas -->
+|estado_UCH=C
+
+<!-- Colores -->
+|color_CHA = #FFD700
+|color_LIB = #ACE1AF
+
+<!-- Claves -->
+|resultado1 = CHA
+|resultado2 = LIB
+|resultado3 = LIB
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFD700|border=white|Campeón. Clasifica a la [[Copa Libertadores 2000]].}}
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Copa Libertadores 2000]].}}
+
+{| style="background:transparent; font-size:smaller; margin:auto; width:100%; color:gray;"
+|-
+! Nota
+|-
+|
+*  El puntaje de bonificación es la cuarta parte del puntaje obtenido en la primera etapa..
+|}
+
+;Campeón
+{| cellspacing=0 width=100%
+|align=center|<br/>[[Archivo:UdeChileLogo.png|100px|Universidad de Chile]]
+|-
+|align=center|'''[[Club Universidad de Chile|Universidad de Chile]]'''<br>'''10º Título'''
+|-
+|}
+
+=== Por la permanencia ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|highest_pos = 9
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_COQ=[[Coquimbo Unido]]
+|nombre_PMO=[[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_IQU=[[Club de Deportes Iquique|Deportes Iquique]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+
+<!-- Estadísticas -->
+|ganados_OHI=18|empates_OHI=8 |perdidos_OHI=18|gf_OHI=77|gc_OHI=86 <!-- O'Higgins -->
+|ganados_CON=16|empates_CON=12|perdidos_CON=16|gf_CON=60|gc_CON=59 <!-- Deportes Concepción -->
+|ganados_COQ=15|empates_COQ=14|perdidos_COQ=15|gf_COQ=77|gc_COQ=84 <!-- Coquimbo Unido -->
+|ganados_PMO=14|empates_PMO=12|perdidos_PMO=18|gf_PMO=71|gc_PMO=84 <!-- Deportes Puerto Montt -->
+|ganados_CSL=14|empates_CSL=11|perdidos_CSL=19|gf_CSL=64|gc_CSL=74 <!-- Cobresal -->
+|ganados_IQU=13|empates_IQU=12|perdidos_IQU=19|gf_IQU=65|gc_IQU=72 <!-- Deportes Iquique -->
+|ganados_RAN=10|empates_RAN=8 |perdidos_RAN=26|gf_RAN=52|gc_RAN=78 <!-- Rangers -->
+|ganados_SER=7 |empates_SER=12|perdidos_SER=25|gf_SER=53|gc_SER=97 <!-- Deportes La Serena -->
+
+<!-- Ubicaciones -->
+|orden_equipo= OHI, CON, COQ, PMO, CSL, IQU, RAN, SER
+
+<!-- Colores -->
+|color_PRO = #FFCCCC
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado5 = PRO
+|resultado6 = PRO
+|resultado7 = REL
+|resultado8 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFCCCC|border=white|Juega la Liguilla de Promoción.}}
+{{Leyenda|#F08080|border=white|Desciende a la [[Primera B de Chile|Primera B]].}}
+
+== Liguilla de Promoción ==
+
+Clasificaron a la Liguilla de Promoción, los equipos que se ubicaron en 3° y 4° lugar de la [[Primera B de Chile|Primera B]] ([[Everton de Viña del Mar|Everton]] y [[Club Deportivo Provincial Osorno|Provincial Osorno]]), con los equipos que se ubicaron en 13° y 14° lugar de la Primera División ([[Club de Deportes Cobresal|Cobresal]] y [[Club de Deportes Iquique|Deportes Iquique]]). Se agrupó a los equipos en dos llaves, el 3° de la B con el 14° de Primera y el 4° de la B con el 13° de Primera. El que ganase las llaves jugaría en Primera en 2000. 
+
+[[Club Deportivo Provincial Osorno|Provincial Osorno]] perdió la categoría el año anterior, precisamente en la Liguilla de Promoción ante [[Club de Deportes Santiago Morning|Santiago Morning]] y la recupera al año siguiente en la misma liguilla, pero esta vez teniendo a [[Club de Deportes Cobresal|Cobresal]] como su rival. Los osorninos tuvieron una llave fácil, ganando los 2 partidos y enviaron a los nortinos al descenso, un año después de haber logrado el ascenso.   
+
+[[Everton de Viña del Mar|Everton]] logró el regreso a la máxima categoría, luego de 4 años en el ascenso, superando en los 2 partidos de la otra llave a [[Club de Deportes Iquique|Deportes Iquique]], equipo que en el Torneo de Clausura de la Primera B de hace 2 años, le robó la posibilidad de ascender a la Primera División. Los viñamarinos no tuvieron piedad con los iquiqueños, quienes luego de un año complicado en lo deportivo y económico, afrontaron los partidos de la Liguilla con un plantel casi exclusivamente compuesto por juveniles, ya que habían finiquitado a la mayoría de sus jugadores profesionales, tras no poder afrontar el pago de las remuneraciones de estos. Everton se aprovechó de la crisis de Iquique y ascendió con un marcador global de 2:0, poniendo fin a 2 años de estadía de Iquique en la Primera División.
+
+;Primera llave 
+{{Partido
+|local = [[Club Deportivo Provincial Osorno|Provincial Osorno]]|
+|resultado = 4:3
+|visita = [[Club de Deportes Cobresal|Cobresal]]
+|fecha = {{fecha|19|12|1999}}
+|estadio = [[Estadio Municipal Rubén Marcos Peralta|Estadio Parque Schott]]
+|ciudad = [[Osorno]]
+|refe = {{bandera|CHI}} Eduardo Gamboa
+|goleslocal = [[Jaime Muñoz (futbolista chileno)|Muñoz]] {{gol|41}}<br />[[Marco Olea|Olea]] {{gol|65||66}}<br />[[Mauricio Soto|Soto]] {{gol|83}} 
+|golesvisita =  {{gol|24||69}} [[Víctor Retamal|Retamal]]<br />{{gol|59}} [[Rodrigo Nuñez|Nuñez]] 
+|reporte = 
+}}{{Partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 2:3|
+global = 5:7|
+visita = [[Club Deportivo Provincial Osorno|Provincial Osorno]]|
+|fecha = {{fecha|22|12|1999}}
+|estadio = [[Estadio El Cobre]]
+|ciudad = [[El Salvador (Chile)|El Salvador]]
+|refe = {{bandera|CHI}} [[Rubén Selman]]
+|goleslocal = [[Juan Cisternas|Cisternas]] {{gol|15}}<br />[[Rodrigo Nuñez|Nuñez]] {{gol|70}}
+|golesvisita = {{gol|45}} [[Marco Olea|Olea]]<br />{{gol|51}} [[Luis Eugenio Díaz|Díaz]]<br />{{gol|60}} [[Jaime Muñoz (futbolista chileno)|Muñoz]] 
+|reporte = 
+|suceso = '''[[Club Deportivo Provincial Osorno|Provincial Osorno]]''' asciende a la Primera División y '''[[Club de Deportes Cobresal|Cobresal]]''' desciende a la Primera B, para el año 2000
+}}
+;Segunda llave
+{{Partido
+|local = [[Everton de Viña del Mar|Everton]]
+|resultado = 1:0
+|visita = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha = {{fecha|19|12|1999}}
+|estadio = [[Estadio Sausalito]]
+|ciudad = [[Viña del Mar]]
+|refe = {{bandera|CHI}} [[Mario Sánchez Yantén|Mario Sánchez]]
+|goleslocal = [[Rodrigo Riep|Riep]] {{gol|30}}
+|golesvisita =
+|reporte = 
+}}{{Partidos|
+|local = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado = 0:1
+|global = 0:2
+|visita = [[Everton de Viña del Mar|Everton]]
+|fecha = {{fecha|22|12|1999}}
+|estadio = [[Estadio Tierra de Campeones (Chile)|Estadio Tierra de Campeones]]
+|ciudad = [[Iquique]]
+|refe = {{bandera|CHI}} Christian Lemus
+|goleslocal =
+|golesvisita = {{gol|7}} [[Ariel Roberto Pereyra|Pereyra]]
+|reporte = 
+|suceso = '''[[Everton de Viña del Mar|Everton]]''' asciende a la Primera División y '''[[Club de Deportes Iquique|Deportes Iquique]]''' desciende a la Primera B, para el año 2000.
+}}
+
+== Goleadores ==
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left|'''{{bandera|tamaño=15px|CHI}} [[Mario Antonio Núñez|Mario Núñez]]'''
+|'''O'Higgins'''
+|'''34'''
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Pedro González Vera|Pedro González]]
+|Universidad de Chile
+|28
+|-
+|align=left|{{bandera|tamaño=15px|PAR}} [[Domingo Arévalos]]
+|Deportes Puerto Montt
+|25
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Jaime González Vidal|Jaime González]]
+|O'Higgins
+|23
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[José Luis Díaz (futbolista)|José Luis Díaz]]
+|Audax Italiano
+|23
+|-
+|align=left|{{bandera|tamaño=15px|PAR}} [[Raúl Duarte (futbolista)|Raúl Duarte]]
+|Huachipato
+|22
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Sebastián Rozental]]
+|Universidad Católica
+|22
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Miguel Ángel Castillo Sanhueza|Miguel Ángel Castillo]]
+|Palestino
+|21
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Jaime Riveros]]
+|Cobreloa
+|20
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Pascual de Gregorio]]
+|Coquimbo Unido
+|19
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Rubén Dundo]]
+|Cobresal
+|18
+|-
+|align=left|{{bandera|tamaño=15px|PAR}} [[Hugo Brizuela]]
+|Universidad Católica
+|18
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Rubén Vallejos]]
+|Cobreloa
+|17
+|-
+|align=left|{{bandera|tamaño=15px|PAR}} [[Pablo Caballero Cáceres|Pablo Caballero]]
+|Huachipato
+|17
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Mauricio Donoso]]
+|Cobreloa
+|16
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Jorge Manuel Díaz|Jorge Díaz]]
+|Coquimbo Unido
+|16
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Juan Carlos Madrid]]
+|Deportes Puerto Montt
+|16
+|-
+|align=left|{{bandera|tamaño=15px|PAR}} [[Francisco Ferreira]]
+|Deportes La Serena
+|15
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Jaime Valdés]]
+|Palestino
+|15
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Diego Rivarola]]
+|Santiago Morning
+|14
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[César Díaz Escobar|César Díaz]]
+|Cobreloa
+|13
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]]
+|Cobresal
+|13
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Sergio Gioino]]
+|Deportes Iquique
+|13
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Marcelo Corrales]]
+|Palestino
+|13
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Arturo Norambuena]]
+|Audax Italiano
+|12
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Felipe Flores Quijada|Felipe Flores]]
+|Deportes La Serena
+|12
+|-
+|align=left|{{bandera|tamaño=15px|PAR}} [[Justo Javier Meza]]
+|Deportes Puerto Montt
+|12
+|}
+
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=15%|Goles
+!width=200|Partido
+|-
+|{{fecha|13|3|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Rodrigo Barrera]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad de Chile''' vs. Deportes Puerto Montt
+|-
+|{{fecha|21|3|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Jaime Valdés]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Coquimbo Unido vs. '''Palestino'''
+|-
+|{{fecha|16|5|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Rubén Vallejos]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Rangers vs '''Cobreloa'''
+|-
+|{{fecha|16|5|1999}}
+|{{Bandera|tamaño=15px|PAR}} [[Francisco Ferreira]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes La Serena''' vs Palestino
+|-
+|{{fecha|9|6|1999}}
+|{{Bandera|tamaño=15px|PAR}} [[Domingo Arévalos]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes Puerto Montt''' vs. Deportes La Serena
+|-
+|{{fecha|8|8|1999}}
+|{{Bandera|tamaño=15px|PAR}} [[Raúl Duarte (futbolista)|Raúl Duarte]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Deportes Concepción vs. '''Huachipato'''
+|-
+|{{fecha|28|8|1999}}
+|{{Bandera|tamaño=15px|PAR}} [[Domingo Arévalos]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes Puerto Montt''' vs. Cobreloa
+|-
+|{{fecha|1|9|1999}}
+|{{Bandera|tamaño=15px|BRA}} [[Marcos Corrêa|Marquinhos]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Colo-Colo''' vs Deportes Puerto Montt
+|-
+|{{fecha|5|9|1999}}
+|{{bandera|tamaño=15px|ARG}} [[José Luis Díaz (futbolista)|José Luis Díaz]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Audax Italiano''' vs Palestino
+|-
+|{{fecha|20|9|1999}}
+|{{Bandera|tamaño=15px|ARG}} [[Emiliano Rey]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad de Chile''' vs O'Higgins
+|-
+|{{fecha|20|9|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Mario Antonio Núñez|Mario Núñez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Universidad de Chile vs '''O'Higgins'''
+|-
+|{{fecha|25|9|1999}}
+|{{Bandera|tamaño=15px|PAR}} [[Raúl Duarte (futbolista)|Raúl Duarte]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Huachipato''' vs. Santiago Morning
+|-
+|{{fecha|2|10|1999}}
+|{{bandera|tamaño=15px|ARG}} [[José Luis Díaz (futbolista)|José Luis Díaz]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Audax Italiano''' vs Deportes Puerto Montt
+|-
+|{{fecha|9|10|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Juan Castillo Balcázar|Juan Castillo]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Cobresal vs '''Deportes Iquique'''
+|-
+|{{fecha|13|10|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Pedro González Vera|Pedro González]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad de Chile''' vs Audax Italiano
+|-
+|{{fecha|30|10|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Mario Antonio Núñez|Mario Núñez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''O'Higgins''' vs Deportes La Serena
+|-
+|{{fecha|28|11|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Pedro González Vera|Pedro González]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Palestino vs '''Universidad de Chile'''
+|-
+|{{fecha|4|12|1999}}
+|{{Bandera|tamaño=15px|PAR}} [[Francisco Ferreira]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes La Serena''' vs O'Higgins
+|-
+|{{fecha|15|12|1999}}
+|{{Bandera|tamaño=15px|CHI}} [[Jaime González Vidal|Jaime González]]
+|{{gol}} {{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''O'Higgins''' vs Deportes Iquique
+|}
+
+== Estadísticas ==
+
+*'''El equipo con mayor cantidad de partidos ganados:''' [[Club Universidad de Chile|Universidad de Chile]] 31 triunfos.
+*'''El equipo con menor cantidad de partidos perdidos:''' [[Club Universidad de Chile|Universidad de Chile]] 3 derrotas.
+*'''El equipo con menor cantidad de partidos ganados:''' [[Deportes La Serena]] 7 triunfos.
+*'''El equipo con mayor cantidad de partidos perdidos:''' [[Rangers de Talca|Rangers]] 26 derrotas.
+*'''El equipo con mayor cantidad de empates:''' [[Santiago Morning]] y [[Coquimbo Unido]] 14 empates.
+*'''El equipo con menor cantidad de empates:''' [[Rangers de Talca|Rangers]] y [[Club Deportivo O'Higgins|O'Higgins]] 8 empates.
+*'''El equipo más goleador del torneo:''' [[Club Deportivo Universidad Católica|Universidad Católica]] 102 goles a favor.
+*'''El equipo más goleado del torneo:''' [[Deportes La Serena]] 97 goles en contra.
+*'''El equipo menos goleado del torneo:''' [[Club Universidad de Chile|Universidad de Chile]] 43 goles en contra.
+*'''El equipo menos goleador del torneo:''' [[Rangers de Talca|Rangers]] 52 goles a favor.
+*'''Mejor diferencia de gol del torneo:''' [[Club Deportivo Universidad Católica|Universidad Católica]] convirtió 52 goles más de los que recibió.
+*'''Peor diferencia de gol del torneo:''' [[Deportes La Serena]] recibió 44 goles más de los convirtió.
+*'''Mayor goleada del torneo:''' [[Cobreloa]] 9-1 [[Coquimbo Unido]] (fecha 6).
+
+== Véase también ==
+* [[Primera B de Chile 1999]]
+* [[Tercera División de Chile 1999]]
+* [[Cuarta División de Chile 1999]]
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile99.html Chile 1999]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1998]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1999
+| sucesor = [[Primera División de Chile 2000]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1999]]
+[[Categoría:Temporada 1999 de fútbol en Chile|1]]

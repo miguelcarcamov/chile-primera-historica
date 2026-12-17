@@ -1,0 +1,182 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1935
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Magallanes, As, 1935-06-07 (3).jpg
+|imagen_pie = Magallanes, campeón de la Primera División 1935
+|fecha de inicio = {{fecha|12|5|1935}}
+|fecha de cierre = {{fecha|10|11|1935}}
+|edición = 3.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Sección Profesional]] de la [[Asociación de Football de Santiago]]
+|campeón = '''[[Club Deportivo Magallanes|Magallanes]]''' (3)
+|subcampeón = [[Audax Italiano]]
+|participantes = 6 equipos
+|goles = 165 {{small|(5,5 por partido)}}
+|goleador = {{bandera|tamaño=15px|CHI}} [[Guillermo Ogaz]] ([[Club Deportivo Magallanes|Magallanes]]) y {{bandera|tamaño=15px|CHI}} [[Aurelio González Latorre|Aurelio González]] ([[Club Social y Deportivo Colo-Colo|Colo-Colo]]) (12 goles){{Refn|1=Existe controversia sobre cuál jugador finalizó como goleador del Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1935. Tradicionalmente se ha señalado como goleadores del torneo a [[Guillermo Ogaz]] de [[Club Deportivo Magallanes|Magallanes]] y a [[Aurelio Domínguez]] de [[Club Social y Deportivo Colo-Colo|Colo-Colo]], ambos con 12 tantos. Sin embargo, según el libro ''De David a "Chamaco": medio siglo de goles'' de [[Edgardo Marín Méndez|Edgardo Marín]], el goleador de Colo Colo en 1935 sería [[Aurelio González Latorre|Aurelio González]] con 9 goles,{{harvnp|Marín|Salviat|1975|p=27}} información corroborada por la revista ''Colo Colo Piel de Chile'', publicada por el diario ''[[La Nación (Chile)|La Nación]]'' en noviembre y diciembre de 1996, en cuya segunda edición, página 5, en el artículo titulado «Los primeros años» se detalla «el nombre del máximo perforador de las redes rivales, los goles con que levantó al hincha de su asiento», y para el año 1935 se indica a Aurelio González con 9 goles. Por el contrario, en el libro ''Historia del fútbol chileno'', publicado por el diario ''La Nación'', en su tomo 9, hace figurar como goleador de 1935 solo a Aurelio Domínguez de Colo-Colo, con 12 goles,{{harvnp|La Nación|1985|p = 11}} mientras que en el libro ''Centenario historia total del fútbol chileno: 1895-1995'' de Edgardo Marín, el goleador del campeonato fue solo Guillermo Ogaz de Magallanes, con 12 goles.{{harvnp|Marín|1995|p=295}} Por su parte, el Centro de Estudios del Deporte (CEDEP) señala que el goleador del torneo fue Guillermo Ogaz de Magallanes con 13 goles, en tanto que Aurelio González fue subgoleador con 12 conquistas. Ninguna fuente menciona que Aurelio Domínguez perteneciera a los registros de Colo-Colo en 1935.|group=nota}}
+|anterior = [[Primera División de Chile 1934|1934]]
+|actual = 1935
+|siguiente = [[Primera División de Chile 1936|1936]]
+}}
+
+El '''Campeonato de la Primera División de la Serie A de la Sección Profesional de la Asociación de Football de Santiago 1935''' fue la tercera edición de la [[Liga de Primera|máxima categoría]] del [[fútbol]] profesional de [[Chile]]. Organizada por la [[Asociación Nacional de Fútbol Profesional|Sección Profesional]] de la [[Asociación de Football de Santiago]] (AFS), comenzó el 12 de mayo y terminó el 10 de noviembre de 1935.
+
+Contó con la participación de seis equipos, todos de [[Santiago de Chile|Santiago]], que disputaron el torneo bajo el [[sistema de todos contra todos]], por primera vez en dos ruedas.
+
+El campeón fue [[Club Deportivo Magallanes|Magallanes]], que se adjudicó su tercer título de la categoría y se convirtió en el primer equipo tricampeón de dicha categoría, récord que mantuvo por 56 años, hasta que [[Club Social y Deportivo Colo-Colo|Colo-Colo]] ganó los campeonatos nacionales de [[Primera División de Chile 1989|1989]], [[Primera División de Chile 1990|1990]] y [[Primera División de Chile 1991|1991]].
+
+== Equipos participantes ==
+=== Descensos ===
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=250|{{descendiente}} Descendidos a [[Serie B Profesional de Chile 1935|Serie B Profesional]]
+|- style="background: #ffcccc;" 
+|align="center"|'''7.º'''
+|'''[[Santiago National Football Club|Santiago National]]'''
+|- style="background: #ffcccc;" 
+|align="center"|'''8.º'''
+|'''[[Carlos Walker Martínez Football Club|Carlos Walker]]'''
+|- style="background: #ffcccc;" 
+|align="center"|'''9.º'''
+|'''[[Club Deportivo Ferroviarios de Chile|Ferroviarios]]'''
+|- style="background: #ffcccc;" 
+|align="center"|'''10.º'''
+|'''[[Club de Deportes Green Cross|Green Cross]]'''
+|- style="background: #ffcccc;" 
+|align="center"|'''11.º'''
+|'''[[Club Deportivo Alemán|Deportivo Alemán]]'''
+|- style="background: #ffcccc;" 
+|align="center"|'''12.º'''
+|'''[[Morning Star Sport Club|Morning Star]]'''
+|}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|600px Nero e Bianco.png}} [[Club de Deportes Santiago|Santiago]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile35.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SAN=[[Club de Deportes Santiago|Santiago]]
+|nombre_UES=[[Unión Española]]
+
+|ganados_MAG=7|empates_MAG=0|perdidos_MAG=3|gf_MAG=35|gc_MAG=19
+|ganados_AUD=6|empates_AUD=2|perdidos_AUD=2|gf_AUD=40|gc_AUD=28
+|ganados_BAD=5|empates_BAD=1|perdidos_BAD=4|gf_BAD=28|gc_BAD=28
+|ganados_COL=5|empates_COL=2|perdidos_COL=3|gf_COL=28|gc_COL=23
+|ganados_UES=2|empates_UES=1|perdidos_UES=7|gf_UES=14|gc_UES=29
+|ganados_SAN=0|empates_SAN=4|perdidos_SAN=6|gf_SAN=20|gc_SAN=38
+
+|orden_equipo= MAG, AUD, BAD, COL, UES, SAN
+
+|estado_MAG=C
+
+|ajustar_puntos_AUD=-1
+|ajustar_puntos_COL=-1
+|ajustar_puntos_BAD=+1
+|ajustar_puntos_UES=+1
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C 
+
+|hth_AUD=Resta de un punto.
+|hth_COL=AUD
+|hth_UES=Suma de un punto.
+|hth_BAD=UES
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px H Stripes Blue HEX-83D2F3 White.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br />[[Club Deportivo Magallanes|Magallanes]]'''
+|-
+|align=center|'''{{Ord|3.|er}} título'''
+|}
+
+== Información ==
+=== Goleadores ===
+{{Imagen múltiple
+ | posición_tabla = right
+ | ancho_total = 300
+ | foto1 = Guillermo Ogaz, Don Severo, 1933-08-31 (21) (cropped).jpg
+ | ancho1 = 150
+ | texto1 = [[Guillermo Ogaz]] de [[Club Deportivo Magallanes|Magallanes]].
+
+ | foto2 = Aurelio González, As, 1935-07-12 (8).jpg
+ | ancho2 = 150
+ | texto2 = [[Aurelio González Latorre|Aurelio González]] de [[Club Social y Deportivo Colo-Colo|Colo-Colo]].
+}}
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|rowspan="2" align="center" |1
+|{{Bandera|CHI}} [[Guillermo Ogaz]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|rowspan="2" align="center" |12
+|-
+|{{Bandera|CHI}} [[Aurelio González Latorre|Aurelio González]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|}
+
+== Véase también ==
+* [[Campeonato Relámpago de la Sección Profesional]]
+* [[Serie B Profesional de Chile 1935|Serie B Profesional 1935]]
+
+== Notas ==
+{{listaref|grupo=nota}}
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{cita libro | autor = La Nación | enlaceautor = La Nación (Chile) | año = 1985 | título = [[Historia del fútbol chileno (La Nación)|Historia del fútbol chileno]] | serie = Tomo Nº 9 | ubicación = Santiago de Chile | editorial = La Nación}}
+* {{Cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|enlaceautor=Edgardo Marín|título=La historia de los campeones: 1933-1987|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037373.pdf|año=1988|editorial=[[Empresa Periodística La Nación|La Nación]]|ubicación=Santiago|fechaacceso=24 de septiembre de 2025}}
+* {{Cita libro|apellidos1={{Versalita|Marín}}|nombre1=Edgardo|apellidos2={{Versalita|Salviat}}|nombre2=Julio|título=De David a "Chamaco": medio siglo de goles|url=http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037377.pdf|año=1975|editorial=[[Editora Nacional Gabriela Mistral|Gabriela Mistral]]|ubicación=Santiago|fechaacceso=24 de septiembre de 2025}}
+* {{Cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|título=Centenario historia total del fútbol chileno: 1895-1995|url=http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037372.pdf|año=1995|editorial=REI|ubicación=Santiago|fechaacceso=25 de septiembre de 2025}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tablesc/chile35.html RSSSF Chile 1935]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1934|1934]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1935
+| sucesor = [[Primera División de Chile 1936|1936]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1935]]
+[[Categoría:Temporada 1935 de fútbol en Chile|1]]

@@ -1,0 +1,153 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1938
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Magallanes1938.jpg
+|imagen_pie = Magallanes, campeón de la Primera División 1938
+|fecha de inicio = {{fecha|29|5|1938}}
+|fecha de cierre = {{fecha|18|12|1938}}
+|edición = 6.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|premio = Copa Roberto Larraín Mancheño{{harvnp|Herrera Celis|1986|p=176}}
+|campeón = '''[[Club Deportivo Magallanes|Magallanes]]''' (4)
+|subcampeón = [[Audax Italiano]]
+|participantes = 7 equipos
+|goles = 250 {{small|(5,95 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[Gustavo Pizarro]] ([[Club de Deportes Badminton|Badminton]]) (17 goles)
+|anterior = [[Primera División de Chile 1937|1937]]
+|actual = 1938
+|siguiente = [[Primera División de Chile 1939|1939]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Liga de Primera|Primera División]] de 1938''' fue la sexta edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. organizado por la recién creada [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 29 de mayo y terminó el 18 de diciembre de 1938.
+
+Contó con la participación de siete equipos, todos de la ciudad de [[Santiago de Chile|Santiago]], que disputaron el torneo bajo el [[sistema de todos contra todos]], en dos ruedas.
+
+El campeón del torneo fue [[Club Deportivo Magallanes|Magallanes]], que obtuvo su cuarto título de la categoría.<ref>{{cita noticia|título=Magallanes obtuvo el título de Campeón Profesional|url=https://arpa.udp.cl/index.php/la-nacion-28-de-noviembre-de-1938|fechaacceso=20 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=28 de noviembre de 1938|página=15}}</ref>
+
+== Equipos participantes ==
+=== Relevos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;"
+! width=320|{{decreciente}} A [[Asociación de Fútbol de Valparaíso|Asociación de Valparaíso]]
+|- style="background: #EEEEEE;"
+|'''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! width=320|{{creciente}} Ascendido por desempeño en [[Campeonato de Apertura de Chile 1938|Apertura 1938]]
+|- style="background: #ACE1AF;"
+|'''[[Club Universidad de Chile|Universidad de Chile]]'''
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px Blu.png}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile38.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UES=[[Unión Española]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_MAG=7|empates_MAG=2|perdidos_MAG=3|gf_MAG=41|gc_MAG=28
+|ganados_AUD=7|empates_AUD=1|perdidos_AUD=4|gf_AUD=32|gc_AUD=23
+|ganados_COL=7|empates_COL=0|perdidos_COL=5|gf_COL=57|gc_COL=39
+|ganados_UES=6|empates_UES=1|perdidos_UES=5|gf_UES=25|gc_UES=24
+|ganados_SMO=5|empates_SMO=2|perdidos_SMO=5|gf_SMO=33|gc_SMO=44
+|ganados_BAD=4|empates_BAD=0|perdidos_BAD=8|gf_BAD=45|gc_BAD=53
+|ganados_UCH=2|empates_UCH=2|perdidos_UCH=8|gf_UCH=17|gc_UCH=39
+
+|orden_equipo= MAG, AUD, COL, UES, SMO, BAD, UCH
+
+|estado_MAG=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px H Stripes Blue HEX-83D2F3 White.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Deportivo Magallanes|Magallanes]]'''
+|-
+|align=center|'''{{Ord|4.|to}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+[[Archivo:Gustavo Pizarro, Estadio, 1942-04-10 (15).jpg|120px|miniaturadeimagen|[[Gustavo Pizarro]], de [[Club de Deportes Badminton|Badminton]], goleador del campeonato con 17 goles.]]
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{bandera|CHI}} [[Gustavo Pizarro]]
+|[[Club de Deportes Badminton|Badminton]]
+|align="center" |17
+|}
+
+== Véase también ==
+* [[Campeonato de Apertura de Chile 1938|Campeonato de Apertura 1938]]
+* [[Campeonato Absoluto de Chile 1938|Campeonato Absoluto 1938]]
+* [[Serie B Profesional de Chile 1938|Serie B Profesional 1938]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro |apellido={{Versalita|Herrera Celis}}|nombre=Eduardo|título=Historia y efemérides del Internado F. C. y de la «U»: fundación del Club Deportivo de la Universidad de Chile 20 de mayo de 1902|año=1986|editorial=[[Editorial Universitaria|Universitaria]]|ubicación=Santiago}}
+* {{Cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|enlaceautor=Edgardo Marín|título=La historia de los campeones: 1933-1987|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037373.pdf|año=1988|editorial=[[Empresa Periodística La Nación|La Nación]]|ubicación=Santiago|fechaacceso=24 de septiembre de 2025}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile38.html RSSSF Chile 1938]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1937|1937]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1938
+| sucesor = [[Primera División de Chile 1939|1939]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1938]]
+[[Categoría:Temporada 1938 de fútbol en Chile|1]]

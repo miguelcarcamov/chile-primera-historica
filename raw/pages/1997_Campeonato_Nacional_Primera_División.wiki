@@ -1,0 +1,893 @@
+{{Short description|Chilean football season}}
+{{Infobox football league season
+| name = [[Primera División de Chile|Primera División]]
+| season = 1997
+| dates = 15 February 1997 - 21 December 1997
+| num_teams = 16
+| champions = [[Club Deportivo Universidad Católica|Universidad Católica]] (Apertura), [[Colo-Colo]] (Clausura)
+| relegated = [[Unión Española]]<br>[[Deportes Antofagasta]]
+| continental_cup1 = [[Copa Libertadores 1997|Copa Libertadores]]
+| continental_cup1_qualifiers = Quarterfinals:<br>[[Club Deportivo Universidad Católica|Universidad Católica]]<br>Semifinals:<br>[[Colo-Colo]]
+| continental_cup2 = [[1997 Supercopa Sudamericana|Supercopa Sudamericana]]
+| continental_cup2_qualifiers = Semifinals:<br>[[Colo-Colo]]
+| continental_cup3 = [[Copa CONMEBOL 1997|Copa CONMEBOL]]
+| continental_cup3_qualifiers = First Round:<br>[[C.F. Universidad de Chile|Universidad de Chile]]
+| top_goalscorer = Apertura:<br>{{flagicon|ARG}} [[David Bisconti]] (15)<br>Clausura:<br> {{flagicon|PAR}} [[Richard Báez]] (10)
+| prev_season = [[Primera División Chilena 1996|1996]]
+| next_season = [[Primera División Chilena 1998|1998]]
+}}
+The '''[[1997 in football (soccer)|1997 tournament]]''' of the '''[[Primera División de Chile]]''' was based in the typical [[Apertura and Clausura|Apertura-Clausura]] scheme used in many football leagues in Latin-America, similar to the [[Primera División Argentina|Argentinian First Division]]. For the first time, this format, with two champions, was used. This tournament format was dropped for the next season (1998), but came back, from 2002 to 2017.
+
+Both champions qualified for the [[1998 Copa Libertadores|Copa Libertadores]], while the two teams with fewest points overall relegated. The season started on 16 February 1997 and ended on 21 December 1997.
+
+==Overall table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|ptsfirst=y
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=UCH|name_UCH=[[C.F. Universidad de Chile|Universidad de Chile]]
+|team4=CLO|name_CLO=[[Cobreloa]]
+|team5=AUD|name_AUD=[[Audax Italiano]]
+|team6=COQ|name_COQ=[[Coquimbo Unido]]
+|team7=POS|name_POS=[[Provincial Osorno]]
+|team8=DLS|name_DLS=[[Deportes La Serena]]
+|team9=DTE|name_DTE=[[Deportes Temuco]]
+|team10=HUA|name_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|team11=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team12=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team13=DPM|name_DPM=[[Deportes Puerto Montt]]
+|team14=SWA|name_SWA=[[Santiago Wanderers]]
+|team15=UES|name_UES=[[Unión Española]]
+|team16=DAN|name_DAN=[[Deportes Antofagasta]]
+|win_COL=22|draw_COL=6|loss_COL=2|gf_COL=60|ga_COL=31
+|win_UCA=20|draw_UCA=7|loss_UCA=3|gf_UCA=61|ga_UCA=28
+|win_UCH=15|draw_UCH=11|loss_UCH=4|gf_UCH=67|ga_UCH=31
+|win_CLO=13|draw_CLO=8|loss_CLO=9|gf_CLO=54|ga_CLO=39
+|win_AUD=12|draw_AUD=8|loss_AUD=10|gf_AUD=51|ga_AUD=40
+|win_COQ=11|draw_COQ=8|loss_COQ=11|gf_COQ=43|ga_COQ=39
+|win_POS=8|draw_POS=14|loss_POS=8|gf_POS=35|ga_POS=33
+|win_DLS=10|draw_DLS=7|loss_DLS=13|gf_DLS=44|ga_DLS=45
+|win_DTE=11|draw_DTE=4|loss_DTE=15|gf_DTE=44|ga_DTE=49
+|win_HUA=9|draw_HUA=9|loss_HUA=12|gf_HUA=33|ga_HUA=39
+|win_PAL=9|draw_PAL=6|loss_PAL=15|gf_PAL=25|ga_PAL=45
+|win_DCO=8|draw_DCO=9|loss_DCO=13|gf_DCO=36|ga_DCO=58
+|win_DPM=8|draw_DPM=8|loss_DPM=14|gf_DPM=39|ga_DPM=49
+|win_SWA=6|draw_SWA=13|loss_SWA=11|gf_SWA=37|ga_SWA=50
+|win_UES=8|draw_UES=4|loss_UES=18|gf_UES=37|ga_UES=62
+|win_DAN=7|draw_DAN=4|loss_DAN=19|gf_DAN=29|ga_DAN=58
+
+|col_Q=gold|text_Q=Qualified for the [[1998 Copa Libertadores]]
+|result1=Q|result2=Q
+|col_R=#FFCCCC|text_R=Relegated to [[Primera B (Chile)|Segunda División Chilena]]
+|result15=R|result16=R
+|update=complete|source=
+}}
+==Torneo de Apertura==
+===Table===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|ptsfirst=y
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=DTE|name_DTE=[[Deportes Temuco]]
+|team5=CLO|name_CLO=[[Cobreloa]]
+|team6=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team7=HUA|name_HUA=[[Huachipato]]
+|team8=COQ|name_COQ=[[Coquimbo Unido]]
+|team9=SWA|name_SWA=[[Santiago Wanderers]]
+|team10=DLS|name_DLS=[[Deportes La Serena]]
+|team11=POS|name_POS=[[Provincial Osorno]]
+|team12=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team13=AUD|name_AUD=[[Audax Italiano]]
+|team14=UES|name_UES=[[Unión Española]]
+|team15=DPM|name_DPM=[[Deportes Puerto Montt]]
+|team16=DAN|name_DAN=[[Deportes Antofagasta]]
+|win_UCA=11|draw_UCA=4|loss_UCA=0|gf_UCA=36|ga_UCA=13
+|win_COL=11|draw_COL=4|loss_COL=0|gf_COL=27|ga_COL=12
+|win_UCH=8|draw_UCH=6|loss_UCH=1|gf_UCH=31|ga_UCH=14
+|win_DTE=7|draw_DTE=1|loss_DTE=7|gf_DTE=26|ga_DTE=18
+|win_CLO=6|draw_CLO=4|loss_CLO=5|gf_CLO=26|ga_CLO=22
+|win_DCO=6|draw_DCO=4|loss_DCO=5|gf_DCO=21|ga_DCO=26
+|win_HUA=5|draw_HUA=5|loss_HUA=5|gf_HUA=20|ga_HUA=17
+|win_COQ=6|draw_COQ=2|loss_COQ=7|gf_COQ=28|ga_COQ=26
+|win_SWA=4|draw_SWA=8|loss_SWA=3|gf_SWA=24|ga_SWA=24
+|win_DLS=5|draw_DLS=3|loss_DLS=7|gf_DLS=23|ga_DLS=25
+|win_POS=3|draw_POS=8|loss_POS=4|gf_POS=16|ga_POS=18
+|win_PAL=4|draw_PAL=4|loss_PAL=7|gf_PAL=12|ga_PAL=24
+|win_AUD=3|draw_AUD=6|loss_AUD=6|gf_AUD=21|ga_AUD=24
+|win_UES=4|draw_UES=1|loss_UES=10|gf_UES=15|ga_UES=35
+|win_DPM=2|draw_DPM=4|loss_DPM=9|gf_DPM=18|ga_DPM=29
+|win_DAN=2|draw_DAN=2|loss_DAN=11|gf_DAN=14|ga_DAN=31
+
+|col_CP=#ACE1AF|text_CP=Qualified for the [[#Championship play-off|Championship play-off]]
+|result1=CP|result2=CP
+|update=complete|source=
+}}</onlyinclude>
+
+{{winners||Primera División de Chile <br />1997 Apertura champion|[[File:LogoCDUC.png|70px|Universidad de Chile]]<br />[[Club Deportivo Universidad Católica|Universidad Católica]]|7th}}
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DAN|team2=AUD|team3=CLO|team4=COL|team5=DCO
+|team6=COQ|team7=HUA|team8=DLS|team9=POS|team10=PAL
+|team11=DPM|team12=DTE|team13=UCA|team14=UCH|team15=UES
+|team16=SWA
+
+|name_DAN=[[Deportes Antofagasta|Antofagasta]]
+|match_DAN_AUD=
+|match_DAN_CLO=3–2
+|match_DAN_COL=0–1
+|match_DAN_DCO=0–1
+|match_DAN_COQ=
+|match_DAN_HUA=1–2
+|match_DAN_DLS=
+|match_DAN_POS=1–0
+|match_DAN_PAL=
+|match_DAN_DPM=
+|match_DAN_DTE=1–3
+|match_DAN_UCA=
+|match_DAN_UCH=
+|match_DAN_UES=
+|match_DAN_SWA=1–3
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_DAN=4–3
+|match_AUD_CLO=
+|match_AUD_COL=
+|match_AUD_DCO=
+|match_AUD_COQ=1–2
+|match_AUD_HUA=
+|match_AUD_DLS=1–1
+|match_AUD_POS=
+|match_AUD_PAL=1–1
+|match_AUD_DPM=
+|match_AUD_DTE=
+|match_AUD_UCA=2–2
+|match_AUD_UCH=2–2
+|match_AUD_UES=2–3
+|match_AUD_SWA=
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_DAN=
+|match_CLO_AUD=2–1
+|match_CLO_COL=2–2
+|match_CLO_DCO=
+|match_CLO_COQ=
+|match_CLO_HUA=1–2
+|match_CLO_DLS=4–3
+|match_CLO_POS=1–1
+|match_CLO_PAL=
+|match_CLO_DPM=
+|match_CLO_DTE=3–1
+|match_CLO_UCA=0–1
+|match_CLO_UCH=1–1
+|match_CLO_UES=
+|match_CLO_SWA=
+
+|name_COL=[[Colo-Colo]]
+|match_COL_DAN=
+|match_COL_AUD=1–0
+|match_COL_CLO=
+|match_COL_DCO=
+|match_COL_COQ=2–1
+|match_COL_HUA=
+|match_COL_DLS=1–0
+|match_COL_POS=
+|match_COL_PAL=2–0
+|match_COL_DPM=
+|match_COL_DTE=
+|match_COL_UCA=1–1
+|match_COL_UCH=
+|match_COL_UES=4–1
+|match_COL_SWA=
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_DAN=
+|match_DCO_AUD=2–1
+|match_DCO_CLO=3–1
+|match_DCO_COL=1–2
+|match_DCO_COQ=
+|match_DCO_HUA=0–0
+|match_DCO_DLS=
+|match_DCO_POS=1–0
+|match_DCO_PAL=
+|match_DCO_DPM=
+|match_DCO_DTE=2–1
+|match_DCO_UCA=
+|match_DCO_UCH=
+|match_DCO_UES=
+|match_DCO_SWA=3–3
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_DAN=2–0
+|match_COQ_AUD=
+|match_COQ_CLO=0–1
+|match_COQ_COL=
+|match_COQ_DCO=3–0
+|match_COQ_HUA=2–4
+|match_COQ_DLS=
+|match_COQ_POS=1–1
+|match_COQ_PAL=
+|match_COQ_DPM=7–3
+|match_COQ_DTE=2–1
+|match_COQ_UCA=
+|match_COQ_UCH=
+|match_COQ_UES=
+|match_COQ_SWA=1–3
+
+|name_HUA=[[Huachipato]]
+|match_HUA_DAN=1–1
+|match_HUA_AUD=
+|match_HUA_CLO=
+|match_HUA_COL=1–2
+|match_HUA_DCO=
+|match_HUA_COQ=
+|match_HUA_DLS=1–1
+|match_HUA_POS=1–1
+|match_HUA_PAL=3–0
+|match_HUA_DPM=
+|match_HUA_DTE=3–0
+|match_HUA_UCA=1–4
+|match_HUA_UCH=0–1
+|match_HUA_UES=
+|match_HUA_SWA=
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_DAN=1–0
+|match_DLS_AUD=
+|match_DLS_CLO=
+|match_DLS_COL=
+|match_DLS_DCO=1–1
+|match_DLS_COQ=3–1
+|match_DLS_HUA=
+|match_DLS_POS=
+|match_DLS_PAL=4–1
+|match_DLS_DPM=
+|match_DLS_DTE=
+|match_DLS_UCA=
+|match_DLS_UCH=2–3
+|match_DLS_UES=2–1
+|match_DLS_SWA=3–0
+
+|name_POS=[[Provincial Osorno|Osorno]]
+|match_POS_DAN=1–1
+|match_POS_AUD=0–1
+|match_POS_CLO=
+|match_POS_COL=2–3
+|match_POS_DCO=2–1
+|match_POS_COQ=
+|match_POS_HUA=
+|match_POS_DLS=2–1
+|match_POS_PAL=
+|match_POS_DPM=1–1
+|match_POS_DTE=
+|match_POS_UCA=1–1
+|match_POS_UCH=
+|match_POS_UES=
+|match_POS_SWA=1–1
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_DAN=1–1
+|match_PAL_AUD=
+|match_PAL_CLO=2–1
+|match_PAL_COL=
+|match_PAL_DCO=0–0
+|match_PAL_COQ=3–1
+|match_PAL_HUA=
+|match_PAL_DLS=
+|match_PAL_POS=2–1
+|match_PAL_DPM=0–3
+|match_PAL_DTE=
+|match_PAL_UCA=
+|match_PAL_UCH=
+|match_PAL_UES=1–0
+|match_PAL_SWA=1–1
+
+|name_DPM=[[Deportes Puerto Montt|P. Montt]]
+|match_DPM_DAN=
+|match_DPM_AUD=0–1
+|match_DPM_CLO=1–2
+|match_DPM_COL=1–3
+|match_DPM_DCO=
+|match_DPM_COQ=
+|match_DPM_HUA=1–1
+|match_DPM_DLS=1–0
+|match_DPM_POS=
+|match_DPM_PAL=
+|match_DPM_DTE=1–4
+|match_DPM_UCA=2–3
+|match_DPM_UCH=
+|match_DPM_UES=
+|match_DPM_SWA=
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_DAN=
+|match_DTE_AUD=2–1
+|match_DTE_CLO=
+|match_DTE_COL=0–1
+|match_DTE_DCO=
+|match_DTE_COQ=
+|match_DTE_HUA=
+|match_DTE_DLS=6–1
+|match_DTE_POS=0–1
+|match_DTE_PAL=
+|match_DTE_DPM=2–0
+|match_DTE_UCA=0–1
+|match_DTE_UCH=1–1
+|match_DTE_UES=4–0
+|match_DTE_SWA=
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_DAN=2–1
+|match_UCA_AUD=
+|match_UCA_CLO=
+|match_UCA_COL=
+|match_UCA_DCO=7–2
+|match_UCA_COQ=2–1
+|match_UCA_HUA=
+|match_UCA_DLS=2–0
+|match_UCA_POS=
+|match_UCA_PAL=3–0
+|match_UCA_DPM=
+|match_UCA_DTE=
+|match_UCA_UCH=1–0
+|match_UCA_UES=4–0
+|match_UCA_SWA=
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_DAN=4–1
+|match_UCH_AUD=
+|match_UCH_CLO=
+|match_UCH_COL=1–1
+|match_UCH_DCO=5–0
+|match_UCH_COQ=1–1
+|match_UCH_HUA=
+|match_UCH_DLS=
+|match_UCH_POS=1–1
+|match_UCH_PAL=1–0
+|match_UCH_DPM=2–1
+|match_UCH_DTE=
+|match_UCH_UCA=
+|match_UCH_UES=4–0
+|match_UCH_SWA=4–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_DAN=4–0
+|match_UES_AUD=
+|match_UES_CLO=0–4
+|match_UES_COL=
+|match_UES_DCO=0–4
+|match_UES_COQ=1–3
+|match_UES_HUA=1–0
+|match_UES_DLS=
+|match_UES_POS=2–0
+|match_UES_PAL=1–1
+|match_UES_DPM=
+|match_UES_DTE=
+|match_UES_UCA=
+|match_UES_UCH=
+|match_UES_SWA=1–2
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_DAN=
+|match_SWA_AUD=2–2
+|match_SWA_CLO=1–1
+|match_SWA_COL=1–1
+|match_SWA_DCO=
+|match_SWA_COQ=
+|match_SWA_HUA=1–0
+|match_SWA_DLS=
+|match_SWA_POS=
+|match_SWA_PAL=
+|match_SWA_DPM=2–2
+|match_SWA_DTE=0–1
+|match_SWA_UCA=2–2
+|match_SWA_UCH=
+|match_SWA_UES=
+
+|update=complete|source=
+}}
+
+===Championship play-off===
+{{football box
+|date=July 8, 1997
+|team1=[[Colo-Colo]]
+|score= 1 – 0
+|report=
+|team2=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1=[[Ivo Basay|Basay]] {{goal|87}}
+|goals2=
+|stadium=[[Estadio Monumental David Arellano]], [[Santiago, Chile|Santiago]]
+|attendance=22,022
+|referee=[[Mario Sanchez Yanten|M. Sanchez]]}}
+----
+{{football box
+|date=July 10, 1997
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 3 – 0
+|report=
+|team2=[[Colo-Colo]]
+|goals1= [[Alberto Acosta|Acosta]] {{goal|2}}<br />[[David Bisconti|Bisconti]] {{goal|23}} <br />[[Ricardo Lunari|Lunari]] {{goal|78}}
+|goals2=
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=38,750
+|referee=M. Peña}}
+
+===Top scorers===
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||1||{{flagicon|ARG}} '''[[David Bisconti]]'''||'''Universidad Católica'''||'''15'''
+|-bgcolor="#F0F0F0"
+||2||{{flagicon|ARG}} [[Walter Otta]]||Deportes Puerto Montt||'''11'''
+|-
+||3||{{flagicon|ARG}} [[Alberto Acosta]]||Universidad Católica||'''10'''
+|-bgcolor="#F0F0F0"
+| rowspan="2"|4||{{flagicon|ARG}} [[Sergio Gioino]]||Provincial Osorno||'''9'''
+|-
+|{{flagicon|CHI}} [[Rodrigo Barrera]]||Universidad de Chile||'''9'''
+|-
+|6
+|{{flagicon|CHI}} [[Pedro González (footballer, born 1967)|Pedro González]]
+|Cobreloa
+|8
+|-
+| rowspan="2" |7
+|{{flagicon|PAR}} [[Richart Báez]]
+|Universidad de Chile
+|7
+|-
+|{{flagicon|CHI}} [[Juan Carlos Madrid]]
+|Coquimbo Unido
+|7
+|-
+| rowspan="4" |9
+|{{flagicon|CHI}} [[Ivo Basay]]
+|Colo-Colo
+|6
+|-
+|{{flagicon|CHI}} [[Fernando Vergara]]
+|Colo-Colo
+|6
+|-
+|{{flagicon|CHI}} [[:es:Jorge_Contreras_Lira|Jorge Contreras]]
+|Santiago Wanderers
+|6
+|-
+|{{flagicon|CHI}} [[Juan Castillo Balcazar|Juan Castillo]]
+|Deportes Temuco
+|6
+|}
+
+==Torneo de Clausura==
+===Table===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|ptsfirst=y
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=CLO|name_CLO=[[Cobreloa]]
+|team6=DPM|name_DPM=[[Deportes Puerto Montt]]
+|team7=POS|name_POS=[[Provincial Osorno]]
+|team8=COQ|name_COQ=[[Coquimbo Unido]]
+|team9=DLS|name_DLS=[[Deportes La Serena]]
+|team10=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team11=DAN|name_DAN=[[Deportes Antofagasta]]
+|team12=HUA|name_HUA=[[Huachipato]]
+|team13=UES|name_UES=[[Unión Española]]
+|team14=DTE|name_DTE=[[Deportes Temuco]]
+|team15=SWA|name_SWA=[[Santiago Wanderers]]
+|team16=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|win_COL=11|draw_COL=2|loss_COL=2|gf_COL=33|ga_COL=19
+|win_UCA=9|draw_UCA=3|loss_UCA=3|gf_UCA=25|ga_UCA=15
+|win_AUD=9|draw_AUD=2|loss_AUD=4|gf_AUD=31|ga_AUD=16
+|win_UCH=7|draw_UCH=5|loss_UCH=3|gf_UCH=36|ga_UCH=17
+|win_CLO=7|draw_CLO=4|loss_CLO=4|gf_CLO=28|ga_CLO=17
+|win_DPM=6|draw_DPM=4|loss_DPM=5|gf_DPM=21|ga_DPM=20
+|win_POS=5|draw_POS=6|loss_POS=4|gf_POS=19|ga_POS=15
+|win_COQ=5|draw_COQ=6|loss_COQ=4|gf_COQ=15|ga_COQ=13
+|win_DLS=5|draw_DLS=4|loss_DLS=6|gf_DLS=21|ga_DLS=20
+|win_PAL=5|draw_PAL=2|loss_PAL=8|gf_PAL=13|ga_PAL=21
+|win_DAN=5|draw_DAN=2|loss_DAN=8|gf_DAN=15|ga_DAN=27
+|win_HUA=4|draw_HUA=4|loss_HUA=7|gf_HUA=13|ga_HUA=22
+|win_UES=4|draw_UES=3|loss_UES=8|gf_UES=22|ga_UES=27
+|win_DTE=4|draw_DTE=3|loss_DTE=8|gf_DTE=18|ga_DTE=31
+|win_SWA=2|draw_SWA=5|loss_SWA=8|gf_SWA=13|ga_SWA=26
+|win_DCO=2|draw_DCO=5|loss_DCO=8|gf_DCO=15|ga_DCO=32
+
+|col_C=gold|text_C=
+|result1=C
+|update=complete|source=
+}}</onlyinclude>
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DAN|team2=AUD|team3=CLO|team4=COL|team5=DCO
+|team6=COQ|team7=HUA|team8=DLS|team9=POS|team10=PAL
+|team11=DPM|team12=DTE|team13=UCA|team14=UCH|team15=UES
+|team16=SWA
+
+|name_DAN=[[Deportes Antofagasta|Antofagasta]]
+|match_DAN_AUD=0–0
+|match_DAN_CLO=
+|match_DAN_COL=
+|match_DAN_DCO=
+|match_DAN_COQ=1–0
+|match_DAN_HUA=
+|match_DAN_DLS=2–1
+|match_DAN_POS=0–2
+|match_DAN_PAL=2–1
+|match_DAN_DPM=
+|match_DAN_DTE=
+|match_DAN_UCA=1–3
+|match_DAN_UCH=1–7
+|match_DAN_UES=2–0
+|match_DAN_SWA=
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_DAN=
+|match_AUD_CLO=4–2
+|match_AUD_COL=1–2
+|match_AUD_DCO=6–0
+|match_AUD_COQ=
+|match_AUD_HUA=4–0
+|match_AUD_DLS=
+|match_AUD_POS=1–0
+|match_AUD_PAL=
+|match_AUD_DPM=2–1
+|match_AUD_DTE=2–1
+|match_AUD_UCA=
+|match_AUD_UCH=
+|match_AUD_UES=
+|match_AUD_SWA=1–0
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_DAN=5–0
+|match_CLO_AUD=
+|match_CLO_COL=
+|match_CLO_DCO=4–0
+|match_CLO_COQ=1–0
+|match_CLO_HUA=
+|match_CLO_DLS=
+|match_CLO_POS=
+|match_CLO_PAL=3–0
+|match_CLO_DPM=2–1
+|match_CLO_DTE=
+|match_CLO_UCA=
+|match_CLO_UCH=
+|match_CLO_UES=1–1
+|match_CLO_SWA=2–2
+
+|name_COL=[[Colo-Colo]]
+|match_COL_DAN=2–1
+|match_COL_AUD=
+|match_COL_CLO=2–1
+|match_COL_DCO=3–0
+|match_COL_COQ=
+|match_COL_HUA=3–2
+|match_COL_DLS=
+|match_COL_POS=2–0
+|match_COL_PAL=
+|match_COL_DPM=3–1
+|match_COL_DTE=4–0
+|match_COL_UCA=
+|match_COL_UCH=1–1
+|match_COL_UES=
+|match_COL_SWA=4–1
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_DAN=0–0
+|match_DCO_AUD=
+|match_DCO_CLO=
+|match_DCO_COL=
+|match_DCO_COQ=0–0
+|match_DCO_HUA=
+|match_DCO_DLS=1–1
+|match_DCO_POS=2–2
+|match_DCO_PAL=2–0
+|match_DCO_DPM=
+|match_DCO_DTE=
+|match_DCO_UCA=1–2
+|match_DCO_UCH=0–5
+|match_DCO_UES=2–2
+|match_DCO_SWA=
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_DAN=
+|match_COQ_AUD=1–1
+|match_COQ_CLO=
+|match_COQ_COL=1–1
+|match_COQ_DCO=
+|match_COQ_HUA=
+|match_COQ_DLS=1–0
+|match_COQ_POS=
+|match_COQ_PAL=0–1
+|match_COQ_DPM=
+|match_COQ_DTE=
+|match_COQ_UCA=2–3
+|match_COQ_UCH=1–0
+|match_COQ_UES=2–1
+|match_COQ_SWA=
+
+|name_HUA=[[Huachipato]]
+|match_HUA_DAN=0–2
+|match_HUA_AUD=
+|match_HUA_CLO=0–1
+|match_HUA_COL=
+|match_HUA_DCO=2–1
+|match_HUA_COQ=1–3
+|match_HUA_DLS=
+|match_HUA_POS=
+|match_HUA_PAL=
+|match_HUA_DPM=1–1
+|match_HUA_DTE=
+|match_HUA_UCA=
+|match_HUA_UCH=
+|match_HUA_UES=0–0
+|match_HUA_SWA=0–0
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_DAN=
+|match_DLS_AUD=3–1
+|match_DLS_CLO=0–1
+|match_DLS_COL=4–1
+|match_DLS_DCO=
+|match_DLS_COQ=
+|match_DLS_HUA=0–0
+|match_DLS_POS=1–0
+|match_DLS_PAL=
+|match_DLS_DPM=1–1
+|match_DLS_DTE=3–0
+|match_DLS_UCA=1–0
+|match_DLS_UCH=
+|match_DLS_UES=
+|match_DLS_SWA=
+
+|name_POS=[[Provincial Osorno|Osorno]]
+|match_POS_DAN=
+|match_POS_AUD=
+|match_POS_CLO=2–1
+|match_POS_COL=
+|match_POS_DCO=
+|match_POS_COQ=0–0
+|match_POS_HUA=4–0
+|match_POS_DLS=
+|match_POS_PAL=0–0
+|match_POS_DPM=
+|match_POS_DTE=0–0
+|match_POS_UCA=
+|match_POS_UCH=1–1
+|match_POS_UES=4–3
+|match_POS_SWA=
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_DAN=
+|match_PAL_AUD=2–1
+|match_PAL_CLO=
+|match_PAL_COL=0–1
+|match_PAL_DCO=
+|match_PAL_COQ=
+|match_PAL_HUA=1–3
+|match_PAL_DLS=2–0
+|match_PAL_POS=
+|match_PAL_DPM=
+|match_PAL_DTE=0–1
+|match_PAL_UCA=1–1
+|match_PAL_UCH=2–4
+|match_PAL_UES=
+|match_PAL_SWA=
+
+|name_DPM=[[Deportes Puerto Montt|P. Montt]]
+|match_DPM_DAN=2–1
+|match_DPM_AUD=
+|match_DPM_CLO=
+|match_DPM_COL=
+|match_DPM_DCO=1–0
+|match_DPM_COQ=1–0
+|match_DPM_HUA=
+|match_DPM_DLS=
+|match_DPM_POS=3–2
+|match_DPM_PAL=2–0
+|match_DPM_DTE=
+|match_DPM_UCA=
+|match_DPM_UCH=0–0
+|match_DPM_UES=2–0
+|match_DPM_SWA=4–1
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_DAN=3–2
+|match_DTE_AUD=
+|match_DTE_CLO=1–1
+|match_DTE_COL=
+|match_DTE_DCO=1–4
+|match_DTE_COQ=1–1
+|match_DTE_HUA=0–1
+|match_DTE_DLS=
+|match_DTE_POS=
+|match_DTE_PAL=
+|match_DTE_DPM=4–1
+|match_DTE_UCA=
+|match_DTE_UCH=
+|match_DTE_UES=
+|match_DTE_SWA=2–0
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_DAN=
+|match_UCA_AUD=0–4
+|match_UCA_CLO=1–1
+|match_UCA_COL=4–1
+|match_UCA_DCO=
+|match_UCA_COQ=
+|match_UCA_HUA=2–1
+|match_UCA_DLS=
+|match_UCA_POS=1–2
+|match_UCA_PAL=
+|match_UCA_DPM=2–0
+|match_UCA_DTE=2–0
+|match_UCA_UCH=
+|match_UCA_UES=
+|match_UCA_SWA=2–0
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_DAN=
+|match_UCH_AUD=1–2
+|match_UCH_CLO=3–2
+|match_UCH_COL=
+|match_UCH_DCO=
+|match_UCH_COQ=
+|match_UCH_HUA=0–2
+|match_UCH_DLS=3–0
+|match_UCH_POS=
+|match_UCH_PAL=
+|match_UCH_DPM=
+|match_UCH_DTE=8–3
+|match_UCH_UCA=0–0
+|match_UCH_UES=
+|match_UCH_SWA=
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_DAN=
+|match_UES_AUD=3–1
+|match_UES_CLO=
+|match_UES_COL=2–3
+|match_UES_DCO=
+|match_UES_COQ=
+|match_UES_HUA=
+|match_UES_DLS=5–4
+|match_UES_POS=
+|match_UES_PAL=0–1
+|match_UES_DPM=
+|match_UES_DTE=2–1
+|match_UES_UCA=0–2
+|match_UES_UCH=0–2
+|match_UES_SWA=
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_DAN=1–0
+|match_SWA_AUD=
+|match_SWA_CLO=
+|match_SWA_COL=
+|match_SWA_DCO=3–2
+|match_SWA_COQ=1–2
+|match_SWA_HUA=
+|match_SWA_DLS=2–2
+|match_SWA_POS=0–0
+|match_SWA_PAL=1–2
+|match_SWA_DPM=
+|match_SWA_DTE=
+|match_SWA_UCA=
+|match_SWA_UCH=1–1
+|match_SWA_UES=0–2
+
+|update=complete|source=
+}}
+
+===Top Scorers===
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+| rowspan="2"|1||{{flagicon|PAR}} '''[[Richard Báez]]'''||'''[[C.F. Universidad de Chile|Universidad de Chile]]'''||'''10'''
+|-bgcolor="#F0F0F0"
+|{{flagicon|CHI}} '''Rubén Vallejos'''||'''[[Deportes Puerto Montt]]'''||'''10'''
+|-
+||3||{{flagicon|PAR}} [[Hugo Brizuela]]||[[Audax Italiano]]||'''9'''
+|-
+| rowspan="4" |4
+|{{flagicon|ARG}} [[Marcos Lencina]]
+|Provincial Osorno
+|7
+|-
+|{{flagicon|ARG}} [[Mauricio Giganti]]
+|Unión Española
+|7
+|-
+|{{flagicon|ARG}} [[David Bisconti]]
+|Universidad Católica
+|7
+|-
+|{{flagicon|CHI}} [[Rodrigo Barrera]]
+|Universidad de Chile
+|7
+|-
+| rowspan="5" |7
+|{{flagicon|PAR}} [[Carlos Guirland]]
+|Audax Italiano
+|6
+|-
+|{{flagicon|CHI}} [[Ivo Basay]]
+|Colo-Colo
+|6
+|-
+|{{flagicon|CHI}} [[Héctor Tapia]]
+|Colo-Colo
+|6
+|-
+|{{flagicon|CHI}} [[José Luis Sierra (footballer, born 1968)|José Luis Sierra]]
+|Colo-Colo
+|6
+|-
+|{{flagicon|CHI}} [[Juan Castillo (footballer, born 1970)|Juan Castillo]]
+|Deportes Temuco
+|6
+|-
+| rowspan="6" |12
+|{{flagicon|CHI}} [[Mauricio Illesca]]
+|Audax Italiano
+|5
+|-
+|{{flagicon|ARG}} [[Gonzalo Belloso]]
+|Cobreloa
+|5
+|-
+|{{flagicon|CHI}} [[Manuel Neira]]
+|Colo-Colo
+|5
+|-
+|{{flagicon|CHI}} [[Juan Carreño (Chilean footballer)|Juan Carreño]]
+|Deportes Concepción
+|5
+|-
+|{{flagicon|CHI}} [[Marcelo Corrales]]
+|Palestino
+|5
+|-
+|{{flagicon|CHI}} [[Esteban Valencia (footballer, born 1972)|Esteban Valencia]]
+|Universidad de Chile
+|5
+|}
+
+==Notes==
+{{reflist}}
+
+==References==
+*[https://www.rsssf.org/tablesc/chile97.html RSSSF Page]
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1997 Primera Division de Chile season}}
+[[Category:1997 Primera División de Chile season| ]]
+[[Category:Primera División de Chile seasons]]
+[[Category:1997 in South American football leagues|Chile]]
+[[Category:1997 in Chilean football]]
+[[Category:Long stubs with short prose]]
+
+
+{{Chile-sport-stub}}
+{{SouthAm-footy-competition-stub}}

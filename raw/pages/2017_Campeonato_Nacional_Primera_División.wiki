@@ -1,0 +1,877 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]]
+|season=[[2017 in Chilean football|2017]] 
+|dates=28 July – 21 December 2017
+|champions=[[Colo-Colo]] (32nd title)
+|relegated=[[Santiago Wanderers]]
+|matches=122
+|goals=279
+|continental_cup1=[[2018 Copa Libertadores|Copa Libertadores]]
+|continental_cup1_qualifiers=[[Colo-Colo]]<br />[[Santiago Wanderers]] ([[2017 Copa Chile|cup winners]])<br />[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|continental_cup2=[[2018 Copa Sudamericana|Copa Sudamericana]]
+|continental_cup2_qualifiers=[[Unión Española]]<br />[[Everton de Viña del Mar|Everton]]<br />[[Audax Italiano]]<br />[[Deportes Temuco]]
+|top_goalscorer=[[Bryan Carrasco]]<br />(10 goals)
+|biggest_home_win= {{nowrap|[[Everton de Viña del Mar|Everton]] 4–0 [[San Luis de Quillota|San Luis]]<br />(5 August)}}<br />{{nowrap|[[Club Deportivo Palestino|Palestino]] 4–0 [[Unión Española]]<br />(14 October)}}
+|biggest_away_win= {{nowrap|[[Deportes Iquique]] 0–4 [[C.D. Universidad de Concepción|Universidad de Concepción]]<br />(30 September)}}
+|highest_scoring= {{nowrap|[[Colo-Colo]] 5–2 [[Unión Española]]<br />(5 November)}}
+|highest_attendance=42,333 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 1–0 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(29 October)}} 
+|lowest_attendance=
+|total_attendance=974,055
+|average_attendance=8,117
+|prev_season=[[2016–17 Chilean Primera División|2016–17]]
+|next_season=[[2018 Chilean Primera División|2018]]
+}}
+
+The '''2017 [[Chilean Primera División|Campeonato Nacional]] season''', known as '''Campeonato Nacional de Transición Scotiabank 2017''' for sponsorship purposes, was the 87th season of top-flight football in [[Chile]]. [[Colo-Colo]] won their thirty-second title following a 3–0 away win at [[Huachipato]] on 9 December.<ref>{{cite web|url=https://www.publimetro.cl/cl/grafico-chile/2017/12/09/colo-colo-huachipato-final.html|title=Colo Colo se sacó la mufa, no arrugó y es el flamante campeón del fútbol chileno|date=9 December 2017|work=publimetro.cl|language=es|access-date=12 December 2017}}</ref> [[Club Universidad de Chile|Universidad de Chile]] were the defending champions.
+
+==Format changes==
+Starting in 2017, the [[Asociación Nacional de Fútbol Profesional|ANFP]] approved a change from the European calendar season (July–May) that had been used since 2013 to a calendar year season (February–December).<ref name=Format1>{{cite web |url=http://www.emol.com/noticias/Deportes/2016/04/01/795915/Se-terminara-el-torneo-a-la-europea-del-futbol-chileno-y-el-2017-se-jugara-de-febrero-a-diciembre.html|title=Se terminará el torneo "estilo europeo" del fútbol chileno y el 2017 se jugará de febrero a diciembre |language=es |publisher=Emol.com |date=1 April 2016 |access-date=28 May 2017 }}</ref> The year calendar would have been implemented for the 2017 season, however, it was postponed for one year. In order to manage this transition, the 2017 Clausura tournament, part of the 2016–17 season, was followed up by a single championship in the second semester of the year. The [[2018 Chilean Primera División|2018 season]] will be played as a single tournament, without the Apertura-Clausura system.<ref name=Format2>{{cite web|url=http://www.latercera.com/noticia/2018-vuelve-torneo-largo/|title=El 2018 vuelve el torneo largo|publisher=latercera.com|language=es}}</ref>
+
+==Teams==
+===Stadia and locations===
+
+{{location map+ |Chile |float=right |width=300 |caption=Locations of the 2017 Chilean Primera División teams. |places=
+{{location map~ |Chile |lat=-34.983333|long=-71.233333|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Curicó Unido]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-23.670124 |long=-70.404564 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Antofagasta]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-20.216667|long=-70.15|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Iquique]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-38.75|long=-72.666667|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Temuco]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.033333|long=-71.533333|label=<div style="font-size:80%;position:relative;left:0px;top:3px">[[Everton de Viña del Mar|Everton]]</div> |position=top |mark=Arrows 12x12 s.svg}}
+{{location map~ |Chile |lat=-36.755072|long=-73.107662|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Huachipato]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-34.177761|long=-70.737555|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[O'Higgins F.C.|O'Higgins]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-32.887647|long=-71.251925|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[San Luis de Quillota|San Luis]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{Location map~ |Chile |lat=-33.45|long=-70.666667|label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''Santiago'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.022392|long=-71.639829|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Santiago Wanderers|S. Wanderers]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-36.815349|long=-73.023698|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[C.D. Universidad de Concepción|U. de Concepción]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{Location map~ |mark=TransparentPlaceholder.png |Chile |lat=-20|long=-81|label=<small>'''Santiago teams:'''<br />[[Audax Italiano|A. Italiano]]<br />[[Colo-Colo]]<br />[[Club Deportivo Palestino|Palestino]]<br />[[Unión Española|U. Española]]<br />[[Club Deportivo Universidad Católica|U. Católica]]<br />[[Club Universidad de Chile|U. de Chile]]</small>}}
+}}
+
+{| class="wikitable sortable"
+! Team
+! City
+! Stadium
+|-
+|[[Audax Italiano]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Florida|Bicentenario de La Florida]]
+|-
+|[[Colo-Colo]] || Santiago || [[Estadio Monumental David Arellano|Monumental David Arellano]]
+|-
+|[[Curicó Unido]] ||[[Curicó]] || [[Estadio La Granja|La Granja]] 
+|-
+|[[C.D. Antofagasta|Deportes Antofagasta]] || [[Antofagasta]] ||[[Estadio Regional de Antofagasta|Calvo y Bascuñán]] 
+|-
+|[[Deportes Iquique]] || [[Iquique]] || [[:es:Estadio Municipal de Cavancha|Cavancha]] 
+|-
+|[[Deportes Temuco]] || [[Temuco]] || [[Estadio Municipal Germán Becker|Germán Becker]] 
+|-
+|[[Everton de Viña del Mar|Everton]] || [[Viña del Mar]] ||[[Estadio Sausalito|Sausalito]] 
+|-
+|[[Huachipato]] || [[Talcahuano]] || [[Estadio CAP|CAP]]
+|-
+|[[O'Higgins F.C.|O'Higgins]] || [[Rancagua]] ||[[Estadio El Teniente|El Teniente]] 
+|-
+|[[Club Deportivo Palestino|Palestino]] || Santiago || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] 
+|-
+|[[San Luis de Quillota|San Luis]] || [[Quillota]] || [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|-
+|[[Santiago Wanderers]] || [[Valparaíso]] || [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]] 
+|-
+|[[Unión Española]] || Santiago || [[Estadio Santa Laura|Santa Laura-Universidad SEK]]
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || Santiago || [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || Santiago || [[Estadio Nacional Julio Martínez Prádanos|Nacional Julio Martínez Prádanos]] 
+|-
+|[[C.D. Universidad de Concepción|Universidad de Concepción]] || [[Concepción, Chile|Concepción]] || [[Estadio Municipal de Concepción|Alcaldesa Ester Roa Rebolledo]] 
+|}
+{{clear}}
+
+===Personnel and kits===
+{| class="wikitable sortable"
+! Team
+! Head coach
+! Captain
+! Kit manufacturer
+! Sponsors
+|-
+| [[Audax Italiano]] 
+| {{flagicon|CHI}} [[Hugo Vilches]]
+| {{flagicon|CHI}} [[Nicolás Peric]]
+| [[Macron (sportswear)|Macron]]
+| Traverso
+|-
+| [[Colo-Colo]]
+| {{flagicon|ARG}} [[Pablo Guede]]
+| {{flagicon|CHI}} [[Esteban Paredes]]
+| [[Under Armour]]
+| [[DirecTV]]
+|-
+| [[Curicó Unido]] 
+| {{flagicon|CHI}} [[Luis Marcoleta]]
+| {{flagicon|ARG}} [[Martín Miguel Cortés|Martín Cortés]]
+| Onefit
+| Multihogar
+|-
+| [[C.D. Antofagasta|Deportes Antofagasta]] 
+| {{flagicon|ARG}} [[Nicolás Larcamón]]
+| {{flagicon|CHI}} [[Gonzalo Villagra]]
+| Cafu
+| [[Minera Escondida]]
+|-
+| [[Deportes Iquique]]
+|{{flagicon|CHI}} Erick Guerrero (caretaker)
+| {{flagicon|CHI}} [[Rodrigo Naranjo]]
+| Rete
+| [[Arturo Prat University|UNAP]]
+|-
+| [[Deportes Temuco]] 
+| {{flagicon|ARG}} [[Dalcio Giovagnoli]]
+| {{flagicon|CHI}} [[Cristián Canío]]
+| [[Joma]]
+| Rosen
+|-
+| [[Everton de Viña del Mar|Everton]] 
+| {{flagicon|ARG}} [[Vitamina Sánchez|Pablo Sánchez]]
+| {{flagicon|CHI}} [[Marcos Velásquez]]
+| Pirma
+| [[Viña del Mar]]-[[Fox Sports Chile|Fox Sports]]-[[Claro Americas#Chile|Claro]]
+|-
+| [[Huachipato]]
+| {{flagicon|ARG}} [[César Vigevani]]
+| {{flagicon|ARG}} [[Omar Merlo]]
+| [[Mitre Sports International|Mitre]]
+| PF
+|-
+| [[O'Higgins F.C.|O'Higgins]] 
+| {{flagicon|ARG}} [[Gabriel Milito]]
+| {{flagicon|CHI}} [[Albert Acevedo]]
+| [[New Balance]]
+| [[VTR (telecom company)|VTR]]
+|-
+| [[Club Deportivo Palestino|Palestino]] 
+| {{flagicon|ARG}} [[Germán Cavalieri]]
+| {{flagicon|CHI}} [[Roberto Cereceda]]
+| Training
+| Bank of Palestine
+|-
+| [[San Luis de Quillota|San Luis]]
+| {{flagicon|CHI}} [[Miguel Ramírez (footballer, born 1970)|Miguel Ramírez]]
+| {{flagicon|CHI}} [[Daniel Vicencio]]
+| Luanvi 
+| PF
+|-
+| [[Santiago Wanderers]] 
+| {{flagicon|CHI}} [[Nicolás Córdova]]
+| {{flagicon|CHI}} [[Gabriel Castellón]]
+| Macron
+| Terminal Pacifico Sur Valparaiso
+|-
+| [[Unión Española]] 
+| {{flagicon|ARG}} [[Martín Palermo]]
+| {{flagicon|CHI}} [[Jorge Ampuero]]
+| [[Kappa (company)|Kappa]]
+| [[Universidad SEK]]
+|-
+| [[Club Deportivo Universidad Católica|Universidad Católica]]  
+| {{flagicon|CHI}} [[Mario Salas Saieg|Mario Salas]]
+| {{flagicon|CHI}} [[Cristián Álvarez (footballer, born 1980)|Cristian Álvarez]]
+| [[Umbro]]
+| DirecTV
+|-
+| [[Club Universidad de Chile|Universidad de Chile]] 
+| {{flagicon|ARG}} [[Ángel Guillermo Hoyos]]
+| {{flagicon|CHI}} [[Johnny Herrera (footballer)|Johnny Herrera]]
+| [[Adidas]]
+| [[Chevrolet]]
+|-
+| [[C.D. Universidad de Concepción|Universidad de Concepción]] 
+| {{flagicon|CHI}} [[Francisco Bozán]]
+| {{flagicon|ARG}} [[Alejandro Camargo]]
+| KS7
+| [[Universidad de Concepción]]
+|}
+
+===Managerial changes===
+
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+|O'Higgins
+|{{flagicon|ARG}} [[Cristián Arán]]
+|rowspan=2|Resigned
+|31 July<ref name=OHiggins1>{{cite web|url=http://www.ohigginsfc.cl/2017/07/31/comunicado-oficial-4/|title=Comunicado Oficial|language=es|publisher=ohiggingsfc.cl|date=31 July 2017|access-date=22 September 2017|archive-url=https://web.archive.org/web/20170923144905/http://www.ohigginsfc.cl/2017/07/31/comunicado-oficial-4/|archive-date=23 September 2017|url-status=dead}}</ref>
+|16th
+|{{flagicon|ARG}} [[Gabriel Milito]]
+|9 August<ref name=OHiggins2>{{cite web|url=http://www.ohigginsfc.cl/2017/08/09/gabriel-milito-es-el-nuevo-entrenador-celeste/|title=Gabriel Milito es el nuevo entrenador celeste|language=es|publisher=ohiggingsfc.cl|date=9 August 2017|access-date=22 September 2017|archive-url=https://web.archive.org/web/20170914130457/http://www.ohigginsfc.cl/2017/08/09/gabriel-milito-es-el-nuevo-entrenador-celeste/|archive-date=2017-09-14|url-status=dead}}</ref>
+|-
+|Deportes Iquique
+|{{flagicon|CHI}} [[Jaime Vera]]
+|21 October<ref name=Iquique1>{{cite web|url=http://www.clubdeportesiquique.com/noticia.php?id=325#.WezzJ1vWyM9|title=Comunicado Oficial: Renuncia del Director Técnico|language=es|publisher=clubdeportesiquique.com|date=21 October 2017|access-date=22 October 2017|archive-date=22 October 2017|archive-url=https://web.archive.org/web/20171022051949/http://www.clubdeportesiquique.com/noticia.php?id=325#.WezzJ1vWyM9|url-status=dead}}</ref>
+|15th
+|{{flagicon|CHI}} Erick Guerrero
+|23 October<ref name=Iquique2>{{cite web |url=http://www.emol.com/noticias/Deportes/2017/10/23/880425/Erick-Guerrero-asumio-como-DT-de-Deportes-Iquique-tras-renuncia-de-Jaime-Vera.html|title=Erick Guerrero asumió como DT de Deportes Iquique tras renuncia de Jaime Vera|language=es|publisher=emol.com|date=23 October 2017|access-date=24 October 2017}}</ref>
+|}
+
+==Standings==
+{{#invoke:Sports table|main|style=football
+|update=complete
+|source=[http://anfp.cl/estadisticas ANFP], [https://www.soccerway.com/chile/liga-de-primera-2017/results/ Soccerway] |class_rules=1) Points, 2) Goal difference, 3) Matches won, 4) Goals for, 5) Away goals for, 6) Red cards, 7) Yellow cards, 8) Drawing of lots.<br />
+In case there are two teams tied in points for first place: 2) Playoff game.
+
+|team1=CC |team2=UE |team3=UCH |team4=EVE |team5=AUD |team6=TEM |team7=ANT |team8=CUR |team9=SL |team10=UDC |team11=UC |team12=HUA |team13=SW |team14=OHI |team15=PAL |team16=DIQ 
+|result1=CLGS2 |result2=RUPO |result3=CLGS1 |result4=CS |result5=CS |result6=CS |result10=RUPO1 |result13=CL2S 
+
+|win_AUD=7 |draw_AUD=4 |loss_AUD=4 |gf_AUD=24|ga_AUD=19
+|win_CC=10 |draw_CC=3  |loss_CC=2  |gf_CC=33 |ga_CC=13 |status_CC=C
+|win_CUR=5 |draw_CUR=3 |loss_CUR=7 |gf_CUR=11|ga_CUR=14
+|win_ANT=5 |draw_ANT=6 |loss_ANT=4 |gf_ANT=14|ga_ANT=13
+|win_DIQ=2 |draw_DIQ=3 |loss_DIQ=10|gf_DIQ=8 |ga_DIQ=20
+|win_TEM=5 |draw_TEM=7 |loss_TEM=3 |gf_TEM=15|ga_TEM=12
+|win_EVE=7 |draw_EVE=5 |loss_EVE=3 |gf_EVE=24|ga_EVE=19
+|win_HUA=5 |draw_HUA=1 |loss_HUA=9 |gf_HUA=11|ga_HUA=17
+|win_OHI=4 |draw_OHI=3 |loss_OHI=8 |gf_OHI=15|ga_OHI=24
+|win_PAL=3 |draw_PAL=4 |loss_PAL=8 |gf_PAL=18|ga_PAL=24
+|win_SL=5  |draw_SL=3  |loss_SL=7  |gf_SL=15 |ga_SL=20 
+|win_SW=2  |draw_SW=9  |loss_SW=4  |gf_SW=16 |ga_SW=17 
+|win_UE=9  |draw_UE=4  |loss_UE=2  |gf_UE=18 |ga_UE=12 
+|win_UC=4  |draw_UC=4  |loss_UC=7  |gf_UC=17 |ga_UC=19 
+|win_UCH=9 |draw_UCH=3 |loss_UCH=3 |gf_UCH=21|ga_UCH=18 
+|win_UDC=3 |draw_UDC=8 |loss_UDC=4 |gf_UDC=16|ga_UDC=15
+
+|name_AUD=[[Audax Italiano]]
+|name_CC=[[Colo-Colo]]
+|name_CUR=[[Curicó Unido]]
+|name_ANT=[[C.D. Antofagasta|Deportes Antofagasta]]
+|name_DIQ=[[Deportes Iquique]]
+|name_TEM=[[Deportes Temuco]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_SL=[[San Luis de Quillota|San Luis]]
+|name_SW=[[Santiago Wanderers]]
+|name_UE=[[Unión Española]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|name_UDC=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+
+|res_col_header=Qualification
+|col_CLGS1=green1 |text_CLGS1=Qualification to [[2018 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_CLGS2=green1 |text_CLGS2=Qualification to [[2018 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_CL2S=green2 |text_CL2S=Qualification to [[2018 Copa Libertadores#Second stage|Copa Libertadores second stage]]
+|col_RUPO=yellow1 |text_RUPO=Qualification to [[#Runners-up playoff|Runners-up playoff]]
+|col_RUPO1=yellow1 |text_RUPO1=Qualification to [[#Runners-up playoff|Runners-up playoff]]
+|col_CS=blue1 |text_CS=Qualification to [[2018 Copa Sudamericana#First stage|Copa Sudamericana first stage]]
+|status_text_X=Assured of at least Copa Sudamericana, but may still qualify for Copa Libertadores
+
+|note_res_CLGS1=[[Club Universidad de Chile|Universidad de Chile]] qualified for the [[2018 Copa Libertadores#Group stage|Copa Libertadores group stage]] by winning the [[2016–17 Chilean Primera División season#Torneo Clausura|2017 Clausura]].
+|note_res_RUPO1=Since the [[2016–17 Chilean Primera División season#Torneo Clausura|2017 Clausura]] runners-up [[Colo-Colo]] qualified for the [[2018 Copa Libertadores#Group stage|Copa Libertadores group stage]] by winning the 2017 Transición, [[C.D. Universidad de Concepción|Universidad de Concepción]] took their place in the [[#Runners-up playoff|Runners-up playoff]] as the 2017 Clausura third-placed team.
+|note_res_CL2S=[[Santiago Wanderers]] qualified for the [[2018 Copa Libertadores#Second stage|Copa Libertadores second stage]] by winning the [[2017 Copa Chile]].
+|note_res_CS=Since the [[2017 Copa Chile]] runners-up [[Club Universidad de Chile|Universidad de Chile]] already qualified for South American competition based on their league position, the spot awarded to the cup runners-up ([[2018 Copa Sudamericana#First stage|Copa Sudamericana first stage]]) was passed down to the next best-placed team, in this case to the sixth-placed team.
+}}
+
+==Results==
+{{#invoke:Sports results|main
+|update=complete
+|source=[http://www.anfp.cl/programacion ANFP], [https://www.soccerway.com/chile/liga-de-primera-2017/fixtures/ Soccerway]
+|matches_style=FBR
+|team1=AUD |team2=CC |team3=CUR |team4=ANT |team5=DIQ |team6=TEM |team7=EVE |team8=HUA |team9=OHI |team10=PAL |team11=SL |team12=SW |team13=UE |team14=UC |team15=UCH |team16=UDC
+
+|name_AUD=[[Audax Italiano]]
+|name_CC=[[Colo-Colo]]
+|name_CUR=[[Curicó Unido]]
+|name_ANT=[[C.D. Antofagasta|Deportes Antofagasta]]
+|name_DIQ=[[Deportes Iquique]]
+|name_TEM=[[Deportes Temuco]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_SL=[[San Luis de Quillota|San Luis]]
+|name_SW=[[Santiago Wanderers]]
+|name_UE=[[Unión Española]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|name_UDC=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+
+|match_AUD_CC= 0—3
+|match_AUD_CUR= 2—0
+|match_AUD_ANT= —
+|match_AUD_DIQ= 1—3
+|match_AUD_TEM= 2—1
+|match_AUD_EVE= 3—0
+|match_AUD_HUA= —
+|match_AUD_OHI= —
+|match_AUD_PAL= 2—1
+|match_AUD_SL= —
+|match_AUD_SW= —
+|match_AUD_UE= 0—2
+|match_AUD_UC= 2—2
+|match_AUD_UCH= —
+|match_AUD_UDC= —
+
+|match_CC_AUD= —
+|match_CC_CUR= 3—2
+|match_CC_ANT= 0—0
+|match_CC_DIQ= —
+|match_CC_TEM= —
+|match_CC_EVE= —
+|match_CC_HUA= —
+|match_CC_OHI= —
+|match_CC_PAL= —
+|match_CC_SL= 3—0
+|match_CC_SW= 2—0
+|match_CC_UE= 5—2
+|match_CC_UC= —
+|match_CC_UCH= 4—1
+|match_CC_UDC= 1—2
+
+|match_CUR_AUD= —
+|match_CUR_CC= —
+|match_CUR_ANT= 0—1
+|match_CUR_DIQ= —
+|match_CUR_TEM= 1—1
+|match_CUR_EVE= —
+|match_CUR_HUA= 1—0
+|match_CUR_OHI= 1—0
+|match_CUR_PAL= —
+|match_CUR_SL= 1—0
+|match_CUR_SW= 1—1
+|match_CUR_UE= 0—1
+|match_CUR_UC= —
+|match_CUR_UCH= 0—1
+|match_CUR_UDC= —
+
+|match_ANT_AUD= 1—1
+|match_ANT_CC= —
+|match_ANT_CUR= —
+|match_ANT_DIQ= 0—0
+|match_ANT_TEM= —
+|match_ANT_EVE= —
+|match_ANT_HUA= 1—0
+|match_ANT_OHI= —
+|match_ANT_PAL= 2—1
+|match_ANT_SL= —
+|match_ANT_SW= 2—2
+|match_ANT_UE= 0—0
+|match_ANT_UC= 2—4
+|match_ANT_UCH= 0—2
+|match_ANT_UDC= —
+
+|match_DIQ_AUD= —
+|match_DIQ_CC= 1—1
+|match_DIQ_CUR= 0—1
+|match_DIQ_ANT= —
+|match_DIQ_TEM= 0—1
+|match_DIQ_EVE= 0—1
+|match_DIQ_HUA= —
+|match_DIQ_OHI= 0—1
+|match_DIQ_PAL= —
+|match_DIQ_SL= 2—1
+|match_DIQ_SW= —
+|match_DIQ_UE= —
+|match_DIQ_UC= —
+|match_DIQ_UCH= —
+|match_DIQ_UDC= 0—4
+
+|match_TEM_AUD= —
+|match_TEM_CC= 1—0
+|match_TEM_CUR= —
+|match_TEM_ANT= 1—0
+|match_TEM_DIQ= —
+|match_TEM_EVE= 0—1
+|match_TEM_HUA= 0—0
+|match_TEM_OHI= 2—0
+|match_TEM_PAL= —
+|match_TEM_SL= 1—1
+|match_TEM_SW= —
+|match_TEM_UE= —
+|match_TEM_UC= 1—0
+|match_TEM_UCH= —
+|match_TEM_UDC= 1—1
+
+|match_EVE_AUD= —
+|match_EVE_CC= 2—3
+|match_EVE_CUR= 1—1
+|match_EVE_ANT= 1—0
+|match_EVE_DIQ= —
+|match_EVE_TEM= —
+|match_EVE_HUA= —
+|match_EVE_OHI= 1—1
+|match_EVE_PAL= 3—1
+|match_EVE_SL= 4—0
+|match_EVE_SW= —
+|match_EVE_UE= —
+|match_EVE_UC= —
+|match_EVE_UCH= —
+|match_EVE_UDC= 2—1
+
+|match_HUA_AUD= 2—1
+|match_HUA_CC= 0—3
+|match_HUA_CUR= —
+|match_HUA_ANT= —
+|match_HUA_DIQ= 1—0
+|match_HUA_TEM= —
+|match_HUA_EVE= 1—2
+|match_HUA_OHI= —
+|match_HUA_PAL= —
+|match_HUA_SL= —
+|match_HUA_SW= 1—0
+|match_HUA_UE= 0—1
+|match_HUA_UC= 3—1
+|match_HUA_UCH= —
+|match_HUA_UDC= —
+
+|match_OHI_AUD= 1—2
+|match_OHI_CC= 1—3
+|match_OHI_CUR= —
+|match_OHI_ANT= 0—2
+|match_OHI_DIQ= —
+|match_OHI_TEM= —
+|match_OHI_EVE= —
+|match_OHI_HUA= 1—0
+|match_OHI_PAL= 2—1
+|match_OHI_SL= —
+|match_OHI_SW= 0—3
+|match_OHI_UE= 0—2
+|match_OHI_UC= 3—1
+|match_OHI_UCH= —
+|match_OHI_UDC= —
+
+|match_PAL_AUD= —
+|match_PAL_CC= 1—1
+|match_PAL_CUR= 2—1
+|match_PAL_ANT= —
+|match_PAL_DIQ= 1—0
+|match_PAL_TEM= 2—2
+|match_PAL_EVE= —
+|match_PAL_HUA= 0—1
+|match_PAL_OHI= —
+|match_PAL_SL= 1—3
+|match_PAL_SW= 0—0
+|match_PAL_UE= 4—0
+|match_PAL_UC= —
+|match_PAL_UCH= —
+|match_PAL_UDC= —
+
+|match_SL_AUD= 1—1
+|match_SL_CC= —
+|match_SL_CUR= —
+|match_SL_ANT= 1—3
+|match_SL_DIQ= —
+|match_SL_TEM= —
+|match_SL_EVE= —
+|match_SL_HUA= 2—0
+|match_SL_OHI= 2—1
+|match_SL_PAL= —
+|match_SL_SW= 0—2
+|match_SL_UE= —
+|match_SL_UC= —
+|match_SL_UCH= 2—0
+|match_SL_UDC= 0—0
+
+|match_SW_AUD= 1—3
+|match_SW_CC= —
+|match_SW_CUR= —
+|match_SW_ANT= —
+|match_SW_DIQ= 0—0
+|match_SW_TEM= 1—1
+|match_SW_EVE= 3—3
+|match_SW_HUA= —
+|match_SW_OHI= —
+|match_SW_PAL= —
+|match_SW_SL= —
+|match_SW_UE= 0—0
+|match_SW_UC= 1—1
+|match_SW_UCH= 0—1
+|match_SW_UDC= —
+
+|match_UE_AUD= —
+|match_UE_CC= —
+|match_UE_CUR= —
+|match_UE_ANT= —
+|match_UE_DIQ= 4—2
+|match_UE_TEM= 1—1
+|match_UE_EVE= 2—0
+|match_UE_HUA= —
+|match_UE_OHI= —
+|match_UE_PAL= —
+|match_UE_SL= 1—0
+|match_UE_SW= —
+|match_UE_UC= 1—0
+|match_UE_UCH= 0—0
+|match_UE_UDC= 1—0
+
+|match_UC_AUD= —
+|match_UC_CC= 0—1
+|match_UC_CUR= 1—0
+|match_UC_ANT= —
+|match_UC_DIQ= 2—0
+|match_UC_TEM= —
+|match_UC_EVE= 1—1
+|match_UC_HUA= —
+|match_UC_OHI= —
+|match_UC_PAL= 4—1
+|match_UC_SL= 0—2
+|match_UC_SW= —
+|match_UC_UE= —
+|match_UC_UCH= —
+|match_UC_UDC= 0—0
+
+|match_UCH_AUD= 0—3
+|match_UCH_CC= —
+|match_UCH_CUR= —
+|match_UCH_ANT= —
+|match_UCH_DIQ= 1—0
+|match_UCH_TEM= 2—1
+|match_UCH_EVE= 2—2
+|match_UCH_HUA= 3—2
+|match_UCH_OHI= 2—2
+|match_UCH_PAL= 2—1
+|match_UCH_SL= —
+|match_UCH_SW= —
+|match_UCH_UE= —
+|match_UCH_UC= 1—0
+|match_UCH_UDC= —
+
+|match_UDC_AUD= 1—1
+|match_UDC_CC= —
+|match_UDC_CUR= 0—1
+|match_UDC_ANT= 0—0
+|match_UDC_DIQ= —
+|match_UDC_TEM= —
+|match_UDC_EVE= —
+|match_UDC_HUA= 1—0
+|match_UDC_OHI= 2—2
+|match_UDC_PAL= 1—1
+|match_UDC_SL= —
+|match_UDC_SW= 2—2
+|match_UDC_UE= —
+|match_UDC_UC= —
+|match_UDC_UCH= 1—3
+}}
+
+==Top goalscorers==
+{| class="wikitable" border="1"
+|-
+! Rank
+! Name
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|CHI}} [[Bryan Carrasco]]
+|[[Audax Italiano]]
+|align=center| 10
+|-
+| rowspan=2 align=center | 2
+|{{flagicon|CHI}} [[Hugo Droguett]]
+|[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|align=center| 8
+|-
+|{{flagicon|CHI}} [[Roberto Gutiérrez]]
+|[[Club Deportivo Palestino|Palestino]]
+|align=center| 8
+|-
+| rowspan=4 align=center | 4
+|{{flagicon|ARG}} [[Juan Cuevas]]
+|[[Everton de Viña del Mar|Everton]]
+|align=center| 7
+|-
+|{{flagicon|CHI}} [[Jean Paul Pineda]]
+|[[Santiago Wanderers]]
+|align=center| 7
+|-
+|{{flagicon|CHI}} [[Mauricio Pinilla]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align=center| 7
+|-
+|{{flagicon|CHI}} [[Patricio Rubio]]
+|[[Everton de Viña del Mar|Everton]]
+|align=center| 7
+|-
+| rowspan=3 align=center | 8
+|{{flagicon|PAR}} [[Cris Martínez]]
+|[[Deportes Temuco]]
+|align=center| 6
+|-
+|{{flagicon|CHI}} [[Esteban Paredes]]
+|[[Colo-Colo]]
+|align=center| 6
+|-
+|{{flagicon|CHI}} [[Jaime Valdés]]
+|[[Colo-Colo]]
+|align=center| 6
+|}
+
+<small>Source: [https://www.soccerway.com/chile/liga-de-primera-2017/standings/ Soccerway]</small>
+
+==Runners-up play-off==
+The runners-up playoff was played between:
+*[[C.D. Universidad de Concepción|Universidad de Concepción]] ([[2016–17 Chilean Primera División season#Torneo Clausura|2017 Clausura]] best team not already qualified for the [[2018 Copa Libertadores]])
+*[[Unión Española]] (2017 Transición runners-up)
+
+The winner qualified for the [[2018 Copa Libertadores#Second stage|2018 Copa Libertadores second stage]], while the loser qualified for the [[2018 Copa Sudamericana#First stage|2018 Copa Sudamericana first stage]]. In the event that the same team ended up as runners-up of both tournaments, the playoff would not be played and that team would qualify for the Copa Libertadores. The Copa Sudamericana berth would then be awarded to the 2017 Transición best team not already qualified.<ref>{{cite web|url=http://www.anfp.cl/documentos/1501038049-bases-primera-division-temporada-2017.pdf|title=Bases Campeonato Nacional Primera División 2017|language=es|publisher=ANFP|access-date=4 November 2017|archive-date=30 July 2017|archive-url=https://web.archive.org/web/20170730000914/http://www.anfp.cl/documentos/1501038049-bases-primera-division-temporada-2017.pdf|url-status=dead}}</ref>
+
+{{Football box collapsible
+|date=13 December 2017
+|time=20:00 [[UTC−03:00|UTC–3]]
+|team1=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|score=1–0
+|report=http://anfp.cl/noticia/29894/universidad-de-concepcion-vencio-a-union-espanola-en-la-ida-y-se-ilusiona-con-clasificar-a-la-conmebol-libertadores
+|team2=[[Unión Española]]
+|goals1=[[Santiago Gallucci|Gallucci]] {{goal|16|o.g.}}
+|goals2=
+|stadium=[[Estadio Ester Roa]], [[Concepción, Chile|Concepción]]
+|attendance=3,063
+|referee=[[Jorge Osorio]]
+}}
+{{Football box collapsible
+|date=20 December 2017
+|time=20:00 [[UTC−03:00|UTC–3]]
+|team1=[[Unión Española]]
+|score=1–2
+|report=http://www.anfp.cl/noticia/29934/universidad-de-concepcion-vencio-a-union-espanola-y-clasifico-a-la-copa-libertadores
+|team2=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|goals1=[[Héctor Berríos|Berríos]] {{goal|22|o.g.}}
+|goals2=[[Jean Meneses|Meneses]] {{goal|4}}<br />[[Hugo Droguett|Droguett]] {{goal|71}}
+|stadium=[[Estadio Santa Laura]], [[Santiago]]
+|attendance=3,858 
+|referee=Roberto Tobar
+}}
+''Universidad de Concepción won 3–1 on aggregate.''
+
+==Relegation==
+Relegation is determined at the end of the season by computing an average of the number of points earned per game over the three most recent tournaments: [[2016–17 Chilean Primera División season#Torneo Apertura|2016 Apertura]], [[2016–17 Chilean Primera División season#Torneo Clausura|2017 Clausura]] and 2017 Transición. The team with the lowest average qualified for the relegation playoff.
+
+===Relegation table===
+
+{|class="wikitable" style="text-align: center;"
+!width=28| {{Tooltip|Pos|Position}}<br />
+!width=185| Team
+!width=50| {{Tooltip|[[2016–17 Chilean Primera División season|2016–17]]<br />Pts|Total 2016–17 points}}
+!width=50| {{Tooltip|2017<br />Pts|Total 2017 points}}
+!width=50| {{Tooltip|Total<br />Pts|Total points over the past two seasons}}
+!width=50| {{Tooltip|Total<br />Pld|Total games played over the past two seasons}}
+!width=50| {{Tooltip|Avg|Average}}<br />
+!Relegation
+|-
+| 1
+|align="left"|[[Colo-Colo]]
+| 52 || 33 || 85 || 45 || '''{{#expr:85/45 round 3}}''' 
+|-
+| 2
+|align="left"|[[Club Universidad de Chile|Universidad de Chile]]
+| 51 || 30 || 81 || 45 || '''{{#expr:81/45 round 3}}'''
+|-
+| 3
+|align="left"|[[Unión Española]]
+| 49 || 31 || 80 || 45 || '''{{#expr:80/45 round 3}}'''
+|-
+| 4
+|align="left"|[[Club Deportivo Universidad Católica|Universidad Católica]]
+| 54 || 16 || 70 || 45 || '''{{#expr:70/45 round 3}}'''
+|-
+| 5
+|align="left"|[[O'Higgins F.C.|O'Higgins]]
+| 48 || 15 || 63 || 45 || '''{{#expr:63/45 round 3}}'''
+|-
+| 6
+|align="left"|[[Everton de Viña del Mar|Everton]]
+| 36 || 26 || 62 || 45 || '''{{#expr:62/45 round 3}}'''
+|-
+| 7
+|align="left"|[[Audax Italiano]]
+| 37 || 25 || 62 || 45 || '''{{#expr:62/45 round 3}}'''
+|-
+| 8
+|align="left"|[[Deportes Temuco]]
+| 38 || 22 || 60 || 45 || '''{{#expr:60/45 round 3}}'''
+|-
+| 9
+|align="left"|[[Deportes Iquique]]
+| 50 || 9 || 59 || 45 || '''{{#expr:59/45 round 3}}'''
+|-
+| 10
+|align="left"|[[C.D. Antofagasta|Deportes Antofagasta]]
+| 37 || 21 || 58 || 45 || '''{{#expr:58/45 round 3}}'''
+|-
+| 11
+|align="left"|[[San Luis de Quillota|San Luis]]
+| 39 || 18 || 57 || 45 || '''{{#expr:57/45 round 3}}'''
+|-
+| 12
+|align="left"|[[C.D. Universidad de Concepción|Universidad de Concepción]] 
+| 38 || 17 || 55 || 45 || '''{{#expr:55/45 round 3}}'''
+|-
+| 13
+|align="left"|[[Curicó Unido]]
+| — || 18 || 18 || 15 || '''{{#expr:18/15 round 3}}'''
+|-
+| 14
+|align="left"|[[Huachipato]]
+| 36 || 16 || 52 || 45 || '''{{#expr:52/45 round 3}}'''
+|-
+| 15
+|align="left"|[[Club Deportivo Palestino|Palestino]]
+| 35 || 13 || 48 || 45 || '''{{#expr:48/45 round 3}}'''
+|-bgcolor=#FFCCCC
+| 16
+|align="left"|[[Santiago Wanderers]] '''(R)'''
+| 31 || 15 || 46 || 45 || '''{{#expr:46/45 round 3}}'''
+|Qualification to [[#Relegation playoff|Relegation playoff]]
+|}
+
+==Relegation playoff==
+The relegation playoff was played by three teams: the last-placed in the relegation table ([[Santiago Wanderers]]), [[2016–17 Primera B de Chile|2016–17 Primera B]] runners-up [[San Marcos de Arica]], and [[2017 Primera B de Chile|2017 Primera B]] champions [[Unión La Calera]]. The two Primera B teams played each other with the winner qualifying to the final against the Primera División team for promotion to the top flight for the [[2018 Chilean Primera División|2018 season]].
+
+{{4TeamBracket-2legs
+| RD1=Semifinal
+| RD2=Final
+
+| RD1-seed1=
+| RD1-team1=[[Santiago Wanderers]]
+| RD1-score1-1= —
+| RD1-score1-2= —
+| RD1-score1-A= —
+| RD1-seed2=
+| RD1-team2= ''Bye''
+| RD1-score2-1= —
+| RD1-score2-2= —
+| RD1-score2-A= —
+
+| RD1-seed3=
+| RD1-team3='''[[Unión La Calera]]'''
+| RD1-score3-1=0
+| RD1-score3-2=2
+| RD1-score3-A=2
+| RD1-seed4=
+| RD1-team4=[[San Marcos de Arica]]
+| RD1-score4-1=1
+| RD1-score4-2=0
+| RD1-score4-A=1
+
+| RD2-seed1=
+| RD2-team1=[[Santiago Wanderers]]
+| RD2-score1-1=1
+| RD2-score1-2=0
+| RD2-score1-A=1 (4)
+| RD2-seed2=
+| RD2-team2='''[[Unión La Calera]]''' {{pen.}}
+| RD2-score2-1=0
+| RD2-score2-2=1
+| RD2-score2-A=1 (5)
+}}
+
+;Semifinals
+{{Football box collapsible
+|date         = {{Start date|2017|11|24|df=y}}
+|time         = 22:00
+|team1        = [[San Marcos de Arica]]
+|score        = 1–0
+|report       = http://www.anfp.cl/noticia/29773/san-marcos-de-arica-saca-leve-ventaja-en-la-llave-tras-vencer-a-union-la-calera
+|team2        = [[Unión La Calera]]
+|goals1       = [[Leonardo Olivera|Olivera]] {{goal|71}}
+|stadium      = [[Estadio Carlos Dittborn]], [[Arica]]
+|attendance   = 2,500
+|referee      = Christian Rojas
+}}
+{{Football box collapsible
+|date         = {{Start date|2017|12|5|df=y}}
+|time         = 20:00
+|team1        = [[Unión La Calera]]
+|score        = 2–0
+|report       = http://www.anfp.cl/noticia/29849/union-la-calera-derroto-a-san-marcos-de-arica-y-espera-rival-para-poder-definir-un-cupo-en-la-maxima-categoria
+|team2        = [[San Marcos de Arica]]
+|goals1       = [[Gonzalo Abán|Abán]] {{goal|7}}<br />[[Víctor Morales Reyes|Morales]] {{goal|76}}
+|stadium      = [[Estadio Municipal Lucio Fariña Fernández|Estadio Lucio Fariña]], [[Quillota]]
+|attendance   = 5,124
+|referee      = Eduardo Gamboa
+}}
+;Finals
+{{Football box collapsible
+|date         = {{Start date|2017|12|14|df=y}}
+|time         = 19:00
+|team1        = [[Unión La Calera]]
+|score        = 0–1
+|report       = http://www.anfp.cl/noticia/29901/santiago-wanderers-saca-leve-ventaja-en-la-llave-tras-vencer-a-union-la-calera-en-quillota
+|team2        = [[Santiago Wanderers]]
+|goals2       = [[Enzo Gutiérrez|Gutiérrez]] {{goal|25}}
+|stadium      = [[Estadio Municipal Lucio Fariña Fernández|Estadio Lucio Fariña]], [[Quillota]]
+|attendance   = 3,622
+|referee      = Eduardo Gamboa
+}}
+{{Football box collapsible
+|date         = {{Start date|2017|12|21|df=y}}
+|time         = 19:00
+|team1        = [[Santiago Wanderers]]
+|score        = 0–1
+|report       = http://www.anfp.cl/noticia/29938/union-la-calera-derroto-en-penales-a-santiago-wanderers-y-asciende-a-la-primera-division-del-futbol-chileno
+|team2        = [[Unión La Calera]]
+|goals2       = [[Rafael Viotti|Viotti]] {{goal|90+3}}
+|stadium      = [[Estadio Elías Figueroa Brander|Estadio Elías Figueroa]], [[Valparaíso]]
+|attendance   = 13,484
+|referee      = [[Jorge Osorio]]
+|penalties1   = [[Jean Paul Pineda|Pineda]] {{pengoal}}<br />[[Bernardo Cerezo|Cerezo]] {{pengoal}}<br />[[Marco Medel|Medel]] {{penmiss}}<br />[[Kevin Valenzuela|Valenzuela]] {{pengoal}}<br />[[Roberto Saldías|Saldías]] {{penmiss}}<br />[[Gabriel Castellón|Castellón]] {{pengoal}}<br />[[Luis Pavez Muñoz|Pavez]] {{penmiss}}
+|penaltyscore = 4–5
+|penalties2   = {{pengoal}} [[Paulo Rosales|Rosales]]<br />{{pengoal}} [[Gonzalo Abán|Abán]]<br />{{penmiss}} [[Víctor Morales Reyes|Morales]]<br />{{penmiss}} [[Rafael Viotti|Viotti]]<br />{{pengoal}} [[Diego Orellana|Orellana]]<br />{{pengoal}} [[Kevin Vásquez|Vásquez]]<br />{{pengoal}} [[Lucas Fierro|Fierro]]
+}}
+
+==Attendances==
+
+Source:<ref>{{Cite web | title=Albos se acercan a la U: así quedó la tabla de público - AS Chile | url=https://chile.as.com/chile/2017/11/06/futbol/1510009064_436480.html | access-date=2026-09-15 | website=chile.as.com}}</ref>
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || Universidad de Chile || 32,955
+|-
+| 2 || Colo-Colo || 30,468
+|-
+| 3 || Santiago Wanderers || 8,907
+|-
+| 4 || Universidad Católica || 7,512
+|-
+| 5 || Deportes Temuco || 7,385
+|-
+| 6 || Everton || 6,330
+|-
+| 7 || O'Higgins || 5,779
+|-
+| 8 || Unión Española || 5,740
+|-
+| 9 || Deportes Antofagasta || 4,145
+|-
+| 10 || Curicó Unido || 3,268
+|-
+| 11 || San Luis || 3,150
+|-
+| 12 || Palestino || 3,030
+|-
+| 13 || Audax Italiano || 2,612
+|-
+| 14 || Deportes Iquique || 1,923
+|-
+| 15 || Huachipato || 1,659
+|-
+| 16 || Universidad de Concepción || 1,298
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+
+{{Chilean Primera División}}
+{{2017 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2017 Campeonato Nacional season}}
+[[Category:2017 in South American football leagues]]
+[[Category:2017 in Chilean football]]
+[[Category:Primera División de Chile seasons]]

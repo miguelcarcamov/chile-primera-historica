@@ -1,0 +1,77 @@
+{{Infobox football league season
+|name = [[Chilean Primera División|Primera División]]
+|season = 2007
+|champions = Apertura: [[Colo-Colo]] (26th title)<br>Clausura: [[Colo-Colo]] (27th title)
+|relegated = [[Deportes Puerto Montt|Puerto Montt]]<br>[[Lota Schwager]]<br>[[Santiago Wanderers]]<br>[[Coquimbo Unido]]
+|continental_cup1 = [[2008 Copa Libertadores]]
+|continental_cup1_qualifiers = [[Colo-Colo]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]]<br>[[Audax Italiano]]
+|continental_cup2 = [[2007 Copa Sudamericana]]
+|continental_cup2_qualifiers = [[Audax Italiano]]<br>[[Colo-Colo]]
+|top_goalscorer = Apertura: [[Humberto Suazo]] (18 goals)<br>Clausura: [[Carlos Villanueva (Chilean footballer)|Carlos Villanueva]] (20 goals)
+|biggest_home_win =
+|biggest_away_win =
+|highest_scoring =
+|goals =
+|average_goals =
+|longest_winning_run =
+|longest_unbeaten_run =
+|longest_losing_run =
+|highest_attendance =
+|lowest_attendance =
+|average_attendance =
+|prev_season = [[2006 Campeonato Nacional Primera División|2006]]
+|next_season = [[2008 Campeonato Nacional Primera División|2008]]
+}}
+The '''2007 [[Chilean Primera División|Primera División del Fútbol Profesional Chileno]] season''' is the 76th season of top-flight football in [[Chile]]. The season is composed of two championship: the [[#Torneo Apertura|Torneo Apertura]] & [[#Torneo Clausura|Torneo Clasura]].
+{{TOC limit|3}}
+==Format==
+Each tournament had a different format. The Apertura had a double round-robin format. The team with the most points at the end will be the champion. The Clausura consisted of two stages. The first stage was a double round-robin format. The two best teams from each group advanced to the playoffs. The playoffs were in a single-elimination format, the winner of which was the champion.
+
+==Torneo Apertura==
+{{main|2007 Torneo Apertura (Chile)}}
+===Standings===
+{{:2007 Torneo Apertura (Chile)}}
+===Top goalscorers===
+{{trim|{{#section-h:2007 Torneo Apertura (Chile)|Top goalscorers}}}}
+===Copa Sudamericana playoffs===
+{{trim|{{#section-h:2007 Torneo Apertura (Chile)|Pre-Copa Sudamericana Play-off}}}}
+
+==Torneo Clausura==
+{{main|2007 Torneo Clausura (Chile)}}
+===First stage===
+{{:2007 Torneo Clausura (Chile)|transcludesection=Group 1|title=Group 1}}
+{{:2007 Torneo Clausura (Chile)|transcludesection=Group 2|title=Group 2}}
+{{:2007 Torneo Clausura (Chile)|transcludesection=Group 3|title=Group 3}}
+{{:2007 Torneo Clausura (Chile)|transcludesection=Group 4|title=Group 4}}
+
+'''Playoff match'''
+
+{{trim|{{#section-h:2007 Torneo Clausura (Chile)|Playoff match}}}}
+===Playoff stage===
+{{trim|{{#section-h:2007 Torneo Clausura (Chile)|Playoff stage}}}}
+===Top goalscorers===
+{{trim|{{#section-h:2007 Torneo Clausura (Chile)|Top goalscorers}}}}
+
+==Relegation==
+{{:2007 Torneo Clausura (Chile)|transcludesection=Relegation table}}
+===Relegation playoffs===
+{{:2007 Torneo Clausura (Chile)|transcludesection=Relegation playoffs}}
+
+==See also==
+*[[List of 2007 Primera División de Chile transfers]]
+
+==References==
+{{reflist}}
+*{{cite web |url=https://www.rsssf.org/tablesc/chile07.html |title=Chile 2007 |access-date=September 11, 2010 |date=January 17, 2008 |first=Juan Pablo |last=Andrés |publisher=[[Rec.Sport.Soccer Statistics Foundation|RSSSF]] }}
+
+==External links==
+*[http://www.anfp.cl/ Official website] of the [[Asociación Nacional de Fútbol Profesional|ANFP]]
+
+{{Chilean Primera División}}
+{{2007 in South American Football (CONMEBOL)}}
+
+{{DEFAULTSORT:2007 Primera Division de Chile season}}
+[[Category:2007 Primera División de Chile season|  ]]
+[[Category:Primera División de Chile seasons]]
+[[Category:2007 in South American football leagues|Chile]]
+[[Category:2007 in Chilean football|1]]

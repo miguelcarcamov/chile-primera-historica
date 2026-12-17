@@ -1,0 +1,446 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1989
+|tipo = LVII Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1989
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 9 de septiembre de 1989<br>11 de febrero de 1990
+|edición = 57.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1988]]
+|actual = Primera División de Chile 1989
+|siguiente = [[Primera División de Chile 1990]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:Bianco e Nero.svg|20px]] [[Colo-Colo]]
+|segundo = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|tercero = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|cuarto = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|mayor_anotador = {{Bandera|Chile}} [[Rubén Martínez Núñez|Rubén Martínez]] de [[Club de Deportes Cobresal|Cobresal]] (25 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes = 1.424.048{{harvnp|Marín Méndez|1995|p = 297}} (5.934 por partido)
+|participantes = 16
+|partidos = 240
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 606 (2,53 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]<br>[[Archivo:Bianco e Rosso.png|20px]] [[Club de Deportes Valdivia|Deportes Valdivia]]
+}}
+El '''Campeonato Nacional de [[Primera División de Chile|Primera División]] de 1989''' fue la 57.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]].
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 16 equipos, entre los que finalmente se consagró campeón [[Club Social y Deportivo Colo-Colo|Colo-Colo]], club que obtuvo el décimo sexto título en su historia.
+
+El torneo no contó con [[Club Universidad de Chile|Universidad de Chile]] que jugó en la [[Segunda División de Chile 1989|Segunda División]] de ese año y cuya edición, la ganó precisamente en un desempate ante [[Club Deportivo Palestino|Palestino]], equipo que ascendió en compañía de los azules.
+
+En la parte baja de la tabla de posiciones, descendieron a [[Primera B de Chile|Segunda División]] para el año 1990, los equipos de [[Club Deportivo Unión San Felipe|Unión San Felipe]] (que descendió por la Liguilla de Promoción, tras perder el partido de desempate de esa liguilla, ante [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] en [[Viña del Mar]]), [[Club Social de Deportes Rangers|Rangers]] y [[Deportes Valdivia]], siendo la última participación de este último en la máxima categoría del [[fútbol]] chileno.
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 4
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Arturo Fernández Vial|Fernández Vial]], [[Club Deportivo Huachipato|Huachipato]] y [[Deportes Naval de Talcahuano|Naval]]
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 3
+|align=center| [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Unión Española]] y [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|-
+|[[Archivo:Flag of Tarapaca, Chile.svg|25x25px|border|link=]] [[Región de Tarapacá|Tarapacá]]
+|align=center| 1
+|align=center| [[Club de Deportes Iquique|Deportes Iquique]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Atacama, Chile.svg|25x25px|border|link=]] [[Región de Atacama|Atacama]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobresal|Cobresal]]
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Archivo:Flag of Maule, Chile.svg|25x25px|border|link=]] [[Región del Maule|Maule]]
+|align=center| 1
+|align=center| [[Club Social de Deportes Rangers|Rangers]]
+|-
+|[[Archivo:Flag of Los Lagos Region, Chile.svg|25x25px|border|link=]] [[Región de Los Lagos|Los Lagos]]
+|align=center| 1
+|align=center| [[Club de Deportes Valdivia|Deportes Valdivia]]
+|-
+|}
+</center>
+
+== Tabla final ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_CON=[[Club Deportes Concepción|Deportes Concepción]]
+|nombre_UES=[[Unión Española]]
+|nombre_NAV=[[Club de Deportes Naval de Talcahuano|Naval]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_IQU=[[Club de Deportes Iquique|Deportes Iquique]]
+|nombre_FVI=[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_VAL=[[Club de Deportes Valdivia|Deportes Valdivia]]
+
+<!-- Estadísticas -->
+|ganados_COL=20|empates_COL=5 |perdidos_COL=5 |gf_COL=60|gc_COL=28 <!-- Colo-Colo -->
+|ganados_UCA=17|empates_UCA=8 |perdidos_UCA=5 |gf_UCA=59|gc_UCA=22 <!-- Universidad Católica -->
+|ganados_CLO=16|empates_CLO=7 |perdidos_CLO=7 |gf_CLO=52|gc_CLO=27 <!-- Cobreloa -->
+|ganados_CSL=13|empates_CSL=10|perdidos_CSL=7 |gf_CSL=50|gc_CSL=31 <!-- Cobresal -->
+|ganados_SER=10|empates_SER=14|perdidos_SER=6 |gf_SER=39|gc_SER=27 <!-- Deportes La Serena -->
+|ganados_OHI=9 |empates_OHI=13|perdidos_OHI=8 |gf_OHI=37|gc_OHI=29 <!-- O'Higgins -->
+|ganados_CON=9 |empates_CON=13|perdidos_CON=8 |gf_CON=21|gc_CON=25 <!-- Deportes Concepción -->
+|ganados_UES=9 |empates_UES=12|perdidos_UES=9 |gf_UES=45|gc_UES=45 <!-- Unión Española -->
+|ganados_NAV=8 |empates_NAV=12|perdidos_NAV=10|gf_NAV=31|gc_NAV=39 <!-- Naval -->
+|ganados_HUA=9 |empates_HUA=10|perdidos_HUA=11|gf_HUA=25|gc_HUA=37 <!-- Huachipato -->
+|ganados_EVE=9 |empates_EVE=10|perdidos_EVE=11|gf_EVE=26|gc_EVE=40 <!-- Everton -->
+|ganados_IQU=6 |empates_IQU=14|perdidos_IQU=10|gf_IQU=32|gc_IQU=38 <!-- Deportes Iquique -->
+|ganados_FVI=5 |empates_FVI=13|perdidos_FVI=12|gf_FVI=31|gc_FVI=44 <!-- Fernández Vial -->
+|ganados_USF=7 |empates_USF=9 |perdidos_USF=14|gf_USF=43|gc_USF=61 <!-- Unión San Felipe -->
+|ganados_RAN=7 |empates_RAN=7 |perdidos_RAN=16|gf_RAN=34|gc_RAN=48 <!-- Rangers -->
+|ganados_VAL=3 |empates_VAL=9 |perdidos_VAL=18|gf_VAL=21|gc_VAL=65 <!-- Deportes Valdivia -->
+
+<!-- Ubicaciones -->
+|orden_equipo= COL, UCA, CLO, CSL, SER, OHI, CON, UES, NAV, HUA, EVE, IQU, FVI, USF, RAN, VAL
+
+<!-- Notas -->
+|estado_COL=C
+
+<!-- Colores -->
+|color_CHA = #FFD700
+|color_PRE = #ACE1AF
+|color_PRO = #FFCCCC
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado2  = PRE
+|resultado3  = PRE
+|resultado4  = PRE
+|resultado5  = PRE
+|resultado14 = PRO
+|resultado15 = REL
+|resultado16 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFD700|border=white|Campeón. Clasifica a la [[Copa Libertadores 1990]].}}
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Liguilla Pre-Libertadores (Chile)|Liguilla Pre-Libertadores]].}}
+{{Leyenda|#FFCCCC|border=white|Juega la Liguilla de promoción.}}
+{{Leyenda|#F08080|border=white|Desciende a la [[Primera B de Chile|Segunda División]].}}
+
+== Campeón ==
+{| cellspacing="0" width="100%"
+|-
+| align=center| 
+|-
+| align="center" |'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]<br> 16.º título
+|-
+| align=center width=500|[[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]]
+|}
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores (Chile) 1989}}
+
+{{Semis
+<!--Fecha-Lugar|Equipo 1|Resultado 1|Equipo 2|Resultado 2 -->
+<!--Semi-Finals -->
+|| '''[[Club de Deportes Cobreloa|Cobreloa]]''' |3 0| [[Club de Deportes La Serena|Deportes La Serena]] |1 1
+|| '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]''' | 3 2| [[Club de Deportes Cobresal|Cobresal]] | 0 3
+<!--Final -->
+|| [[Cobreloa]] | 1 | '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]''' | 4 |
+}}
+
+'''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]''' clasifica a la [[Copa Libertadores 1990]].
+
+== Liguilla de Promoción ==
+
+Los 3 equipos que participaron en esa liguilla, tenían que jugar en una sola sede, en este caso en [[Viña del Mar]] y lo disputaron en un formato de todos contra todos en 3 partidos. El ganador jugará en [[Primera División de Chile 1990|Primera División]] para el año 1990, mientras que los 2 perdedores jugarán en [[Segunda División de Chile 1990|Segunda División]] para el mismo año mencionado. El dato curioso de esta liguilla, es que [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] que fue el ganador de esta liguilla, logró el ascenso a la [[Primera División de Chile 1990|Primera División]] en el [[Estadio Sausalito]], estadio de su archirrival de región [[Everton de Viña del Mar|Everton]], en un partido de desempate ante [[Club Deportivo Unión San Felipe|Unión San Felipe]].
+
+=== Liguilla de promoción ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|nombre_MAG=[[Deportes Magallanes|Magallanes]]
+
+<!-- Estadísticas -->
+|ganados_SWA=1|empates_SWA=1|perdidos_SWA=0|gf_SWA=7|gc_SWA=4 <!-- Santiago Wanderers -->
+|ganados_USF=1|empates_USF=1|perdidos_USF=0|gf_USF=4|gc_USF=3 <!-- Unión San Felipe -->
+|ganados_MAG=0|empates_MAG=0|perdidos_MAG=2|gf_MAG=3|gc_MAG=7 <!-- Magallanes -->
+
+<!-- Ubicaciones -->
+|orden_equipo= SWA, USF, MAG
+
+<!-- Colores -->
+|color_DES = #FFFF99
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1 = DES
+|resultado2 = DES
+|resultado3 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFFF99|border=white|Clasifican a un partido de desempate por un lugar en la [[Primera División de Chile 1990]].}}
+{{Leyenda|#F08080|border=white|Jugará en la [[Segunda División de Chile 1990]].}}
+'''1º Fecha'''
+
+{{Partidos| 	
+fecha       = 14 de febrero de 1990 | 
+local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] |
+resultado   = 5:2''' (1:1)| 	
+visita      = [[Deportes Magallanes|Magallanes]] |
+estadio     = [[Estadio Sausalito]] | 	  	
+ciudad      = [[Viña del Mar]] |
+asistencia  = 10.680|
+refe        = Jorge Massardo|
+goleslocal  = [[Alejandro Arancibia]] {{gol|29}} <br> Patricio Miranda {{gol|74}} <br> Miguel Vásquez {{gol|76||89|pen.}}<br> [[Claudio Álvarez]] {{gol|87}} |
+golesvisita = {{gol|37|pen.}} Eduardo Gálvez <br> {{gol|75}} Fernando Muñoz |
+}}
+
+'''2º Fecha'''
+
+{{Partidos| 	
+fecha       = 17 de febrero de 1990 | 
+local       = [[Club Deportivo Unión San Felipe|Unión San Felipe]] |	
+resultado   = 2:1''' (0:1) | 	
+visita      = [[Deportes Magallanes|Magallanes]] |
+estadio     = [[Estadio Sausalito]] | 	  	
+ciudad      = [[Viña del Mar]] |
+asistencia  = 2.359|
+refe        = [[Iván Guerrero (árbitro)|Iván Guerrero]] |
+goleslocal  = [[Alejandro Bernal Gutiérrez|Alejandro Bernal]] {{gol|49}} <br> Luis García {{gol|75}} |
+golesvisita = {{gol|36}} José Mella|
+}}
+
+'''3º Fecha'''
+
+{{Partidos| 	
+fecha       = 20 de febrero de 1990 | 
+local       = [[Club Deportivo Unión San Felipe|Unión San Felipe]] |	
+resultado   = 2:2''' (1:1) | 	
+visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] |
+estadio     = [[Estadio Sausalito]] | 	  	
+ciudad      = [[Viña del Mar]] |
+asistencia  = 25.778 |
+refe        = [[Salvador Imperatore]] |
+goleslocal  = Patricio Figueroa {{gol|39}} <br> Adrián Vicente {{gol|49|pen.}} |
+golesvisita = {{gol|10}} [[José Pérez Cisternas|José Pérez]] <br> {{gol|65}} [[Víctor Hugo Amatti]] |
+}}
+
+'''Partido de Desempate'''
+
+{{Partidos
+|fecha      = 24 de febrero de 1990
+|local      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado  = 4:1''' (1:1)
+|visita     = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|Prórroga   = si
+|resultado prórroga = 4:1 (1:1)
+|estadio    = [[Estadio Sausalito]]
+|ciudad     = [[Viña del Mar]]
+|asistencia = 17.809
+|refe       = Hernán Silva
+|goleslocal = Miguel Vásquez {{gol|62|pen.}} <br> [[José Pérez Cisternas|José Pérez]] {{gol|105}} <br> [[Leonardo Ramírez]] {{gol|114}} <br> [[Gustavo Poirrier]] {{gol|119}}
+|golesvisita = {{gol|75}} Juan Durán 
+}}
+
+* [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] asciende a la [[Primera División de Chile 1990|Primera División]] para el año 1990. En tanto, [[Club Deportivo Unión San Felipe|Unión San Felipe]] desciende a la Segunda División y [[Deportes Magallanes|Magallanes]] se mantiene en la Segunda División, para ese mismo año mencionado.
+
+== Goleadores ==
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left|'''{{bandera|tamaño=15px|CHI}} [[Rubén Ignacio Martínez Núñez|Rubén Martínez]]'''
+|'''Cobresal'''
+|'''25'''
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Juan Covarrubias]]
+|Cobreloa
+|17
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|Deportes La Serena
+|16
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Sergio Díaz Lazarte|Sergio Díaz]]
+|Colo-Colo
+|13
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Juan Carlos Letelier]]
+|Deportes La Serena
+|12
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Rodrigo Barrera]]
+|Universidad Católica
+|12
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Ariel Bravo]]
+|Unión San Felipe
+|12
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Ricardo Dabrowski]]
+|Colo-Colo
+|11
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Richard Zambrano]]
+|Fernández Vial
+|11
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Eduardo Nazar]]
+|Naval
+|10
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Marcelo Álvarez (futbolista)|Marcelo Álvarez]]
+|Cobreloa
+|9
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Horacio Matuszyck]]
+|Cobresal
+|9
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Marcelo Barticciotto]]
+|Colo-Colo
+|9
+|-
+|align=left|{{bandera|tamaño=15px|PER}} [[Juan José Oré]]
+|Deportes Iquique
+|9
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Sergio Salgado]]
+|Colo-Colo
+|9
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Alejandro Bernal Gutiérrez|Alejandro Bernal]]
+|Unión San Felipe
+|9
+|}
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=15%|Goles
+!width=200|Partido
+|-
+|{{fecha|24|9|1989}}
+|{{Bandera|tamaño=15px|CHI}} [[Juan Covarrubias]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Cobreloa''' vs. Cobresal
+|-
+|{{fecha|22|10|1989}}
+|{{Bandera|tamaño=15px|ARG}} [[Ariel Bravo]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Deportes Iquique vs. '''Unión San Felipe'''
+|-
+|{{fecha|15|11|1989}}
+|{{Bandera|tamaño=15px|CHI}} [[Jaime Ramírez Manríquez|Jaime Ramírez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Unión Española''' vs Rangers
+|-
+|{{fecha|25|11|1989}}
+|{{Bandera|tamaño=15px|CHI}} [[Alejandro Bernal Gutiérrez|Alejandro Bernal]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Unión San Felipe''' vs. Deportes Valdivia
+|-
+|{{fecha|16|12|1989}}
+|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes La Serena''' vs. Deportes Valdivia
+|-
+|{{fecha|14|1|1990}}
+|{{bandera|tamaño=15px|CHI}} [[Rubén Ignacio Martínez Núñez|Rubén Martínez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Cobresal''' vs. Naval
+|-
+|{{fecha|24|1|1990}}
+|{{bandera|tamaño=15px|CHI}} [[Rubén Ignacio Martínez Núñez|Rubén Martínez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Cobresal''' vs. Deportes Iquique
+|-
+|{{fecha|7|2|1990}}
+|{{Bandera|tamaño=15px|CHI}} [[Rodrigo Barrera]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad Católica''' vs. Fernández Vial
+|}
+
+== Véase también ==
+* [[Copa Coca-Cola DIGEDER 1989]]
+* [[Copa de Invierno (Chile)|Copa de Invierno 1989]]
+* [[Segunda División de Chile 1989]]
+* [[Tercera División de Chile 1989]]
+
+== Bibliografía ==
+* {{cita libro | apellido = Mᴀʀíɴ Méɴᴅᴇᴢ | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile90.html Chile 1990]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1988]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1989
+| sucesor = [[Primera División de Chile 1990]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1989 de fútbol en Chile|1ra. division]]
+[[Categoría:Temporadas de la Primera División de Chile|1989]]
+[[Categoría:Fútbol en 1989]]

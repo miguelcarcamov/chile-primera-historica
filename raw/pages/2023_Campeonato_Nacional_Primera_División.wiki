@@ -1,0 +1,829 @@
+{{Infobox football league season
+|name= [[Liga de Primera|Campeonato Nacional]]
+|season= 2023
+|dates= 20 January – 9 December 2023
+|champions= [[Huachipato FC|Huachipato]] (3rd title)
+|relegated= [[Deportes Magallanes|Magallanes]]<br />[[Curicó Unido]]
+|matches= 240
+|goals= 654
+|continental_cup1= [[2024 Copa Libertadores|Copa Libertadores]]
+|continental_cup1_qualifiers= Huachipato<br />[[C.D. Cobresal|Cobresal]]<br />[[Colo-Colo]]<br />[[Club Deportivo Palestino|Palestino]]
+|continental_cup2= [[2024 Copa Sudamericana|Copa Sudamericana]]
+|continental_cup2_qualifiers= [[Coquimbo Unido]]<br />[[Everton de Viña del Mar|Everton]]<br />[[Club Deportivo Universidad Católica|Universidad Católica]]<br />[[Unión La Calera]]
+|top_goalscorer= [[Fernando Zampedri]] (17 goals)
+|biggest_home_win= Colo-Colo 6–0 Cobresal<br />(23 September)
+|biggest_away_win= Palestino 1–5 Cobresal<br />(14 April)
+|highest_scoring= [[Deportes Copiapó|Dep. Copiapó]] 2–5 Colo-Colo<br />(22 January)<br />U. Católica 5–2 Palestino<br />(25 February)<br />[[Ñublense]] 2–5 [[Audax Italiano]]<br />(24 April)<br />[[Club Universidad de Chile|U. de Chile]] 2–5 [[O'Higgins F.C.|O'Higgins]]<br />(7 August)<br />{{nowrap|Dep. Copiapó 4–3 [[Unión Española]]}}<br />(26 August)<br />Cobresal 3–4 Audax Italiano<br />(11 November)<br />Curicó Unido 3–4 Magallanes<br />(26 November)<br />Cobresal 4–3 U. de Chile<br />(3 December)
+|longest_winning_run =
+|longest_unbeaten_run =
+|longest_winless_run =
+|longest_losing_run =
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=1,362,187
+|average_attendance=5,676
+|prev_season= [[2022 Campeonato Nacional Primera División|2022]]
+|next_season= [[2024 Campeonato Nacional Primera División|2024]]
+}}
+
+The '''2023 Campeonato Nacional de la Primera División del Fútbol Profesional Chileno''', known as '''Campeonato Betsson 2023''' for sponsorship purposes until 15 October 2023,<ref>{{cite web|url=https://tntsports.cl/nacional/Campeonato-Betsson-ANFP-anuncia-el-nuevo-auspiciador-de-la-Primera-Division-20230118-0008.html|title=Campeonato Betsson: ANFP anuncia el nuevo auspiciador de la Primera División|trans-title=Campeonato Betsson: ANFP announces the new Primera División sponsor|language=es|publisher=[[TNT Sports (Chilean TV channel)|TNT Sports]]|date=18 January 2023|access-date=18 January 2023}} {{Dead link|date=September 2026 |bot=InternetArchiveBot }}</ref><ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/no-va-mas-la-anfp-termina-el-contrato-con-betsson/GYMIWRE3NZHILLKS2JI25NVOOQ/|title=No va más: Betsson termina el contrato con la ANFP|trans-title=It's no more: Betsson ends the contract with the ANFP|language=es|publisher=[[La Tercera]]|date=11 October 2023|access-date=19 October 2023}}</ref> was the 93rd season of the [[Liga de Primera|Campeonato Nacional]], [[Chile]]'s top-flight football league. The season began on 20 January and ended on 9 December 2023.<ref>{{cite web |url=https://redgol.cl/chile/Cuando-inicia-el-Campeonato-de-Nacional-2023-Futbol-chileno-20221130-0139.html |title=¿Cuándo comienza el Campeonato Nacional? Las fechas clave del fútbol chileno 2023 |trans-title=When is the Campeonato Nacional starting? The key dates of the 2023 Chilean football |language=es |publisher=RedGol |date=30 November 2022 |access-date=4 December 2022 |archive-url=https://web.archive.org/web/20221204233922/https://redgol.cl/chile/Cuando-inicia-el-Campeonato-de-Nacional-2023-Futbol-chileno-20221130-0139.html |archive-date=4 December 2022 |url-status=dead}}</ref>
+
+[[Huachipato FC|Huachipato]] were the champions, clinching their third league title on the final round of the season with a 2–0 win over [[Audax Italiano]] and a 1–0 defeat for [[C.D. Cobresal|Cobresal]] at the hands of [[Unión Española]] on 8 December 2023, regaining the title after 11 years and being the first team from outside Santiago to win the title since 2015.<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/huachipato-ruge-por-tercera-vez-aprovecha-el-tropiezo-de-cobresal-y-alcanza-la-gloria-maxima/RR2DCAI36BHQHJEPQ766BUBGEQ/|title=Huachipato es campeón por tercera vez: aprovecha el tropiezo de Cobresal y alcanza la gloria máxima|trans-title=Huachipato are champions for the third time: they take advantage of Cobresal's setback and achieve maximum glory|language=es|publisher=La Tercera|date=8 December 2023|access-date=8 December 2023}}</ref> [[Colo-Colo]] were the defending champions.
+
+==Teams==
+{{location map+ |Chile |float=right |width=300 |caption=Locations of the 2023 Chilean Primera División teams. |places=
+{{location map~ |Chile |lat=-26.25 |long=-69.616667 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[C.D. Cobresal|Cobresal]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-29.953056 |long=-71.343333 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|[[Coquimbo Unido]]}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-34.983333|long=-71.233333|label=<div style="font-size:80%;position:relative;left:-2px;top:5px">[[Curicó Unido]]</div> |position=right |mark=Arrows 12x12 nw.svg}}
+{{location map~ |Chile |lat=-27.366389 |long=-70.333056 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|[[Deportes Copiapó]]}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.014444 |long=-71.535 |label=<div style="font-size:80%;position:relative;left:3px;top:-3px">[[Everton de Viña del Mar|Everton]]</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Chile |lat=-36.755072|long=-73.107662|label=<div style="font-size:80%;position:relative;right:0px;top:0px">[[Huachipato FC|Huachipato]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-36.618056 |long=-72.1075 |label=<div style="font-size:80%;position:relative;right:0px;top:0px">[[Ñublense]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-34.177761|long=-70.737555|label=<div style="font-size:80%;position:relative;right:0px;top:0px">[[O'Higgins F.C.|O'Higgins]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{Location map~ |Chile |lat=-33.45|long=-70.666667|label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''Santiago'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-32.786667|long=-71.197222|label=<div style="font-size:80%;position:relative;right:2px;top:0px">{{nowrap|[[Unión La Calera]]}}</div> |position=right |mark=Arrows 12x12 w.svg}}
+}}
+{{location map+ |Chile Santiago |float=right |width=300 |caption=Locations of the 2023 Chilean Primera División teams – Santiago.|places=
+{{location map~ |Chile Santiago |lat=-33.54047|long=-70.57839|label=<div style="font-size:80%;position:relative;right:2px;top:0px">{{nowrap|[[Audax Italiano]]}}</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.505735|long=-70.606828|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Colo-Colo]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.594481|long=-70.690268|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Deportes Magallanes|Magallanes]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.521468|long=-70.673246|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Deportivo Palestino|Palestino]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.404242|long=-70.658943|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Unión Española]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.395954|long=-70.500507|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Deportivo Universidad Católica|U. Católica]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.464503|long=-70.610708|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Universidad de Chile|U. de Chile]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+}}
+16 teams took part in the league in this season: the top 14 teams from the [[2022 Chilean Primera División|2022 tournament]], plus the [[2022 Primera B de Chile|2022 Primera B]] champions [[Deportes Magallanes|Magallanes]] and the winners of the [[2022 Primera B de Chile#Promotion playoff|promotion play-off]] [[Deportes Copiapó]]. The promoted teams replaced [[Deportes La Serena]] and [[C.D. Antofagasta|Deportes Antofagasta]], who were relegated to Primera B at the end of the 2022 season.<ref>{{cite web|url=https://www.deportes13.cl/futbol-nacional/deportes-la-serena-desciende-a-primera-b-y-antofagasta-queda-pendiendo-de-un|title=Deportes La Serena desciende a Primera B y Antofagasta queda pendiendo de un milagro del Tribunal|trans-title=Deportes La Serena is relegated to Primera B and Antofagasta is pending on a miracle from the Court|publisher=D13|language=es|date=6 November 2022|accessdate=18 November 2022}}</ref><ref>{{cite web|url=https://www.antofagasta.tv/deportes/deportes-antofagasta-desciende-a-primera-b-tras-caer-ante-u-catolica/2022/11/06/636831b67aad87000e51c597|title=Deportes Antofagasta desciende a Primera B tras caer ante U. Católica|trans-title=Deportes Antofagasta is relegated to Primera B after losing to U. Católica|publisher=Antofagasta TV|language=es|date=6 November 2022|accessdate=18 November 2022}}</ref>
+
+===Stadia and locations===
+{| class="wikitable sortable"
+! Team
+! City
+! Stadium
+! Capacity
+|-
+|[[Audax Italiano]] || [[Santiago]] ([[La Florida, Chile|La Florida]]) || [[Estadio Bicentenario de La Florida|Bicentenario de La Florida]] || 12,000
+|-
+|[[C.D. Cobresal|Cobresal]] || [[El Salvador, Chile|El Salvador]] || [[Estadio El Cobre de El Salvador|El Cobre]] || 12,000
+|-
+|[[Colo-Colo]] || Santiago ([[Macul]]) || [[Estadio Monumental David Arellano|Monumental David Arellano]] || 47,347
+|-
+|[[Coquimbo Unido]] || [[Coquimbo]] || [[Estadio Municipal Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]] || 18,750
+|-
+|[[Curicó Unido]] ||[[Curicó]] || [[Estadio La Granja|La Granja]] || 8,278
+|-
+|[[Deportes Copiapó]] || [[Copiapó]] || [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]] || 8,000
+|-
+|[[Everton de Viña del Mar|Everton]] || [[Viña del Mar]] ||[[Estadio Sausalito|Sausalito]] || 22,360
+|-
+|[[Huachipato FC|Huachipato]] || [[Talcahuano]] || [[Estadio CAP|Huachipato-CAP Acero]] || 10,500
+|-
+|[[Deportes Magallanes|Magallanes]] || Santiago ([[San Bernardo, Chile|San Bernardo]]) || [[Estadio Municipal Luis Navarro Avilés|Luis Navarro Avilés]] || 3,500
+|-
+|[[Ñublense]] || [[Chillán]] || [[Estadio Municipal Nelson Oyarzún Arenas|Nelson Oyarzún Arenas]] || 12,000
+|-
+|[[O'Higgins F.C.|O'Higgins]] || [[Rancagua]] ||[[Estadio El Teniente|El Teniente]] || 13,849
+|-
+|[[Club Deportivo Palestino|Palestino]] || Santiago ([[La Cisterna]]) || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] || 8,000
+|-
+|[[Unión Española]] || Santiago [[Independencia, Chile|(Independencia]]) || [[Estadio Santa Laura|Santa Laura-Universidad SEK]] || 19,000
+|-
+|[[Unión La Calera]] || [[La Calera, Chile|La Calera]] || [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]] || 9,200
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || Santiago ([[Las Condes]]) || [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]{{efn-lr|Universidad Católica played their home matches at [[Estadio Santa Laura|Estadio Santa Laura-Universidad SEK]] in Santiago since Estadio San Carlos de Apoquindo was closed for remodeling works.<ref name=Stadiums>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/la-u-y-la-uc-aseguran-la-localia-en-el-estadio-santa-laura-para-la-temporada-2023/XFVA3TKPTRCAHF7NNVBEOSV2CY/|title=La U y la UC aseguran la localía en el estadio Santa Laura para la temporada 2023|trans-title=The U and UC secure Santa Laura stadium as their home venue for the 2023 season|language=es|publisher=La Tercera|date=3 January 2023|access-date=13 January 2023}}</ref>}} || 14,118
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || Santiago ([[Ñuñoa]]) || [[Estadio Nacional Julio Martínez Prádanos|Nacional Julio Martínez Prádanos]]{{efn-lr|Universidad de Chile played their home matches at Estadio Santa Laura-Universidad SEK in Santiago since Estadio Nacional Julio Martínez Prádanos was closed for remodeling works for the [[2023 Pan American Games]].<ref name=Stadiums/>}} || 48,665
+|}
+;Notes
+{{notelist-lr}}
+
+===Personnel and kits===
+{| class="wikitable sortable"
+! Team
+! Manager
+! Kit manufacturer
+! Sponsors
+|-
+| [[Audax Italiano]]
+| {{flagicon|CHI}} [[Francisco Arrué]]
+| [[Macron (sportswear)|Macron]]
+| Traverso
+|-
+| [[C.D. Cobresal|Cobresal]]
+| {{flagicon|CHI}} [[Gustavo Huerta]]
+| KS7
+| CSI, Pullman Bus
+|-
+| [[Colo-Colo]]
+| {{flagicon|BOL|football}} [[Gustavo Quinteros]]
+| [[Adidas]] 
+| Coolbet
+|-
+| [[Coquimbo Unido]]
+| {{flagicon|CHI}} [[Fernando Díaz (footballer)|Fernando Díaz]]
+| Siker
+| [[Betway]]
+|-
+| [[Curicó Unido]]
+| {{flagicon|CHI}} [[Miguel Riffo]] (caretaker)
+| OneFit
+| Multihogar
+|-
+| [[Deportes Copiapó]]
+| {{flagicon|CHI}} [[Ivo Basay]]
+| Claus-7
+| Kinross
+|-
+| [[Everton de Viña del Mar|Everton]]
+| {{flagicon|ARG}} [[Francisco Meneghini]]
+| Charly
+| [[Claro (company)|Claro]], Betway, MallMarina
+|-
+| [[Huachipato FC|Huachipato]]
+| {{flagicon|ARG}} [[Gustavo Álvarez]]
+| KS7
+| Novibet
+|-
+| [[Deportes Magallanes|Magallanes]]
+| {{flagicon|CHI}} [[Mario Salas (footballer)|Mario Salas]]
+| Siker
+| Novibet
+|-
+| [[Ñublense]]
+| {{flagicon|ARG}} [[Hernán Caputto]]
+| OneFit
+| Betway, [[IANSA (company)|IANSA]], Copelec
+|-
+| [[O'Higgins F.C.|O'Higgins]]
+| {{flagicon|ARG}} [[Juan Manuel Azconzábal]]
+| [[Joma]]
+| LatamWin
+|-
+| [[Club Deportivo Palestino|Palestino]]
+| {{flagicon|ARG}} [[Vitamina Sánchez|Pablo Sánchez]]
+| [[Capelli Sport]]
+| Bank of Palestine
+|-
+| [[Unión Española]]
+| {{flagicon|CHI}} [[Ronald Fuentes]]
+| [[Kappa (company)|Kappa]]
+| [[Universidad SEK]], Starken, [[SsangYong Motor|SsangYong]]
+|-
+| [[Unión La Calera]]
+| {{flagicon|ARG}} [[Martín Cicotello]]
+| Siker
+| Betway
+|-
+| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| {{flagicon|CHI}} [[Nicolás Núñez]]
+| [[Under Armour]]
+| [[Banco BICE|BICE]]
+|-
+| [[Club Universidad de Chile|Universidad de Chile]]
+| {{flagicon|ARG}} [[Mauricio Pellegrino]]
+| Adidas
+| Betano
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+|Unión La Calera
+|{{flagicon|ARG}} [[Federico Vilar]]
+|Mutual agreement
+|6 November 2022<ref>{{cite web|url=https://www.espn.cl/futbol/chile/nota/_/id/11162651/federico-vilar-confirmo-no-seguira-union-la-calera-proximo-ano-2023|title=Confirmado: Unión La Calera oficializó la salida de Federico Vilar|trans-title=Confirmed: Unión La Calera turned official the departure of Federico Vilar|publisher=[[ESPN]]|language=es|date=31 October 2022|accessdate=18 November 2022}}</ref>
+|rowspan=7|''Pre-season''
+|{{flagicon|ARG}} [[Gerardo Ameli]]
+|26 November 2022<ref>{{cite web|url=https://redgol.cl/chile/Union-La-Calera-confirma-al-argentino-Gerardo-Ameli-como-nuevo-entrenador-del-primer-equipo-20221124-0175.html|title=Unión La Calera confirma al argentino Gerardo Ameli como nuevo entrenador del primer equipo|trans-title=Unión La Calera confirm the Argentine Gerardo Ameli as new manager of the first team|publisher=Redgol|language=es|date=25 November 2022|accessdate=2 January 2023}}</ref>
+|-
+|Palestino
+|{{flagicon|ARG}} [[Gustavo Costas]]
+|Signed by [[Bolivia national football team|Bolivia]]
+|7 November 2022<ref>{{cite web|url=https://elmundo.com.bo/costas-deja-al-palestino-con-una-campana-equilibrada/|title=Costas deja al Palestino con una campaña "equilibrada"|trans-title=Costas leaves Palestino with a "balanced" campaign|publisher=[[El Mundo (Santa Cruz)|El Mundo]]|language=es|date=7 November 2022|accessdate=18 November 2022}}</ref>
+|{{flagicon|ARG}} [[Vitamina Sánchez|Pablo Sánchez]]
+|24 October 2022<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/palestino-anuncia-a-pablo-sanchez-como-su-tecnico-para-la-proxima-temporada/FPKEOO7F3RAWJPDMPUTQL3VWVY/|title=Palestino anuncia a Pablo Sánchez como su técnico para la próxima temporada|trans-title=Palestino announce Pablo Sánchez as their manager for the following season|publisher=[[La Tercera]]|language=es|date=24 October 2022|accessdate=18 November 2022}}</ref>
+|-
+|Universidad de Chile
+|{{flagicon|CHI}} [[Sebastián Miranda]]
+|Demoted to the youth setup
+|7 November 2022<ref>{{cite web|url=https://www.biobiochile.cl/noticias/deportes/futbol/universidad-de-chile/2022/11/07/la-u-tendra-nuevo-entrenador-para-el-2023-sebastian-miranda-no-seguira-al-frente-del-primer-equipo.shtml|title=La U tendrá nuevo entrenador para el 2023: Sebastián Miranda no seguirá al frente del primer equipo|trans-title=''La U'' will have a new manager for 2023: Sebastián Miranda will not continue at the helm of the first team|publisher=[[Radio Bío-Bío]]|language=es|date=7 November 2022|accessdate=18 November 2022}}</ref>
+|{{flagicon|ARG}} [[Mauricio Pellegrino]]
+|29 November 2022<ref>{{cite web|url=https://redgol.cl/udechile/Universidad-de-Chile-oficializa-al-argentino-Mauricio-Pellegrino-como-su-nuevo-DT-20221129-0073.html|title=¡Llega el nuevo DT azul! Universidad de Chile oficializa al argentino Mauricio Pellegrino|trans-title=The new ''blue'' manager arrives! Universidad de Chile turn official the Argentine Mauricio Pellegrino|publisher=RedGol|language=es|date=29 November 2022|accessdate=30 November 2022|archive-url=https://web.archive.org/web/20221130034204/https://redgol.cl/udechile/Universidad-de-Chile-oficializa-al-argentino-Mauricio-Pellegrino-como-su-nuevo-DT-20221129-0073.html|archive-date=30 November 2022|url-status=dead}}</ref>
+|-
+|O'Higgins
+|{{flagicon|ARG}} [[Mariano Soso]]
+|Mutual agreement
+|7 November 2022<ref>{{cite web|url=https://www.alairelibre.cl/noticias/deportes/futbol/ohiggins/mariano-soso-dejo-de-ser-el-tecnico-de-o-higgins/2022-11-07/114630.html|title=Mariano Soso dejó de ser el técnico de O'Higgins|trans-title=Mariano Soso ceased to be manager of O'Higgins|publisher=Al Aire Libre|language=es|date=7 November 2022|accessdate=18 November 2022}}</ref>
+|{{flagicon|ARG}} [[Pablo de Muner]]
+|25 November 2022<ref>{{cite web|url=https://www.adnradio.cl/futbol/2022/11/25/ohiggins-oficializa-a-pablo-de-muner-como-su-nuevo-director-tecnico-para-el-2023.html|title=O'Higgins oficializa a Pablo de Muner como su nuevo director técnico para el 2023|trans-title=O'Higgins make Pablo de Muner official as their new manager for 2023|publisher=ADN Radio|language=es|date=25 November 2022|access-date=26 November 2022}}</ref>
+|-
+|Audax Italiano
+|{{flagicon|CHI}} [[Juan José Ribera]]
+|End of contract
+|9 November 2022<ref>{{cite web|url=https://www.alairelibre.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-anuncio-la-partida-del-entrenador-juan-jose-ribera/2022-11-09/184323.html|title=Audax Italiano anunció la partida del entrenador Juan José Ribera|trans-title=Audax Italiano announced the departure of manager Juan José Ribera|publisher=Al Aire Libre|language=es|date=9 November 2022|accessdate=18 November 2022}}</ref>
+|{{flagicon|ARG}} [[Manuel Fernández (footballer, born 1983)|Manuel Fernández]]
+|14 November 2022<ref>{{cite web|url=https://www.adnradio.cl/futbol/2022/11/14/manuel-fernandez-sera-el-nuevo-entrenador-de-audax-italiano-para-2023.html|title=Manuel Fernández será el nuevo entrenador de Audax Italiano para 2023|trans-title=Manuel Fernández will be the new manager of Audax Italiano for 2023|publisher=[[ADN Radio Chile]]|language=es|date=14 November 2022|accessdate=18 November 2022}}</ref>
+|-
+|Huachipato
+|{{flagicon|CHI}} [[Mario Salas (football manager)|Mario Salas]]
+|Mutual agreement
+|10 November 2022<ref>{{cite web|url=https://redgol.cl/chile/Otro-caido-Huachipato-confirma-la-salida-de-Mario-Salas--20221110-0018.html|title=Otro caído: Huachipato confirma la salida de Mario Salas|trans-title=Another one down: Huachipato confirm the departure of Mario Salas|publisher=RedGol|language=es|date=10 November 2022|accessdate=18 November 2022}}</ref>
+|{{flagicon|ARG}} [[Gustavo Álvarez]]
+|15 November 2022<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/gustavo-alvarez-el-nuevo-tecnico-de-huachipato-busco-un-equipo-ambicioso-a-partir-de-manejar-la-pelota-y-atacar/H6BRBC6N6JGLRA6W2VKOY46SWU/|title=Gustavo Álvarez, el nuevo técnico de Huachipato: "Busco un equipo ambicioso a partir de manejar la pelota y atacar"|trans-title=Gustavo Álvarez, the new manager of Huachipato: "I seek an ambitious team from controlling the ball and attacking"|publisher=[[La Tercera]]|language=es|date=15 November 2022|accessdate=18 November 2022}}</ref>
+|-
+|Unión Española
+|{{flagicon|CHI}} [[Gustavo Canales]]
+|rowspan=2|Sacked
+|21 November 2022<ref>{{cite web|url=https://www.alairelibre.cl/noticias/deportes/futbol/union-espanola/union-espanola-oficializo-que-gustavo-canales-dejo-el-club/2022-11-21/143102.html|title=Unión Española oficializó que Gustavo Canales dejó el club|trans-title=Unión Española made official that Gustavo Canales left the club|publisher=AlAireLibre.cl|language=es|date=21 November 2022|access-date=22 November 2022}}</ref>
+|{{flagicon|CHI}} [[Ronald Fuentes]]
+|22 November 2022<ref>{{cite web|url=https://www.adnradio.cl/futbol/2022/11/22/regresa-a-santa-laura-ronald-fuentes-asume-como-nuevo-director-tecnico-de-union-espanola.html|title=Regresa a Santa Laura: Ronald Fuentes asume como nuevo director técnico de Unión Española|trans-title=He returns to Santa Laura: Ronald Fuentes takes over as new manager of Unión Española|publisher=ADN Radio|language=es|date=22 November 2022|access-date=22 November 2022}}</ref>
+|-
+|rowspan=2|Audax Italiano
+|{{flagicon|ARG}} [[Manuel Fernández (footballer, born 1983)|Manuel Fernández]]
+|17 April 2023<ref name=Audax>{{cite web|url=https://redgol.cl/chile/Manuel-Fernandez-despedido-de-Audax-Italiano-tras-caer-ante-U-de-Chile-y-es-el-primer-caido-20230417-0082.html|title=Audax Italiano despide a Fernández tras caída con la U y es el primer DT caído del torneo|trans-title=Audax Italiano sack Fernández after loss to the ''U'' and is the tournament's first fallen manager|publisher=RedGol|language=es|date=17 April 2023|access-date=17 April 2023}}</ref>
+|15th
+|{{flagicon|CHI}} [[José Antonio Calderón Bilbao|José Calderón]]{{efn-lr|name=CM|Caretaker manager.}}
+|17 April 2023<ref name=Audax/>
+|-
+|{{flagicon|CHI}} [[José Antonio Calderón Bilbao|José Calderón]]
+|End of caretaker spell
+|26 April 2023
+|13th
+|{{flagicon|ARG}} [[Luca Marcogiuseppe]]
+|26 April 2023<ref>{{cite web|url=https://www.adnradio.cl/futbol/2023/04/26/luca-marcogiuseppe-comienza-su-trabajo-en-audax-italiano.html|title=Con Canales y Bottinelli de ayudantes: Luca Marcogiuseppe comienza su trabajo en Audax Italiano|trans-title=With Canales and Bottinelli as assistants: Luca Marcogiuseppe begins his work at Audax Italiano|publisher=ADN Radio|language=es|date=26 April 2023|access-date=26 April 2023}}</ref>
+|-
+|Unión La Calera
+|{{flagicon|ARG}} [[Gerardo Ameli]]
+|Sacked
+|11 May 2023<ref name=ULC>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/el-segundo-dt-despedido-en-el-torneo-union-la-calera-anuncia-el-fin-del-ciclo-de-gerardo-ameli/HSK36BYYM5DVLLCAZZ3C2N5EOI/|title=El segundo DT despedido en el Torneo: Unión La Calera anuncia el fin del ciclo de Gerardo Ameli|trans-title=The second fired manager in the Tournament: Unión La Calera announce the end of Gerardo Ameli's cycle|publisher=La Tercera|language=es|date=11 May 2023|access-date=14 May 2023}}</ref>
+|11th
+|{{flagicon|CHI}} [[Carlos Galdames]]{{efn-lr|name=CM}}
+|11 May 2023<ref name=ULC/>
+|-
+|Magallanes
+|{{flagicon|CHI}} [[Nicolás Núñez]]
+|Resigned
+|13 May 2023<ref>{{cite web|url=https://www.emol.com/noticias/Deportes/2023/05/13/1094981/nicolas-nunez-renuncia-magallanes.html|title=Cae el tercer DT del Torneo del fútbol chileno: Nicolás Núñez se va de Magallanes|trans-title=The third manager of the Chilean football tournament is down: Nicolás Núñez leaves Magallanes|publisher=Emol|language=es|date=13 May 2023|access-date=14 May 2023}}</ref>
+|16th
+|{{flagicon|CHI}} [[Braulio Leal]]{{efn-lr|name=CM}}
+|15 May 2023<ref>{{cite web|url=https://www.alairelibre.cl/noticias/deportes/futbol/magallanes/magallanes-oficializo-a-braulio-leal-como-su-dt-interino-tras-la-salida/2023-05-15/191344.html|title=Magallanes oficializó a Braulio Leal como su DT interino tras la salida de Nicolás Núñez|trans-title=Magallanes turned Braulio Leal official as their interim manager following the departure of Nicolás Núñez|publisher=Al Aire Libre|language=es|date=15 May 2023|access-date=15 May 2023}}</ref>
+|-
+|Unión La Calera
+|{{flagicon|CHI}} [[Carlos Galdames]]
+|End of caretaker spell
+|17 May 2023
+|13th
+|{{flagicon|ARG}} [[Martín Cicotello]]
+|17 May 2023<ref>{{cite web|url=https://www.alairelibre.cl/noticias/deportes/futbol/union-la-calera/union-la-calera-anuncio-a-martin-cicotello-como-nuevo-director-tecnico/2023-05-17/185302.html|title=Unión La Calera anunció a Martín Cicotello como nuevo director técnico|trans-title=Unión La Calera announced Martín Cicotello as new manager|publisher=Al Aire Libre|language=es|date=17 May 2023|accessdate=18 May 2023}}</ref>
+|-
+|Curicó Unido
+|{{flagicon|CHI}} [[Damián Muñoz]]
+|Sacked
+|22 May 2023<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/el-cuarto-caido-del-torneo-curico-unido-oficializo-la-partida-de-damian-munoz-como-entrenador/QKSI2YDLRVE67FG6QXXN2UQAKY/|title=El cuarto caído del torneo: Curicó Unido oficializó la partida de Damián Muñoz como entrenador|trans-title=The tournament's fourth fallen one: Curicó Unido made official the departure of Damián Muñoz as manager|publisher=La Tercera|language=es|date=23 May 2023|access-date=5 June 2023}}</ref>
+|14th
+|{{flagicon|CHI}} [[Juan José Ribera]]
+|14 June 2023<ref>{{cite web|url=https://www.alairelibre.cl/noticias/deportes/futbol/curico-unido/curico-unido-anuncio-a-juan-jose-ribera-como-nuevo-tecnico/2023-06-14/123603.html|title=Curicó Unido anunció a Juan José Ribera como nuevo técnico|trans-title=Curicó Unido announced Juan José Ribera as new manager|publisher=Al Aire Libre|language=es|date=14 June 2023|access-date=15 June 2023}}</ref>
+|-
+|Magallanes
+|{{flagicon|CHI}} [[Braulio Leal]]
+|End of caretaker spell
+|26 May 2023
+|16th
+|{{flagicon|CHI}} [[Mario Salas (footballer)|Mario Salas]]
+|26 May 2023<ref>{{cite web|url=https://www.espn.com.ar/futbol/chile/nota/_/id/12111281/mario-salas-es-el-nuevo-entrenador-de-magallanes|title=Mario Salas es el nuevo entrenador de Magallanes|trans-title=Mario Salas is the new manager of Magallanes|publisher=[[ESPN]]|language=es|date=26 May 2023|accessdate=28 May 2023}}</ref>
+|-
+|rowspan=2|Universidad Católica
+|{{flagicon|ARG}} [[Ariel Holan]]
+|Sacked
+|17 July 2023<ref>{{cite web|url=https://www.adnradio.cl/futbol/2023/07/17/es-un-hecho-cruzados-decidio-terminar-el-contrato-de-ariel-holan-como-dt-de-la-uc.html|title=Es un hecho: Cruzados decidió terminar el contrato de Ariel Holan como DT de la UC|trans-title=It's a fact: Cruzados decided to terminate Ariel Holan's contract as ''UC'' manager|publisher=[[ADN Radio Chile|ADN Radio]]|language=es|date=17 July 2023|access-date=19 July 2023}}</ref>
+|8th
+|{{flagicon|CHI}} [[Rodrigo Valenzuela]]{{efn-lr|name=CM}}
+|18 July 2023<ref>{{cite web|url=https://redgol.cl/ucatolica/rodrigo-valenzuela-comienza-hoy-su-camino-como-dt-interino-de-universidad-catolica-20230718-RDG-61849.html|title=Rodrigo Valenzuela comienza hoy su camino como DT interino de Universidad Católica|trans-title=Rodrigo Valenzuela begins today his path as interim manager of Universidad Católica|publisher=RedGol|language=es|date=18 July 2023|access-date=19 July 2023}}</ref>
+|-
+|{{flagicon|CHI}} [[Rodrigo Valenzuela]]
+|End of caretaker spell
+|24 July 2023
+|7th
+|{{flagicon|CHI}} [[Nicolás Núñez]]
+|24 July 2023<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/el-regreso-del-hijo-prodigo-nicolas-nunez-es-el-nuevo-tecnico-de-la-uc/BFHCNF6LNBHDFBKSYZ2YU6DI7E/|title=El regreso del hijo pródigo: Nicolás Núñez es el nuevo técnico de la UC|trans-title=The return of the prodigal son: Nicolás Núñez is the ''UC''′s new manager|publisher=La Tercera|language=es|date=24 July 2023|access-date=25 July 2023}}</ref>
+|-
+|O'Higgins
+|{{flagicon|ARG}} [[Pablo de Muner]]
+|Resigned
+|28 July 2023<ref>{{cite web|url=https://www.alairelibre.cl/noticias/deportes/futbol/ohiggins/el-tecnico-pablo-de-muner-renuncio-a-o-higgins-tras-la-derrota-con/2023-07-28/203826.html|title=El técnico Pablo De Muner renunció a O'Higgins tras la derrota con Ñublense|trans-title=Manager Pablo De Muner resigned from O'Higgins following the defeat to Ñublense|publisher=Al Aire Libre|language=es|date=28 July 2023|access-date=28 July 2023}}</ref>
+|13th
+|{{flagicon|ARG}} [[Juan Manuel Azconzábal]]
+|3 August 2023<ref>{{cite web|url=https://www.alairelibre.cl/noticias/deportes/futbol/ohiggins/juan-manuel-azconzabal-fue-anunciado-como-dt-de-o-higgins/2023-08-03/151836.html|title=Juan Manuel Azconzábal fue anunciado como DT de O'Higgins|trans-title=Juan Manuel Azconzábal was announced as manager of O'Higgins|publisher=Al Aire Libre|language=es|date=3 August 2023|access-date=3 August 2023}}</ref>
+|-
+|Deportes Copiapó
+|{{flagicon|ARG}} [[Héctor Almandoz]]
+|Mutual agreement
+|1 August 2023<ref>{{cite web|url=https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2023/08/01/deportes-copiapo-cesa-al-tecnico-hector-almandoz.shtml|title=Colista del torneo se queda sin DT: Deportes Copiapó cesa al técnico Héctor Almandoz|trans-title=Tournament's bottom-placed team end up without manager: Deportes Copiapó dismiss manager Héctor Almandoz|publisher=Radio Bío-Bío|language=es|date=1 August 2023|access-date=1 August 2023}}</ref>
+|16th
+|{{flagicon|CHI}} [[Ivo Basay]]
+|1 August 2023<ref>{{cite web|url=https://www.encancha.cl/futbol-chileno/primera/2023/08/01/un-viejo-conocido-de-colo-colo-copiapo-encontro-en-tiempo-record-a-su-nuevo-dt/|title=Un viejo conocido de Colo Colo: Copiapó encontró en tiempo récord a su nuevo DT|trans-title=An old acquaintance of Colo Colo: Copiapó found their new manager in record time|publisher=En Cancha|language=es|date=1 August 2023|access-date=1 August 2023}}</ref>
+|-
+|Audax Italiano
+|{{flagicon|ARG}} [[Luca Marcogiuseppe]]
+|Resigned
+|4 September 2023<ref>{{cite web|url=https://www.emol.com/noticias/Deportes/2023/09/04/1106159/luca-marcogiuseppe-audax-italiano-renuncia.html|title=Luca Marcogiuseppe renunció a la banca de Audax Italiano por malos resultados|trans-title=Luca Marcogiuseppe resigned from Audax Italiano's bench for poor results|publisher=[[El Mercurio|Emol]]|language=es|date=4 September 2023|access-date=5 September 2023}}</ref>
+|13th
+|{{flagicon|CHI}} [[Francisco Arrué]]
+|15 September 2023<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/francisco-arrue-asume-la-banca-de-audax-italiano/LTMN77BSEZH43DNMCMIVBHS5AQ/|title=Francisco Arrué asume la banca de Audax Italiano|trans-title=Francisco Arrué takes over the bench of Audax Italiano|publisher=La Tercera|language=es|date=15 September 2023|access-date=15 September 2023}}</ref>
+|-
+|Ñublense
+|{{flagicon|CHI}} [[Jaime García (football manager)|Jaime García]]
+|Mutual agreement
+|4 September 2023<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/se-acaba-un-proceso-de-cuatro-anos-nublense-anuncia-la-salida-de-jaime-garcia/T3U2RLHGOVFHBCAXTIUYXWW3OY/|title=Se acaba un proceso de cuatro años: Ñublense anuncia la salida de Jaime García|trans-title=A four-year process ends: Ñublense announce the departure of Jaime García|publisher=La Tercera|language=es|date=4 September 2023|access-date=5 September 2023}}</ref>
+|12th
+|{{flagicon|ARG}} [[Hernán Caputto]]
+|15 September 2023<ref>{{cite web|url=https://tntsports.cl/nacional/Nublense-presento-a-Hernan-Caputto-como-su-nuevo-director-tecnico-20230915-0024.html|title=Ñublense presentó a Hernán Caputto como su nuevo director técnico|trans-title=Ñublense presented Hernán Caputto as their new manager|publisher=TNT Sports|language=es|date=15 September 2023|access-date=15 September 2023}}</ref>
+|-
+|Curicó Unido
+|{{flagicon|CHI}} [[Juan José Ribera]]
+|Resigned
+|23 September 2023<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/juan-jose-ribera-renuncia-al-banco-de-curico-unido/TBPACNMCEZATNNGO25WNFE2XKQ/|title=Juan José Ribera renuncia al banco de Curicó Unido|trans-title=Juan José Ribera resigns from the bench of Curicó Unido|publisher=La Tercera|language=es|date=23 September 2023|access-date=1 October 2023}}</ref>
+|16th
+|{{flagicon|CHI}} [[Miguel Riffo]]{{efn-lr|name=CM}}
+|25 September 2023<ref>{{cite web|url=https://redgol.cl/chile/curico-hace-oficial-llegada-de-miguel-riffo-como-dt-interino-para-zafar-del-descenso-20230925-RDG-139139.html|title=Curicó hace oficial llegada de Miguel Riffo como DT interino para zafar del descenso|trans-title=Curicó turn official the arrival of Miguel Riffo as interim manager to avoid relegation|publisher=RedGol|language=es|date=25 September 2023|access-date=1 October 2023}}</ref>
+|}
+;Notes
+{{notelist-lr}}
+
+==Standings==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://campeonatochileno.cl/estadisticas/campeonato-planvital ANFP], [https://www.soccerway.com/chile/liga-de-primera-2023/standings/ Soccerway]
+
+<!-- Update team positions here -->
+|team_order=HUA, CSL, CC, PAL, COQ, EVE, UC, ULC, UCH, UE, OHI, ÑUB, AUD, CDC, MAG, CUR
+
+<!-- Update team qualifications here (defined below) -->
+|result1=CLGS |result2=CLGS |result3=CL2S |result4=CL2S |result5=CS |result6=CS |result7=CS |result8=CS |result15=R |result16=R
+
+<!-- Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter) -->
+|update=complete
+|win_AUD=10|draw_AUD=5 |loss_AUD=15|gf_AUD=36|ga_AUD=43
+|win_CSL=16|draw_CSL=8 |loss_CSL=6 |gf_CSL=56|ga_CSL=39
+|win_CC=15 |draw_CC=9  |loss_CC=6  |gf_CC=45 |ga_CC=29
+|win_COQ=14|draw_COQ=5 |loss_COQ=11|gf_COQ=43|ga_COQ=42
+|win_CUR=6 |draw_CUR=5 |loss_CUR=19|gf_CUR=30|ga_CUR=58|status_CUR=R
+|win_CDC=8 |draw_CDC=10|loss_CDC=12|gf_CDC=32|ga_CDC=45
+|win_EVE=13|draw_EVE=6 |loss_EVE=11|gf_EVE=42|ga_EVE=39
+|win_HUA=17|draw_HUA=6 |loss_HUA=7 |gf_HUA=48|ga_HUA=30|status_HUA=C
+|win_MAG=8 |draw_MAG=5 |loss_MAG=17|gf_MAG=36|ga_MAG=49|status_MAG=R
+|win_ÑUB=9 |draw_ÑUB=8 |loss_ÑUB=13|gf_ÑUB=33|ga_ÑUB=39
+|win_OHI=9 |draw_OHI=8 |loss_OHI=13|gf_OHI=37|ga_OHI=39
+|win_PAL=14|draw_PAL=7 |loss_PAL=9 |gf_PAL=46|ga_PAL=40
+|win_UE=10 |draw_UE=9  |loss_UE=11 |gf_UE=40 |ga_UE=36
+|win_ULC=10|draw_ULC=11|loss_ULC=9 |gf_ULC=42|ga_ULC=41
+|win_UC=11 |draw_UC=9  |loss_UC=10 |gf_UC=48 |ga_UC=43
+|win_UCH=11|draw_UCH=7 |loss_UCH=12|gf_UCH=40|ga_UCH=42
+
+|adjust_points_CC=-3|note_CC=Colo-Colo were deducted three points as punishment for failing to submit evidence of salary payments to the coaching staff in December 2023.<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/tribunal-de-disciplina-de-la-anfp-sanciona-a-colo-colo-con-la-perdida-de-puntos-por-no-acreditar-pago-de-remuneraciones/LFWUNC7OWJCHFJU752LNLIEYZM/|title=Tribunal de Disciplina de la ANFP sanciona a Colo Colo con la pérdida de puntos por no acreditar pago de remuneraciones|trans-title=ANFP's Court of Discipline sanctions Colo Colo with points deduction for not proving payment of salaries|publisher=La Tercera|language=es|date=19 February 2024|access-date=19 February 2024}}</ref>
+
+<!-- Team definitions (wikilinks in table) -->
+|name_AUD=[[Audax Italiano]]
+|name_CSL=[[C.D. Cobresal|Cobresal]]
+|name_CC=[[Colo-Colo]]
+|name_COQ=[[Coquimbo Unido]]
+|name_CUR=[[Curicó Unido]]
+|name_CDC=[[Deportes Copiapó]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato FC|Huachipato]]
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|name_ÑUB=[[Ñublense]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_UE=[[Unión Española]]
+|name_ULC=[[Unión La Calera]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+<!-- Table settings and rules -->
+|show_limit=5
+|class_rules=1) Points, 2) Playoff game (only if needed to decide championship between two teams), 3) Goal difference, 4) Matches won, 5) Goals for, 6) Away goals for, 7) Red cards, 8) Yellow cards, 9) Drawing of lots.
+
+<!-- Qualification column definitions -->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for [[2024 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_CL2S=green2 |text_CL2S={{nowrap|Qualification for [[2024 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CS=blue1    |text_CS=Qualification for [[2024 Copa Sudamericana#First stage|Copa Sudamericana first stage]]
+|col_R=red1      |text_R=Relegation to [[Primera B de Chile|Primera B]]
+|status_text_X=Assured of Copa Sudamericana, but may still qualify for Copa Libertadores
+|note_res_CL2S=Since the [[2023 Copa Chile]] champions Colo-Colo qualified for the Copa Libertadores on league performance and the runners-up Magallanes were relegated, the berth allocated to the Copa Chile champions was transferred to the league's fourth-placed team.
+}}</onlyinclude>
+
+==Results==
+{{#invoke:Sports results|main
+|update=complete
+|source=[https://campeonatochileno.cl/programacion/0/primera-division ANFP], [https://www.soccerway.com/chile/liga-de-primera-2023/fixtures/ Soccerway]
+|matches_style=FBR
+
+|team1=AUD |team2=CSL |team3=CC |team4=COQ |team5=CUR |team6=CDC |team7=EVE |team8=HUA |team9=MAG |team10=ÑUB |team11=OHI |team12=PAL |team13=UE |team14=ULC |team15=UC |team16=UCH
+
+|name_AUD=[[Audax Italiano]]
+|name_CSL=[[C.D. Cobresal|Cobresal]]
+|name_CC=[[Colo-Colo]]
+|name_COQ=[[Coquimbo Unido]]
+|name_CUR=[[Curicó Unido]]
+|name_CDC=[[Deportes Copiapó]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato FC|Huachipato]]
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|name_ÑUB=[[Ñublense]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_UE=[[Unión Española]]
+|name_ULC=[[Unión La Calera]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH={{nowrap|[[Club Universidad de Chile|Universidad de Chile]]}}
+
+|match_AUD_CSL=1–0
+|match_AUD_CC=0–1
+|match_AUD_COQ=1–1
+|match_AUD_CUR=3–0
+|match_AUD_CDC=3–0
+|match_AUD_EVE=0–1
+|match_AUD_HUA=1–0
+|match_AUD_MAG=0–2
+|match_AUD_ÑUB=1–0
+|match_AUD_OHI=2–2
+|match_AUD_PAL=0–3
+|match_AUD_UE=1–1
+|match_AUD_ULC=2–1
+|match_AUD_UC=1–2
+|match_AUD_UCH=1–2
+
+|match_CSL_AUD=3–4
+|match_CSL_CC=3–1
+|match_CSL_COQ=3–2
+|match_CSL_CUR=2–0
+|match_CSL_CDC=1–0
+|match_CSL_EVE=3–2
+|match_CSL_HUA=2–0
+|match_CSL_MAG=3–1
+|match_CSL_ÑUB=1–1
+|match_CSL_OHI=1–0
+|match_CSL_PAL=2–1
+|match_CSL_UE=0–0
+|match_CSL_ULC=3–1
+|match_CSL_UC=2–2
+|match_CSL_UCH=4–3
+
+|match_CC_AUD=2–1
+|match_CC_CSL=6–0
+|match_CC_COQ=2–3
+|match_CC_CUR=0–1
+|match_CC_CDC=1–1
+|match_CC_EVE=1–1
+|match_CC_HUA=3–1
+|match_CC_MAG=2–0
+|match_CC_ÑUB=1–0
+|match_CC_OHI=2–0
+|match_CC_PAL=3–1
+|match_CC_UE=0–2
+|match_CC_ULC=2–0
+|match_CC_UC=[[Colo Colo–Universidad Católica rivalry|2–1]]
+|match_CC_UCH=[[Chilean Superclásico|0–0]]
+
+|match_COQ_AUD=3–1
+|match_COQ_CSL=0–3{{efn|name=fn1|Match awarded 3–0 to Cobresal due to Coquimbo Unido fielding an ineligible player. It had originally ended with a 2–1 win for Coquimbo Unido.<ref>{{cite web |url=https://www.adnradio.cl/futbol/2023/05/05/tribunal-de-disciplina-ratifica-sentencia-contra-coquimbo-unido-y-cobresal-es-el-nuevo-lider-del-campeonato-nacional.html|title=Tribunal de Disciplina ratifica sentencia contra Coquimbo Unido y Cobresal es el nuevo líder del Campeonato Nacional|trans-title=Court of Discipline upholds sentence against Coquimbo Unido and Cobresal is the Campeonato Nacional's new leader|publisher=ADN Radio|language=es|date=5 May 2023|access-date=6 May 2023}}</ref>}}
+|match_COQ_CC=2–2
+|match_COQ_CUR=1–0
+|match_COQ_CDC=1–0
+|match_COQ_EVE=0–2
+|match_COQ_HUA=1–2
+|match_COQ_MAG=1–0
+|match_COQ_ÑUB=1–3
+|match_COQ_OHI=2–1
+|match_COQ_PAL=1–1
+|match_COQ_UE=3–1
+|match_COQ_ULC=1–2
+|match_COQ_UC=2–1
+|match_COQ_UCH=2–1
+
+|match_CUR_AUD=2–1
+|match_CUR_CSL=1–2
+|match_CUR_CC=0–1
+|match_CUR_COQ=1–0
+|match_CUR_CDC=1–2
+|match_CUR_EVE=2–3
+|match_CUR_HUA=1–3
+|match_CUR_MAG=3–4
+|match_CUR_ÑUB=0–3
+|match_CUR_OHI=1–3
+|match_CUR_PAL=0–1
+|match_CUR_UE=0–1
+|match_CUR_ULC=0–3
+|match_CUR_UC=2–0
+|match_CUR_UCH=1–3
+
+|match_CDC_AUD=1–0
+|match_CDC_CSL=0–3
+|match_CDC_CC=2–5
+|match_CDC_COQ=1–0
+|match_CDC_CUR=1–1
+|match_CDC_EVE=2–0
+|match_CDC_HUA=1–1
+|match_CDC_MAG=2–1
+|match_CDC_ÑUB=1–1
+|match_CDC_OHI=2–2
+|match_CDC_PAL=1–3
+|match_CDC_UE=4–3
+|match_CDC_ULC=0–0
+|match_CDC_UC=1–4
+|match_CDC_UCH=3–1
+
+|match_EVE_AUD=3–1
+|match_EVE_CSL=2–2
+|match_EVE_CC=1–2
+|match_EVE_COQ=2–0
+|match_EVE_CUR=1–1
+|match_EVE_CDC=2–1
+|match_EVE_HUA=1–2
+|match_EVE_MAG=2–0
+|match_EVE_ÑUB=1–0
+|match_EVE_OHI=0–2
+|match_EVE_PAL=2–2
+|match_EVE_UE=1–0
+|match_EVE_ULC=1–2
+|match_EVE_UC=0–3
+|match_EVE_UCH=1–2
+
+|match_HUA_AUD=2–0
+|match_HUA_CSL=2–1
+|match_HUA_CC=0–1
+|match_HUA_COQ=2–2
+|match_HUA_CUR=3–0
+|match_HUA_CDC=1–0
+|match_HUA_EVE=3–0
+|match_HUA_MAG=1–1
+|match_HUA_ÑUB=2–0
+|match_HUA_OHI=2–0
+|match_HUA_PAL=2–2
+|match_HUA_UE=1–0
+|match_HUA_ULC=2–3
+|match_HUA_UC=1–1
+|match_HUA_UCH=1–2
+
+|match_MAG_AUD=1–2
+|match_MAG_CSL=2–1
+|match_MAG_CC=1–2
+|match_MAG_COQ=2–3
+|match_MAG_CUR=1–2
+|match_MAG_CDC=0–2
+|match_MAG_EVE=1–4
+|match_MAG_HUA=1–1
+|match_MAG_ÑUB=1–1
+|match_MAG_OHI=0–1
+|match_MAG_PAL=2–0
+|match_MAG_UE=1–0
+|match_MAG_ULC=1–1
+|match_MAG_UC=1–1
+|match_MAG_UCH=2–1
+
+|match_ÑUB_AUD=2–5
+|match_ÑUB_CSL=1–2
+|match_ÑUB_CC=0–0
+|match_ÑUB_COQ=1–3
+|match_ÑUB_CUR=1–2
+|match_ÑUB_CDC=1–0
+|match_ÑUB_EVE=1–0
+|match_ÑUB_HUA=0–1
+|match_ÑUB_MAG=3–2
+|match_ÑUB_OHI=2–1
+|match_ÑUB_PAL=1–1
+|match_ÑUB_UE=0–1
+|match_ÑUB_ULC=1–1
+|match_ÑUB_UC=1–2
+|match_ÑUB_UCH=1–1
+
+|match_OHI_AUD=2–1
+|match_OHI_CSL=0–0
+|match_OHI_CC=5–1
+|match_OHI_COQ=0–2
+|match_OHI_CUR=2–2
+|match_OHI_CDC=1–1
+|match_OHI_EVE=1–1
+|match_OHI_HUA=0–1
+|match_OHI_MAG=1–2
+|match_OHI_ÑUB=1–2
+|match_OHI_PAL=0–1
+|match_OHI_UE=1–1
+|match_OHI_ULC=0–1
+|match_OHI_UC=0–3
+|match_OHI_UCH=0–1
+
+|match_PAL_AUD=1–1
+|match_PAL_CSL=1–5
+|match_PAL_CC=1–0
+|match_PAL_COQ=1–1
+|match_PAL_CUR=4–0
+|match_PAL_CDC=2–0
+|match_PAL_EVE=0–2
+|match_PAL_HUA=2–1
+|match_PAL_MAG=3–2
+|match_PAL_ÑUB=1–2
+|match_PAL_OHI=0–1
+|match_PAL_UE=2–1
+|match_PAL_ULC=1–1
+|match_PAL_UC=3–0
+|match_PAL_UCH=2–0
+
+|match_UE_AUD=3–0
+|match_UE_CSL=1–0
+|match_UE_CC=1–1
+|match_UE_COQ=2–0
+|match_UE_CUR=2–2
+|match_UE_CDC=3–0
+|match_UE_EVE=1–1
+|match_UE_HUA=0–1
+|match_UE_MAG=1–2
+|match_UE_ÑUB=0–1
+|match_UE_OHI=3–3
+|match_UE_PAL=2–0
+|match_UE_ULC=3–2
+|match_UE_UC=2–2
+|match_UE_UCH=3–0
+
+|match_ULC_AUD=0–0
+|match_ULC_CSL=1–1
+|match_ULC_CC=0–0
+|match_ULC_COQ=1–2
+|match_ULC_CUR=3–2
+|match_ULC_CDC=1–1
+|match_ULC_EVE=3–2
+|match_ULC_HUA=2–4
+|match_ULC_MAG=2–1
+|match_ULC_ÑUB=1–1
+|match_ULC_OHI=0–1
+|match_ULC_PAL=2–3
+|match_ULC_UE=4–0
+|match_ULC_UC=0–3
+|match_ULC_UCH=2–1
+
+|match_UC_AUD=0–2
+|match_UC_CSL=3–3
+|match_UC_CC=[[Colo Colo–Universidad Católica rivalry|0–0]]
+|match_UC_COQ=2–1
+|match_UC_CUR=3–1
+|match_UC_CDC=2–2
+|match_UC_EVE=0–1
+|match_UC_HUA=1–2
+|match_UC_MAG=1–0
+|match_UC_ÑUB=2–1
+|match_UC_OHI=0–1
+|match_UC_PAL=5–2
+|match_UC_UE=2–2
+|match_UC_ULC=1–1
+|match_UC_UCH=[[Clásico Universitario|1–3]]
+
+|match_UCH_AUD=2–0
+|match_UCH_CSL=0–0
+|match_UCH_CC=[[Chilean Superclásico|1–1]]
+|match_UCH_COQ=1–2
+|match_UCH_CUR=1–1
+|match_UCH_CDC=0–0
+|match_UCH_EVE=1–2
+|match_UCH_HUA=1–3
+|match_UCH_MAG=2–1
+|match_UCH_ÑUB=3–1
+|match_UCH_OHI=2–5
+|match_UCH_PAL=0–1
+|match_UCH_UE=1–0
+|match_UCH_ULC=1–1
+|match_UCH_UC=[[Clásico Universitario|3–0]]
+}}
+{{notelist}}
+
+==Top scorers==
+{| class="wikitable" border="1"
+|-
+! Rank
+! Player
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|ARG}} [[Fernando Zampedri]]
+|Universidad Católica
+| align=center | 17
+|-
+| align=center | 2
+|{{flagicon|ARG}} [[Rodrigo Holgado]]
+|Coquimbo Unido
+| align=center | 16
+|-
+| align=center | 3
+|{{flagicon|CHI}} [[Patricio Rubio]]
+|Ñublense
+| align=center | 15
+|-
+| align=center | 4
+|{{flagicon|ARG}} [[Leandro Garate]]
+|Unión Española
+| align=center | 14
+|-
+| align=center | 5
+|{{flagicon|CHI}} [[Alexander Aravena]]
+|Universidad Católica
+| align=center | 13
+|-
+| rowspan=2 align=center | 6
+|{{flagicon|PAR}} [[Cris Martínez]]
+|Huachipato
+| rowspan=2 align=center | 12
+|-
+|{{flagicon|ARG}} [[Sebastián Sáez]]
+|Everton
+|-
+| align=center | 8
+|{{flagicon|URU}} [[Rodrigo Piñeiro]]
+|Unión Española
+| align=center | 11
+|-
+| rowspan=5 align=center | 9
+|{{flagicon|CHI}} [[Misael Dávila]]
+|Palestino
+| rowspan=5 align=center | 10
+|-
+|{{flagicon|ARG}} [[Leandro Fernández (footballer, born 1991)|Leandro Fernández]]
+|Universidad de Chile
+|-
+|{{flagicon|ARG}} [[Gastón Lezcano]]
+|Cobresal
+|-
+|{{flagicon|ARG}} [[Gonzalo Sosa]]
+|Audax Italiano
+|-
+|{{flagicon|PAN}} [[Cecilio Waterman]]
+|Cobresal
+|}
+
+<small>Source: [https://www.soccerway.com/chile/liga-de-primera-2023/standings/ Soccerway]</small>
+
+==Attendances==
+
+Source:<ref>{{Cite web | title=Informe de Estadio Seguro da cuenta del aumento del público asistente a los recintos deportivos nacionales - La Tercera | url=https://www.latercera.com/el-deportivo/noticia/informe-de-estadio-seguro-da-cuenta-del-aumento-del-publico-asistente-a-los-recintos-deportivos-nacionales/OUTOBT6LARERPAIXFE3BNPGT3Q/ | access-date=2026-09-01 | website=www.latercera.com}}</ref>
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || Colo-Colo || 34,400
+|-
+| 2 || Universidad de Chile || 12,140
+|-
+| 3 || Universidad Católica || 6,684
+|-
+| 4 || Coquimbo Unido || 6,717
+|-
+| 5 || O'Higgins || 6,361
+|-
+| 6 || Everton || 6,441
+|-
+| 7 || Curicó Unido || 4,083
+|-
+| 8 || Huachipato || 4,320
+|-
+| 9 || Ñublense || 5,354
+|-
+| 10 || Unión Española || 3,766
+|-
+| 11 || Deportes Copiapó || 4,822
+|-
+| 12 || Audax Italiano || 3,228
+|-
+| 13 || Magallanes || 2,625
+|-
+| 14 || Unión La Calera || 2,622
+|-
+| 15 || Palestino || 2,079
+|-
+| 16 || Cobresal || 1,083
+|}
+
+==See also==
+*[[2023 Primera B de Chile]]
+*[[2023 Copa Chile]] 
+*[[2023 Supercopa de Chile]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://campeonatochileno.cl/campeonato-planvital Primera División on ANFP's website] {{in lang|es}}
+
+{{Chilean Primera División}}
+{{2023 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2023 Campeonato Nacional season}}
+[[Category:2023 in South American football leagues|Chile]]
+[[Category:2023 in Chilean football|1]]
+[[Category:Primera División de Chile seasons]]

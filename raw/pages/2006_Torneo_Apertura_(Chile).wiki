@@ -1,0 +1,739 @@
+{{Infobox football league season
+| name               = [[Chilean Primera División|Campeonato Nacional Apertura]] Copa Banco del Estado
+| dates              = 27 January – 2 July 2006
+| image              = 
+| image_size         = 
+| season             = 2006
+| champions          = [[Colo-Colo]] <br> 24th title
+| relegated          = 
+| continental_cup1   = [[2007 Copa Libertadores]]
+| continental_cup1_qualifiers = [[Colo-Colo]]
+| continental_cup2   = [[2006 Copa Sudamericana]]
+| continental_cup2_qualifiers = [[Colo-Colo]]<br>[[Huachipato]]
+| top_goalscorer     = [[Humberto Suazo]]<br /><small>(19 goals)</small>
+| biggest_home_win   = [[Colo-Colo]] 7–2 [[Rangers de Talca|Rangers]]<br /><small>(2 April)</small>
+| biggest_away_win   = [[CD Palestino|Palestino]] 1–5 [[Deportes Puerto Montt]]<br /><small>(31 March)</small>
+| highest_scoring    = 
+| highest_attendance = 61,000<br/>[[Colo-Colo]] 0–1 [[Club Universidad de Chile|Universidad de Chile]]<br /><small>(2 July)</small>
+| total_attendance   = 1,094,440
+| average_attendance = 5,852
+| matches            = 187
+| goals              = 571
+| prev_season = [[2005 Torneo Clausura (Chile)|2005–C]]
+| next_season = [[2006 Torneo Clausura (Chile)|2006–C]]
+}}
+
+The '''2006 Campeonato Nacional Apertura Copa Banco del Estado'''  was the 79th [[Chilean Primera División|Chilean League top flight]], in which [[Colo-Colo]] won its 24th league title after beating [[Club Universidad de Chile|Universidad de Chile]] on penalties, in the finals.
+
+==Qualifying stage==
+
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Deportes Antofagasta|ANT]]</small>!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Cobreloa|CLO]]</small>!!width="30"|<small>[[Cobresal|CSA]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Coquimbo Unido|COQ]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Huachipato|HUA]]</small>!!width="30"|<small>[[Deportes La Serena|LSE]]</small>!!width="30"|<small>[[O'Higgins F.C.|OHI]]</small>!!width="30"|<small>[[C.D. Palestino|PAL]]</small>!!width="30"|<small>[[Deportes Puerto Montt|PMO]]</small>!!width="30"|<small>[[Rangers de Talca|RAN]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[C.D. Universidad de Concepción|UCO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Deportes Antofagasta|Antofagasta]]</small>
+|bgcolor="#CCCCCC"|
+|1–1
+|1–1
+|3–1
+|
+|
+|
+|
+|
+|1–2
+|3–1
+|
+|
+|1–1
+|
+|0–1
+|
+|3–0
+|2–1
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|
+|bgcolor="#CCCCCC"|
+|
+|
+|1–3
+|
+|3–0
+|
+|3–2
+|3–0
+|2–2
+|
+|
+|
+|0–0
+|
+|1–2
+|1–1
+|
+|-
+!<small>[[Cobreloa]]</small>
+|
+|0–1
+|bgcolor="#CCCCCC"|
+|
+|
+|3–1
+|
+|
+|2–2
+|
+|
+|2–1
+|5–1
+|
+|2–3
+|2–1
+|
+|1–0
+|
+|-
+!<small>[[Cobresal]]</small>
+|
+|2–4
+|2–4
+|bgcolor="#CCCCCC"|
+|
+|2–0
+|0–0
+|1–2
+|
+|
+|4–0
+|3–2
+|
+|
+|
+|3–3
+|
+|
+|2–1
+|-
+!<small>[[Colo-Colo]]</small>
+|3–0
+|
+|2–0
+|3–0
+|bgcolor="#CCCCCC"|
+|5–1
+|5–3
+|0–2
+|
+|
+|
+|
+|7–2
+|
+|2–3
+|
+|
+|
+|5–0
+|-
+!<small>[[Coquimbo Unido|Coquimbo]]</small>
+|0–1
+|0–1
+|
+|
+|
+|bgcolor="#CCCCCC"|
+|
+|2–2
+|
+|2–1
+|
+|
+|0–0
+|1–1
+|1–1
+|0–0
+|1–1
+|1–1
+|
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|2–0
+|
+|0–2
+|
+|
+|1–0
+|bgcolor="#CCCCCC"|
+|
+|
+|0–2
+|1–1
+|
+|
+|
+|1–0
+|1–1
+|1–2
+|
+|2–0
+|-
+!<small>[[Huachipato]]</small>
+|2–0
+|1–3
+|4–2
+|
+|
+|
+|2–0
+|bgcolor="#CCCCCC"|
+|
+|0–0
+|1–0
+|3–2
+|
+|3–1
+|1–2
+|2–0
+|
+|
+|
+|-
+!<small>[[Deportes La Serena|La Serena]]</small>
+|3–1
+|
+|
+|1–1
+|3–3
+|2–2
+|2–2
+|1–2
+|bgcolor="#CCCCCC"|
+|
+|
+|
+|
+|
+|
+|
+|1–1
+|3–0
+|2–1
+|-
+!<small>[[O'Higgins F.C.|O'Higgins]]</small>
+|
+|
+|0–3
+|0–1
+|1–3
+|
+|
+|
+|3–2
+|bgcolor="#CCCCCC"|
+|0–0
+|1–1
+|2–0
+|
+|2–2
+|
+|0–2
+|1–3
+|
+|-
+!<small>[[C.D. Palestino|Palestino]]</small>
+|
+|
+|0–2
+|
+|1–4
+|3–1
+|
+|
+|1–2
+|
+|bgcolor="#CCCCCC"|
+|1–5
+|2–2
+|1–0
+|0–1
+|
+|
+|
+|3–0
+|-
+!<small>[[Deportes Puerto Montt|Puerto Montt]]</small>
+|3–3
+|0–3
+|
+|
+|0–1
+|0–1
+|1–1
+|
+|2–3
+|
+|
+|bgcolor="#CCCCCC"|
+|4–1
+|3–1
+|
+|
+|
+|
+|4–0
+|-
+!<small>[[Rangers de Talca|Rangers]]</small>
+|2–2
+|3–0
+|
+|1–2
+|
+|
+|2–0
+|1–3
+|1–0
+|
+|
+|
+|bgcolor="#CCCCCC"|
+|
+|
+|1–2
+|
+|1–3
+|
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|
+|1–2
+|1–1
+|1–1
+|0–3
+|
+|1–3
+|
+|2–2
+|0–3
+|
+|
+|4–3
+|bgcolor="#CCCCCC"|
+|1–0
+|
+|
+|0–0
+|
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|5–2
+|
+|
+|2–0
+|
+|
+|
+|
+|2–0
+|
+|
+|1–1
+|2–1
+|
+|bgcolor="#CCCCCC"|
+|0–2
+|
+|2–1
+|0–2
+|-
+!<small>[[Club Universidad de Chile|U. Chile]]</small>
+|
+|2–2
+|
+|
+|1–3
+|
+|
+|
+|2–1
+|2–2
+|2–1
+|2–1
+|
+|2–0
+|
+|bgcolor="#CCCCCC"|
+|2–1
+|1–0
+|
+|-
+!<small>[[C.D. Universidad de Concepción|U. Concepción]]</small>
+|2–2
+|
+|1–0
+|2–1
+|3–2
+|
+|
+|2–2
+|
+|
+|3–2
+|2–2
+|1–3
+|1–0
+|1–1
+|
+|bgcolor="#CCCCCC"|
+|
+|
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|
+|
+|
+|3–0
+|1–0
+|
+|3–3
+|1–0
+|
+|
+|2–3
+|3–1
+|
+|
+|
+|
+|1–0
+|bgcolor="#CCCCCC"|
+|1–0
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|
+|1–2
+|3–0
+|
+|
+|2–1
+|
+|1–0
+|
+|0–0
+|
+|
+|1–1
+|2–0
+|
+|0–1
+|1–4
+|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Group standings===
+
+====Group A====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group A
+|res_col_header=Q
+
+|team1=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team4=CSL|name_CSL=[[Cobresal]]
+|team5=SAW|name_SAW=[[Santiago Wanderers]]
+|win_UCO=9|draw_UCO=6|loss_UCO=3|gf_UCO=31|ga_UCO=23
+|win_AUD=9|draw_AUD=5|loss_AUD=4|gf_AUD=32|ga_AUD=22
+|win_UCA=9|draw_UCA=5|loss_UCA=4|gf_UCA=27|ga_UCA=20
+|win_CSL=6|draw_CSL=4|loss_CSL=8|gf_CSL=26|ga_CSL=32
+|win_SAW=5|draw_SAW=2|loss_SAW=11|gf_SAW=16|ga_SAW=30
+
+|col_QP=#CCFFCC|text_QP=Qualify to the [[#Playoffs|playoffs]]
+|result1=QP|result2=QP
+|col_QPM=#FFFFCC|text_QPM=Qualify to the [[#Repechaje|repechaje]]
+|result3=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+====Group B====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group B
+|res_col_header=Q
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=SER|name_SER=[[Deportes La Serena|La Serena]]
+|team3=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team4=COQ|name_COQ=[[Coquimbo Unido]]
+|team5=SAM|name_SAM=[[Santiago Morning]]
+|win_UCH=10|draw_UCH=5|loss_UCH=3|gf_UCH=27|ga_UCH=20
+|win_SER=5|draw_SER=7|loss_SER=6|gf_SER=32|ga_SER=31
+|win_EVE=5|draw_EVE=6|loss_EVE=7|gf_EVE=20|ga_EVE=27
+|win_COQ=3|draw_COQ=8|loss_COQ=7|gf_COQ=16|ga_COQ=26
+|win_SAM=2|draw_SAM=6|loss_SAM=10|gf_SAM=15|ga_SAM=31
+
+|col_QP=#CCFFCC|text_QP=Qualify to the [[#Playoffs|playoffs]]
+|result1=QP
+|col_QPM=#FFFFCC|text_QPM=Qualify to the [[#Repechaje|repechaje]]
+|result2=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+====Group C====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group C
+|res_col_header=Q
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=CLA|name_CLA=[[Cobreloa]]
+|team3=UES|name_UES=[[Unión Española]]
+|team4=ANT|name_ANT=[[Deportes Antofagasta]]
+|team5=PMO|name_PMO=[[Deportes Puerto Montt]]
+|win_COL=13|draw_COL=1|loss_COL=4|gf_COL=54|ga_COL=22
+|win_CLA=9|draw_CLA=3|loss_CLA=6|gf_CLA=32|ga_CLA=24
+|win_UES=8|draw_UES=4|loss_UES=6|gf_UES=24|ga_UES=21
+|win_ANT=5|draw_ANT=6|loss_ANT=7|gf_ANT=26|ga_ANT=31
+|win_PMO=4|draw_PMO=5|loss_PMO=9|gf_PMO=33|ga_PMO=32
+
+|col_QP=#CCFFCC|text_QP=Qualify to the [[#Playoffs|playoffs]]
+|result1=QP|result2=QP
+|col_QPM=#FFFFCC|text_QPM=Qualify to the [[#Repechaje|repechaje]]
+|result3=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+====Group D====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group D
+|res_col_header=Q
+
+|team1=HUA|name_HUA=[[Huachipato]]
+|team2=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team3=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team4=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|win_HUA=11|draw_HUA=3|loss_HUA=4|gf_HUA=32|ga_HUA=19
+|win_OHI=5|draw_OHI=6|loss_OHI=7|gf_OHI=26|ga_OHI=31
+|win_PAL=4|draw_PAL=4|loss_PAL=10|gf_PAL=22|ga_PAL=35
+|win_RAN=4|draw_RAN=4|loss_RAN=10|gf_RAN=26|ga_RAN=40
+
+|col_QP=#CCFFCC|text_QP=Qualify to the [[#Playoffs|playoffs]]
+|result1=QP
+|col_QPM=#FFFFCC|text_QPM=Qualify to the [[#Repechaje|repechaje]]
+|result2=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+====Repechaje====
+{| class="wikitable" width=65% 
+|- 
+!width=6%|Match 
+!width=30%|Home
+!width=30%|Visitor
+!width=12%|Result
+|-
+|1
+|'''[[Unión Española]]''' '''*'''
+|[[Deportes La Serena]]
+|2–2
+|-
+|2
+|'''[[Club Deportivo Universidad Católica|Universidad Católica]]''' '''*'''
+|[[O'Higgins F.C.|O'Higgins]]
+|1–1
+|}
+<small>'''*''' both teams qualified due to better position in the Regular season</small>
+
+===Aggregate table===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Aggregate table
+|res_col_header=Q
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=HUA|name_HUA=[[Huachipato]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team5=AUD|name_AUD=[[Audax Italiano]]
+|team6=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team7=CLA|name_CLA=[[Cobreloa]]
+|team8=UES|name_UES=[[Unión Española]]
+|team9=SER|name_SER=[[Deportes La Serena]]
+|team10=CSL|name_CSL=[[Cobresal]]
+|team11=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team12=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team13=ANT|name_ANT=[[Deportes Antofagasta]]
+|team14=PMO|name_PMO=[[Deportes Puerto Montt]]
+|team15=COQ|name_COQ=[[Coquimbo Unido]]
+|team16=SAW|name_SAW=[[Santiago Wanderers]]
+|team17=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team18=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team19=SAM|name_SAM=[[Santiago Morning]]
+|win_COL=13|draw_COL=1|loss_COL=4|gf_COL=54|ga_COL=22
+|win_HUA=11|draw_HUA=3|loss_HUA=4|gf_HUA=32|ga_HUA=19
+|win_UCH=10|draw_UCH=5|loss_UCH=3|gf_UCH=27|ga_UCH=20
+|win_UCO=9|draw_UCO=6|loss_UCO=3|gf_UCO=31|ga_UCO=23
+|win_AUD=9|draw_AUD=5|loss_AUD=4|gf_AUD=32|ga_AUD=22
+|win_UCA=9|draw_UCA=5|loss_UCA=4|gf_UCA=27|ga_UCA=20
+|win_CLA=9|draw_CLA=3|loss_CLA=6|gf_CLA=32|ga_CLA=24
+|win_UES=8|draw_UES=4|loss_UES=6|gf_UES=24|ga_UES=21
+|win_SER=5|draw_SER=7|loss_SER=6|gf_SER=32|ga_SER=31
+|win_CSL=6|draw_CSL=4|loss_CSL=8|gf_CSL=26|ga_CSL=32
+|win_OHI=5|draw_OHI=6|loss_OHI=7|gf_OHI=26|ga_OHI=31
+|win_EVE=5|draw_EVE=6|loss_EVE=7|gf_EVE=20|ga_EVE=27
+|win_ANT=5|draw_ANT=6|loss_ANT=7|gf_ANT=26|ga_ANT=31
+|win_PMO=4|draw_PMO=5|loss_PMO=9|gf_PMO=33|ga_PMO=32
+|win_COQ=3|draw_COQ=8|loss_COQ=7|gf_COQ=16|ga_COQ=26
+|win_SAW=5|draw_SAW=2|loss_SAW=11|gf_SAW=16|ga_SAW=30
+|win_PAL=4|draw_PAL=4|loss_PAL=10|gf_PAL=22|ga_PAL=35
+|win_RAN=4|draw_RAN=4|loss_RAN=10|gf_RAN=26|ga_RAN=40
+|win_SAM=2|draw_SAM=6|loss_SAM=10|gf_SAM=15|ga_SAM=31
+
+|col_CSFS=#CCFFCC|text_CSFS=[[2011 Copa Sudamericana|Copa Sudamericana First Stage]]
+|result1=CSFS
+|col_CSPS=#CCFFCC|text_CSPS=[[2011 Copa Sudamericana|Copa Sudamericana Preliminary Stage]]
+|result2=CSPS
+|update=complete|source=
+}}</onlyinclude>
+
+==Playoffs==
+{{8TeamBracket-2Leg
+|RD1=Quarterfinals
+|RD2=Semifinals
+|RD3=Finals
+|RD1-team1= '''[[Huachipato]]'''
+|RD1-seed1= 2
+|RD1-score1-1= 1
+|RD1-score1-2= 4
+|RD1-score1-agg= '''5'''
+|RD1-team2= [[Cobreloa]]
+|RD1-seed2= 7
+|RD1-score2-1= 3
+|RD1-score2-2= 0
+|RD1-score2-agg= '''3'''
+|RD1-team3= '''[[Club Universidad de Chile|Universidad de Chile]]'''
+|RD1-seed3= 3
+|RD1-score3-1= 2
+|RD1-score3-2= 3
+|RD1-score3-agg= '''5'''
+|RD1-team4= '''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|RD1-seed4= 5
+|RD1-score4-1= 2
+|RD1-score4-2= 1
+|RD1-score4-agg= '''3'''
+|RD1-team5= '''[[C.D. Universidad de Concepción|U. de Concepción]]'''
+|RD1-seed5= 4
+|RD1-score5-1= 2
+|RD1-score5-2= 2
+|RD1-score5-agg= '''4'''
+|RD1-team6= [[Audax Italiano]]
+|RD1-seed6= 5
+|RD1-score6-1= 1
+|RD1-score6-2= 0
+|RD1-score6-agg= '''1'''
+|RD1-team7= '''[[Colo-Colo]]'''
+|RD1-seed7= 1
+|RD1-score7-1= 4
+|RD1-score7-2= 5
+|RD1-score7-agg= '''9'''
+|RD1-team8= [[Unión Española]]
+|RD1-seed8= 8
+|RD1-score8-1= 0
+|RD1-score8-2= 0
+|RD1-score8-agg= '''0'''
+
+|RD2-team1= [[Huachipato]]
+|RD2-seed1= 2
+|RD2-score1-1= 1
+|RD2-score1-2= 2
+|RD2-score1-agg= '''3'''
+|RD2-team2= '''[[Club Universidad de Chile|Universidad de Chile]]'''
+|RD2-seed2= 3
+|RD2-score2-1= 6
+|RD2-score2-2= 2
+|RD2-score2-agg= '''8'''
+|RD2-team3= [[C.D. Universidad de Concepción|U. de Concepción]]
+|RD2-seed3= 4
+|RD2-score3-1= 3
+|RD2-score3-2= 0
+|RD2-score3-agg= '''3'''
+|RD2-team4= '''[[Colo-Colo]]'''
+|RD2-seed4= 1
+|RD2-score4-1= 4
+|RD2-score4-2= 2
+|RD2-score4-agg= '''6'''
+|RD3-team1= [[Club Universidad de Chile|Universidad de Chile]]
+|RD3-seed1= 3
+|RD3-score1-1=1
+|RD3-score1-2=1
+|RD3-score1-agg='''2''' (2)
+|RD3-team2= '''[[Colo-Colo]]'''
+|RD3-seed2= 1
+|RD3-score2-1=2
+|RD3-score2-2=0
+|RD3-score2-agg='''2''' (4)
+}}
+
+{{winners||2006 Apertura winners|[[Colo-Colo]]|24th}}
+
+==Top goalscorers==
+{| class="wikitable" style="text-align:center"
+|-
+! Rank 
+! Player 
+! Club 
+! Goals
+|-
+|1
+|align="left"| {{flagicon|CHI}} [[Humberto Suazo]]
+|align="left"| [[Colo-Colo]]
+| 19
+|-
+|2
+|align="left"| {{flagicon|CHI}} [[Matías Fernández (footballer, born 1986)|Matías Fernández]]
+|align="left"| [[Colo-Colo]]
+| 14
+|-
+|rowspan="2"|3
+|align="left"| {{flagicon|CHI}} [[Juan Quiroga (footballer, born 1973)|Juan Quiroga]]
+|align="left"| [[Cobresal]]
+|rowspan="2"|13
+|-
+|align="left"| {{flagicon|CHI}} [[Leonardo Monje]]
+|align="left"| [[Deportes Puerto Montt]]
+|-
+|rowspan="2"|4
+|align="left"| {{flagicon|CHI}} [[Rodrigo Millar]] 
+|align="left"| [[Huachipato]]
+|rowspan="2"|12
+|-
+|align="left"| {{flagicon|CHI}} [[Héctor Mancilla]] 
+|align="left"| [[Colo-Colo]]
+|-
+|5
+|align="left"| {{flagicon|COL}} [[Herly Alcázar]] 
+|align="left"| [[Club Universidad de Chile|Universidad de Chile]]
+| 11
+|-
+|rowspan="2"|6
+|align="left"| {{flagicon|ARG}} [[José Luis Díaz]]
+|align="left"| [[Cobreloa]]
+|rowspan="2"|10
+|-
+|align="left"| {{flagicon|CHI}} [[Carlos Villanueva (Chilean footballer)|Carlos Villanueva]]
+|align="left"| [[Audax Italiano]]
+|-
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesc/chile06.html RSSSF Chile 2006]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:2006 Apertura}}
+[[Category:Primera División de Chile seasons]]
+[[Category:2006 in South American football leagues|Chile]]
+[[Category:2006 in Chilean football|Prim]]

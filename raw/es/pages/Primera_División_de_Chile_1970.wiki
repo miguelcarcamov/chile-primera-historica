@@ -1,0 +1,574 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1970
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = {{fecha|5|4|1970}}
+|fecha de cierre = {{fecha|27|1|1971}}
+|edición = 38.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' (10)
+|subcampeón = [[Unión Española]]
+|participantes = 18 equipos
+|partidos = 340
+|goles = 968 (2,85 goles por partido)
+|goleador = {{bandera|CHI|tamaño=15px}} [[Osvaldo Castro]] ([[Club Social y de Deportes Concepción|Deportes Concepción]]) (36 goles)
+|torneo1 = [[Copa Libertadores 1971|Copa Libertadores]]
+|clasificado1 = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]<br>[[Unión Española]]
+|descendidos = [[Club Deportivo Palestino|Palestino]]
+|anterior = [[Primera División de Chile 1969|1969]]
+|actual = 1970
+|siguiente = [[Primera División de Chile 1971|1971]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1970''' fue el torneo disputado en la 38.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]], con la participación de 18 equipos.
+
+El torneo se dividió en dos zonas basadas en un criterio geográfico: Metropolitano (8 equipos. 7 de Santiago y 1 de Rancagua) y Provincial (10 equipos del resto del país). Los 5 primeros de cada zona clasifican con puntos extras para el Torneo Nacional.
+
+El campeón fue [[Colo-Colo]] que logró su décimo campeonato, luego de 7 años de sequía
+
+Esta edición fue la primera en transmitirse por televisión por el canal [[Televisión Nacional de Chile]].
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1970|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|{{abbr|'''Rep.'''|Repechaje}}
+|'''[[Club de Deportes Santiago Morning|Santiago Morning]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1969|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club de Deportes Lota Schwager|Lota Schwager]]
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px bisection vertical White HEX-0033CC.svg}} [[Club de Deportes Antofagasta|Antofagasta Portuario]]
+|[[Antofagasta]]
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|[[Concepción (Chile)|Concepción]]
+|-
+|{{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Bianco e Verde.svg}} [[Club de Deportes Temuco|Green Cross-Temuco]]
+|[[Temuco]]
+|-
+|{{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]]
+|[[Talcahuano]]
+|-
+|{{flagbdr|600px Bianco Rosso Nero Verde e Bianco.png}} [[Club de Deportes Lota Schwager|Lota Schwager]]
+|[[Coronel (Chile)|Coronel]]
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-FF0000 White.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]]
+|[[La Calera (Chile)|La Calera]]
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Primera fase ==
+=== Torneo Metropolitano ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile70.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_UNI=[[Unión Española]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=3|empates_AUD=4|perdidos_AUD=7|gf_AUD=18|gc_AUD=27
+|ganados_COL=6|empates_COL=3|perdidos_COL=5|gf_COL=20|gc_COL=16
+|ganados_MAG=2|empates_MAG=3|perdidos_MAG=9|gf_MAG=12|gc_MAG=27
+|ganados_OHI=3|empates_OHI=6|perdidos_OHI=5|gf_OHI=19|gc_OHI=21
+|ganados_PAL=4|empates_PAL=3|perdidos_PAL=7|gf_PAL=21|gc_PAL=27
+|ganados_UNI=10|empates_UNI=2|perdidos_UNI=2|gf_UNI=23|gc_UNI=10
+|ganados_UCA=9|empates_UCA=2|perdidos_UCA=3|gf_UCA=30|gc_UCA=18
+|ganados_UCH=4|empates_UCH=7|perdidos_UCH=3|gf_UCH=28|gc_UCH=25
+
+|orden_equipo= UNI, UCA, COL, UCH, OHI, PAL, AUD, MAG
+
+|encabezado_notas=Clasificación
+|color_A=verde2|texto_A=+5 puntos para el [[#Torneo Nacional|Torneo Nacional]] y [[Copa Francisco Candelori]]
+|color_B=verde3|texto_B=+4 puntos para el [[#Torneo Nacional|Torneo Nacional]]
+|color_C=verde3|texto_C=+3 puntos para el [[#Torneo Nacional|Torneo Nacional]]
+|color_D=verde3|texto_D=+2 puntos para el [[#Torneo Nacional|Torneo Nacional]]
+|color_E=verde3|texto_E=+1 punto para el [[#Torneo Nacional|Torneo Nacional]]
+
+|resultado1=A|resultado2=B|resultado3=C|resultado4=D|resultado5=E
+}}
+
+=== Torneo Provincial ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile70.html RSSSF]
+|puntos_ganado=2
+
+|nombre_ANT=[[Club de Deportes Antofagasta|Antofagasta Portuario]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_LOT=[[Club de Deportes Lota Schwager|Lota Schwager]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+
+|ganados_ANT=6|empates_ANT=7|perdidos_ANT=5|gf_ANT=19|gc_ANT=19
+|ganados_EVE=6|empates_EVE=7|perdidos_EVE=5|gf_EVE=26|gc_EVE=24
+|ganados_CON=9|empates_CON=5|perdidos_CON=4|gf_CON=35|gc_CON=24
+|ganados_SER=7|empates_SER=6|perdidos_SER=5|gf_SER=23|gc_SER=20
+|ganados_GRE=8|empates_GRE=6|perdidos_GRE=4|gf_GRE=34|gc_GRE=24
+|ganados_HUA=8|empates_HUA=4|perdidos_HUA=6|gf_HUA=29|gc_HUA=22
+|ganados_LOT=6|empates_LOT=5|perdidos_LOT=7|gf_LOT=29|gc_LOT=25
+|ganados_RAN=6|empates_RAN=4|perdidos_RAN=8|gf_RAN=22|gc_RAN=24
+|ganados_SWA=5|empates_SWA=4|perdidos_SWA=9|gf_SWA=19|gc_SWA=34
+|ganados_ULC=2|empates_ULC=6|perdidos_ULC=10|gf_ULC=23|gc_ULC=43
+
+|orden_equipo= CON, GRE, HUA, SER, EVE, ANT, LOT, RAN, SWA, ULC
+
+|encabezado_notas=Clasificación
+|color_A=verde2|texto_A=+5 puntos para el [[#Torneo Nacional|Torneo Nacional]] y [[Copa Francisco Candelori]]
+|color_B=verde3|texto_B=+4 puntos para el [[#Torneo Nacional|Torneo Nacional]]
+|color_C=verde3|texto_C=+3 puntos para el [[#Torneo Nacional|Torneo Nacional]]
+|color_D=verde3|texto_D=+2 puntos para el [[#Torneo Nacional|Torneo Nacional]]
+|color_E=verde3|texto_E=+1 punto para el [[#Torneo Nacional|Torneo Nacional]]
+
+|resultado1=A|resultado2=B|resultado3=C|resultado4=D|resultado5=E
+}}
+
+== Torneo Nacional ==
+=== Serie A ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile70.html RSSSF]
+|puntos_ganado=2
+
+|nombre_ANT=[[Club de Deportes Antofagasta|Antofagasta Portuario]]
+|nombre_AUD=[[Audax Italiano]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_LOT=[[Club de Deportes Lota Schwager|Lota Schwager]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_ANT=3|empates_ANT=7|perdidos_ANT=8|gf_ANT=15|gc_ANT=26
+|ganados_AUD=7|empates_AUD=2|perdidos_AUD=9|gf_AUD=18|gc_AUD=21
+|ganados_CON=6|empates_CON=7|perdidos_CON=5|gf_CON=23|gc_CON=20
+|ganados_HUA=5|empates_HUA=6|perdidos_HUA=7|gf_HUA=27|gc_HUA=25
+|ganados_LOT=9|empates_LOT=6|perdidos_LOT=3|gf_LOT=21|gc_LOT=13
+|ganados_OHI=7|empates_OHI=5|perdidos_OHI=6|gf_OHI=23|gc_OHI=21
+|ganados_ULC=1|empates_ULC=8|perdidos_ULC=9|gf_ULC=18|gc_ULC=37
+|ganados_UCA=10|empates_UCA=2|perdidos_UCA=6|gf_UCA=32|gc_UCA=27
+|ganados_UCH=8|empates_UCH=5|perdidos_UCH=5|gf_UCH=18|gc_UCH=12
+
+|orden_equipo= UCA, LOT, CON, UCH, OHI, HUA, AUD, ANT, ULC
+
+|ajustar_puntos_CON=+5
+|ajustar_puntos_UCA=+4
+|ajustar_puntos_HUA=+3
+|ajustar_puntos_UCH=+2
+|ajustar_puntos_OHI=+1
+
+|hth_CON=5 puntos de bonificación por posición en el Torneo Provincial.
+|hth_UCA=4 puntos de bonificación por posición en el Torneo Metropolitano.
+|hth_HUA=3 puntos de bonificación por posición en el Torneo Provincial.
+|hth_UCH=2 puntos de bonificación por posición en el Torneo Metropolitano.
+|hth_OHI=1 punto de bonificación por posición en el Torneo Metropolitano.
+
+|encabezado_notas=Clasificación
+|color_L=verde3|texto_L=[[#Liguilla por el campeonato|Liguilla por el campeonato]]
+|color_D=rojo1|texto_D=[[#Repechaje por el descenso|Repechaje por el descenso]]
+
+|resultado1=L|resultado2=L|resultado3=L|resultado9=D
+}}
+
+=== Serie A ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile70.html RSSSF]
+|puntos_ganado=2
+
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_COL=7|empates_COL=6|perdidos_COL=5|gf_COL=26|gc_COL=23
+|ganados_SER=5|empates_SER=4|perdidos_SER=9|gf_SER=16|gc_SER=28
+|ganados_EVE=11|empates_EVE=3|perdidos_EVE=4|gf_EVE=34|gc_EVE=22
+|ganados_GRE=6|empates_GRE=6|perdidos_GRE=6|gf_GRE=24|gc_GRE=21
+|ganados_MAG=6|empates_MAG=5|perdidos_MAG=7|gf_MAG=29|gc_MAG=30
+|ganados_PAL=3|empates_PAL=7|perdidos_PAL=8|gf_PAL=26|gc_PAL=30
+|ganados_RAN=5|empates_RAN=5|perdidos_RAN=8|gf_RAN=23|gc_RAN=28
+|ganados_SWA=6|empates_SWA=3|perdidos_SWA=9|gf_SWA=20|gc_SWA=29
+|ganados_UNI=10|empates_UNI=7|perdidos_UNI=1|gf_UNI=35|gc_UNI=18
+
+|orden_equipo= UNI, EVE, COL, GRE, MAG, SER, RAN, SWA, PAL
+
+|ajustar_puntos_UNI=+5
+|ajustar_puntos_GRE=+4
+|ajustar_puntos_COL=+3
+|ajustar_puntos_SER=+2
+|ajustar_puntos_EVE=+1
+
+|hth_UNI=5 puntos de bonificación por posición en el Torneo Metropolitano.
+|hth_GRE=4 puntos de bonificación por posición en el Torneo Provincial.
+|hth_COL=3 puntos de bonificación por posición en el Torneo Metropolitano.
+|hth_SER=2 puntos de bonificación por posición en el Torneo Provincial.
+|hth_EVE=1 punto de bonificación por posición en el Torneo Provincial.
+
+|encabezado_notas=Clasificación
+|color_L=verde3|texto_L=[[#Liguilla por el campeonato|Liguilla por el campeonato]]
+|color_D=rojo1|texto_D=[[#Repechaje por el descenso|Repechaje por el descenso]]
+
+|resultado1=L|resultado2=L|resultado3=L|resultado9=D
+}}
+
+== Liguilla por el campeonato ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile70.html RSSSF]
+|puntos_ganado=2
+
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_LOT=[[Club de Deportes Lota Schwager|Lota Schwager]]
+|nombre_UNI=[[Unión Española]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_COL=6|empates_COL=0|perdidos_COL=1|gf_COL=19|gc_COL=9
+|ganados_CON=3|empates_CON=1|perdidos_CON=3|gf_CON=13|gc_CON=13
+|ganados_EVE=3|empates_EVE=0|perdidos_EVE=4|gf_EVE=11|gc_EVE=11
+|ganados_GRE=0|empates_GRE=0|perdidos_GRE=7|gf_GRE=5|gc_GRE=18
+|ganados_LOT=1|empates_LOT=1|perdidos_LOT=5|gf_LOT=8|gc_LOT=17
+|ganados_UNI=6|empates_UNI=0|perdidos_UNI=1|gf_UNI=17|gc_UNI=5
+|ganados_UCA=4|empates_UCA=0|perdidos_UCA=3|gf_UCA=13|gc_UCA=16
+|ganados_UCH=4|empates_UCH=0|perdidos_UCH=3|gf_UCH=11|gc_UCH=8
+
+|orden_equipo= UNI, COL, UCH, UCA, CON, EVE, LOT, GRE
+
+|encabezado_notas=Clasificación
+|color_L=amarillo1|texto_L=[[#Final|Final]] y [[Copa Libertadores 1971|Copa Libertadores]]
+
+|resultado1=L|resultado2=L
+}}
+
+=== Final ===
+{{Ficha partido de fútbol
+|NOMBRE LOCAL = {{tc negro|Club Social y Deportivo Colo-Colo|Colo-Colo}}
+|NOMBRE VISITA = {{tc negro|Unión Española}}
+|RESULTADO LOCAL = 2
+|RESULTADO VISITA = 1
+|BANDERA LOCAL = Bianco e Nero.svg
+|BANDERA VISITA = 600px solid HEX-FF0000.svg
+|JORNADA =
+|LUGAR = {{tc negro|Estadio Nacional Julio Martínez Prádanos|Estadio Nacional}}, {{tc negro|Santiago de Chile|Santiago}}
+|FECHA = {{fecha|27|1|1971}}
+|ASISTENTES = 71{{esd}}335
+|ARBITRO CENTRAL = {{Bandera|Chile|tamaño=18px}} Pedro Reyes
+|TACTICA LOCAL = 4-2-4
+|NUM LOCAL 1 = &nbsp;
+|JUGADOR LOCAL 1 = {{Bandera|Chile|tamaño=18px}} [[Manuel Araya Díaz|Manuel Araya]]
+|NUM LOCAL 2 = &nbsp;
+|JUGADOR LOCAL 2 = {{Bandera|Chile|tamaño=18px}} [[Aldo Valentini]]
+|NUM LOCAL 3 = &nbsp;
+|JUGADOR LOCAL 3 = {{Bandera|Chile|tamaño=18px}} [[Leonel Herrera Rojas|Leonel Herrera]]
+|NUM LOCAL 4 = &nbsp;
+|JUGADOR LOCAL 4 = {{Bandera|Chile|tamaño=18px}} [[Rafael González Córdova|Rafael González]]
+|NUM LOCAL 5 = &nbsp;
+|JUGADOR LOCAL 5 = {{Bandera|Chile|tamaño=18px}} [[Gerardo Castañeda]]
+|NUM LOCAL 6 = &nbsp;
+|JUGADOR LOCAL 6 = {{Bandera|Chile|tamaño=18px}} [[Sergio Ramírez Maulen|Sergio Ramírez]]
+|NUM LOCAL 7 = &nbsp;
+|JUGADOR LOCAL 7 = {{Bandera|Chile|tamaño=18px}} [[Humberto Cruz]]
+|NUM LOCAL 8 = &nbsp;
+|JUGADOR LOCAL 8 = {{Bandera|Chile|tamaño=18px}} [[Juan Carlos Gangas]]
+|MIN CAMBIO LOCAL 8 = 46
+|NUM LOCAL 9 = &nbsp;
+|JUGADOR LOCAL 9 = {{Bandera|Chile|tamaño=18px}} [[Víctor Zelada]]
+|NUM LOCAL 10 = &nbsp;
+|JUGADOR LOCAL 10 = {{Bandera|Brasil|tamaño=18px}} [[Elson Beyruth]]
+|NUM LOCAL 11 = &nbsp;
+|JUGADOR LOCAL 11 = {{Bandera|Chile|tamaño=18px}} [[Leonel Sánchez]]
+|D.T. LOCAL = {{Bandera|Chile|tamaño=18px}} [[Francisco Hormazábal]]
+|NUM SUPL LOCAL 1 = &nbsp;
+|POS SUPL LOCAL 1 = DEL
+|SUPLENTE LOCAL 1 = {{Bandera|Chile|tamaño=18px}} [[Sergio Ahumada]]
+|MIN CAMBIO SUPL LOCAL 1 = 46
+|TACTICA VISITA = 4-2-4
+|NUM VISITA 1 = &nbsp;
+|JUGADOR VISITA 1 = {{Bandera|Chile|tamaño=18px}} [[Juan Olivares Marambio|Juan Olivares]]
+|NUM VISITA 2 = &nbsp;
+|JUGADOR VISITA 2 = {{Bandera|Chile|tamaño=18px}} [[Remigio Avendaño]]
+|NUM VISITA 3 = &nbsp;
+|JUGADOR VISITA 3 = {{Bandera|Chile|tamaño=18px}} [[Juan Rodríguez Vega|Juan Rodríguez]]
+|NUM VISITA 4 = &nbsp;
+|JUGADOR VISITA 4 = {{Bandera|Chile|tamaño=18px}} [[Raúl Angulo]]
+|NUM VISITA 5 = &nbsp;
+|JUGADOR VISITA 5 = {{Bandera|Chile|tamaño=18px}} [[Antonio Arias Mujica|Antonio Arias]]
+|NUM VISITA 6 = &nbsp;
+|JUGADOR VISITA 6 = {{Bandera|Chile|tamaño=18px}} [[Carlos Pacheco (futbolista)|Carlos Pacheco]]
+|NUM VISITA 7 = &nbsp;
+|JUGADOR VISITA 7 = {{Bandera|Chile|tamaño=18px}} [[Pedro García Barros|Pedro García]]
+|NUM VISITA 8 = &nbsp;
+|JUGADOR VISITA 8 = {{Bandera|Chile|tamaño=18px}} [[Rogelio Farías]]
+|NUM VISITA 9 = &nbsp;
+|JUGADOR VISITA 9 = {{Bandera|Paraguay|1954|tamaño=18px}} [[Eladio Zárate]]
+|NUM VISITA 10 = &nbsp;
+|JUGADOR VISITA 10 = {{Bandera|Chile|tamaño=18px}} [[Francisco Valdés Muñoz|Francisco Valdés]]
+|NUM VISITA 11 = &nbsp;
+|JUGADOR VISITA 11 = {{Bandera|Chile|tamaño=18px}} [[Leonardo Véliz]]
+|D.T. VISITA = {{Bandera|España|1945|tamaño=18px}} [[Pedro Areso]]
+|MIN GOLES LOCAL = {{gol|24}}<br>{{gol|110}}
+|GOLES LOCAL = Elson Beyruth<br>Elson Beyruth
+|RESULTADO GOLES LOCAL = 1:0<br>2:1
+|MIN GOLES VISITA = {{gol|43}}
+|GOLES VISITA = Carlos Pacheco
+|RESULTADO GOLES VISITA = 1:1
+|LOCAL patrón_izq = |LOCAL patrón_cuerpo = |LOCAL patrón_der = 
+|LOCAL patrón_pan = _bordeblanco |LOCAL patrón_med = _blancoarriba 
+|LOCAL tipo pan = svg |LOCAL tipo med = svg
+|LOCAL izquierdo = FFFFFF |LOCAL cuerpo = FFFFFF |LOCAL derecho = FFFFFF |LOCAL shorts = 000000 |LOCAL medias = 000000
+|VISITA patrón_izq = |VISITA patrón_cuerpo = _cuello |VISITA patrón_der = 
+|VISITA patrón_pan = _borderojo |VISITA patrón_med = _uespañola2021h 
+|VISITA tipo cuerpo = svg |VISITA tipo pan = svg |VISITA tipo med = svg
+|VISITA izquierdo = D40000 |VISITA cuerpo = D40000 |VISITA derecho = D40000 |VISITA shorts = 2339C1 |VISITA medias = 000000
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Bianco e Nero.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+|-
+|align=center|'''{{Ord|10.|mo}} título'''
+|}
+
+== Repechaje por el descenso ==
+Los últimos de cada serie del Torneo Nacional definieron el descenso en partidos de ida y vuelta. Al haber empate en puntos tras los primeros dos encuentros, sin importar la diferencia de goles, irían a un tercer partido en cancha neutral. En caso de empate en este tercer encuentro, jugaron dos tiempos suplementarios de 15 minutos. De persistir la igualdad, la definición sería por la diferencia de goles de los dos primeros partidos.<ref>{{cita web|apellidos1=Curotto|nombre1=Rino|apellidos2=Medina|nombre2=Carlos|título=A 50 años de la dramática definición por el descenso entre Palestino y Unión La Calera 1970|url=https://asifuch.cl/a-50-anos-de-la-dramatica-definicion-por-el-descenso-entre-palestino-y-union-la-calera-1970/|sitioweb=[[Asociación de Investigadores e Investigadoras del Fútbol Chileno]]|fecha=12 de diciembre de 2020|fechaacceso=30 de noviembre de 2026}}</ref>
+
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile70.html RSSSF]
+|puntos_ganado=2
+
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+
+|ganados_PAL=1|empates_PAL=1|perdidos_PAL=1|gf_PAL=7|gc_PAL=4
+|ganados_ULC=1|empates_ULC=1|perdidos_ULC=1|gf_ULC=4|gc_ULC=7
+
+|orden_equipo= ULC, PAL
+
+|estado_PAL=D
+
+|encabezado_notas=Clasificación
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1971|Segunda División]]
+
+|resultado2=D
+}}
+
+=== Resultados ===
+{{Partido
+|local = [[Club Deportivo Palestino|Palestino]]
+|resultado = 3:2''' (1:1)
+|visita = [[Club de Deportes Unión La Calera|Unión La Calera]]
+|fecha = {{fecha|10|12|1970}}
+|estadio = [[Estadio Santa Laura|Santa Laura]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 6623
+|árbitro = [[Carlos Robles Robles|Carlos Robles]]
+|goleslocal = 
+* Torres {{gol|6}}
+* Fuentes {{gol|49}}
+* [[Jaime Ramírez Banda|Ramírez]] {{gol|59}}
+|golesvisita = 
+* [[Jaime Martinoli|Martinoli]] {{gol|25||50}}
+|reporte = https://asifuch.cl/a-50-anos-de-la-dramatica-definicion-por-el-descenso-entre-palestino-y-union-la-calera-1970/
+}}
+{{Partido
+|local = [[Club de Deportes Unión La Calera|Unión La Calera]]
+|resultado = 4:0''' (2:0)
+|visita = [[Club Deportivo Palestino|Palestino]]
+|fecha = {{fecha|13|12|1970}}
+|estadio = [[Estadio Municipal Nicolás Chahuán Nazar|Municipal]]
+|ciudad = [[La Calera (Chile)|La Calera]]
+|asistencia = 8379
+|árbitro = Rafael Hormazábal
+|goleslocal = 
+* [[Jaime Martinoli|Martinoli]] {{gol|8|pen.}}
+* Duarte {{gol|11}}
+* [[Felipe Bracamonte|Bracamonte]] {{gol|62||73}}
+|golesvisita = 
+|reporte = https://asifuch.cl/a-50-anos-de-la-dramatica-definicion-por-el-descenso-entre-palestino-y-union-la-calera-1970/
+}}
+{{Partido
+|local = [[Club de Deportes Unión La Calera|Unión La Calera]]
+|resultado = 1:1''' (1:1, 1:1)
+|visita = [[Club Deportivo Palestino|Palestino]]
+|fecha = {{fecha|15|12|1970}}
+|hora = 18:00
+|estadio = [[Estadio Sausalito|Sausalito]]
+|ciudad = [[Viña del Mar]]
+|asistencia = 13{{esd}}673
+|árbitro = Domingo Massaro
+|goleslocal = 
+* Grisetti {{gol|36}}
+|golesvisita = 
+* Fuentes {{gol|30}}
+|reporte = https://asifuch.cl/a-50-anos-de-la-dramatica-definicion-por-el-descenso-entre-palestino-y-union-la-calera-1970/
+|prórroga = sí
+}}
+
+== Estadísticas ==
+=== Goleadores ===
+La tabla de goleadores fue la siguiente:<ref>{{cita web|título=Goleadores Campeonato Nacional 1970|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Goleadores/Goleadores%201970.htm|sitioweb=Solofutbol.cl|fechaacceso=2 de diciembre de 2026}}</ref>
+
+{| class="wikitable"  style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{Bandera|CHI}} [[Osvaldo Castro]]
+|[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|align="center" |36
+|-
+|align="center" |2
+|{{Bandera|CHI}} [[Sergio Messen]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|align="center" |28
+|-
+|align="center" |3
+|{{Bandera|PAR|1954}} [[Eladio Zárate]]
+|[[Unión Española]]
+|align="center" |21
+|-
+|rowspan="3" align="center" |4
+|{{Bandera|BRA|1968}} [[Elson Beyruth]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|rowspan="3" align="center" |19
+|-
+|{{Bandera|ARG|alt}} [[Osvaldo González Cardozo|Osvaldo González]]
+|[[Club de Deportes Temuco|Green Cross-Temuco]]
+|-
+|{{Bandera|ARG|alt}} [[Oscar Fuentes (futbolista)|Oscar Fuentes]]
+|[[Club Deportivo Palestino|Palestino]]
+|-
+|align="center" |5
+|{{Bandera|CHI}} [[Daniel Escudero]]
+|[[Everton de Viña del Mar|Everton]]
+|align="center" |18
+|-
+|align="center" |6
+|{{Bandera|CHI}} [[Fernando Osorio]]
+|[[Club de Deportes Lota Schwager|Lota Schwager]]
+|align="center" |17
+|-
+|align="center" |7
+|{{Bandera|CHI}} [[David Henry]]
+|[[Everton de Viña del Mar|Everton]]
+|align="center" |16
+|-
+|align="center" |8
+|{{Bandera|CHI}} [[Rogelio Farías]]
+|[[Unión Española]]
+|align="center" |15
+|-
+|rowspan="2" align="center" |9
+|{{Bandera|CHI}} [[Alberto Fouillioux]]
+|[[Club Deportivo Huachipato|Huachipato]]
+|rowspan="2" align="center" |14
+|-
+|{{Bandera|ARG|alt}} [[Jorge Américo Spedaletti|Jorge Spedaletti]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|align="center" |10
+|{{Bandera|CHI}} [[Carlos Caszely]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|align="center" |13
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1970|Segunda División 1970]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile70.html RSSSF Chile 1970]
+* [http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201970/Campeonato%201970.html Campeonato 1970]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1969|1969]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1970
+| sucesor = [[Primera División de Chile 1971|1971]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1970]]
+[[Categoría:Temporada 1970 de fútbol en Chile|1]]

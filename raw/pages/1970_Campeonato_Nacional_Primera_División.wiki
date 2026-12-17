@@ -1,0 +1,834 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Profesional de Fútbol]] 
+|dates=5 April 1970 – 27 January 1971
+|champions=[[Colo-Colo]] (10th title)
+|relegated=[[Club Deportivo Palestino|Palestino]]
+|matches=340
+|goals=968
+|continental_cup1=[[1971 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Colo-Colo]]<br />[[Unión Española]]
+|top_goalscorer=[[Osvaldo Castro]]<br />(36 goals)
+|biggest_home_win= {{nowrap|[[Deportes Temuco|Green Cross Temuco]] 5–1 [[Unión La Calera]]<br />(6 June)<br />[[Deportes La Serena]] 5–1 [[Unión La Calera]]<br />(5 July)<br />[[Club Deportivo Universidad Católica|Universidad Católica]] 5–1 [[Unión La Calera]]<br />(1 August)<br />[[Huachipato]] 5–1 [[Unión La Calera]]<br />(13 September)}}
+|biggest_away_win= 
+|highest_attendance=72,363 {{nowrap|[[Colo-Colo]] 0–1 [[Unión Española]]<br />(16 January 1971)}} 
+|lowest_attendance=
+|total_attendance=2,827,344
+|average_attendance=8,316
+|prev_season=[[1969 Primera División de Chile|1969]]
+|next_season=[[1971 Primera División de Chile|1971]]
+}}
+The '''1970 Campeonato Nacional de Futbol Profesional''' was [[Primera División de Chile|first tier]]’s 38th season. Colo-Colo was the tournament's champion, winning its tenth honor after seven years without a title.<ref>{{cite web |url =http://www.colocolo.cl/historicos/a1971/ |title = Colo-Colo 1970| publisher = Colocolo.cl | access-date = 20 February 2018}}</ref>
+
+==First stage==
+=== Torneo Metropolitano ===
+{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=UESP|name_UESP=[[Unión Española]]
+|team2=UCAT|name_UCAT=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=COLO|name_COLO=[[Colo-Colo]]
+|team4=UCHI|name_UCHI=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=OHIG|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|team6=PALE|name_PALE=[[C.D. Palestino|Palestino]]
+|team7=AUDI|name_AUDI=[[Audax Italiano]]
+|team8=MAGA|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|win_UESP=10|draw_UESP=2|loss_UESP=2|gf_UESP=23|ga_UESP=10
+|win_UCAT=9|draw_UCAT=2|loss_UCAT=3|gf_UCAT=30|ga_UCAT=18
+|win_COLO=6|draw_COLO=3|loss_COLO=5|gf_COLO=20|ga_COLO=16
+|win_UCHI=4|draw_UCHI=7|loss_UCHI=3|gf_UCHI=28|ga_UCHI=25
+|win_OHIG=3|draw_OHIG=6|loss_OHIG=5|gf_OHIG=19|ga_OHIG=21
+|win_PALE=4|draw_PALE=3|loss_PALE=7|gf_PALE=21|ga_PALE=27
+|win_AUDI=3|draw_AUDI=4|loss_AUDI=7|gf_AUDI=18|ga_AUDI=27
+|win_MAGA=2|draw_MAGA=3|loss_MAGA=9|gf_MAGA=12|ga_MAGA=27
+
+|col_NT=#ACE1AF|text_NT=Wins points for the<br>[[#National Tournament|National Tournament]]
+|note_res_NT=The top 5 teams earned bonus points: Unión Española 5 pts, Universidad Católica 4 pts, Colo-Colo 3 pts, Universidad de Chile 2pts, O'Higgins 1 pt
+|result1=NT|result2=NT|result3=NT|result4=NT|result5=NT
+|update=complete|source=
+}}
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUDI|team2=COLO|team3=MAGA|team4=OHIG|team5=PALE
+|team6=UESP|team7=UCAT|team8=UCHI
+
+|name_AUDI=[[Audax Italiano|Audax]]
+|match_AUDI_COLO=0–1
+|match_AUDI_MAGA=0–0
+|match_AUDI_OHIG=0–0
+|match_AUDI_PALE=4–1
+|match_AUDI_UESP=1–3
+|match_AUDI_UCAT=0–3
+|match_AUDI_UCHI=3–3
+
+|name_COLO=[[Colo-Colo]]
+|match_COLO_AUDI=3–1
+|match_COLO_MAGA=2–2
+|match_COLO_OHIG=3–0
+|match_COLO_PALE=0–1
+|match_COLO_UESP=1–0
+|match_COLO_UCAT=1–3
+|match_COLO_UCHI=1–4
+
+|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|match_MAGA_AUDI=3–4
+|match_MAGA_COLO=0–3
+|match_MAGA_OHIG=0–3
+|match_MAGA_PALE=0–2
+|match_MAGA_UESP=0–1
+|match_MAGA_UCAT=2–1
+|match_MAGA_UCHI=1–2
+
+|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|match_OHIG_AUDI=0–1
+|match_OHIG_COLO=1–1
+|match_OHIG_MAGA=4–1
+|match_OHIG_PALE=2–3
+|match_OHIG_UESP=0–2
+|match_OHIG_UCAT=1–1
+|match_OHIG_UCHI=1–1
+
+|name_PALE=[[C.D. Palestino|Palestino]]
+|match_PALE_AUDI=2–2
+|match_PALE_COLO=0–2
+|match_PALE_MAGA=3–1
+|match_PALE_OHIG=1–1
+|match_PALE_UESP=0–1
+|match_PALE_UCAT=2–3
+|match_PALE_UCHI=0–2
+
+|name_UESP=[[Unión Española|U. Española]]
+|match_UESP_AUDI=2–0
+|match_UESP_COLO=2–1
+|match_UESP_MAGA=0–0
+|match_UESP_OHIG=1–2
+|match_UESP_PALE=2–0
+|match_UESP_UCAT=2–1
+|match_UESP_UCHI=1–1
+
+|name_UCAT=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCAT_AUDI=3–1
+|match_UCAT_COLO=1–0
+|match_UCAT_MAGA=1–0
+|match_UCAT_OHIG=3–1
+|match_UCAT_PALE=3–2
+|match_UCAT_UESP=2–4
+|match_UCAT_UCHI=1–1
+
+|name_UCHI=[[Club Universidad de Chile|U. de Chile]]
+|match_UCHI_AUDI=3–1
+|match_UCHI_COLO=1–1
+|match_UCHI_MAGA=1–2
+|match_UCHI_OHIG=3–3
+|match_UCHI_PALE=4–4
+|match_UCHI_UESP=1–2
+|match_UCHI_UCAT=1–4
+
+|update=complete|source=
+}}
+=== Torneo Provincial ===
+{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=DCON|name_DCON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team2=GCRT|name_GCRT=[[Deportes Temuco|Green Cross Temuco]]
+|team3=HUAC|name_HUAC=[[Huachipato]]
+|team4=DLSE|name_DLSE=[[Deportes La Serena]]
+|team5=EVER|name_EVER=[[Everton de Viña del Mar|Everton]]
+|team6=ANTP|name_ANTP=[[Deportes Antofagasta|Antofagasta Portuario]]
+|team7=LOTS|name_LOTS=[[Lota Schwager]]
+|team8=RANG|name_RANG=[[Rangers de Talca|Rangers]]
+|team9=SWAN|name_SWAN=[[Santiago Wanderers]]
+|team10=ULCA|name_ULCA=[[Unión La Calera]]
+|win_DCON=9|draw_DCON=5|loss_DCON=4|gf_DCON=35|ga_DCON=24
+|win_GCRT=8|draw_GCRT=6|loss_GCRT=4|gf_GCRT=34|ga_GCRT=24
+|win_HUAC=8|draw_HUAC=4|loss_HUAC=6|gf_HUAC=29|ga_HUAC=22
+|win_DLSE=7|draw_DLSE=6|loss_DLSE=5|gf_DLSE=23|ga_DLSE=20
+|win_EVER=6|draw_EVER=7|loss_EVER=5|gf_EVER=26|ga_EVER=24
+|win_ANTP=6|draw_ANTP=7|loss_ANTP=5|gf_ANTP=19|ga_ANTP=19
+|win_LOTS=6|draw_LOTS=5|loss_LOTS=7|gf_LOTS=29|ga_LOTS=25
+|win_RANG=6|draw_RANG=4|loss_RANG=8|gf_RANG=22|ga_RANG=24
+|win_SWAN=5|draw_SWAN=4|loss_SWAN=9|gf_SWAN=19|ga_SWAN=34
+|win_ULCA=2|draw_ULCA=6|loss_ULCA=10|gf_ULCA=23|ga_ULCA=43
+
+|col_NT=#ACE1AF|text_NT=Wins points for the<br>[[#National Tournament|National Tournament]]
+|note_res_NT=The top 5 teams earned bonus points: Deportes Concepción 5 pts, Green Cross Temuco 4 pts, Huachipato 3 pts, Deportes La Serena 2pts, Everton 1 pt
+|result1=NT|result2=NT|result3=NT|result4=NT|result5=NT
+|update=complete|source=
+}}
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANTP|team2=DCON|team3=EVER|team4=GCRT|team5=HUAC
+|team6=DLSE|team7=LOTS|team8=RANG|team9=ULCA|team10=SWAN
+
+|name_ANTP=[[Deportes Antofagasta|Antofagasta P.]]
+|match_ANTP_DCON=0–0
+|match_ANTP_EVER=2–0
+|match_ANTP_GCRT=1–0
+|match_ANTP_HUAC=0–3
+|match_ANTP_DLSE=0–2
+|match_ANTP_LOTS=3–3
+|match_ANTP_RANG=0–0
+|match_ANTP_ULCA=0–0
+|match_ANTP_SWAN=1–1
+
+|name_DCON=[[Deportes Concepción (Chile)|D. Concepción]]
+|match_DCON_ANTP=0–1
+|match_DCON_EVER=1–0
+|match_DCON_GCRT=2–2
+|match_DCON_HUAC=2–1
+|match_DCON_DLSE=5–2
+|match_DCON_LOTS=2–3
+|match_DCON_RANG=3–2
+|match_DCON_ULCA=2–1
+|match_DCON_SWAN=4–2
+
+|name_EVER=[[Everton de Viña del Mar|Everton]]
+|match_EVER_ANTP=1–1
+|match_EVER_DCON=1–2
+|match_EVER_GCRT=4–4
+|match_EVER_HUAC=1–3
+|match_EVER_DLSE=1–0
+|match_EVER_LOTS=2–1
+|match_EVER_RANG=1–2
+|match_EVER_ULCA=1–1
+|match_EVER_SWAN=2–0
+
+|name_GCRT=[[Deportes Temuco|Green Cross T.]]
+|match_GCRT_ANTP=1–0
+|match_GCRT_DCON=2–3
+|match_GCRT_EVER=2–2
+|match_GCRT_HUAC=0–0
+|match_GCRT_DLSE=1–1
+|match_GCRT_LOTS=1–0
+|match_GCRT_RANG=2–1
+|match_GCRT_ULCA=5–1
+|match_GCRT_SWAN=2–2
+
+|name_HUAC=[[Huachipato]]
+|match_HUAC_ANTP=2–4
+|match_HUAC_DCON=1–1
+|match_HUAC_EVER=1–2
+|match_HUAC_GCRT=2–0
+|match_HUAC_DLSE=0–2
+|match_HUAC_LOTS=1–1
+|match_HUAC_RANG=2–0
+|match_HUAC_ULCA=4–0
+|match_HUAC_SWAN=1–3
+
+|name_DLSE=[[Deportes La Serena|D. La Serena]]
+|match_DLSE_ANTP=0–0
+|match_DLSE_DCON=1–0
+|match_DLSE_EVER=0–0
+|match_DLSE_GCRT=0–2
+|match_DLSE_HUAC=1–1
+|match_DLSE_LOTS=0–3
+|match_DLSE_RANG=1–1
+|match_DLSE_ULCA=1–1
+|match_DLSE_SWAN=2–0
+
+|name_LOTS=[[Lota Schwager|Lota S.]]
+|match_LOTS_ANTP=1–2
+|match_LOTS_DCON=1–1
+|match_LOTS_EVER=0–1
+|match_LOTS_GCRT=1–2
+|match_LOTS_HUAC=1–2
+|match_LOTS_DLSE=3–1
+|match_LOTS_RANG=0–0
+|match_LOTS_ULCA=4–1
+|match_LOTS_SWAN=3–1
+
+|name_RANG=[[Rangers de Talca|Rangers]]
+|match_RANG_ANTP=1–0
+|match_RANG_DCON=0–4
+|match_RANG_EVER=0–3
+|match_RANG_GCRT=1–3
+|match_RANG_HUAC=3–0
+|match_RANG_DLSE=1–2
+|match_RANG_LOTS=0–1
+|match_RANG_ULCA=1–1
+|match_RANG_SWAN=3–0
+
+|name_ULCA=[[Unión La Calera|U. La Calera]]
+|match_ULCA_ANTP=2–3
+|match_ULCA_DCON=3–3
+|match_ULCA_EVER=2–2
+|match_ULCA_GCRT=3–2
+|match_ULCA_HUAC=1–2
+|match_ULCA_DLSE=1–5
+|match_ULCA_LOTS=3–1
+|match_ULCA_RANG=1–4
+|match_ULCA_SWAN=0–1
+
+|name_SWAN=[[Santiago Wanderers|S. Wanderers]]
+|match_SWAN_ANTP=2–1
+|match_SWAN_DCON=1–0
+|match_SWAN_EVER=2–2
+|match_SWAN_GCRT=0–3
+|match_SWAN_HUAC=0–3
+|match_SWAN_DLSE=0–2
+|match_SWAN_LOTS=2–2
+|match_SWAN_RANG=0–2
+|match_SWAN_ULCA=2–1
+
+|update=complete|source=
+}}
+
+==National Tournament==
+===Zona A ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Zone A
+|res_col_header=Q
+|winpoints=2
+
+|team1=UCAT|name_UCAT=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=LOTS|name_LOTS=[[Lota Schwager]]
+|team3=DCON|name_DCON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team4=UCHI|name_UCHI=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=OHIG|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|team6=HUAC|name_HUAC=[[Huachipato]]
+|team7=AUDI|name_AUDI=[[Audax Italiano]]
+|team8=ANTP|name_ANTP=[[Deportes Antofagasta|Antofagasta Portuario]]
+|team9=ULCA|name_ULCA=[[Unión La Calera]]
+|win_UCAT=10|draw_UCAT=2|loss_UCAT=6|gf_UCAT=35|ga_UCAT=27
+|win_LOTS=9|draw_LOTS=6|loss_LOTS=3|gf_LOTS=21|ga_LOTS=13
+|win_DCON=6|draw_DCON=7|loss_DCON=5|gf_DCON=23|ga_DCON=20
+|win_UCHI=8|draw_UCHI=5|loss_UCHI=5|gf_UCHI=18|ga_UCHI=12
+|win_OHIG=7|draw_OHIG=5|loss_OHIG=6|gf_OHIG=23|ga_OHIG=21
+|win_HUAC=5|draw_HUAC=6|loss_HUAC=7|gf_HUAC=27|ga_HUAC=25
+|win_AUDI=7|draw_AUDI=2|loss_AUDI=9|gf_AUDI=18|ga_AUDI=21
+|win_ANTP=3|draw_ANTP=7|loss_ANTP=8|gf_ANTP=15|ga_ANTP=26
+|win_ULCA=1|draw_ULCA=8|loss_ULCA=9|gf_ULCA=18|ga_ULCA=37
+
+|show_bonus_points=y
+|adjust_points_UCAT=4
+|adjust_points_DCON=5
+|adjust_points_UCHI=2
+|adjust_points_OHIG=1
+|adjust_points_HUAC=3
+
+|col_CS=#ACE1AF|text_CS= Plays the [[#Championship Stage|Championship Stage]]
+|result1=CS|result2=CS|result3=CS|result4=CS
+|col_RP=#FFCCCC|text_RP=Plays the [[#Relegation Playoffs|Relegation Playoffs]]
+|result9=RP
+|update=complete|source=
+}}</onlyinclude>
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANTP|team2=ULCA|team3=UCAT|team4=UCHI|team5=AUDI
+|team6=OHIG|team7=HUAC|team8=DCON|team9=LOTS
+
+|name_ANTP=[[Deportes Antofagasta|Antofagasta P.]]
+|match_ANTP_ULCA=1–1
+|match_ANTP_UCAT=1–2
+|match_ANTP_UCHI=2–1
+|match_ANTP_AUDI=0–1
+|match_ANTP_OHIG=1–1
+|match_ANTP_HUAC=0–0
+|match_ANTP_DCON=2–2
+|match_ANTP_LOTS=1–2
+
+|name_ULCA=[[Unión La Calera|U. La Calera]]
+|match_ULCA_ANTP=2–2
+|match_ULCA_UCAT=2–2
+|match_ULCA_UCHI=0–1
+|match_ULCA_AUDI=1–2
+|match_ULCA_OHIG=1–1
+|match_ULCA_HUAC=3–2
+|match_ULCA_DCON=1–2
+|match_ULCA_LOTS=1–1
+
+|name_UCAT=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCAT_ANTP=2–1
+|match_UCAT_ULCA=5–1
+|match_UCAT_UCHI=1–1
+|match_UCAT_AUDI=3–2
+|match_UCAT_OHIG=4–2
+|match_UCAT_HUAC=3–1
+|match_UCAT_DCON=1–0
+|match_UCAT_LOTS=2–3
+
+|name_UCHI=[[Club Universidad de Chile|U. de Chile]]
+|match_UCHI_ANTP=2–0
+|match_UCHI_ULCA=3–0
+|match_UCHI_UCAT=1–0
+|match_UCHI_AUDI=1–1
+|match_UCHI_OHIG=3–0
+|match_UCHI_HUAC=0–1
+|match_UCHI_DCON=0–3
+|match_UCHI_LOTS=1–0
+
+|name_AUDI=[[Audax Italiano|Audax I.]]
+|match_AUDI_ANTP=0–1
+|match_AUDI_ULCA=3–0
+|match_AUDI_UCAT=1–0
+|match_AUDI_UCHI=1–0
+|match_AUDI_OHIG=0–2
+|match_AUDI_HUAC=3–2
+|match_AUDI_DCON=0–2
+|match_AUDI_LOTS=1–2
+
+|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|match_OHIG_ANTP=2–1
+|match_OHIG_ULCA=2–2
+|match_OHIG_UCAT=4–1
+|match_OHIG_UCHI=0–1
+|match_OHIG_AUDI=2–0
+|match_OHIG_HUAC=3–2
+|match_OHIG_DCON=2–0
+|match_OHIG_LOTS=1–0
+
+|name_HUAC=[[Huachipato]]
+|match_HUAC_ANTP=1–1
+|match_HUAC_ULCA=5–1
+|match_HUAC_UCAT=1–0
+|match_HUAC_UCHI=1–1
+|match_HUAC_AUDI=1–1
+|match_HUAC_OHIG=2–1
+|match_HUAC_DCON=1–2
+|match_HUAC_LOTS=1–1
+
+|name_DCON=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCON_ANTP=0–0
+|match_DCON_ULCA=1–1
+|match_DCON_UCAT=2–3
+|match_DCON_UCHI=2–0
+|match_DCON_AUDI=2–2
+|match_DCON_OHIG=1–0
+|match_DCON_HUAC=2–2
+|match_DCON_LOTS=1–1
+
+|name_LOTS=[[Lota Schwager|Lota S.]]
+|match_LOTS_ANTP=0–1
+|match_LOTS_ULCA=2–0
+|match_LOTS_UCAT=2–0
+|match_LOTS_UCHI=0–0
+|match_LOTS_AUDI=1–0
+|match_LOTS_OHIG=0–0
+|match_LOTS_HUAC=1–0
+|match_LOTS_DCON=1–0
+
+|update=complete|source=
+}}
+===Interzone===
+{| class="wikitable" style="text-align:center"
+|-
+|width="70"|<small>[[O'Higgins F.C.|OHIG]]</small>
+|width="30"|0–0
+|width="50"|<small>[[Deportes Temuco|GCRT]]</small>
+|width="30"|2–0
+|-
+|width="70"|<small>[[Club Deportivo Universidad Católica|UCAT]]</small>
+|width="30"|5–2
+|width="50"|<small>[[Deportes La Serena|DLSE]]</small>
+|width="30"|0–1
+|-
+|width="70"|<small>[[Everton de Viña del Mar|EVER]]</small>
+|width="30"|1–0
+|width="50"|<small>[[Audax Italiano|AUDI]]</small>
+|width="30"|0–0
+|-
+|width="70"|<small>[[Santiago Wanderers|SWAN]]</small>
+|width="30"|0–0
+|width="50"|<small>[[Club Universidad de Chile|UCHI]]</small>
+|width="30"|2–0
+|-
+|width="70"|<small>[[Deportes Magallanes|MAGA]]</small>
+|width="30"|1–4
+|width="50"|<small>[[Huachipato|HUAC]]</small>
+|width="30"|0–1
+|-
+|width="70"|<small>[[Deportes Concepción (Chile)|DCON]]</small>
+|width="30"|0–0
+|width="50"|<small>[[Colo-Colo|COLO]]</small>
+|width="30"|3–1
+|-
+|width="70"|<small>[[Lota Schwager|LOTS]]</small>
+|width="30"|2–2
+|width="50"|<small>[[C.D. Palestino|PALE]]</small>
+|width="30"|1–2
+|-
+|width="70"|<small>[[Unión Española|UESP]]</small>
+|width="30"|4–0
+|width="50"|<small>[[Deportes Antofagasta|ANTP]]</small>
+|width="30"|0–3
+|-
+|width="70"|<small>[[Rangers de Talca|RANG]]</small>
+|width="30"|1–1
+|width="50"|<small>[[Unión La Calera|ULCA]]</small>
+|width="30"|0–1
+|}
+
+===Zona B===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Zone B
+|res_col_header=Q
+|winpoints=2
+
+|team1=UESP|name_UESP=[[Unión Española]]
+|team2=EVER|name_EVER=[[Everton de Viña del Mar|Everton]]
+|team3=COLO|name_COLO=[[Colo-Colo]]
+|team4=GCRT|name_GCRT=[[Deportes Temuco|Green Cross Temuco]]
+|team5=MAGA|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|team6=DLSE|name_DLSE=[[Deportes La Serena]]
+|team7=RANG|name_RANG=[[Rangers de Talca|Rangers]]
+|team8=SWAN|name_SWAN=[[Santiago Wanderers]]
+|team9=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|win_UESP=10|draw_UESP=7|loss_UESP=1|gf_UESP=35|ga_UESP=18
+|win_EVER=11|draw_EVER=3|loss_EVER=4|gf_EVER=34|ga_EVER=22
+|win_COLO=7|draw_COLO=6|loss_COLO=5|gf_COLO=26|ga_COLO=23
+|win_GCRT=6|draw_GCRT=6|loss_GCRT=6|gf_GCRT=24|ga_GCRT=21
+|win_MAGA=6|draw_MAGA=5|loss_MAGA=7|gf_MAGA=29|ga_MAGA=30
+|win_DLSE=5|draw_DLSE=4|loss_DLSE=9|gf_DLSE=16|ga_DLSE=28
+|win_RANG=5|draw_RANG=5|loss_RANG=8|gf_RANG=23|ga_RANG=28
+|win_SWAN=6|draw_SWAN=3|loss_SWAN=9|gf_SWAN=20|ga_SWAN=29
+|win_PAL=3|draw_PAL=7|loss_PAL=8|gf_PAL=26|ga_PAL=30
+
+|show_bonus_points=y
+|adjust_points_UESP=5
+|adjust_points_COLO=3
+|adjust_points_GCRT=4
+|adjust_points_DLSE=2
+|adjust_points_EVER=1
+
+|col_CS=#ACE1AF|text_CS=Plays the [[#Championship Stage|Championship Stage]]
+|result1=CS|result2=CS|result3=CS|result4=CS
+|col_RP=#FFCCCC|text_RP=Plays [[#Relegation Playoffs|Relegation Playoffs]]
+|result9=RP
+|update=complete|source=
+}}</onlyinclude>
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DLSE|team2=EVER|team3=SWAN|team4=UESP|team5=COLO
+|team6=MAGA|team7=PALE|team8=RANG|team9=GCRT
+
+|name_DLSE=[[Deportes La Serena|La Serena]]
+|match_DLSE_EVER=1–2
+|match_DLSE_SWAN=1–1
+|match_DLSE_UESP=1–0
+|match_DLSE_COLO=0–1
+|match_DLSE_MAGA=0–1
+|match_DLSE_PALE=0–2
+|match_DLSE_RANG=1–0
+|match_DLSE_GCRT=4–3
+
+|name_EVER=[[Everton de Viña del Mar|Everton]]
+|match_EVER_DLSE=0–1
+|match_EVER_SWAN=2–1
+|match_EVER_UESP=2–3
+|match_EVER_COLO=2–1
+|match_EVER_MAGA=3–1
+|match_EVER_PALE=4–2
+|match_EVER_RANG=2–0
+|match_EVER_GCRT=0–1
+
+|name_SWAN=[[Santiago Wanderers|S. Wanderers]]
+|match_SWAN_DLSE=1–1
+|match_SWAN_EVER=1–4
+|match_SWAN_UESP=0–2
+|match_SWAN_COLO=2–1
+|match_SWAN_MAGA=0–3
+|match_SWAN_PALE=3–1
+|match_SWAN_RANG=2–0
+|match_SWAN_GCRT=1–1
+
+|name_UESP=[[Unión Española|U. Española]]
+|match_UESP_DLSE=3–0
+|match_UESP_EVER=1–1
+|match_UESP_SWAN=1–0
+|match_UESP_COLO=1–1
+|match_UESP_MAGA=3–2
+|match_UESP_PALE=2–1
+|match_UESP_RANG=1–1
+|match_UESP_GCRT=1–1
+
+|name_COLO=[[Colo-Colo]]
+|match_COLO_DLSE=0–1
+|match_COLO_EVER=1–4
+|match_COLO_SWAN=2–1
+|match_COLO_UESP=2–2
+|match_COLO_MAGA=2–0
+|match_COLO_PALE=0–0
+|match_COLO_RANG=1–1
+|match_COLO_GCRT=3–1
+
+|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|match_MAGA_DLSE=1–1
+|match_MAGA_EVER=1–1
+|match_MAGA_SWAN=3–4
+|match_MAGA_UESP=2–2
+|match_MAGA_COLO=3–1
+|match_MAGA_PALE=0–0
+|match_MAGA_RANG=2–1
+|match_MAGA_GCRT=2–0
+
+|name_PALE=[[C.D. Palestino|Palestino]]
+|match_PALE_DLSE=1–1
+|match_PALE_EVER=4–1
+|match_PALE_SWAN=0–1
+|match_PALE_UESP=2–3
+|match_PALE_COLO=0–1
+|match_PALE_MAGA=3–3
+|match_PALE_RANG=3–1
+|match_PALE_GCRT=2–2
+
+|name_RANG=[[Rangers de Talca|Rangers]]
+|match_RANG_DLSE=3–1
+|match_RANG_EVER=0–1
+|match_RANG_SWAN=2–1
+|match_RANG_UESP=2–2
+|match_RANG_COLO=2–4
+|match_RANG_MAGA=3–2
+|match_RANG_PALE=4–2
+|match_RANG_GCRT=0–0
+
+|name_GCRT=[[Deportes Temuco|Green Cross T.]]
+|match_GCRT_DLSE=3–0
+|match_GCRT_EVER=2–3
+|match_GCRT_SWAN=3–0
+|match_GCRT_UESP=0–1
+|match_GCRT_COLO=2–2
+|match_GCRT_MAGA=1–0
+|match_GCRT_PALE=0–0
+|match_GCRT_RANG=2–1
+
+|update=complete|source=
+}}
+
+==Championship stage==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Championship stage
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=UESP|name_UESP=[[Unión Española]]
+|team2=COLO|name_COLO=[[Colo-Colo]]
+|team3=UCHI|name_UCHI=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=UCAT|name_UCAT=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team5=DCON|name_DCON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team6=EVER|name_EVER=[[Everton de Viña del Mar|Everton]]
+|team7=LOTS|name_LOTS=[[Lota Schwager]]
+|team8=GCRT|name_GCRT=[[Deportes Temuco|Green Cross Temuco]]
+|win_UESP=6|draw_UESP=0|loss_UESP=1|gf_UESP=17|ga_UESP=5
+|win_COLO=6|draw_COLO=0|loss_COLO=1|gf_COLO=19|ga_COLO=9
+|win_UCHI=4|draw_UCHI=0|loss_UCHI=3|gf_UCHI=11|ga_UCHI=8
+|win_UCAT=4|draw_UCAT=0|loss_UCAT=3|gf_UCAT=13|ga_UCAT=16
+|win_DCON=3|draw_DCON=1|loss_DCON=3|gf_DCON=13|ga_DCON=13
+|win_EVER=3|draw_EVER=0|loss_EVER=4|gf_EVER=11|ga_EVER=11
+|win_LOTS=1|draw_LOTS=1|loss_LOTS=5|gf_LOTS=8|ga_LOTS=17
+|win_GCRT=0|draw_GCRT=0|loss_GCRT=7|gf_GCRT=5|ga_GCRT=18
+
+|col_CP=#ACE1AF|text_CP=Qualified for the [[#Championship play-off|Championship play-off]]<br>and [[1971 Copa Libertadores]]
+|result1=CP|result2=CP
+|update=complete|source=
+}}</onlyinclude>
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=COLO|team2=DCON|team3=EVER|team4=GCRT|team5=LSCH
+|team6=UESP|team7=UCAT|team8=UCHI
+
+|name_COLO=[[Colo-Colo]]
+|match_COLO_DCON=3–2
+|match_COLO_EVER=3–1
+|match_COLO_GCRT=2–1
+|match_COLO_LSCH=4–1
+|match_COLO_UESP=0–1
+|match_COLO_UCAT=5–2
+|match_COLO_UCHI=2–1
+
+|name_DCON=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCON_COLO=
+|match_DCON_EVER=
+|match_DCON_GCRT=3–0
+|match_DCON_LSCH=1–1
+|match_DCON_UESP=
+|match_DCON_UCAT=
+|match_DCON_UCHI=
+
+|name_EVER=[[Everton de Viña del Mar|Everton]]
+|match_EVER_COLO=
+|match_EVER_DCON=0–1
+|match_EVER_GCRT=3–0
+|match_EVER_LSCH=3–2
+|match_EVER_UESP=
+|match_EVER_UCAT=
+|match_EVER_UCHI=
+
+|name_GCRT=[[Deportes Temuco|Green Cross T.]]
+|match_GCRT_COLO=
+|match_GCRT_DCON=
+|match_GCRT_EVER=
+|match_GCRT_LSCH=
+|match_GCRT_UESP=
+|match_GCRT_UCAT=
+|match_GCRT_UCHI=
+
+|name_LSCH=[[Lota Schwager|Lota S.]]
+|match_LSCH_COLO=
+|match_LSCH_DCON=
+|match_LSCH_EVER=
+|match_LSCH_GCRT=3–2
+|match_LSCH_UESP=
+|match_LSCH_UCAT=
+|match_LSCH_UCHI=
+
+|name_UESP=[[Unión Española|U. Española]]
+|match_UESP_COLO=
+|match_UESP_DCON=3–0
+|match_UESP_EVER=1–2
+|match_UESP_GCRT=5–2
+|match_UESP_LSCH=2–0
+|match_UESP_UCAT=
+|match_UESP_UCHI=
+
+|name_UCAT=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCAT_COLO=
+|match_UCAT_DCON=4–6
+|match_UCAT_EVER=2–1
+|match_UCAT_GCRT=1–0
+|match_UCAT_LSCH=2–0
+|match_UCAT_UESP=0–3
+|match_UCAT_UCHI=
+
+|name_UCHI=[[Club Universidad de Chile|U. de Chile]]
+|match_UCHI_COLO=
+|match_UCHI_DCON=2–0
+|match_UCHI_EVER=2–1
+|match_UCHI_GCRT=1–0
+|match_UCHI_LSCH=3–1
+|match_UCHI_UESP=1–2
+|match_UCHI_UCAT=1–2
+
+|update=complete|source=
+}}
+===Championship play-off===
+{{football box
+| date = 27 January 1971
+| team1 = [[Colo-Colo]]
+| score = 2 – 1 {{aet}}|
+| report = <!--match report link goes here -->
+| team2 = [[Unión Española]]
+| goals1 = [[Elson Iazegi Beyruth|Beiruth]] {{goal|24}}, {{goal|110}}
+| goals2 = {{goal|43}} Pacheco
+| stadium = [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+| attendance = 71,335
+| referee = P. Reyes
+| event = 
+| time = 
+| round = 
+| score1 = 
+| score2 = 
+}}
+
+{{winners||Campeonato Profesional<br />1970 champion|[[Colo-Colo]]|10th}}
+
+===Relegation play-off===
+{| class="wikitable" style="text-align:center"
+|-
+|width="90"|<small>Palestino</small>
+|width="30"|3–2
+|width="70"|<small>[[Unión La Calera|La Calera]]</small>
+|width="30"|4–0
+|width="30"|1–1
+|}
+{{#invoke:sports table|main|style=WDL
+|section=Relegation play-off
+|res_col_header=R
+|winpoints=2
+
+|team1=ULCA|name_ULCA=[[Unión La Calera]]
+|team2=PAL|name_PAL=Palestino
+|win_ULCA=1|draw_ULCA=1|loss_ULCA=1|gf_ULCA=7|ga_ULCA=4
+|win_PAL=1|draw_PAL=1|loss_PAL=1|gf_PAL=4|ga_PAL=7
+
+|col_R=red1|text_R=Relegated to [[1971 Segunda División de Chile|1971 Segunda División]]
+|result2=R
+|update=complete|source=
+}}
+
+==Top goalscorers==
+{| class="wikitable" border="1"
+|-
+! Rank
+! Name
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|CHI}} [[Osvaldo Castro]]
+|[[Deportes Concepción (Chile)|Deportes Concepción]]
+|align=center| 36
+|-
+| align=center | 2
+|{{flagicon|CHI}} Sergio Messen
+|[[CDUC|Universidad Católica]]
+|align=center| 28
+|-
+| align=center | 3
+|{{flagicon|PAR}} [[Eladio Zárate]]
+|[[Unión Española]]
+|align=center| 21
+|-
+| align=center | 4
+|{{flagicon|BRA}} [[Elson Beiruth]]
+|[[Colo-Colo]]
+|align=center| 19
+|-
+| align=center | 5
+|{{flagicon|ARG}} Oscar González
+|[[Deportes Temuco|Green Cross Temuco]]
+|align=center| 19
+|-
+| align=center | 6
+|{{flagicon|ARG}} Óscar Fuentes
+|[[C.D. Palestino|Palestino]]
+|align=center| 19
+|}
+
+==Copa Francisco Candelori==
+Played between the winners of the Torneo Metropolitano 1970 ([[Unión Española]]) and Torneo Provincial 1970 ([[Deportes Concepción (Chile)|Deportes Concepción]]).
+{{football box collapsible
+|date =5 August 1970
+|team1 = [[Deportes Concepción (Chile)|Deportes Concepción]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 = Abellán {{goal|85}}
+|goals2 =
+|stadium =[[Estadio Ester Roa|Estadio Regional]], [[Concepción, Chile|Concepción]]
+|attendance =15,967
+|referee = 
+}}
+{{football box collapsible
+|date =26 August 1970
+|team1 = [[Unión Española]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =9,909
+|referee = 
+}}
+[[Deportes Concepción (Chile)|Deportes Concepción]] won the Copa Francisco Candelori
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1970 Primera Division de Chile)}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1970 in Chilean football|Prim]]
+[[Category:1970 in South American football leagues|Chile]]

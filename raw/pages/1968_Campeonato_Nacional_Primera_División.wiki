@@ -1,0 +1,782 @@
+{{Short description|Chilean football division}}
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Profesional de Fútbol]] 
+|dates=27 April 1968 – 11 January 1969
+|champions=[[Santiago Wanderers]] (2nd title)
+|relegated=[[Unión San Felipe]]
+|matches=325
+|goals=1018
+|continental_cup1=[[1969 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Santiago Wanderers]]<br />[[Club Deportivo Universidad Católica|Universidad Católica]] (Play-off Winners)
+|top_goalscorer=[[Eladio Zárate]]<br />(32 goals)
+|biggest_home_win= {{nowrap|[[Unión La Calera]] 7–0 [[Rangers de Talca|Rangers]]<br />(10 November)}}
+|biggest_away_win= 
+|highest_attendance=70,481 {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]] 0–0 [[Club Universidad de Chile|Universidad de Chile]]<br />(13 November)}} 
+|lowest_attendance=
+|total_attendance=3,697,921
+|average_attendance=11,378
+|prev_season=[[1967 Primera División de Chile|1967]]
+|next_season=[[1969 Primera División de Chile|1969]]
+}}
+
+The '''1968 Campeonato Nacional de Futbol Profesional''' was [[Primera División de Chile|Chilean first tier]]’s 36th season. [[Santiago Wanderers]] were the champions, winning its second title.
+
+==First stage==
+=== Torneo Metropolitano ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Torneo Metropolitano
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=UCHI|name_UCHI=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=AUDI|name_AUDI=[[Audax Italiano]]
+|team3=UCAT|name_UCAT=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team4=SMOR|name_SMOR=[[Santiago Morning]]
+|team5=COLO|name_COLO=[[Colo-Colo]]
+|team6=UESP|name_UESP=[[Unión Española]]
+|team7=PALE|name_PALE=[[Club Deportivo Palestino|Palestino]]
+|team8=MAGA|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|win_UCHI=9|draw_UCHI=1|loss_UCHI=4|gf_UCHI=34|ga_UCHI=18
+|win_AUDI=5|draw_AUDI=7|loss_AUDI=2|gf_AUDI=26|ga_AUDI=23
+|win_UCAT=5|draw_UCAT=4|loss_UCAT=5|gf_UCAT=17|ga_UCAT=16
+|win_SMOR=5|draw_SMOR=4|loss_SMOR=5|gf_SMOR=28|ga_SMOR=38
+|win_COLO=4|draw_COLO=5|loss_COLO=5|gf_COLO=30|ga_COLO=25
+|win_UESP=5|draw_UESP=3|loss_UESP=6|gf_UESP=25|ga_UESP=24
+|win_PALE=4|draw_PALE=5|loss_PALE=5|gf_PALE=23|ga_PALE=23
+|win_MAGA=2|draw_MAGA=5|loss_MAGA=7|gf_MAGA=18|ga_MAGA=34
+
+|col_QC=#ACE1AF|text_QC= Qualified to Torneo Nacional
+|result1=QC|result2=QC|result3=QC|result4=QC
+|col_Q5=#D0F0C0|text_Q5=Qualified to 5th-place play-off
+|result5=Q5|result6=Q5|result7=Q5
+|update=complete|source=
+}}</onlyinclude>
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUDI|team2=COLO|team3=MAGA|team4=PALE|team5=SMOR
+|team6=UESP|team7=UCAT|team8=UCHI
+
+|name_AUDI=[[Audax Italiano|Audax I.]]
+|match_AUDI_COLO=2–1
+|match_AUDI_MAGA=2–2
+|match_AUDI_PALE=2–2
+|match_AUDI_SMOR=2–2
+|match_AUDI_UESP=5–3
+|match_AUDI_UCAT=1–0
+|match_AUDI_UCHI=2–2
+
+|name_COLO=[[Colo-Colo]]
+|match_COLO_AUDI=2–2
+|match_COLO_MAGA=3–3
+|match_COLO_PALE=4–2
+|match_COLO_SMOR=2–2
+|match_COLO_UESP=0–0
+|match_COLO_UCAT=4–0
+|match_COLO_UCHI=3–4
+
+|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|match_MAGA_AUDI=1–1
+|match_MAGA_COLO=1–6
+|match_MAGA_PALE=0–3
+|match_MAGA_SMOR=3–2
+|match_MAGA_UESP=0–1
+|match_MAGA_UCAT=0–3
+|match_MAGA_UCHI=2–1
+
+|name_PALE=[[C.D. Palestino|Palestino]]
+|match_PALE_AUDI=2–1
+|match_PALE_COLO=2–4
+|match_PALE_MAGA=2–2
+|match_PALE_SMOR=3–1
+|match_PALE_UESP=2–2
+|match_PALE_UCAT=1–1
+|match_PALE_UCHI=1–0
+
+|name_SMOR=[[Santiago Morning|S. Morning]]
+|match_SMOR_AUDI=2–2
+|match_SMOR_COLO=2–1
+|match_SMOR_MAGA=5–4
+|match_SMOR_PALE=0–0
+|match_SMOR_UESP=2–1
+|match_SMOR_UCAT=4–2
+|match_SMOR_UCHI=0–5
+
+|name_UESP=[[Unión Española|U. Española]]
+|match_UESP_AUDI=1–2
+|match_UESP_COLO=2–0
+|match_UESP_MAGA=3–0
+|match_UESP_PALE=4–3
+|match_UESP_SMOR=1–2
+|match_UESP_UCAT=1–1
+|match_UESP_UCHI=4–2
+
+|name_UCAT=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCAT_AUDI=3–0
+|match_UCAT_COLO=0–0
+|match_UCAT_MAGA=0–0
+|match_UCAT_PALE=1–0
+|match_UCAT_SMOR=5–2
+|match_UCAT_UESP=1–0
+|match_UCAT_UCHI=0–1
+
+|name_UCHI=[[Club Universidad de Chile|U. de Chile]]
+|match_UCHI_AUDI=0–2
+|match_UCHI_COLO=3–0
+|match_UCHI_MAGA=2–0
+|match_UCHI_PALE=1–0
+|match_UCHI_SMOR=7–2
+|match_UCHI_UESP=4–2
+|match_UCHI_UCAT=2–0
+
+|update=complete|source=
+}}
+=== 5th-place play-off ===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=PALE|name_PALE=[[Club Deportivo Palestino|Palestino]]
+|team2=COLO|name_COLO=[[Colo-Colo]]
+|team3=UESP|name_UESP=[[Unión Española]]
+|win_PALE=1|draw_PALE=1|loss_PALE=0|gf_PALE=3|ga_PALE=1
+|win_COLO=1|draw_COLO=0|loss_COLO=1|gf_COLO=4|ga_COLO=3
+|win_UESP=0|draw_UESP=1|loss_UESP=1|gf_UESP=0|ga_UESP=3
+
+|col_QC=#ACE1AF|text_QC=Qualified to Torneo Nacional
+|result1=QC
+|update=complete|source=
+}}
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=COLO|team2=PALE|team3=UESP
+
+|name_COLO=[[Colo-Colo]]
+|match_COLO_PALE=
+|match_COLO_UESP=3–0
+
+|name_PALE=[[C.D. Palestino|Palestino]]
+|match_PALE_COLO=3–1
+|match_PALE_UESP=
+
+|name_UESP=[[Unión Española|U. Española]]
+|match_UESP_COLO=
+|match_UESP_PALE=0–0
+
+|update=complete|source=
+}}
+===Torneo Provincial===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=DCON|name_DCON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team2=SWAN|name_SWAN=[[Santiago Wanderers]]
+|team3=HUAC|name_HUAC=[[Huachipato]]
+|team4=GCRT|name_GCRT=[[Deportes Temuco|Green Cross Temuco]]
+|team5=RANG|name_RANG=[[Rangers de Talca|Rangers]]
+|team6=DLSE|name_DLSE=[[Deportes La Serena]]
+|team7=ULCA|name_ULCA=[[Unión La Calera]]
+|team8=EVER|name_EVER=[[Everton de Viña del Mar|Everton]]
+|team9=USFE|name_USFE=[[Unión San Felipe]]
+|team10=OHIG|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|win_DCON=8|draw_DCON=7|loss_DCON=3|gf_DCON=23|ga_DCON=12
+|win_SWAN=7|draw_SWAN=7|loss_SWAN=4|gf_SWAN=23|ga_SWAN=15
+|win_HUAC=6|draw_HUAC=8|loss_HUAC=4|gf_HUAC=28|ga_HUAC=14
+|win_GCRT=8|draw_GCRT=4|loss_GCRT=6|gf_GCRT=21|ga_GCRT=18
+|win_RANG=3|draw_RANG=11|loss_RANG=4|gf_RANG=14|ga_RANG=16
+|win_DLSE=6|draw_DLSE=5|loss_DLSE=7|gf_DLSE=14|ga_DLSE=17
+|win_ULCA=6|draw_ULCA=5|loss_ULCA=7|gf_ULCA=18|ga_ULCA=25
+|win_EVER=6|draw_EVER=5|loss_EVER=7|gf_EVER=24|ga_EVER=32
+|win_USFE=5|draw_USFE=5|loss_USFE=8|gf_USFE=24|ga_USFE=32
+|win_OHIG=5|draw_OHIG=3|loss_OHIG=10|gf_OHIG=22|ga_OHIG=30
+
+|col_QC=#ACE1AF|text_QC=Qualified to Torneo Nacional
+|result1=QC|result2=QC|result3=QC|result4=QC
+|col_Q5=#D0F0C0|text_Q5= Qualified to 5th-place play-off
+|result5=Q5|result6=Q5|result7=Q5|result8=Q5
+|update=complete|source=
+}}
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DCON|team2=EVER|team3=GCRT|team4=HUAC|team5=DLSE
+|team6=OHIG|team7=RANG|team8=USFE|team9=ULCA|team10=SWAN
+
+|name_DCON=[[Deportes Concepción (Chile)|D. Concepción]]
+|match_DCON_EVER=2–2
+|match_DCON_GCRT=4–0
+|match_DCON_HUAC=0–0
+|match_DCON_DLSE=2–0
+|match_DCON_OHIG=2–1
+|match_DCON_RANG=1–1
+|match_DCON_USFE=2–0
+|match_DCON_ULCA=1–0
+|match_DCON_SWAN=1–1
+
+|name_EVER=[[Everton de Viña del Mar|Everton]]
+|match_EVER_DCON=1–1
+|match_EVER_GCRT=1–3
+|match_EVER_HUAC=0–2
+|match_EVER_DLSE=1–0
+|match_EVER_OHIG=2–3
+|match_EVER_RANG=2–1
+|match_EVER_USFE=2–0
+|match_EVER_ULCA=3–1
+|match_EVER_SWAN=1–1
+
+|name_GCRT=[[Deportes Temuco|Green Cross T.]]
+|match_GCRT_DCON=2–1
+|match_GCRT_EVER=3–2
+|match_GCRT_HUAC=0–0
+|match_GCRT_DLSE=1–1
+|match_GCRT_OHIG=2–0
+|match_GCRT_RANG=0–0
+|match_GCRT_USFE=2–0
+|match_GCRT_ULCA=1–0
+|match_GCRT_SWAN=2–0
+
+|name_HUAC=[[Huachipato]]
+|match_HUAC_DCON=0–0
+|match_HUAC_EVER=5–0
+|match_HUAC_GCRT=1–0
+|match_HUAC_DLSE=0–0
+|match_HUAC_OHIG=5–1
+|match_HUAC_RANG=0–1
+|match_HUAC_USFE=1–1
+|match_HUAC_ULCA=5–0
+|match_HUAC_SWAN=1–1
+
+|name_DLSE=[[Deportes La Serena|D. La Serena]]
+|match_DLSE_DCON=0–1
+|match_DLSE_EVER=0–1
+|match_DLSE_GCRT=1–0
+|match_DLSE_HUAC=2–1
+|match_DLSE_OHIG=1–0
+|match_DLSE_RANG=1–1
+|match_DLSE_USFE=3–0
+|match_DLSE_ULCA=3–2
+|match_DLSE_SWAN=1–0
+
+|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|match_OHIG_DCON=0–1
+|match_OHIG_EVER=1–2
+|match_OHIG_GCRT=1–0
+|match_OHIG_HUAC=2–2
+|match_OHIG_DLSE=3–0
+|match_OHIG_RANG=1–1
+|match_OHIG_USFE=5–2
+|match_OHIG_ULCA=1–2
+|match_OHIG_SWAN=0–1
+
+|name_RANG=[[Rangers de Talca|Rangers]]
+|match_RANG_DCON=0–2
+|match_RANG_EVER=2–1
+|match_RANG_GCRT=1–1
+|match_RANG_HUAC=1–1
+|match_RANG_DLSE=0–0
+|match_RANG_OHIG=1–0
+|match_RANG_USFE=2–2
+|match_RANG_ULCA=1–2
+|match_RANG_SWAN=1–1
+
+|name_USFE=[[Unión San Felipe|U. San Felipe]]
+|match_USFE_DCON=1–1
+|match_USFE_EVER=2–2
+|match_USFE_GCRT=3–1
+|match_USFE_HUAC=1–3
+|match_USFE_DLSE=3–1
+|match_USFE_OHIG=3–1
+|match_USFE_RANG=1–0
+|match_USFE_ULCA=1–0
+|match_USFE_SWAN=1–2
+
+|name_ULCA=[[Unión La Calera|U. La Calera]]
+|match_ULCA_DCON=2–1
+|match_ULCA_EVER=1–1
+|match_ULCA_GCRT=2–0
+|match_ULCA_HUAC=2–1
+|match_ULCA_DLSE=0–0
+|match_ULCA_OHIG=1–1
+|match_ULCA_RANG=0–0
+|match_ULCA_USFE=2–1
+|match_ULCA_SWAN=0–0
+
+|name_SWAN=[[Santiago Wanderers|S. Wanderers]]
+|match_SWAN_DCON=0–1
+|match_SWAN_EVER=4–0
+|match_SWAN_GCRT=0–3
+|match_SWAN_HUAC=2–0
+|match_SWAN_DLSE=1–0
+|match_SWAN_OHIG=3–0
+|match_SWAN_RANG=0–0
+|match_SWAN_USFE=2–2
+|match_SWAN_ULCA=4–1
+
+|update=complete|source=
+}}
+
+===5th-place play-off===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=EVER|name_EVER=[[Everton de Viña del Mar|Everton]]
+|team2=DLSE|name_DLSE=[[Deportes La Serena]]
+|team3=RANG|name_RANG=[[Rangers de Talca|Rangers]]
+|team4=ULCA|name_ULCA=[[Unión La Calera]]
+|win_EVER=2|draw_EVER=0|loss_EVER=1|gf_EVER=8|ga_EVER=3
+|win_DLSE=2|draw_DLSE=0|loss_DLSE=1|gf_DLSE=5|ga_DLSE=3
+|win_RANG=2|draw_RANG=0|loss_RANG=1|gf_RANG=4|ga_RANG=5
+|win_ULCA=0|draw_ULCA=0|loss_ULCA=3|gf_ULCA=2|ga_ULCA=8
+
+|col_QC=#ACE1AF|text_QC=Qualified to Torneo Nacional
+|result1=QC
+|update=complete|source=
+}}
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=EVER|team2=DLSE|team3=RANG|team4=ULCA
+
+|name_EVER=[[Everton de Viña del Mar|Everton]]
+|match_EVER_DLSE=
+|match_EVER_RANG=5–0
+|match_EVER_ULCA=2–1
+
+|name_DLSE=[[Deportes La Serena|D. La Serena]]
+|match_DLSE_EVER=2–1
+|match_DLSE_RANG=0–1
+|match_DLSE_ULCA=
+
+|name_RANG=[[Rangers de Talca|Rangers]]
+|match_RANG_EVER=
+|match_RANG_DLSE=
+|match_RANG_ULCA=3–0
+
+|name_ULCA=[[Unión La Calera|U. La Calera]]
+|match_ULCA_EVER=
+|match_ULCA_DLSE=1–3
+|match_ULCA_RANG=
+
+|update=complete|source=
+}}
+
+==Second stage==
+===Torneo Promocional===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Torneo Promocional
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=COLO|name_COLO=[[Colo-Colo]]
+|team2=UESP|name_UESP=[[Unión Española]]
+|team3=MAGA|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|team4=RANG|name_RANG=[[Rangers de Talca|Rangers]]
+|team5=ULCA|name_ULCA=[[Unión La Calera]]
+|team6=DLSE|name_DLSE=[[Deportes La Serena]]
+|team7=OHIG|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|team8=USFE|name_USFE=[[Unión San Felipe]]
+|win_COLO=9|draw_COLO=5|loss_COLO=0|gf_COLO=37|ga_COLO=17
+|win_UESP=8|draw_UESP=2|loss_UESP=4|gf_UESP=32|ga_UESP=25
+|win_MAGA=5|draw_MAGA=6|loss_MAGA=3|gf_MAGA=29|ga_MAGA=24
+|win_RANG=5|draw_RANG=5|loss_RANG=4|gf_RANG=16|ga_RANG=22
+|win_ULCA=4|draw_ULCA=4|loss_ULCA=6|gf_ULCA=27|ga_ULCA=22
+|win_DLSE=3|draw_DLSE=5|loss_DLSE=6|gf_DLSE=14|ga_DLSE=21
+|win_OHIG=3|draw_OHIG=3|loss_OHIG=8|gf_OHIG=19|ga_OHIG=35
+|win_USFE=2|draw_USFE=4|loss_USFE=8|gf_USFE=18|ga_USFE=26
+
+|col_QA=#ACE1AF|text_QA=Qualified to Serie A
+|result1=QA|result2=QA|result3=QA|result4=QA
+|update=complete|source=
+}}</onlyinclude>
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=COLO|team2=DLSE|team3=MAGA|team4=OHIG|team5=USFE
+|team6=ULCA|team7=RANG|team8=UESP
+
+|name_COLO=[[Colo-Colo]]
+|match_COLO_DLSE=3–1
+|match_COLO_MAGA=2–2
+|match_COLO_OHIG=2–2
+|match_COLO_USFE=2–1
+|match_COLO_ULCA=4–2
+|match_COLO_RANG=3–1
+|match_COLO_UESP=1–0
+
+|name_DLSE=[[Deportes La Serena|D. La Serena]]
+|match_DLSE_COLO=0–3
+|match_DLSE_MAGA=3–3
+|match_DLSE_OHIG=1–0
+|match_DLSE_USFE=1–1
+|match_DLSE_ULCA=1–2
+|match_DLSE_RANG=0–0
+|match_DLSE_UESP=2–1
+
+|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|match_MAGA_COLO=2–2
+|match_MAGA_DLSE=2–0
+|match_MAGA_OHIG=4–2
+|match_MAGA_USFE=1–1
+|match_MAGA_ULCA=2–1
+|match_MAGA_RANG=1–2
+|match_MAGA_UESP=4–4
+
+|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|match_OHIG_COLO=1–6
+|match_OHIG_DLSE=2–1
+|match_OHIG_MAGA=1–2
+|match_OHIG_USFE=1–1
+|match_OHIG_ULCA=3–1
+|match_OHIG_RANG=0–0
+|match_OHIG_UESP=0–2
+
+|name_USFE=[[Unión San Felipe|U. San Felipe]]
+|match_USFE_COLO=1–3
+|match_USFE_DLSE=0–1
+|match_USFE_MAGA=3–3
+|match_USFE_OHIG=0–2
+|match_USFE_ULCA=2–0
+|match_USFE_RANG=3–1
+|match_USFE_UESP=2–3
+
+|name_ULCA=[[Unión La Calera|U. La Calera]]
+|match_ULCA_COLO=2–2
+|match_ULCA_DLSE=1–0
+|match_ULCA_MAGA=1–2
+|match_ULCA_OHIG=6–1
+|match_ULCA_USFE=2–1
+|match_ULCA_RANG=7–0
+|match_ULCA_UESP=2–3
+
+|name_RANG=[[Rangers de Talca|Rangers]]
+|match_RANG_COLO=1–1
+|match_RANG_DLSE=1–1
+|match_RANG_MAGA=1–0
+|match_RANG_OHIG=4–1
+|match_RANG_USFE=1–0
+|match_RANG_ULCA=0–0
+|match_RANG_UESP=2–1
+
+|name_UESP=[[Unión Española|U. Española]]
+|match_UESP_COLO=1–3
+|match_UESP_DLSE=2–2
+|match_UESP_MAGA=2–1
+|match_UESP_OHIG=5–3
+|match_UESP_USFE=3–1
+|match_UESP_ULCA=1–0
+|match_UESP_RANG=4–2
+
+|update=complete|source=
+}}
+
+==Final stage==
+=== Torneo Nacional ===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Torneo Nacional
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=SWAN|name_SWAN=[[Santiago Wanderers]]
+|team2=UCAT|name_UCAT=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=UCHI|name_UCHI=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=PALE|name_PALE=[[Club Deportivo Palestino|Palestino]]
+|team5=HUAC|name_HUAC=[[Huachipato]]
+|team6=AUDI|name_AUDI=[[Audax Italiano]]
+|team7=GCRT|name_GCRT=[[Deportes Temuco|Green Cross Temuco]]
+|team8=DCON|name_DCON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team9=SMOR|name_SMOR=[[Santiago Morning]]
+|team10=EVER|name_EVER=[[Everton de Viña del Mar|Everton]]
+|win_SWAN=11|draw_SWAN=3|loss_SWAN=4|gf_SWAN=37|ga_SWAN=20
+|win_UCAT=10|draw_UCAT=4|loss_UCAT=4|gf_UCAT=42|ga_UCAT=25
+|win_UCHI=9|draw_UCHI=6|loss_UCHI=3|gf_UCHI=31|ga_UCHI=17
+|win_PALE=7|draw_PALE=6|loss_PALE=5|gf_PALE=37|ga_PALE=34
+|win_HUAC=7|draw_HUAC=3|loss_HUAC=8|gf_HUAC=18|ga_HUAC=20
+|win_AUDI=5|draw_AUDI=5|loss_AUDI=8|gf_AUDI=20|ga_AUDI=26
+|win_GCRT=5|draw_GCRT=5|loss_GCRT=8|gf_GCRT=29|ga_GCRT=36
+|win_DCON=4|draw_DCON=6|loss_DCON=8|gf_DCON=21|ga_DCON=28
+|win_SMOR=5|draw_SMOR=4|loss_SMOR=9|gf_SMOR=32|ga_SMOR=46
+|win_EVER=4|draw_EVER=4|loss_EVER=10|gf_EVER=20|ga_EVER=35
+
+|col_C=#ffd700|text_C=Champions. Qualified to [[1969 Copa Libertadores]]
+|result1=C
+|col_PCLP=#ACE1AF|text_PCLP= Qualified to Pre-Copa Libertadores play-off
+|result2=PCLP|result3=PCLP
+|update=complete|source=
+}}</onlyinclude>
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUDI|team2=DCON|team3=EVER|team4=GCRT|team5=HUAC
+|team6=PALE|team7=SMOR|team8=UCAT|team9=UCHI|team10=SWAN
+
+|name_AUDI=[[Audax Italiano|Audax I.]]
+|match_AUDI_DCON=0–1
+|match_AUDI_EVER=4–3
+|match_AUDI_GCRT=1–1
+|match_AUDI_HUAC=0–3
+|match_AUDI_PALE=3–1
+|match_AUDI_SMOR=2–1
+|match_AUDI_UCAT=3–2
+|match_AUDI_UCHI=1–0
+|match_AUDI_SWAN=3–3
+
+|name_DCON=[[Deportes Concepción (Chile)|D. Concepción]]
+|match_DCON_AUDI=1–1
+|match_DCON_EVER=2–0
+|match_DCON_GCRT=0–0
+|match_DCON_HUAC=2–1
+|match_DCON_PALE=1–1
+|match_DCON_SMOR=5–2
+|match_DCON_UCAT=0–2
+|match_DCON_UCHI=0–2
+|match_DCON_SWAN=0–1
+
+|name_EVER=[[Everton de Viña del Mar|Everton]]
+|match_EVER_AUDI=1–1
+|match_EVER_DCON=2–0
+|match_EVER_GCRT=0–1
+|match_EVER_HUAC=0–1
+|match_EVER_PALE=3–3
+|match_EVER_SMOR=1–1
+|match_EVER_UCAT=2–0
+|match_EVER_UCHI=1–3
+|match_EVER_SWAN=2–1
+
+|name_GCRT=[[Deportes Temuco|Green Cross T.]]
+|match_GCRT_AUDI=2–1
+|match_GCRT_DCON=2–2
+|match_GCRT_EVER=0–0
+|match_GCRT_HUAC=1–0
+|match_GCRT_PALE=0–1
+|match_GCRT_SMOR=5–0
+|match_GCRT_UCAT=0–1
+|match_GCRT_UCHI=1–1
+|match_GCRT_SWAN=0–3
+
+|name_HUAC=[[Huachipato]]
+|match_HUAC_AUDI=2–1
+|match_HUAC_DCON=1–1
+|match_HUAC_EVER=2–0
+|match_HUAC_GCRT=1–0
+|match_HUAC_PALE=0–1
+|match_HUAC_SMOR=1–1
+|match_HUAC_UCAT=1–4
+|match_HUAC_UCHI=0–1
+|match_HUAC_SWAN=2–1
+
+|name_PALE=[[C.D. Palestino|Palestino]]
+|match_PALE_AUDI=4–3
+|match_PALE_DCON=1–1
+|match_PALE_EVER=4–1
+|match_PALE_GCRT=1–2
+|match_PALE_HUAC=1–2
+|match_PALE_SMOR=3–3
+|match_PALE_UCAT=3–3
+|match_PALE_UCHI=0–2
+|match_PALE_SWAN=3–1
+
+|name_SMOR=[[Santiago Morning|S. Morning]]
+|match_SMOR_AUDI=2–2
+|match_SMOR_DCON=4–3
+|match_SMOR_EVER=4–0
+|match_SMOR_GCRT=4–2
+|match_SMOR_HUAC=1–0
+|match_SMOR_PALE=0–1
+|match_SMOR_UCAT=2–1
+|match_SMOR_UCHI=3–5
+|match_SMOR_SWAN=0–2
+
+|name_UCAT=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCAT_AUDI=2–0
+|match_UCAT_DCON=2–1
+|match_UCAT_EVER=5–2
+|match_UCAT_GCRT=6–2
+|match_UCAT_HUAC=3–1
+|match_UCAT_PALE=5–2
+|match_UCAT_SMOR=3–2
+|match_UCAT_UCHI=0–0
+|match_UCAT_SWAN=2–2
+
+|name_UCHI=[[Club Universidad de Chile|U. de Chile]]
+|match_UCHI_AUDI=2–1
+|match_UCHI_DCON=2–0
+|match_UCHI_EVER=1–2
+|match_UCHI_GCRT=1–0
+|match_UCHI_HUAC=0–0
+|match_UCHI_PALE=3–3
+|match_UCHI_SMOR=5–0
+|match_UCHI_UCAT=1–1
+|match_UCHI_SWAN=0–2
+
+|name_SWAN=[[Santiago Wanderers|S. Wanderers]]
+|match_SWAN_AUDI=5–2
+|match_SWAN_DCON=4–1
+|match_SWAN_EVER=2–0
+|match_SWAN_GCRT=3–1
+|match_SWAN_HUAC=2–0
+|match_SWAN_PALE=0–1
+|match_SWAN_SMOR=2–1
+|match_SWAN_UCAT=1–0
+|match_SWAN_UCHI=2–2
+
+|update=complete|source=
+}}
+
+===Serie A===
+{{#invoke:sports table|main|style=WDL
+|section=Serie A
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=COLO|name_COLO=[[Colo-Colo]]
+|team2=UESP|name_UESP=[[Unión Española]]
+|team3=RANG|name_RANG=[[Rangers de Talca|Rangers]]
+|team4=MAGA|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|win_COLO=5|draw_COLO=0|loss_COLO=1|gf_COLO=24|ga_COLO=11
+|win_UESP=4|draw_UESP=1|loss_UESP=1|gf_UESP=17|ga_UESP=10
+|win_RANG=1|draw_RANG=1|loss_RANG=4|gf_RANG=10|ga_RANG=15
+|win_MAGA=1|draw_MAGA=0|loss_MAGA=5|gf_MAGA=7|ga_MAGA=22
+|update=complete|source=
+}}
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=COLO|team2=MAGA|team3=RANG|team4=UESP
+
+|name_COLO=[[Colo-Colo]]
+|match_COLO_MAGA=4–3
+|match_COLO_RANG=2–1
+|match_COLO_UESP=3–2
+
+|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|match_MAGA_COLO=0–6
+|match_MAGA_RANG=3–2
+|match_MAGA_UESP=1–3
+
+|name_RANG=[[Rangers de Talca|Rangers]]
+|match_RANG_COLO=1–6
+|match_RANG_MAGA=3–0
+|match_RANG_UESP=3–3
+
+|name_UESP=[[Unión Española|U. Española]]
+|match_UESP_COLO=4–3
+|match_UESP_MAGA=4–0
+|match_UESP_RANG=1–0
+
+|update=complete|source=
+}}
+
+===Serie B===
+{{#invoke:sports table|main|style=WDL
+|section=Serie B
+|show_limit=5
+|res_col_header=R
+|winpoints=2
+
+|team1=DLSE|name_DLSE=[[Deportes La Serena]]
+|team2=OHIG|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|team3=ULCA|name_ULCA=[[Unión La Calera]]
+|team4=USFE|name_USFE=[[Unión San Felipe]]
+|win_DLSE=4|draw_DLSE=0|loss_DLSE=2|gf_DLSE=13|ga_DLSE=9
+|win_OHIG=4|draw_OHIG=0|loss_OHIG=2|gf_OHIG=10|ga_OHIG=8
+|win_ULCA=2|draw_ULCA=1|loss_ULCA=3|gf_ULCA=13|ga_ULCA=12
+|win_USFE=1|draw_USFE=1|loss_USFE=4|gf_USFE=7|ga_USFE=14
+
+|col_R=#F08080|text_R=Relegated to [[1969 Segunda División de Chile]]
+|result4=R
+|update=complete|source=
+}}
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=OHIG|team2=DLSE|team3=USFE|team4=ULCA
+
+|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|match_OHIG_DLSE=2–3
+|match_OHIG_USFE=2–1
+|match_OHIG_ULCA=2–1
+
+|name_DLSE=[[Deportes La Serena|D. La Serena]]
+|match_DLSE_OHIG=1–2
+|match_DLSE_USFE=4–0
+|match_DLSE_ULCA=3–2
+
+|name_USFE=[[Unión San Felipe|U. San Felipe]]
+|match_USFE_OHIG=0–1
+|match_USFE_DLSE=2–0
+|match_USFE_ULCA=2–5
+
+|name_ULCA=[[Unión La Calera|U. La Calera]]
+|match_ULCA_OHIG=2–1
+|match_ULCA_DLSE=1–2
+|match_ULCA_USFE=2–2
+
+|update=complete|source=
+}}
+
+===Title===
+{{winners||Campeonato Profesional<br />1968 champion|[[File:Santiago Wanderers.png|40px|Santiago Wanderers]]<br />[[Santiago Wanderers]]|2nd}}
+
+==Pre-Copa Libertadores play-off==
+{{football box collapsible
+|date =9 January 1969
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1 =Livingstone {{goal|39}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =33,294 
+|referee =J. Cruzat
+}}
+{{football box collapsible
+|date =11 January 1969
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =[[Rubén Marcos|Marcos]] {{goal|70}}<br />[[Roberto Hodge|Hodge]] {{goal|76}}
+|goals2 = {{goal|48}} Herrera
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 63,720
+|referee =J. Cruzat
+}}
+<small>[[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the [[1969 Copa Libertadores]] due to better goal difference in the Final stage</small>
+
+==Top goalscorers==
+{| class="wikitable" border="1"
+|-
+! Rank
+! Name
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|PAR}} [[Eladio Zárate]]
+|[[Unión Española]]
+|align=center| 32
+|-
+| align=center | 2
+|{{flagicon|CHI}} [[Osvaldo Castro]]
+|[[Unión La Calera]]
+|align=center| 31
+|-
+| align=center | 3
+|{{flagicon|CHI}} [[Carlos Reinoso]]
+|[[Audax Italiano]]
+|align=center| 21
+|}
+
+==Sources==
+*[https://www.rsssf.org/tablesc/chile68.html RSSSF Chile 1968]
+*[http://www.chuncho.com/tablas/ta1968.html Tablas 1968]
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1968 Primera Division de Chile)}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1968 in South American football leagues|Chile]]
+[[Category:1968 in Chilean football|Prim]]

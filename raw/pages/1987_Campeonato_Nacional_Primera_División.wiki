@@ -1,0 +1,494 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1987
+|dates=4 July 1987 – 31 January 1988
+|champions=[[Club Deportivo Universidad Católica|Universidad Católica]] (6th title)
+|relegated=[[San Luis de Quillota|San Luis]]<br>[[Rangers de Talca|Rangers]]<br>[[Lota Schwager]]<small> (Liguilla Promoción)</small>
+|matches=240
+|goals=580
+|continental_cup1=[[1988 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Club Deportivo Universidad Católica|Universidad Católica]]<br>[[Colo-Colo]] (Liguilla winners)
+|top_goalscorer=[[Osvaldo Hurtado (Chilean football manager)|Osvaldo Hurtado]]<br>(21 goals)
+|biggest_home_win= {{nowrap|[[Club Universidad de Chile|Univ. de Chile]] 7–0 [[Deportes Concepción (Chile)|Dep. Concepción]]<br />(2 January 1988)}} 
+|biggest_away_win= 
+|highest_attendance= 73,464 {{nowrap|[[Colo-Colo]] 1–0 [[Club Universidad de Chile|Universidad de Chile]]<br />(26 December)}} 
+|lowest_attendance=
+|total_attendance=1,424,048
+|average_attendance=5,933
+|prev_season=[[1986 Primera División de Chile|1986]]
+|next_season=[[1988 Primera División de Chile|1988]]
+}}
+[[File:Trofeo_del_Campeonato_Nacional_1987_de_Chile.JPG | thumb|right | Team's winning trophy in 1987]]
+The '''1987 Campeonato Nacional''' was Chilean football league top tier's 57th season. [[Club Deportivo Universidad Católica|Universidad Católica]] was the tournament's champion, winning its sixth title.<ref>{{cite web |url = https://www.cruzados.cl/el-club/historia/campeonato-nacional-1987.html | title = Campeonato Nacional 1987 | publisher = Cruzados.cl | access-date = 1 September 2018}}</ref>
+
+==League table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=CLO|name_CLO=[[Cobreloa]]
+|team4=CSA|name_CSA=[[Cobresal]]
+|team5=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team6=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team7=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team8=FVI|name_FVI=[[C.D. Arturo Fernández Vial|Fernández Vial]]
+|team9=PAL|name_PAL=Palestino
+|team10=HUA|name_HUA=[[Huachipato]]
+|team11=DIQ|name_DIQ=[[Deportes Iquique]]
+|team12=UES|name_UES=[[Unión Española]]
+|team13=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team14=LSC|name_LSC=[[Lota Schwager]]
+|team15=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team16=SLU|name_SLU=[[San Luis de Quillota|San Luis]]
+|win_UCA=21|draw_UCA=7|loss_UCA=2|gf_UCA=51|ga_UCA=16
+|win_COL=14|draw_COL=11|loss_COL=5|gf_COL=44|ga_COL=28
+|win_CLO=13|draw_CLO=12|loss_CLO=5|gf_CLO=44|ga_CLO=32
+|win_CSA=11|draw_CSA=12|loss_CSA=7|gf_CSA=44|ga_CSA=38
+|win_UCH=10|draw_UCH=11|loss_UCH=9|gf_UCH=49|ga_UCH=33
+|win_NAV=10|draw_NAV=10|loss_NAV=10|gf_NAV=39|ga_NAV=33
+|win_EVE=9|draw_EVE=11|loss_EVE=10|gf_EVE=33|ga_EVE=32
+|win_FVI=9|draw_FVI=11|loss_FVI=10|gf_FVI=32|ga_FVI=32
+|win_PAL=9|draw_PAL=11|loss_PAL=10|gf_PAL=46|ga_PAL=57
+|win_HUA=10|draw_HUA=8|loss_HUA=12|gf_HUA=30|ga_HUA=37
+|win_DIQ=10|draw_DIQ=7|loss_DIQ=13|gf_DIQ=34|ga_DIQ=44
+|win_UES=8|draw_UES=10|loss_UES=12|gf_UES=29|ga_UES=34
+|win_DCO=7|draw_DCO=12|loss_DCO=11|gf_DCO=31|ga_DCO=40
+|win_LSC=9|draw_LSC=8|loss_LSC=13|gf_LSC=24|ga_LSC=33
+|win_RAN=9|draw_RAN=7|loss_RAN=14|gf_RAN=31|ga_RAN=47
+|win_SLU=3|draw_SLU=8|loss_SLU=19|gf_SLU=19|ga_SLU=43
+
+|col_CQ=#ffd700|text_CQ=Champions; Qualified to [[1988 Copa Libertadores]]
+|result1=CQ
+|col_Q=#D0F0C0|text_Q=Qualified to Liguilla Pre-Copa Libertadores
+|result2=Q|result3=Q|result4=Q|result5=Q
+|col_RP=#FFCCCC|text_RP=To Promotion/relegation Liguilla
+|result14=RP
+|col_R=#F8A6A6|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Nacional]]<br />1987 champions|[[Club Deportivo Universidad Católica|Universidad Católica]]|6th}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CLO|team2=CSA|team3=COL|team4=DCO|team5=EVE
+|team6=FVI|team7=HUA|team8=DIQ|team9=LSC|team10=NAV
+|team11=PAL|team12=RAN|team13=SLU|team14=UCA|team15=UCH
+|team16=UES
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_CSA=1–2
+|match_CLO_COL=3–1
+|match_CLO_DCO=0–0
+|match_CLO_EVE=3–2
+|match_CLO_FVI=3–1
+|match_CLO_HUA=1–1
+|match_CLO_DIQ=1–0
+|match_CLO_LSC=2–0
+|match_CLO_NAV=1–1
+|match_CLO_PAL=3–1
+|match_CLO_RAN=2–0
+|match_CLO_SLU=2–1
+|match_CLO_UCA=0–1
+|match_CLO_UCH=1–1
+|match_CLO_UES=1–0
+
+|name_CSA=[[Cobresal]]
+|match_CSA_CLO=2–2
+|match_CSA_COL=0–0
+|match_CSA_DCO=3–1
+|match_CSA_EVE=1–1
+|match_CSA_FVI=2–0
+|match_CSA_HUA=2–1
+|match_CSA_DIQ=2–0
+|match_CSA_LSC=1–2
+|match_CSA_NAV=2–2
+|match_CSA_PAL=6–3
+|match_CSA_RAN=3–2
+|match_CSA_SLU=0–0
+|match_CSA_UCA=1–1
+|match_CSA_UCH=2–1
+|match_CSA_UES=0–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_CLO=2–2
+|match_COL_CSA=3–0
+|match_COL_DCO=1–0
+|match_COL_EVE=2–2
+|match_COL_FVI=1–4
+|match_COL_HUA=3–0
+|match_COL_DIQ=1–1
+|match_COL_LSC=1–0
+|match_COL_NAV=2–1
+|match_COL_PAL=1–1
+|match_COL_RAN=1–0
+|match_COL_SLU=0–0
+|match_COL_UCA=1–1
+|match_COL_UCH=1–0
+|match_COL_UES=1–2
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_CLO=0–0
+|match_DCO_CSA=1–1
+|match_DCO_COL=0–0
+|match_DCO_EVE=3–2
+|match_DCO_FVI=0–0
+|match_DCO_HUA=1–1
+|match_DCO_DIQ=4–1
+|match_DCO_LSC=1–0
+|match_DCO_NAV=1–1
+|match_DCO_PAL=1–0
+|match_DCO_RAN=4–0
+|match_DCO_SLU=3–0
+|match_DCO_UCA=1–2
+|match_DCO_UCH=4–1
+|match_DCO_UES=0–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_CLO=1–3
+|match_EVE_CSA=2–1
+|match_EVE_COL=1–2
+|match_EVE_DCO=1–1
+|match_EVE_FVI=0–0
+|match_EVE_HUA=3–0
+|match_EVE_DIQ=1–1
+|match_EVE_LSC=1–1
+|match_EVE_NAV=1–1
+|match_EVE_PAL=2–0
+|match_EVE_RAN=2–0
+|match_EVE_SLU=1–0
+|match_EVE_UCA=0–0
+|match_EVE_UCH=0–0
+|match_EVE_UES=0–0
+
+|name_FVI=[[C.D. Arturo Fernández Vial|F. Vial]]
+|match_FVI_CLO=2–2
+|match_FVI_CSA=2–2
+|match_FVI_COL=1–3
+|match_FVI_DCO=1–1
+|match_FVI_EVE=2–0
+|match_FVI_HUA=2–3
+|match_FVI_DIQ=4–2
+|match_FVI_LSC=0–0
+|match_FVI_NAV=0–2
+|match_FVI_PAL=1–1
+|match_FVI_RAN=1–0
+|match_FVI_SLU=1–0
+|match_FVI_UCA=0–0
+|match_FVI_UCH=1–1
+|match_FVI_UES=1–0
+
+|name_HUA=[[Huachipato]]
+|match_HUA_CLO=0–1
+|match_HUA_CSA=1–0
+|match_HUA_COL=1–0
+|match_HUA_DCO=4–1
+|match_HUA_EVE=1–0
+|match_HUA_FVI=0–1
+|match_HUA_DIQ=1–1
+|match_HUA_LSC=2–0
+|match_HUA_NAV=2–0
+|match_HUA_PAL=2–2
+|match_HUA_RAN=1–2
+|match_HUA_SLU=0–0
+|match_HUA_UCA=1–0
+|match_HUA_UCH=2–1
+|match_HUA_UES=0–0
+
+|name_DIQ=[[Deportes Iquique|Iquique]]
+|match_DIQ_CLO=1–0
+|match_DIQ_CSA=1–0
+|match_DIQ_COL=1–1
+|match_DIQ_DCO=2–1
+|match_DIQ_EVE=2–1
+|match_DIQ_FVI=3–1
+|match_DIQ_HUA=3–0
+|match_DIQ_LSC=2–1
+|match_DIQ_NAV=1–0
+|match_DIQ_PAL=2–1
+|match_DIQ_RAN=1–2
+|match_DIQ_SLU=1–0
+|match_DIQ_UCA=0–1
+|match_DIQ_UCH=1–1
+|match_DIQ_UES=0–0
+
+|name_LSC=[[Lota Schwager|Lota S.]]
+|match_LSC_CLO=0–1
+|match_LSC_CSA=1–3
+|match_LSC_COL=2–1
+|match_LSC_DCO=0–0
+|match_LSC_EVE=0–0
+|match_LSC_FVI=0–0
+|match_LSC_HUA=1–0
+|match_LSC_DIQ=3–0
+|match_LSC_NAV=4–2
+|match_LSC_PAL=0–1
+|match_LSC_RAN=0–0
+|match_LSC_SLU=1–0
+|match_LSC_UCA=1–3
+|match_LSC_UCH=0–2
+|match_LSC_UES=1–0
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_CLO=2–1
+|match_NAV_CSA=1–1
+|match_NAV_COL=0–0
+|match_NAV_DCO=3–0
+|match_NAV_EVE=3–1
+|match_NAV_FVI=1–0
+|match_NAV_HUA=1–0
+|match_NAV_DIQ=2–1
+|match_NAV_LSC=0–1
+|match_NAV_PAL=1–1
+|match_NAV_RAN=5–0
+|match_NAV_SLU=3–2
+|match_NAV_UCA=2–3
+|match_NAV_UCH=0–1
+|match_NAV_UES=0–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_CLO=2–2
+|match_PAL_CSA=1–3
+|match_PAL_COL=1–5
+|match_PAL_DCO=1–1
+|match_PAL_EVE=2–1
+|match_PAL_FVI=2–1
+|match_PAL_HUA=4–2
+|match_PAL_DIQ=3–2
+|match_PAL_LSC=1–1
+|match_PAL_NAV=2–1
+|match_PAL_RAN=4–4
+|match_PAL_SLU=3–2
+|match_PAL_UCA=0–2
+|match_PAL_UCH=1–1
+|match_PAL_UES=0–0
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_CLO=1–1
+|match_RAN_CSA=2–2
+|match_RAN_COL=0–2
+|match_RAN_DCO=2–0
+|match_RAN_EVE=1–2
+|match_RAN_FVI=0–3
+|match_RAN_HUA=3–1
+|match_RAN_DIQ=2–1
+|match_RAN_LSC=1–0
+|match_RAN_NAV=0–0
+|match_RAN_PAL=1–2
+|match_RAN_SLU=2–0
+|match_RAN_UCA=1–2
+|match_RAN_UCH=1–0
+|match_RAN_UES=0–3
+
+|name_SLU=[[San Luis de Quillota|San Luis]]
+|match_SLU_CLO=1–1
+|match_SLU_CSA=2–0
+|match_SLU_COL=0–2
+|match_SLU_DCO=0–0
+|match_SLU_EVE=1–2
+|match_SLU_FVI=0–1
+|match_SLU_HUA=1–1
+|match_SLU_DIQ=1–1
+|match_SLU_LSC=1–2
+|match_SLU_NAV=0–2
+|match_SLU_PAL=1–0
+|match_SLU_RAN=0–1
+|match_SLU_UCA=0–2
+|match_SLU_UCH=0–0
+|match_SLU_UES=5–0
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_CLO=3–0
+|match_UCA_CSA=0–0
+|match_UCA_COL=1–1
+|match_UCA_DCO=2–0
+|match_UCA_EVE=0–1
+|match_UCA_FVI=1–0
+|match_UCA_HUA=2–0
+|match_UCA_DIQ=2–0
+|match_UCA_LSC=1–0
+|match_UCA_NAV=3–1
+|match_UCA_PAL=4–1
+|match_UCA_RAN=1–1
+|match_UCA_SLU=6–1
+|match_UCA_UCH=2–1
+|match_UCA_UES=1–0
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_CLO=3–3
+|match_UCH_CSA=3–0
+|match_UCH_COL=1–2
+|match_UCH_DCO=7–0
+|match_UCH_EVE=0–1
+|match_UCH_FVI=0–0
+|match_UCH_HUA=1–1
+|match_UCH_DIQ=4–0
+|match_UCH_LSC=5–1
+|match_UCH_NAV=1–0
+|match_UCH_PAL=2–2
+|match_UCH_RAN=2–1
+|match_UCH_SLU=2–0
+|match_UCH_UCA=1–2
+|match_UCH_UES=4–4
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_CLO=0–1
+|match_UES_CSA=1–2
+|match_UES_COL=2–3
+|match_UES_DCO=2–1
+|match_UES_EVE=1–0
+|match_UES_FVI=2–1
+|match_UES_HUA=0–1
+|match_UES_DIQ=3–2
+|match_UES_LSC=1–1
+|match_UES_NAV=1–1
+|match_UES_PAL=2–3
+|match_UES_RAN=1–1
+|match_UES_SLU=3–0
+|match_UES_UCA=0–1
+|match_UES_UCH=0–2
+
+|update=complete|source=
+}}
+
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Osvaldo Hurtado (Chilean football manager)|Osvaldo Hurtado]]||[[Club Deportivo Universidad Católica|Universidad Católica]]||21
+|}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =3 February 1988
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 =Valdir P. {{goal|12}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =40,476
+|referee =G. Castro
+}}
+{{football box collapsible
+|date =3 February 1988
+|team1 = [[Colo-Colo]]
+|score = 3 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Leonardo Montenegro|Montenegro]] {{goal|16}}<br>[[Ricardo Dabrowski|Dabrowski]] {{goal|85}}<br>[[:es:Arturo Jáuregui Peña|Jáuregui]] {{goal|87}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =40,476
+|referee =H. Silva
+}}
+----
+{{football box collapsible
+|date =6 February 1988
+|team1 = [[Cobreloa]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 =[[:es:Camilo Pino Pedreros|Pino]] {{goal|69}}
+|goals2 = 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =68,502
+|referee =S. Imperatore
+}}
+{{football box collapsible
+|date =6 February 1988
+|team1 = [[Colo-Colo]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1 =
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =68,502
+|referee =V. Ojeda
+}}
+----
+{{football box collapsible
+|date =10 February 1988
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 0 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =
+|goals2 ={{goal|21}} [[Aníbal González (footballer, born 1964)|A. González]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =45,968
+|referee =E. Marín
+}}
+{{football box collapsible
+|date =10 February 1988
+|team1 = [[Colo-Colo]]
+|score = 2 – 0
+|report = 
+|team2 = [[Cobresal]]
+|goals1 =[[:es:Arturo Jáuregui Peña|Jáuregui]] {{goal|34}}<br>[[Jaime Pizarro|Pizarro]] {{goal|64|pen.}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =45,968
+|referee =S. Vásquez 
+}}
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=CLO|name_CLO=[[Cobreloa]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=CSA|name_CSA=[[Cobresal]]
+|win_COL=2|draw_COL=1|loss_COL=0|gf_COL=5|ga_COL=0
+|win_CLO=2|draw_CLO=0|loss_CLO=1|gf_CLO=2|ga_CLO=3
+|win_UCH=1|draw_UCH=1|loss_UCH=1|gf_UCH=1|ga_UCH=1
+|win_CSA=0|draw_CSA=0|loss_CSA=3|gf_CSA=0|ga_CSA=4
+
+|col_Q=#ACE1AF|text_Q=Qualified to [[1988 Copa Libertadores]]
+|result1=Q
+|update=complete|source=
+}}
+
+==Promotion/relegation Liguilla==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team2=LSC|name_LSC=[[Lota Schwager]]
+|team3=ATA|name_ATA=[[Regional Atacama]]
+|win_OHI=1|draw_OHI=1|loss_OHI=0|gf_OHI=3|ga_OHI=1
+|win_LSC=1|draw_LSC=1|loss_LSC=0|gf_LSC=2|ga_LSC=1
+|win_ATA=0|draw_ATA=0|loss_ATA=2|gf_ATA=0|ga_ATA=3
+
+|col_PD=#ACE1AF|text_PD=Promoted to [[Primera División de Chile|Primera División]]
+|result1=PD
+|col_SD=#F8A6A6|text_SD=To [[Primera B (Chile)|Segunda División]]
+|result2=SD|result3=SD
+|update=complete|source=
+}}
+
+==See also==
+*[[1987 Copa Lan Chile]]
+
+==References==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile87.html RSSSF Chile 1987]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1987 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1987 in South American football leagues|Chile]]
+[[Category:1987 in Chilean football|Primera]]

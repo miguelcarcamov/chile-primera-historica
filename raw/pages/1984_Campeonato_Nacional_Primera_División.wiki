@@ -1,0 +1,657 @@
+{{short description|1984 Chilean football league}}
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1984
+|dates=21 July 1984 – 22 December 1984
+|champions=[[Club Deportivo Universidad Católica|Universidad Católica]] (5th title)
+|relegated=[[Santiago Wanderers]]<br>[[Deportes Antofagasta]]<br>[[Deportes La Serena]]<br>[[Regional Atacama]]<br>[[Trasandino de Los Andes|Trasandino]]<br>[[C.D. Arturo Fernández Vial|Fernández Vial]]<br>[[Deportes Temuco|Green Cross Temuco]]<br>[[Coquimbo Unido]]
+|matches=345
+|goals=845
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=[[Víctor Cabrera (Chilean footballer)|Víctor Cabrera]]<br>(18 goals)
+|biggest_home_win= {{nowrap|[[Colo-Colo]] 8–1 [[San Luis de Quillota|San Luis]]<br />(9 December)}} 
+|biggest_away_win= 
+|highest_attendance= 69,597 {{nowrap|[[Colo-Colo]] 1–0 [[Club Universidad de Chile|Universidad de Chile]]<br />(16 September)}} 
+|lowest_attendance=
+|total_attendance=1,733,641
+|average_attendance=5,040
+|prev_season=[[1983 Primera División de Chile|1983]]
+|next_season=[[1985 Primera División de Chile|1985]]
+}}
+The '''1984 Campeonato Nacional''' was Chilean football league top tier’s  52nd season. [[Club Deportivo Universidad Católica|Universidad Católica]] was the tournament’s champion, winning its fifth title.<ref>{{cite web |url = https://www.cruzados.cl/el-club/historia/campeonato-nacional-1984.html | title = Campeonato Nacional 1984 | publisher = Cruzados.cl | access-date = 1 September 2018}}</ref> The champion was decided by a small final tournament (Liguilla).
+
+==North Zone==
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=CLO|name_CLO=[[Cobreloa]]
+|team2=CSA|name_CSA=[[Cobresal]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=ARI|name_ARI=[[San Marcos de Arica|Deportes Arica]]
+|team5=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team6=IQU|name_IQU=[[Deportes Iquique]]
+|team7=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team8=SFE|name_SFE=[[Unión San Felipe]]
+|team9=SLU|name_SLU=[[San Luis de Quillota|San Luis]]
+|team10=SWA|name_SWA=[[Santiago Wanderers]]
+|team11=ANT|name_ANT=[[Deportes Antofagasta]]
+|team12=LSE|name_LSE=[[Deportes La Serena]]
+|team13=ATA|name_ATA=[[Regional Atacama]]
+|win_CLO=18|draw_CLO=5|loss_CLO=3|gf_CLO=47|ga_CLO=14
+|win_CSA=16|draw_CSA=6|loss_CSA=4|gf_CSA=44|ga_CSA=20
+|win_COL=14|draw_COL=8|loss_COL=4|gf_COL=52|ga_COL=21
+|win_ARI=11|draw_ARI=8|loss_ARI=7|gf_ARI=36|ga_ARI=33
+|win_MAG=10|draw_MAG=9|loss_MAG=7|gf_MAG=43|ga_MAG=30
+|win_IQU=7|draw_IQU=12|loss_IQU=7|gf_IQU=23|ga_IQU=28
+|win_PAL=10|draw_PAL=5|loss_PAL=11|gf_PAL=44|ga_PAL=37
+|win_SFE=7|draw_SFE=10|loss_SFE=9|gf_SFE=23|ga_SFE=29
+|win_SLU=9|draw_SLU=6|loss_SLU=11|gf_SLU=28|ga_SLU=49
+|win_SWA=6|draw_SWA=10|loss_SWA=10|gf_SWA=21|ga_SWA=29
+|win_ANT=6|draw_ANT=5|loss_ANT=15|gf_ANT=24|ga_ANT=47
+|win_LSE=2|draw_LSE=9|loss_LSE=15|gf_LSE=26|ga_LSE=48
+|win_ATA=3|draw_ATA=7|loss_ATA=16|gf_ATA=26|ga_ATA=55
+
+|col_Q=green1|text_Q=Qualified to Championship Liguilla
+|result1=Q|result2=Q
+|col_R=red1|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result10=R|result11=R|result12=R|result13=R
+|update=complete|source=
+}}
+
+===Scores===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANT|team2=ARI|team3=ATA|team4=CLO|team5=CSA
+|team6=COL|team7=IQU|team8=LSE|team9=MAG|team10=PAL
+|team11=SFE|team12=SLU|team13=SWA
+
+|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|match_ANT_ARI=2–1
+|match_ANT_ATA=2–2
+|match_ANT_CLO=0–3
+|match_ANT_CSA=1–3
+|match_ANT_COL=1–2
+|match_ANT_IQU=0–3
+|match_ANT_LSE=2–1
+|match_ANT_MAG=1–0
+|match_ANT_PAL=1–1
+|match_ANT_SFE=1–0
+|match_ANT_SLU=2–3
+|match_ANT_SWA=3–0
+
+|name_ARI=[[Deportes Arica|Arica]]
+|match_ARI_ANT=2–1
+|match_ARI_ATA=1–0
+|match_ARI_CLO=1–1
+|match_ARI_CSA=3–1
+|match_ARI_COL=0–0
+|match_ARI_IQU=1–1
+|match_ARI_LSE=2–0
+|match_ARI_MAG=1–1
+|match_ARI_PAL=2–0
+|match_ARI_SFE=1–0
+|match_ARI_SLU=0–2
+|match_ARI_SWA=0–0
+
+|name_ATA=[[Regional Atacama|Atacama]]
+|match_ATA_ANT=1–1
+|match_ATA_ARI=0–0
+|match_ATA_CLO=0–1
+|match_ATA_CSA=0–1
+|match_ATA_COL=0–2
+|match_ATA_IQU=1–0
+|match_ATA_LSE=5–3
+|match_ATA_MAG=2–4
+|match_ATA_PAL=3–1
+|match_ATA_SFE=0–0
+|match_ATA_SLU=2–3
+|match_ATA_SWA=0–0
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_ANT=1–0
+|match_CLO_ARI=2–0
+|match_CLO_ATA=3–2
+|match_CLO_CSA=3–0
+|match_CLO_COL=0–0
+|match_CLO_IQU=6–0
+|match_CLO_LSE=1–0
+|match_CLO_MAG=2–0
+|match_CLO_PAL=3–2
+|match_CLO_SFE=1–0
+|match_CLO_SLU=4–0
+|match_CLO_SWA=1–1
+
+|name_CSA=[[Cobresal]]
+|match_CSA_ANT=2–0
+|match_CSA_ARI=2–1
+|match_CSA_ATA=7–1
+|match_CSA_CLO=0–1
+|match_CSA_COL=2–0
+|match_CSA_IQU=2–0
+|match_CSA_LSE=4–1
+|match_CSA_MAG=0–0
+|match_CSA_PAL=3–2
+|match_CSA_SFE=1–0
+|match_CSA_SLU=4–0
+|match_CSA_SWA=2–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_ANT=6–1
+|match_COL_ARI=1–3
+|match_COL_ATA=3–0
+|match_COL_CLO=1–3
+|match_COL_CSA=1–1
+|match_COL_IQU=4–1
+|match_COL_LSE=2–1
+|match_COL_MAG=1–1
+|match_COL_PAL=3–1
+|match_COL_SFE=2–0
+|match_COL_SLU=8–1
+|match_COL_SWA=4–0
+
+|name_IQU=[[Deportes Iquique|Iquique]]
+|match_IQU_ANT=2–0
+|match_IQU_ARI=0–0
+|match_IQU_ATA=1–0
+|match_IQU_CLO=0–0
+|match_IQU_CSA=0–1
+|match_IQU_COL=0–0
+|match_IQU_LSE=1–1
+|match_IQU_MAG=0–0
+|match_IQU_PAL=3–2
+|match_IQU_SFE=2–0
+|match_IQU_SLU=0–0
+|match_IQU_SWA=1–0
+
+|name_LSE=[[Deportes La Serena|La Serena]]
+|match_LSE_ANT=0–1
+|match_LSE_ARI=5–6
+|match_LSE_ATA=1–1
+|match_LSE_CLO=1–1
+|match_LSE_CSA=2–3
+|match_LSE_COL=1–1
+|match_LSE_IQU=2–2
+|match_LSE_MAG=3–1
+|match_LSE_PAL=1–0
+|match_LSE_SFE=0–0
+|match_LSE_SLU=1–2
+|match_LSE_SWA=0–0
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_ANT=4–2
+|match_MAG_ARI=5–1
+|match_MAG_ATA=1–0
+|match_MAG_CLO=1–2
+|match_MAG_CSA=1–1
+|match_MAG_COL=0–2
+|match_MAG_IQU=1–0
+|match_MAG_LSE=1–0
+|match_MAG_PAL=2–2
+|match_MAG_SFE=2–2
+|match_MAG_SLU=6–0
+|match_MAG_SWA=3–1
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_ANT=2–0
+|match_PAL_ARI=2–3
+|match_PAL_ATA=7–2
+|match_PAL_CLO=2–0
+|match_PAL_CSA=0–1
+|match_PAL_COL=2–2
+|match_PAL_IQU=2–0
+|match_PAL_LSE=3–0
+|match_PAL_MAG=3–1
+|match_PAL_SFE=2–1
+|match_PAL_SLU=1–1
+|match_PAL_SWA=2–0
+
+|name_SFE=[[Unión San Felipe|San Felipe]]
+|match_SFE_ANT=1–0
+|match_SFE_ARI=1–0
+|match_SFE_ATA=3–2
+|match_SFE_CLO=1–0
+|match_SFE_CSA=1–1
+|match_SFE_COL=0–3
+|match_SFE_IQU=3–3
+|match_SFE_LSE=1–1
+|match_SFE_MAG=0–0
+|match_SFE_PAL=1–0
+|match_SFE_SLU=2–1
+|match_SFE_SWA=1–0
+
+|name_SLU=[[San Luis de Quillota|San Luis]]
+|match_SLU_ANT=0–0
+|match_SLU_ARI=0–3
+|match_SLU_ATA=4–2
+|match_SLU_CLO=0–2
+|match_SLU_CSA=0–0
+|match_SLU_COL=0–3
+|match_SLU_IQU=0–0
+|match_SLU_LSE=3–0
+|match_SLU_MAG=2–5
+|match_SLU_PAL=1–2
+|match_SLU_SFE=0–0
+|match_SLU_SWA=1–0
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_ANT=2–2
+|match_SWA_ARI=1–1
+|match_SWA_ATA=5–0
+|match_SWA_CLO=2–0
+|match_SWA_CSA=1–0
+|match_SWA_COL=1–1
+|match_SWA_IQU=1–1
+|match_SWA_LSE=2–0
+|match_SWA_MAG=0–0
+|match_SWA_PAL=1–2
+|match_SWA_SFE=1–0
+|match_SWA_SLU=2–1
+
+|update=complete|source=
+}}
+===Interzone===
+{| class="wikitable" style="text-align:center; float:left; margin-right:1em;"
+|-
+
+|width="50"|[[C.D. Arturo Fernández Vial|FVI]]
+|width="30"|0–1
+|width="50"|[[Cobresal|CSA]]
+|width="30"|1–1
+|-
+
+|width="50"|[[Deportes Antofagasta|ANT]]
+|width="30"|0–1
+|width="50"|[[Naval de Talcahuano|NAV]]
+|width="30"|4–0
+|-
+
+|width="50"|[[San Luis de Quillota|SLU]]
+|width="30"|2–0
+|width="50"|[[Everton de Viña del Mar|EVE]]
+|width="30"|0–1
+|-
+
+|width="50"|[[Santiago Wanderers|SWA]]
+|width="30"|1–1
+|width="50"|[[Unión Española|UES]]
+|width="30"|3–0
+|-
+
+|width="50"|[[Deportes Iquique|IQU]]
+|width="30"|1–0
+|width="50"|[[Rangers de Talca|RAN]]
+|width="30"|1–1
+|-
+
+|width="50"|[[Deportes Arica|ARI]]
+|width="30"|3–2
+|width="50"|[[O'Higgins F.C.|OHI]]
+|width="30"|3–0
+|-
+
+|width="50"|[[Cobreloa|CLO]]
+|width="30"|4–0
+|width="50"|[[Coquimbo Unido|COQ]]
+|width="30"|0–2
+|}
+{| class="wikitable" style="text-align:center;float:left; margin-right:1em;"
+|-
+|width="50"|[[Deportes La Serena|LSE]]
+|width="30"|0–0
+|width="50"|[[Deportes Temuco|GCT]]
+|width="30"|3–1
+|-
+
+|width="50"|[[Club Deportivo Universidad Católica|UCA]]
+|width="30"|1–0
+|width="50"|[[Club Deportivo Palestino|PAL]]
+|width="30"|1–1
+|-
+
+|width="50"|[[Colo-Colo|COL]]
+|width="30"|1–0
+|width="50"|[[Club Universidad de Chile|UCH]]
+|width="30"|2–0
+|-
+
+|width="50"|[[Deportes Magallanes|MAG]]
+|width="30"|3–1
+|width="50"|[[Huachipato|HUA]]
+|width="30"|1–0
+|-
+
+|width="50"|[[Regional Atacama|ATA]]
+|width="30"|0–0
+|width="50"|[[Trasandino de Los Andes|TRA]]
+|width="30"|1–0
+|-
+
+|width="50"|[[Unión San Felipe|SFE]]
+|width="30"|1–1
+|width="50"|[[Audax Italiano|AUD]]
+|width="30"|4–4
+|}{{clear left}}
+
+==South Zone==
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=UES|name_UES=[[Unión Española]]
+|team3=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team4=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team5=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team6=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team7=HUA|name_HUA=[[Huachipato]]
+|team8=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team9=TRA|name_TRA=[[Trasandino de Los Andes|Trasandino]]
+|team10=AUD|name_AUD=[[Audax Italiano]]
+|team11=FVI|name_FVI=[[C.D. Arturo Fernández Vial|Fernández Vial]]
+|team12=GCT|name_GCT=[[Deportes Temuco|Green Cross Temuco]]
+|team13=COQ|name_COQ=[[Coquimbo Unido]]
+|win_UCA=15|draw_UCA=7|loss_UCA=4|gf_UCA=46|ga_UCA=18
+|win_UES=13|draw_UES=9|loss_UES=4|gf_UES=34|ga_UES=16
+|win_NAV=12|draw_NAV=7|loss_NAV=7|gf_NAV=32|ga_NAV=18
+|win_OHI=11|draw_OHI=7|loss_OHI=8|gf_OHI=32|ga_OHI=30
+|win_UCH=10|draw_UCH=8|loss_UCH=8|gf_UCH=29|ga_UCH=23
+|win_RAN=8|draw_RAN=9|loss_RAN=9|gf_RAN=34|ga_RAN=35
+|win_HUA=10|draw_HUA=5|loss_HUA=11|gf_HUA=34|ga_HUA=36
+|win_EVE=8|draw_EVE=9|loss_EVE=9|gf_EVE=22|ga_EVE=28
+|win_TRA=9|draw_TRA=6|loss_TRA=11|gf_TRA=38|ga_TRA=37
+|win_AUD=8|draw_AUD=8|loss_AUD=10|gf_AUD=37|ga_AUD=40
+|win_FVI=8|draw_FVI=6|loss_FVI=12|gf_FVI=25|ga_FVI=36
+|win_GCT=6|draw_GCT=7|loss_GCT=13|gf_GCT=18|ga_GCT=37
+|win_COQ=4|draw_COQ=6|loss_COQ=16|gf_COQ=17|ga_COQ=41
+
+|col_QC=green1|text_QC=Qualified to Championship Liguilla
+|result1=QC|result2=QC
+|col_RP=red3|text_RP=Qualified to Relegation Play-off
+|result9=RP|result10=RP
+|col_R=red1|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result11=R|result12=R|result13=R
+|update=complete|source=
+}}
+===Scores===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=COQ|team3=EVE|team4=FVI|team5=GCT
+|team6=HUA|team7=NAV|team8=OHI|team9=RAN|team10=TRA
+|team11=UCA|team12=UCH|team13=UES
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_COQ=3–0
+|match_AUD_EVE=0–0
+|match_AUD_FVI=2–1
+|match_AUD_GCT=2–0
+|match_AUD_HUA=2–0
+|match_AUD_NAV=1–3
+|match_AUD_OHI=1–2
+|match_AUD_RAN=4–2
+|match_AUD_TRA=3–1
+|match_AUD_UCA=1–6
+|match_AUD_UCH=2–2
+|match_AUD_UES=0–1
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_AUD=2–2
+|match_COQ_EVE=3–1
+|match_COQ_FVI=0–0
+|match_COQ_GCT=1–0
+|match_COQ_HUA=1–0
+|match_COQ_NAV=1–1
+|match_COQ_OHI=1–3
+|match_COQ_RAN=2–1
+|match_COQ_TRA=1–2
+|match_COQ_UCA=0–1
+|match_COQ_UCH=0–2
+|match_COQ_UES=0–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=2–2
+|match_EVE_COQ=1–0
+|match_EVE_FVI=2–0
+|match_EVE_GCT=1–1
+|match_EVE_HUA=0–0
+|match_EVE_NAV=0–0
+|match_EVE_OHI=0–0
+|match_EVE_RAN=3–1
+|match_EVE_TRA=2–1
+|match_EVE_UCA=1–0
+|match_EVE_UCH=0–0
+|match_EVE_UES=1–2
+
+|name_FVI=[[C.D. Arturo Fernández Vial|F. Vial]]
+|match_FVI_AUD=2–3
+|match_FVI_COQ=2–2
+|match_FVI_EVE=0–2
+|match_FVI_GCT=1–0
+|match_FVI_HUA=2–0
+|match_FVI_NAV=1–0
+|match_FVI_OHI=2–1
+|match_FVI_RAN=1–0
+|match_FVI_TRA=2–1
+|match_FVI_UCA=1–1
+|match_FVI_UCH=1–0
+|match_FVI_UES=2–2
+
+|name_GCT=[[Deportes Temuco|Green Cross T.]]
+|match_GCT_AUD=0–2
+|match_GCT_COQ=2–0
+|match_GCT_EVE=2–1
+|match_GCT_FVI=0–0
+|match_GCT_HUA=1–3
+|match_GCT_NAV=0–3
+|match_GCT_OHI=1–1
+|match_GCT_RAN=0–1
+|match_GCT_TRA=1–1
+|match_GCT_UCA=1–1
+|match_GCT_UCH=2–0
+|match_GCT_UES=0–0
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=2–0
+|match_HUA_COQ=1–0
+|match_HUA_EVE=3–0
+|match_HUA_FVI=1–2
+|match_HUA_GCT=1–0
+|match_HUA_NAV=2–1
+|match_HUA_OHI=3–1
+|match_HUA_RAN=1–1
+|match_HUA_TRA=2–1
+|match_HUA_UCA=1–2
+|match_HUA_UCH=1–3
+|match_HUA_UES=1–2
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_AUD=2–0
+|match_NAV_COQ=1–0
+|match_NAV_EVE=0–0
+|match_NAV_FVI=1–0
+|match_NAV_GCT=0–1
+|match_NAV_HUA=1–2
+|match_NAV_OHI=2–0
+|match_NAV_RAN=4–1
+|match_NAV_TRA=1–1
+|match_NAV_UCA=0–0
+|match_NAV_UCH=0–0
+|match_NAV_UES=1–0
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_AUD=1–0
+|match_OHI_COQ=0–0
+|match_OHI_EVE=2–1
+|match_OHI_FVI=1–0
+|match_OHI_GCT=3–1
+|match_OHI_HUA=2–1
+|match_OHI_NAV=2–0
+|match_OHI_RAN=1–2
+|match_OHI_TRA=0–0
+|match_OHI_UCA=1–1
+|match_OHI_UCH=3–2
+|match_OHI_UES=1–1
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=0–0
+|match_RAN_COQ=2–2
+|match_RAN_EVE=0–2
+|match_RAN_FVI=4–3
+|match_RAN_GCT=3–1
+|match_RAN_HUA=1–1
+|match_RAN_NAV=2–3
+|match_RAN_OHI=2–0
+|match_RAN_TRA=1–1
+|match_RAN_UCA=3–2
+|match_RAN_UCH=0–0
+|match_RAN_UES=0–0
+
+|name_TRA=[[Trasandino de Los Andes|Trasandino]]
+|match_TRA_AUD=2–2
+|match_TRA_COQ=4–1
+|match_TRA_EVE=6–0
+|match_TRA_FVI=2–1
+|match_TRA_GCT=0–1
+|match_TRA_HUA=5–2
+|match_TRA_NAV=3–2
+|match_TRA_OHI=2–0
+|match_TRA_RAN=0–3
+|match_TRA_UCA=0–3
+|match_TRA_UCH=0–1
+|match_TRA_UES=1–3
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=2–0
+|match_UCA_COQ=1–0
+|match_UCA_EVE=0–1
+|match_UCA_FVI=4–1
+|match_UCA_GCT=6–0
+|match_UCA_HUA=1–0
+|match_UCA_NAV=0–0
+|match_UCA_OHI=3–0
+|match_UCA_RAN=1–0
+|match_UCA_TRA=3–1
+|match_UCA_UCH=3–2
+|match_UCA_UES=0–0
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_AUD=1–0
+|match_UCH_COQ=2–0
+|match_UCH_EVE=1–0
+|match_UCH_FVI=1–1
+|match_UCH_GCT=3–0
+|match_UCH_HUA=1–1
+|match_UCH_NAV=0–1
+|match_UCH_OHI=1–1
+|match_UCH_RAN=0–2
+|match_UCH_TRA=0–2
+|match_UCH_UCA=3–1
+|match_UCH_UES=1–0
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=1–0
+|match_UES_COQ=2–0
+|match_UES_EVE=1–1
+|match_UES_FVI=4–0
+|match_UES_GCT=2–0
+|match_UES_HUA=3–3
+|match_UES_NAV=1–0
+|match_UES_OHI=0–1
+|match_UES_RAN=1–1
+|match_UES_TRA=2–0
+|match_UES_UCA=0–2
+|match_UES_UCH=1–1
+
+|update=complete|source=
+}}
+==Relegation play-off==
+{| class="wikitable" style="text-align:center"
+|-
+|width="70"|[[Audax Italiano|Audax I.]]
+|width="30"|3–0
+|width="70"|[[Trasandino de Los Andes|Trasandino]]
+|}
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Relegation play-off
+|res_col_header=R
+|winpoints=2
+
+|team1=AUDI|name_AUDI=[[Audax Italiano]]
+|team2=TRAS|name_TRAS=[[Trasandino de Los Andes|Trasandino]]
+|win_AUDI=1|draw_AUDI=0|loss_AUDI=0|gf_AUDI=3|ga_AUDI=0
+|win_TRAS=0|draw_TRAS=0|loss_TRAS=1|gf_TRAS=0|ga_TRAS=3
+
+|col_R=red1|text_R=Relegated to [[1985 Segunda División de Chile|1985 Segunda División]]
+|result2=R
+|update=complete|source=
+}}</onlyinclude>
+
+==Championship Liguilla==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=CSA|name_CSA=[[Cobresal]]
+|team3=UES|name_UES=[[Unión Española]]
+|team4=CLO|name_CLO=[[Cobreloa]]
+|win_UCA=2|draw_UCA=1|loss_UCA=0|gf_UCA=4|ga_UCA=0|status_UCA=C
+|win_CSA=0|draw_CSA=3|loss_CSA=0|gf_CSA=1|ga_CSA=1
+|win_UES=1|draw_UES=1|loss_UES=1|gf_UES=1|ga_UES=2
+|win_CLO=0|draw_CLO=1|loss_CLO=2|gf_CLO=1|ga_CLO=4
+
+|col_C=green1|text_C=Qualified to 1985 Liguilla Pre-Copa Libertadores
+|result1=C
+|col_P=green2|text_P=Qualified to 1985 Pre-Copa Libertadores Play-off
+|result2=P
+
+|show_matches=y
+|matches_style=FBR|solid_cell=grey
+
+|match_UCA_UES=2–0
+|match_UCA_CLO=2–0
+|match_UCA_CSA=0–0
+
+|match_UES_UCA=
+|match_UES_CLO=1–0
+|match_UES_CSA=
+
+|match_CLO_UCA=
+|match_CLO_UES=
+|match_CLO_CSA=
+
+|match_CSA_UCA=
+|match_CSA_UES=0–0
+|match_CSA_CLO=1–1
+
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Nacional]]<br />1984 champions|[[Club Deportivo Universidad Católica|Universidad Católica]]|5th}}
+
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Víctor Cabrera (Chilean footballer)|Víctor Cabrera]]||[[Regional Atacama]]||18
+|}
+==See also==
+* [[1984 Copa Polla Gol]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[http://www.rsssf.com/tablesc/chile84.html RSSSF Chile 1984]{{dead link|date=January 2025|bot=medic}}{{cbignore|bot=medic}}
+
+{{Primera División de Chile}}
+{{DEFAULTSORT:1984 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1984 in South American football leagues|Chile]]
+[[Category:1984 in Chilean football|Primera]]

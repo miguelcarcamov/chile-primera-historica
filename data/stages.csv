@@ -1,0 +1,388 @@
+stage_id,tournament_id,name,phase,ord
+1933-campeonato--main,1933-campeonato,,league,0
+1933-campeonato--championship-play-off,1933-campeonato,Championship play-off,playoff,1
+1934-campeonato--main,1934-campeonato,,league,2
+1935-campeonato--main,1935-campeonato,,league,3
+1936-campeonato--main,1936-campeonato,,league,4
+1937-campeonato--main,1937-campeonato,,league,5
+1938-campeonato--main,1938-campeonato,,league,6
+1939-campeonato--first-stage,1939-campeonato,First stage,league,7
+1939-campeonato--second-stage,1939-campeonato,Second stage,league,8
+1939-campeonato--third-stage,1939-campeonato,Third stage,league,9
+1940-campeonato--main,1940-campeonato,,league,10
+1941-campeonato--main,1941-campeonato,,league,11
+1942-campeonato--main,1942-campeonato,,league,12
+1943-campeonato--main,1943-campeonato,,league,13
+1944-campeonato--main,1944-campeonato,,league,14
+1945-campeonato--main,1945-campeonato,,league,15
+1946-campeonato--first-stage,1946-campeonato,First stage,league,16
+1946-campeonato--championship-stage,1946-campeonato,Championship stage,league,17
+1946-campeonato--non-championship-stage,1946-campeonato,Non-Championship stage,league,18
+1947-campeonato--main,1947-campeonato,,league,19
+1948-campeonato--main,1948-campeonato,,league,20
+1949-campeonato--main,1949-campeonato,,league,21
+1950-campeonato--main,1950-campeonato,,league,22
+1950-campeonato--championship-playoff,1950-campeonato,Championship playoff,playoff,23
+1951-campeonato--first-stage,1951-campeonato,First stage,league,24
+1951-campeonato--championship-stage,1951-campeonato,Championship stage,league,25
+1951-campeonato--championship-stage-championship-play-off,1951-campeonato,Championship stage > Championship play-off,playoff,26
+1951-campeonato--relegation-stage,1951-campeonato,Relegation stage,promotion_relegation,27
+1952-campeonato--matches-122,1952-campeonato,Matches 1–22,league,28
+1952-campeonato--matches-2333,1952-campeonato,Matches 23–33,league,29
+1953-campeonato--main,1953-campeonato,,league,30
+1954-campeonato--first-stage,1954-campeonato,First stage,league,31
+1954-campeonato--championship-stage,1954-campeonato,Championship stage,league,32
+1954-campeonato--relegation-stage,1954-campeonato,Relegation stage,promotion_relegation,33
+1955-campeonato--first-stage,1955-campeonato,First stage,league,34
+1955-campeonato--championship-stage,1955-campeonato,Championship stage,league,35
+1955-campeonato--relegation-stage,1955-campeonato,Relegation stage,promotion_relegation,36
+1956-campeonato--main,1956-campeonato,,league,37
+1957-campeonato--main,1957-campeonato,,league,38
+1958-campeonato--main,1958-campeonato,,league,39
+1959-campeonato--main,1959-campeonato,,league,40
+1959-campeonato--championship-play-off,1959-campeonato,Championship play-off,playoff,41
+1960-campeonato--main,1960-campeonato,,league,42
+1961-campeonato--main,1961-campeonato,,league,43
+1961-campeonato--championship-play-off,1961-campeonato,Championship play-off,playoff,44
+1962-campeonato--main,1962-campeonato,,league,45
+1962-campeonato--championship-play-off,1962-campeonato,Championship play-off,playoff,46
+1963-campeonato--main,1963-campeonato,,league,47
+1964-campeonato--main,1964-campeonato,,league,48
+1965-campeonato--main,1965-campeonato,,league,49
+1966-campeonato--main,1966-campeonato,,league,50
+1967-campeonato--main,1967-campeonato,,league,51
+1968-metropolitano--first-stage-torneo-metropolitano,1968-metropolitano,First stage > Torneo Metropolitano,league,52
+1968-campeonato--first-stage-5th-place-play-off,1968-campeonato,First stage > 5th-place play-off,playoff,53
+1968-provincial--first-stage-torneo-provincial,1968-provincial,First stage > Torneo Provincial,league,54
+1968-campeonato--second-stage-torneo-promocional,1968-campeonato,Second stage > Torneo Promocional,promotion_relegation,55
+1968-campeonato--final-stage-torneo-nacional,1968-campeonato,Final stage > Torneo Nacional,playoff,56
+1968-campeonato--final-stage-serie-a,1968-campeonato,Final stage > Serie A,playoff,57
+1968-campeonato--final-stage-serie-b,1968-campeonato,Final stage > Serie B,playoff,58
+1968-campeonato--pre-copa-libertadores-play-off,1968-campeonato,Pre-Copa Libertadores play-off,playoff,59
+1969-metropolitano--first-stage-torneo-metropolitano,1969-metropolitano,First stage > Torneo Metropolitano,league,60
+1969-provincial--first-stage-torneo-provincial,1969-provincial,First stage > Torneo Provincial,league,61
+1969-campeonato--torneo-nacional-zona-a,1969-campeonato,Torneo Nacional > Zona A,group,62
+1969-campeonato--torneo-nacional-zona-a-interzone,1969-campeonato,Torneo Nacional > Zona A > Interzone,group,63
+1969-campeonato--torneo-nacional-zona-b,1969-campeonato,Torneo Nacional > Zona B,group,64
+1969-campeonato--torneo-nacional-zona-b-interzone,1969-campeonato,Torneo Nacional > Zona B > Interzone,group,65
+1969-campeonato--final-stage-liguilla-final,1969-campeonato,Final Stage > Liguilla Final,playoff,66
+1969-campeonato--copa-ganadores-de-copa-1970-play-off,1969-campeonato,Copa Ganadores de Copa 1970 play-off,cup,67
+1969-campeonato--copa-francisco-candelori,1969-campeonato,Copa Francisco Candelori,cup,68
+1970-metropolitano--first-stage-torneo-metropolitano,1970-metropolitano,First stage > Torneo Metropolitano,league,69
+1970-provincial--first-stage-torneo-provincial,1970-provincial,First stage > Torneo Provincial,league,70
+1970-campeonato--national-tournament-zona-a,1970-campeonato,National Tournament > Zona A,group,71
+1970-campeonato--national-tournament-interzone,1970-campeonato,National Tournament > Interzone,league,72
+1970-campeonato--national-tournament-zona-b,1970-campeonato,National Tournament > Zona B,group,73
+1970-campeonato--championship-stage,1970-campeonato,Championship stage,league,74
+1970-campeonato--championship-stage-championship-play-off,1970-campeonato,Championship stage > Championship play-off,playoff,75
+1970-campeonato--copa-francisco-candelori,1970-campeonato,Copa Francisco Candelori,cup,76
+1971-campeonato--main,1971-campeonato,,league,77
+1972-campeonato--main,1972-campeonato,,league,78
+1973-campeonato--main,1973-campeonato,,league,79
+1974-campeonato--main,1974-campeonato,,league,80
+1974-campeonato--liguilla-pre-copa-libertadores,1974-campeonato,Liguilla Pre-Copa Libertadores,playoff,81
+1974-campeonato--liguilla-pre-copa-libertadores-final-play-off,1974-campeonato,Liguilla Pre-Copa Libertadores > Final play-off,playoff,82
+1975-campeonato--main,1975-campeonato,,league,83
+1975-campeonato--liguilla-pre-copa-libertadores,1975-campeonato,Liguilla Pre-Copa Libertadores,playoff,84
+1976-campeonato--main,1976-campeonato,,league,85
+1976-campeonato--championship-play-off,1976-campeonato,Championship play-off,playoff,86
+1976-campeonato--liguilla-pre-copa-libertadores,1976-campeonato,Liguilla Pre-Copa Libertadores,playoff,87
+1976-campeonato--liguilla-pre-copa-libertadores-play-off-match,1976-campeonato,Liguilla Pre-Copa Libertadores > Play-off match,playoff,88
+1977-campeonato--main,1977-campeonato,,league,89
+1977-campeonato--relegation-playoff,1977-campeonato,Relegation playoff,promotion_relegation,90
+1977-campeonato--liguilla-pre-copa-libertadores,1977-campeonato,Liguilla Pre-Copa Libertadores,playoff,91
+1978-campeonato--main,1978-campeonato,,league,92
+1978-campeonato--liguilla-pre-copa-libertadores,1978-campeonato,Liguilla Pre-Copa Libertadores,playoff,93
+1978-campeonato--liguilla-pre-copa-libertadores-liguilla-play-off-match,1978-campeonato,Liguilla Pre-Copa Libertadores > Liguilla play-off match,playoff,94
+1979-campeonato--main,1979-campeonato,,league,95
+1979-campeonato--liguilla-pre-copa-libertadores,1979-campeonato,Liguilla Pre-Copa Libertadores,playoff,96
+1979-campeonato--liguilla-pre-copa-libertadores-liguilla-play-off-match,1979-campeonato,Liguilla Pre-Copa Libertadores > Liguilla Play-off match,playoff,97
+1980-campeonato--main,1980-campeonato,,league,98
+1980-campeonato--liguilla-pre-copa-libertadores,1980-campeonato,Liguilla Pre-Copa Libertadores,playoff,99
+1980-campeonato--liguilla-pre-copa-libertadores-liguilla-play-off-match,1980-campeonato,Liguilla Pre-Copa Libertadores > Liguilla Play-off match,playoff,100
+1981-campeonato--main,1981-campeonato,,league,101
+1981-campeonato--liguilla-pre-copa-libertadores,1981-campeonato,Liguilla Pre-Copa Libertadores,playoff,102
+1982-campeonato--main,1982-campeonato,,league,103
+1982-campeonato--liguilla-pre-copa-libertadores,1982-campeonato,Liguilla Pre-Copa Libertadores,playoff,104
+1983-campeonato--main,1983-campeonato,,league,105
+1983-campeonato--liguilla-pre-copa-libertadores,1983-campeonato,Liguilla Pre-Copa Libertadores,playoff,106
+1984-campeonato--north-zone,1984-campeonato,North Zone,group,107
+1984-campeonato--north-zone-interzone,1984-campeonato,North Zone > Interzone,group,108
+1984-campeonato--south-zone,1984-campeonato,South Zone,group,109
+1985-campeonato--main,1985-campeonato,,league,110
+1985-campeonato--liguilla-pre-copa-libertadores,1985-campeonato,Liguilla Pre-Copa Libertadores,playoff,111
+1985-campeonato--pre-copa-libertadores-play-off,1985-campeonato,Pre-Copa Libertadores play-off,playoff,112
+1986-campeonato--main,1986-campeonato,,league,113
+1986-campeonato--championship-play-off,1986-campeonato,Championship play-off,playoff,114
+1986-campeonato--liguilla-pre-copa-libertadores,1986-campeonato,Liguilla Pre-Copa Libertadores,playoff,115
+1987-campeonato--main,1987-campeonato,,league,116
+1987-campeonato--liguilla-pre-copa-libertadores,1987-campeonato,Liguilla Pre-Copa Libertadores,playoff,117
+1988-campeonato--main,1988-campeonato,,league,118
+1988-campeonato--liguilla-pre-copa-libertadores-semifinals,1988-campeonato,Liguilla Pre-Copa Libertadores > Semifinals,playoff,119
+1988-campeonato--liguilla-pre-copa-libertadores-final,1988-campeonato,Liguilla Pre-Copa Libertadores > Final,playoff,120
+1988-campeonato--promotion-relegation-liguilla,1988-campeonato,Promotion/relegation Liguilla,promotion_relegation,121
+1989-campeonato--main,1989-campeonato,,league,122
+1989-campeonato--liguilla-pre-copa-libertadores-semifinals,1989-campeonato,Liguilla Pre-Copa Libertadores > Semifinals,playoff,123
+1989-campeonato--liguilla-pre-copa-libertadores-final,1989-campeonato,Liguilla Pre-Copa Libertadores > Final,playoff,124
+1989-campeonato--promotion-relegation-liguilla,1989-campeonato,Promotion/relegation Liguilla,promotion_relegation,125
+1989-campeonato--promotion-relegation-liguilla-promotion-play-off-match,1989-campeonato,Promotion/relegation Liguilla > Promotion play-off match,promotion_relegation,126
+1990-campeonato--main,1990-campeonato,,league,127
+1990-campeonato--liguilla-pre-copa-libertadores,1990-campeonato,Liguilla Pre-Copa Libertadores,playoff,128
+1990-campeonato--promotion-relegation-liguilla,1990-campeonato,Promotion/relegation Liguilla,promotion_relegation,129
+1991-campeonato--main,1991-campeonato,,league,130
+1991-campeonato--liguilla-pre-copa-libertadores-preliminary-round,1991-campeonato,Liguilla Pre-Copa Libertadores > Preliminary round,playoff,131
+1991-campeonato--promotion-relegation-liguilla,1991-campeonato,Promotion/relegation Liguilla,promotion_relegation,132
+1992-campeonato--main,1992-campeonato,,league,133
+1992-campeonato--liguilla-pre-copa-libertadores-preliminary-round,1992-campeonato,Liguilla Pre-Copa Libertadores > Preliminary round,playoff,134
+1992-campeonato--liguilla-pre-copa-libertadores-preliminary-round-liguilla-play-off-match,1992-campeonato,Liguilla Pre-Copa Libertadores > Preliminary round > Liguilla play-off match,playoff,135
+1992-campeonato--promotion-relegation-liguilla,1992-campeonato,Promotion/relegation Liguilla,promotion_relegation,136
+1993-campeonato--main,1993-campeonato,,league,137
+1993-campeonato--liguilla-pre-copa-libertadores-preliminary-round,1993-campeonato,Liguilla Pre-Copa Libertadores > Preliminary round,playoff,138
+1993-campeonato--copa-conmebol-1993-play-off-preliminary-round,1993-campeonato,Copa CONMEBOL 1993 play-off > Preliminary round,cup,139
+1993-campeonato--copa-conmebol-1993-play-off-final,1993-campeonato,Copa CONMEBOL 1993 play-off > Final,cup,140
+1993-campeonato--promotion-relegation-liguilla,1993-campeonato,Promotion/relegation Liguilla,promotion_relegation,141
+1994-campeonato--main,1994-campeonato,,league,142
+1994-campeonato--liguilla-pre-copa-libertadores,1994-campeonato,Liguilla Pre-Copa Libertadores,playoff,143
+1994-campeonato--copa-conmebol-1994-play-off,1994-campeonato,Copa CONMEBOL 1994 play-off,cup,144
+1994-campeonato--promotion-relegation-play-offs,1994-campeonato,Promotion/relegation play-offs,promotion_relegation,145
+1995-campeonato--main,1995-campeonato,,league,146
+1995-campeonato--liguilla-pre-copa-libertadores,1995-campeonato,Liguilla Pre-Copa Libertadores,playoff,147
+1995-campeonato--promotion-relegation-play-offs,1995-campeonato,Promotion/relegation play-offs,promotion_relegation,148
+1996-campeonato--main,1996-campeonato,,league,149
+1996-campeonato--liguilla-pre-copa-libertadores-semifinals,1996-campeonato,Liguilla Pre-Copa Libertadores > Semifinals,playoff,150
+1996-campeonato--liguilla-pre-copa-libertadores-finals,1996-campeonato,Liguilla Pre-Copa Libertadores > Finals,playoff,151
+1996-campeonato--copa-conmebol-1996-play-off,1996-campeonato,Copa CONMEBOL 1996 play-off,cup,152
+1996-campeonato--promotion-relegation-play-offs,1996-campeonato,Promotion/relegation play-offs,promotion_relegation,153
+1997-apertura--torneo-de-apertura,1997-apertura,Torneo de Apertura,league,154
+1997-apertura--torneo-de-apertura-championship-play-off,1997-apertura,Torneo de Apertura > Championship play-off,playoff,155
+1997-clausura--torneo-de-clausura,1997-clausura,Torneo de Clausura,league,156
+1998-campeonato--main,1998-campeonato,,league,157
+1998-campeonato--liguilla-pre-copa-libertadores-semifinals,1998-campeonato,Liguilla Pre-Copa Libertadores > Semifinals,playoff,158
+1998-campeonato--liguilla-pre-copa-libertadores-finals,1998-campeonato,Liguilla Pre-Copa Libertadores > Finals,playoff,159
+1998-campeonato--promotion-relegation-play-offs,1998-campeonato,Promotion/relegation play-offs,promotion_relegation,160
+1999-campeonato--first-stage,1999-campeonato,First stage,league,161
+1999-campeonato--relegation-stage,1999-campeonato,Relegation stage,promotion_relegation,162
+1999-campeonato--championship-stage,1999-campeonato,Championship stage,league,163
+1999-campeonato--promotion-relegation-play-offs,1999-campeonato,Promotion/relegation play-offs,promotion_relegation,164
+2000-campeonato--main,2000-campeonato,,league,165
+2000-campeonato--liguilla-pre-copa-libertadores-semifinals,2000-campeonato,Liguilla Pre-Copa Libertadores > Semifinals,playoff,166
+2000-campeonato--liguilla-pre-copa-libertadores-final,2000-campeonato,Liguilla Pre-Copa Libertadores > Final,playoff,167
+2001-campeonato--main,2001-campeonato,,league,168
+2001-campeonato--liguilla-pre-copa-libertadores-semifinals,2001-campeonato,Liguilla Pre-Copa Libertadores > Semifinals,playoff,169
+2001-campeonato--liguilla-pre-copa-libertadores-finals,2001-campeonato,Liguilla Pre-Copa Libertadores > Finals,playoff,170
+2002-apertura--torneo-apertura,2002-apertura,Torneo Apertura,league,171
+2002-apertura--torneo-apertura-playoff-stage-finals,2002-apertura,Torneo Apertura > Playoff stage > Finals,playoff,172
+2002-campeonato--liguilla-pre-copa-sudamericana-final-round,2002-campeonato,Liguilla Pre-Copa Sudamericana > Final round,playoff,173
+2002-clausura--torneo-clausura,2002-clausura,Torneo Clausura,league,174
+2002-clausura--torneo-clausura-playoff-stage-finals,2002-clausura,Torneo Clausura > Playoff stage > Finals,playoff,175
+2002-campeonato--pre-copa-libertadores-play-off,2002-campeonato,Pre-Copa Libertadores play-off,playoff,176
+2003-apertura--torneo-apertura,2003-apertura,Torneo Apertura,league,177
+2003-apertura--torneo-apertura-repechaje,2003-apertura,Torneo Apertura > Repechaje,league,178
+2003-apertura--torneo-apertura-playoffs-first-round,2003-apertura,Torneo Apertura > Playoffs > First round,playoff,179
+2003-campeonato--pre-copa-sudamericana-2003-tournament-first-round,2003-campeonato,Pre-Copa Sudamericana 2003 Tournament > First round,playoff,180
+2003-campeonato--pre-copa-sudamericana-2003-tournament-second-round,2003-campeonato,Pre-Copa Sudamericana 2003 Tournament > Second round,playoff,181
+2003-campeonato--pre-copa-sudamericana-2003-tournament-third-round,2003-campeonato,Pre-Copa Sudamericana 2003 Tournament > Third round,playoff,182
+2003-campeonato--pre-copa-sudamericana-2003-tournament-final-round,2003-campeonato,Pre-Copa Sudamericana 2003 Tournament > Final round,playoff,183
+2003-clausura--torneo-clausura,2003-clausura,Torneo Clausura,league,184
+2003-clausura--torneo-clausura-re-qualifier,2003-clausura,Torneo Clausura > Re-qualifier,league,185
+2003-clausura--torneo-clausura-playoffs-first-round,2003-clausura,Torneo Clausura > Playoffs > First round,playoff,186
+2004-apertura--qualifying-stage,2004-apertura,Qualifying stage,league,187
+2004-apertura--qualifying-stage-aggregate-table-repechaje,2004-apertura,Qualifying stage > Aggregate table > Repechaje,league,188
+2004-apertura--playoffs-first-round,2004-apertura,Playoffs > First round,playoff,189
+2004-apertura--pre-copa-sudamericana-2004-tournament-preliminary-round,2004-apertura,Pre-Copa Sudamericana 2004 Tournament > Preliminary round,playoff,190
+2004-apertura--pre-copa-sudamericana-2004-tournament-first-round,2004-apertura,Pre-Copa Sudamericana 2004 Tournament > First round,playoff,191
+2004-apertura--pre-copa-sudamericana-2004-tournament-second-round,2004-apertura,Pre-Copa Sudamericana 2004 Tournament > Second round,playoff,192
+2004-apertura--pre-copa-sudamericana-2004-tournament-final-round,2004-apertura,Pre-Copa Sudamericana 2004 Tournament > Final round,playoff,193
+2004-clausura--qualifying-stage,2004-clausura,Qualifying stage,league,194
+2004-clausura--qualifying-stage-aggregate-table-repechaje,2004-clausura,Qualifying stage > Aggregate table > Repechaje,league,195
+2004-clausura--playoffs-first-round,2004-clausura,Playoffs > First round,playoff,196
+2005-apertura--qualifying-stage,2005-apertura,Qualifying stage,league,197
+2005-apertura--qualifying-stage-aggregate-table-repechaje,2005-apertura,Qualifying stage > Aggregate table > Repechaje,league,198
+2005-apertura--finals-first-leg,2005-apertura,Finals > First leg,playoff,199
+2005-clausura--qualifying-stage,2005-clausura,Qualifying stage,league,200
+2005-clausura--qualifying-stage-aggregate-table-repechaje,2005-clausura,Qualifying stage > Aggregate table > Repechaje,league,201
+2005-clausura--playoffs-finals,2005-clausura,Playoffs > Finals,playoff,202
+2005-clausura--promotion-relegation-playoffs,2005-clausura,Promotion / relegation playoffs,promotion_relegation,203
+2006-apertura--qualifying-stage,2006-apertura,Qualifying stage,league,204
+2006-apertura--qualifying-stage-group-standings-repechaje,2006-apertura,Qualifying stage > Group standings > Repechaje,group,205
+2006-clausura--qualifying-stage,2006-clausura,Qualifying stage,league,206
+2006-clausura--qualifying-stage-aggregate-table-repechaje,2006-clausura,Qualifying stage > Aggregate table > Repechaje,league,207
+2006-clausura--relegation-table-promotion-relegation-playoffs,2006-clausura,Relegation table > Promotion/relegation playoffs,promotion_relegation,208
+2007-apertura--pre-copa-sudamericana-play-off,2007-apertura,Pre-Copa Sudamericana play-off,playoff,209
+2007-clausura--first-stage-playoff-match,2007-clausura,First stage > Playoff match,playoff,210
+2008-campeonato--relegation-relegation-promotion-play-off,2008-campeonato,Relegation > Relegation/promotion play-off,promotion_relegation,211
+2008-apertura--first-stage,2008-apertura,First stage,league,212
+2008-apertura--play-off-match,2008-apertura,Play-off match,playoff,213
+2008-apertura--finals,2008-apertura,Finals,playoff,214
+2008-clausura--first-stage,2008-clausura,First stage,league,215
+2008-clausura--first-stage-group-standings-play-off-match,2008-clausura,First stage > Group standings > Play-off match,playoff,216
+2008-clausura--relegation-relegation-promotion-playoffs,2008-clausura,Relegation > Relegation/promotion playoffs,promotion_relegation,217
+2009-apertura--torneo-apertura-classification-stage,2009-apertura,Torneo Apertura > Classification stage,league,218
+2009-apertura--torneo-apertura-copa-sudamericana-playoff,2009-apertura,Torneo Apertura > Copa Sudamericana playoff,playoff,219
+2009-clausura--torneo-clausura-classification-stage,2009-clausura,Torneo Clausura > Classification Stage,league,220
+2009-clausura--torneo-clausura-relegation-relegation-promotion-playoff,2009-clausura,Torneo Clausura > Relegation > Relegation/promotion playoff,promotion_relegation,221
+2010-campeonato--main,2010-campeonato,,league,222
+2010-campeonato--internationals-qualification-pre-copa-sudamericana-playoff,2010-campeonato,Internationals qualification > Pre-Copa Sudamericana Playoff,playoff,223
+2010-campeonato--internationals-qualification-pre-copa-libertadores-liguilla-first-round-tie-1,2010-campeonato,Internationals qualification > Pre-Copa Libertadores Liguilla > First round > Tie 1,playoff,224
+2010-campeonato--internationals-qualification-pre-copa-libertadores-liguilla-first-round-tie-2,2010-campeonato,Internationals qualification > Pre-Copa Libertadores Liguilla > First round > Tie 2,playoff,225
+2010-campeonato--internationals-qualification-pre-copa-libertadores-liguilla-finals,2010-campeonato,Internationals qualification > Pre-Copa Libertadores Liguilla > Finals,playoff,226
+2011-apertura--torneo-apertura-classification-stage,2011-apertura,Torneo Apertura > Classification stage,league,227
+2011-apertura--torneo-apertura-playoff-stage-quarterfinals,2011-apertura,Torneo Apertura > Playoff stage > Quarterfinals,playoff,228
+2011-apertura--torneo-apertura-playoff-stage-semifinals,2011-apertura,Torneo Apertura > Playoff stage > Semifinals,playoff,229
+2011-apertura--torneo-apertura-playoff-stage-finals,2011-apertura,Torneo Apertura > Playoff stage > Finals,playoff,230
+2011-apertura--torneo-apertura-copa-sudamericana-playoff,2011-apertura,Torneo Apertura > Copa Sudamericana playoff,playoff,231
+2011-clausura--torneo-clausura-classification-stage,2011-clausura,Torneo Clausura > Classification stage,league,232
+2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-a,2011-clausura,Torneo Clausura > Playoff stage > Quarterfinals > Quarterfinals A,playoff,233
+2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-b,2011-clausura,Torneo Clausura > Playoff stage > Quarterfinals > Quarterfinals B,playoff,234
+2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-c,2011-clausura,Torneo Clausura > Playoff stage > Quarterfinals > Quarterfinals C,playoff,235
+2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-d,2011-clausura,Torneo Clausura > Playoff stage > Quarterfinals > Quarterfinals D,playoff,236
+2011-clausura--torneo-clausura-playoff-stage-semifinals-semifinals-a,2011-clausura,Torneo Clausura > Playoff stage > Semifinals > Semifinals A,playoff,237
+2011-clausura--torneo-clausura-playoff-stage-semifinals-semifinals-b,2011-clausura,Torneo Clausura > Playoff stage > Semifinals > Semifinals B,playoff,238
+2011-clausura--torneo-clausura-playoff-stage-finals,2011-clausura,Torneo Clausura > Playoff stage > Finals,playoff,239
+2012-apertura--torneo-apertura-classification-stage,2012-apertura,Torneo Apertura > Classification stage,league,240
+2012-apertura--torneo-apertura-playoff-stage-quarterfinals,2012-apertura,Torneo Apertura > Playoff stage > Quarterfinals,playoff,241
+2012-apertura--torneo-apertura-playoff-stage-semifinals,2012-apertura,Torneo Apertura > Playoff stage > Semifinals,playoff,242
+2012-apertura--torneo-apertura-playoff-stage-finals,2012-apertura,Torneo Apertura > Playoff stage > Finals,playoff,243
+2012-clausura--torneo-clausura-classification-stage,2012-clausura,Torneo Clausura > Classification stage,league,244
+2012-clausura--torneo-clausura-playoff-stage-quarterfinals,2012-clausura,Torneo Clausura > Playoff stage > Quarterfinals,playoff,245
+2012-clausura--torneo-clausura-playoff-stage-semifinals,2012-clausura,Torneo Clausura > Playoff stage > Semifinals,playoff,246
+2012-clausura--torneo-clausura-playoff-stage-finals,2012-clausura,Torneo Clausura > Playoff stage > Finals,playoff,247
+2012-campeonato--aggregate-table-relegation-promotion-playoffs,2012-campeonato,Aggregate table > Relegation/promotion playoffs,promotion_relegation,248
+2013-transicion--torneo-de-transicion-classification-stage,2013-transicion,Torneo de Transición > Classification stage,league,249
+2013-campeonato--relegation-relegation-promotion-playoffs,2013-campeonato,Relegation > Relegation/promotion playoffs,promotion_relegation,250
+2013-14-apertura--torneo-apertura,2013-14-apertura,Torneo Apertura,league,251
+2013-14-apertura--torneo-apertura-super-final,2013-14-apertura,Torneo Apertura > Súper Final,playoff,252
+2013-14-apertura--torneo-apertura-apertura-liguilla-semifinals,2013-14-apertura,Torneo Apertura > Apertura Liguilla > Semifinals,playoff,253
+2013-14-apertura--torneo-apertura-apertura-liguilla-finals,2013-14-apertura,Torneo Apertura > Apertura Liguilla > Finals,playoff,254
+2013-14-clausura--torneo-clausura,2013-14-clausura,Torneo Clausura,league,255
+2013-14-clausura--torneo-clausura-clausura-liguilla-semi-finals,2013-14-clausura,Torneo Clausura > Clausura Liguilla > Semi-finals,playoff,256
+2013-14-clausura--torneo-clausura-clausura-liguilla-finals,2013-14-clausura,Torneo Clausura > Clausura Liguilla > Finals,playoff,257
+2014-15-apertura--torneo-apertura,2014-15-apertura,Torneo Apertura,league,258
+2014-15-apertura--torneo-apertura-apertura-liguilla-semifinals,2014-15-apertura,Torneo Apertura > Apertura Liguilla > Semifinals,playoff,259
+2014-15-apertura--torneo-apertura-apertura-liguilla-finals,2014-15-apertura,Torneo Apertura > Apertura Liguilla > Finals,playoff,260
+2014-15-clausura--torneo-clausura,2014-15-clausura,Torneo Clausura,league,261
+2014-15-clausura--torneo-clausura-clausura-liguilla-semifinals,2014-15-clausura,Torneo Clausura > Clausura Liguilla > Semifinals,playoff,262
+2014-15-clausura--torneo-clausura-clausura-liguilla-finals,2014-15-clausura,Torneo Clausura > Clausura Liguilla > Finals,playoff,263
+2015-16-apertura--torneo-apertura-apertura-liguilla-semifinals,2015-16-apertura,Torneo Apertura > Apertura Liguilla > Semifinals,playoff,264
+2015-16-apertura--torneo-apertura-apertura-liguilla-finals,2015-16-apertura,Torneo Apertura > Apertura Liguilla > Finals,playoff,265
+2015-16-clausura--torneo-clausura-clausura-liguilla-semifinals,2015-16-clausura,Torneo Clausura > Clausura Liguilla > Semifinals,playoff,266
+2015-16-clausura--torneo-clausura-clausura-liguilla-finals,2015-16-clausura,Torneo Clausura > Clausura Liguilla > Finals,playoff,267
+2016-17-apertura--torneo-apertura,2016-17-apertura,Torneo Apertura,league,268
+2016-17-apertura--torneo-apertura-runners-up-playoff,2016-17-apertura,Torneo Apertura > Runners-up playoff,playoff,269
+2016-17-clausura--torneo-clausura,2016-17-clausura,Torneo Clausura,league,270
+2017-campeonato--main,2017-campeonato,,league,271
+2017-campeonato--runners-up-play-off,2017-campeonato,Runners-up play-off,playoff,272
+2017-campeonato--relegation-playoff,2017-campeonato,Relegation playoff,promotion_relegation,273
+2018-campeonato--main,2018-campeonato,,league,274
+2019-campeonato--main,2019-campeonato,,league,275
+2020-campeonato--main,2020-campeonato,,league,276
+2020-campeonato--relegation-relegation-play-off,2020-campeonato,Relegation > Relegation play-off,promotion_relegation,277
+2021-campeonato--main,2021-campeonato,,league,278
+2021-campeonato--promotion-relegation-play-off,2021-campeonato,Promotion/relegation play-off,promotion_relegation,279
+2022-campeonato--main,2022-campeonato,,league,280
+2023-campeonato--main,2023-campeonato,,league,281
+2024-campeonato--main,2024-campeonato,,league,282
+2025-campeonato--main,2025-campeonato,,league,283
+2026-campeonato--main,2026-campeonato,,league,284
+2026-campeonato--copa-libertadores-play-off,2026-campeonato,Copa Libertadores play-off,playoff,285
+2007-apertura--main,2007-apertura,,league,286
+2007-clausura--fase-regular,2007-clausura,Fase regular (es.wikipedia),league,287
+2008-apertura--fase-regular,2008-apertura,Fase regular (es.wikipedia),league,288
+2015-16-apertura--torneo-apertura,2015-16-apertura,Torneo Apertura,league,289
+2015-16-clausura--torneo-clausura,2015-16-clausura,Torneo Clausura,league,290
+1939-campeonato--final-standings,1939-campeonato,Final standings,playoff,291
+1940-campeonato--schedule,1940-campeonato,Schedule,league,292
+1946-campeonato--aggregate-standings,1946-campeonato,Aggregate standings,league,293
+1951-campeonato--championship-stage-aggregate-top-standings,1951-campeonato,Championship stage > Aggregate top standings,league,294
+1952-campeonato--main,1952-campeonato,,league,295
+1954-campeonato--aggregate-table,1954-campeonato,Aggregate table,league,296
+1955-campeonato--championship-stage-aggregate-table,1955-campeonato,Championship stage > Aggregate table,league,297
+1955-campeonato--relegation-stage-aggregate-table,1955-campeonato,Relegation stage > Aggregate table,promotion_relegation,298
+1957-campeonato--relegation-play-off,1957-campeonato,Relegation play-off,promotion_relegation,299
+1969-campeonato--final-stage-relegation-play-off,1969-campeonato,Final Stage > Relegation play-off,promotion_relegation,300
+1970-campeonato--championship-stage-relegation-play-off,1970-campeonato,Championship stage > Relegation play-off,promotion_relegation,301
+1971-campeonato--relegation-play-off,1971-campeonato,Relegation play-off,promotion_relegation,302
+1974-campeonato--standing,1974-campeonato,Standing,league,303
+1976-campeonato--promotion-relegation-liguilla,1976-campeonato,Promotion/relegation Liguilla,promotion_relegation,304
+1977-campeonato--promotion-relegation-liguilla,1977-campeonato,Promotion/relegation Liguilla,promotion_relegation,305
+1978-campeonato--promotion-relegation-liguilla,1978-campeonato,Promotion/relegation Liguilla,promotion_relegation,306
+1979-campeonato--promotion-relegation-liguilla,1979-campeonato,Promotion/relegation Liguilla,promotion_relegation,307
+1980-campeonato--promotion-relegation-liguilla,1980-campeonato,Promotion/relegation Liguilla,promotion_relegation,308
+1981-campeonato--promotion-relegation-liguilla,1981-campeonato,Promotion/relegation Liguilla,promotion_relegation,309
+1982-campeonato--promotion-relegation-liguilla,1982-campeonato,Promotion/relegation Liguilla,promotion_relegation,310
+1984-campeonato--relegation-play-off,1984-campeonato,Relegation play-off,promotion_relegation,311
+1984-campeonato--championship-liguilla,1984-campeonato,Championship Liguilla,playoff,312
+1987-campeonato--promotion-relegation-liguilla,1987-campeonato,Promotion/relegation Liguilla,promotion_relegation,313
+1997-campeonato--overall-table,1997-campeonato,Overall table,league,314
+2002-apertura--torneo-apertura-classification-stage-group-a,2002-apertura,Torneo Apertura > Classification stage > Group A,group,315
+2002-apertura--torneo-apertura-classification-stage-group-b,2002-apertura,Torneo Apertura > Classification stage > Group B,group,316
+2002-apertura--torneo-apertura-classification-stage-group-c,2002-apertura,Torneo Apertura > Classification stage > Group C,group,317
+2002-apertura--torneo-apertura-classification-stage-group-d,2002-apertura,Torneo Apertura > Classification stage > Group D,group,318
+2002-clausura--torneo-clausura-classification-stage-group-a,2002-clausura,Torneo Clausura > Classification stage > Group A,group,319
+2002-clausura--torneo-clausura-classification-stage-group-b,2002-clausura,Torneo Clausura > Classification stage > Group B,group,320
+2002-clausura--torneo-clausura-classification-stage-group-c,2002-clausura,Torneo Clausura > Classification stage > Group C,group,321
+2002-clausura--torneo-clausura-classification-stage-group-d,2002-clausura,Torneo Clausura > Classification stage > Group D,group,322
+2002-campeonato--relegation,2002-campeonato,Relegation,promotion_relegation,323
+2003-apertura--torneo-apertura-group-standings,2003-apertura,Torneo Apertura > Group standings,group,324
+2003-apertura--torneo-apertura-group-b,2003-apertura,Torneo Apertura > Group B,group,325
+2003-apertura--torneo-apertura-group-c,2003-apertura,Torneo Apertura > Group C,group,326
+2003-apertura--torneo-apertura-group-d,2003-apertura,Torneo Apertura > Group D,group,327
+2003-apertura--torneo-apertura-aggregate-table,2003-apertura,Torneo Apertura > Aggregate table,league,328
+2003-clausura--torneo-clausura-group-a,2003-clausura,Torneo Clausura > Group A,group,329
+2003-clausura--torneo-clausura-group-b,2003-clausura,Torneo Clausura > Group B,group,330
+2003-clausura--torneo-clausura-group-c,2003-clausura,Torneo Clausura > Group C,group,331
+2003-clausura--torneo-clausura-group-d,2003-clausura,Torneo Clausura > Group D,group,332
+2003-clausura--torneo-clausura-aggregate-table,2003-clausura,Torneo Clausura > Aggregate table,league,333
+2004-apertura--qualifying-stage-group-standings-group-a,2004-apertura,Qualifying stage > Group standings > Group A,group,334
+2004-apertura--qualifying-stage-group-standings-group-b,2004-apertura,Qualifying stage > Group standings > Group B,group,335
+2004-apertura--qualifying-stage-group-standings-group-c,2004-apertura,Qualifying stage > Group standings > Group C,group,336
+2004-apertura--qualifying-stage-group-standings-group-d,2004-apertura,Qualifying stage > Group standings > Group D,group,337
+2004-apertura--qualifying-stage-aggregate-table,2004-apertura,Qualifying stage > Aggregate table,league,338
+2004-clausura--qualifying-stage-group-standings-group-a,2004-clausura,Qualifying stage > Group standings > Group A,group,339
+2004-clausura--qualifying-stage-group-standings-group-b,2004-clausura,Qualifying stage > Group standings > Group B,group,340
+2004-clausura--qualifying-stage-group-standings-group-c,2004-clausura,Qualifying stage > Group standings > Group C,group,341
+2004-clausura--qualifying-stage-group-standings-group-d,2004-clausura,Qualifying stage > Group standings > Group D,group,342
+2004-clausura--qualifying-stage-aggregate-table,2004-clausura,Qualifying stage > Aggregate table,league,343
+2005-apertura--qualifying-stage-group-standings-group-a,2005-apertura,Qualifying stage > Group standings > Group A,group,344
+2005-apertura--qualifying-stage-group-standings-group-b,2005-apertura,Qualifying stage > Group standings > Group B,group,345
+2005-apertura--qualifying-stage-group-standings-group-c,2005-apertura,Qualifying stage > Group standings > Group C,group,346
+2005-apertura--qualifying-stage-group-standings-group-d,2005-apertura,Qualifying stage > Group standings > Group D,group,347
+2005-apertura--qualifying-stage-aggregate-table,2005-apertura,Qualifying stage > Aggregate table,league,348
+2005-clausura--qualifying-stage-group-standings-group-a,2005-clausura,Qualifying stage > Group standings > Group A,group,349
+2005-clausura--qualifying-stage-group-standings-group-b,2005-clausura,Qualifying stage > Group standings > Group B,group,350
+2005-clausura--qualifying-stage-group-standings-group-c,2005-clausura,Qualifying stage > Group standings > Group C,group,351
+2005-clausura--qualifying-stage-group-standings-group-d,2005-clausura,Qualifying stage > Group standings > Group D,group,352
+2005-clausura--qualifying-stage-aggregate-table,2005-clausura,Qualifying stage > Aggregate table,league,353
+2006-apertura--qualifying-stage-group-standings-group-a,2006-apertura,Qualifying stage > Group standings > Group A,group,354
+2006-apertura--qualifying-stage-group-standings-group-b,2006-apertura,Qualifying stage > Group standings > Group B,group,355
+2006-apertura--qualifying-stage-group-standings-group-c,2006-apertura,Qualifying stage > Group standings > Group C,group,356
+2006-apertura--qualifying-stage-group-standings-group-d,2006-apertura,Qualifying stage > Group standings > Group D,group,357
+2006-apertura--qualifying-stage-aggregate-table,2006-apertura,Qualifying stage > Aggregate table,league,358
+2006-clausura--qualifying-stage-group-standings-group-a,2006-clausura,Qualifying stage > Group standings > Group A,group,359
+2006-clausura--qualifying-stage-group-standings-group-b,2006-clausura,Qualifying stage > Group standings > Group B,group,360
+2006-clausura--qualifying-stage-group-standings-group-c,2006-clausura,Qualifying stage > Group standings > Group C,group,361
+2006-clausura--qualifying-stage-group-standings-group-d,2006-clausura,Qualifying stage > Group standings > Group D,group,362
+2006-clausura--qualifying-stage-aggregate-table,2006-clausura,Qualifying stage > Aggregate table,league,363
+2006-clausura--relegation-table,2006-clausura,Relegation table,promotion_relegation,364
+2007-clausura--first-stage-group-1,2007-clausura,First stage > Group 1,group,365
+2007-clausura--first-stage-group-2,2007-clausura,First stage > Group 2,group,366
+2007-clausura--first-stage-group-3,2007-clausura,First stage > Group 3,group,367
+2007-clausura--first-stage-group-4,2007-clausura,First stage > Group 4,group,368
+2007-clausura--relegation-relegation-promotion-playoffs,2007-clausura,Relegation > Relegation/promotion playoffs,promotion_relegation,369
+2008-campeonato--relegation-aggregate-table,2008-campeonato,Relegation > Aggregate table,promotion_relegation,370
+2008-apertura--group-standings-group-1,2008-apertura,Group standings > Group 1,group,371
+2008-apertura--group-standings-group-2,2008-apertura,Group standings > Group 2,group,372
+2008-apertura--group-standings-group-3,2008-apertura,Group standings > Group 3,group,373
+2008-apertura--group-standings-group-4,2008-apertura,Group standings > Group 4,group,374
+2008-clausura--first-stage-group-standings-group-1,2008-clausura,First stage > Group standings > Group 1,group,375
+2008-clausura--first-stage-group-standings-group-2,2008-clausura,First stage > Group standings > Group 2,group,376
+2008-clausura--first-stage-group-standings-group-3,2008-clausura,First stage > Group standings > Group 3,group,377
+2008-clausura--first-stage-group-standings-group-4,2008-clausura,First stage > Group standings > Group 4,group,378
+2009-clausura--torneo-clausura-relegation,2009-clausura,Torneo Clausura > Relegation,promotion_relegation,379
+2010-campeonato--internationals-qualification-round-1-standings,2010-campeonato,Internationals qualification > Round 1 standings,league,380
+2011-campeonato--aggregate-table,2011-campeonato,Aggregate table,league,381
+2012-campeonato--aggregate-table,2012-campeonato,Aggregate table,league,382
+2013-14-campeonato--aggregate-table,2013-14-campeonato,Aggregate table,league,383
+2014-15-campeonato--aggregate-table,2014-15-campeonato,Aggregate table,league,384
+2015-16-campeonato--aggregate-table,2015-16-campeonato,Aggregate table,league,385
+2016-17-campeonato--aggregate-table,2016-17-campeonato,Aggregate table,league,386

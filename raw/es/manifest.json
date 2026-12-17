@@ -1,0 +1,974 @@
+{
+ "source": "es.wikipedia.org",
+ "license": "CC BY-SA 4.0",
+ "fetched_at": "2026-12-17T19:22:08Z",
+ "pages": [
+  {
+   "title": "Primera División de Chile 1933",
+   "pageid": 972335,
+   "revid": 176778282,
+   "timestamp": "2026-12-16T17:29:13Z"
+  },
+  {
+   "title": "Primera División de Chile 1934",
+   "pageid": 1498975,
+   "revid": 176564029,
+   "timestamp": "2026-12-02T13:13:54Z"
+  },
+  {
+   "title": "Primera División de Chile 1935",
+   "pageid": 1500397,
+   "revid": 176564028,
+   "timestamp": "2026-12-02T13:13:35Z"
+  },
+  {
+   "title": "Primera División de Chile 1936",
+   "pageid": 1502861,
+   "revid": 176564025,
+   "timestamp": "2026-12-02T13:13:16Z"
+  },
+  {
+   "title": "Primera División de Chile 1937",
+   "pageid": 1572363,
+   "revid": 176564018,
+   "timestamp": "2026-12-02T13:12:59Z"
+  },
+  {
+   "title": "Primera División de Chile 1938",
+   "pageid": 1794137,
+   "revid": 176564014,
+   "timestamp": "2026-12-02T13:12:39Z"
+  },
+  {
+   "title": "Primera División de Chile 1939",
+   "pageid": 2031752,
+   "revid": 176564008,
+   "timestamp": "2026-12-02T13:12:20Z"
+  },
+  {
+   "title": "Primera División de Chile 1940",
+   "pageid": 2031807,
+   "revid": 176564001,
+   "timestamp": "2026-12-02T13:12:01Z"
+  },
+  {
+   "title": "Primera División de Chile 1941",
+   "pageid": 2035063,
+   "revid": 176563996,
+   "timestamp": "2026-12-02T13:11:44Z"
+  },
+  {
+   "title": "Primera División de Chile 1942",
+   "pageid": 2035072,
+   "revid": 176563990,
+   "timestamp": "2026-12-02T13:11:24Z"
+  },
+  {
+   "title": "Primera División de Chile 1943",
+   "pageid": 2035106,
+   "revid": 176563986,
+   "timestamp": "2026-12-02T13:11:04Z"
+  },
+  {
+   "title": "Primera División de Chile 1944",
+   "pageid": 2037468,
+   "revid": 175984874,
+   "timestamp": "2026-10-24T23:21:17Z"
+  },
+  {
+   "title": "Primera División de Chile 1945",
+   "pageid": 2037492,
+   "revid": 175923971,
+   "timestamp": "2026-10-20T21:11:10Z"
+  },
+  {
+   "title": "Primera División de Chile 1946",
+   "pageid": 2038902,
+   "revid": 175984307,
+   "timestamp": "2026-10-24T22:36:55Z"
+  },
+  {
+   "title": "Primera División de Chile 1947",
+   "pageid": 2039032,
+   "revid": 175922365,
+   "timestamp": "2026-10-20T19:06:19Z"
+  },
+  {
+   "title": "Primera División de Chile 1948",
+   "pageid": 2039822,
+   "revid": 176526336,
+   "timestamp": "2026-11-30T02:01:00Z"
+  },
+  {
+   "title": "Primera División de Chile 1949",
+   "pageid": 2039971,
+   "revid": 176139849,
+   "timestamp": "2026-11-04T03:09:55Z"
+  },
+  {
+   "title": "Primera División de Chile 1950",
+   "pageid": 2040155,
+   "revid": 176139842,
+   "timestamp": "2026-11-04T03:09:22Z"
+  },
+  {
+   "title": "Primera División de Chile 1951",
+   "pageid": 2047088,
+   "revid": 176139838,
+   "timestamp": "2026-11-04T03:08:58Z"
+  },
+  {
+   "title": "Primera División de Chile 1952",
+   "pageid": 2047257,
+   "revid": 176526294,
+   "timestamp": "2026-11-30T01:58:03Z"
+  },
+  {
+   "title": "Primera División de Chile 1953",
+   "pageid": 2047353,
+   "revid": 176526307,
+   "timestamp": "2026-11-30T01:58:40Z"
+  },
+  {
+   "title": "Primera División de Chile 1954",
+   "pageid": 2065529,
+   "revid": 176139820,
+   "timestamp": "2026-11-04T03:07:49Z"
+  },
+  {
+   "title": "Primera División de Chile 1955",
+   "pageid": 2066710,
+   "revid": 176139813,
+   "timestamp": "2026-11-04T03:07:22Z"
+  },
+  {
+   "title": "Primera División de Chile 1956",
+   "pageid": 2067001,
+   "revid": 176139809,
+   "timestamp": "2026-11-04T03:06:54Z"
+  },
+  {
+   "title": "Primera División de Chile 1957",
+   "pageid": 2068093,
+   "revid": 176139802,
+   "timestamp": "2026-11-04T03:06:30Z"
+  },
+  {
+   "title": "Primera División de Chile 1958",
+   "pageid": 2068174,
+   "revid": 176185594,
+   "timestamp": "2026-11-07T03:40:29Z"
+  },
+  {
+   "title": "Primera División de Chile 1959",
+   "pageid": 2275064,
+   "revid": 176563963,
+   "timestamp": "2026-12-02T13:09:37Z"
+  },
+  {
+   "title": "Primera División de Chile 1960",
+   "pageid": 2303264,
+   "revid": 176526353,
+   "timestamp": "2026-11-30T02:02:20Z"
+  },
+  {
+   "title": "Primera División de Chile 1961",
+   "pageid": 2346283,
+   "revid": 176563960,
+   "timestamp": "2026-12-02T13:09:07Z"
+  },
+  {
+   "title": "Primera División de Chile 1963",
+   "pageid": 2347971,
+   "revid": 176564045,
+   "timestamp": "2026-12-02T13:15:44Z"
+  },
+  {
+   "title": "Primera División de Chile 1972",
+   "pageid": 2348158,
+   "revid": 176618417,
+   "timestamp": "2026-12-05T23:26:22Z"
+  },
+  {
+   "title": "Primera División de Chile 1962",
+   "pageid": 2546942,
+   "revid": 176563954,
+   "timestamp": "2026-12-02T13:08:48Z"
+  },
+  {
+   "title": "Primera División de Chile 1976",
+   "pageid": 2662554,
+   "revid": 175526841,
+   "timestamp": "2026-09-25T19:19:16Z"
+  },
+  {
+   "title": "Primera División de Chile 1964",
+   "pageid": 2665939,
+   "revid": 176566094,
+   "timestamp": "2026-12-02T16:07:46Z"
+  },
+  {
+   "title": "Primera División de Chile 1965",
+   "pageid": 2667845,
+   "revid": 176567059,
+   "timestamp": "2026-12-02T17:26:24Z"
+  },
+  {
+   "title": "Primera División de Chile 1966",
+   "pageid": 2670160,
+   "revid": 176567505,
+   "timestamp": "2026-12-02T18:03:48Z"
+  },
+  {
+   "title": "Primera División de Chile 1967",
+   "pageid": 2670233,
+   "revid": 176568472,
+   "timestamp": "2026-12-02T19:21:51Z"
+  },
+  {
+   "title": "Primera División de Chile 1968",
+   "pageid": 2706943,
+   "revid": 176568490,
+   "timestamp": "2026-12-02T19:23:05Z"
+  },
+  {
+   "title": "Primera División de Chile 1969",
+   "pageid": 2767696,
+   "revid": 176568508,
+   "timestamp": "2026-12-02T19:24:04Z"
+  },
+  {
+   "title": "Primera División de Chile 1970",
+   "pageid": 2769947,
+   "revid": 176568531,
+   "timestamp": "2026-12-02T19:25:10Z"
+  },
+  {
+   "title": "Primera División de Chile 1971",
+   "pageid": 2770124,
+   "revid": 176564079,
+   "timestamp": "2026-12-02T13:19:36Z"
+  },
+  {
+   "title": "Primera División de Chile 1973",
+   "pageid": 2772153,
+   "revid": 176618419,
+   "timestamp": "2026-12-05T23:26:26Z"
+  },
+  {
+   "title": "Primera División de Chile 1979",
+   "pageid": 2784018,
+   "revid": 175526851,
+   "timestamp": "2026-09-25T19:20:22Z"
+  },
+  {
+   "title": "Primera División de Chile 1974",
+   "pageid": 2991498,
+   "revid": 176732851,
+   "timestamp": "2026-12-13T19:58:11Z"
+  },
+  {
+   "title": "Primera División de Chile 1975",
+   "pageid": 2991639,
+   "revid": 176732863,
+   "timestamp": "2026-12-13T19:58:50Z"
+  },
+  {
+   "title": "Primera División de Chile 1977",
+   "pageid": 3176578,
+   "revid": 176732951,
+   "timestamp": "2026-12-13T20:03:47Z"
+  },
+  {
+   "title": "Primera División de Chile 1978",
+   "pageid": 3182337,
+   "revid": 175526847,
+   "timestamp": "2026-09-25T19:20:10Z"
+  },
+  {
+   "title": "Liga de Primera 2025",
+   "pageid": 10996987,
+   "revid": 176096942,
+   "timestamp": "2026-11-01T13:57:10Z"
+  },
+  {
+   "title": "Liga de Primera 2026",
+   "pageid": 11321269,
+   "revid": 176770706,
+   "timestamp": "2026-12-16T03:49:13Z"
+  },
+  {
+   "title": "Liga de Primera 2027",
+   "pageid": 11626660,
+   "revid": 176783560,
+   "timestamp": "2026-12-17T01:01:56Z"
+  },
+  {
+   "title": "Torneo Clausura 2006 (Chile)",
+   "pageid": 976374,
+   "revid": 165252460,
+   "timestamp": "2025-02-07T16:07:54Z"
+  },
+  {
+   "title": "Torneo Apertura 2006 (Chile)",
+   "pageid": 980891,
+   "revid": 172584912,
+   "timestamp": "2026-03-20T01:13:11Z"
+  },
+  {
+   "title": "Torneo Clausura 2005 (Chile)",
+   "pageid": 1002912,
+   "revid": 175905180,
+   "timestamp": "2026-10-19T17:48:33Z"
+  },
+  {
+   "title": "Torneo Apertura 2007 (Chile)",
+   "pageid": 1040647,
+   "revid": 175043057,
+   "timestamp": "2026-08-26T13:57:24Z"
+  },
+  {
+   "title": "Torneo Apertura 2005 (Chile)",
+   "pageid": 1069506,
+   "revid": 171098425,
+   "timestamp": "2025-12-21T16:06:27Z"
+  },
+  {
+   "title": "Torneo Clausura 2004 (Chile)",
+   "pageid": 1299071,
+   "revid": 170828242,
+   "timestamp": "2025-12-05T21:23:32Z"
+  },
+  {
+   "title": "Torneo Apertura 2004 (Chile)",
+   "pageid": 1301373,
+   "revid": 176322922,
+   "timestamp": "2026-11-16T11:04:40Z"
+  },
+  {
+   "title": "Torneo Apertura 2008 (Chile)",
+   "pageid": 1350317,
+   "revid": 175056814,
+   "timestamp": "2026-08-27T08:10:04Z"
+  },
+  {
+   "title": "Torneo Clausura 2003 (Chile)",
+   "pageid": 1485601,
+   "revid": 170010108,
+   "timestamp": "2025-10-16T10:11:14Z"
+  },
+  {
+   "title": "Torneo Clausura 2002 (Chile)",
+   "pageid": 1725886,
+   "revid": 170828221,
+   "timestamp": "2025-12-05T21:22:03Z"
+  },
+  {
+   "title": "Torneo Apertura 2003 (Chile)",
+   "pageid": 1797453,
+   "revid": 167961567,
+   "timestamp": "2025-06-14T19:53:32Z"
+  },
+  {
+   "title": "Primera División de Chile 1998",
+   "pageid": 2029284,
+   "revid": 176043573,
+   "timestamp": "2026-10-28T19:22:53Z"
+  },
+  {
+   "title": "Primera División de Chile 1996",
+   "pageid": 2029340,
+   "revid": 176043400,
+   "timestamp": "2026-10-28T19:11:08Z"
+  },
+  {
+   "title": "Primera División de Chile 1995",
+   "pageid": 2030974,
+   "revid": 176359469,
+   "timestamp": "2026-11-18T20:19:20Z"
+  },
+  {
+   "title": "Primera División de Chile 1994",
+   "pageid": 2031049,
+   "revid": 176523963,
+   "timestamp": "2026-11-29T22:50:20Z"
+  },
+  {
+   "title": "Primera División de Chile 2000",
+   "pageid": 2078127,
+   "revid": 176043671,
+   "timestamp": "2026-10-28T19:30:27Z"
+  },
+  {
+   "title": "Torneo Apertura 2009 (Chile)",
+   "pageid": 2175158,
+   "revid": 172359141,
+   "timestamp": "2026-03-05T19:20:14Z"
+  },
+  {
+   "title": "Primera División de Chile 2001",
+   "pageid": 2201293,
+   "revid": 176064049,
+   "timestamp": "2026-10-30T01:40:12Z"
+  },
+  {
+   "title": "Torneo Apertura 2002 (Chile)",
+   "pageid": 2201345,
+   "revid": 168730737,
+   "timestamp": "2025-07-30T14:33:38Z"
+  },
+  {
+   "title": "Torneo Apertura 1997 (Chile)",
+   "pageid": 2295133,
+   "revid": 176161639,
+   "timestamp": "2026-11-05T16:41:46Z"
+  },
+  {
+   "title": "Torneo Clausura 1997 (Chile)",
+   "pageid": 2295183,
+   "revid": 176161775,
+   "timestamp": "2026-11-05T16:49:15Z"
+  },
+  {
+   "title": "Primera División de Chile 1999",
+   "pageid": 2477383,
+   "revid": 176181080,
+   "timestamp": "2026-11-06T21:28:30Z"
+  },
+  {
+   "title": "Primera División de Chile 1983",
+   "pageid": 2804589,
+   "revid": 176113269,
+   "timestamp": "2026-11-02T16:01:24Z"
+  },
+  {
+   "title": "Primera División de Chile 1986",
+   "pageid": 2810850,
+   "revid": 176133785,
+   "timestamp": "2026-11-03T20:57:33Z"
+  },
+  {
+   "title": "Primera División de Chile 1992",
+   "pageid": 2824005,
+   "revid": 176344654,
+   "timestamp": "2026-11-17T20:16:24Z"
+  },
+  {
+   "title": "Primera División de Chile 1990",
+   "pageid": 2824928,
+   "revid": 176596026,
+   "timestamp": "2026-12-04T14:21:33Z"
+  },
+  {
+   "title": "Primera División de Chile 1981",
+   "pageid": 2830491,
+   "revid": 174793780,
+   "timestamp": "2026-08-10T20:47:02Z"
+  },
+  {
+   "title": "Primera División de Chile 1991",
+   "pageid": 2994134,
+   "revid": 176532366,
+   "timestamp": "2026-11-30T13:10:27Z"
+  },
+  {
+   "title": "Primera División de Chile 1993",
+   "pageid": 2996160,
+   "revid": 176537061,
+   "timestamp": "2026-11-30T19:33:59Z"
+  },
+  {
+   "title": "Primera División de Chile 1989",
+   "pageid": 2996438,
+   "revid": 176262258,
+   "timestamp": "2026-11-12T05:38:44Z"
+  },
+  {
+   "title": "Primera División de Chile 1984",
+   "pageid": 2996451,
+   "revid": 176494547,
+   "timestamp": "2026-11-27T23:17:38Z"
+  },
+  {
+   "title": "Primera División de Chile 2010",
+   "pageid": 3050281,
+   "revid": 176064097,
+   "timestamp": "2026-10-30T01:45:51Z"
+  },
+  {
+   "title": "Primera División de Chile 1985",
+   "pageid": 3163230,
+   "revid": 176102913,
+   "timestamp": "2026-11-01T21:41:54Z"
+  },
+  {
+   "title": "Primera División de Chile 1987",
+   "pageid": 3164932,
+   "revid": 176374610,
+   "timestamp": "2026-11-19T19:48:45Z"
+  },
+  {
+   "title": "Primera División de Chile 1980",
+   "pageid": 3197389,
+   "revid": 175526857,
+   "timestamp": "2026-09-25T19:20:51Z"
+  },
+  {
+   "title": "Primera División de Chile 1982",
+   "pageid": 3199548,
+   "revid": 172938152,
+   "timestamp": "2026-04-12T01:24:34Z"
+  },
+  {
+   "title": "Primera División de Chile 1988",
+   "pageid": 3200213,
+   "revid": 176380285,
+   "timestamp": "2026-11-20T04:11:59Z"
+  },
+  {
+   "title": "Torneo Apertura 2011 (Chile)",
+   "pageid": 3612387,
+   "revid": 171098601,
+   "timestamp": "2025-12-21T16:17:50Z"
+  },
+  {
+   "title": "Torneo Apertura 2012 (Chile)",
+   "pageid": 4984634,
+   "revid": 164959550,
+   "timestamp": "2025-01-24T14:35:45Z"
+  },
+  {
+   "title": "Torneo Apertura 2013 (Chile)",
+   "pageid": 5504068,
+   "revid": 175965388,
+   "timestamp": "2026-10-23T18:12:32Z"
+  },
+  {
+   "title": "Torneo Apertura 2014 (Chile)",
+   "pageid": 6129466,
+   "revid": 175965374,
+   "timestamp": "2026-10-23T18:10:47Z"
+  },
+  {
+   "title": "Torneo Apertura 2015 (Chile)",
+   "pageid": 6824659,
+   "revid": 175965274,
+   "timestamp": "2026-10-23T18:00:16Z"
+  },
+  {
+   "title": "Torneo Apertura 2016 (Chile)",
+   "pageid": 7320392,
+   "revid": 175965244,
+   "timestamp": "2026-10-23T17:58:15Z"
+  },
+  {
+   "title": "Primera División de Chile 2018",
+   "pageid": 8004257,
+   "revid": 175965207,
+   "timestamp": "2026-10-23T17:54:03Z"
+  },
+  {
+   "title": "Primera División de Chile 2019",
+   "pageid": 8677582,
+   "revid": 175965162,
+   "timestamp": "2026-10-23T17:49:13Z"
+  },
+  {
+   "title": "Primera División de Chile 2020",
+   "pageid": 8865888,
+   "revid": 175965151,
+   "timestamp": "2026-10-23T17:47:04Z"
+  },
+  {
+   "title": "Primera División de Chile 2021",
+   "pageid": 9554068,
+   "revid": 175965133,
+   "timestamp": "2026-10-23T17:43:40Z"
+  },
+  {
+   "title": "Primera División de Chile 2022",
+   "pageid": 10057017,
+   "revid": 175965097,
+   "timestamp": "2026-10-23T17:39:29Z"
+  },
+  {
+   "title": "Primera División de Chile 2023",
+   "pageid": 10355349,
+   "revid": 176518610,
+   "timestamp": "2026-11-29T16:33:10Z"
+  },
+  {
+   "title": "Primera División de Chile 2024",
+   "pageid": 10661379,
+   "revid": 176096938,
+   "timestamp": "2026-11-01T13:56:57Z"
+  },
+  {
+   "title": "Torneo Clausura 2007 (Chile)",
+   "pageid": 1008831,
+   "revid": 168882551,
+   "timestamp": "2025-08-08T13:45:08Z"
+  },
+  {
+   "title": "Torneo Clausura 2008 (Chile)",
+   "pageid": 1350329,
+   "revid": 168882529,
+   "timestamp": "2025-08-08T13:42:55Z"
+  },
+  {
+   "title": "Torneo Clausura 2009 (Chile)",
+   "pageid": 2175179,
+   "revid": 176571784,
+   "timestamp": "2026-12-02T23:12:58Z"
+  },
+  {
+   "title": "Torneo Clausura 2011 (Chile)",
+   "pageid": 3612416,
+   "revid": 175474462,
+   "timestamp": "2026-09-22T05:00:09Z"
+  },
+  {
+   "title": "Torneo Clausura 2012 (Chile)",
+   "pageid": 4991831,
+   "revid": 166516109,
+   "timestamp": "2025-03-31T05:57:50Z"
+  },
+  {
+   "title": "Torneo de Transición 2013 (Chile)",
+   "pageid": 5502787,
+   "revid": 168096455,
+   "timestamp": "2025-06-22T22:27:02Z"
+  },
+  {
+   "title": "Torneo Clausura 2014 (Chile)",
+   "pageid": 5920230,
+   "revid": 175941324,
+   "timestamp": "2026-10-22T01:18:21Z"
+  },
+  {
+   "title": "Torneo Clausura 2015 (Chile)",
+   "pageid": 6529225,
+   "revid": 175965367,
+   "timestamp": "2026-10-23T18:10:08Z"
+  },
+  {
+   "title": "Torneo Clausura 2016 (Chile)",
+   "pageid": 6827403,
+   "revid": 175965265,
+   "timestamp": "2026-10-23T17:59:16Z"
+  },
+  {
+   "title": "Torneo Clausura 2017 (Chile)",
+   "pageid": 7480764,
+   "revid": 175965240,
+   "timestamp": "2026-10-23T17:57:16Z"
+  },
+  {
+   "title": "Torneo de Transición 2017 (Chile)",
+   "pageid": 7783378,
+   "revid": 175965222,
+   "timestamp": "2026-10-23T17:55:55Z"
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2007 (Chile) - Resultados de la fase regular",
+   "pageid": 1326364,
+   "revid": 166207962,
+   "timestamp": "2025-03-18T19:39:47Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2007 (Chile) - Resultados de la fase regular",
+   "pageid": 1350195,
+   "revid": 166207967,
+   "timestamp": "2025-03-18T19:39:51Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2008 (Chile) - Resultados de la fase regular",
+   "pageid": 1663394,
+   "revid": 167354299,
+   "timestamp": "2025-05-12T20:03:57Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2008 (Chile) - Resultados de la fase regular",
+   "pageid": 2042516,
+   "revid": 172642638,
+   "timestamp": "2026-03-23T17:37:40Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2009 (Chile) - Resultados de la fase regular",
+   "pageid": 2224654,
+   "revid": 166207998,
+   "timestamp": "2025-03-18T19:40:22Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2009 (Chile) - Resultados de la fase regular",
+   "pageid": 2647432,
+   "revid": 166208003,
+   "timestamp": "2025-03-18T19:40:29Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 2010 - Detalle de resultados",
+   "pageid": 3569150,
+   "revid": 176064256,
+   "timestamp": "2026-10-30T02:00:06Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2011 (Chile) - Resultados de la fase regular",
+   "pageid": 4344982,
+   "revid": 164464938,
+   "timestamp": "2025-01-03T13:03:28Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2011 (Chile) - Resultados de la fase regular",
+   "pageid": 4453105,
+   "revid": 173365172,
+   "timestamp": "2026-05-08T19:57:22Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2012 (Chile) - Resultados de la fase regular",
+   "pageid": 5012871,
+   "revid": 164607658,
+   "timestamp": "2025-01-08T16:13:38Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2012 (Chile) - Resultados de la fase regular",
+   "pageid": 5020966,
+   "revid": 164603240,
+   "timestamp": "2025-01-08T14:14:38Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Transición 2013 (Chile) - Detalle de resultados",
+   "pageid": 5611100,
+   "revid": 164603255,
+   "timestamp": "2025-01-08T14:15:55Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2013 (Chile) - Detalle de resultados",
+   "pageid": 5913275,
+   "revid": 166201537,
+   "timestamp": "2025-03-18T15:32:42Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2014 (Chile) - Detalle de resultados",
+   "pageid": 6128384,
+   "revid": 166201557,
+   "timestamp": "2025-03-18T15:33:04Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 1933 - Resultados",
+   "pageid": 6260347,
+   "revid": 169803423,
+   "timestamp": "2025-10-03T22:01:46Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2014 (Chile) - Detalle de resultados",
+   "pageid": 6355797,
+   "revid": 172585009,
+   "timestamp": "2026-03-20T01:22:33Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 1934 - Resultados",
+   "pageid": 6387963,
+   "revid": 164635834,
+   "timestamp": "2025-01-09T14:01:19Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2002 (Chile) - Detalle de resultados",
+   "pageid": 6392357,
+   "revid": 168731181,
+   "timestamp": "2025-07-30T14:59:45Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2015 (Chile) - Detalle de resultados",
+   "pageid": 6547714,
+   "revid": 175104062,
+   "timestamp": "2026-08-30T04:28:45Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2015 (Chile) - Detalle de resultados",
+   "pageid": 6877182,
+   "revid": 164941246,
+   "timestamp": "2025-01-23T15:54:48Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2002 (Chile) - Detalle de resultados",
+   "pageid": 7048328,
+   "revid": 164645809,
+   "timestamp": "2025-01-09T20:00:14Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2016 (Chile) - Detalle de resultados",
+   "pageid": 7161843,
+   "revid": 175307913,
+   "timestamp": "2026-09-11T21:32:35Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2016 (Chile) - Detalle de resultados",
+   "pageid": 7388152,
+   "revid": 171552177,
+   "timestamp": "2026-01-17T03:16:51Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2017 (Chile) - Detalle de resultados",
+   "pageid": 7704092,
+   "revid": 171552374,
+   "timestamp": "2026-01-17T03:31:22Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Transición 2017 (Chile) - Detalle de resultados",
+   "pageid": 8008774,
+   "revid": 171552639,
+   "timestamp": "2026-01-17T03:53:40Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 2018 - Detalle de resultados",
+   "pageid": 8308511,
+   "revid": 175231393,
+   "timestamp": "2026-09-07T00:49:07Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 1997 (Chile) - Resultados de la fase regular",
+   "pageid": 8897280,
+   "revid": 175514528,
+   "timestamp": "2026-09-24T22:06:39Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 1997 (Chile) - Resultados de la fase regular",
+   "pageid": 8905132,
+   "revid": 169186421,
+   "timestamp": "2025-08-26T19:59:47Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 2019 - Detalle de resultados",
+   "pageid": 8940623,
+   "revid": 175231378,
+   "timestamp": "2026-09-07T00:48:00Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 2020 - Detalle de resultados",
+   "pageid": 9247639,
+   "revid": 175231337,
+   "timestamp": "2026-09-07T00:46:01Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 2021 - Detalle de resultados",
+   "pageid": 9838764,
+   "revid": 176429889,
+   "timestamp": "2026-11-23T13:56:17Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2006 (Chile) - Resultados de la fase regular",
+   "pageid": 10046102,
+   "revid": 169340998,
+   "timestamp": "2025-09-04T23:10:16Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2006 (Chile) - Resultados de la fase regular",
+   "pageid": 10046573,
+   "revid": 169341374,
+   "timestamp": "2025-09-04T23:39:18Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 2022 - Detalle de resultados",
+   "pageid": 10134679,
+   "revid": 175231234,
+   "timestamp": "2026-09-07T00:35:05Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Apertura 2005 (Chile) - Resultados de la fase regular",
+   "pageid": 10409804,
+   "revid": 164693813,
+   "timestamp": "2025-01-11T17:48:06Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Torneo Clausura 2005 (Chile) - Resultados de la fase regular",
+   "pageid": 10410431,
+   "revid": 168738833,
+   "timestamp": "2025-07-30T22:46:04Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 2023 - Detalle de resultados",
+   "pageid": 10422419,
+   "revid": 175231222,
+   "timestamp": "2026-09-07T00:34:05Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 2024 - Detalle de resultados",
+   "pageid": 10777737,
+   "revid": 176429922,
+   "timestamp": "2026-11-23T14:00:07Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Liga de Primera 2025 - Detalle de resultados",
+   "pageid": 11120862,
+   "revid": 175602470,
+   "timestamp": "2026-09-30T22:02:04Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Liga de Primera 2026 - Detalle de resultados",
+   "pageid": 11389451,
+   "revid": 176679156,
+   "timestamp": "2026-12-10T02:14:28Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 1993 - Detalle de resultados",
+   "pageid": 11644950,
+   "revid": 176358175,
+   "timestamp": "2026-11-18T19:00:27Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 1992 - Detalle de resultados",
+   "pageid": 11646818,
+   "revid": 176596394,
+   "timestamp": "2026-12-04T14:46:22Z",
+   "annex": true
+  },
+  {
+   "title": "Anexo:Primera División de Chile 1994 - Detalle de resultados",
+   "pageid": 11655752,
+   "revid": 176525234,
+   "timestamp": "2026-11-30T00:20:24Z",
+   "annex": true
+  }
+ ]
+}

@@ -1,0 +1,3261 @@
+En este anexo se detallan los partidos del torneo de la [[Primera División de Chile 1993]], detallados para cada una de las 30 fechas de la primera y segunda rueda.
+
+== Detalles de partidos ==
+=== Primera rueda ===
+==== Fecha 1 ====
+{{Partido
+|fecha         = {{fecha|10|7|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:4''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = Araya {{gol|77}}
+|golesvisita   = {{gol|67||79}} [[Juan Carreño López|Carreño]]<br />{{gol|72|pen.}} [[Juan Carlos González Izurieta|J. C. González]]<br />{{gol|82}} [[Rodrigo Ruiz|Ruiz]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 4.825
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|7|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Miguel Ramos (futbolista chileno)|Ramos]] {{gol|72|a.g.}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.395
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|7|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Ariel Beltramo|Beltramo]] {{gol|7}}<br />[[Marcelo Jara|Jara]] {{gol|79}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 14.602
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|7|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = Espinoza {{gol|73}}
+|golesvisita   = {{gol|5}} [[Cristián Montecinos|Montecinos]]
+|estadio       = [[Estadio El Morro|El Morro]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 3.088
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|7|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 3:3''' (1:3)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Héctor Vega|H. Vega]] {{gol|27}}<br />[[Carlos Alcídes González|C. González]] {{gol|64}}<br />[[Hermes Navarro|Navarro]] {{gol|69}}
+|golesvisita   = {{gol|17}} [[Jorge Contreras Lira|Contreras]]<br />{{gol|19}} [[Marcelo Vega|M. Vega]] <br />{{gol|39}} [[Javier Margas|Margas]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 11.000
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|7|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:2''' (1:2)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Iván Herrera Peña|Herrera]] {{gol|25}}<br />[[Santiago Pizarro|Pizarro]] {{gol|78}}
+|golesvisita   = {{gol|8}} [[Omar Gómez Ortigoza|O. Gómez]]<br />{{gol|28}} [[Rubén Vallejos|Vallejos]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.186
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|7|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:2''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Pedro González Vera|González]] {{gol|85}}<br />[[Fernando Cornejo|Cornejo]] {{gol|89}}
+|golesvisita   = {{gol|55|pen.}} [[Danilo Chacón|Chacón]]<br /> {{gol|78}} [[Claudio Álvarez|Álvarez]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 3.942
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|7|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 4:3''' (1:2)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Leonel Contreras|Contreras]] {{gol|43|a.g.}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|65}}<br />[[Malcom Moyano|Moyano]] {{gol|70||74}}
+|golesvisita   = {{gol|2}} [[Raimundo Tupper|Tupper]]<br />{{gol|45}} [[Jorge Gómez|J. Gómez]]<br />{{gol|50}} [[Luka Tudor|Tudor]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 8.806
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+
+==== Fecha 2 ====
+{{Partido
+|fecha         = {{fecha|17|7|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Marco Antonio Cornez|Cornez]] {{gol|84|pen.}}
+|golesvisita   = {{gol|86}} [[Marcelo Jara|Jara]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 9.773
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|7|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Juan Carreño López|Carreño]] {{gol|14}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 5.739
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|7|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 0:4''' (0:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|golesvisita   = {{gol|44}} [[Luis Avelino Ceballos|Ceballos]]<br />{{gol|65}} [[Patricio Mardones|Mardones]]<br />{{gol|70}} [[Rubén Espinoza|Espinoza]]<br />{{gol|74}} [[Carlos Gustavo De Luca|De Luca]] 
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 2.579
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|7|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:2''' (1:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Marcelo Caro|Caro]] {{gol|22}}<br />[[Juan Carlos Almada|Almada]] {{gol|50}}
+|golesvisita   = {{gol|26}} [[Jorge Rodríguez (futbolista chileno)|Rodríguez]]<br />{{gol|60}} [[Ramón Castillo Díaz|Castillo]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 7.652
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|7|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|10}}<br />[[Marcelo Vega|Vega]] {{gol|76}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 18.520
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|7|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 0:0
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 1.905
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|7|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Cristián Montecinos|Montecinos]] {{gol|65|pen.|83}}<br />[[Miguel Latín|Latín]] {{gol|89}}
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.728
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|7|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.315
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 3 ====
+{{Partido
+|fecha         = {{fecha|24|7|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 4:3''' (3:2)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]] {{gol|18||29}}<br />[[Marcelo Álvarez Rivera|Álvarez]] {{gol|30||87}} 
+|golesvisita   = {{gol|2||56}} [[Esteban Valencia|Valencia]]<br />{{gol|20|pen.}} [[Juan Lombardi|Lombardi]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.371
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|7|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 17.143
+|refe          =  Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|golesvisita   = {{gol|39}} [[Rubén Vallejos|Vallejos]]<br />{{gol|73}} [[Mario Véner|Véner]] 
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 
+|refe          = 
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|golesvisita   = {{gol|36}} [[Luis Cueto Ortiz|Cueto]] 
+|estadio       = [[Estadio El Morro|El Morro]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 2.647
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|12}} [[Juan Carreño López|Carreño]]<br />{{gol|53}} [[Rodrigo Ruiz|Ruiz]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.278
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Francisco Ugarte Hidalgo|Ugarte]] {{gol|37}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 7.252
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 1:2''' (1:2)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Víctor Hugo Amatti|Amatti]] {{gol|13}}
+|golesvisita   = {{gol|22}} Araya <br />{{gol|25}} [[Alejandro Glaría|Glaría]]
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 4.572
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 16.970
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 4 ====
+{{Partido
+|fecha         = {{fecha|31|7|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:0''' (3:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[José Luis Sierra Pando|Sierra]] {{gol|64}}<br />[[Juan Carreño López|Carreño]] {{gol|71}}<br />[[Mario Lucca|Lucca]] {{gol|82}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 7.690
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|8|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 4:0''' (1:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|44}}<br />[[Marcelo Vega|Vega]] {{gol|58|pen.}}<br />[[Jaime Pizarro|Pizarro]] {{gol|60|pen.}}<br />[[Gabriel Mendoza|Mendoza]] {{gol|89}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 17.550
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|8|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:0
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 8.408
+|refe          =  Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|8|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 3.150
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|8|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Jorge Gabriel Vázquez|J. Vázquez]] {{gol|33}}
+|golesvisita   = {{gol|20}} [[Víctor Hugo Castañeda|V. Castañeda]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 33.794
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|8|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:1''' (1:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Walter Pajón|Pajón]] {{gol|15}}<br />[[Alejandro Glaría|Glaría]] {{gol|60|pen.}}
+|golesvisita   = {{gol|39}} [[Edgardo Garcés|Garcés]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.571
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|8|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 3:1''' (3:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Carlos Alcídes González|C. González]] {{gol|5|pen.}}<br />[[Carlos Maldonado (futbolista panameño)|Maldonado]] {{gol|15}}<br />[[Héctor Vega|Vega]] {{gol|36}}
+|golesvisita   = {{gol|11}} [[Ramón Pérez Araya|Pérez]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 5.598
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|8|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 0:0
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 6.543
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+
+==== Fecha 5 ====
+{{Partido
+|fecha         = {{fecha|7|8|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Ariel Beltramo|Beltramo]] {{gol|15|pen.}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 16.581
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|43}}<br />[[Nelson Soto|Soto]] {{gol|45}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.742
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Eduardo Gómez Cortez|Gómez]] {{gol|79}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 1:3''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Claudio Lizama|Lizama]] {{gol|69}}
+|golesvisita   = {{gol|34||82}} [[Juan Carreño López|Carreño]] <br />{{gol|88}} [[Hugo Brizuela|Brizuela]]
+|estadio       = [[Estadio El Morro|El Morro]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 4.553
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|8|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Juan Lombardi|Lombardi]] {{gol|80}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 4.844
+|refe          = Javier Campos
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|8|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Miguel Ardiman|Ardiman]] {{gol|41}}
+|golesvisita   = {{gol|52}} [[Héctor Cabello|Cabello]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 
+|refe          = 
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|8|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Pedro González Vera|González]] {{gol|3}}
+|golesvisita   = {{gol|51}} [[Mario Véner|Véner]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.905
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|8|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:2''' (1:2)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Rafael Bianchi|Bianchi]] {{gol|4}}
+|golesvisita   = {{gol|23}} [[Jaime Pizarro|Pizarro]]<br />{{gol|45}} [[Leonel Herrera Silva|Herrera]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 14.636
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+
+==== Fecha 6 ====
+{{Partido
+|fecha         = {{fecha|14|8|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Marcos Rodríguez Toledo|Rodríguez]] {{gol|45|a.g.}}<br />[[José Luis Sánchez Moretti|Sánchez]] {{gol|46}}<br />[[Hugo Brizuela|Brizuela]] {{gol|89}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 5.858
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|8|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:2''' (0:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|golesvisita   = {{gol|48}} [[Juan Covarrubias|Covarrubias]]<br />{{gol|68|a.g.}} [[Jorge Cortés|Cortés]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.604
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|8|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.707
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|8|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|14}}
+|golesvisita   = {{gol|74}} [[Marcelo Jara|Jara]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 59.695
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|8|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 1:2''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Segundo Cubillos|Cubillos]] {{gol|48}}
+|golesvisita   = {{gol|66}} [[Ariel Bravo|Bravo]]<br />{{gol|76}} [[Patricio Mardones|Mardones]]
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 4.979
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|8|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Mario Araya|Araya]] {{gol|38}}<br />[[Luis Cueto Ortiz|Cueto]] {{gol|55|pen.}}
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 2.005
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|8|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|31}}
+|golesvisita   = {{gol|84}} [[Rubén Vallejos|Vallejos]] 
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.312
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|9|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Jorge Muñoz Luna|Muñoz]] {{gol|5}}<br />[[Ricardo Lunari|Lunari]] {{gol|52}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.229
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+
+==== Fecha 7 ====
+{{Partido
+|fecha         = {{fecha|21|8|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]] {{gol|88}}
+|golesvisita   = {{gol|57}} [[José Pérez Cisternas|Pérez]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.352
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|8|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Juan González Aliaga|González]] {{gol|52}}
+|golesvisita   = {{gol|83}} [[Mario Araya|Araya]] 
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 3.364
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|8|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 3:2''' (1:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Rafael Bianchi|Bianchi]] {{gol|1}}<br />[[Juan Carlos Kopriva|Kopriva]] {{gol|71}}<br />[[Francisco Ugarte Hidalgo|Ugarte]] {{gol|82}}
+|golesvisita   = {{gol|12}} [[Camilo Pino Pedreros|Pino]]<br />{{gol|88}} [[Jaime Muñoz Zúñiga|Muñoz]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.268
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|8|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Ariel Bravo|Bravo]] {{gol|84}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.449
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|8|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Marco Antonio Cornez|Cornez]] {{gol|38|pen.}}
+|golesvisita   = {{gol|12}} [[Juan Carlos Almada|Almada]]<br />{{gol|64}} [[Ricardo Lunari|Lunari]] 
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 4.788
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|8|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Claudio Daniel Brizuela|Brizuela]] {{gol|31}}
+|estadio       = [[Estadio El Morro|El Morro]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.532
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|8|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Marcelo Jara|Jara]] {{gol|7||64}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 22.117
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|9|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|39}}<br />[[Jorge Contreras Lira|Contreras]] {{gol|44}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.148
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+
+==== Fecha 8 ====
+{{Partido
+|fecha         = {{fecha|28|8|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Patricio Mardones|Mardones]] {{gol|85}}
+|golesvisita   = {{gol|40}} [[Juan Covarrubias|Covarrubias]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.152
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|8|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Mario Araya|Araya]] {{gol|21}}
+|golesvisita   = {{gol|28}} [[Eric Lecaros|Lecaros]] 
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 1.454
+|refe          = Francisco Heller
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|8|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Alejandro Glaría|Glaría]] {{gol|50|pen.|88}}
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 7.020
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|8|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 3:2''' (1:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Edgardo Garcés|Garcés]] {{gol|29||68}}<br />[[Marcelo Corrales|Corrales]] {{gol|74}}
+|golesvisita   = {{gol|46}} [[Fabián Salas (futbolista chileno)|Salas]]<br />{{gol|89}} [[Ramón Climent Labra|Climent]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.360
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|8|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[José Luis Sánchez Moretti|Sánchez]] {{gol|4||57}}<br />[[Hugo Brizuela|Brizuela]] {{gol|76}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.434
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|8|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 3.708
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|8|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Agustín Salvatierra|Salvatierra]] {{gol|58}}<br />[[Gabriel Mendoza|Mendoza]] {{gol|83}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.321
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|8|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 4:3''' (1:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Jorge Gabriel Vázquez|J. Vázquez]] {{gol|28}}<br />[[Luka Tudor|Tudor]] {{gol|50}}<br />[[Ricardo Lunari|Lunari]] {{gol|67||83}}
+|golesvisita   = {{gol|42}} [[Óscar Lee-Chong|Lee-Chong]]<br />{{gol|65}} [[Cristián Montecinos|Montecinos]]<br />{{gol|82}} [[Marcelo Fracchia|Fracchia]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 5.436
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+
+==== Fecha 9 ====
+{{Partido
+|fecha         = {{fecha|4|9|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]] {{gol|58||89}}
+|golesvisita   = {{gol|81}} [[Rodrigo Barrera|Barrera]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 5.890
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|9|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Rodrigo Córdova|Córdova]] {{gol|75}}
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 15.000
+|refe          =  [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|9|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 4:0''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Cristián Castañeda|C. Castañeda]] {{gol|37}}<br />[[Mariano Puyol|Puyol]] {{gol|85}}<br />[[Ariel Beltramo|Beltramo]] {{gol|88||89}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 9.056
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|9|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 3.399
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|9|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Rafael Bianchi|Bianchi]] {{gol|29}}
+|golesvisita   = {{gol|82}} [[José Horacio Lugo|Lugo]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.932
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|9|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Ceferino Villagra|Villagra]] {{gol|46}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 3.602
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|9|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Hernán Peña|Peña]] {{gol|35|a.g.}}
+|golesvisita   = {{gol|76}} [[Jaime Baeza|Baeza]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 2.875
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|9|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 4.011
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+
+==== Fecha 10 ====
+{{Partido
+|fecha         = {{fecha|11|9|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Mario Araya|Araya]] {{gol|20|pen.}}
+|golesvisita   = {{gol|15}} [[Juan Carlos Almada|Almada]]
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 4.724
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|9|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Guillermo Carreño|Carreño]] {{gol|84}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.663
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|9|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:5''' (1:3)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|41}}
+|golesvisita   = {{gol|22||44||58}} [[Juan Carlos Ibáñez|Ibáñez]]<br />{{gol|33||65}} [[Ariel Beltramo|Beltramo]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 9.504
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|9|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|golesvisita   = {{gol|85}} [[Marco Antonio Figueroa|Figueroa]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 10.132
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|9|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Eugenio Julio|Julio]] {{gol|76}}
+|golesvisita   = {{gol|63}} [[Fernando Pérez Varela|Pérez]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.393
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|9|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Jaime Pizarro|Pizarro]] {{gol|58|pen.}}
+|golesvisita   = {{gol|86}} [[Carlos María Morales Maeso|Morales]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 7.990
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|9|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:2''' (0:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Juan Carreño López|Carreño]] {{gol|53||86|pen.}}
+|golesvisita   = {{gol|35|pen.}} [[Marco Antonio Cornez|Cornez]]<br />{{gol|64}} [[Rubén Vallejos|Vallejos]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.836
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|9|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 3:1''' (1:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Carlos Maldonado (futbolista panameño)|Maldonado]] {{gol|33}}<br />[[Leandro Romero|Romero]] {{gol|68}}<br />[[Óscar Ferreira|Ferreira]] {{gol|79}}
+|golesvisita   = {{gol|27|a.g.}} [[Carlos Alcídes González|González]]
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 3.580
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+
+==== Fecha 11 ====
+{{Partido
+|fecha         = {{fecha|17|9|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|46}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.256
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|9|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 808
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|9|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 18.392
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|9|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Cristián Montecinos|Montecinos]] {{gol|51|pen.}}
+|golesvisita   = {{gol|71}} [[Marcos Fuentes|Fuentes]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 8.084
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|9|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 3:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Mario Véner|Véner]] {{gol|47}}<br />[[Rubén Vallejos|Vallejos]] {{gol|80||82}}
+|golesvisita   = {{gol|49}} [[Pablo Lenci|Lenci]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.047
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|9|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Ricardo Lunari|Lunari]] {{gol|26}}
+|golesvisita   = {{gol|17||54}} [[Patricio Yáñez|Yáñez]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 20.489
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|9|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 2:0''' (2:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Fernando Pérez Varela|Pérez]] {{gol|7}}<br />[[Juan Lombardi|Lombardi]] {{gol|30}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 3.566
+|refe          = Mario Maldonado
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|9|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (2:1)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Juan Manuel Silva (futbolista)|Silva]] {{gol|6}}<br />[[Rolando Azás|Azás]] {{gol|10}}
+|golesvisita   = {{gol|3}} [[Mario Araya|Araya]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.352
+|refe          = Javier Campos
+|reporte       = 
+}}
+
+==== Fecha 12 ====
+{{Partido
+|fecha         = {{fecha|25|9|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 18.396
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|9|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Edgardo Garcés|Garcés]] {{gol|28||75|pen.}}<br />[[Rubén Tanucci|Tanucci]] {{gol|79}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.401
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|9|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Juvenal Olmos|Olmos]] {{gol|12}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|19}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.072
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|9|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|57|pen.}} [[Juan Carlos Almada|Almada]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 15.000
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|9|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 3:2''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Ricardo Lee|Lee]] {{gol|7}}<br />[[Jorge Cerino|Cerino]] {{gol|57||70}}
+|golesvisita   = {{gol|73}} [[Marcelo Fracchia|Fracchia]]<br />{{gol|87}} [[Carlos María Morales Maeso|Morales]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 1.831
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|9|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|72||76}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 12.139
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|9|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 3:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Ricardo Monje|Monje]] {{gol|13}}<br />[[Daniel Hormazábal|Hormazábal]] {{gol|67||79}}
+|golesvisita   = {{gol|84}} [[Rubén Vallejos|Vallejos]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 4.635
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|9|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Valdir Pereira Silva|Valdir Pereira]] {{gol|45}}
+|golesvisita   = {{gol|25}} [[Norberto Retamar|Retamar]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 5.598
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+
+==== Fecha 13 ====
+{{Partido
+|fecha         = {{fecha|1|10|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Juan Carlos Ibáñez|Ibáñez]] {{gol|3||33}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 17.959
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|10|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 3:3''' (2:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Luis Riquelme|Riquelme]] {{gol|14}}<br />[[Álex Silva|Silva]] {{gol|17}}<br />[[Nelson Pizarro Donoso|Pizarro]] {{gol|52}}
+|golesvisita   = {{gol|11}} [[Fabián Salas (futbolista chileno)|Salas]]<br />{{gol|60}} [[Claudio Daniel Brizuela|Brizuela]]<br />{{gol|66|pen.}} [[Mauricio Pozo|Pozo]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 823
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|10|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]] {{gol|4}}<br />[[Juan Covarrubias|Covarrubias]] {{gol|85|pen.}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 14.240
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|10|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 3:2''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Juan Carlos Almada|Almada]] {{gol|12||86}}<br />[[Rodrigo Barrera|Barrera]] {{gol|58}}
+|golesvisita   = {{gol|62}} [[Pablo Lenci|Lenci]]<br />{{gol|90|pen.}} [[Juan Carlos Barraza|Barraza]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 9.197
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|10|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 4:1''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Cristián Montecinos|Montecinos]] {{gol|15||69||84}}<br />[[Gustavo Poirrier|Poirrier]] {{gol|59}}
+|golesvisita   = {{gol|54}} [[Daniel Hormazábal|Hormazábal]] 
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.410
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|10|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 3.414
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|10|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Eric Lecaros|Lecaros]] {{gol|45}}
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 4.713
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|10|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Esteban Valencia|Valencia]] {{gol|31||60}}<br />[[Ceferino Villagra|Villagra]] {{gol|60}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 4.470
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+
+==== Fecha 14 ====
+{{Partido
+|fecha         = {{fecha|9|10|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.935
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|10|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[José Luis Sierra Pando|Sierra]] {{gol|8}}
+|golesvisita   = {{gol|13}} [[Javier Margas|Margas]]<br />{{gol|51}} [[Hugo Rubio|Rubio]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 50.060
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|10|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 3:1''' (1:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Juan Carlos Ibáñez|Ibáñez]] {{gol|18}}<br />[[Ariel Beltramo|Beltramo]] {{gol|53}}<br />[[Marcelo Jara|Jara]]  {{gol|89}}
+|golesvisita   = {{gol|58}} [[Pedro González Vera|González]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 50.060
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|10|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Wilson Rojas|Rojas]] {{gol|8}}
+|golesvisita   = {{gol|68}} [[Lexter Lacroix|Lacroix]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.494
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|10|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:0
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 2.466
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|10|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Daniel Hormazábal|Hormazábal]] {{gol|41}}<br />[[Héctor Vega|Vega]] {{gol|54|pen.}}
+|golesvisita   = {{gol|78}} [[Ricardo Lunari|Lunari]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 7.500
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|10|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:2''' (1:1)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Pablo Lenci|Lenci]] {{gol|35}}<br />[[Camilo Pino Pedreros|Pino]] {{gol|84}}
+|golesvisita   = {{gol|26||75|pen.}} [[Mario Araya|Araya]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 1.497
+|refe          = Mario Maldonado
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|10|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[José Horacio Lugo|Lugo]] {{gol|37}}
+|golesvisita   = {{gol|56}} [[Rubén Silva|Silva]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.562
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+
+==== Fecha 15 ====
+{{Partido
+|fecha         = {{fecha|22|9|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:1''' (2:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|20}}<br />[[Jorge Contreras Lira|Contreras]] {{gol|24}}<br />[[Patricio Yáñez|Yáñez]] {{gol|84}}
+|golesvisita   = {{gol|61}} [[Jorge Cerino|Cerino]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 13.176
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|10|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|golesvisita   = {{gol|66}} [[Juan Carlos Ibáñez|Ibáñez]] 
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 6.618
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|10|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Marco Antonio Cornez|Cornez]] {{gol|89|pen.}}
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 4.341
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|10|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Mario Araya|Araya]] {{gol|86|pen.}}
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 1.930
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|10|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Jaime Sandoval|Sandoval]] {{gol|67}}<br />[[Fernando Pérez Varela|Pérez]] {{gol|82}}
+|golesvisita   = {{gol|51|pen.}} [[Wilson Núñez (futbolista uruguayo)|Núñez]] 
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 4.634
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|10|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]] {{gol|28||53}}
+|golesvisita   =  {{gol|50}} [[José Luis Sierra Pando|Sierra]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 5.504
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|10|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Rodrigo Barrera|Barrera]] {{gol|75}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 5.811
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|10|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|30||70}}
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.031
+|refe          = Enrique Marín
+|reporte       = 
+}}
+=== Segunda rueda ===
+==== Fecha 16 ====
+{{Partido
+|fecha         = {{fecha|16|10|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 3:1''' (2:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Rodrigo Barrera|Barrera]] {{gol|18||19}}<br />[[Luka Tudor|Tudor]] {{gol|82}}
+|golesvisita   = {{gol|29}} [[Carlos Gustavo De Luca|De Luca]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 10.782
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|10|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[José Luis Sánchez Moretti|Sánchez]] {{gol|47}}
+|golesvisita   = {{gol|12}} [[Luis Fuentes (futbolista nacido en 1971)|Fuentes]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.224
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|10|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Eduardo Gómez Cortez|Gómez]] {{gol|28}}
+|golesvisita   = {{gol|30}} [[Marcelo Miranda Díaz|Miranda]] 
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 2.375
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|10|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 4:0''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Eduardo Hurtado|Hurtado]] {{gol|14||50}}<br />[[Jorge Contreras Lira|Contreras]] {{gol|50|pen.}}<br />[[Hugo Rubio|Rubio]] {{gol|76}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 12.525
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|10|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Mario Araya|Araya]] {{gol|64}}
+|golesvisita   = {{gol|90}} [[José Horacio Lugo|Lugo]] 
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 2.484
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|10|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Jaime Muñoz Hernández|Muñoz]] {{gol|81}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 8.800
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|10|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|61}}
+|golesvisita   = {{gol|64}} [[Luis Guajardo|Guajardo]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.607
+|refe          = 
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|10|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.534
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+
+==== Fecha 17 ====
+{{Partido
+|fecha         = {{fecha|23|10|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 5:1''' (3:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Jaime Riveros|Riveros]] {{gol|23||51||60}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|34}}<br />[[Juvenal Olmos|Olmos]] {{gol|41}}
+|golesvisita   = {{gol|75}} [[Jaime Baeza|Baeza]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.106
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|10|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]] {{gol|63}}<br />[[Luis Guarda|Guarda]] {{gol|80}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.816
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|10|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[José Ortega Retamal|Ortega]] {{gol|42|pen.}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.262
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|10|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Francisco Huerta Vidal|Huerta]] {{gol|59}}<br />[[Hermes Navarro|Navarro]] {{gol|84}}
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 3.850
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|10|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:2''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|golesvisita   = {{gol|86|pen.}} [[Marco Etcheverry|Etcheverry]]<br />{{gol|90}} [[Hugo Rubio|Rubio]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 28.214
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|10|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|golesvisita   = {{gol|50}} [[Eric Lecaros|Lecaros]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 18.000
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|10|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 9.010
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|10|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Rafael Bianchi|Bianchi]] {{gol|61}}
+|golesvisita   = {{gol|53}} [[Carlos María Morales Maeso|Morales]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.255
+|refe          = Luis Osorio
+|reporte       = 
+}}
+
+==== Fecha 18 ====
+{{Partido
+|fecha         = {{fecha|30|10|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Luis Fuentes (futbolista nacido en 1971)|Fuentes]] {{gol|85}}<br />[[Jorge Cerino|Cerino]] {{gol|90}}
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 1.586
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|10|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Jorge Contreras Lira|Contreras]] {{gol|10}}<br />[[Marco Etcheverry|Etcheverry]] {{gol|77}}
+|golesvisita   = {{gol|46}} [[Jaime Riveros|Riveros]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 27.655
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|10|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Mario Véner|Véner]] {{gol|1}}
+|golesvisita   = {{gol|11}} [[Nelson Pizarro Donoso|Pizarro]] 
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.641
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|10|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:0''' (2:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Juan Carlos González Izurieta|J. C. González]] {{gol|12}}<br />[[José Luis Sierra Pando|Sierra]] {{gol|16}}<br />[[José Luis Sánchez Moretti|Sánchez]] {{gol|80}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 946
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|10|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Rubén Dundo|Dundo]] {{gol|90+2}}
+|golesvisita   = {{gol|67}} [[Luis Guajardo|Guajardo]] 
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 2.187
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|10|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Cristián Montecinos|Montecinos]] {{gol|79|pen.}}
+|golesvisita   = {{gol|63}} [[Juan Carlos Ibáñez|Ibáñez]] 
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 14.327
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|10|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 4:0''' (3:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Juan Carlos Almada|Almada]] {{gol|22}}<br />[[Jorge Gabriel Vázquez|J. Vázquez]] {{gol|25||67}}<br />[[Rodrigo Barrera|Barrera]] {{gol|26}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 8.271
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|10|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 4:2''' (2:2)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    =  [[Jaime Sandoval|Sandoval]] {{gol|5}}<br />[[Víctor Monje|Monje]] {{gol|15}}<br />[[Daniel Fuentes|Fuentes]] {{gol|52|pen.}}<br />[[Esteban Valencia|Valencia]] {{gol|88}}
+|golesvisita   = {{gol|22||37}} [[Marcelo Álvarez Rivera|Álvarez]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 4.804
+|refe          = Carlos Robles
+|reporte       = 
+}}
+
+==== Fecha 19 ====
+{{Partido
+|fecha         = {{fecha|6|11|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 3:2''' (2:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|6||68}}<br />[[Ariel Bravo|Bravo]] {{gol|8}}
+|golesvisita   = {{gol|36}} [[Alejandro Glaría|Glaría]]<br />{{gol|69|pen.}} Barraza 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1431
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|11|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:2''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|golesvisita   = {{gol|68}} [[Gabriel Mendoza|Mendoza]] <br />{{gol|88}} [[Jorge Contreras Lira|Contreras]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 29.492
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|11|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 0:1''' (0:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|golesvisita   = {{gol|19|pen.}} [[Marco Antonio Cornez|Cornez]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 3.974
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|11|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.383
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|11|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:2''' (0:1)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Rafael Bianchi|Bianchi]] {{gol|59}}<br />[[Francisco Ugarte Hidalgo|Ugarte]] {{gol|84}}
+|golesvisita   = {{gol|42}} [[Rubén Dundo|Dundo]]<br />{{gol|73|pen.}} [[Mario Araya|Araya]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.379
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|11|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Juan Quiroga|Quiroga]] {{gol|71}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.110
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|11|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|85}} [[Rodrigo Barrera|Barrera]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 38.441
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|11|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Marcelo Álvarez Rivera|Álvarez]] {{gol|29}}
+|golesvisita   = {{gol|54|pen.}} [[Héctor Vega|Vega]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.661
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+
+==== Fecha 20 ====
+{{Partido
+|fecha         = {{fecha|10|11|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:1''' (1:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Jorge Contreras Lira|Contreras]] {{gol|39||86}}<br />[[Marco Etcheverry|Etcheverry]] {{gol|83}}
+|golesvisita   = {{gol|19}} [[Francisco Ugarte Hidalgo|Ugarte]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 14.875
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|11|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 3:0''' (2:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Cristián Montecinos|Montecinos]] {{gol|5}}<br />[[Franz Arancibia|Arancibia]] {{gol|32||75}}
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.226
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|11|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Juan Carreño López|Carreño]] {{gol|3}}<br />[[José Luis Sánchez Moretti|Sánchez]] {{gol|61}}
+|golesvisita   = {{gol|64}} [[Luis Espinoza|Espinoza]]<br />{{gol|85|pen.}} [[Ramón Castillo Díaz|Castillo]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.958
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|11|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Juan Carlos Almada|Almada]] {{gol|43}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.131
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|11|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 2:3''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Rubén Dundo|Dundo]] {{gol|72}}<br />[[Jorge Baeza|Baeza]] {{gol|80}}
+|golesvisita   = {{gol|18}} [[Juan Carlos Ibáñez|Ibáñez]] <br />{{gol|61}} [[Marcelo Jara|Jara]]<br />{{gol|68}} [[Rogelio Delgado|Delgado]]
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|11|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Óscar Ferreira|Ferreira]] {{gol|59||87}}
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|11|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:2''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Jorge Cerino|Cerino]] {{gol|7}}
+|golesvisita   = {{gol|52}} [[Wilson Rojas|Rojas]]<br />{{gol|69}} [[Malcom Moyano|Moyano]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 1.384
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|11|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:3''' (1:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Rubén Vallejos|Vallejos]] {{gol|22}}
+|golesvisita   = {{gol|25|pen.}} [[Marco Antonio Figueroa|Figueroa]] <br />{{gol|72}} [[Miguel Rojas Brizuela|Rojas]]<br />{{gol|90}} [[Norberto Retamar|Retamar]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 14.212
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+
+==== Fecha 21 ====
+{{Partido
+|fecha         = {{fecha|13|11|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:1''' (2:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Jaime Silva Maturana|Silva]] {{gol|11}}<br />[[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|35}}
+|golesvisita   = {{gol|48}} [[José Luis Sierra Pando|Sierra]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.500
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|11|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:2''' (0:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Rodrigo Córdova|Córdova]] {{gol|85}}
+|golesvisita   = {{gol|14}} [[Carlos María Morales Maeso|Morales]]<br />{{gol|47}} [[Marcelo Fracchia|Fracchia]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 3.084
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|11|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|13}} [[Rodrigo Barrera|Barrera]]<br />{{gol|85}} [[Ricardo Lunari|Lunari]] 
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 6.675
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 5:2''' (1:1)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Jaime Riveros|Riveros]] {{gol|19}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|50}}<br />[[Leonel Pedreros|Pedreros]] {{gol|55}}<br />[[Malcom Moyano|Moyano]] {{gol|66||78}}
+|golesvisita   = {{gol|26||86}} [[Daniel Hormazábal|Hormazábal]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.438
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Pablo Lenci|Lenci]] {{gol|9|a.g.}}
+|golesvisita   = {{gol|82|pen.}} Barraza
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 2.617
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 3:1''' (0:1)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[José Ortega Retamal|Ortega]] {{gol|46}}<br />[[Claudio Álvarez|Álvarez]] {{gol|48||79}} 
+|golesvisita   = {{gol|40}} [[Mario Araya|Araya]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 
+|refe          = 
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:2''' (0:2)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Ariel Beltramo|Beltramo]] {{gol|77}}
+|golesvisita   = {{gol|16}} [[Javier Margas|Margas]]<br />{{gol|29}} [[Patricio Yáñez|Yáñez]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 55.000
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]]  {{gol|65|pen.}}
+|golesvisita   = {{gol|30}} [[Hugo Bravo|H. Bravo]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.453
+|refe          = Luis Osorio
+|reporte       = 
+}}
+
+==== Fecha 22 ====
+{{Partido
+|fecha         = {{fecha|20|11|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|golesvisita   = {{gol|46}} [[Juan Carlos Kopriva|Kopriva]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 1.459
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|11|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 2:2''' (0:1)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Mario Araya|Araya]] {{gol|74|pen.}}<br />[[Luis Cueto Ortiz|Cueto]] {{gol|90}}
+|golesvisita   = {{gol|41}} [[Ceferino Villagra|Villagra]]<br />{{gol|56}} [[Juan Lombardi|Lombardi]] 
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 2.027
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|11|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Claudio Figueroa|C. Figueroa]]  {{gol|50}}
+|golesvisita   = {{gol|85}} [[Cristián Mora|Mora]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 10.491
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|11|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 7.778
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|11|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Ramón Castillo Díaz|Castillo]] {{gol|12|a.g.}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|11|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 8:3''' (3:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Luka Tudor|Tudor]] {{gol|10||17||22||47||52||69||86}}<br />[[Rodrigo Barrera|Barrera]] {{gol|88}}
+|golesvisita   = {{gol|25}} [[Mario Véner|Véner]] <br />{{gol|49}} [[Rubén Vallejos|Vallejos]]<br />{{gol|89}} [[Rodrigo Córdova|Córdova]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 11.322
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|11|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Nelson Pizarro Donoso|Pizarro]] {{gol|56}}
+|golesvisita   = {{gol|69}} [[Eduardo Hurtado|Hurtado]] 
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 11.000
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|11|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Rolando Santelices|Santelices]] {{gol|83}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.826
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+
+==== Fecha 23 ====
+{{Partido
+|fecha         = {{fecha|24|11|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 3:2''' (2:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Juan Carlos Kopriva|Kopriva]] {{gol|3}}<br />[[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|27|pen.|56}}
+|golesvisita   = {{gol|58}} [[Christian Bravo Franke|Bravo]]<br />{{gol|61|pen.}} [[Daniel Hormazábal|Hormazábal]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.310
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|11|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|golesvisita   = {{gol|80}} [[Eduardo Hurtado|Hurtado]] 
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 10.200
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|11|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|86}} [[Alejandro Bernal Gutiérrez|Bernal]] 
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.712
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|11|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:2''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Franz Arancibia|Arancibia]] {{gol|72}}
+|golesvisita   = {{gol|28}} [[Luka Tudor|Tudor]]<br />{{gol|70}} [[Rodrigo Barrera|Barrera]] 
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 17.469
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|11|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Rogelio Delgado|Delgado]] {{gol|7}}<br />[[Juan Carlos Ibáñez|Ibáñez]] {{gol|54|pen.}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.385
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|11|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Claudio Lizama|Lizama]] {{gol|30}}<br />[[Ramón Castillo Díaz|Castillo]] {{gol|80}}
+|golesvisita   = {{gol|62}} Valenzuela
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 2.682
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|11|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 4:2''' (2:1)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Rubén Vallejos|Vallejos]] {{gol|19}}<br />[[Marco Antonio Cornez|Cornez]] {{gol|22|pen.|86|pen.}}<br />[[Rodrigo Córdova|Córdova]] {{gol|90}}
+|golesvisita   = {{gol|25}} [[Rubén Dundo|Dundo]]<br />{{gol|62}} [[Mario Araya|Araya]] 
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 1.905
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|11|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (2:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Juan Manuel Silva (futbolista)|Silva]] {{gol|22}}<br />[[Marco Antonio Figueroa|Figueroa]] {{gol|42|pen.}}
+|golesvisita   = {{gol|64}} [[Carlos Gustavo De Luca|De Luca]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.095
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+
+==== Fecha 24 ====
+{{Partido
+|fecha         = {{fecha|27|11|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Ricardo Lunari|Lunari]] {{gol|43}}
+|golesvisita   = {{gol|79}} [[Álvaro Barco|Barco]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|11|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|11|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:1'''(1:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Rodrigo Ruiz|Ruiz]] {{gol|29}}<br />[[Ricardo González Reinoso|R. González]] {{gol|73}}<br />[[Alejandro Bernal Gutiérrez|Bernal]] {{gol|89}}
+|golesvisita   = {{gol|84|pen.}} [[Daniel Fuentes Sánchez|Fuentes]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.841
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|11|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Luis Cueto Ortiz|Cueto]] {{gol|42}}<br />[[Fernando Medina Castro|Medina]] {{gol|83}}
+|golesvisita   = {{gol|47|pen.}} [[Guillermo Álvaro Peña|Peña]]
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 1.886
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|11|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 10.000
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|11|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:2''' (1:2)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Marcelo Vega|Vega]] {{gol|25|pen.}}
+|golesvisita   = {{gol|14}} [[Omar Gómez Ortigoza|Gómez]]<br />{{gol|34}} [[Eric Lecaros|Lecaros]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 26.512
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|11|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Malcom Moyano|Moyano]] {{gol|65}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.557
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|11|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Rolando Santelices|Santelices]] {{gol|73}}<br />[[Edgardo Garcés|Garcés]] {{gol|90}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.259 
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+
+==== Fecha 25 ====
+{{Partido
+|fecha         = {{fecha|4|12|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 4:0''' (1:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Pedro González Vera|González]] {{gol|6}}<br />[[Marco Antonio Figueroa|Figueroa]] {{gol|50|pen.|59}}<br />[[Marcelo Álvarez Rivera|Álvarez]] {{gol|62}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.206
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|golesvisita   = {{gol|54}} [[Patricio Marzán|Marzán]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 3.200
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|8}} [[Juan Carreño López|Carreño]]<br />{{gol|50}} [[José Luis Sánchez Moretti|Sánchez]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Ricardo Lunari|Lunari]] {{gol|57}}<br />[[Luka Tudor|Tudor]] {{gol|64}}
+|golesvisita   = {{gol|79}} [[Fernando Medina Castro|Medina]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 11.581
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 3:1''' (1:1)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Leonel Barrientos|Barrientos]] {{gol|10}}<br />[[Luis Riquelme Bustos|Riquelme]] {{gol|70}}<br />[[Javier Grandoli|Grandoli]] {{gol|88}}
+|golesvisita   = {{gol|44}} [[Daniel Hormazábal|Hormazábal]] 
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 982
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|12|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|16}}
+|golesvisita   = {{gol|47}} [[Miguel Ramírez|Ramírez]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 21.419
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|12|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Jaime Bahamondes|Bahamondes]] {{gol|84}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.360
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|12|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Marcelo Jara|Jara]] {{gol|51}}<br />[[Cristián Mora|Mora]] {{gol|67}}<br />[[Ariel Beltramo|Beltramo]] {{gol|89}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 7.696
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 26 ====
+{{Partido
+|fecha         = {{fecha|8|12|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:1''' (2:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Patricio Mardones|Mardones]] {{gol|19}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|40}}
+|golesvisita   = {{gol|34}} [[Fabián Guevara|Guevara]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 9.530
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|12|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|1||83|pen.}}
+|golesvisita   = {{gol|48}} [[Danilo Chacón|Chacón]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.371
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|12|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:1''' (1:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Richard Valenzuela|Valenzuela]] {{gol|32}}<br />[[José Luis Sánchez Moretti|Sánchez]] {{gol|62}}<br />[[Rodrigo Ruiz|Ruiz]] {{gol|75}}
+|golesvisita   = {{gol|2}} [[Carlos María Morales Maeso|Morales]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.160
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|12|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 2:4''' (0:2)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Mario Araya|Araya]] {{gol|63|pen.|67}}
+|golesvisita   = {{gol|21}} [[Juan Manuel Silva (futbolista)|Silva]]<br />{{gol|26||59}} [[Marco Antonio Figueroa|Figueroa]]<br />{{gol|78}} [[Rolando Azás|Azás]] 
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 3.481
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|12|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|golesvisita   = {{gol|36}} [[Fernando Pérez Varela|Pérez]]
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 3.560
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|12|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.320
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|12|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 2:2''' (1:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Ramón Castillo Díaz|Castillo]] {{gol|28}}<br />[[Luis Guajardo|Guajardo]] {{gol|88}}
+|golesvisita   = {{gol|44}} [[Valdir Pereira Silva|Valdir Pereira]]<br />{{gol|85}} [[Francisco Ugarte Hidalgo|Ugarte]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 3.168
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|12|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|46}}
+|golesvisita   = {{gol|37}} [[Ricardo Lunari|Lunari]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 56.365
+|refe          = Carlos Robles
+|reporte       = 
+}}
+
+==== Fecha 27 ====
+{{Partido
+|fecha         = {{fecha|18|12|1993}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 6:1''' (3:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Cristián Castañeda|C. Castañeda]] {{gol|2}}<br />[[Juan Carlos Ibáñez|Ibáñez]] {{gol|12|pen.|16||84}}<br />[[Ariel Beltramo|Beltramo]] {{gol|63}}<br />[[Mariano Puyol|Puyol]] {{gol|66}}
+|golesvisita   =  {{gol|45}} [[Ramón Castillo Díaz|Castillo]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|12|1993}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Guillermo Álvaro Peña|Peña]] {{gol|43}}<br />[[Carlos María Morales Maeso|Morales]] {{gol|53}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 2.628
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|12|1993}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 4:2''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Pedro González Vera|González]] {{gol|27||69|pen.}}<br />[[Fernando Cornejo|Cornejo]] {{gol|82}}<br />[[Juan Covarrubias|Covarrubias]] {{gol|89}}
+|golesvisita   = {{gol|53}} [[Juan Carlos Kopriva|Kopriva]]<br />{{gol|80}} [[Rafael Bianchi|Bianchi]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.087
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|12|1993}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Rubén Vallejos|Vallejos]] {{gol|76}}
+|golesvisita   = {{gol|65}} [[Juan Soto Soto|J. Soto]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 1.881
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|12|1993}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 4.131
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|12|1993}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Javier Grandoli|Grandoli]] {{gol|79}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1993}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Luka Tudor|Tudor]] {{gol|4}}
+|golesvisita   = {{gol|9}} [[Alejandro Bernal Gutiérrez|Bernal]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 8.954
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1993}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 13.510
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+
+==== Fecha 28 ====
+{{Partido
+|fecha         = {{fecha|26|12|1993}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:0
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Alejandro Glaría|Glaría]] {{gol|78}}
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 4.000
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|12|1993}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 0:4''' (0:2)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|golesvisita   = {{gol|31||45}} [[Carlos María Morales Maeso|Morales]]<br />{{gol|51}} [[Cristián Montecinos|Montecinos]]<br />{{gol|80}} [[Gustavo Poirrier|Poirrier]] 
+|estadio       = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad        = [[Iquique]]
+|asistencia    = 8.000
+|refe          =  [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|12|1993}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Guillermo Pulgar|Pulgar]] {{gol|22}}<br />[[Juan Carlos Kopriva|Kopriva]] {{gol|78||82}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 13.128
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|12|1993}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Leonel Pedreros|Pedreros]] {{gol|12}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|70}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.066
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|12|1993}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|75}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.302
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|12|1993}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:2''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|golesvisita   = {{gol|58}} [[Danilo Chacón|Chacón]]<br />{{gol|67}} [[José Ortega Retamal|Ortega]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 2.773
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|12|1993}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Mario Lucca|Lucca]] {{gol|33}}<br />[[Luis Bustos|Bustos]] {{gol|85|pen.}}
+|golesvisita   = {{gol|77}} [[Miguel Candia|Candia]]<br />{{gol|88|pen.}} [[Mario Araya|Araya]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.950
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|12|1993}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 63.420
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 29 ====
+{{Partido
+|fecha         = {{fecha|2|1|1994}}
+|local        = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Bianco e Blu.png|18px]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Luis Cueto Ortiz|Cueto]] {{gol|66||87}}
+|estadio       = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad        = [[Melipilla]]
+|asistencia    = 2.215
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|1|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 5:1''' (0:1)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Red Arrow Down.svg|15px]]
+|goleslocal    = [[Luka Tudor|Tudor]] {{gol|46||52||76}}<br />[[Sebastián Rozental|Rozental]] {{gol|49}}<br />[[Jorge Gabriel Vázquez|J. Vázquez]] {{gol|79}}
+|golesvisita   = {{gol|11}} [[Héctor Vega|Vega]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.812
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|1|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Alberto Valenzuela Lavados|Valenzuela]] {{gol|76}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.719
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|1|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.129
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|1|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 3:0''' (2:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Rubén Silva|Silva]] {{gol|17}}<br />[[Carlos María Morales Maeso|Morales]] {{gol|38}}<br />[[Franz Arancibia|Arancibia]] {{gol|51}}
+|golesvisita   = 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 3.857
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|1|1994}}
+|local         = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu.png|18x18px|border]] 
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Red Arrow Down.svg|15px]]
+|goleslocal    = [[Ceferino Villagra|Villagra]] {{gol|80}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 3.491
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|1|1994}}
+|local         =  [[Archivo:Cscr-featured.png|15px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]  [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Patricio Yáñez|Yáñez]] {{gol|8}}<br />[[Juan Castillo Balcázar|Castillo]] {{gol|72}}<br />[[Jorge Contreras Lira|Contreras]] {{gol|83}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 66.820
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|1|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Pedro González Vera|González]] {{gol|48}}<br />[[Juan Manuel Silva (futbolista)|Silva]] {{gol|85}}
+|golesvisita   = {{gol|41}} [[Marcelo Salas|Salas]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 7.868
+|refe          = 
+|reporte       = 
+}}
+
+==== Fecha 30 ====
+{{Partido
+|fecha         = {{fecha|8|1|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 3:1''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Víctor Hugo Castañeda|V. H. Castañeda]] {{gol|31}}<br />[[Ariel Beltramo|Beltramo]] {{gol|71||81}}
+|golesvisita   = {{gol|55}} [[Nelson Pizarro Donoso|Pizarro]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.151
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|1|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 5:1''' (1:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Rodrigo Ruiz|Ruiz]] {{gol|5||70|pen.}}<br />[[Marcos Fuentes|Fuentes]] {{gol|50||75}}<br />[[Alejandro Bernal Gutiérrez|Bernal]] {{gol|87}}
+|golesvisita   = {{gol|75|pen.}} [[Pedro González Vera|González]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.452
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|1|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Walter Pajón|Pajón]] {{gol|68}}
+|golesvisita   =  {{gol|55}} [[Javier Margas|Margas]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 6.043
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|1|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:2''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|golesvisita   = {{gol|64||89}} [[Franz Arancibia|Arancibia]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 6.013
+|refe          = [[Hernán Silva Arce|Hernán Silva]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|1|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:1''' (2:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = Valenzuela {{gol|11}}<br />[[Marcelo Corrales|Corrales]] {{gol|20}}
+|golesvisita   = {{gol|35|pen.}} [[Luka Tudor|Tudor]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.140
+|refe          = [[Mario Sánchez Yantén|Mario Sánchez]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|1|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 0:0
+|visita        = [[Archivo:600px Blu.png|18x18px|border]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 6.403
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|1|1994}}
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:Bianco e Blu.png|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]] 
+|goleslocal    = [[Pedro Dávila|Dávila]] {{gol|27}}
+|golesvisita   = {{gol|6|pen.}} [[Mario Araya|Araya]]<br />{{gol|80}} [[Rubén Dundo|Dundo]]
+|estadio       =  [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad        = [[Iquique]]
+|asistencia    = 1.567
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|1|1994}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 3:1''' (2:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Carlos Soza (futbolista chileno)|Soza]] {{gol|1}}<br />[[Ian Mac Niven|Mac-Niven]] {{gol|8}}<br />[[Claudio Lizama|Lizama]] {{gol|47}}
+|golesvisita   = {{gol|16}} [[Eric Lecaros|Lecaros]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción]]
+|asistencia    = 506
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+
+== Véase también ==
+* [[Anexo:Temporada 1993 del fútbol chileno|Temporada 1993 del fútbol chileno]]
+
+==Bibliografía==
+* [[Minuto 90]].
+
+{{sucesión
+|predecesor = [[Anexo:Primera División de Chile 1992 - Detalle de resultados|Detalle de resultados 1992]]<br />mayo de 1992-diciembre de 1992
+|título = Primera División<br />Detalle de resultados 1993
+|período = julio de 1993 - enero de 1994
+|sucesor = [[Anexo:Primera División de Chile 1994 - Detalle de resultados|Detalle de resultados 1994]]<br />mayo de 1994-diciembre de 1994
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1993 de fútbol en Chile|Resultados]]
+[[Categoría:Detalle de resultados Primera División de Chile|1993]]

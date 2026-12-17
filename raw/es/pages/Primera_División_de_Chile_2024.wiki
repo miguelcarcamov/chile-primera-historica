@@ -1,0 +1,3284 @@
+{{Ficha de competición deportiva
+| nombre = Primera División de Chile 2024
+| deporte = Fútbol
+| imagen = Colo-Colo campeón Copiapó v Colo-Colo 20241110 32.jpg
+| imagen_tamaño = 300px
+| imagen_pie = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] campeón de la Primera División de Chile 2024, siendo su título 34 en su palmarés en el Torneo Nacional.
+| ubicación = {{Bandera|CHI|tamaño=15px}} [[Chile]]
+| categoría = [[Primera División de Chile|Primera División]]
+| fecha de inicio = {{fecha|16|2}}
+| fecha de cierre = {{fecha|10|11}}
+| edición = {{siglo|CVIII}}
+| campeón = '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| subcampeón = [[Club Universidad de Chile|Universidad de Chile]]
+| participantes = 16 equipos
+| partidos = 240
+| goles = 664 {{small|({{#expr:664/240 round 2}} por partido)}}
+| goleador = {{Bandera|ARG|tamaño=15px}} [[Fernando Zampedri]]<br>{{smaller|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] - 19 goles}}
+| descendidos = [[Club de Deportes Cobreloa|Cobreloa]]<br>[[Club de Deportes Copiapó|Deportes Copiapó]]
+| anterior = [[Primera División de Chile 2023|Campeonato 2023]]
+| actual = Campeonato 2024
+| siguiente = [[Liga de Primera 2025|Liga 2025]]
+| página web = https://campeonatochileno.cl/campeonato-itau
+| televisión = [[TNT Sports (Chile)|TNT Sports]]<br>[[Mega (canal de televisión de Chile)|Mega]]<br>[[TNT (Latinoamérica)|TNT]] {{refn|group=n.|name=TV1|Solo para transmisiones especiales.}}<br>[[CNN Chile]] {{refn|group=n.|name=TV1|}}<br>[[Space (canal de televisión)|Space]] {{refn|group=n.|name=TV1|}}<br>[[TNT Series]] {{refn|group=n.|name=TV1|}}
+}}
+
+La '''Primera División de Chile 2024''' (llamada «''Campeonato Itaú 2024''» por fines de patrocinio) fue la {{ord|108.|a}} edición de la [[Primera División de Chile|primera categoría]] del [[Fútbol en Chile|fútbol chileno]]. 
+
+Las novedades que presenta este torneo, es el regreso del histórico [[Club de Deportes Cobreloa|Cobreloa]] a la máxima categoría, después de 8 años y medio de ausencia (descendió a la Primera B a mediados de 2015), luego de coronarse campeón de la [[Primera B de Chile 2023|Primera B 2023]]. El otro cupo de ascendido a la Primera División fue para [[Club de Deportes Iquique|Deportes Iquique]], equipo que vuelve a la máxima categoría, después de 3 años de ausencia (su última aparición fue en la temporada 2020), tras derrotar por penales a [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] (tras empatar en el marcador global) en la final de la [[Anexo:Play-Offs - Primera B de Chile 2023|Liguilla]].
+
+Otra novedad es el acuerdo con la empresa bancaria [[Itaú Corpbanca|Banco Itaú]] para convertirse en el nuevo auspiciador del torneo,<ref>{{Cita web|url=https://campeonatochileno.cl/noticia/10070/anfp-y-banco-itau-sellan-alianza-por-el-naming-del-campeonato-nacional-de-primera-division|título=ANFP y Banco Itaú sellan alianza por el naming del Campeonato Nacional de Primera División|fechaacceso=2 de diciembre de 2023|apellido=Campeonatochileno.cl|fecha=28 de noviembre de 2023|sitioweb=Campeonatochileno.cl|idioma=es}}</ref> reemplazando definitivamente a Betsson, cuyo contrato se terminó anticipadamente debido a la ilegalidad de las casas de apuestas en Chile,<ref>{{Cita web|url=https://www.latercera.com/el-deportivo/noticia/no-va-mas-la-anfp-termina-el-contrato-con-betsson/GYMIWRE3NZHILLKS2JI25NVOOQ/|título=No va más: Betsson termina el contrato con la ANFP|fechaacceso=2023-12-31|apellido=González|nombre=Christian|fecha=2023-10-11|sitioweb=La Tercera}}</ref> causando que la [[Primera División de Chile 2023|edición anterior]] finalizara sin auspiciador.
+
+Una vez finalizada la primera rueda, el campeonato estuvo en receso hasta la tercera semana de julio, por la participación de la [[Selección de fútbol de Chile|Selección Chilena]] en la [[Copa América 2024]].
+
+== Formato ==
+
+Los 16 equipos juegan 30 partidos cada uno a lo largo de 30 fechas, en 2 ruedas de 15 fechas, bajo el [[sistema de todos contra todos]]. En este torneo se usará el sistema de puntos, de acuerdo a la reglamentación de la Internacional [[International Football Association Board|F. A. Board]], asignándose tres puntos al equipo que resulte ganador, un punto a cada uno en caso de empate y cero puntos al perdedor. 
+
+El equipo que resulte campeón, además del 2.º y {{ord|3.|er}} lugar, y el campeón de la [[Copa Chile 2024]], clasificarán a la [[Copa Libertadores 2025]], mientras el 4, 5.º, 6.º y 7.º se llevaran un cupo a la [[Copa Sudamericana 2025]]. 
+
+En la zona baja de la tabla, los 2 últimos equipos ubicados en la tabla de posiciones, serán los que pierdan la categoría de forma directa.
+
+El orden de clasificación de los equipos, se determinará en una tabla de cómputo general, de la siguiente manera:<ref>{{cita web|título=Bases campeonato nacional de primera división temporada 2024|url=https://www.anfp.cl/documentos/8a39e04f489e954fc046f5f9303fe585.pdf#page=38|página=38|sitioweb=ANFP|fechaacceso=15 de febrero de 2024}}</ref>
+
+* 1) Mayor cantidad de puntos; 
+* 2) Mayor diferencia de goles a favor; en caso de igualdad;
+* 3) Mayor cantidad de partidos ganados; en caso de igualdad;
+* 4) Mayor cantidad de goles convertidos; en caso de igualdad;
+* 5) Mayor cantidad de goles de visita marcados; en caso de igualdad;
+* 6) Menor cantidad de tarjetas rojas recibidas; en caso de igualdad;
+* 7) Menor cantidad de tarjetas amarillas recibidas; en caso de igualdad;
+* 8) Sorteo.
+
+En cuanto al campeón del torneo, se definirá de acuerdo al siguiente sistema:
+
+* A) Mayor cantidad de puntos obtenidos; en caso de igualdad;
+* B) Partido de definición en cancha neutral.
+
+En caso de que la igualdad, sea de más de dos equipos, esta se dejará reducida a dos clubes, de acuerdo al orden de clasificación de los equipos determinado anteriormente.
+
+== Árbitros ==
+[[Archivo:José Cabero Copiapó v Colo-Colo 20241110 23.jpg|250px|miniaturadeimagen|José Cabero, árbitro con categoría FIFA.]]
+Esta es la lista de todos los árbitros disponibles que podrán dirigir partidos este torneo. Los árbitros que aparecen en la lista, pueden dirigir en las otras dos categorías profesionales, si la [[Asociación Nacional de Fútbol Profesional de Chile|ANFP]], así lo estime conveniente.
+
+{|align="center" cellpadding="2" cellspacing="0" style="background:#F9F9F9; border:1px #aaa solid; border-collapse:collapse; text-align: center; font-size:90%" width="500"
+|-style="background:#B6BDC9; color:#000;"
+!width=300 align=center|Árbitros
+!width=100 align=center|Edad
+!width=100 align=center|Categoría
+|-
+|align=left|Víctor Abarzúa
+|<small>{{edad|10|7|1987}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-style="background:#EFF0F3;"
+|align=left|Gustavo Ahumada
+|<small>{{edad|25|2|1985}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|alt=|20x20px]]
+|-
+|align=left|Miguel Araos
+|<small>{{edad|16|2|1988}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|alt=|20x20px]]
+|-style="background:#EFF0F3;"
+|align=left|José Cabero
+|<small>{{edad|9|8|1984}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|- 
+|align=left|[[María Belén Carvajal]]
+|<small>{{edad|13|9|1983}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|-style="background:#EFF0F3;"
+|align=left|Rodrigo Carvajal
+|<small>{{edad|1|6|1986}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-
+|align=left|Diego Flores
+|<small>{{edad|2|1|1990}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-style="background:#EFF0F3;"
+|align=left|Nicolás Gamboa
+|<small>{{edad|2|12|1987}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|- 
+|align=left|[[Cristián Garay]]
+|<small>{{edad|8|4|1989}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|-style="background:#EFF0F3;"
+|align=left|Francisco Gilabert
+|<small>{{edad|30|4|1982}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|- 
+|align=left|Felipe González
+|<small>{{edad|16|3|1980}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|-style="background:#EFF0F3;"
+|align=left|Héctor Jona
+|<small>{{edad|3|6|1982}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- 
+|align=left|Juan Lara
+|<small>{{edad|5|4|1989}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-style="background:#EFF0F3;"
+|align=left|[[Piero Maza]]
+|<small>{{edad|25|10|1984}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|- 
+|align=left|Nicolás Millas
+|<small>{{edad|30|1|1990}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-style="background:#EFF0F3;"
+|align=left|Matías Quila
+|<small>{{edad|25|11|1992}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- 
+|align=left|Benjamín Saravia
+|<small>{{edad|24|8|1987}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-style="background:#EFF0F3;"
+|align=left|Juan Sepúlveda
+|<small>{{edad|28|8|1989}}</small>
+|[[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- 
+|align=left|Fernando Véjar
+|<small>{{edad|12|7|1989}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|-style="background:#EFF0F3;"
+|align=left|Manuel Vergara
+|<small>{{edad|13|7|1990}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|-
+| align="left" |[[Dione Rissios]]
+|<small>{{edad|16|1|1990}}</small>
+|[[Archivo:FIFA logo without slogan.svg|40px]]
+|}
+
+== Relevos ==
+<center>
+{|
+|- style="vertical-align: top;"
+|
+{| class="wikitable unsortable" border="1" style="font-size: 85%;"
+! align="center"|Pos
+! width=320     |{{creciente}} a Primera División 2024
+|- style="background: #CCFFCC;"
+|align=center|'''1.º'''
+|[[Club de Deportes Cobreloa|Cobreloa]]
+|- style="background: #CCFFCC;"
+| align=center|'''[[Anexo:Play-Offs - Primera B de Chile 2023|Prom.]]'''
+|[[Club de Deportes Iquique|Deportes Iquique]]
+|}
+</td><td valign=top>
+{| class="wikitable unsortable" border="1" style="font-size: 85%;"
+! align="center"|Pos
+! width=320     |{{decreciente}} a [[Primera B de Chile 2024|Primera B 2024]]
+|- style="background: #FFCCCC;"
+|align=center|'''15.º'''
+|[[Club Deportivo Magallanes|Magallanes]]
+|- style="background: #FFCCCC;"
+|align=center|'''16.º'''
+|[[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|}
+|}
+</center>
+{{clear}}
+
+== Localización ==
+{{cuadro imagen|
+{{Etiqueta imagen inicio|imagen=Chile loc map.svg|ancho=300|posición=center}}
+{{Etiqueta imagen pequeña|x=-80.51|y=-72.25|escala=-1|texto='''[[Club de Deportes Iquique|Deportes Iquique]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-135.0|y=-101.0|escala=-1|texto='''[[Club de Deportes Cobreloa|Cobreloa]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-170.70|y=-162.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes Cobresal|Cobresal]]'''}}
+{{Etiqueta imagen pequeña|x=-74.0|y=-175.0|escala=-1|texto='''[[Club de Deportes Copiapó|Deportes Copiapó]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-64.0|y=-230.0|escala=-1|texto='''[[Coquimbo Unido]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-149.70|y=-260.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes Unión La Calera|Unión La Calera]]'''}}
+{{Etiqueta imagen pequeña|x=-104.0|y=-269.0|escala=-1|texto='''[[Everton de Viña del Mar|Everton]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-152.0|y=-278.0|escala=-1|texto=[[Archivo:Red pog.svg|12px]] '''Equipos de Santiago'''}}
+{{Etiqueta imagen pequeña|x=-153.0|y=-288.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo O'Higgins|O'Higgins]]'''}}
+{{Etiqueta imagen pequeña|x=-135|y=-327.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo Ñublense|Ñublense]]'''}}
+{{Etiqueta imagen pequeña|x=-70.0|y=-330.0|escala=-1|texto='''[[Club Deportivo Huachipato|Huachipato]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen fin}}}}
+{{columnas}}
+{|class="wikitable" style="background:whitesmoke; white-space:nowrap; text-align:center; margin:auto; width:50%;"
+!width=200|Equipo
+!width=200|Región
+!width=200|Ciudad
+|-
+|[[Club de Deportes Iquique|Deportes Iquique]]
+|{{Bandera|Tarapacá|tamaño=18px}} [[Región de Tarapacá|Tarapacá]] 
+|[[Iquique]]
+|-
+|[[Club de Deportes Cobreloa|Cobreloa]]
+|{{Bandera2|Antofagasta|tamaño=18px}}
+|[[Calama]]
+|-
+|[[Club de Deportes Cobresal|Cobresal]]
+|rowspan=2|{{Bandera2|Atacama|tamaño=18px}}
+|[[El Salvador (Chile)|El Salvador]]
+|-
+|[[Club de Deportes Copiapó|Deportes Copiapó]]
+|[[Copiapó]]
+|-
+|[[Coquimbo Unido]]
+|{{Bandera2|Coquimbo|tamaño=18px}}
+|[[Coquimbo]]
+|-
+|[[Everton de Viña del Mar|Everton]]
+|rowspan=2|{{Bandera2|Valparaíso|tamaño=18px}}
+|[[Viña del Mar]]
+|-
+|[[Club de Deportes Unión La Calera|Unión La Calera]]
+|[[La Calera (Chile)|La Calera]]
+|-
+|[[Audax Italiano La Florida|Audax Italiano]]
+|rowspan=6|{{Bandera|Región Metropolitana|tamaño=18px}} [[Región Metropolitana de Santiago|Metropolitana]]
+|rowspan=6|[[Santiago de Chile|Santiago]]
+|-
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|-
+|[[Club Deportivo Palestino|Palestino]]
+|-
+|[[Unión Española]]
+|-
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Club Deportivo O'Higgins|O'Higgins]]
+|rowspan=1|{{Bandera2|O'Higgins|tamaño=18px}}
+|[[Rancagua]]
+|-
+|[[Club Deportivo Ñublense|Ñublense]]
+|{{Bandera2|Ñuble|tamaño=18px}}
+|[[Chillán]]
+|-
+|[[Club Deportivo Huachipato|Huachipato]]
+|{{Bandera2|Biobío|tamaño=18px}}
+|[[Talcahuano]]
+|}
+{{nueva columna}}
+<center>
+{| style="float:center;"
+| <div style="position:relative;">
+[[Archivo:Comunas de Santiago (plain).svg|thumb|310px|Ubicación de los clubes del [[Gran Santiago]].]]
+{{Etiqueta imagen|x=0.89 |y=0.82 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Audax Italiano La Florida|Audax Italiano]]</small>}}
+{{Etiqueta imagen|x=0.78 |y=0.57 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Universidad de Chile|Universidad de Chile]]</small>}}
+{{Etiqueta imagen|x=0.80 |y=0.70 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]</small>}}
+{{Etiqueta imagen|x=0.66 |y=0.32 |escala=250|texto=<small>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.30 |y=0.39 |escala=250|texto=<small> [[Unión Española]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.62 |y=0.77 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]][[Club Deportivo Palestino|Palestino]]</small>}}
+</center>
+
+<center>
+{| border=0
+| <div style="position:relative;">
+</small>
+</center>
+
+{{fin columnas}}
+{{fin columnas}}
+{{fin columnas}}
+{{espacio}}
+
+== Información ==
+{| class="wikitable" style="background:whitesmoke; white-space:nowrap; font-size:90%; text-align:left; margin:auto; width:100%;"
+|- style="text-align:center;"
+!style=min-width:14em| Equipo
+!style=min-width:12em| Entrenador
+!style=min-width:12em| Estadio
+!style=min-width:08em| Capacidad
+!style=min-width:12em| Proveedor
+!style=min-width:12em| Auspiciador
+|-
+| {{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano La Florida|Audax Italiano]]
+| {{Bandera|CHI|tamaño=15px}} [[Juan José Ribera|Juan Ribera]]
+| [[Estadio Bicentenario Municipal de La Florida|Bicentenario de La Florida]]
+| align=center | 12.130
+| {{Bandera|ITA|tamaño=15px}} [[Macron (marca)|Macron]]
+| {{Bandera|CHI|tamaño=15px}} Traverso
+|-
+| {{flagbdr|600px solid HEX-FF8000.svg}} [[Club de Deportes Cobreloa|Cobreloa]]
+| {{Bandera|CHI|tamaño=15px}} [[César Bravo Castillo|César Bravo]]
+| [[Estadio Zorros del Desierto|Zorros del Desierto]]
+| align=center | 12.102
+| {{Bandera|CHI|tamaño=15px}} [[KS7 (marca)|KS7]]
+| {{Bandera|CAN|tamaño=15px}} [[Finning International|Finning CAT]]
+|-
+| {{flagbdr|600px Bianco Arancio e Bianco.svg}} [[Club de Deportes Cobresal|Cobresal]]
+| {{Bandera|CHI|tamaño=15px}} [[Gustavo Huerta]]
+| [[Estadio El Cobre|El Cobre]]
+| align=center | 12.000
+| {{Bandera|CHI|tamaño=15px}} [[KS7 (marca)|KS7]]
+| {{Bandera|CHI|tamaño=15px}} Huilco Alimentos
+|-
+| {{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| {{Bandera|ARG|tamaño=15px}} [[Jorge Almirón]]
+| [[Estadio Monumental (Chile)|Monumental]]
+| align=center | 47.667
+| {{Bandera|GER|tamaño=15px}} [[Adidas]]
+| {{Bandera|EST|tamaño=15px}} Coolbet
+|-
+| {{flagbdr|Giallo e Nero.svg}} [[Coquimbo Unido]]
+| {{Bandera|CHI|tamaño=15px}} [[Esteban González Herrera|Esteban González]]
+| [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+| align=center | 18.750
+| {{Bandera|USA|tamaño=15px}} [[Capelli Sport|Capelli]]
+| {{Bandera|CUW|tamaño=15px}} Rojabet
+|-
+| {{flagbdr|Bisection vertical White HEX-FF0000.svg}} [[Club de Deportes Copiapó|Deportes Copiapó]]
+| {{Bandera|ARG|tamaño=15px}} [[Hernán Caputto]]
+| [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela]]
+| align=center | 8.600
+| {{Bandera|CHI|tamaño=15px}} [[KS7 (marca)|KS7]] 
+| {{Bandera|CAN|tamaño=15px}} [[Kinross]]
+|-
+| {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club de Deportes Iquique|Deportes Iquique]]
+| {{Bandera|CHI|tamaño=15px}} [[Miguel Ramírez]]
+| [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+| align=center | 14.430
+| {{Bandera|CHN|tamaño=15px}} [[#Rete|Rete]]
+| {{Bandera|CHI|tamaño=15px}} [[Collahuasi]]
+|-
+| {{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+| {{Bandera|ARG|tamaño=15px}} [[Esteban Solari]]
+| [[Estadio Sausalito|Sausalito]]
+| align=center | 24.000
+| {{Bandera|MEX|tamaño=15px}} [[Charly (marca)|Charly]]
+| {{Bandera|USA|tamaño=15px}} TerraWind 
+|-
+| {{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]]
+| {{Bandera|ESP|tamaño=15px}} [[Igor Oca]]
+| [[Estadio Huachipato-CAP Acero|Huachipato - CAP]]
+| align=center | 10.032
+| {{Bandera|ECU|tamaño=15px}} [[Marathon Sports|Marathon]]
+| {{Bandera|MLT|tamaño=15px}} Novibet
+|-
+| {{flagbdr|600px solid HEX-FF0000.svg}} [[Club Deportivo Ñublense|Ñublense]]
+| {{Bandera|CHI|tamaño=15px}} [[Mario Salas]]
+| [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+| align=center | 12.000
+| {{Bandera|USA|tamaño=15px}} [[Capelli Sport|Capelli]]
+| {{Bandera|CUW|tamaño=15px}} Jugabet
+|-
+| {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+| {{Bandera|CHI|tamaño=15px}} [[Víctor Fuentes]]
+| [[Estadio El Teniente|El Teniente]]
+| align=center | 14.410
+| {{Bandera|ESP|tamaño=15px}} [[Joma]]
+| {{Bandera|CUW|tamaño=15px}} Latamwin
+|- 
+| {{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+| {{Bandera|ARG|tamaño=15px}} [[Lucas Bovaglio]]
+| [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] 
+| align=center | 6.000
+| {{Bandera|USA|tamaño=15px}} [[Capelli Sport|Capelli]]
+| {{Bandera|PLE|tamaño=15px}} [[Bank of Palestine]]
+|-
+| {{flagbdr|Rosso e Giallo 2.svg}} [[Unión Española]]
+| {{Bandera|CHI|tamaño=15px}} [[José Luis Sierra Pando|José Sierra]] 
+| [[Estadio Santa Laura|Santa Laura]]
+| align=center | 20.032
+| {{Bandera|ITA|tamaño=15px}} [[Kappa (marca)|Kappa]]
+| {{Bandera|ESP|tamaño=15px}} [[Universidad SEK Chile|USEK]]
+|- 
+| {{flagbdr|600px solid HEX-FF0000.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]]
+| {{Bandera|ARG|tamaño=15px}} [[Walter Lemma]]
+| [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+| align=center | 9.356
+| {{Bandera|ITA|tamaño=15px}} [[Givova]]
+| 
+|-
+| {{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+| {{Bandera|BRA|tamaño=15px}} [[Tiago Nunes]]
+| [[Estadio Santa Laura|Santa Laura]]
+| align=center | 20.032
+| {{Bandera|DEU|tamaño=15px}} [[Puma (marca)|Puma]]
+| {{Bandera|CHI|tamaño=15px}} [[Banco Bice|BICE]]
+|- 
+| {{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+| {{Bandera|ARG|tamaño=15px}} [[Gustavo Álvarez (entrenador)|Gustavo Álvarez]]  
+| [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+| align=center | 48.665
+| {{Bandera|DEU|tamaño=15px}} [[Adidas]]
+| {{Bandera|CUW|tamaño=15px}} Jugabet
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado={{fecha|10|11|2024}}
+
+<!-- Actualizar -->
+|fuente=[https://www.rsssf.org/tablesc/chile2024.html RSSSF] 
+
+<!-- Enlaces -->
+|nombre_AUD=[[Audax Italiano La Florida|Audax Italiano]]
+|nombre_COB=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_COQ=[[Coquimbo Unido]]
+|nombre_COP=[[Club de Deportes Copiapó|Deportes Copiapó]]
+|nombre_IQU=[[Club de Deportes Iquique|Deportes Iquique]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_ÑUB=[[Club Deportivo Ñublense|Ñublense]]  
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_UES=[[Unión Española]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+<!-- Resultados -->
+|ganados_AUD=10|empates_AUD=4|perdidos_AUD=16|gf_AUD=36|gc_AUD=39<!-- Audax Italiano -->
+|ganados_COB=9|empates_COB=4|perdidos_COB=17|gf_COB=33|gc_COB=62<!-- Cobreloa -->
+|ganados_CSL=8|empates_CSL=9|perdidos_CSL=13|gf_CSL=42|gc_CSL=51<!-- Cobresal -->
+|ganados_COL=21|empates_COL=4|perdidos_COL=5|gf_COL=49|gc_COL=21<!-- Colo-Colo-->
+|ganados_COQ=12|empates_COQ=9|perdidos_COQ=9|gf_COQ=37|gc_COQ=34<!-- Coquimbo Unido -->
+|ganados_COP=7|empates_COP=3|perdidos_COP=20|gf_COP=40|gc_COP=61<!-- Deportes Copiapó -->
+|ganados_IQU=14|empates_IQU=6|perdidos_IQU=10|gf_IQU=53|gc_IQU=48<!-- Deportes Iquique -->
+|ganados_EVE=12|empates_EVE=9|perdidos_EVE=9|gf_EVE=47|gc_EVE=41<!-- Everton -->
+|ganados_HUA=9|empates_HUA=7|perdidos_HUA=14|gf_HUA=28|gc_HUA=44<!-- Huachipato -->
+|ganados_ÑUB=11|empates_ÑUB=7|perdidos_ÑUB=12|gf_ÑUB=40|gc_ÑUB=34<!-- Ñublense -->
+|ganados_OHI=8|empates_OHI=7|perdidos_OHI=15|gf_OHI=34|gc_OHI=53<!-- O'Higgins -->
+|ganados_PAL=13|empates_PAL=7|perdidos_PAL=10|gf_PAL=46|gc_PAL=33<!-- Palestino -->
+|ganados_UES=13|empates_UES=6|perdidos_UES=11|gf_UES=53|gc_UES=45<!-- Unión Española -->
+|ganados_ULC=9|empates_ULC=7|perdidos_ULC=14|gf_ULC=29|gc_ULC=40<!-- Unión La Calera -->
+|ganados_UCA=13|empates_UCA=7|perdidos_UCA=10|gf_UCA=44|gc_UCA=34<!-- Universidad Católica -->
+|ganados_UCH=19|empates_UCH=8|perdidos_UCH=3|gf_UCH=53|gc_UCH=24<!-- Universidad de Chile-->
+
+<!-- Ubicaciones --> 
+|orden_equipo=COL, UCH, IQU, PAL, UCA, UES, EVE, COQ, ÑUB, AUD, ULC, HUA, CSL, OHI, COB, COP
+
+<!-- Ajustes -->
+|ajustar_puntos_=
+
+<!-- Notas -->
+|estado_COL=C
+|estado_COB=D
+|estado_COP=D
+
+<!-- Colores -->
+|color_CHA = #FFDD66
+|color_LIB = #FFEE99
+|color_SUD = #CCDDEE
+|color_REL = #FFCCCC
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado2  = LIB
+|resultado3  = LIB
+|resultado4  = SUD
+|resultado5  = SUD
+|resultado6  = SUD
+|resultado7  = SUD
+|resultado9  = LIB
+|resultado15 = REL
+|resultado16 = REL
+
+|nota_ÑUB= {{small|Clasificado a la Copa Libertadores 2025 como subcampeón de la [[Copa Chile 2024]].}}
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFDD66|border=white|Campeón. Clasifica a la [[Copa Libertadores de América|Copa Libertadores]].}}
+{{Leyenda|#FFEE99|border=white|Clasifica a la [[Copa Libertadores de América|Copa Libertadores]].}}
+{{Leyenda|#CCDDEE|border=white|Clasifica a la [[Copa Sudamericana]].}}
+{{Leyenda|#FFCCCC|border=white|Desciende a la [[Primera B de Chile|Primera B]].}}
+
+== Evolución ==
+{| class="wikitable" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:100%;"
+|- 
+!width=18|Equipo / Fecha
+!width=40|01
+!width=40|02
+!width=40|03
+!width=40|04
+!width=40|05
+!width=40|06
+!width=40|07
+!width=40|08
+!width=40|09
+!width=40|10
+!width=40|11
+!width=40|12
+!width=40|13
+!width=40|14
+!width=40|15
+!width=40|16
+!width=40|17
+!width=40|18
+!width=40|19
+!width=40|20
+!width=40|21
+!width=40|22
+!width=40|23
+!width=40|24
+!width=40|25
+!width=40|26
+!width=40|27
+!width=40|28
+!width=40|29
+!width=40|30
+|-
+|align=left|Colo-Colo
+|bgcolor=#fd6|1.°
+|bgcolor=#cde|6.°
+|bgcolor=#fe9|3.°
+|8.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|7.°
+|10.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|-
+|align=left|Universidad de Chile
+|13.°
+|8.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|-
+|align=left|Deportes Iquique
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|2.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#fe9|3.°
+|-
+|align=left|Palestino
+|10.°
+|bgcolor=#cde|5.°
+|9.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|5.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|6.°
+|8.°
+|bgcolor=#cde|6.°
+|8.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|4.°
+|-
+|align=left|Universidad Católica
+|12.°
+|14.°
+|10.°
+|12.°
+|12.°
+|12.°
+|11.°
+|bgcolor=#cde|7.°
+|10.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|5.°
+|-
+|align=left|Unión Española
+|bgcolor=#fcc|16.°
+|12.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|4.°
+|8.°
+|bgcolor=#cde|5.°
+|9.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|8.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|7.°
+|8.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|6.°
+|-
+|align=left|Everton
+|9.°
+|10.°
+|14.°
+|9.°
+|bgcolor=#cde|6.°
+|9.°
+|bgcolor=#cde|5.°
+|9.°
+|bgcolor=#cde|6.°
+|9.°
+|8.°
+|8.°
+|bgcolor=#cde|7.°
+|8.°
+|8.°
+|8.°
+|8.°
+|8.°
+|8.°
+|8.°
+|8.°
+|8.°
+|bgcolor=#cde|7.°
+|8.°
+|8.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|7.°
+|-
+|align=left|Coquimbo Unido
+|bgcolor=#cde|6.°
+|bgcolor=#fe9|2.°
+|bgcolor=#cde|5.°
+|10.°
+|11.°
+|8.°
+|bgcolor=#cde|6.°
+|8.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|4.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fe9|2.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|5.°
+|bgcolor=#cde|7.°
+|8.°
+|bgcolor=#cde|7.°
+|8.°
+|8.°
+|-
+|align=left|Ñublense
+|bgcolor=#cde|7.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|6.°
+|bgcolor=#cde|5.°
+|9.°
+|11.°
+|8.°
+|11.°
+|12.°
+|8.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|10.°
+|10.°
+|10.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|9.°
+|-
+|align=left|Audax Italiano
+|14.°
+|bgcolor=#fcc|15.°
+|11.°
+|14.°
+|14.°
+|14.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|16.°
+|13.°
+|14.°
+|13.°
+|13.°
+|11.°
+|12.°
+|14.°
+|bgcolor=#fcc|15.°
+|13.°
+|14.°
+|13.°
+|12.°
+|12.°
+|13.°
+|bgcolor=#fcc|15.°
+|12.°
+|11.°
+|10.°
+|10.°
+|10.°
+|10.°
+|10.°
+|-
+|align=left|Unión La Calera
+|11.°
+|bgcolor=#cde|7.°
+|12.°
+|13.°
+|13.°
+|13.°
+|14.°
+|14.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|13.°
+|14.°
+|14.°
+|14.°
+|13.°
+|14.°
+|12.°
+|11.°
+|-
+|align=left|Huachipato
+|bgcolor=#cde|4.°
+|11.°
+|bgcolor=#fcc|15.°
+|11.°
+|10.°
+|10.°
+|12.°
+|12.°
+|11.°
+|12.°
+|12.°
+|11.°
+|13.°
+|11.°
+|11.°
+|11.°
+|14.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|13.°
+|13.°
+|14.°
+|12.°
+|13.°
+|13.°
+|12.°
+|14.°
+|12.°
+|14.°
+|12.°
+|-
+|align=left|Cobresal
+|8.°
+|9.°
+|13.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|15.°
+|14.°
+|13.°
+|14.°
+|14.°
+|14.°
+|14.°
+|12.°
+|12.°
+|bgcolor=#fcc|15.°
+|11.°
+|12.°
+|10.°
+|11.°
+|11.°
+|10.°
+|11.°
+|12.°
+|13.°
+|12.°
+|13.°
+|11.°
+|13.°
+|-
+|align=left|O'Higgins
+|bgcolor=#fe9|2.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fd6|1.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|4.°
+|bgcolor=#cde|7.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|5.°
+|8.°
+|10.°
+|10.°
+|10.°
+|10.°
+|10.°
+|10.°
+|9.°
+|9.°
+|9.°
+|10.°
+|11.°
+|10.°
+|10.°
+|11.°
+|10.°
+|10.°
+|11.°
+|11.°
+|11.°
+|13.°
+|14.°
+|-
+|align=left|Cobreloa
+|bgcolor=#cde|5.°
+|13.°
+|8.°
+|bgcolor=#cde|6.°
+|bgcolor=#fe9|3.°
+|bgcolor=#cde|6.°
+|10.°
+|bgcolor=#cde|6.°
+|9.°
+|11.°
+|11.°
+|12.°
+|12.°
+|13.°
+|bgcolor=#fcc|15.°
+|14.°
+|12.°
+|13.°
+|11.°
+|14.°
+|14.°
+|12.°
+|14.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|-
+|align=left|Deportes Copiapó
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|15.°
+|13.°
+|13.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|bgcolor=#fcc|15.°
+|13.°
+|13.°
+|11.°
+|12.°
+|14.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|bgcolor=#fcc|16.°
+|}
+
+== Resultados ==
+{{AP|Anexo:Primera División de Chile 2024 - Detalle de resultados|l1=Detalle}}
+* {{smaller|''Los horarios corresponden al [[huso horario]] de [[Chile]]: [[Tiempo universal coordinado|UTC]]-4 en horario estándar y [[Tiempo universal coordinado|UTC]]-3 en [[Horario de verano europeo|horario de verano]].''}}
+
+=== Primera rueda ===
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 1
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Ñublense
+|bgcolor=#def|'''0-0
+|Coquimbo Unido
+|Nelson Oyarzún
+|16 de febrero
+|21:30
+|-
+|Unión Española
+|0-3
+|bgcolor=#def|'''Colo-Colo
+|Santa Laura
+|rowspan=2|17 de febrero
+|18:00
+|-
+|Deportes Copiapó
+|1-3
+|bgcolor=#def|'''O'Higgins
+|Luis Valenzuela
+|rowspan=2|20:30
+|-
+|Cobreloa
+|bgcolor=#def|'''1-1
+|Huachipato
+|Zorros del Desierto
+|18 de febrero
+|- 
+|Audax Italiano
+|2-3
+|bgcolor=#def|'''Deportes Iquique
+|La Pintana
+|19 de febrero
+|20:00
+|-
+|Unión La Calera
+|bgcolor=#def|'''0-0
+|Universidad Católica
+|Nicolás Chahuán
+|22 de marzo{{refn|group=n.|name=Incendios|Partido fue suspendido debido a los [[Incendios forestales en Chile de 2024|Incendios forestales]] en la [[Región de Valparaíso]].<ref>{{cita web|título=Oficial: Partido entre Everton y Palestino fue suspendido|url=https://tntsports.cl/nacional/Oficial-Partido-entre-Everton-y-Palestino-fue-suspendido-20240209-0017.html|fecha=9 de febrero de 2024|fechaacceso=14 de febrero de 2024|sitioweb=[[TNT Sports (Chile)|TNT Sports]]}}</ref><ref>{{cita web|título=Duelo entre Unión La Calera y Universidad Católica fue aplazado|url=https://www.alairelibre.cl/noticias/deportes/futbol/campeonato-nacional/duelo-entre-union-la-calera-y-universidad-catolica-fue-aplazado/2024-02-12/180137.html|fecha=12 de febrero de 2024|fechaacceso=14 de febrero de 2024|sitioweb=[[Al aire libre en Cooperativa]]}}</ref> Posteriormente fue reprogramado.<ref name=Nuevasfechas>{{cita web|título=La Calera y Universidad Católica ya tienen fecha programada para su duelo pendiente|url=https://tntsports.cl/nacional/Union-La-Calera-y-Universidad-Catolica-tienen-programacion-para-su-duelo-pendiente-por-la-fecha-1-20240318-0020.html|fecha=18 de marzo de 2024|fechaacceso=19 de marzo de 2024|sitioweb=[[TNT Sports (Chile)|TNT Sports]]}}</ref>}}
+|18:00
+|-
+|Everton
+|bgcolor=#def|'''0-0
+|Palestino
+|Sausalito
+|23 de marzo{{refn|group=n.|name=Incendios}}
+|18:00
+|-
+|Universidad de Chile
+|bgcolor=#def|'''2-2
+|Cobresal
+|Nacional
+|25 de marzo{{refn|group=n.|name=Delegación|Partido fue suspendido debido a que la [[Delegado presidencial de la Región Metropolitana de Santiago|Delegación Presidencial de la Región Metropolitana]] no autorizó el desarrollo del partido en el Estadio Nacional.<ref>{{cita web|título=El partido entre Universidad de Chile y Cobresal fue suspendido|url=https://www.alairelibre.cl/noticias/deportes/futbol/campeonato-nacional/el-partido-entre-universidad-de-chile-y-cobresal-fue-suspendido/2024-02-16/105036.html|fecha=16 de febrero de 2024|fechaacceso=17 de febrero de 2024|sitioweb=[[Al aire libre en Cooperativa]]}}</ref> Fue reprogramado para el 25 de marzo.<ref name=Nuevasfechas/>}}
+|19:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 2
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Universidad Católica
+|0-1
+|bgcolor=#def|'''Ñublense
+|Santa Laura
+|rowspan=2|23 de febrero 
+|19:00
+|-
+|bgcolor=#def|'''Coquimbo Unido
+|3-1
+|Deportes Copiapó
+|Francisco Sánchez
+|21:30
+|-
+|bgcolor=#def|'''Palestino
+|5-0
+|Cobreloa
+|La Cisterna
+|rowspan=2|24 de febrero
+|rowspan=2|18:00
+|-
+|bgcolor=#def|'''Universidad de Chile
+|1-0
+|Audax Italiano
+|Nacional
+|- 
+|Deportes Iquique
+|bgcolor=#def|'''1-1
+|Everton
+|Tierra de Campeones
+|rowspan=4|25 de febrero
+|rowspan=2|12:00
+|-
+|Huachipato
+|0-1
+|bgcolor=#def|'''Unión La Calera
+|Huachipato-CAP
+|-
+|bgcolor=#def|'''O'Higgins
+|1-0
+|Colo-Colo
+|El Teniente
+|18:00
+|-
+|Cobresal
+|bgcolor=#def|'''2-2
+|Unión Española
+|El Cobre
+|20:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 3
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Cobreloa
+|2-1
+|Cobresal
+|Zorros del Desierto
+|1 de marzo
+|20:30
+|-
+|Palestino
+|0-2
+|bgcolor=#def|'''Universidad Católica
+|La Cisterna
+|rowspan=4|2 de marzo
+|rowspan=2|18:00
+|-
+|bgcolor=#def|'''O'Higgins
+|2-1
+|Everton
+|El Teniente
+|-
+|Ñublense
+|1-2
+|bgcolor=#def|'''Audax Italiano
+|Nelson Oyarzún
+|rowspan=2|20:30
+|- 
+|bgcolor=#def|'''Unión Española
+|1-0
+|Coquimbo Unido
+|Santa Laura
+|-
+|bgcolor=#def|'''Colo-Colo
+|2-0
+|Huachipato
+|Monumental
+|rowspan=2|3 de marzo
+|18:00
+|-
+|Unión La Calera
+|1-3
+|bgcolor=#def|'''Deportes Iquique
+|Nicolás Chahuán
+|20:30
+|-
+|Deportes Copiapó
+|1-3
+|bgcolor=#def|'''Universidad de Chile
+|Luis Valenzuela
+|4 de marzo
+|19:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 4
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Cobresal
+|1-2
+|bgcolor=#def|'''Huachipato
+|El Cobre
+|rowspan=3|9 de marzo 
+|18:00
+|-
+|bgcolor=#def|'''Unión Española 
+|3-0
+|Audax Italiano 
+|Santa Laura 
+|rowspan=2|20:30
+|-
+|O'Higgins
+|0-1
+|bgcolor=#def|'''Palestino
+|El Teniente
+|-
+|bgcolor=#def|'''Deportes Iquique
+|4-2
+|Coquimbo Unido
+|Tierra de Campeones
+|rowspan=3|10 de marzo
+|12:00
+|- 
+|Colo-Colo
+|0-1
+|bgcolor=#def|'''Universidad de Chile
+|Monumental
+|18:00
+|-
+|bgcolor=#def|'''Ñublense
+|1-0
+|Deportes Copiapó
+|Nelson Oyarzún
+|21:00
+|-
+|Universidad Católica
+|2-4
+|bgcolor=#def|'''Everton
+|Santa Laura
+|rowspan=2|11 de marzo
+|19:00
+|-
+|Unión La Calera
+|0-2
+|bgcolor=#def|'''Cobreloa
+|Nicolás Chahuán
+|21:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 5
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Deportes Iquique 
+|1-0
+|Cobresal
+|Tierra de Campeones 
+|15 de marzo 
+|20:30
+|-
+|bgcolor=#def|'''Everton
+|3-2
+|Ñublense
+|Sausalito
+|rowspan=3|16 de marzo
+|12:00
+|-
+|bgcolor=#def|'''Universidad de Chile
+|1-0
+|O'Higgins
+|Nacional
+|18:00
+|-
+|bgcolor=#def|'''Cobreloa
+|1-0
+|Unión Española
+|Zorros del Desierto 
+|20:30
+|-
+|Coquimbo Unido 
+|bgcolor=#def|'''0-0
+|Colo-Colo
+|Francisco Sánchez 
+|rowspan=4|17 de marzo 
+|rowspan=2|12:00
+|-
+|bgcolor=#def|'''Huachipato
+|2-1
+|Deportes Copiapó
+|Huachipato-CAP
+|-
+|Palestino
+|bgcolor=#def|'''0-0
+|Unión La Calera 
+|La Cisterna 
+|18:00
+|- 
+|Universidad Católica
+|bgcolor=#def|'''0-0
+|Audax Italiano
+|Santa Laura 
+|20:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 6
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Audax Italiano
+|0-1
+|bgcolor=#def|'''Coquimbo Unido
+|La Pintana
+|rowspan=2|28 de marzo 
+|18:00
+|-
+|O'Higgins
+|0-3
+|bgcolor=#def|'''Deportes Iquique
+|El Teniente
+|rowspan=2|20:30
+|-
+|Cobresal
+|0-2
+|bgcolor=#def|'''Palestino
+|El Cobre
+|29 de marzo
+|-
+|Huachipato
+|bgcolor=#def|'''0-0
+|Universidad Católica
+|Huachipato-CAP
+|rowspan=3|30 de marzo
+|12:00
+|- 
+|bgcolor=#def|'''Colo-Colo
+|4-1
+|Everton
+|Monumental
+|18:00
+|-
+|bgcolor=#def|'''Deportes Copiapó
+|2-0
+|Unión La Calera
+|Luis Valenzuela
+|20:30
+|-
+|Cobreloa
+|1-3
+|bgcolor=#def|'''Universidad de Chile
+|Zorros del Desierto
+|rowspan=2|31 de marzo
+|18:00
+|-
+|bgcolor=#def|'''Unión Española
+|5-3
+|Ñublense
+|Santa Laura
+|20:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 7
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Deportes Copiapó
+|3-0
+|Deportes Iquique
+|Luis Valenzuela
+|rowspan=4|6 de abril 
+|12:30
+|-
+|bgcolor=#def|'''Ñublense
+|3-0
+|Colo-Colo
+|Nelson Oyarzún
+|15:00
+|-
+|bgcolor=#def|'''Universidad Católica
+|2-0
+|Cobresal
+|Santa Laura
+|17:30
+|-
+|bgcolor=#def|'''Everton
+|2-0
+|Audax Italiano
+|Sausalito
+|20:00
+|- 
+|Unión La Calera
+|2-3
+|bgcolor=#def|'''O'Higgins
+|Nicolás Chahuán
+|rowspan=3|7 de abril
+|15:00
+|-
+|bgcolor=#def|'''Coquimbo Unido
+|2-1
+|Cobreloa
+|Francisco Sánchez
+|17:30
+|-
+|Unión Española
+|0-1
+|bgcolor=#def|'''Universidad de Chile
+|Santa Laura
+|20:00
+|-
+|bgcolor=#def|'''Palestino
+|2-0
+|Huachipato
+|La Cisterna
+|17 de abril
+|15:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 8
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Unión Española
+|4-2
+|Everton
+|Santa Laura
+|rowspan=2|13 de abril 
+|17:30
+|-
+|Deportes Iquique
+|2-3
+|bgcolor=#def|'''Universidad Católica
+|Tierra de Campeones
+|20:00
+|-
+|O'Higgins
+|bgcolor=#def|'''0-0
+|Huachipato
+|El Teniente
+|rowspan=4|14 de abril
+|rowspan=2|12:30
+|-
+|Universidad de Chile
+|bgcolor=#def|'''1-1
+|Coquimbo Unido
+|Nacional
+|- 
+|Ñublense
+|0-2
+|bgcolor=#def|'''Palestino
+|Nelson Oyarzún
+|15:00
+|-
+|Audax Italiano
+|bgcolor=#def|'''2-2
+|Unión La Calera
+|La Florida
+|20:00
+|-
+|bgcolor=#def|'''Cobresal
+|3-0
+|Deportes Copiapó
+|El Cobre
+|rowspan=2|15 de abril
+|18:00
+|-
+|Colo-Colo
+|0-2
+|bgcolor=#def|'''Cobreloa
+|Monumental
+|20:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 9
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Unión La Calera
+|0-1
+|bgcolor=#def|'''Everton
+|Nicolás Chahuán
+|19 de abril 
+|20:30
+|-
+|Cobresal
+|bgcolor=#def|'''2-2
+|Ñublense
+|El Cobre
+|rowspan=3|20 de abril
+|15:00
+|-
+|Universidad Católica
+|0-1
+|bgcolor=#def|'''Colo-Colo
+|Santa Laura
+|17:30
+|-
+|bgcolor=#def|'''Coquimbo Unido
+|2-0
+|O'Higgins
+|Francisco Sánchez
+|20:00
+|- 
+|bgcolor=#def|'''Huachipato
+|2-1
+|Deportes Iquique
+|Huachipato-CAP
+|rowspan=4|21 de abril
+|12:30
+|-
+|Palestino
+|bgcolor=#def|'''2-2
+|Universidad de Chile
+|La Cisterna
+|15:00
+|-
+|bgcolor=#def|'''Unión Española
+|5-3
+|Deportes Copiapó
+|Santa Laura
+|17:30
+|-
+|Cobreloa
+|0-3
+|bgcolor=#def|'''Audax Italiano
+|Zorros del Desierto
+|20:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 10
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|O'Higgins
+|bgcolor=#def|'''2-2
+|Unión Española
+|El Teniente
+|26 de abril 
+|19:00
+|-
+|Deportes Copiapó
+|0-1
+|bgcolor=#def|'''Universidad Católica
+|Luis Valenzuela
+|rowspan=2|27 de abril
+|15:00
+|-
+|bgcolor=#def|'''Ñublense
+|6-0
+|Cobreloa
+|Nelson Oyarzún
+|20:00
+|-
+|Everton
+|1-2
+|bgcolor=#def|'''Coquimbo Unido
+|Sausalito
+|rowspan=4|28 de abril
+|12:30
+|- 
+|Huachipato
+|0-4
+|bgcolor=#def|'''Universidad de Chile
+|Huachipato-CAP
+|15:00
+|-
+|bgcolor=#def|'''Colo-Colo
+|3-1
+|Unión La Calera
+|Monumental
+|18:00
+|-
+|bgcolor=#def|'''Deportes Iquique
+|2-1
+|Palestino
+|Tierra de Campeones
+|rowspan=2|20:30
+|-
+|Audax Italiano
+|0-1
+|bgcolor=#def|'''Cobresal
+|La Florida
+|29 de abril
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 11
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Palestino
+|3-1
+|Deportes Copiapó
+|La Cisterna
+|rowspan=2|3 de mayo 
+|15:30
+|-
+|bgcolor=#def|'''Coquimbo Unido
+|3-1
+|Huachipato
+|Francisco Sánchez
+|19:00
+|-
+|Cobresal
+|bgcolor=#def|'''2-2
+|Colo-Colo
+|El Cobre
+|rowspan=2|4 de mayo
+|15:00
+|-
+|Unión Española
+|1-2
+|bgcolor=#def|'''Universidad Católica
+|Santa Laura
+|20:00
+|- 
+|bgcolor=#def|'''Unión La Calera
+|2-1
+|Ñublense
+|Nicolás Chahuán
+|rowspan=4|5 de mayo
+|12:30
+|-
+|Universidad de Chile
+|bgcolor=#def|'''2-2
+|Deportes Iquique
+|Ester Roa
+|15:00
+|-
+|Cobreloa
+|1-2
+|bgcolor=#def|'''Everton
+|Zorros del Desierto
+|17:30
+|-
+|O'Higgins
+|0-5
+|bgcolor=#def|'''Audax Italiano
+|El Teniente
+|20:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 12
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Huachipato
+|bgcolor=#def|'''2-2
+|Unión Española
+|Huachipato-CAP
+|rowspan=3|11 de mayo 
+|12:30
+|-
+|bgcolor=#def|'''Universidad Católica
+|3-2
+|O'Higgins
+|Santa Laura
+|17:30
+|-
+|Everton
+|bgcolor=#def|'''3-3
+|Cobresal
+|Sausalito
+|20:00
+|-
+|bgcolor=#def|'''Deportes Copiapó
+|4-0
+|Cobreloa
+|Luis Valenzuela
+|rowspan=3|12 de mayo
+|12:30
+|- 
+|Audax Italiano
+|1-4
+|bgcolor=#def|'''Colo-Colo
+|La Florida
+|15:00
+|-
+|Deportes Iquique
+|2-1
+|Ñublense
+|Tierra de Campeones
+|20:00
+|-
+|Unión La Calera
+|1-3
+|bgcolor=#def|'''Universidad de Chile
+|Nicolás Chahuán
+|13 de mayo
+|19:00
+|-
+|Coquimbo Unido
+|bgcolor=#def|'''0-0
+|Palestino
+|Francisco Sánchez
+|6 de junio
+|17:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 13
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Everton
+|1-0
+|Deportes Copiapó
+|Sausalito
+|rowspan=3|18 de mayo 
+|12:30
+|-
+|Cobreloa
+|bgcolor=#def|'''2-2
+|Deportes Iquique
+|Zorros del Desierto
+|15:00
+|-
+|Universidad de Chile
+|1-2
+|bgcolor=#def|'''Universidad Católica
+|Nacional
+|17:30
+|-
+|Ñublense
+|bgcolor=#def|'''2-2
+|O'Higgins
+|Nelson Oyarzún
+|rowspan=2|19 de mayo
+|12:30
+|- 
+|bgcolor=#def|'''Colo-Colo
+|2-0
+|Palestino
+|Monumental
+|17:30
+|-
+|Cobresal
+|2-3
+|bgcolor=#def|'''Coquimbo Unido
+|El Cobre
+|rowspan=2|20 de mayo
+|18:00
+|-
+|Huachipato
+|0-1
+|bgcolor=#def|'''Audax Italiano
+|Huachipato-CAP
+|20:30
+|-
+|Unión Española
+|0-1
+|bgcolor=#def|'''Unión La Calera
+|Santa Laura
+|7 de junio
+|19:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 14
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Palestino
+|0-1
+|bgcolor=#def|'''Unión Española
+|La Cisterna
+|rowspan=2|24 de mayo 
+|15:30
+|-
+|Unión La Calera
+|1-2
+|bgcolor=#def|'''Coquimbo Unido
+|Nicolás Chahuán
+|19:00
+|-
+|bgcolor=#def|'''Huachipato
+|1-0
+|Everton
+|Huachipato-CAP
+|rowspan=4|25 de mayo
+|12:30
+|-
+|Deportes Iquique
+|0-3
+|bgcolor=#def|'''Colo-Colo
+|Tierra de Campeones
+|15:00
+|- 
+|bgcolor=#def|'''Universidad Católica
+|4-1
+|Cobreloa
+|Santa Laura
+|17:30
+|-
+|O'Higgins
+|bgcolor=#def|'''2-2
+|Cobresal
+|El Teniente
+|20:00
+|-
+|bgcolor=#def|'''Deportes Copiapó
+|2-1
+|Audax Italiano
+|Luis Valenzuela
+|rowspan=2|26 de mayo
+|15:00
+|-
+|Universidad de Chile
+|bgcolor=#def|'''0-0
+|Ñublense
+|Nacional
+|17:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 15
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Cobreloa
+|0-4
+|bgcolor=#def|'''O'Higgins
+|Zorros del Desierto
+|31 de mayo 
+|20:30
+|-
+|bgcolor=#def|'''Unión Española
+|4-3
+|Deportes Iquique
+|Santa Laura
+|rowspan=2|1 de junio
+|17:30
+|-
+|Audax Italiano
+|1-2
+|bgcolor=#def|'''Palestino
+|El Teniente
+|20:00
+|- 
+|Everton
+|1-2
+|bgcolor=#def|'''Universidad de Chile 
+|Sausalito
+|rowspan=4|2 de junio
+|12:30
+|-
+|bgcolor=#def|'''Cobresal
+|2-1
+|Unión La Calera
+|El Cobre
+|15:00
+|-
+|Colo-Colo
+|0-1
+|bgcolor=#def|'''Deportes Copiapó
+|Monumental
+|17:30
+|-
+|bgcolor=#def|'''Coquimbo Unido
+|2-0
+|Universidad Católica
+|Francisco Sánchez
+|20:00
+|-
+|bgcolor=#def|'''Ñublense
+|3-0
+|Huachipato
+|Nelson Oyarzún
+|20 de junio 
+|15:00
+|}
+
+=== Segunda rueda ===
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 16
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Huachipato
+|bgcolor=#def|'''1-1
+|Cobreloa
+|Huachipato-CAP
+|19 de julio
+|19:00
+|-
+|bgcolor=#def|'''Coquimbo Unido
+|1-0
+|Ñublense
+|Francisco Sánchez
+|rowspan=4|20 de julio
+|12:30
+|-
+|bgcolor=#def|'''O'Higgins
+|2-0
+|Deportes Copiapó
+|El Teniente
+|15:00
+|-
+|bgcolor=#def|'''Universidad Católica
+|2-0
+|Unión La Calera
+|Santa Laura
+|17:30
+|- 
+|bgcolor=#def|'''Deportes Iquique
+|2-1
+|Audax Italiano
+|Tierra de Campeones
+|20:00
+|-
+|Palestino
+|1-4
+|bgcolor=#def|'''Everton
+|La Cisterna
+|rowspan=3|21 de julio
+|12:30
+|-
+|Cobresal
+|bgcolor=#def|'''3-3
+|Universidad de Chile
+|El Cobre
+|15:00
+|-
+|bgcolor=#def|'''Colo-Colo
+|2-1
+|Unión Española
+|Monumental
+|17:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 17
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Everton
+|bgcolor=#def|'''1-1
+|Deportes Iquique
+|Sausalito
+|26 de julio 
+|19:00
+|-
+|bgcolor=#def|'''Deportes Copiapó
+|3-0
+|Coquimbo Unido
+|Luis Valenzuela
+|rowspan=3|27 de julio
+|12:30
+|-
+|bgcolor=#def|'''Unión Española
+|2-1
+|Cobresal
+|Santa Laura
+|15:00
+|-
+|bgcolor=#def|'''Colo-Colo
+|2-1
+|O'Higgins
+|Monumental
+|17:30
+|- 
+|Ñublense
+|1-2
+|bgcolor=#def|'''Universidad Católica
+|Nelson Oyarzún
+|rowspan=3|28 de julio
+|15:00
+|-
+|bgcolor=#def|'''Audax Italiano
+|1-0
+|Universidad de Chile
+|La Portada
+|17:30
+|-
+|bgcolor=#def|'''Unión La Calera
+|2-1
+|Huachipato
+|Nicolás Chahuán
+|rowspan=2|20:00
+|-
+|bgcolor=#def|'''Cobreloa
+|3-1
+|Palestino
+|Zorros del Desierto
+|29 de julio
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 18
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Coquimbo Unido
+|bgcolor=#def|'''2-2
+|Unión Española
+|Francisco Sánchez
+|2 de agosto 
+|20:00
+|-
+|Everton
+|bgcolor=#def|'''1-1
+|O'Higgins
+|Sausalito
+|rowspan=3|3 de agosto
+|12:30
+|-
+|Universidad Católica
+|bgcolor=#def|'''1-1
+|Palestino
+|Santa Laura
+|17:30
+|- 
+|Deportes Iquique
+|bgcolor=#def|'''1-1
+|Unión La Calera
+|Tierra de Campeones
+|20:00
+|-
+|Audax Italiano
+|0-1
+|bgcolor=#def|'''Ñublense
+|El Teniente
+|rowspan=3|4 de agosto
+|12:30
+|-
+|bgcolor=#def|'''Cobresal
+|3-2
+|Cobreloa
+|El Cobre
+|15:00
+|-
+|bgcolor=#def|'''Universidad de Chile 
+|1-0
+|Deportes Copiapó 
+|Nacional 
+|17:30
+|-
+|Huachipato
+|1-2
+|bgcolor=#def|'''Colo-Colo
+|Huachipato-CAP
+|13 de octubre
+|12:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 19
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Palestino
+|4-1
+|O'Higgins
+|La Cisterna
+|rowspan=3|9 de agosto 
+|15:00
+|-
+|Huachipato
+|bgcolor=#def|'''0-0
+|Cobresal
+|Huachipato-CAP
+|18:00
+|-
+|bgcolor=#def|'''Cobreloa
+|2-0
+|Unión La Calera
+|Zorros del Desierto
+|20:30
+|-
+|Deportes Copiapó
+|0-1
+|bgcolor=#def|'''Ñublense
+|Luis Valenzuela
+|rowspan=3|10 de agosto
+|12:00
+|- 
+|Universidad de Chile
+|bgcolor=#def|'''0-0
+|Colo-Colo
+|Nacional
+|15:00
+|-
+|Coquimbo Unido 
+|1-2
+|bgcolor=#def|'''Deportes Iquique 
+|Francisco Sánchez 
+|19:00
+|-
+|Audax Italiano
+|bgcolor=#def|'''1-1
+|Unión Española
+|El Teniente
+|rowspan=2|11 de agosto
+|12:30
+|-
+|Everton
+|bgcolor=#def|'''0-0
+|Universidad Católica
+|Sausalito
+|15:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 20
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Colo-Colo
+|2-0
+|Coquimbo Unido
+|Monumental
+|16 de agosto 
+|19:00
+|-
+|bgcolor=#def|'''Unión Española
+|3-0
+|Cobreloa
+|Santa Laura
+|rowspan=4|17 de agosto
+|12:30
+|-
+|Deportes Copiapó
+|0-2
+|bgcolor=#def|'''Huachipato
+|Luis Valenzuela
+|15:00
+|-
+|O'Higgins
+|0-4
+|bgcolor=#def|'''Universidad de Chile
+|El Teniente
+|17:30
+|- 
+|Ñublense
+|bgcolor=#def|'''1-1
+|Everton
+|Nelson Oyarzún
+|20:00
+|-
+|bgcolor=#def|'''Unión La Calera
+|2-1
+|Palestino
+|Nicolás Chahuán
+|rowspan=3|18 de agosto
+|12:00
+|-
+|bgcolor=#def|'''Cobresal
+|2-1
+|Deportes Iquique
+|El Cobre
+|rowspan=2|15:00
+|-
+|bgcolor=#def|'''Audax Italiano
+|2-1
+|Universidad Católica
+|El Teniente
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 21
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Ñublense
+|bgcolor=#def|'''0-0
+|Unión Española
+|Nelson Oyarzún
+|22 de agosto 
+|rowspan=3|19:00
+|-
+|bgcolor=#def|'''Universidad de Chile
+|4-0
+|Cobreloa
+|Nacional
+|rowspan=2|23 de agosto
+|-
+|Unión La Calera
+|bgcolor=#def|'''3-3
+|Deportes Copiapó
+|Nicolás Chahuán
+|-
+|Coquimbo Unido
+|bgcolor=#def|'''1-1
+|Audax Italiano
+|Francisco Sánchez
+|rowspan=2|24 de agosto
+|15:00
+|- 
+|Deportes Iquique
+|1-3
+|bgcolor=#def|'''O'Higgins
+|Tierra de Campeones
+|17:30
+|-
+|bgcolor=#def|'''Palestino
+|3-0
+|Cobresal
+|La Cisterna
+|rowspan=3|25 de agosto
+|12:30
+|-
+|Everton
+|0-1
+|bgcolor=#def|'''Colo-Colo
+|Sausalito
+|15:00
+|-
+|bgcolor=#def|'''Universidad Católica
+|4-0
+|Huachipato
+|Santa Laura
+|17:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 22
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Universidad de Chile
+|2-0
+|Unión Española
+|Nacional
+|rowspan=3|27 de agosto 
+|18:00
+|-
+|bgcolor=#def|'''Cobreloa
+|1-0
+|Coquimbo Unido
+|Zorros del Desierto
+|rowspan=2|20:30
+|-
+|bgcolor=#def|'''Deportes Iquique
+|2-1
+|Deportes Copiapó
+|Tierra de Campeones
+|-
+|bgcolor=#def|'''Cobresal
+|3-1
+|Universidad Católica
+|El Cobre
+|rowspan=3|28 de agosto
+|15:00
+|- 
+|O'Higgins
+|bgcolor=#def|'''1-1
+|Unión La Calera
+|Fiscal de Talca
+|18:00
+|-
+|Audax Italiano
+|1-2
+|bgcolor=#def|'''Everton
+|La Florida
+|20:30
+|-
+|bgcolor=#def|'''Colo-Colo
+|2-1
+|Ñublense
+|Monumental
+|rowspan=2|29 de agosto
+|18:00
+|-
+|Huachipato
+|bgcolor=#def|'''2-2
+|Palestino
+|Huachipato-CAP
+|20:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 23
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Coquimbo Unido
+|0-1
+|bgcolor=#def|'''Universidad de Chile
+|Francisco Sánchez
+|rowspan=3|31 de agosto 
+|15:00
+|-
+|Universidad Católica
+|bgcolor=#def|'''2-2
+|Deportes Iquique
+|Santa Laura
+|17:30
+|-
+|bgcolor=#def|'''Everton
+|3-2
+|Unión Española
+|Sausalito
+|20:00
+|-
+|Palestino
+|bgcolor=#def|'''1-1
+|Ñublense
+|La Cisterna
+|rowspan=4|1 de septiembre
+|12:30
+|- 
+|Cobreloa
+|0-1
+|bgcolor=#def|'''Colo-Colo
+|Zorros del Desierto
+|15:00
+|-
+|Deportes Copiapó
+|bgcolor=#def|'''2-2
+|Cobresal
+|Luis Valenzuela
+|17:30
+|-
+|bgcolor=#def|'''Unión La Calera
+|2-1
+|Audax Italiano
+|Nicolás Chahuán
+|20:00
+|-
+|bgcolor=#def|'''Huachipato
+|1-0
+|O'Higgins
+|Huachipato-CAP
+|8 de septiembre
+|12:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 24
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Ñublense
+|1-0
+|Cobresal
+|Nelson Oyarzún
+|rowspan=3|14 de septiembre
+|15:00
+|-
+|O'Higgins
+|bgcolor=#def|'''1-1
+|Coquimbo Unido
+|El Teniente
+|17:30
+|-
+|bgcolor=#def|'''Audax Italiano
+|2-0
+|Cobreloa
+|La Florida
+|20:00
+|-
+|Deportes Copiapó
+|2-3
+|bgcolor=#def|'''Unión Española
+|Luis Valenzuela
+|rowspan=3|15 de septiembre
+|12:30
+|-
+|bgcolor=#def|'''Deportes Iquique
+|3-1
+|Huachipato
+|Tierra de Campeones
+|15:00
+|-
+|bgcolor=#def|'''Universidad de Chile
+|1-0
+|Palestino
+|Nacional
+|17:30
+|-
+|bgcolor=#def|'''Colo-Colo
+|1-0
+|Universidad Católica
+|Monumental
+|3 de octubre
+|rowspan=2|20:00
+|- 
+|Everton
+|0-1
+|bgcolor=#def|'''Unión La Calera
+|Sausalito
+|12 de octubre
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 25
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Palestino
+|2-0
+|Deportes Iquique
+|La Cisterna
+|rowspan=4|24 de septiembre
+|15:00
+|-
+|Cobreloa
+|0-1
+|bgcolor=#def|'''Ñublense
+|Zorros del Desierto
+|17:30
+|-
+|bgcolor=#def|'''Universidad de Chile
+|2-1
+|Huachipato
+|Nacional
+|rowspan=2|20:00
+|- 
+|Coquimbo Unido
+|bgcolor=#def|'''2-2
+|Everton
+|Francisco Sánchez
+|-
+|Cobresal
+|0-1
+|bgcolor=#def|'''Audax Italiano
+|El Cobre
+|rowspan=3|25 de septiembre
+|15:30
+|-
+|Unión Española
+|0-1
+|bgcolor=#def|'''O'Higgins
+|Santa Laura
+|18:00
+|-
+|bgcolor=#def|'''Universidad Católica
+|4-1
+|Deportes Copiapó
+|La Florida
+|20:30
+|-
+|Unión La Calera
+|0-1
+|bgcolor=#def|'''Colo-Colo
+|Nicolás Chahuán
+|16 de octubre
+|19:00
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 26
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|- 
+|bgcolor=#def|'''Everton
+|2-0
+|Cobreloa
+|Sausalito
+|rowspan=2|28 de septiembre
+|17:30
+|-
+|bgcolor=#def|'''Colo-Colo
+|2-0
+|Cobresal
+|Monumental
+|20:00
+|-
+|Ñublense
+|0-1
+|bgcolor=#def|'''Unión La Calera
+|Nelson Oyarzún
+|rowspan=4|29 de septiembre
+|12:30
+|-
+|bgcolor=#def|'''Deportes Copiapó
+|2-1
+|Palestino
+|Luis Valenzuela
+|15:00
+|-
+|bgcolor=#def|'''Deportes Iquique
+|3-0
+|Universidad de Chile
+|Tierra de Campeones
+|17:30
+|-
+|Universidad Católica
+|0-2
+|bgcolor=#def|'''Unión Española
+|La Florida
+|20:00
+|-
+|bgcolor=#def|'''Huachipato
+|3-2
+|Coquimbo Unido
+|Huachipato-CAP
+|rowspan=2|30 de septiembre
+|18:00
+|-
+|bgcolor=#def|'''Audax Italiano
+|2-0
+|O'Higgins
+|La Florida
+|20:30
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 27
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Cobresal
+|2-1
+|Everton
+|El Cobre
+|rowspan=3|5 de octubre
+|15:00
+|-
+|bgcolor=#def|'''Ñublense
+|2-0
+|Deportes Iquique
+|Nelson Oyarzún
+|20:00
+|-
+|bgcolor=#def|'''Universidad de Chile
+|1-0
+|Unión La Calera
+|Nacional
+|21:00
+|-
+|bgcolor=#def|'''Palestino
+|2-0
+|Coquimbo Unido
+|La Cisterna
+|rowspan=4|6 de octubre
+|12:30
+|-
+|O'Higgins
+|0-2
+|bgcolor=#def|'''Universidad Católica
+|El Teniente
+|15:00
+|- 
+|bgcolor=#def|'''Unión Española
+|3-1
+|Huachipato
+|Santa Laura
+|17:30
+|-
+|bgcolor=#def|'''Colo-Colo
+|2-1
+|Audax Italiano
+|Monumental
+|rowspan=2|20:00
+|-
+|bgcolor=#def|'''Cobreloa
+|4-1
+|Deportes Copiapó
+|Zorros del Desierto
+|7 de octubre
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 28
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|O'Higgins
+|1-3
+|bgcolor=#def|'''Ñublense
+|El Teniente
+|rowspan=2|19 de octubre
+|15:00
+|-
+|Universidad Católica
+|1-2
+|bgcolor=#def|'''Universidad de Chile
+|Santa Laura
+|18:00
+|-
+|Palestino
+|2-3
+|bgcolor=#def|'''Colo-Colo
+|La Cisterna
+|rowspan=6|20 de octubre 
+|15:00
+|-
+|bgcolor=#def|'''Deportes Iquique
+|4-1
+|Cobreloa
+|Tierra de Campeones
+|rowspan=5|17:30
+|-
+|bgcolor=#def|'''Coquimbo Unido
+|2-0
+|Cobresal
+|Francisco Sánchez
+|-
+|Unión La Calera
+|0-2
+|bgcolor=#def|'''Unión Española
+|Nicolás Chahuán
+|-
+|bgcolor=#fcc|'''Deportes Copiapó [[Archivo:1downarrow red.svg|12px]]
+|3-5
+|bgcolor=#def|'''Everton
+|Luis Valenzuela
+|-
+|Audax Italiano
+|0-2
+|bgcolor=#def|'''Huachipato
+|La Florida
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 29
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Cobreloa
+|bgcolor=#def|'''2-2
+|Universidad Católica
+|Zorros del Desierto
+|rowspan=6|2 de noviembre
+|rowspan=8|18:00
+|-
+|Coquimbo Unido
+|bgcolor=#def|'''0-0
+|Unión La Calera
+|Francisco Sánchez
+|-
+|bgcolor=#def|'''Cobresal
+|3-1
+|O'Higgins
+|El Cobre
+|- 
+|bgcolor=#def|'''Everton
+|1-0
+|Huachipato
+|Sausalito
+|-
+|Unión Española
+|2-3
+|bgcolor=#def|'''Palestino
+|Santa Laura
+|-
+|bgcolor=#def|'''Audax Italiano
+|4-1
+|Deportes Copiapó
+|La Florida
+|-
+|Ñublense
+|1-4
+|bgcolor=#def|'''Universidad de Chile
+|Nelson Oyarzún
+|rowspan=2|3 de noviembre
+|-
+|bgcolor=#def|'''Colo-Colo
+|3-0
+|Deportes Iquique
+|Monumental
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 30
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|bgcolor=#def|'''Deportes Iquique
+|2-0
+|Unión Española
+|Tierra de Campeones
+|rowspan=2|9 de noviembre
+|rowspan=2|18:00
+|-
+|Universidad Católica
+|1-2
+|bgcolor=#def|'''Coquimbo Unido
+|Santa Laura
+|-
+|O'Higgins
+|0-3
+|bgcolor=#fcc|'''Cobreloa [[Archivo:1downarrow red.svg|12px]]
+|El Teniente
+|rowspan=6|10 de noviembre
+|rowspan=4|12:00
+|-
+|bgcolor=#def|'''Palestino
+|2-0
+|Audax Italiano
+|La Cisterna
+|- 
+|bgcolor=#def|'''Unión La Calera
+|3-0{{refn|group="n."|name=|El encuentro estaba programado el día 10 de noviembre a las 12:00 horas. Sin embargo, el partido se suspendió a los 89' minutos cuando el cuadro local ganaba por 3-0, debido al lanzamiento de pirotecnia en contra de los jugadores.<ref>{{cita web|título=Partido entre Unión La Calera y Cobresal fue suspendido por lanzamiento de bengalas al campo de juego|url=https://www.alairelibre.cl/noticias/deportes/futbol/campeonato-nacional/partido-entre-union-la-calera-y-cobresal-fue-suspendido-por-lanzamiento/2024-11-10/011558.html|fecha=10 de noviembre de 2024|fechaacceso=10 de noviembre de 2024|sitioweb=[[Al aire libre en Cooperativa]]}}</ref>}}
+|Cobresal
+|Nicolás Chahuán
+|-
+|bgcolor=#def|'''Huachipato
+|1-0
+|Ñublense
+|Huachipato-CAP
+|-
+|Deportes Copiapó
+|bgcolor=#def|'''1-1
+|bgcolor=#fd6|'''Colo-Colo {{abbr|(C)|Campeón}}
+|Luis Valenzuela
+|rowspan=2|16:00
+|-
+|Universidad de Chile
+|bgcolor=#def|'''1-1
+|Everton
+|Nacional
+|}
+
+== Campeón ==
+{|style="margin: auto; font-size: 90%; text-align: left;" width=100%
+|-
+|align=center|[[Archivo:Huemul de plata.png|100px]]
+|-
+|align=center|'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]<br>34.º título'''
+|}
+
+== Copa Libertadores ==
+{{AP|Copa Libertadores 2025}}
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align: left; font-size:90%; white-space:nowrap; width:500px; margin:auto;"
+|-style="background:#cdc; text-align:center;"
+!width=300|Equipo
+!width=200|Clasificado
+!width=400|Vía
+|-
+|{{Bandera|tamaño=15px|Metropolitana}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|align=center|Chile 1
+|1.º de la Liga
+|-
+|{{Bandera|tamaño=15px|Metropolitana}} [[Club Universidad de Chile|Universidad de Chile]]
+|align=center|Chile 2
+|2.º de la Liga
+|-
+|{{Bandera|tamaño=15px|Tarapacá}} [[Club de Deportes Iquique|Deportes Iquique]]
+|align=center|Chile 3
+|3.º de la Liga
+|-
+|{{Bandera|tamaño=15px|Ñuble}} [[Club Deportivo Ñublense|Ñublense]]
+|align=center|Chile 4
+|{{anclar|CC}} Subcampeón de la [[Copa Chile 2024|Copa Chile]]
+|}
+{{clear}}
+
+== Copa Sudamericana ==
+{{AP|Copa Sudamericana 2025}}
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align: left; font-size:90%; white-space:nowrap; width:500px; margin:auto;"
+|-style="background:#cdc; text-align:center;"
+!width=300| Equipo
+!width=200|Clasificado
+!width=400|Vía
+|-
+|{{Bandera|tamaño=15px|Metropolitana}} [[Club Deportivo Palestino|Palestino]]
+|align=center|Chile 1
+|4.º de la Liga
+|-
+|{{Bandera|tamaño=15px|Metropolitana}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|align=center|Chile 2
+|5.º de la Liga
+|-
+|{{Bandera|tamaño=15px|Metropolitana}} [[Unión Española]]
+|align=center|Chile 3
+|6.º de la Liga
+|-
+|{{Bandera|tamaño=15px|Valparaíso}} [[Everton de Viña del Mar|Everton]]
+|align=center|Chile 4
+|7.º de la Liga
+|}
+{{clear}}
+
+== Estadísticas ==
+{{AP|Anexo:Estadísticas de la Primera División de Chile 2024|l1=Estadísticas}}
+
+=== Goleadores ===
+{| class="unsortable center col1izq" style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+!width=33|{{abbr|Part.|Partidos}}
+!width=33|{{abbr|Prom.|Promedio}}
+|-style=background:#dfd
+|'''{{Bandera|ARG}} [[Fernando Zampedri]]'''
+|'''Universidad Católica'''
+|'''19'''
+|'''28'''
+|'''{{#expr:19/28 round 2}}'''
+|-
+|{{Bandera|ARG}} [[Rodrigo Contreras]]
+|Everton
+|16
+|25
+|{{#expr:16/25 round 2}}
+|-
+|{{Bandera|CHI}} [[Steffan Pino]]
+|Deportes Iquique
+|13
+|26
+|{{#expr:13/26 round 2}}
+|-
+|{{Bandera|CHI}} [[Ignacio Jeraldino]]
+|Audax Italiano
+|12
+|29
+|{{#expr:12/29 round 2}}
+|-
+|{{Bandera|URU}} [[Cristian Palacios]]
+|Universidad de Chile
+|11
+|25
+|{{#expr:11/25 round 2}}
+|-
+|{{Bandera|ARG}} [[Leandro Miguel Fernández|Leandro Fernández]]
+|Universidad de Chile
+|11
+|27
+|{{#expr:11/27 round 2}}
+|-
+|{{Bandera|CHI}} [[Patricio Rubio]]
+|Ñublense
+|9
+|23
+|{{#expr:9/23 round 2}}
+|-
+|{{Bandera|CHI}} [[Leonardo Valencia (futbolista)|Leonardo Valencia]]
+|Cobresal
+|9
+|23
+|{{#expr:9/23 round 2}}
+|-
+|{{Bandera|ARG}} [[Franco Frías]]
+|Unión Española
+|9
+|24
+|{{#expr:9/24 round 2}}
+|- 
+|{{Bandera|CHI}} [[Bryan Carrasco]]
+|Palestino
+|9
+|25
+|{{#expr:9/25 round 2}}
+|}
+{{centrar|Fuente: [https://www.transfermarkt.es/primera-division-de-chile/torschuetzenliste/wettbewerb/CLPD/saison_id/2023 Transfermarkt]}}
+
+=== Asistencias ===
+{| class="unsortable center col1izq" style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=400|Jugador
+!width=400|Equipo
+!width=200|{{abbr|Asist.|Asistencias}}
+|- style=background:#dfd 
+|'''{{Bandera|ARG}} [[Leandro Miguel Fernández|Leandro Fernández]]'''
+|'''Universidad de Chile'''
+|'''10
+|-  
+|{{Bandera|CHL}} [[Ariel Uribe]]
+|Unión Española
+|9
+|-
+|{{Bandera|ARG}} [[Cristian Insaurralde]]
+|Cobreloa
+|7
+|-
+|{{Bandera|CHL}} [[Cristián Zavala]]
+|Colo-Colo
+|7
+|-
+|{{Bandera|ARG}} [[Jorge Luna (futbolista)|Jorge Luna]]
+|Deportes Copiapó
+|7
+|-
+|{{Bandera|CHL}} [[Steffan Pino]]
+|Deportes Iquique
+|6
+|-
+|{{Bandera|ARG}} [[Enzo Hoyos]]
+|Deportes Iquique
+|6
+|-
+|{{bandera|URU}} [[Kevin Méndez]]
+|Everton
+|6
+|-
+|{{Bandera|ARG}} [[Ismael Sosa]]
+|Ñublense
+|6
+|-
+|{{Bandera|CHL}} [[Pablo Aránguiz]]
+|Unión Española
+|6
+|}
+{{centrar|Fuente: [https://www.transfermarkt.es/primera-division-de-chile/assistliste/wettbewerb/CLPD/saison_id/2023 Transfermarkt]}}
+
+== Entrenadores ==
+{{smaller|En ''cursiva'' quienes se desempeñaron como [[entrenador interino|entrenadores interinos]].}}
+
+{| class="wikitable" style="background:whitesmoke; white-space:nowrap; font-size:90%; margin:auto; width:750px; text-align:left;"
+|- style="text-align:center;"
+!style=min-width:10em| Equipo
+!style=min-width:12em| Entrenador
+!style=min-width:10em| Período
+|- 
+|rowspan=3| Universidad Católica
+|{{Bandera|tamaño=15px|CHI}} [[Nicolás Núñez Rojas|Nicolás Núñez]] 
+|{{centrar|1.° - 3.°}}
+|- 
+|{{Bandera|tamaño=15px|CHI}} ''[[Rodrigo Valenzuela]]''
+|{{centrar|4.° - 5.°}}
+|- 
+|{{Bandera|tamaño=15px|BRA}} [[Tiago Nunes]]
+|{{centrar|6.° en adelante}}
+|- 
+|rowspan=3| Everton
+|{{Bandera|tamaño=15px|ARG}} [[Francisco Meneghini]] 
+|{{centrar|1.° - 3.°}}
+|- 
+|{{Bandera|tamaño=15px|CHI}} ''[[Davis González]]''
+|{{centrar|4.°}}
+|-
+|{{Bandera|tamaño=15px|ARG}} [[Esteban Solari]]
+|{{centrar|5.° en adelante}}
+|-
+|rowspan=4| Audax Italiano
+|{{Bandera|tamaño=15px|ARG}} [[Walter Erviti]]
+|{{centrar|1.° - 4.°}}
+|- 
+|{{Bandera|tamaño=15px|CHI}} ''[[Nelson Tapia]]''
+|{{centrar|5.°}}
+|-
+|{{Bandera|tamaño=15px|CHI}} [[Francisco Arrué]]
+|{{centrar|6.° - 17.°}}
+|-
+|{{Bandera|tamaño=15px|CHI}} [[Juan José Ribera|Juan Ribera]]
+|{{centrar|18.° en adelante}}
+|- 
+|rowspan=2| O'Higgins
+|{{Bandera|tamaño=15px|ARG}} [[Juan Manuel Azconzábal|Juan Azconzábal]] 
+|{{centrar|1.° - 11.°}}
+|- 
+|{{Bandera|tamaño=15px|CHI}} [[Víctor Fuentes]]
+|{{centrar|12.° en adelante}}
+|-
+|rowspan=4|Cobreloa
+|{{Bandera|tamaño=15px|CHI}} [[Emiliano Astorga]]
+|{{centrar|1.° - 11.°}}
+|-
+|{{Bandera|tamaño=15px|CHI}} ''[[Nelson Soto]]''
+|{{centrar|12.° - 14.°}}
+|-
+|{{Bandera|tamaño=15px|ARG}} [[Dalcio Giovagnoli]]
+|{{centrar|15.° - 26.°}}
+|-
+|{{Bandera|tamaño=15px|CHI}} [[César Bravo Castillo|César Bravo]]
+|{{centrar|27.° - en adelante}}
+|-
+|rowspan=3|Huachipato
+|{{Bandera|tamaño=15px|ARG}} [[Javier Sanguinetti]]
+|{{centrar|1.° - 12.°}}
+|-
+|{{Bandera|tamaño=15px|CHI}} ''Francisco Troncoso''
+|{{centrar|13.° - 15.°}}
+|-
+|{{Bandera|tamaño=15px|ESP}} [[Igor Oca]]
+|{{centrar|16.° en adelante}}
+|-
+|rowspan=2|Unión La Calera
+|{{Bandera|tamaño=15px|ARG}} [[Manuel Fernández (entrenador)|Manuel Fernández]]
+|{{centrar|1.° - 14.°}}
+|-
+|{{Bandera|tamaño=15px|ARG}} [[Walter Lemma]]
+|{{centrar|15.° en adelante}}
+|-
+|rowspan=2|Palestino
+|{{Bandera|tamaño=15px|ARG}} [[Pablo Sanchez]]
+|{{centrar|1.° - 15.°}}
+|-
+|{{Bandera|tamaño=15px|ARG}} [[Lucas Bovaglio]] 
+|{{centrar|16.° en adelante}}
+|- 
+|rowspan=2|Deportes Copiapó
+|{{Bandera|tamaño=15px|CHI}} [[Ivo Basay]] 
+|{{centrar|1.° - 23.°}}
+|- 
+|{{Bandera|tamaño=15px|ARG}} [[Hernan Caputto]]
+|{{centrar|24.° en adelante}}
+|- 
+|rowspan=2|Unión Española
+|{{Bandera|tamaño=15px|CHI}} [[Miguel Ponce]] 
+|{{centrar|1.° - 23.°}}
+|- 
+|{{Bandera|tamaño=15px|CHI}} [[José Luis Sierra Pando|José Sierra]] 
+|{{centrar|24.° en adelante}}
+|- 
+|rowspan=2|Coquimbo Unido
+|{{Bandera|tamaño=15px|CHI}} [[Fernando Díaz (entrenador)|Fernando Díaz]] 
+|{{centrar|1.° - 27.°}}
+|- 
+|{{Bandera|tamaño=15px|CHI}} [[Esteban González Herrera|Esteban González]]
+|{{centrar|28.° en adelante}}
+|}
+
+== Regla del Sub-21 ==
+Los jugadores nacidos a partir del 1 de enero de 2005, sumarán el doble de lo realmente disputado
+{| class="wikitable col1izq" style="background:whitesmoke; white-space:nowrap; font-size:90%; margin:auto; width:750px; text-align:center;"
+|- 
+!style=min-width:12em| Equipo
+!style=min-width:04em| {{abbr|Req|Minutaje Requeridos}}
+!style=min-width:04em| {{abbr|Dis|Minutaje Disputados}}
+!style=min-width:04em| {{abbr|Pen|Minutaje Pendiente}}
+!style=min-width:04em| {{abbr|%|Porcentaje}}
+
+|- bgcolor=#DDEEFF
+|align=left |Audax Italiano
+|1.890
+|2.006
+|0
+|106,13%
+|- bgcolor=#DDEEFF
+|align=left |Cobreloa
+|1.890
+|1.912
+|0
+|101,16%
+|- bgcolor=#DDEEFF
+|align=left |Cobresal
+|1.890
+|1.941
+|0
+|102,69%
+|- bgcolor=#DDEEFF
+|align=left |Colo-Colo
+|1.890
+|1.968
+|0
+|104,12%
+|- bgcolor=#DDEEFF
+|align=left |Coquimbo Unido
+|1.890
+|1.968
+|0
+|104,12%
+|- bgcolor=#DDEEFF
+|align=left |Deportes Copiapó
+|1.890
+|1.898
+|0
+|100,42%
+|- bgcolor=#DDEEFF
+|align=left |Deportes Iquique
+|1.890
+|1.970
+|0
+|104,23%
+|- bgcolor=#DDEEFF
+|align=left |Everton
+|1.890
+|1.927
+|0
+|101,95%
+|- bgcolor=#DDEEFF
+|align=left |Huachipato
+|1.890
+|1.990
+|0
+|105,29%
+|- bgcolor=#DDEEFF
+|align=left |Ñublense
+|1.890
+|1.954
+|0
+|103,38%
+|- bgcolor=#DDEEFF
+|align=left |O'Higgins
+|1.890
+|2.325
+|0
+|123,01%
+|- bgcolor=#DDEEFF
+|align=left |Palestino
+|1.890
+|2.290
+|0
+|121,16%
+|- bgcolor=#DDEEFF
+|align=left |Unión Española
+|1.890
+|2.441
+|0
+|129,15%
+|- bgcolor=#DDEEFF
+|align=left |Unión La Calera
+|1.890
+|1.935
+|0
+|102,38%
+|- bgcolor=#DDEEFF
+|align=left |Universidad Católica
+|1.890
+|2.261
+|0
+|119,62%
+|- bgcolor=#DDEEFF
+|align=left |Universidad de Chile
+|1.890
+|2.430
+|0
+|128,57%
+|}
+
+== Notas ==
+{{listaref|group="n."}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+* [https://campeonatochileno.cl/estadisticas Página del Campeonato Chileno]
+* [https://es.soccerway.com/national/chile/primera-division/2024/regular-season/r80054/ Primera División de Chile 2024 Soccerway]
+
+== Véase también ==
+
+* [[Temporada 2024 del fútbol chileno|Temporada 2024 - Chile]]
+* [[Anexo:Transferencias de la Primera División de Chile 2024|Mercado de Pases 2024]]
+* [[Primera B de Chile 2024|Primera B 2024]]
+* [[Segunda División Profesional de Chile 2024|Segunda División Profesional 2024]]
+* [[Tercera División A de Chile 2024|Tercera División A 2024]]
+* [[Tercera División B de Chile 2024|Tercera División B 2024]]
+* [[Copa Chile 2024]]
+* [[Supercopa de Chile 2024|Supercopa 2024]]
+* [[Asociación Nacional de Fútbol Profesional de Chile|ANFP]]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 2023|Primera División 2023]]
+enero - noviembre de 2023
+| título = Campeonato oficial de [[Primera División de Chile|Primera División]] de fútbol en Chile
+''Primera División 2024''
+| período = febrero -  noviembre de 2024
+| sucesor = [[Primera División de Chile 2025|Primera División 2025]]
+enero - diciembre de 2025
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|2024]]
+[[Categoría:Fútbol en 2024]]
+[[Categoría:Temporada 2024 de fútbol en Chile]]

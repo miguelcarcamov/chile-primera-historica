@@ -1,0 +1,319 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1951
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Unión Española, Estadio, 1951-08-04 (429).jpg
+|imagen_pie = Unión Española, campeón de la Primera División 1951
+|fecha de inicio = {{fecha|28|4|1951}}
+|fecha de cierre = {{fecha|13|12|1951}}
+|edición = 19.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Unión Española]]''' (2)
+|subcampeón = [[Audax Italiano]]
+|participantes = 12 equipos
+|goles = 634 {{small|(3,89 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[Carlos Tello Vergara|Carlos Tello]] ([[Audax Italiano]]) (24 goles)
+|anterior = [[Primera División de Chile 1950|1950]]
+|actual = 1951
+|siguiente = [[Primera División de Chile 1952|1952]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1951''' fue la 19.º edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 28 de abril y terminó el 13 de diciembre de 1951.
+
+Contó con la participación de doce equipos, que disputaron el torneo en dos etapas, cada una de ellas jugadas con un [[sistema de todos contra todos]]. En la primera etapa, de dos rondas, los primeros seis clubes clasificaron a la liguilla por el campeonato, mientras que el resto de los equipos jugaron la liguilla por el descenso. Los resultados de la segunda etapa, jugada en una ronda, fueron agregados a los de la primera, para definir la posición final.
+
+El campeón del torneo fue [[Unión Española]], que logró su segundo título de la categoría.<ref>{{cita noticia|título=Unión Española, campeón de 1951|url=https://arpa.udp.cl/index.php/la-nacion-14-de-diciembre-de-1951|fechaacceso=21 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=14 de diciembre de 1951|páginas=1, 16}}</ref>
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg}} [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Primera etapa ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile51.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=13|empates_AUD=4|perdidos_AUD=5|gf_AUD=44|gc_AUD=29
+|ganados_COL=11|empates_COL=6|perdidos_COL=5|gf_COL=45|gc_COL=35
+|ganados_EVE=12|empates_EVE=5|perdidos_EVE=5|gf_EVE=54|gc_EVE=36
+|ganados_FER=4|empates_FER=3|perdidos_FER=15|gf_FER=33|gc_FER=65
+|ganados_GRE=4|empates_GRE=3|perdidos_GRE=15|gf_GRE=30|gc_GRE=60
+|ganados_IBE=9|empates_IBE=2|perdidos_IBE=11|gf_IBE=44|gc_IBE=43
+|ganados_MAG=5|empates_MAG=5|perdidos_MAG=12|gf_MAG=37|gc_MAG=57
+|ganados_SMO=11|empates_SMO=4|perdidos_SMO=7|gf_SMO=50|gc_SMO=30
+|ganados_SWA=6|empates_SWA=6|perdidos_SWA=10|gf_SWA=35|gc_SWA=39
+|ganados_UCA=9|empates_UCA=6|perdidos_UCA=7|gf_UCA=46|gc_UCA=34
+|ganados_UCH=8|empates_UCH=9|perdidos_UCH=5|gf_UCH=33|gc_UCH=32
+|ganados_UNI=11|empates_UNI=5|perdidos_UNI=6|gf_UNI=53|gc_UNI=44
+
+|orden_equipo= AUD, EVE, COL, UNI, SMO, UCH, UCA, IBE, SWA, MAG, FER, GRE
+
+|encabezado_notas=Clasificación
+|color_C=verde3 |texto_C=[[#Liguilla por el campeonato|Liguilla por el campeonato]]
+|color_D=rojo2 |texto_D=[[#Liguilla por el descenso|Liguilla por el descenso]]
+
+|resultado1=C|resultado2=C|resultado3=C|resultado4=C|resultado5=C|resultado6=C
+|resultado7=D|resultado8=D|resultado9=D|resultado10=D|resultado11=D|resultado12=D
+}}
+
+== Liguilla por el campeonato ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile51.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=3|empates_AUD=0|perdidos_AUD=2|gf_AUD=11|gc_AUD=13
+|ganados_COL=2|empates_COL=0|perdidos_COL=3|gf_COL=7|gc_COL=7
+|ganados_EVE=1|empates_EVE=0|perdidos_EVE=4|gf_EVE=9|gc_EVE=14
+|ganados_SMO=2|empates_SMO=0|perdidos_SMO=3|gf_SMO=11|gc_SMO=12
+|ganados_UCH=2|empates_UCH=1|perdidos_UCH=2|gf_UCH=5|gc_UCH=6
+|ganados_UNI=4|empates_UNI=1|perdidos_UNI=0|gf_UNI=19|gc_UNI=10
+
+|orden_equipo= UNI, AUD, UCH, COL, SMO, EVE
+}}
+
+=== Tabla agregada ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile51.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=16|empates_AUD=4|perdidos_AUD=7|gf_AUD=55|gc_AUD=42
+|ganados_COL=13|empates_COL=6|perdidos_COL=8|gf_COL=52|gc_COL=42
+|ganados_EVE=13|empates_EVE=5|perdidos_EVE=9|gf_EVE=63|gc_EVE=50
+|ganados_SMO=13|empates_SMO=4|perdidos_SMO=10|gf_SMO=61|gc_SMO=42
+|ganados_UCH=10|empates_UCH=10|perdidos_UCH=7|gf_UCH=38|gc_UCH=38
+|ganados_UNI=15|empates_UNI=6|perdidos_UNI=6|gf_UNI=72|gc_UNI=54
+
+|orden_equipo= UNI, AUD, COL, EVE, SMO, UCH
+
+|encabezado_notas=Clasificación
+|color_F=#FFFFBB|texto_F=[[#Final por el campeonato|Final por el campeonato]]
+
+|resultado1=F|resultado2=F
+}}
+
+=== Final por el campeonato ===
+{{Ficha partido de fútbol
+|NOMBRE LOCAL = {{tc negro|Unión Española}}
+|NOMBRE VISITA = {{tc negro|Audax Italiano La Florida|Audax Italiano}}
+|RESULTADO LOCAL = 1
+|RESULTADO VISITA = 0
+|BANDERA LOCAL = 600px solid HEX-FF0000.svg
+|BANDERA VISITA = 600px Verde e Bianco.svg
+|JORNADA = 
+|LUGAR = {{tc negro|Estadio Nacional de Chile|Estadio Nacional}}, {{tc negro|Santiago de Chile|Santiago}}
+|FECHA = 13 de diciembre de 1951
+|ASISTENTES = 41&nbsp;877<ref>{{cita noticia|título=De tablón a tablón|publicación=[[Estadio (Chile)|Estadio]]|fecha=20 de enero de 1951|número=401|páginas=26-27}}</ref>
+|ARBITRO CENTRAL = {{Bandera|tamaño=15px|Escocia}} William Crawford
+|REPORTE =
+|TACTICA LOCAL = 2-3-5
+|NUM LOCAL 1 = &nbsp;
+|JUGADOR LOCAL 1 = {{Bandera|tamaño=15px|Chile}} [[Hernán Fernández]]
+|NUM LOCAL 2 = &nbsp;
+|JUGADOR LOCAL 2 = {{Bandera|tamaño=15px|Chile}} [[Américo Azares]]
+|NUM LOCAL 3 = &nbsp;
+|JUGADOR LOCAL 3 = {{Bandera|tamaño=15px|Argentina|alt}} [[Isaac Fernández]]
+|NUM LOCAL 4 = &nbsp;
+|JUGADOR LOCAL 4 = {{Bandera|tamaño=15px|Chile}} [[Jorge Ibáñez (futbolista)|Jorge Ibáñez]]
+|NUM LOCAL 5 = &nbsp;
+|JUGADOR LOCAL 5 = {{Bandera|tamaño=15px|Chile}} [[Carlos Rodolfo Rojas|Carlos Rojas]]
+|NUM LOCAL 6 = &nbsp;
+|JUGADOR LOCAL 6 = {{Bandera|tamaño=15px|Chile}} [[Valentín Beperet]]
+|NUM LOCAL 7 = &nbsp;
+|JUGADOR LOCAL 7 = {{Bandera|tamaño=15px|Chile}} [[Claudio Río]]
+|NUM LOCAL 8 = &nbsp;
+|JUGADOR LOCAL 8 = {{Bandera|tamaño=15px|Chile}} [[Mario Lorca (futbolista)|Mario Lorca]]
+|NUM LOCAL 9 = &nbsp;
+|JUGADOR LOCAL 9 = {{Bandera|tamaño=15px|Chile}} [[Atilio Cremaschi]]
+|NUM LOCAL 10 = &nbsp;
+|JUGADOR LOCAL 10 = {{Bandera|tamaño=15px|Chile}} [[Pedro Hugo López]]
+|NUM LOCAL 11 = &nbsp;
+|JUGADOR LOCAL 11 = {{Bandera|tamaño=15px|Chile}} [[Raúl Cárcamo]]
+|D.T. LOCAL = {{Bandera|tamaño=15px|España|1945}} [[Isidro Lángara]]
+|TACTICA VISITA = 2-3-5
+|NUM VISITA 1 = &nbsp;
+|JUGADOR VISITA 1 = {{Bandera|tamaño=15px|Chile}} [[Daniel Chirinos]]
+|NUM VISITA 2 = &nbsp;
+|JUGADOR VISITA 2 = {{Bandera|tamaño=15px|Chile}} [[Alfredo Olivos]]
+|NUM VISITA 3 = &nbsp;
+|JUGADOR VISITA 3 = {{Bandera|tamaño=15px|Chile}} [[Néstor Bello]]
+|NUM VISITA 4 = &nbsp;
+|JUGADOR VISITA 4 = {{Bandera|tamaño=15px|Chile}} [[Adelmo Yori]]
+|NUM VISITA 5 = &nbsp;
+|JUGADOR VISITA 5 = {{Bandera|tamaño=15px|Chile}} [[Ramiro Cortés (futbolista)|Ramiro Cortés]]
+|NUM VISITA 6 = &nbsp;
+|JUGADOR VISITA 6 = {{Bandera|tamaño=15px|Chile}} [[Luis Vera Avendaño|Luis Vera]]
+|NUM VISITA 7 = &nbsp;
+|JUGADOR VISITA 7 = {{Bandera|tamaño=15px|Chile}} [[Luis Martínez (futbolista)|Luis Martínez]]
+|NUM VISITA 8 = &nbsp;
+|JUGADOR VISITA 8 = {{Bandera|tamaño=15px|Chile}} [[Sergio Espinoza]]
+|NUM VISITA 9 = &nbsp;
+|JUGADOR VISITA 9 = {{Bandera|tamaño=15px|Chile}} [[Osvaldo Valenzuela]]
+|NUM VISITA 10 = &nbsp;
+|JUGADOR VISITA 10 = {{Bandera|tamaño=15px|Chile}} [[Carlos Tello (futbolista)|Carlos Tello]]
+|NUM VISITA 11 = &nbsp;
+|JUGADOR VISITA 11 = {{Bandera|tamaño=15px|Chile}} [[Óscar Carrasco (futbolista)|Óscar Carrasco]]
+|D.T. VISITA = {{Bandera|tamaño=15px|Hungría|1949}} [[Ladislao Pakozdi]]
+|MIN GOLES LOCAL = {{penalti|74}}
+|GOLES LOCAL = Mario Lorca
+|RESULTADO GOLES LOCAL = 1:0
+|MIN GOLES VISITA = 
+|GOLES VISITA = 
+|RESULTADO GOLES VISITA = 
+|MIN TARJETAS ROJAS VISITA = [[Archivo:No sign.svg|10px]] 74'
+|TARJETAS ROJAS VISITA = Adelmo Yori
+|LOCAL patrón_izq = |LOCAL patrón_cuerpo = _cuellov |LOCAL patrón_der = 
+|LOCAL patrón_pan = |LOCAL patrón_med = _bajonegro |LOCAL tipo cuerpo = svg |LOCAL tipo med = svg
+|LOCAL izquierdo = D40000 |LOCAL cuerpo = D40000 |LOCAL derecho = D40000 |LOCAL shorts = FFFFFF |LOCAL medias = D40000
+|VISITA patrón_izq = |VISITA patrón_cuerpo = _cuello |VISITA patrón_der =  
+|VISITA patrón_pan = |VISITA patrón_med = _audax1951h |VISITA tipo cuerpo = svg |VISITA tipo med = svg
+|VISITA izquierdo = 006600 |VISITA cuerpo = 006600 |VISITA derecho = 006600 |VISITA shorts = FFFFFF |VISITA medias = 777777
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px solid HEX-FF0000.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Unión Española]]'''
+|-
+|align=center|'''{{Ord|2.|do}} título'''
+|}
+
+== Liguilla por el descenso ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile51.html RSSSF]
+|puntos_ganado=2
+
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+
+|ganados_FER=2|empates_FER=0|perdidos_FER=3|gf_FER=11|gc_FER=13
+|ganados_GRE=4|empates_GRE=0|perdidos_GRE=1|gf_GRE=13|gc_GRE=7
+|ganados_IBE=1|empates_IBE=1|perdidos_IBE=3|gf_IBE=12|gc_IBE=14
+|ganados_MAG=3|empates_MAG=1|perdidos_MAG=1|gf_MAG=11|gc_MAG=8
+|ganados_SWA=2|empates_SWA=2|perdidos_SWA=1|gf_SWA=7|gc_SWA=7
+|ganados_UCA=1|empates_UCA=0|perdidos_UCA=4|gf_UCA=13|gc_UCA=18
+
+|orden_equipo= GRE, MAG, SWA, FER, IBE, UCA
+}}
+
+=== Tabla agregada ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile51.html RSSSF]
+|puntos_ganado=2
+
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+
+|ganados_FER=6|empates_FER=3|perdidos_FER=18|gf_FER=44|gc_FER=78
+|ganados_GRE=8|empates_GRE=3|perdidos_GRE=16|gf_GRE=43|gc_GRE=67
+|ganados_IBE=10|empates_IBE=3|perdidos_IBE=14|gf_IBE=56|gc_IBE=57
+|ganados_MAG=8|empates_MAG=6|perdidos_MAG=13|gf_MAG=48|gc_MAG=65
+|ganados_SWA=8|empates_SWA=8|perdidos_SWA=11|gf_SWA=42|gc_SWA=46
+|ganados_UCA=10|empates_UCA=6|perdidos_UCA=11|gf_UCA=59|gc_UCA=52
+
+|orden_equipo= UCA, SWA, IBE, MAG, GRE, FER
+
+|color_D=amarillo3|texto_D=Descenso suspendido
+
+|resultado6=D
+}}
+
+== Véase también ==
+* [[División de Honor Amateur 1951]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile51.html RSSSF Chile 1951]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1950|1950]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1951
+| sucesor = [[Primera División de Chile 1952|1952]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1951]]
+[[Categoría:Temporada 1951 de fútbol en Chile|1]]

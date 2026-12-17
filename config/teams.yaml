@@ -1,0 +1,30 @@
+# Manual decisions about club identity. Keys are English Wikipedia article titles
+# (after redirects) or team_id slugs.
+#
+# merge: treat article A as the same club as article B. Use ONLY when the two
+#        articles describe the same legal/sporting entity. Historical mergers
+#        (e.g. Green Cross + Deportes Temuco in 1965) are a historiographic choice:
+#        keep them separate here and merge in your analysis if you need to.
+merge: {}
+
+# Display names used on the site. Anything not listed falls back to the most
+# common label used on Wikipedia.
+short_names:
+  Colo-Colo: Colo-Colo
+  Club Universidad de Chile: Universidad de Chile
+  Club Deportivo Universidad Católica: Universidad Católica
+  Everton de Viña del Mar: Everton
+  Santiago Wanderers: Santiago Wanderers
+  Unión Española: Unión Española
+  Audax Italiano: Audax Italiano
+  Club Deportivo Palestino: Palestino
+  Cobreloa: Cobreloa
+  O'Higgins F.C.: O'Higgins
+  Huachipato: Huachipato
+  C.D. Universidad de Concepción: Universidad de Concepción
+  Deportes Magallanes: Magallanes
+  C.D. Antofagasta: Deportes Antofagasta
+  San Luis de Quillota: San Luis
+
+# Team names that appear without a wikilink and need a fixed article title.
+unlinked_labels: {}

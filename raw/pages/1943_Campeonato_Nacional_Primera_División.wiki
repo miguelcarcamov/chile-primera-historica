@@ -1,0 +1,208 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 21 May 1943 – 20 November 1943
+|champions=[[Unión Española]] (1st title)
+|relegated=
+|matches=90
+|goals=387
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= Luis Machuca<br />[[Víctor Mancilla]]<br />(17 goals)
+|biggest_home_win= 
+|biggest_away_win= {{nowrap|[[Santiago National]] 2–8 [[Colo-Colo]]<br />(20 June)}}
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=422,033
+|average_attendance=4,689
+|prev_season=[[1942 Primera División de Chile|1942]]
+|next_season=[[1944 Primera División de Chile|1944]]
+}}
+The '''1943 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 11th season. [[Unión Española]] was the tournament’s champion, winning its first title.<ref>{{cite web |url =https://www.historiasdelfutbol.com/archivos/1943-el-primer-grito-de-campeon-de-union-espanola |archive-url =https://web.archive.org/web/20180301104115/https://www.historiasdelfutbol.com/archivos/1943-el-primer-grito-de-campeon-de-union-espanola |url-status =usurped |archive-date =2018-03-01 |title = 1943, el primer grito de campeón de Unión Española | publisher = Historias del Fútbol | access-date = 28 February 2018}}</ref>
+
+[[File:Unión Española, Estadio, 1943-07-30 (49).jpg|thumb|Unión Española's 1943 champion team]]
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNA]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|1–3
+|0–2
+|3–4
+|1–1
+|2–1
+|4–1
+|2–0
+|1–1
+|0–3
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|4–3
+|bgcolor="#CCCCCC"|
+|0–0
+|2–5
+|2–2
+|4–3
+|3–0
+|2–2
+|0–2
+|1–1
+|-
+!<small>[[Colo-Colo]]</small>
+|2–0
+|0–3
+|bgcolor="#CCCCCC"|
+|3–0
+|1–2
+|7–1
+|4–3
+|1–2
+|7–1
+|2–0
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|5–4
+|3–2
+|3–4
+|bgcolor="#CCCCCC"|
+|3–2
+|2–3
+|2–1
+|2–2
+|3–2
+|2–3
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|2–0
+|3–1
+|1–4
+|5–3
+|bgcolor="#CCCCCC"|
+|4–2
+|3–0
+|1–1
+|0–1
+|4–2
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|1–3
+|2–1
+|2–0
+|4–3
+|2–7
+|bgcolor="#CCCCCC"|
+|2–2
+|2–4
+|4–5
+|4–0
+|-
+!<small>[[Santiago National|S. National]]</small>
+|1–1
+|4–2
+|2–8
+|2–3
+|2–4
+|3–6
+|bgcolor="#CCCCCC"|
+|2–3
+|2–1
+|1–4
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|2–2
+|3–1
+|2–2
+|3–1
+|2–1
+|2–2
+|1–0
+|bgcolor="#CCCCCC"|
+|3–2
+|1–1
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|2–2
+|3–0
+|3–3
+|5–3
+|2–2
+|1–3
+|2–1
+|1–5
+|bgcolor="#CCCCCC"|
+|1–1
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|0–0
+|2–5
+|1–1
+|1–4
+|0–3
+|1–1
+|2–1
+|1–1
+|1–2
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team4=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team5=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team6=SMO|name_SMO=[[Santiago Morning]]
+|team7=BAD|name_BAD=[[Bádminton F.C.|Badminton]]
+|team8=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team9=AUD|name_AUD=[[Audax Italiano]]
+|team10=SNA|name_SNA=[[Santiago National]]
+|win_UES=9|draw_UES=8|loss_UES=1|gf_UES=39|ga_UES=26
+|win_COL=10|draw_COL=4|loss_COL=4|gf_COL=51|ga_COL=26
+|win_MAG=10|draw_MAG=4|loss_MAG=4|gf_MAG=47|ga_MAG=29
+|win_GCR=9|draw_GCR=1|loss_GCR=8|gf_GCR=51|ga_GCR=51
+|win_UCA=7|draw_UCA=5|loss_UCA=6|gf_UCA=37|ga_UCA=41
+|win_SMO=7|draw_SMO=3|loss_SMO=8|gf_SMO=45|ga_SMO=51
+|win_BAD=6|draw_BAD=4|loss_BAD=8|gf_BAD=36|ga_BAD=39
+|win_UCH=4|draw_UCH=7|loss_UCH=7|gf_UCH=24|ga_UCH=34
+|win_AUD=4|draw_AUD=6|loss_AUD=8|gf_AUD=29|ga_AUD=35
+|win_SNA=2|draw_SNA=2|loss_SNA=14|gf_SNA=28|ga_SNA=55
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1943 champions|<br>[[Unión Española]]|1st}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} Luis Machuca||[[Unión Española]]||'''17'''
+|-
+||{{flagicon|CHI}} [[Víctor Mancilla]]||[[Club Deportivo Universidad Católica|Universidad Católica]]||'''17'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile43.html RSSSF Chile 1943]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1943 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1943 in Chilean football|Primera]]
+[[Category:1943 in South American football leagues|Chile]]

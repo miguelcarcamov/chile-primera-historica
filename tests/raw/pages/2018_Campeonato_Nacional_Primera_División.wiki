@@ -1,0 +1,28 @@
+Excerpt of the 2018 page, reduced to 3 teams (real module syntax, synthetic numbers).
+
+==Standings==
+<onlyinclude>{{#invoke:Sports table|main|style=football
+|update=complete
+|team1=UC |team2=CC |team3=UCH
+|win_UC=2|draw_UC=1|loss_UC=1|gf_UC=4|ga_UC=2|status_UC=C
+|win_CC=1|draw_CC=2|loss_CC=1|gf_CC=3|ga_CC=3
+|win_UCH=1|draw_UCH=1|loss_UCH=2|gf_UCH=3|ga_UCH=5|adjust_points_UCH=-3
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_CC=[[Colo-Colo]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:Sports results|main
+|update=complete
+|team1=CC |team2=UC |team3=UCH
+|name_CC=[[Colo-Colo]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH={{nowrap|[[Club Universidad de Chile|Universidad de Chile]]}}
+|match_CC_UC=[[Colo Colo–Universidad Católica rivalry|1–0]]
+|match_CC_UCH=[[Chilean football derby|1–1]]
+|match_UC_CC=1–0
+|match_UC_UCH=[[Clásico Universitario|2–0]]
+|match_UCH_CC=1–1
+|match_UCH_UC=2–1
+}}

@@ -1,0 +1,145 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|image = Colo-Colo en 1937, Estadio, 1944-12-15 (85).jpg
+|caption = Colo-Colo, champions
+|dates= 23 May 1937 – 28 November 1937
+|champions=[[Colo-Colo]] (1st title)
+|relegated=
+|matches=42
+|goals=227
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= [[Hernán Bolaños]]<br />(16 goals)
+|biggest_home_win= 
+|biggest_away_win= 
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=104,993
+|average_attendance=2,499
+|prev_season=[[1936 Primera División de Chile|1936]]
+|next_season=[[1938 Primera División de Chile|1938]]
+}}
+The '''1937 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 5th season. [[Colo-Colo]] were the champions, achieving their first ever title.<ref>{{cite web |url =http://www.colocolo.cl/historicos/a1937/ |title = 1937: Campeones Invictos | publisher = Colocolo.cl | access-date = 28 January 2018}}</ref><ref>{{cite web |url =http://www.goal.com/es-cl/noticias/las-31-estrellas-de-colo-colo/1jn5rinbxe0s9z5uv4q5w3dzl |title = Las 31 estrellas de Colo Colo | publisher = [[Goal.com]] | access-date = 28 January 2018}}</ref>
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|3–3
+|2–4
+|3–5
+|2–3
+|3–2
+|4–3
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|3–5
+|bgcolor="#CCCCCC"|
+|2–7
+|3–5
+|1–4
+|2–3
+|3–4<ref name="x">Awarded to Bádminton</ref>
+|-
+!<small>[[Colo-Colo]]</small>
+|7–2
+|3–3
+|bgcolor="#CCCCCC"|
+|3–3
+|5–2
+|2–0
+|3–1
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|1–1
+|6–6
+|1–3
+|bgcolor="#CCCCCC"|
+|5–6
+|1–2
+|1–2<ref name="y">Awarded to Magallanes</ref>
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|2–5
+|5–1
+|3–3
+|6–5
+|bgcolor="#CCCCCC"|
+|1–2
+|7–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|1–2
+|4–3
+|1–2
+|1–1
+|3–1
+|bgcolor="#CCCCCC"|
+|2–1
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|0–1
+|0–1
+|0–5
+|2–5
+|0–4
+|2–1<ref name="z">Awarded to U. Española</ref>
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+|use_goal_ratio=y
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team3=UES|name_UES=[[Unión Española]]
+|team4=SMO|name_SMO=[[Santiago Morning]]
+|team5=AUD|name_AUD=[[Audax Italiano]]
+|team6=BAD|name_BAD=[[Badminton F.C.|Badminton]]
+|team7=SWA|name_SWA=[[Santiago Wanderers]]
+|win_COL=9|draw_COL=3|loss_COL=0|gf_COL=47|ga_COL=20
+|win_MAG=7|draw_MAG=2|loss_MAG=3|gf_MAG=38|ga_MAG=32
+|win_UES=8|draw_UES=0|loss_UES=4|gf_UES=22|ga_UES=21
+|win_SMO=6|draw_SMO=1|loss_SMO=5|gf_SMO=39|ga_SMO=34
+|win_AUD=5|draw_AUD=2|loss_AUD=5|gf_AUD=33|ga_AUD=35
+|win_BAD=2|draw_BAD=2|loss_BAD=8|gf_BAD=31|ga_BAD=49
+|win_SWA=0|draw_SWA=0|loss_SWA=12|gf_SWA=18|ga_SWA=37
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1937 champions|[[Colo-Colo]]|1st}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|Costa Rica}} [[Hernán Bolaños]]||[[Audax Italiano]]||'''16'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile37.html RSSSF Chile 1937]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1937 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1937 in Chilean football|Primera]]
+[[Category:1937 in South American football leagues|Chile]]

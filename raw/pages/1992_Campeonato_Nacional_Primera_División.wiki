@@ -1,0 +1,569 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] Copa Banco del Estado
+|dates=30 May – 19 December 1992
+|champions=[[Cobreloa]] (5th title)
+|relegated=[[Fernández Vial]]<br />[[Huachipato]]
+|matches=240
+|goals=684
+|continental_cup1=[[1993 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Cobreloa]]<br />[[Club Deportivo Universidad Católica|Universidad Católica]] (Liguilla winners)
+|top_goalscorer=[[Aníbal González (footballer, born 1964)|Aníbal González]]<br />(24 goals)
+|biggest_home_win= {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]] 7–0 [[Coquimbo Unido]]<br />(14 November)}} 
+|biggest_away_win= 
+|highest_attendance= 69,305 {{nowrap|[[Colo-Colo]] 1–1 [[Club Universidad de Chile|Universidad de Chile]]<br />(25 October)}} 
+|lowest_attendance=
+|total_attendance=2,045,360
+|average_attendance=8,522
+|prev_season=[[1991 Primera División de Chile|1991]]
+|next_season=[[1993 Primera División de Chile|1993]]
+}}
+
+The 1992 Campeonato Nacional, known as '''Campeonato Nacional Copa [[Banco del Estado de Chile|Banco del Estado]] 1992''' for sponsorship purposes, was the 60th season of top-flight football in Chile. [[Cobreloa]] won fifth title following a 3–2 home win against [[Fernández Vial]] on 13 December. [[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the next [[1993 Copa Libertadores|Copa Libertadores]] as Liguilla winners.
+
+==Final table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=CLO|name_CLO=[[Cobreloa]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team4=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=UES|name_UES=[[Unión Española]]
+|team6=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team7=DAN|name_DAN=[[Deportes Antofagasta]]
+|team8=DTE|name_DTE=[[Deportes Temuco]]
+|team9=DLS|name_DLS=[[Deportes La Serena]]
+|team10=COQ|name_COQ=[[Coquimbo Unido]]
+|team11=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team12=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team13=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team14=CSA|name_CSA=[[Cobresal]]
+|team15=FVI|name_FVI=[[Fernández Vial]]
+|team16=HUA|name_HUA=[[Huachipato]]
+|win_CLO=17|draw_CLO=10|loss_CLO=3|gf_CLO=56|ga_CLO=31
+|win_COL=18|draw_COL=6|loss_COL=6|gf_COL=68|ga_COL=36
+|win_UCA=16|draw_UCA=9|loss_UCA=5|gf_UCA=67|ga_UCA=29
+|win_UCH=12|draw_UCH=10|loss_UCH=8|gf_UCH=38|ga_UCH=29
+|win_UES=14|draw_UES=4|loss_UES=12|gf_UES=50|ga_UES=46
+|win_OHI=11|draw_OHI=7|loss_OHI=12|gf_OHI=45|ga_OHI=43
+|win_DAN=10|draw_DAN=9|loss_DAN=11|gf_DAN=34|ga_DAN=35
+|win_DTE=8|draw_DTE=12|loss_DTE=10|gf_DTE=35|ga_DTE=40
+|win_DLS=9|draw_DLS=9|loss_DLS=12|gf_DLS=30|ga_DLS=35
+|win_COQ=9|draw_COQ=9|loss_COQ=12|gf_COQ=41|ga_COQ=53
+|win_DCO=9|draw_DCO=9|loss_DCO=12|gf_DCO=35|ga_DCO=47
+|win_PAL=10|draw_PAL=7|loss_PAL=13|gf_PAL=44|ga_PAL=61
+|win_EVE=9|draw_EVE=8|loss_EVE=13|gf_EVE=43|ga_EVE=47
+|win_CSA=9|draw_CSA=7|loss_CSA=14|gf_CSA=35|ga_CSA=46
+|win_FVI=5|draw_FVI=14|loss_FVI=11|gf_FVI=29|ga_FVI=39
+|win_HUA=6|draw_HUA=6|loss_HUA=18|gf_HUA=34|ga_HUA=67
+
+|col_C=#ffd700|text_C=Champions and qualified for the [[1993 Copa Libertadores]]
+|result1=C
+|col_LPCL=#ACE1AF|text_LPCL=Qualified for the Liguilla Pre-Copa Libertadores
+|result2=LPCL|result3=LPCL|result4=LPCL|result5=LPCL|result6=LPCL|result7=LPCL
+|col_RP=#FFCCCC|text_RP=Promotion/relegation Liguilla
+|result13=RP|result14=RP
+|col_R=#F08080|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R
+|update=complete|source= [https://web.archive.org/web/20190826161812/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201992/Campeonato%20Nacional%201992.htm Solofutbol.cl]
+}}
+
+{{winners||Campeonato Nacional de Chile <br />1992 champion|[[Cobreloa]]|5th}}
+
+==Results==
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DAN|team2=CLO|team3=CSA|team4=COL|team5=DCO
+|team6=COQ|team7=EVE|team8=FVI|team9=HUA|team10=DLS
+|team11=OHI|team12=PAL|team13=DTE|team14=UCA|team15=UCH
+|team16=UES
+
+|name_DAN=[[Deportes Antofagasta|Antofagasta]]
+|match_DAN_CLO=1–3
+|match_DAN_CSA=1–1
+|match_DAN_COL=1–1
+|match_DAN_DCO=3–0
+|match_DAN_COQ=2–1
+|match_DAN_EVE=1–0
+|match_DAN_FVI=1–1
+|match_DAN_HUA=3–0
+|match_DAN_DLS=0–0
+|match_DAN_OHI=1–0
+|match_DAN_PAL=4–0
+|match_DAN_DTE=0–0
+|match_DAN_UCA=2–1
+|match_DAN_UCH=2–3
+|match_DAN_UES=0–2
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_DAN=2–0
+|match_CLO_CSA=4–0
+|match_CLO_COL=1–0
+|match_CLO_DCO=2–1
+|match_CLO_COQ=1–1
+|match_CLO_EVE=1–1
+|match_CLO_FVI=3–2
+|match_CLO_HUA=2–0
+|match_CLO_DLS=1–1
+|match_CLO_OHI=3–1
+|match_CLO_PAL=2–1
+|match_CLO_DTE=4–0
+|match_CLO_UCA=1–1
+|match_CLO_UCH=2–1
+|match_CLO_UES=4–1
+
+|name_CSA=[[Cobresal]]
+|match_CSA_DAN=0–1
+|match_CSA_CLO=1–2
+|match_CSA_COL=2–2
+|match_CSA_DCO=0–1
+|match_CSA_COQ=1–1
+|match_CSA_EVE=2–0
+|match_CSA_FVI=1–0
+|match_CSA_HUA=5–1
+|match_CSA_DLS=1–1
+|match_CSA_OHI=1–2
+|match_CSA_PAL=1–1
+|match_CSA_DTE=0–0
+|match_CSA_UCA=1–4
+|match_CSA_UCH=0–1
+|match_CSA_UES=4–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_DAN=2–0
+|match_COL_CLO=4–2
+|match_COL_CSA=3–0
+|match_COL_DCO=3–0
+|match_COL_COQ=3–2
+|match_COL_EVE=3–0
+|match_COL_FVI=3–0
+|match_COL_HUA=5–1
+|match_COL_DLS=1–0
+|match_COL_OHI=4–3
+|match_COL_PAL=6–0
+|match_COL_DTE=3–2
+|match_COL_UCA=4–2
+|match_COL_UCH=1–1
+|match_COL_UES=1–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_DAN=1–1
+|match_DCO_CLO=2–4
+|match_DCO_CSA=2–1
+|match_DCO_COL=1–4
+|match_DCO_COQ=3–2
+|match_DCO_EVE=1–0
+|match_DCO_FVI=0–0
+|match_DCO_HUA=2–1
+|match_DCO_DLS=2–0
+|match_DCO_OHI=1–2
+|match_DCO_PAL=3–1
+|match_DCO_DTE=0–0
+|match_DCO_UCA=0–1
+|match_DCO_UCH=2–2
+|match_DCO_UES=3–0
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_DAN=1–0
+|match_COQ_CLO=2–3
+|match_COQ_CSA=1–0
+|match_COQ_COL=2–1
+|match_COQ_DCO=1–1
+|match_COQ_EVE=1–1
+|match_COQ_FVI=1–1
+|match_COQ_HUA=4–1
+|match_COQ_DLS=1–0
+|match_COQ_OHI=0–2
+|match_COQ_PAL=4–1
+|match_COQ_DTE=1–1
+|match_COQ_UCA=2–1
+|match_COQ_UCH=2–1
+|match_COQ_UES=4–2
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_DAN=1–3
+|match_EVE_CLO=1–3
+|match_EVE_CSA=6–1
+|match_EVE_COL=4–1
+|match_EVE_DCO=1–1
+|match_EVE_COQ=1–1
+|match_EVE_FVI=3–1
+|match_EVE_HUA=2–0
+|match_EVE_DLS=2–1
+|match_EVE_OHI=0–0
+|match_EVE_PAL=3–2
+|match_EVE_DTE=2–2
+|match_EVE_UCA=3–1
+|match_EVE_UCH=1–2
+|match_EVE_UES=2–1
+
+|name_FVI=[[Fernández Vial|F. Vial]]
+|match_FVI_DAN=0–0
+|match_FVI_CLO=0–0
+|match_FVI_CSA=2–1
+|match_FVI_COL=1–2
+|match_FVI_DCO=2–2
+|match_FVI_COQ=3–1
+|match_FVI_EVE=1–1
+|match_FVI_HUA=3–2
+|match_FVI_DLS=1–1
+|match_FVI_OHI=0–0
+|match_FVI_PAL=0–0
+|match_FVI_DTE=1–1
+|match_FVI_UCA=0–0
+|match_FVI_UCH=1–0
+|match_FVI_UES=1–3
+
+|name_HUA=[[Huachipato]]
+|match_HUA_DAN=1–0
+|match_HUA_CLO=2–2
+|match_HUA_CSA=1–2
+|match_HUA_COL=1–0
+|match_HUA_DCO=3–1
+|match_HUA_COQ=2–2
+|match_HUA_EVE=1–0
+|match_HUA_FVI=1–1
+|match_HUA_DLS=0–2
+|match_HUA_OHI=1–1
+|match_HUA_PAL=3–4
+|match_HUA_DTE=4–3
+|match_HUA_UCA=0–2
+|match_HUA_UCH=2–2
+|match_HUA_UES=1–2
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_DAN=2–1
+|match_DLS_CLO=1–1
+|match_DLS_CSA=1–2
+|match_DLS_COL=2–2
+|match_DLS_DCO=0–1
+|match_DLS_COQ=3–1
+|match_DLS_EVE=1–2
+|match_DLS_FVI=1–0
+|match_DLS_HUA=1–0
+|match_DLS_OHI=1–1
+|match_DLS_PAL=2–2
+|match_DLS_DTE=1–0
+|match_DLS_UCA=1–5
+|match_DLS_UCH=2–0
+|match_DLS_UES=1–0
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_DAN=0–1
+|match_OHI_CLO=0–0
+|match_OHI_CSA=1–2
+|match_OHI_COL=1–0
+|match_OHI_DCO=5–0
+|match_OHI_COQ=4–1
+|match_OHI_EVE=3–1
+|match_OHI_FVI=2–0
+|match_OHI_HUA=2–3
+|match_OHI_DLS=3–1
+|match_OHI_PAL=5–2
+|match_OHI_DTE=2–2
+|match_OHI_UCA=0–5
+|match_OHI_UCH=2–1
+|match_OHI_UES=1–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_DAN=1–1
+|match_PAL_CLO=0–2
+|match_PAL_CSA=2–0
+|match_PAL_COL=1–3
+|match_PAL_DCO=2–1
+|match_PAL_COQ=2–0
+|match_PAL_EVE=2–0
+|match_PAL_FVI=4–3
+|match_PAL_HUA=1–0
+|match_PAL_DLS=0–1
+|match_PAL_OHI=1–1
+|match_PAL_DTE=3–1
+|match_PAL_UCA=0–5
+|match_PAL_UCH=0–0
+|match_PAL_UES=1–3
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_DAN=2–0
+|match_DTE_CLO=4–1
+|match_DTE_CSA=2–3
+|match_DTE_COL=0–0
+|match_DTE_DCO=0–0
+|match_DTE_COQ=2–1
+|match_DTE_EVE=0–0
+|match_DTE_FVI=0–3
+|match_DTE_HUA=1–1
+|match_DTE_DLS=1–0
+|match_DTE_OHI=2–0
+|match_DTE_PAL=2–4
+|match_DTE_UCA=0–0
+|match_DTE_UCH=2–1
+|match_DTE_UES=2–0
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_DAN=5–2
+|match_UCA_CLO=0–0
+|match_UCA_CSA=0–1
+|match_UCA_COL=1–1
+|match_UCA_DCO=2–0
+|match_UCA_COQ=7–0
+|match_UCA_EVE=2–1
+|match_UCA_FVI=1–1
+|match_UCA_HUA=6–0
+|match_UCA_DLS=2–1
+|match_UCA_OHI=4–2
+|match_UCA_PAL=3–2
+|match_UCA_DTE=2–1
+|match_UCA_UCH=0–0
+|match_UCA_UES=2–1
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_DAN=2–0
+|match_UCH_CLO=0–0
+|match_UCH_CSA=2–0
+|match_UCH_COL=2–0
+|match_UCH_DCO=1–1
+|match_UCH_COQ=0–0
+|match_UCH_EVE=3–2
+|match_UCH_FVI=1–0
+|match_UCH_HUA=4–0
+|match_UCH_DLS=1–1
+|match_UCH_OHI=2–0
+|match_UCH_PAL=0–2
+|match_UCH_DTE=2–0
+|match_UCH_UCA=1–1
+|match_UCH_UES=1–0
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_DAN=2–2
+|match_UES_CLO=2–0
+|match_UES_CSA=1–1
+|match_UES_COL=3–5
+|match_UES_DCO=3–2
+|match_UES_COQ=3–0
+|match_UES_EVE=5–2
+|match_UES_FVI=3–0
+|match_UES_HUA=2–1
+|match_UES_DLS=1–0
+|match_UES_OHI=2–0
+|match_UES_PAL=2–2
+|match_UES_DTE=1–2
+|match_UES_UCA=1–1
+|match_UES_UCH=3–1
+
+|update=complete|source= [https://web.archive.org/web/20190826161833/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201992/Resultados.htm Solofutbol.cl]
+}}
+
+==Topscorers==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||1||{{flagicon|CHI}} '''[[Aníbal González (footballer, born 1964)|Aníbal González]]'''||'''[[Colo Colo]]'''||'''24'''
+|-bgcolor="#F0F0F0"
+||2||{{flagicon|ARG}} [[Juan Carlos Almada]]||[[Club Deportivo Universidad Católica|Universidad Católica]]||'''20'''
+|-
+||3||{{flagicon|ARG}} [[Gustavo De Luca]]||[[O'Higgins F.C.|O'Higgins]]||'''18'''
+|-bgcolor="#F0F0F0"
+||4||{{flagicon|PAN}} [[Jorge Dely Valdés]]||[[Unión Española]]||'''13'''
+|-
+||5||{{flagicon|CHI}} [[Marcelo Corrales]]||[[C.D. Palestino|Palestino]]||'''12'''
+|-bgcolor="#F0F0F0"
+|| ||{{flagicon|PAR}} [[José Cardozo]]||[[Club Deportivo Universidad Católica|Universidad Católica]]||'''12'''
+|}
+
+==Liguilla Pre-Copa Libertadores==
+=== Preliminary round ===
+{{TwoLegStart}}
+{{TwoLegResult|'''[[Club Universidad de Chile|Universidad de Chile]]'''*||2–4|'''[[Unión Española]]'''||1–0|1–4}}
+{{TwoLegResult|[[O'Higgins F.C.|O'Higgins]]||4–6 |'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||3–6|1–0}}
+{{TwoLegResult|[[Deportes Antofagasta]]||1–4|'''[[Colo-Colo]]'''||0–3|1–1}}
+{{end}}
+<small>* Qualified as "Best Loser"</small>
+
+{{football box collapsible
+|date =2 January 1993
+|team1 = [[Colo-Colo]]
+|score = 1 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 =[[Hugo Rubio|Rubio]] {{goal|62}}
+|goals2 ={{goal|37}} [[Richard Zambrano|Zambrano]]<br />{{goal|88|pen.}} [[José Luis Sierra (footballer, born 1968)|Sierra]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =39,924
+|referee =E. Gamboa
+}}
+{{football box collapsible
+|date =3 January 1993
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =[[:es:Mariano Puyol|Puyol]] {{goal|11|pen.}}<br />[[:es:Marcelo Jara|Jara]] {{goal|31}}<br />Cofré {{goal|57}}
+|goals2 ={{goal|69}} [[Daniel López (footballer, born 1969)|López]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =56,536
+|referee =E. Marín
+}}
+----
+{{football box collapsible
+|date =6 January 1993
+|team1 = [[Colo-Colo]]
+|score = 2 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =[[Rubén Martínez (footballer, born 1964)|Martínez]] {{goal|8}}<br />[[Héctor Adomaitis|Adomaitis]] {{goal|42|pen.}}
+|goals2 = {{goal|52}} [[Luis Pérez Ramírez|Pérez]] <br />{{goal|65}} [[Jorge Contreras|Contreras]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =49,008
+|referee =C. Robles
+}}
+{{football box collapsible
+|date =7 January 1993
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 =
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =59,236
+|referee =I. Guerrero
+}}
+----
+{{football box collapsible
+|date =10 January 1993
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 =[[Rodrigo Barrera|Barrera]] {{goal|70}}<br />[[Jorge Contreras|Contreras]] {{goal|82|pen.}}
+|goals2 =
+|stadium =[[Estadio Monumental David Arellano|Monumental David Arellano]], [[Santiago]]
+|attendance =15,715 
+|referee =G. Castro
+}}
+{{football box collapsible
+|date =10 January 1993
+|team1 = [[Colo-Colo]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1 =[[Hugo Rubio|Rubio]] {{goal|88}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =72,914
+|referee =H. Silva
+}}
+====Liguilla play-off match====
+{{football box collapsible
+|date =13 January 1993
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 – 3
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =[[:es:Cristián Mora|Mora]] {{goal|12}}
+|goals2 ={{goal|14}}, {{goal|42}}, {{goal|90}} [[Juan Carlos Almada|Almada]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =72,740
+|referee =E. Marín
+}}
+<small>[[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the [[1993 Copa Libertadores]]</small>
+
+==Promotion/relegation Liguilla==
+{{football box collapsible
+|date =26 December 1992
+|team1 = [[Deportes Melipilla]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =4,912
+|referee =J. Torrens
+}}
+{{football box collapsible
+|date =26 December 1992
+|team1 = [[Everton de Viña del Mar|Everton]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Regional Atacama]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =4,912
+|referee =J. Massardo
+}}
+----
+{{football box collapsible
+|date =28 December 1992
+|team1 = [[Deportes Melipilla]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Regional Atacama]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =3,802
+|referee =N. Mondría
+}}
+{{football box collapsible
+|date =28 December 1992
+|team1 = [[Everton de Viña del Mar|Everton]]
+|score = 3 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =3,802
+|referee =S. Vásquez
+}}
+----
+{{football box collapsible
+|date =30 December 1992
+|team1 = [[Regional Atacama]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =2,705
+|referee =V. Ojeda
+}}
+{{football box collapsible
+|date =30 December 1992
+|team1 = [[Everton de Viña del Mar|Everton]]
+|score = 3 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Melipilla]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =2,705
+|referee =S. Toledo
+}}
+<small>[[Everton de Viña del Mar|Everton]] and [[Deportes Melipilla]] play in the 1993 [[Chilean Primera División|Primera División season]]</small>
+
+==See also==
+*[[1992 Copa Chile]]
+
+==Notes==
+{{reflist}}
+
+==References==
+*[https://www.rsssf.org/tablesc/chile92.html RSSSF Page]
+*{{Cite web|archive-url=https://web.archive.org/web/20190503225902/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201992/Campeonato%201992.html|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201992/Campeonato%201992.html|title=CAMPEONATO NACIONAL 1992|website=solofutbol.cl|archive-date=May 3, 2019|access-date=August 18, 2020|language=es}}
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1992 Chilean Primera Division season}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1992 in South American football leagues|Chile]]
+[[Category:1992 in Chilean football]]

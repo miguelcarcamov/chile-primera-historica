@@ -1,0 +1,200 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1957
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Audax Italiano, Estadio, 1957-07-19 (740).jpg
+|imagen_pie = Audax Italiano, campeón de la Primera División 1957
+|fecha de inicio = 
+|fecha de cierre = {{fecha|18|1|1958}}
+|edición = 25.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Audax Italiano]]''' (4)
+|subcampeón = [[Club Universidad de Chile|Universidad de Chile]]
+|participantes = 14 equipos
+|goleador = {{bandera|ARG|alt|tamaño=15px}} [[Gustavo Albella]] ([[Club de Deportes Green Cross|Green Cross]]) (27 goles)
+|descendidos = [[San Luis de Quillota|San Luis]]
+|anterior = [[Primera División de Chile 1956|1956]]
+|actual = 1957
+|siguiente = [[Primera División de Chile 1958|1958]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1957''' fue la 25.º edición de la máxima categoría del [[fútbol]] de [[Chile]].
+
+Fue organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], y contó con la participación de catorce equipos, que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]]. 
+
+El campeón del torneo fue [[Audax Italiano]], que logró su cuarto título de la categoría.<ref>{{cita noticia|título=¡Audax, campeón! 5-4 ganó anoche a Colo Colo|url=https://arpa.udp.cl/index.php/la-nacion-29-de-diciembre-de-1957|fechaacceso=29 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=29 de noviembre de 1957|página=1}}</ref>
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1957|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''14.º'''
+|'''[[Club de Deportes Santiago Morning|Santiago Morning]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1956|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[San Luis de Quillota|San Luis]]
+|[[Quillota]]
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile57.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=15|empates_AUD=4|perdidos_AUD=7|gf_AUD=51|gc_AUD=42
+|ganados_COL=10|empates_COL=5|perdidos_COL=11|gf_COL=60|gc_COL=53
+|ganados_EVE=12|empates_EVE=2|perdidos_EVE=12|gf_EVE=49|gc_EVE=62
+|ganados_FER=8|empates_FER=5|perdidos_FER=13|gf_FER=40|gc_FER=40
+|ganados_GRE=8|empates_GRE=7|perdidos_GRE=11|gf_GRE=58|gc_GRE=58
+|ganados_MAG=10|empates_MAG=5|perdidos_MAG=11|gf_MAG=43|gc_MAG=58
+|ganados_OHI=7|empates_OHI=7|perdidos_OHI=12|gf_OHI=34|gc_OHI=47
+|ganados_PAL=11|empates_PAL=6|perdidos_PAL=9|gf_PAL=68|gc_PAL=54
+|ganados_RAN=11|empates_RAN=4|perdidos_RAN=11|gf_RAN=35|gc_RAN=37
+|ganados_SLU=12|empates_SLU=6|perdidos_SLU=8|gf_SLU=42|gc_SLU=36
+|ganados_SWA=11|empates_SWA=5|perdidos_SWA=10|gf_SWA=43|gc_SWA=37
+|ganados_UCA=8|empates_UCA=5|perdidos_UCA=13|gf_UCA=35|gc_UCA=49
+|ganados_UCH=10|empates_UCH=11|perdidos_UCH=5|gf_UCH=51|gc_UCH=41
+|ganados_UNI=11|empates_UNI=4|perdidos_UNI=11|gf_UNI=54|gc_UNI=49
+
+|orden_equipo= AUD, UCH, PAL, SWA, UNI, RAN, EVE, COL, MAG, GRE, FER, OHI, UCA, SLU
+
+|estado_AUD=C
+|estado_SLU=D
+
+|ajustar_puntos_SLU=-13
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+|color_L=amarillo3|texto_L={{nowrap|[[#Liguilla por el descenso|Liguilla por el descenso]]}}
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1958|Segunda División]]
+
+|resultado1=C|resultado11=L|resultado12=L|resultado13=L|resultado14=D
+
+|hth_SLU=Resta de 13 puntos por mala inscripción de un jugador.
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Verde e Bianco.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Audax Italiano]]'''
+|-
+|align=center|'''{{Ord|4.|to}} título'''
+|}
+
+== Liguilla por el descenso ==
+Debido al triple empate en el puntaje entre los tres últimos equipos, la disputa de una liguilla de descenso fue necesaria para definir el descenso a la [[Liga de Ascenso de Chile|Segunda División]]. [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] quedó en último lugar en esta liguilla, pero debido a la mala inscripción de un jugador por parte de [[San Luis de Quillota|San Luis]] y a la posterior resta de 13 puntos, fue el equipo quillotano el que descendió y Universidad Católica mantuvo la categoría.
+
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile57.html RSSSF]
+|puntos_ganado=2
+
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+
+|ganados_FER=1|empates_FER=0|perdidos_FER=1|gf_FER=4|gc_FER=3
+|ganados_OHI=1|empates_OHI=0|perdidos_OHI=1|gf_OHI=1|gc_OHI=1
+|ganados_UCA=1|empates_UCA=0|perdidos_UCA=1|gf_UCA=3|gc_UCA=4
+
+|orden_equipo= OHI, FER, UCA
+
+|encabezado_notas=Clasificación
+|color_D=amarillo3|texto_D={{nowrap|Descenso suspendido}}
+
+|resultado3=D
+}}
+
+== Véase también ==
+* [[Segunda División de Chile 1957|Segunda División 1957]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile57.html RSSSF Chile 1957]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1956|1956]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1957
+| sucesor = [[Primera División de Chile 1958|1958]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1957]]
+[[Categoría:Temporada 1957 de fútbol en Chile|1]]

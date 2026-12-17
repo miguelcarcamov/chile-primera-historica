@@ -1,0 +1,830 @@
+{{Infobox football league season
+| name             = [[Chilean Primera División|Campeonato Nacional Petrobras]]
+| season           = [[2010 in Chilean football|2010]]
+| champions        = {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]] (10th title)}}
+| relegated        = [[Everton de Viña del Mar|Everton]]<br>[[San Luis de Quillota|San Luis]]
+| matches          = 306
+| goals            = 901
+| continental_cup1 = [[2011 Copa Libertadores]]
+| continental_cup1_qualifiers = {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]]}}<br>[[Colo-Colo]]<br>[[Unión Española]]
+| continental_cup2 = [[2010 Copa Sudamericana]]
+| continental_cup2_qualifiers = [[Colo-Colo]]<br>{{nowrap|[[Club Universidad de Chile|Universidad de Chile]]}}
+| top_goalscorer   = [[Milovan Mirosevic]] (19 goals)
+| biggest_home_win = [[Colo-Colo]] 6–1 [[Deportes La Serena|La Serena]]<br>(March 19)
+| biggest_away_win = [[Ñublense]] 1–5 [[Audax Italiano]]<br>(August 1)
+| highest_scoring  = [[Audax Italiano]] 5–6 [[Ñublense]]<br>(January 25)
+|highest_attendance= 40,149 {{nowrap|[[Colo-Colo]] 3–2 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(17 October)}} 
+|total_attendance=1,548,515
+|average_attendance=4,963
+| prev_season      = [[2009 Torneo Clausura (Chile)|2009–C]]
+| next_season      = [[2011 Torneo Apertura (Chile)|2011–A]]
+}}
+
+The '''2010 [[Chilean Primera División|Primera División del Fútbol Profesional Chileno]] season''' (known as the '''2010 Campeonato Nacional [[Petrobras]]''' for sponsorship reasons) was the 79th season of top-flight football in [[Chile]]. Originally comprising two [[Apertura and Clausura|tournaments]], the 2010 season was the first single-stage season since 2001. This was due to the devastating 8.8 magnitude [[2010 Chile earthquake|earthquake]] on February 27, 2010.
+[[Club Deportivo Universidad Católica|Universidad Católica]] won their tenth title.
+
+==Format changes==
+Due to [[Chile national football team|Chile]]'s qualification to the [[2010 FIFA World Cup]], the format for the season had seen a minor modification in the Apertura, which would not have the playoff stage. The Clausura remained unchanged.<ref>{{cite web |url=http://www.anfp.cl/noticia.php?id_noticia=5106 |title=Fixture del Torneo Apertura 2010 |date=December 30, 2009 |publisher=ANFP |language=es |trans-title=2010 Apertura tournament fixture |access-date=January 5, 2010 }} {{Dead link|date=October 2010|bot=H3llBot}}</ref> In the wake of the 8.8 magnitude [[2010 Chile earthquake|earthquake]] that struck the country on February 27, the format was further changed to a double round-robin format by the ANFP, because many teams could not fulfill their Apertura fixtures in time as a result of the earthquake damage.<ref>{{cite web|url=http://www.anfp.cl/noticia.php?id_noticia=5816 |title=El Campeonato Nacional se jugará a dos ruedas |date=March 8, 2010 |publisher=ANFP |language=es |trans-title=The National Championship will be played in two rounds |access-date=March 8, 2010 |archive-url=https://web.archive.org/web/20100328075311/http://www.anfp.cl/noticia.php?id_noticia=5816 |archive-date=28 March 2010 |url-status=dead }} </ref> After the Round 1 (the first 17 dates), the team with the most points qualified to the [[2010 Copa Sudamericana]] and the [[2011 Copa Libertadores]]. The next best-placed team played a playoff against [[Municipal Iquique]] for the last berth in the [[2010 Copa Sudamericana]]. The season champion (the team with the most points after all 34 dates) also earned a berth to the [[2011 Copa Libertadores]]. The ''Chile 3'' berth for that competition have gone to the winner of a Liguilla of the 2nd, 3rd, 4th, and 5th best-placed teams at the end of the season.<ref>{{cite web |url=http://www.anfp.cl/noticia.php?id_noticia=5945 |title=Consejo de clubes definió clasificación a copas |date= March 19, 2010 |publisher=ANFP |language=es |trans-title=Clubs counsel determined qualification to cups |access-date=March 19, 2010 }} {{Dead link|date=October 2010|bot=H3llBot}}</ref>
+
+==Teams==
+{{Location map+ |Chile |float=right |width=225 |caption=Locations of the 2010 Primera División teams |places=
+{{Location map~ |Chile |lat=-22.460326 |long=-68.920642 |label={{small|[[Cobreloa]]}} |position=right }}
+{{Location map~ |Chile |lat=-26.251908 |long=-69.628705 |label={{small|[[Cobresal]]}} |position=right }}
+{{Location map~ |Chile |lat=-33.014354 |long=-71.535237 |label=<!--Everton--> |position=left }}
+{{Location map~ |Chile |lat=-33.047778 |long=-71.601111 |label=<!--S. Wanderers--> |position=left }}
+{{Location map~ |Chile |lat=-36.755156 |long=-73.107690 |label={{small|[[Huachipato]]}} |position=left }}
+{{Location map~ |Chile |lat=-29.911322 |long=-71.251977 |label={{small|[[Deportes La Serena]]}} |position=left }}
+{{Location map~ |Chile |lat=-36.618085 |long=-72.107474 |label={{small|[[Ñublense]]}} |position=right }}
+{{Location map~ |Chile |lat=-34.177844 |long=-70.737497 |label={{small|[[O'Higgins F.C.|O'Higgins]]}} |position=left }}
+{{Location map~ |Chile |lat=-32.887647 |long=-71.251925 |label=<!--San Luis--> |position=left }}
+{{Location map~ |Chile |lat=-36.815379 |long=-73.023438 |label={{small|[[C.D. Universidad de Concepción|Universidad&nbsp;de&nbsp;Concepción]]}} |position=bottom }}
+{{Location map~ |Chile |lat=-32.747291 |long=-70.729221 |label={{small|[[Unión&nbsp;San&nbsp;Felipe]]}} |position=right }}
+<!--
+======
+======
+======
+======
+======
+======
+=======
+ DISPLAY FIXES FOR CERTAIN TEAMS
+========
+========
+========
+========
+========
+========
+=======
+-->
+{{location map~ |mark=TransparentPlaceholder.png |Chile |lat=-33.65 |long=-71.00 |label={{small|[[Everton de Viña del Mar|Everton]]}} |position=left }}
+{{location map~ |mark=TransparentPlaceholder.png |Chile |lat=-32.70 |long=-70.80 |label={{small|[[San Luis de Quillota|San Luis]]}} |position=left }}
+{{Location map~ |Chile |lat=-33.425356 |long=-70.566461 |label={{small|Santiago}} |position=right }}
+<div style="position: absolute;left:1px;bottom:40px;font-size: smaller;">'''Santiago teams:'''<br>[[Audax Italiano]]<br>[[Colo-Colo]]<br>[[Club Deportivo Palestino|Palestino]]<br>[[Santiago Morning]]<br>[[Unión Española]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]]<br>[[Club Universidad de Chile|Universidad de Chile]]</div>
+}}
+
+{| class="wikitable sortable"
+! Team
+! City
+! Stadium
+! Manager
+|-
+|[[Audax Italiano]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Florida|Municipal de La Florida]] || {{sortname|Omar|Labruna}}
+|-
+|[[Cobreloa]] || [[Calama, Chile|Calama]] || [[Estadio Municipal de Calama|Municipal de Calama]] || {{sortname|Mario|Soto|Mario Soto (footballer, born 1950)}}
+|-
+|[[Cobresal]] || [[El Salvador, Chile|El Salvador]] || [[Estadio El Cobre|El Cobre]] || {{sortname|Luis|Musrri}}
+|-
+|[[Colo-Colo]] || [[Santiago, Chile|Santiago]] || [[Estadio Monumental David Arellano|Monumental David Arellano]] || {{sortname|Diego|Cagna}}
+|-
+|[[Everton de Viña del Mar|Everton]] || [[Viña del Mar]] || [[Estadio Sausalito|Sausalito]] || {{sortname|Diego|Osella|Diego Osella (footballer)}}
+|-
+|[[Huachipato]] || [[Talcahuano]] || [[Estadio CAP|CAP]] || {{sortname|Arturo|Salah}}
+|-
+|[[Deportes La Serena]] || [[La Serena, Chile|La Serena]] || [[Estadio La Portada|La Portada]] || {{sortname|Víctor Hugo|Castañeda}}
+|-
+|[[Ñublense]] || [[Chillán]] || [[Estadio Municipal Nelson Oyarzún Arenas|Municipal Nelson Oyarzún Arenas]] || {{sortname|Luis|Marcoleta}}
+|-
+|[[O'Higgins F.C.|O'Higgins]] || [[Rancagua]] || [[Estadio El Teniente|El Teniente]] || {{sortname|Marco Antonio|Figueroa}}
+|-
+|[[Club Deportivo Palestino|Palestino]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] || {{sortname|Gustavo|Benítez|Gustavo Benítez (footballer, born 1953)}}
+|-
+|[[San Luis de Quillota|San Luis]] || [[Quillota]] || [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]] || {{sortname|Cristian|Ochoa}}
+|-
+|[[Santiago Morning]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Pintana|Municipal de La Pintana]] || {{sortname|Fernando|Díaz Seguel}}
+|-
+|[[Santiago Wanderers]] || [[Valparaíso]] || [[Estadio Regional Chiledeportes|Regional Chiledeportes]] || {{sortname|Jorge|Garcés}}
+|-
+|[[Unión Española]] || [[Santiago, Chile|Santiago]] || [[Estadio Santa Laura|Santa Laura]] || {{sortname|José Luis|Sierra|José Luis Sierra (footballer, born 1968)}}
+|-
+|[[Unión San Felipe]] || [[San Felipe, Chile|San Felipe]] || [[Estadio Municipal de San Felipe|Municipal de San Felipe]] || {{sortname|Ivo|Basay}}
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || [[Santiago, Chile|Santiago]] || [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]] || {{sortname|Juan Antonio|Pizzi}}
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || [[Santiago, Chile|Santiago]] || [[Estadio Nacional de Chile|Nacional]] || {{sortname|Gerardo|Pelusso}}
+|-
+|[[C.D. Universidad de Concepción|Universidad de Concepción]] || [[Concepción, Chile|Concepción]] || [[Estadio Municipal de Concepción|Municipal de Concepción]] || {{sortname|Yuri|Fernandez}}
+|}
+
+==Standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=UES|name_UES=[[Unión Española]]
+|team6=HUA|name_HUA=[[Huachipato]]
+|team7=SAW|name_SAW=[[Santiago Wanderers]]
+|team8=SER|name_SER=[[Deportes La Serena]]
+|team9=USF|name_USF=[[Unión San Felipe]]
+|team10=CSL|name_CSL=[[Cobresal]]
+|team11=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team12=O'HI|name_O'HI=[[O'Higgins F.C.|O'Higgins]]
+|team13=ÑUB|name_ÑUB=[[Ñublense]]
+|team14=CLA|name_CLA=[[Cobreloa]]
+|team15=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team16=SAM|name_SAM=[[Santiago Morning]]
+|team17=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team18=SLU|name_SLU=[[San Luis de Quillota|San Luis]]
+|win_UCA=23|draw_UCA=5|loss_UCA=6|gf_UCA=77|ga_UCA=39
+|win_COL=22|draw_COL=5|loss_COL=7|gf_COL=67|ga_COL=34
+|win_AUD=20|draw_AUD=5|loss_AUD=9|gf_AUD=75|ga_AUD=58
+|win_UCH=20|draw_UCH=4|loss_UCH=10|gf_UCH=75|ga_UCH=48
+|win_UES=14|draw_UES=10|loss_UES=10|gf_UES=58|ga_UES=50
+|win_HUA=12|draw_HUA=12|loss_HUA=10|gf_HUA=44|ga_HUA=40
+|win_SAW=12|draw_SAW=9|loss_SAW=13|gf_SAW=48|ga_SAW=52
+|win_SER=13|draw_SER=6|loss_SER=15|gf_SER=45|ga_SER=59
+|win_USF=12|draw_USF=7|loss_USF=15|gf_USF=38|ga_USF=47
+|win_CSL=12|draw_CSL=6|loss_CSL=16|gf_CSL=47|ga_CSL=52
+|win_PAL=11|draw_PAL=9|loss_PAL=14|gf_PAL=35|ga_PAL=41
+|win_O'HI=10|draw_O'HI=11|loss_O'HI=13|gf_O'HI=46|ga_O'HI=44
+|win_ÑUB=9|draw_ÑUB=13|loss_ÑUB=12|gf_ÑUB=54|ga_ÑUB=66
+|win_CLA=10|draw_CLA=9|loss_CLA=15|gf_CLA=45|ga_CLA=47
+|win_UCO=9|draw_UCO=11|loss_UCO=14|gf_UCO=39|ga_UCO=50
+|win_SAM=9|draw_SAM=9|loss_SAM=16|gf_SAM=34|ga_SAM=45
+|win_EVE=8|draw_EVE=10|loss_EVE=16|gf_EVE=38|ga_EVE=58
+|win_SLU=5|draw_SLU=9|loss_SLU=20|gf_SLU=36|ga_SLU=71
+
+|col_CL2=#ACE1AF|text_CL2=[[2011 Copa Libertadores#Second stage|2011 Copa Libertadores Second Stage]]
+|result1=CL2
+|col_CL2b=#ACE1AF|text_CL2b=[[2011 Copa Libertadores#Second stage|2011 Copa Libertadores Second Stage]] 
+|note_res_CL2b=[[Colo-Colo]] qualified as the best team after [[#Round 1 standings|Round 1]].
+|result2=CL2b
+|col_CLL=#E8FFD8|text_CLL=[[#Pre-Copa Libertadores Liguilla|Pre-Copa Libertadores Liguilla]]
+|result3=CLL|result4=CLL|result5=CLL|result6=CLL
+|col_RP=#FFE6E6|text_RP=[[#Relegation/promotion playoffs|Relegation/Promotion Playoffs]]
+|result15=RP|result16=RP
+|col_R=#FFCCCC|text_R=Relegated to the [[Chilean Primera División B|Primera División B]]
+|result17=R|result18=R
+|class_rules=1st points; 2nd wins; 3rd goal difference; 4th goals scored; 5th away goals; 6th red cards received; 7th yellow cards received; 8th draw 
+|update=complete
+|source=<ref name=RSSSF>{{cite web |url=https://www.rsssf.org/tablesc/chile2010.html |title=Chile 2010 |at=Primera División (Campeonato Nacional "Petrobras" 2010) |first=Juan Pablo |last=Andrés |publisher=[[Rec.Sport.Soccer Statistics Foundation|RSSSF]] |date=January 27, 2011 |access-date=February 25, 2011 | archive-url= https://web.archive.org/web/20110208133406/http://rsssf.com/tablesc/chile2010.html| archive-date= 8 February 2011 | url-status= live}}</ref>
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=CLA|team3=CSL|team4=COL|team5=SER
+|team6=EVE|team7=HUA|team8=ÑUB|team9=O'HI|team10=PAL
+|team11=SLU|team12=SAM|team13=SAW|team14=UES|team15=USF
+|team16=UCA|team17=UCH|team18=UCO
+
+|name_AUD=[[Audax Italiano]]
+|match_AUD_CLA=3–1
+|match_AUD_CSL=4–2
+|match_AUD_COL=2–3
+|match_AUD_SER=2–1
+|match_AUD_EVE=2–0
+|match_AUD_HUA=1–1
+|match_AUD_ÑUB=5–6
+|match_AUD_O'HI=2–1
+|match_AUD_PAL=1–3
+|match_AUD_SLU=2–2
+|match_AUD_SAM=1–0
+|match_AUD_SAW=0–4
+|match_AUD_UES=5–2
+|match_AUD_USF=1–0
+|match_AUD_UCA=1–3
+|match_AUD_UCH=1–2
+|match_AUD_UCO=4–1
+
+|name_CLA=[[Cobreloa]]
+|match_CLA_AUD=1–1
+|match_CLA_CSL=2–1
+|match_CLA_COL=2–1
+|match_CLA_SER=4–0
+|match_CLA_EVE=4–0
+|match_CLA_HUA=1–1
+|match_CLA_ÑUB=3–2
+|match_CLA_O'HI=1–1
+|match_CLA_PAL=0–0
+|match_CLA_SLU=5–0
+|match_CLA_SAM=2–1
+|match_CLA_SAW=2–1
+|match_CLA_UES=3–1
+|match_CLA_USF=0–0
+|match_CLA_UCA=2–3
+|match_CLA_UCH=0–2
+|match_CLA_UCO=1–1
+
+|name_CSL=[[Cobresal]]
+|match_CSL_AUD=2–1
+|match_CSL_CLA=0–1
+|match_CSL_COL=2–5
+|match_CSL_SER=0–2
+|match_CSL_EVE=1–2
+|match_CSL_HUA=2–1
+|match_CSL_ÑUB=0–0
+|match_CSL_O'HI=1–2
+|match_CSL_PAL=2–1
+|match_CSL_SLU=4–2
+|match_CSL_SAM=3–0
+|match_CSL_SAW=1–0
+|match_CSL_UES=1–0
+|match_CSL_USF=0–0
+|match_CSL_UCA=3–1
+|match_CSL_UCH=1–2
+|match_CSL_UCO=3–1
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=1–3
+|match_COL_CLA=3–1
+|match_COL_CSL=1–0
+|match_COL_SER=6–1
+|match_COL_EVE=2–0
+|match_COL_HUA=0–0
+|match_COL_ÑUB=2–2
+|match_COL_O'HI=2–0
+|match_COL_PAL=3–0
+|match_COL_SLU=3–1
+|match_COL_SAM=0–1
+|match_COL_SAW=3–0
+|match_COL_UES=1–0
+|match_COL_USF=5–2
+|match_COL_UCA=3–2
+|match_COL_UCH=[[Chilean football derby|1–0]]
+|match_COL_UCO=4–2
+
+|name_SER=[[Deportes La Serena|D. La Serena]]
+|match_SER_AUD=1–3
+|match_SER_CLA=1–0
+|match_SER_CSL=3–0
+|match_SER_COL=1–2
+|match_SER_EVE=2–1
+|match_SER_HUA=0–3
+|match_SER_ÑUB=1–0
+|match_SER_O'HI=4–2
+|match_SER_PAL=0–0
+|match_SER_SLU=1–3
+|match_SER_SAM=2–0
+|match_SER_SAW=4–0
+|match_SER_UES=3–1
+|match_SER_USF=3–1
+|match_SER_UCA=1–1
+|match_SER_UCH=2–4
+|match_SER_UCO=0–0
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=1–2
+|match_EVE_CLA=2–1
+|match_EVE_CSL=2–2
+|match_EVE_COL=0–2
+|match_EVE_SER=3–3
+|match_EVE_HUA=0–1
+|match_EVE_ÑUB=2–3
+|match_EVE_O'HI=1–0
+|match_EVE_PAL=1–1
+|match_EVE_SLU=1–1
+|match_EVE_SAM=1–1
+|match_EVE_SAW=0–2
+|match_EVE_UES=0–1
+|match_EVE_USF=3–0
+|match_EVE_UCA=1–1
+|match_EVE_UCH=2–1
+|match_EVE_UCO=1–1
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=1–2
+|match_HUA_CLA=2–0
+|match_HUA_CSL=4–3
+|match_HUA_COL=1–2
+|match_HUA_SER=0–0
+|match_HUA_EVE=1–1
+|match_HUA_ÑUB=1–1
+|match_HUA_O'HI=2–1
+|match_HUA_PAL=0–0
+|match_HUA_SLU=2–1
+|match_HUA_SAM=1–0
+|match_HUA_SAW=3–2
+|match_HUA_UES=1–2
+|match_HUA_USF=1–1
+|match_HUA_UCA=1–3
+|match_HUA_UCH=1–2
+|match_HUA_UCO=3–0
+
+|name_ÑUB=[[Ñublense]]
+|match_ÑUB_AUD=1–5
+|match_ÑUB_CLA=1–1
+|match_ÑUB_CSL=3–1
+|match_ÑUB_COL=0–0
+|match_ÑUB_SER=3–1
+|match_ÑUB_EVE=0–2
+|match_ÑUB_HUA=1–1
+|match_ÑUB_O'HI=0–3
+|match_ÑUB_PAL=1–0
+|match_ÑUB_SLU=4–0
+|match_ÑUB_SAM=1–1
+|match_ÑUB_SAW=2–2
+|match_ÑUB_UES=1–1
+|match_ÑUB_USF=2–0
+|match_ÑUB_UCA=1–4
+|match_ÑUB_UCH=0–2
+|match_ÑUB_UCO=2–2
+
+|name_O'HI=[[O'Higgins F.C.|O'Higgins]]
+|match_O'HI_AUD=5–1
+|match_O'HI_CLA=2–2
+|match_O'HI_CSL=0–1
+|match_O'HI_COL=2–1
+|match_O'HI_SER=4–0
+|match_O'HI_EVE=0–0
+|match_O'HI_HUA=0–0
+|match_O'HI_ÑUB=2–2
+|match_O'HI_PAL=4–1
+|match_O'HI_SLU=0–0
+|match_O'HI_SAM=1–0
+|match_O'HI_SAW=2–2
+|match_O'HI_UES=0–0
+|match_O'HI_USF=1–2
+|match_O'HI_UCA=1–0
+|match_O'HI_UCH=3–3
+|match_O'HI_UCO=1–2
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=2–5
+|match_PAL_CLA=1–0
+|match_PAL_CSL=1–0
+|match_PAL_COL=1–2
+|match_PAL_SER=3–0
+|match_PAL_EVE=2–2
+|match_PAL_HUA=2–1
+|match_PAL_ÑUB=2–0
+|match_PAL_O'HI=1–0
+|match_PAL_SLU=3–2
+|match_PAL_SAM=2–1
+|match_PAL_SAW=0–1
+|match_PAL_UES=0–0
+|match_PAL_USF=1–0
+|match_PAL_UCA=0–1
+|match_PAL_UCH=0–1
+|match_PAL_UCO=1–1
+
+|name_SLU=[[San Luis de Quillota|San Luis]]
+|match_SLU_AUD=1–2
+|match_SLU_CLA=2–1
+|match_SLU_CSL=1–1
+|match_SLU_COL=0–2
+|match_SLU_SER=0–1
+|match_SLU_EVE=0–2
+|match_SLU_HUA=1–4
+|match_SLU_ÑUB=3–3
+|match_SLU_O'HI=1–2
+|match_SLU_PAL=0–0
+|match_SLU_SAM=2–2
+|match_SLU_SAW=3–4
+|match_SLU_UES=3–1
+|match_SLU_USF=0–1
+|match_SLU_UCA=1–1
+|match_SLU_UCH=0–3
+|match_SLU_UCO=1–0
+
+|name_SAM=[[Santiago Morning|S. Morning]]
+|match_SAM_AUD=0–1
+|match_SAM_CLA=0–0
+|match_SAM_CSL=1–1
+|match_SAM_COL=0–2
+|match_SAM_SER=2–3
+|match_SAM_EVE=3–0
+|match_SAM_HUA=0–3
+|match_SAM_ÑUB=4–1
+|match_SAM_O'HI=2–1
+|match_SAM_PAL=2–1
+|match_SAM_SLU=2–0
+|match_SAM_SAW=2–1
+|match_SAM_UES=1–1
+|match_SAM_USF=1–0
+|match_SAM_UCA=0–2
+|match_SAM_UCH=1–2
+|match_SAM_UCO=2–0
+
+|name_SAW=[[Santiago Wanderers|S. Wanderers]]
+|match_SAW_AUD=1–0
+|match_SAW_CLA=2–1
+|match_SAW_CSL=0–4
+|match_SAW_COL=0–1
+|match_SAW_SER=5–0
+|match_SAW_EVE=2–0
+|match_SAW_HUA=0–0
+|match_SAW_ÑUB=2–2
+|match_SAW_O'HI=1–1
+|match_SAW_PAL=2–0
+|match_SAW_SLU=0–2
+|match_SAW_SAM=1–1
+|match_SAW_UES=1–1
+|match_SAW_USF=2–1
+|match_SAW_UCA=2–4
+|match_SAW_UCH=3–3
+|match_SAW_UCO=1–0
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=2–2
+|match_UES_CLA=3–1
+|match_UES_CSL=2–0
+|match_UES_COL=1–0
+|match_UES_SER=1–1
+|match_UES_EVE=3–2
+|match_UES_HUA=5–0
+|match_UES_ÑUB=1–3
+|match_UES_O'HI=1–1
+|match_UES_PAL=3–2
+|match_UES_SLU=2–1
+|match_UES_SAM=2–2
+|match_UES_SAW=3–0
+|match_UES_USF=1–2
+|match_UES_UCA=2–1
+|match_UES_UCH=2–1
+|match_UES_UCO=3–0
+
+|name_USF=[[Unión San Felipe|U. San Felipe]]
+|match_USF_AUD=1–2
+|match_USF_CLA=1–0
+|match_USF_CSL=1–0
+|match_USF_COL=3–2
+|match_USF_SER=1–0
+|match_USF_EVE=1–3
+|match_USF_HUA=1–1
+|match_USF_ÑUB=3–1
+|match_USF_O'HI=2–0
+|match_USF_PAL=1–1
+|match_USF_SLU=3–0
+|match_USF_SAM=1–0
+|match_USF_SAW=1–1
+|match_USF_UES=2–4
+|match_USF_UCA=1–3
+|match_USF_UCH=1–2
+|match_USF_UCO=0–0
+
+|name_UCA=[[Club Deportivo Universidad Católica|Univ. Católica]]
+|match_UCA_AUD=2–3
+|match_UCA_CLA=2–1
+|match_UCA_CSL=0–2
+|match_UCA_COL=0–0
+|match_UCA_SER=2–1
+|match_UCA_EVE=5–0
+|match_UCA_HUA=2–0
+|match_UCA_ÑUB=4–2
+|match_UCA_O'HI=4–1
+|match_UCA_PAL=2–1
+|match_UCA_SLU=4–1
+|match_UCA_SAM=4–0
+|match_UCA_SAW=3–1
+|match_UCA_UES=2–0
+|match_UCA_USF=2–1
+|match_UCA_UCH=4–2
+|match_UCA_UCO=1–0
+
+|name_UCH=[[Club Universidad de Chile|Univ. de Chile]]
+|match_UCH_AUD=2–2
+|match_UCH_CLA=3–1
+|match_UCH_CSL=5–1
+|match_UCH_COL=[[Chilean football derby|2–2]]
+|match_UCH_SER=1–2
+|match_UCH_EVE=5–1
+|match_UCH_HUA=3–0
+|match_UCH_ÑUB=1–2
+|match_UCH_O'HI=0–1
+|match_UCH_PAL=1–2
+|match_UCH_SLU=4–0
+|match_UCH_SAM=2–1
+|match_UCH_SAW=1–0
+|match_UCH_UES=4–3
+|match_UCH_USF=4–2
+|match_UCH_UCA=1–2
+|match_UCH_UCO=4–2
+
+|name_UCO=[[C.D. Universidad de Concepción|U. de Concepción]]
+|match_UCO_AUD=1–3
+|match_UCO_CLA=3–0
+|match_UCO_CSL=1–1
+|match_UCO_COL=2–0
+|match_UCO_SER=1–0
+|match_UCO_EVE=2–1
+|match_UCO_HUA=0–2
+|match_UCO_ÑUB=4–1
+|match_UCO_O'HI=2–1
+|match_UCO_PAL=1–0
+|match_UCO_SLU=1–1
+|match_UCO_SAM=0–0
+|match_UCO_SAW=1–2
+|match_UCO_UES=3–3
+|match_UCO_USF=0–1
+|match_UCO_UCA=2–2
+|match_UCO_UCH=2–0
+
+|update=complete
+|source=<ref name=RSSSF/> 
+}}
+
+===Relegation/promotion playoffs===
+{| class="wikitable" style="text-align:center;"
+|-
+!colspan=3|Teams
+!colspan=2|Scores
+!colspan=2|Tie-breakers
+|-
+!width="175"|Team #1
+!width="50"|{{Tooltip|[[Points (association football)|Points]]|Points}}
+!width="175"|Team #2
+!width="55"|1st leg
+!width="55"|2nd leg
+!width="50"|{{Tooltip|[[Goal difference|GD]]|Goal difference}}
+!width="50"|{{Tooltip|[[Penalty shootout (association football)|Pen.]]|Penalty shootout}}
+|-
+|align=right|'''[[Santiago Morning]]'''
+|3:3
+|align=left|[[Deportes Antofagasta|Antofagasta]] 
+|1–2
+|3–1 ([[Overtime (sports)|aet]])
+| +1:–1
+|&mdash;
+|-
+|align=right|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|6:0
+|align=left|[[Curicó Unido]]
+|2–0
+|3–2
+|&mdash;
+|&mdash;
+|}
+
+==Internationals qualification==
+
+===Round 1 standings===
+The team that occupies first-place after the first 17 matches of the season automatically qualified for the group stage of the [[2011 Copa Libertadores]] and the [[2010 Copa Sudamericana]]. The second-placed team advanced to a playoff and face-off the [[2009 Copa Chile]] runner-up [[Municipal Iquique]] for a spot in the 2010 Copa Sudamericana.
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team4=O'HI|name_O'HI=[[O'Higgins F.C.|O'Higgins]]
+|team5=UES|name_UES=[[Unión Española]]
+|team6=USF|name_USF=[[Unión San Felipe]]
+|team7=CSL|name_CSL=[[Cobresal]]
+|team8=AUD|name_AUD=[[Audax Italiano]]
+|team9=HUA|name_HUA=[[C.D. Huachipato|Huachipato]]
+|win_COL=12|draw_COL=2|loss_COL=3|gf_COL=38|ga_COL=15
+|win_UCH=11|draw_UCH=3|loss_UCH=3|gf_UCH=45|ga_UCH=24
+|win_UCA=10|draw_UCA=4|loss_UCA=3|gf_UCA=31|ga_UCA=18
+|win_O'HI=7|draw_O'HI=5|loss_O'HI=5|gf_O'HI=25|ga_O'HI=17
+|win_UES=6|draw_UES=7|loss_UES=4|gf_UES=24|ga_UES=22
+|win_USF=7|draw_USF=4|loss_USF=6|gf_USF=22|ga_USF=22
+|win_CSL=7|draw_CSL=3|loss_CSL=7|gf_CSL=27|ga_CSL=29
+|win_AUD=7|draw_AUD=3|loss_AUD=7|gf_AUD=33|ga_AUD=38
+|win_HUA=6|draw_HUA=5|loss_HUA=6|gf_HUA=20|ga_HUA=21
+
+|col_CL2CS1=#ACE1AF|text_CL2CS1=[[2011 Copa Libertadores#Second stage|2011 Copa Libertadores Second Stage]] & [[2010 Copa Sudamericana#First stage|2010 Copa Sudamericana First Stage]]
+|result1=CL2CS1
+|col_CSP=#DDFDFF|text_CSP=[[#Copa Sudamericana playoff|Copa Sudamericana Playoff]]
+|result2=CSP
+|col_CS2=#97DEFF|text_CS2=[[2010 Copa Sudamericana#Second stage|2010 Copa Sudamericana Second Stage]] 
+|note_res_CS2=[[Unión San Felipe]] qualified to the [[2010 Copa Sudamericana]] as the [[2009 Copa Chile]] champion.
+|result6=CS2
+|update=complete|source=
+}}
+
+===Pre-Copa Sudamericana Playoff===
+[[Club Universidad de Chile|Universidad de Chile]], The second best-placed team after Round 1, will play a two-legged tie against [[Municipal Iquique]], the [[2009 Copa Chile]] runner-up, for the ''Chile 3'' berth in the [[2010 Copa Sudamericana]].
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=IQU|name_IQU=[[Municipal Iquique]]
+|win_UCH=2|draw_UCH=0|loss_UCH=0|gf_UCH=6|ga_UCH=1
+|win_IQU=0|draw_IQU=0|loss_IQU=2|gf_IQU=1|ga_IQU=6
+
+|col_CS1=#BBEBFF|text_CS1=[[2010 Copa Sudamericana#First stage|2010 Copa Sudamericana First Stage]]
+|result1=CS1
+|update=complete|source=
+|class_rules=1st points; 2nd goal difference; 3rd away goals; 4th extra-time; 5th penalty shoot-out.
+}}
+
+{{football box collapsible
+| date       = August 12, 2010
+| time       = 22:20 [[UTC-4]]
+| team1      = [[Municipal Iquique]]
+| score      = 0–2
+| report     = [https://web.archive.org/web/20100817100355/http://www.anfp.cl/detalle_noticia.php?noticia=7560 Report]
+| team2      = [[Club Universidad de Chile|Universidad de Chile]]
+| goals1     = 
+| goals2     = [[Gabriel Vargas Venegas|G. Vargas]] {{goal|7}} <br> [[Ángel Rojas (footballer, born 1985)|A. Rojas]] {{goal|81}}
+| stadium    = [[Estadio Tierra de Campeones]], [[Iquique]]
+| attendance = 5,935
+| referee    = [[Julio Bascuñán]] }}
+{{football box collapsible
+| date       = August 18, 2010
+| time       = 22:20 [[UTC-4]]
+| team1      = [[Club Universidad de Chile|Universidad de Chile]]
+| score      = 4–1
+| report     = [https://web.archive.org/web/20100820081718/http://www.anfp.cl/detalle_noticia.php?noticia=7631 Report]
+| team2      = [[Municipal Iquique]]
+| goals1     = [[Edson Puch|Puch]] {{goal|24}} <br> [[Matías Rodríguez (footballer, born 1986)|Rodríguez]] {{goal|70||84}} <br> [[Gabriel Vargas Venegas|G. Vargas]] {{goal|73|pen.}}
+| goals2     = [[Néstor Contreras|Contreras]] {{goal|44}}
+| stadium    = [[Estadio Francisco Sánchez Rumoroso]], [[Coquimbo]]
+| attendance = 2,500
+| referee    = [[Claudio Puga]] }}
+
+===Pre-Copa Libertadores Liguilla===
+[[Club Universidad de Chile|Universidad de Chile]], [[Audax Italiano]], [[Unión Española]] and [[Huachipato]] qualified for the Copa Libertadores Liguilla. The winner of the Liguilla will qualify to the [[2011 Copa Libertadores]] as ''Chile 3''.
+
+The format for the Liguilla was a single elimination tournament, with two legs in each round. The team that finished 2nd in the final league standings played the team that finished 5th, and the team that finished 3rd played the team that finished 4th. The team that finished higher in the standings played the second leg at home. Ties were settled by points (3 for a win, 1 for a draw, 0 for a loss). If there was a tie in point at the end of regulation of the second leg, the team with the best goal difference advances/wins. If a tie remains, the away goals rule is applied, followed by two 15-minute extra-time, and a penalty shootout if necessary.
+
+====First round====
+
+=====Tie 1=====
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=AUD|name_AUD=[[Audax Italiano]]
+|team2=HUA|name_HUA=[[C.D. Huachipato|Huachipato]]
+|win_AUD=1|draw_AUD=0|loss_AUD=1|gf_AUD=3|ga_AUD=2
+|win_HUA=1|draw_HUA=0|loss_HUA=1|gf_HUA=2|ga_HUA=3
+
+|col_F=#FFFFCC|text_F=[[#Finals|Finals]]
+|result1=F
+|update=complete|source=
+|class_rules=1st points; 2nd goal difference; 3rd away goals; 4th extra-time; 5th penalty shoot-out.
+}}
+
+{{football box collapsible
+| date       = December 8, 2010
+| time       = 20:00
+| team1      = [[Huachipato]]
+| score      = 2–1
+| report     = [https://web.archive.org/web/20101211135855/http://www.anfp.cl/detalle_noticia.php?noticia=8843 Report]
+| team2      = [[Audax Italiano]]
+| goals1     = [[José Luis Zelaye|Zelaye]] {{goal|34}} <br> [[Nelson Rebolledo|Rebolledo]] {{goal|78}}
+| goals2     = [[Omar Zalazar|Zalazar]] {{goal|1}}
+| stadium    = [[Estadio CAP]], [[Talcahuano]]
+| attendance = 6,039
+| referee    = [[Claudio Puga]] }}
+{{football box collapsible
+| date       = December 12, 2010
+| time       = 19:30
+| team1      = [[Audax Italiano]]
+| score      = 2–0
+| report     = [https://web.archive.org/web/20110928210631/http://www.anfp.cl/detalle_noticia.php?noticia=8880 Report]
+| team2      = [[Huachipato]]
+| goals1     = [[Marco Medel|Medel]] {{goal|2}}<br>[[Boris Rieloff|Rieloff]] {{goal|49}}
+| goals2     = 
+| stadium    = [[Estadio Municipal de La Florida]], [[Santiago, Chile|Santiago]]
+| attendance = 7,145
+| referee    = [[Pablo Pozo]] }}
+
+=====Tie 2=====
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|win_UES=1|draw_UES=1|loss_UES=0|gf_UES=4|ga_UES=1
+|win_UCH=0|draw_UCH=1|loss_UCH=1|gf_UCH=1|ga_UCH=4
+
+|col_F=#FFFFCC|text_F=[[#Finals|Finals]]
+|result1=F
+|update=complete|source=
+|class_rules=1st points; 2nd goal difference; 3rd away goals; 4th extra-time; 5th penalty shoot-out.
+}}
+
+{{football box collapsible
+| date       = December 9, 2010
+| time       = 19:30
+| team1      = [[Unión Española]]
+| score      = 0–0
+| report     = [http://www.anfp.cl/detalle_noticia.php?noticia=8857 Report]
+| team2      = [[Club Universidad de Chile|Universidad de Chile]]
+| goals1     = 
+| goals2     = 
+| stadium    = [[Estadio Santa Laura]], [[Santiago, Chile|Santiago]]
+| attendance = 5,652
+| referee    = [[Eduardo Gamboa (referee)|Eduardo Gamboa]] }}
+{{football box collapsible
+| date       = December 12, 2010
+| time       = 17:00
+| team1      = [[Club Universidad de Chile|Universidad de Chile]]
+| score      = 1–4
+| report     = [https://web.archive.org/web/20101212204424/http://anfp.cl/detalle_noticia.php?noticia=8879 Report]
+| team2      = [[Unión Española]]
+| goals1     = [[Luis Felipe Gallegos|Gallegos]] {{goal|77}}
+| goals2     = [[Leonardo Monje|Monje]] {{goal|3}} <br> [[Gustavo Canales|Canales]] {{goal|5||65||87}}
+| stadium    = [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+| attendance = 9,260
+| referee    = [[Enrique Osses]] }}
+
+====Finals====
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|win_UES=1|draw_UES=1|loss_UES=0|gf_UES=3|ga_UES=2
+|win_AUD=0|draw_AUD=1|loss_AUD=1|gf_AUD=2|ga_AUD=3
+
+|col_CL1=#D0F0C0|text_CL1=[[2011 Copa Libertadores#First stage|2011 Copa Libertadores First Stage]]
+|result1=CL1
+|update=complete|source=
+|class_rules=1st points; 2nd goal difference; 3rd away goals; 4th extra-time; 5th penalty shoot-out.
+}}
+
+{{football box collapsible
+| date       = December 15, 2010
+| time       = 20:00
+| team1      = [[Unión Española]]
+| score      = 2–1
+| report     = [https://web.archive.org/web/20110928210748/http://www.anfp.cl/detalle_noticia.php?noticia=8922 Report]
+| team2      = [[Audax Italiano]]
+| goals1     = [[Braulio Leal|Leal]] {{goal|17}} <br> [[Gustavo Canales|Canales]] {{goal|90|pen.}}
+| goals2     = [[Sebastián Pinto|Pinto]] {{goal|73}}
+| stadium    = [[Estadio Santa Laura]], [[Santiago, Chile|Santiago]]
+| attendance = 5,523
+| referee    = [[Jorge Osorio]]}}
+{{football box collapsible
+| date       = December 19, 2010
+| time       = 19:00
+| team1      = [[Audax Italiano]]
+| score      = 1–1
+| report     = [https://web.archive.org/web/20101223084336/http://www.anfp.cl/detalle_noticia.php?noticia=8950 Report]
+| team2      = [[Unión Española]]
+| goals1     = [[Matías Campos Toro|Campos]] {{goal|30}}
+| goals2     = [[Gustavo Canales|Canales]] {{goal|43}}
+| stadium    = [[Estadio Municipal de La Florida]], [[Santiago, Chile|Santiago]]
+| attendance = 11,953
+| referee    = [[Pablo Pozo]] }}
+
+==Top goalscorers==
+<!----
+JUST THE TOP TEN IS ENOUGH. THANKS.
+----->
+{| class="wikitable" border="1"
+|-
+!width="28"| {{Tooltip| Pos | Position}}
+! Player
+! Player nationality
+! Club
+! Goals
+|-
+|align=center rowspan=1|1
+| [[Milovan Mirosevic]]
+| {{flag|CHI|name=Chilean}}
+| [[Club Deportivo Universidad Católica|Universidad Católica]]
+|align=center| 19
+|-
+|align=center rowspan=1|2
+| [[Mauro Olivi]]
+| {{flag|ARG|name=Argentine}}
+| [[Audax Italiano]]
+|align=center| 18
+|-
+|align=center rowspan=1|3
+| [[Carlos Muñoz (Chilean footballer)|Carlos Muñoz]]
+| {{flag|CHI|name=Chilean}}
+| [[Santiago Wanderers]]
+|align=center| 17
+|-
+|align=center rowspan=2|4
+| [[Juan Manuel Olivera]]
+| {{flag|URU|name=Uruguayan}}
+| [[C.F. Universidad de Chile|Universidad de Chile]]
+|align=center| 16
+|-
+| [[Diego Rivarola]]
+| {{flag|ARG|name=Argentine}}
+| [[Club Universidad de Chile|Universidad de Chile]]
+|align=center| 16
+|-
+|align=center rowspan=3|6
+| [[Roberto Gutiérrez]]
+| {{flag|CHI|name=Chilean}}
+| [[Club Deportivo Universidad Católica|Universidad Católica]]
+|align=center| 14
+|-
+| [[Ezequiel Miralles]]
+| {{flag|ARG|name=Argentine}}
+| [[Colo-Colo]]
+|align=center| 14
+|-
+| [[Gabriel Rodríguez (Argentine footballer)|Gabriel Rodríguez]]
+| {{flag|ARG|name=Argentine}}
+| [[Ñublense]]
+|align=center| 14
+|-
+|}
+Source:<ref>{{cite web|url=http://www.anfp.cl/estadisticas_primeradivision.php |title = Asociación Nacional de Fútbol Profesional - Chile  |access-date=2010-03-24 |url-status=dead |archive-url=https://web.archive.org/web/20100326042612/http://anfp.cl/estadisticas_primeradivision.php |archive-date=2010-03-26 }}</ref>
+
+==References==
+{{reflist}}
+
+== External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+**[https://web.archive.org/web/20090206034341/http://anfp.cl/descargas/5.pdf Season regulations] {{in lang|es}}
+*[http://www.rsssf.com/tablesc/chile10.html 2010 season on RSSSF]{{dead link|date=January 2025|bot=medic}}{{cbignore|bot=medic}}
+
+{{Primera División de Chile}}
+{{2010 in South American Football (CONMEBOL)}}
+
+{{DEFAULTSORT:2010 Primera Division de Chile}}
+[[Category:2010 Primera División de Chile season|  ]]
+[[Category:Primera División de Chile seasons]]
+[[Category:2010 in South American football leagues|Chile]]
+[[Category:2010 in Chilean football|1]]

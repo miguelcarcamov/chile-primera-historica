@@ -1,0 +1,408 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] Copa Banco del Estado
+|dates=15 April – 17 December 2000
+| champions = [[Club Universidad de Chile|Universidad de Chile]] (11th title)
+|relegated=[[Everton de Viña del Mar|Everton]]<br>[[Provincial Osorno]]
+|matches=240
+|goals=697
+|continental_cup1=[[2001 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Club Universidad de Chile|Universidad de Chile]]<br>[[Cobreloa]]<br>[[Deportes Concepción (Chile)|Deportes Concepción]] (Liguilla winners)
+|top_goalscorer=[[Pedro González Vera|Pedro González]] (26)
+|biggest_home_win= 
+|biggest_away_win=
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=1,126,416
+|average_attendance=4,693
+|prev_season=[[1999 Primera División of Chile|1999]]
+|next_season=[[2001 Primera División of Chile|2001]]
+}}
+
+The '''2000 Campeonato Nacional''', known as Campeonato Nacional Copa [[Banco del Estado de Chile|Banco del Estado]] 2000 for sponsorship purposes, was the 69th season of top-flight football in Chile. [[Club Universidad de Chile|Universidad de Chile]] won their 11th title.<ref>{{cite web |url =http://www.uestadisticas.cl/2000-bicampeonato-de-vaccia-2/ |title =El primer campeón del nuevo milenio |work =Uestadisticas.cl |access-date =6 August 2015 }}{{Dead link|date=August 2019 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>  [[Cobreloa]] and [[Deportes Concepción (Chile)|Deportes Concepción]] -as Liguilla winners-, also qualified for the next [[2001 Copa Libertadores|Copa Libertadores]].
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=CLO|name_CLO=[[Cobreloa]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=UES|name_UES=[[Unión Española]]
+|team5=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team6=UCA|name_UCA=[[CDUC|Universidad Católica]]
+|team7=SWA|name_SWA=[[Santiago Wanderers]]
+|team8=AUD|name_AUD=[[Audax Italiano]]
+|team9=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team10=SMO|name_SMO=[[Santiago Morning]]
+|team11=COQ|name_COQ=[[Coquimbo Unido]]
+|team12=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team13=HUA|name_HUA=[[Huachipato]]
+|team14=DPM|name_DPM=[[Deportes Puerto Montt]]
+|team15=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team16=POS|name_POS=[[Provincial Osorno]]
+|win_UCH=18|draw_UCH=7|loss_UCH=5|gf_UCH=62|ga_UCH=27
+|win_CLO=15|draw_CLO=7|loss_CLO=8|gf_CLO=35|ga_CLO=18
+|win_COL=13|draw_COL=10|loss_COL=7|gf_COL=58|ga_COL=46
+|win_UES=13|draw_UES=9|loss_UES=8|gf_UES=43|ga_UES=38
+|win_DCO=11|draw_DCO=11|loss_DCO=8|gf_DCO=51|ga_DCO=42
+|win_UCA=11|draw_UCA=10|loss_UCA=9|gf_UCA=28|ga_UCA=30
+|win_SWA=10|draw_SWA=11|loss_SWA=9|gf_SWA=47|ga_SWA=46
+|win_AUD=11|draw_AUD=7|loss_AUD=12|gf_AUD=38|ga_AUD=34
+|win_PAL=11|draw_PAL=7|loss_PAL=12|gf_PAL=45|ga_PAL=44
+|win_SMO=10|draw_SMO=8|loss_SMO=12|gf_SMO=47|ga_SMO=54
+|win_COQ=10|draw_COQ=7|loss_COQ=13|gf_COQ=36|ga_COQ=47
+|win_OHI=10|draw_OHI=6|loss_OHI=14|gf_OHI=43|ga_OHI=52
+|win_HUA=9|draw_HUA=7|loss_HUA=14|gf_HUA=44|ga_HUA=48
+|win_DPM=9|draw_DPM=6|loss_DPM=15|gf_DPM=42|ga_DPM=54
+|win_EVE=8|draw_EVE=9|loss_EVE=13|gf_EVE=41|ga_EVE=53
+|win_POS=5|draw_POS=8|loss_POS=17|gf_POS=37|ga_POS=64
+
+|col_C=#ffd700|text_C=Champions. Qualified to [[2001 Copa Libertadores]]
+|result1=C
+|col_CL=#ACE1AF|text_CL=Qualify to [[2001 Copa Libertadores]]
+|result2=CL
+|col_LPCL=#D0F0C0|text_LPCL=Qualify to Liguilla Pre-Copa Libertadores
+|result5=LPCL|result6=LPCL|result8=LPCL|result10=LPCL
+|col_R=#FFCCCC|text_R=Relegation to [[Primera B (Chile)|Primera B]]
+|result15=R|result16=R
+|update=complete|source=
+}}
+
+==Scores==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=CLO|team3=COL|team4=DCO|team5=COQ
+|team6=EVE|team7=HUA|team8=OHI|team9=POS|team10=PAL
+|team11=DPM|team12=SMO|team13=UCA|team14=UCH|team15=UES
+|team16=SWA
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_CLO=4–1
+|match_AUD_COL=0–1
+|match_AUD_DCO=1–1
+|match_AUD_COQ=4–0
+|match_AUD_EVE=2–0
+|match_AUD_HUA=2–0
+|match_AUD_OHI=1–0
+|match_AUD_POS=2–0
+|match_AUD_PAL=1–3
+|match_AUD_DPM=1–2
+|match_AUD_SMO=0–0
+|match_AUD_UCA=1–2
+|match_AUD_UCH=0–0
+|match_AUD_UES=1–0
+|match_AUD_SWA=1–3
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_AUD=2–1
+|match_CLO_COL=2–1
+|match_CLO_DCO=2–0
+|match_CLO_COQ=2–2
+|match_CLO_EVE=2–0
+|match_CLO_HUA=3–2
+|match_CLO_OHI=3–1
+|match_CLO_POS=3–0
+|match_CLO_PAL=0–0
+|match_CLO_DPM=6–1
+|match_CLO_SMO=2–0
+|match_CLO_UCA=1–1
+|match_CLO_UCH=1–0
+|match_CLO_UES=3–0
+|match_CLO_SWA=4–2
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=1–0
+|match_COL_CLO=2–2
+|match_COL_DCO=2–2
+|match_COL_COQ=3–3
+|match_COL_EVE=5–0
+|match_COL_HUA=1–1
+|match_COL_OHI=2–1
+|match_COL_POS=2–2
+|match_COL_PAL=0–2
+|match_COL_DPM=2–1
+|match_COL_SMO=5–0
+|match_COL_UCA=3–3
+|match_COL_UCH=1–3
+|match_COL_UES=0–0
+|match_COL_SWA=1–1
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_AUD=1–1
+|match_DCO_CLO=2–1
+|match_DCO_COL=1–2
+|match_DCO_COQ=1–1
+|match_DCO_EVE=0–2
+|match_DCO_HUA=1–0
+|match_DCO_OHI=1–0
+|match_DCO_POS=2–1
+|match_DCO_PAL=1–0
+|match_DCO_DPM=1–0
+|match_DCO_SMO=1–1
+|match_DCO_UCA=1–0
+|match_DCO_UCH=1–2
+|match_DCO_UES=3–2
+|match_DCO_SWA=2–0
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_AUD=0–1
+|match_COQ_CLO=1–1
+|match_COQ_COL=2–1
+|match_COQ_DCO=1–1
+|match_COQ_EVE=1–0
+|match_COQ_HUA=3–2
+|match_COQ_OHI=3–0
+|match_COQ_POS=1–0
+|match_COQ_PAL=3–1
+|match_COQ_DPM=3–2
+|match_COQ_SMO=3–1
+|match_COQ_UCA=0–2
+|match_COQ_UCH=0–0
+|match_COQ_UES=1–2
+|match_COQ_SWA=3–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=2–1
+|match_EVE_CLO=3–2
+|match_EVE_COL=1–2
+|match_EVE_DCO=0–0
+|match_EVE_COQ=2–1
+|match_EVE_HUA=2–2
+|match_EVE_OHI=3–2
+|match_EVE_POS=2–2
+|match_EVE_PAL=0–2
+|match_EVE_DPM=4–0
+|match_EVE_SMO=2–2
+|match_EVE_UCA=2–2
+|match_EVE_UCH=0–3
+|match_EVE_UES=1–1
+|match_EVE_SWA=1–1
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=2–1
+|match_HUA_CLO=1–2
+|match_HUA_COL=2–1
+|match_HUA_DCO=0–1
+|match_HUA_COQ=2–0
+|match_HUA_EVE=2–0
+|match_HUA_OHI=3–2
+|match_HUA_POS=2–2
+|match_HUA_PAL=1–1
+|match_HUA_DPM=2–0
+|match_HUA_SMO=1–2
+|match_HUA_UCA=1–4
+|match_HUA_UCH=1–2
+|match_HUA_UES=2–3
+|match_HUA_SWA=1–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_AUD=0–1
+|match_OHI_CLO=2–1
+|match_OHI_COL=1–3
+|match_OHI_DCO=3–2
+|match_OHI_COQ=2–2
+|match_OHI_EVE=4–3
+|match_OHI_HUA=3–2
+|match_OHI_POS=2–1
+|match_OHI_PAL=2–2
+|match_OHI_DPM=3–2
+|match_OHI_SMO=2–4
+|match_OHI_UCA=1–1
+|match_OHI_UCH=2–0
+|match_OHI_UES=0–2
+|match_OHI_SWA=3–0
+
+|name_POS=[[Provincial Osorno|Osorno]]
+|match_POS_AUD=2–4
+|match_POS_CLO=2–1
+|match_POS_COL=0–1
+|match_POS_DCO=0–1
+|match_POS_COQ=0–0
+|match_POS_EVE=2–0
+|match_POS_HUA=1–1
+|match_POS_OHI=1–1
+|match_POS_PAL=2–0
+|match_POS_DPM=2–0
+|match_POS_SMO=3–1
+|match_POS_UCA=1–2
+|match_POS_UCH=1–1
+|match_POS_UES=1–3
+|match_POS_SWA=1–4
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=2–3
+|match_PAL_CLO=1–1
+|match_PAL_COL=2–4
+|match_PAL_DCO=2–1
+|match_PAL_COQ=3–0
+|match_PAL_EVE=1–0
+|match_PAL_HUA=2–3
+|match_PAL_OHI=1–2
+|match_PAL_POS=5–1
+|match_PAL_DPM=1–1
+|match_PAL_SMO=1–4
+|match_PAL_UCA=0–2
+|match_PAL_UCH=3–1
+|match_PAL_UES=1–4
+|match_PAL_SWA=2–0
+
+|name_DPM=[[Deportes Puerto Montt|P. Montt]]
+|match_DPM_AUD=2–0
+|match_DPM_CLO=0–0
+|match_DPM_COL=2–2
+|match_DPM_DCO=2–0
+|match_DPM_COQ=1–1
+|match_DPM_EVE=4–3
+|match_DPM_HUA=1–3
+|match_DPM_OHI=1–0
+|match_DPM_POS=3–0
+|match_DPM_PAL=1–1
+|match_DPM_SMO=5–1
+|match_DPM_UCA=1–1
+|match_DPM_UCH=1–1
+|match_DPM_UES=0–1
+|match_DPM_SWA=4–2
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_AUD=2–0
+|match_SMO_CLO=1–0
+|match_SMO_COL=4–3
+|match_SMO_DCO=2–0
+|match_SMO_COQ=1–0
+|match_SMO_EVE=1–2
+|match_SMO_HUA=2–1
+|match_SMO_OHI=3–0
+|match_SMO_POS=3–3
+|match_SMO_PAL=0–3
+|match_SMO_DPM=2–3
+|match_SMO_UCA=3–0
+|match_SMO_UCH=1–6
+|match_SMO_UES=0–0
+|match_SMO_SWA=0–0
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=1–1
+|match_UCA_CLO=3–1
+|match_UCA_COL=1–3
+|match_UCA_DCO=0–0
+|match_UCA_COQ=0–0
+|match_UCA_EVE=1–2
+|match_UCA_HUA=2–2
+|match_UCA_OHI=1–3
+|match_UCA_POS=2–1
+|match_UCA_PAL=3–0
+|match_UCA_DPM=5–0
+|match_UCA_SMO=3–2
+|match_UCA_UCH=1–2
+|match_UCA_UES=2–3
+|match_UCA_SWA=3–0
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_AUD=1–1
+|match_UCH_CLO=3–1
+|match_UCH_COL=3–1
+|match_UCH_DCO=0–1
+|match_UCH_COQ=6–1
+|match_UCH_EVE=2–1
+|match_UCH_HUA=2–1
+|match_UCH_OHI=2–0
+|match_UCH_POS=5–2
+|match_UCH_PAL=1–2
+|match_UCH_DPM=2–0
+|match_UCH_SMO=2–1
+|match_UCH_UCA=0–0
+|match_UCH_UES=3–0
+|match_UCH_SWA=1–1
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=2–1
+|match_UES_CLO=0–2
+|match_UES_COL=1–2
+|match_UES_DCO=0–0
+|match_UES_COQ=2–0
+|match_UES_EVE=2–2
+|match_UES_HUA=1–0
+|match_UES_OHI=0–0
+|match_UES_POS=5–1
+|match_UES_PAL=0–0
+|match_UES_DPM=1–0
+|match_UES_SMO=1–1
+|match_UES_UCA=3–3
+|match_UES_UCH=1–2
+|match_UES_SWA=3–2
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_AUD=1–1
+|match_SWA_CLO=0–1
+|match_SWA_COL=1–1
+|match_SWA_DCO=2–1
+|match_SWA_COQ=3–0
+|match_SWA_EVE=1–1
+|match_SWA_HUA=1–0
+|match_SWA_OHI=1–1
+|match_SWA_POS=5–2
+|match_SWA_PAL=2–1
+|match_SWA_DPM=3–2
+|match_SWA_SMO=1–1
+|match_SWA_UCA=4–0
+|match_SWA_UCH=0–6
+|match_SWA_UES=4–0
+
+|update=complete|source=
+}}
+==Liguilla Pre-Copa Libertadores==
+=== Semifinals ===
+{{football box collapsible
+|date = 19 December 2000
+|team1 = [[Deportes Concepción (Chile)|Deportes Concepción]]
+|score = 1 – 0 {{aet}}|
+|report = <!--match report link goes here -->
+|team2 = [[Audax Italiano]]
+|goals1 =[[:es:Mario Vargas|Vargas]] {{golden goal|118}}
+|goals2 =
+|stadium =[[Estadio Fiscal de Talca]]
+|attendance =1,390
+|referee =M. Sánchez
+}}
+{{football box collapsible
+|date = 19 December 2000
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Santiago Morning]]
+|goals1 =[[:es:Juan Carlos Madrid|Madrid]] {{goal|38}}<br />[[Néstor Gorosito|Gorosito]] {{goal|55}}
+|goals2 ={{goal|71}} [[Francis Ferrero|Ferrero]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]]
+|attendance =4,000
+|referee =C. Chandía
+}}
+=== Final ===
+{{football box collapsible
+|date = 21 December 2000
+|team1 = [[Deportes Concepción (Chile)|Deportes Concepción]]
+|score = 3 – 2 {{aet}}|
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 ={{goal|18}} {{goal|29}} [[Mauricio Pozo Quinteros|Pozo]]<br />{{golden goal|97}} [[Luis Chavarría|Chavarría]]
+|goals2 = {{goal|76}} [[Arturo Norambuena|Norambuena]] <br />{{goal|90}} [[Hugo Brizuela|Brizuela]] 
+|stadium =[[Estadio Fiscal de Talca]]
+|attendance =5,082
+|referee =G. Aros
+}}
+[[Deportes Concepción (Chile)|Deportes Concepción]] qualified for the [[2001 Copa Libertadores]]
+
+==See also==
+*[[2000 Copa Apertura]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://www.rsssf.org/tablesc/chile00.html RSSSF Chile 2000]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:2000 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:2000 in Chilean football|1]]
+[[Category:2000 in South American football leagues|Chile]]

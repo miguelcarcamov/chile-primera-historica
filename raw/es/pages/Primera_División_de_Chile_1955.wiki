@@ -1,0 +1,289 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1955
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Palestino, Estadio, 1955-09-24 (645).jpg
+|imagen_pie = Palestino, campeón de la Primera División 1955
+|fecha de inicio = 
+|fecha de cierre = 
+|edición = 23.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Deportivo Palestino|Palestino]]''' (1)
+|subcampeón = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|participantes = 14 equipos
+|goleador = {{bandera|ARG|alt|tamaño=15px}} [[Nicolás Moreno (futbolista argentino)|Nicolás Moreno]] ([[Club de Deportes Green Cross|Green Cross]]) (27 goles)
+|descendidos = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|anterior = [[Primera División de Chile 1954|1954]]
+|actual = 1955
+|siguiente = [[Primera División de Chile 1956|1956]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1955''' fue la 23.º edición de la máxima categoría del [[fútbol]] de [[Chile]].
+
+Fue organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], y contó con la participación de catorce equipos, que disputaron el torneo en dos etapas, cada una de ellas jugadas con un [[sistema de todos contra todos]]. En la primera etapa, de dos rondas, los primeros ocho clubes clasificaron a la liguilla por el campeonato, mientras que el resto de los equipos jugaron la liguilla por el descenso. Los resultados de la segunda etapa, jugada en una ronda, fueron agregados a los de la primera, para definir la posición final.
+
+El campeón del torneo fue [[Club Deportivo Palestino|Palestino]], que logró su primer título de la categoría.<ref>{{cita noticia|título=Ya es campeón Palestino: anoche ganó 2-1 a Unión|url=https://arpa.udp.cl/index.php/la-nacion-4-de-diciembre-de-1955|fechaacceso=25 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=4 de diciembre de 1955|página=1}}</ref>
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1955|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''14.º'''
+|'''[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1954|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Deportivo O'Higgins|O'Higgins]]'''{{refn|group="nota"|La [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]] (ACF) obligó a fusionar a [[Club de Deportes O'Higgins Braden|O'Higgins Braden]] con [[Club de Deportes América de Rancagua|América]] para representar a la ciudad de [[Rancagua]] en [[Liga de Primera|Primera División]], lo que dio origen al [[Club Deportivo O'Higgins]], que ocupó la plaza de O'Higgins Braden.{{harvnp|Gatica Wiermann|2019|p=380}}}}
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Primera etapa ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile55.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=8|empates_AUD=12|perdidos_AUD=6|gf_AUD=54|gc_AUD=54
+|ganados_COL=10|empates_COL=8|perdidos_COL=8|gf_COL=49|gc_COL=39
+|ganados_EVE=10|empates_EVE=9|perdidos_EVE=7|gf_EVE=40|gc_EVE=34
+|ganados_FER=4|empates_FER=11|perdidos_FER=11|gf_FER=46|gc_FER=59
+|ganados_GRE=9|empates_GRE=9|perdidos_GRE=8|gf_GRE=45|gc_GRE=41
+|ganados_MAG=10|empates_MAG=7|perdidos_MAG=9|gf_MAG=46|gc_MAG=47
+|ganados_OHI=9|empates_OHI=8|perdidos_OHI=9|gf_OHI=45|gc_OHI=53
+|ganados_PAL=16|empates_PAL=8|perdidos_PAL=2|gf_PAL=69|gc_PAL=39
+|ganados_RAN=5|empates_RAN=12|perdidos_RAN=9|gf_RAN=36|gc_RAN=45
+|ganados_SMO=6|empates_SMO=7|perdidos_SMO=13|gf_SMO=27|gc_SMO=45
+|ganados_SWA=7|empates_SWA=9|perdidos_SWA=10|gf_SWA=40|gc_SWA=48
+|ganados_UCA=7|empates_UCA=4|perdidos_UCA=15|gf_UCA=38|gc_UCA=52
+|ganados_UCH=10|empates_UCH=8|perdidos_UCH=8|gf_UCH=57|gc_UCH=42
+|ganados_UNI=11|empates_UNI=8|perdidos_UNI=7|gf_UNI=42|gc_UNI=36
+
+|orden_equipo= PAL, UNI, EVE, UCH, COL, AUD, GRE, MAG, OHI, SWA, RAN, FER, SMO, UCA
+
+|encabezado_notas=Clasificación
+|color_C=verde3 |texto_C=[[#Liguilla por el campeonato|Liguilla por el campeonato]]
+|color_D=rojo2 |texto_D=[[#Liguilla por el descenso|Liguilla por el descenso]]
+
+|resultado1=C|resultado2=C|resultado3=C|resultado4=C|resultado5=C|resultado6=C|resultado7=C|resultado8=C
+|resultado9=D|resultado10=D|resultado11=D|resultado12=D|resultado13=D|resultado14=D
+}}
+
+== Liguilla por el campeonato ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile55.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_UNI=[[Unión Española]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=1|empates_AUD=3|perdidos_AUD=3|gf_AUD=12|gc_AUD=16
+|ganados_COL=4|empates_COL=1|perdidos_COL=2|gf_COL=23|gc_COL=16
+|ganados_EVE=3|empates_EVE=2|perdidos_EVE=2|gf_EVE=19|gc_EVE=14
+|ganados_GRE=3|empates_GRE=2|perdidos_GRE=2|gf_GRE=13|gc_GRE=12
+|ganados_MAG=2|empates_MAG=3|perdidos_MAG=2|gf_MAG=12|gc_MAG=11
+|ganados_PAL=3|empates_PAL=0|perdidos_PAL=4|gf_PAL=22|gc_PAL=26
+|ganados_UNI=1|empates_UNI=2|perdidos_UNI=4|gf_UNI=5|gc_UNI=13
+|ganados_UCH=4|empates_UCH=1|perdidos_UCH=2|gf_UCH=19|gc_UCH=17
+
+|orden_equipo= COL, UCH, EVE, GRE, MAG, PAL, AUD, UNI
+}}
+
+=== Tabla agregada ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile55.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_UNI=[[Unión Española]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=9|empates_AUD=15|perdidos_AUD=9|gf_AUD=66|gc_AUD=70
+|ganados_COL=14|empates_COL=9|perdidos_COL=10|gf_COL=72|gc_COL=55
+|ganados_EVE=13|empates_EVE=11|perdidos_EVE=9|gf_EVE=59|gc_EVE=48
+|ganados_GRE=12|empates_GRE=11|perdidos_GRE=10|gf_GRE=58|gc_GRE=53
+|ganados_MAG=12|empates_MAG=10|perdidos_MAG=11|gf_MAG=58|gc_MAG=58
+|ganados_PAL=19|empates_PAL=8|perdidos_PAL=6|gf_PAL=91|gc_PAL=65
+|ganados_UNI=12|empates_UNI=10|perdidos_UNI=11|gf_UNI=47|gc_UNI=49
+|ganados_UCH=14|empates_UCH=9|perdidos_UCH=10|gf_UCH=76|gc_UCH=59
+
+|orden_equipo= PAL, COL, UCH, EVE, GRE, MAG, UNI, AUD
+
+|estado_PAL=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Verde Rosso e Bianco (Strisce).png|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Deportivo Palestino|Palestino]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Liguilla por el descenso ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile55.html RSSSF]
+|puntos_ganado=2
+
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+
+|ganados_FER=1|empates_FER=2|perdidos_FER=2|gf_FER=7|gc_FER=10
+|ganados_OHI=3|empates_OHI=1|perdidos_OHI=1|gf_OHI=12|gc_OHI=11
+|ganados_RAN=2|empates_RAN=1|perdidos_RAN=2|gf_RAN=8|gc_RAN=7
+|ganados_SMO=3|empates_SMO=1|perdidos_SMO=1|gf_SMO=10|gc_SMO=8
+|ganados_SWA=1|empates_SWA=2|perdidos_SWA=2|gf_SWA=8|gc_SWA=8
+|ganados_UCA=1|empates_UCA=1|perdidos_UCA=3|gf_UCA=11|gc_UCA=12
+
+|orden_equipo= SMO, OHI, RAN, SWA, FER, UCA
+}}
+
+=== Tabla agregada ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile55.html RSSSF]
+|puntos_ganado=2
+
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+
+|ganados_FER=5|empates_FER=13|perdidos_FER=13|gf_FER=53|gc_FER=69
+|ganados_OHI=12|empates_OHI=9|perdidos_OHI=10|gf_OHI=57|gc_OHI=64
+|ganados_RAN=7|empates_RAN=13|perdidos_RAN=11|gf_RAN=44|gc_RAN=52
+|ganados_SMO=9|empates_SMO=8|perdidos_SMO=14|gf_SMO=37|gc_SMO=53
+|ganados_SWA=8|empates_SWA=11|perdidos_SWA=12|gf_SWA=48|gc_SWA=56
+|ganados_UCA=8|empates_UCA=5|perdidos_UCA=18|gf_UCA=49|gc_UCA=64
+
+|orden_equipo= OHI, SWA, RAN, SMO, FER, UCA
+
+|estado_UCA=D
+
+|encabezado_notas=Clasificación
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1956|Segunda División]]
+
+|resultado6=D
+}}
+
+== Véase también ==
+* [[Segunda División de Chile 1955|Segunda División 1955]]
+
+== Notas ==
+{{listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro|apellido={{Versalita|Gatica Wiermann}}|nombre=Héctor|título=Almanaque del fútbol chileno. Clubes|editorial=Hueders|ubicación=Santiago|año=2019|isbn=978-956-365-114-0}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile55.html RSSSF Chile 1955]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1954|1954]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1955
+| sucesor = [[Primera División de Chile 1956|1956]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1955]]
+[[Categoría:Temporada 1955 de fútbol en Chile|1]]

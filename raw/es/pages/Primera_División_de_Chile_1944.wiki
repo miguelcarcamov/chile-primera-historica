@@ -1,0 +1,198 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1944
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Colo-Colo, Estadio, 1944-07-14 (74).jpg
+|imagen_pie = Colo-Colo, campeón de la Primera División 1944
+|fecha de inicio = {{fecha|3|6|1944}}
+|fecha de cierre = {{fecha|3|12|1944}}
+|edición = 12.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' (4)
+|subcampeón = [[Audax Italiano]]
+|participantes = 12 equipos
+|goles = 575 {{small|(4,36 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[Alfonso Domínguez]] ([[Club Social y Deportivo Colo-Colo|Colo-Colo]]) y {{bandera|CHI|tamaño=15px}} [[Juan Alcántara]] ([[Audax Italiano]]) (19 goles)
+|anterior = [[Primera División de Chile 1943|1943]]
+|actual = 1944
+|siguiente = [[Primera División de Chile 1945|1945]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1944''' fue la 12.º edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 3 de junio y terminó el 3 de diciembre.
+
+Contó con la participación de doce equipos, debido a la incorporación definitiva a los torneos de la Asociación Central de [[Everton de Viña del Mar|Everton]] de [[Viña del Mar]] y de [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] de [[Valparaíso]], provenientes de la [[Asociación Porteña de Fútbol Profesional]]. Disputaron el torneo de dos rondas con un [[sistema de todos contra todos]].
+
+El campeón fue [[Club Social y Deportivo Colo-Colo|Colo-Colo]], que alzó su cuarto campeonato.<ref>{{cita noticia|título=Colo Colo terminó su campaña ganando al Audax|url=https://arpa.udp.cl/index.php/la-nacion-4-de-diciembre-de-1944|fechaacceso=20 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=4 de diciembre de 1944|página=3}}</ref>
+
+== Equipos participantes ==
+=== Ingresos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 80%;"
+! width=320| {{creciente}} Ingresos
+|- style="background: #D0F0C0;" 
+|'''[[Everton de Viña del Mar|Everton]]''' 
+|- style="background: #D0F0C0;" 
+|'''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]''' 
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px 3 stripes Black Yellow HEX-FFFF00.svg}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px pentasection HEX-E42B2E White.svg}} [[Santiago National Football Club|Santiago National]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile44.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=13|empates_AUD=4|perdidos_AUD=5|gf_AUD=52|gc_AUD=41
+|ganados_BAD=5|empates_BAD=4|perdidos_BAD=13|gf_BAD=28|gc_BAD=49
+|ganados_COL=14|empates_COL=3|perdidos_COL=5|gf_COL=59|gc_COL=32
+|ganados_EVE=4|empates_EVE=5|perdidos_EVE=13|gf_EVE=41|gc_EVE=65
+|ganados_GRE=6|empates_GRE=3|perdidos_GRE=13|gf_GRE=39|gc_GRE=60
+|ganados_MAG=13|empates_MAG=3|perdidos_MAG=6|gf_MAG=60|gc_MAG=37
+|ganados_SMO=11|empates_SMO=7|perdidos_SMO=4|gf_SMO=54|gc_SMO=42
+|ganados_SNA=10|empates_SNA=1|perdidos_SNA=11|gf_SNA=60|gc_SNA=57
+|ganados_SWA=5|empates_SWA=6|perdidos_SWA=11|gf_SWA=35|gc_SWA=46
+|ganados_UCA=11|empates_UCA=5|perdidos_UCA=6|gf_UCA=55|gc_UCA=46
+|ganados_UCH=8|empates_UCH=3|perdidos_UCH=11|gf_UCH=49|gc_UCH=56
+|ganados_UNI=9|empates_UNI=2|perdidos_UNI=11|gf_UNI=43|gc_UNI=44
+
+|orden_equipo= COL, AUD, MAG, SMO, UCA, SNA, UNI, UCH, SWA, GRE, BAD, EVE
+
+|estado_COL=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+|color_PRO=amarillo3|texto_PRO={{nowrap|[[Primera División de Chile 1944#Partido de promoción|Partido de promoción]]}}
+
+|resultado1=C|resultado11=PRO
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Bianco e Nero.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+|-
+|align=center|'''{{Ord|4.|er}} título'''
+|}
+
+== Partido de promoción ==
+El último de la Primera División debía jugar un encuentro con el campeón de la [[División de Ascenso de Chile 1944|edición de 1944]] de la División de Ascenso, [[Club Deportivo Bernardo O'Higgins|Bernardo O'Higgins]], para asegurar la permanencia en la máxima categoría. Si bien, Everton de Viña del Mar fue el colista de la competición, una excepción a los dos equipos debutantes en la serie de honor —Everton y Santiago Wanderers—, dejó al penúltimo equipo, Badminton, como el conjunto que debía disputar este partido.<ref>{{cita noticia|título=Don Manuel Bonilla dirigirá partido del domingo entre Badminton y O'Higgins|url=https://arpa.udp.cl/index.php/la-nacion-12-de-marzo-de-1945|fechaacceso=17 de diciembre de 2025|obra=La Nación|fecha=12 de marzo de 1945|página=6}}</ref><ref>{{cita noticia|título=Esta tarde quedará designado el 12.º participante del certamen profesional: O'Higgins o Badminton|url=https://arpa.udp.cl/index.php/la-nacion-18-de-marzo-de-1945|fechaacceso=18 de diciembre de 2025|obra=La Nación|fecha=18 de marzo de 1945|página=20}}</ref>
+
+{{Partido
+|local = [[Club de Deportes Badminton|Badminton]]
+|resultado = 3-1
+|visita = Bernardo O'Higgins
+|fecha = {{fecha|18|3|1945}}
+|estadio = [[Estadio de Carabineros|Carabineros]]
+|asistencia = 7000
+|ciudad = [[Santiago de Chile|Santiago]]
+|árbitro = Manuel Bonilla
+|goleslocal = 
+* Rivera {{gol|45}}
+* López {{gol|49}}
+* Zamora {{gol|53}}
+|golesvisita =
+* Astudillo {{gol|52|pen.}}
+|reporte = https://arpa.udp.cl/index.php/la-nacion-19-de-marzo-de-1945
+}}
+
+Con este resultado, ambos equipos permanecerían en sus respectivas divisiones para 1945. Sin embargo, al día siguiente, los dirigentes de Bernardo O'Higgins presentaron un reclamo formal ante la Asociación Central de Fútbol (ACF) para que Badminton fuera despojado de los puntos, con la argumentación de que hubo alineación irregular del zaguero [[Carlos Atlagic]], sobre quien pesaba una sanción dispuesta por la Asociación Central y ratificada por la [[Federación de Fútbol de Chile]], al igual que todos sus compañeros que integraron la [[selección de fútbol de Chile|selección chilena]] en el [[Campeonato Sudamericano 1945|Sudamericano de 1945]].<ref>{{cita noticia|título=Badminton seguirá en la División de Honor|url=https://arpa.udp.cl/index.php/la-nacion-19-de-marzo-de-1945|fechaacceso=20 de diciembre de 2025|obra=La Nación|fecha=19 de marzo de 1945|página=3}}</ref><ref>{{cita noticia|título=Club B. O'Higgins presentó anoche su reclamo formal|url=https://arpa.udp.cl/index.php/la-nacion-20-de-marzo-de-1945|fechaacceso=20 de diciembre de 2025|obra=La Nación|fecha=20 de marzo de 1945|página=11}}</ref> Por su parte, Badminton arguyó que el castigo a Atlagic no regía debido a que el partido correspondía a la temporada 1944, y que fue aplazado por la misma Asociación.<ref name=estadio>{{cita noticia|título=Desde la altura|publicación=[[Estadio (Chile)|Estadio]]|fecha=23 de marzo de 1945|número=97|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0068657.pdf#page=398|fechaacceso=20 de diciembre de 2025}}</ref> Ante esto, la ACF resolvió que el partido se repetiría el siguiente domingo y que Badminton debería pagar una multa de quinientos [[Peso (moneda de Chile, 1817-1960)|pesos]].<ref name=rf>{{cita web|autor1=Puntero Fantasma|título=La primera definición de ascenso de la historia|url=http://www.futuro.cl/blog/2016/03/la-primera-definicion-de-ascenso-de-la-historia/|obra=[[Radio Futuro]]|fecha=31 de marzo de 2016|fechaacceso=1 de abril de 2016}}</ref><ref>{{cita noticia|título=Se dispuso la repetición del partido Badminton O'Higgins|url=https://arpa.udp.cl/index.php/la-nacion-20-de-marzo-de-1945|fechaacceso=20 de diciembre de 2025|obra=La Nación|fecha=20 de marzo de 1945|página=11}}</ref> La revista ''[[Estadio (Chile)|Estadio]]'' opinó:
+
+{{Cita|«¿Qué clase de match es entonces éste? Si no es oficial, ¿por qué hay ascenso y descenso? Si es amistoso, ¿por qué no se permitió el cambio de jugadores? Curioso el criterio… Tan curioso, que para dejar contento a todo el mundo se dictaminó algo que no ha podido contentar a nadie».<ref name=estadio/>}}
+
+Si bien, en un comienzo la ACF dictaminó que el nuevo partido era con entrada liberada, luego decidió que lo recaudado iría como donación para costear el viaje de la representación chilena en el [[Campeonato Sudamericano de Atletismo|Sudamericano de Atletismo]] de Montevideo.<ref>{{cita noticia|título=El match Badminton - O'Higgins|url=https://arpa.udp.cl/index.php/la-nacion-24-de-marzo-de-1945|fechaacceso=20 de diciembre de 2025|obra=La Nación|fecha=24 de marzo de 1945|página=11}}</ref> La ACF, además, aclaró que la única forma de que Bernardo O'Higgins asegurara su ascenso era ganar en los 90 minutos reglamentarios.<ref name=rf/><ref name=romper>{{cita noticia|título=Hasta el último bregó el O'Higgins por romper un empate con Badminton que le era perjudicial|url=https://arpa.udp.cl/index.php/la-nacion-26-de-marzo-de-1945|fechaacceso=20 de diciembre de 2025|obra=La Nación|fecha=26 de marzo de 1945|página=3}}</ref>
+
+{{Partido
+|local = [[Club de Deportes Badminton|Badminton]]
+|resultado = 1-1
+|visita = Bernardo O'Higgins
+|fecha = {{fecha|25|3|1945}}
+|estadio = Carabineros
+|asistencia = 7000
+|ciudad = Santiago
+|árbitro = Francisco Rivas
+|goleslocal = 
+* González {{gol|31}}
+|golesvisita =
+* Piña {{gol|20}}
+|reporte = https://arpa.udp.cl/index.php/la-nacion-26-de-marzo-de-1945
+}}
+
+Con este resultado ambos equipos permanecieron en sus respectivas divisiones en la temporada 1945.<ref name=romper/>
+
+== Véase también ==
+* [[Campeonato de Apertura de Chile 1944|Campeonato de Apertura 1944]]
+* [[Campeonato de Campeones de Chile 1944|Campeonato de Campeones 1944]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile44.html RSSSF Chile 1944]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1943|1943]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1944
+| sucesor = [[Primera División de Chile 1945|1945]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1944]]
+[[Categoría:Temporada 1944 de fútbol en Chile|1]]

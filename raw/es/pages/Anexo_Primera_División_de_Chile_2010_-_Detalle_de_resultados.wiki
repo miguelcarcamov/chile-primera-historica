@@ -1,0 +1,4366 @@
+En este anexo se detallan los partidos del torneo de la [[Primera División de Chile 2010]], detallados para cada una de las 34 fechas de la primera y segunda rueda.
+
+== Primera rueda ==
+
+=== Fecha 1 ===
+
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 3:2''' (1:1)|
+visita = [[Colo-Colo]]|
+fecha = 23 de enero de 2010, 19:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Pablo Pozo]]|
+asistencia = 4.533|
+goleslocal = [[Eros Perez|Perez]] {{gol|22}} <br />[[Gastón Leva|Leva]] {{gol|51|pen.}} <br />[[Juan Estay|Estay]] {{gol|75}}|
+golesvisita = [[Ezequiel Miralles|Miralles]] {{gol|19}} <br />[[Esteban Paredes|Paredes]] {{gol|62}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5390|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 0:1''' (0:1)|
+visita = [[Unión Española]]|
+fecha = 23 de enero de 2010, 21:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Jorge Osorio]]|
+asistencia = 6.115|
+golesvisita = [[Fernando Cordero Fonseca|Cordero]] {{gol|1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5394|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 2:1''' (1:1)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 24 de enero de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Manuel Acosta]]|
+asistencia = 3.500|
+goleslocal = [[Johan Fuentes|Fuentes]] {{gol|14}} <br />[[Marcos Lazaga|Lazaga]] {{gol|90+2}}|
+golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|30}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5402|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 2:3''' (0:1)|
+visita = [[Deportes La Serena]]|
+fecha = 24 de enero de 2010, 17:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Carlos Ulloa]]|
+asistencia = 572|
+goleslocal = [[Sergio Comba|Comba]] {{gol|77|pen.|82}}|
+golesvisita = [[Gonzalo Rovira (futbolista)|Rovira]] {{gol|40}} <br />[[Manuel Neira|Neira]] {{gol|60}} <br />[[Carlos Tapia|Tapia]] {{gol|72}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5401|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 2:1''' (2:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 24 de enero de 2010, 17:30 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 1.838|
+goleslocal = [[Daud Gazale|Gazale]] {{gol|43}} <br />[[Manuel Villalobos|Villalobos]] {{gol|44}}|
+golesvisita = [[Joel Soto|Soto]] {{gol|73}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5407|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 24 de enero de 2010, 17:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Guido Aros]]|
+asistencia = 1.104|
+goleslocal = [[Rodrigo Riquelme|Riquelme]] {{gol|36}}|
+golesvisita = [[Francisco Arrué|Arrué]] {{gol|90}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5405|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 5:1''' (1:1)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 24 de enero de 2010, 20:00 |
+estadio = [[Estadio Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 8.723|
+goleslocal = [[Mauricio Victorino|Victorino]] {{gol|26}} <br />[[Juan Manuel Olivera|Olivera]] {{gol|50||62}} <br />[[Walter Montillo|Montillo]] {{gol|58}} <br />[[Eduardo Vargas|Vargas]] {{gol|88}}|
+golesvisita = [[Jean Paul Pineda|Pineda]] {{gol|44}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5404|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 5:6''' (2:3)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 25 de enero de 2010, 20:00|
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Francisco Caamaño Calderón|Francisco Caamaño]]|
+asistencia = 3.720|
+goleslocal = [[Sebastián Pinto|Pinto]] {{gol|1}} <br />[[Mauro Olivi|Olivi]] {{gol|31||71}} <br />[[Marco Medel|Medel]] {{gol|47}} <br />[[Carlos Garrido|Garrido]] {{gol|90+2}}|
+golesvisita = [[Gabriel Rodríguez|Rodríguez]] {{gol|13||23}} <br />[[Sebastián Malandra|Malandra]] {{gol|27}} <br />[[Pablo González Reyes|González]] {{gol|58}} <br />[[José Luis Muñoz Muñoz|Muñoz]] {{gol|90}} <br />[[Luis Núñez|Núñez]] {{gol|90+1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5416|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 17 de febrero de 2010, 19:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Enrique Osses]]|
+asistencia = 7.550|
+goleslocal = [[Enzo Gutiérrez|Gutiérrez]] {{gol|68}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5665|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 2 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 0:1''' (0:0)|
+visita = [[Unión San Felipe]]|
+fecha = 29 de enero de 2010, 20:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Jorge Osorio]]|
+asistencia = 1.260|
+goleslocal = |
+golesvisita = [[Víctor Meza|Meza]] {{gol|69}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5465|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 0:0|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 29 de enero de 2010, 20:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Carlos Ulloa]]|
+asistencia = Sin|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5468|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 3:0''' (0:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 30 de enero de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 777|
+goleslocal = [[José Galván|Galván]] {{gol|61}} <br />[[Hans Salinas|Salinas]] {{gol|85}} <br />[[Juan Silva|Silva]] {{gol|90}}|
+golesvisita = |
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5470|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:1''' (1:1)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 30 de enero de 2010, 19:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Patricio Polic]]|
+asistencia = 8.000|
+goleslocal = [[Rodrigo Toloza|Toloza]] {{gol|5}}
+[[Milovan Mirosevic|Mirosevic]] {{gol|89}}|
+golesvisita = [[Rodrigo Riquelme|Riquelme]] {{gol|45}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5471|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 1:2''' (1:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 30 de enero de 2010, 20:00 |
+estadio = [[Estadio Municipal Ángel Navarrete Candia|Municipal Ángel Navarrete Candia]]|
+ciudad = [[Limache]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 2.182|
+goleslocal = [[Alexis Flores (futbolista)|Flores]] {{gol|8}}|
+golesvisita = [[Kevin Hardbottle|Hardbottle]] {{gol|25}} <br />[[Mauricio Aros|Aros]] {{gol|90+3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5477|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 0:2''' (0:1)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 30 de enero de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Eduardo Ponce]]|
+asistencia = Sin|
+goleslocal = |
+golesvisita = [[César Cortés|Cortés]] {{gol|6||83}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5478|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 2:4''' (1:2)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 30 de enero de 2010, 21:30 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Claudio Puga]]|
+asistencia = 10.000|
+goleslocal = [[Patricio Rubina|Rubina]] {{gol|23}} <br />[[Roberto Jiménez|Jiménez]] {{gol|87}}|
+golesvisita = [[Juan Manuel Olivera|Olivera]] {{gol|2||53|pen.|64}}<br /> [[Marco Estrada|Estrada]] {{gol|4}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5476|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 2:2''' (2:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 31 de enero de 2010, 17:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 4.000|
+goleslocal = [[Fernando Cordero Fonseca|Cordero]] {{gol|4||41}}|
+golesvisita = [[Cristián Reynero|Reynero]] {{gol|52}} <br />[[Cristián Canío|Canío]] {{gol|61}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5482|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 3:1''' (1:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 31 de enero de 2010, 19:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Enrique Osses]]|
+asistencia = 20.000|
+goleslocal = [[Cristián Olguín|Olguín]] {{gol|21|a.g.}} <br />[[Esteban Paredes|Paredes]] {{gol|55}} <br />[[Macnelly Torres|Torres]] {{gol|70}}|
+golesvisita = [[Marcos Lazaga|Lazaga]] {{gol|67}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5483|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 3 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 4:0''' (1:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 2 de febrero de 2010, 19:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 6.000|
+goleslocal = [[Damián Díaz|Díaz]] {{gol|23}} <br />[[Juan José Morales|Morales]] {{gol|49}} <br />[[Milovan Mirosevic|Mirosevic]] {{gol|59|pen.}} <br />[[Francisco Silva Gajardo|Silva]] {{gol|81}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5507|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 1:2''' (1:1)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 2 de febrero de 2010, 21:30 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 4.161|
+goleslocal = [[Jaime Grondona|Grondona]] {{gol|43}}|
+golesvisita = [[Felipe Muñoz Flores|Muñoz]] {{gol|20}} <br />[[Otelo Ocampos|Ocampos]] {{gol|57}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5509|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 1:3''' (1:1)|
+visita = [[Club Deportivo San Luis|San Luis]] |
+fecha = 2 de febrero de 2010, 21:30 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Francisco Caamaño]]|
+asistencia = 3.500|
+goleslocal = [[Manuel Neira|Neira]] {{gol|33}}|
+golesvisita = [[Joel Soto|Soto]] {{gol|14}} <br />[[Alexis Flores (futbolista)|Flores]] {{gol|90}} <br />[[Gerson Martínez|Martínez]] {{gol|90+3}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5510|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 3 de febrero de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Patricio Polic]]|
+asistencia = 3.781|
+goleslocal = [[Aníbal Domeneghini|Domeneghini]] {{gol|12}} <br />[[Felipe Salinas|Salinas]] {{gol|70}}|
+golesvisita = [[Jean Paul Pineda|Pineda]] {{gol|87}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5518|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 0:0|
+visita = [[Unión Española]]|
+fecha = 3 de febrero de 2010, 18:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 1.621|
+goleslocal = |
+golesvisita = |
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5519|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:2''' (1:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 3 de febrero de 2010, 20:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Manuel Acosta]]|
+asistencia = 3.000|
+goleslocal = [[Fernando Saavedra|Saavedra]] {{gol|7}}|
+golesvisita = [[Boris Rieloff|Rieloff]] {{gol|45}} <br />[[Cristián Reynero|Reynero]] {{gol|76}}| 
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5522|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club de Deportes Ñublense|Ñublense]] |
+fecha = 3 de febrero de 2010, 20:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Guido Aros]]|
+asistencia = 4.000|
+goleslocal = [[Manuel Villalobos|Villalobos]] {{gol|85}}|
+golesvisita = [[Luis Flores Abarca|Abarca]] {{gol|44}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5520|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 2:1''' (1:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 3 de febrero de 2010, 21:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Pablo Pozo]]|
+asistencia = 16.000|
+goleslocal = [[Mauro Guevgeozián|Guevgeozián]] {{gol|24}} <br />[[Daniel González Calvo|González]] {{gol|58}}|
+golesvisita = [[Marco Estrada|Estrada]] {{gol|34}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5521|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 3:0''' (1:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 4 de febrero de 2010, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Claudio Puga]]|
+asistencia = 15.330|
+goleslocal = [[Ezequiel Miralles|Miralles]] {{gol|45+1||82||87}}|
+golesvisita = |
+reporte =http://www.anfp.cl/noticia.php?id_noticia=5534|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 4 ===
+
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 5 de febrero de 2010, 20:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Pablo Pozo]]|
+asistencia = 7.000|
+goleslocal = [[Mario Pierani|Pierani]] {{gol|79}}|
+golesvisita = [[David Henríquez|Henríquez]] {{gol|4}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5554|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 2:1''' (2:1)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 6 de febrero de 2010, 19:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[René De la Rosa]]|
+asistencia = 1.500|
+goleslocal = [[Juan Cabral (futbolista)|Cabral]] {{gol|35}} <br />[[Otelo Ocampos|Ocampos]] {{gol|39}}|
+golesvisita = [[Mauro Guevgeozián|Guevgeozián]] {{gol|24}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5557|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 3:0''' (1:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 6 de febrero de 2010, 21:30 |
+estadio = [[Estadio Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Enrique Osses]]|
+asistencia = 8.449|
+goleslocal = [[Mauricio Victorino|Victorino]] {{gol|22}} <br />[[Juan Manuel Olivera|Olivera]] {{gol|56}} <br />[[Edson Puch|Puch]] {{gol|60}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5556|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 1:2''' (0:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 7 de febrero de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 832|
+goleslocal = [[Javier León|León]] {{gol|85}}|
+golesvisita = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|55}} <br />[[Kevin Harbottle|Harbottle]] {{gol|83}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5559|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 1:0''' (1:0)|
+visita = [[Unión San Felipe]]|
+fecha = 7 de febrero de 2010, 18:00 |
+estadio = [[Estadio Municipal Roberto Bravo Santibáñez|Municipal Roberto Bravo Santibáñez]]|
+ciudad = [[Melipilla]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 1.500|
+goleslocal = [[Sergio Comba|Comba]] {{gol|8}}|
+golesvisita = |
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5563|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 1:0''' (1:0)|
+visita = [[Colo-Colo]]|
+fecha = 7 de febrero de 2010, 18:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 8.051|
+goleslocal = [[Martín Ligüera|Ligüera]] {{gol|27}}|
+golesvisita = | 
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5560|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 5:0''' (3:0)|
+visita = [[Deportes La Serena]]|
+fecha = 7 de febrero de 2010, 19:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 6.500|
+goleslocal = [[Alejandro Da Silva|Da Silva]] {{gol|16||26||53}} <br />[[Sebastián Ubilla|Ubilla]] {{gol|45}} <br />[[Carlos Muñoz Rojas|Muñoz]] {{gol|75|pen.}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5565|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 7 de febrero de 2010, 20:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Claudio Puga]]|
+asistencia = 6.000|
+goleslocal = [[Gabriel Rodríguez|Rodríguez]] {{gol|41}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5569|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 3:1''' (1:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 7 de febrero de 2010, 20:30 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Jorge Osorio]]|
+asistencia = 3.566|
+goleslocal = [[Emison da Conceiçao|Roberval]] {{gol|37}} <br />[[Cristián Canío|Canío]] {{gol|76||89}}|
+golesvisita = [[Aníbal Domeneghini|Domeneghini]] {{gol|90+3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5568|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 5 ===
+
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 2:2''' (0:1)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 12 de febrero de 2010, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 9.500|
+goleslocal = [[Matías Quiroga|Quiroga]] {{gol|54}} <br />[[Cristian Bogado|Bogado]] {{gol|83}}|
+golesvisita = [[Pablo González Reyes|González]] {{gol|41|pen.}}<br />[[Renato Ramos|Ramos]] {{gol|74}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5627|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 3:3''' (1:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 13 de febrero de 2010, 18:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Jorge Osorio]]|
+asistencia = 9.000|
+goleslocal = [[Carlos Muñoz Rojas|Muñoz]] {{gol|13}} <br />[[Alejandro Da Silva|Da Silva]] {{gol|79}} <br />[[Moisés Villarroel|Villarroel]] {{gol|82}}|
+golesvisita = [[Álvaro Fernández (futbolista uruguayo)|Fernández]] {{gol|40}} <br />[[Juan Manuel Olivera|Olivera]] {{gol|55|pen.}} <br />[[Gabriel Vargas Venegas|Vargas]] {{gol|71}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5620|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 13 de febrero de 2010, 19:00 |
+estadio = [[Estadio Municipal Roberto Bravo Santibáñez|Municipal Roberto Bravo Santibáñez]]|
+ciudad = [[Melipilla]] |
+refe = [[Enrique Osses]]|
+asistencia = 556|
+goleslocal = [[Sergio Comba|Comba]] {{gol|38|pen.|50}}|
+golesvisita = [[Nicolás Canales|Canales]] {{gol|68|pen.}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5618|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 3:1''' (1:1)|
+visita = [[Unión San Felipe]]|
+fecha = 13 de febrero de 2010, 21:00 |
+estadio = [[Estadio La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Guido Aros]]|
+asistencia = 2.300|
+goleslocal = [[Roberto Jiménez|Jiménez]] {{gol|36}} <br />[[Gonzalo Rovira (futbolista)|Rovira]] {{gol|49}} <br />[[Manuel Neira|Neira]] {{gol|90+2}}|
+golesvisita = [[David Distéfano|Distéfano]] {{gol|6}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5621|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobreloa|Cobreloa]]|
+resultado = 1:1''' (1:1)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 14 de febrero de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 4.004|
+goleslocal = [[Marco Antonio Lazaga|Lazaga]] {{gol|33}}|
+golesvisita = [[Gustavo Lorenzetti|Lorenzetti]] {{gol|32}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5625|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 5:1''' (3:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 14 de febrero de 2010, 17:30 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]] |
+refe = [[Pablo Pozo]]|
+asistencia = 3.905|
+goleslocal = [[Lucas Ojeda|Ojeda]] {{gol|13}} <br />[[Kevin Harbottle|Harbottle]] {{gol|23||25||56}} <br />[[Luis Casanova|Casanova]] {{gol|78}}|
+golesvisita = [[Cristián Canío|Canío]] {{gol|32}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5632|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:2''' (0:1)|
+visita = [[Unión Española]]|
+fecha = 14 de febrero de 2010, 18:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Patricio Polic]]|
+asistencia = 2.530|
+goleslocal = [[Manuel Villalobos|Villalobos]] {{gol|80}}|
+golesvisita = [[Alexander Medina|Medina]] {{gol|44}} <br />[[Martín Ligüera|Ligüera]] {{gol|61}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5631|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 0:2''' (0:1)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 14 de febrero de 2010, 18:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Claudio Puga]]|
+asistencia = 2.127|
+goleslocal = |
+golesvisita = [[Sebastián Montesinos|Montesinos]] {{gol|19}} <br />[[César Cortés|Cortés]] {{gol|87}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5630|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 0:2''' (0:1)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 14 de febrero de 2010, 20:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 4.855|
+goleslocal = |
+golesvisita = [[Álvaro Pintos|Pintos]] {{gol|16}} <br />[[Hans Salinas|Salinas]] {{gol|90+4}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5626|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 6 ===
+
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 0:1''' (0:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 19 de febrero de 2010, 20:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Alvaro García (Árbitro)|Álvaro García]]|
+asistencia = 4.205|
+goleslocal = |
+golesvisita = [[Gabriel Sandoval|Sandoval]] {{gol|90+1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5679|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 20 de febrero de 2010, 18:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Pablo Pozo]]|
+asistencia = 4.318|
+goleslocal = [[Fernando Cordero Fonseca|Cordero]] {{gol|26}} <br />[[Roberto Órdenes|Órdenes]] {{gol|90+1}}|
+golesvisita = [[Pablo Vranjican|Vranjican]] {{gol|87}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5696|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 20 de febrero de 2010, 18:00 |
+estadio = [[Estadio Municipal de Yumbel|Municipal de Yumbel]]|
+ciudad = [[Yumbel]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 1.277|
+goleslocal = [[Gustavo Lorenzetti|Lorenzetti]] {{gol|21}}|
+golesvisita = [[Gerson Martínez|Martínez]] {{gol|78}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5698|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 2:3''' (1:0)|
+visita = [[Colo-Colo]]|
+fecha = 20 de febrero de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Claudio Puga]]|
+asistencia = 7.224|
+goleslocal = [[Cristián Canío|Canío]] {{gol|27}} <br />[[Oliver Toledo|Toledo]] {{gol|46}}|
+golesvisita = [[Ezequiel Miralles|Miralles]] {{gol|58||81}} <br />[[Carlos Garrido|Garrido]] {{gol|84|a.g.}} |
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5697|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 21 de febrero de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 782|
+goleslocal = [[Jean Paul Pineda|Pineda]] {{gol|45}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5704|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 21 de febrero de 2010, 18:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Jorge Osorio]]|
+asistencia = 2.789|
+goleslocal = [[Víctor Meza|Meza]] {{gol|11||53}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5707|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 21 de febrero de 2010, 18:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[René De La Rosa]]|
+asistencia = 1.480|
+goleslocal = [[Miguel Escalona|Escalona]] {{gol|90+1}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5702|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 3:1''' (2:0)|
+visita = [[Deportes La Serena]]|
+fecha = 21 de febrero de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Enrique Osses]]|
+asistencia = 6.848|
+goleslocal = [[Luis Flores Abarca|Abarca]] {{gol|11}}<br />[[Renato Ramos|Ramos]] {{gol|13}}<br />[[Gabriel Rodríguez|Rodríguez]] {{gol|89}}|
+golesvisita = [[Roberto Jiménez|Jiménez]] {{gol|68}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5710|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 21 de febrero de 2010, 20:00 |
+estadio = [[Estadio Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 5.420|
+goleslocal = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|24|pen.}} <br />[[Diego Rivarola|Rivarola]] {{gol|65}}|
+golesvisita = [[Sergio Comba|Comba]] {{gol|60}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5706|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 7 ===
+
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 3:3''' (1:2)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 13 de marzo de 2010, 18:00 |
+estadio = [[Estadio Municipal Ángel Navarrete Candia|Municipal Ángel Navarrete Candia]]|
+ciudad = [[Limache]]|
+refe = [[Patricio Polic]]|
+asistencia = 1.546|
+goleslocal = [[Joel Soto|Soto]] {{gol|15||90}}<br /> [[Mario Pierani|Pierani]] {{gol|66|pen.}}|
+golesvisita = [[Luis Flores Abarca|Flores]] {{gol|34||37}}<br /> [[José Luis Muñoz Muñoz|Muñoz]] {{gol|75}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5889|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 0:0|
+visita = [[Unión San Felipe]]|
+fecha = 14 de marzo de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 3.860|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5757|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 14 de marzo de 2010, 17:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Claudio Puga]]|
+asistencia = 5.453|
+goleslocal = [[Pablo Darío López|López]] {{gol|22}} <br />[[Sebastián Ubilla|Ubilla]] {{gol|90+2}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5894|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 1:1''' (0:1)|
+visita = [[Unión Española]]|
+fecha = 14 de marzo de 2010, 17:00 |
+estadio = [[Estadio Municipal Roberto Bravo Santibáñez|Municipal Roberto Bravo Santibáñez]]|
+ciudad = [[Melipilla]]|
+refe = [[Guido Aros]]|
+asistencia = 600|
+goleslocal = [[Renzo Yáñez|Yáñez]] {{gol|62}}|
+golesvisita = [[Raúl Estévez|Estévez]] {{gol|42}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5895|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 1:3''' (0:2)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 14 de marzo de 2010, 19:30<ref>Partido suspendido a los 55' debido a un [[Apagón de Chile de 2010|corte de energía eléctrica]]. El encuentro se completó el 15 de marzo.</ref> |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 3.000|
+goleslocal = [[Manuel Neira|Neira]] {{gol|51}}|
+golesvisita = [[Cristián Canío|Canío]] {{gol|10}}<br /> [[Mauro Olivi|Olivi]] {{gol|18||70|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5760|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 4:3''' (3:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 6 de abril de 2010, 16:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[René de La Rosa]]|
+asistencia = 2.047|
+goleslocal = [[Nelson Rebolledo|Rebolledo]] {{gol|23}} <br />[[Manuel Villalobos|Villalobos]] {{gol|32|pen.}} <br />[[Edgardo Abdala|Abdala]] {{gol|45}} <br />[[Matías García|García]] {{gol|63}}|
+golesvisita = [[Román Cuello|Cuello]] {{gol|50}} <br />[[Jean Paul Pineda|Pineda]] {{gol|61}} <br />[[Esteban Sáez|Sáez]] {{gol|77}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6165|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 3:3''' (1:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 14 de julio de 2010, 15:30 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Enrique Osses]]|
+asistencia = 7.028|
+goleslocal = [[Gonzalo Ludueña|Ludueña]] {{gol|34}} <br/>[[Luis Casanova|Casanova]] {{gol|61}} <br/>[[Samuel Teuber|Teuber]] {{gol|88}}|
+golesvisita = [[José Contreras|Contreras]] {{gol|20}} <br/>[[Juan Manuel Olivera|Olivera]] {{gol|75}} <br/>[[Diego Rivarola|Rivarola]] {{gol|80}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7217|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 2:0''' (2:0)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 14 de julio de 2010, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 8.320|
+goleslocal = [[Matías Quiroga|Quiroga]] {{gol|16||22}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7220|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 21 de julio de 2010, 18:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 1.886|
+goleslocal = [[Claudio Muñoz|Muñoz]] {{gol|86|a.g.}} |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7296|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 8 ===
+
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 6:1''' (4:1)|
+visita = [[Deportes La Serena]]|
+fecha = 19 de marzo de 2010, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Jorge Osorio]]|
+asistencia = 5.760|
+goleslocal = [[Charles Aránguiz|Aránguiz]] {{gol|2||55}} <br />[[Ezequiel Miralles|Miralles]] {{gol|5}} <br />[[Esteban Paredes|Paredes]] {{gol|10}} <br />[[Roberto Cereceda|Cereceda]] {{gol|43|pen.}} <br />[[Claudio Graf|Graf]] {{gol|57}}|
+golesvisita = [[Manuel Neira|Neira]] {{gol|19}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5960|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 2:2''' (1:1)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 20 de marzo de 2010, 17:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[René de la Rosa]]|
+asistencia = 4.669|
+goleslocal = [[Enzo Gutiérrez|Gutiérrez]] {{gol|37}}<br />[[Kevin Harbottle|Harbottle]] {{gol|52}}|
+golesvisita = [[Franco Quiroga|Quiroga]] {{gol|12}}<br />[[Rubén Darío Gigena|Gigena]] {{gol|88}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5966|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 0:1''' (0:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 20 de marzo de 2010, 17:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 8.429|
+goleslocal = |
+golesvisita = [[Gabriel Vargas Venegas|Vargas]] {{gol|64}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5962|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 20 de marzo de 2010, 19:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 2.071|
+goleslocal = [[Sebastián Montesinos|Montesinos]] {{gol|23}}|
+golesvisita = [[Sergio Comba|Comba]] {{gol|53}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=5965|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 4:2''' (1:1)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 21 de marzo de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 713|
+goleslocal = [[Jean Paul Pineda|Pineda]] {{gol|25}} <br />[[Álvaro Pintos|Pintos]] {{gol|78}} <br />[[Carlos Soza|Soza]] {{gol|87}} <br />[[Román Cuello|Cuello]] {{gol|90+2|pen.}}|
+golesvisita = [[Leandro Zarosa|Zarosa]] {{gol|26}} <br />[[Alexis Flores (futbolista)|Flores]] {{gol|85}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5968|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:3''' (1:2)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 21 de marzo de 2010, 19:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Enrique Osses]]|
+asistencia = 3.976|
+goleslocal = [[Mauro Olivi|Olivi]] {{gol|12}}|
+golesvisita = [[Milovan Mirosevic|Mirosevic]] {{gol|17}} <br />[[Boris Rieloff|Rieloff]] {{gol|43|a.g.}} <br />[[Fernando Meneses|Meneses]] {{gol|90+2}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=5969|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 3:3''' (1:2)|
+visita = [[Unión Española]]|
+fecha = 14 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Patricio Polic]]|
+asistencia = 823|
+goleslocal = [[Otelo Ocampos|Ocampos]] {{gol|67}} <br />[[Juan Cabral (futbolista)|Cabral]] {{gol|81}} <br />[[Gustavo Lorenzetti|Lorenzetti]] {{gol|88}}|
+golesvisita = [[Braulio Leal|Leal]] {{gol|16}} <br />[[Alexander Medina|Medina]] {{gol|34}} <br />[[Nicolás Núñez|Núñez]] {{gol|83}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6257|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 1:1''' (1:1)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 5 de mayo de 2010, 13:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Manuel Acosta]]|
+asistencia = 2.800|
+goleslocal = [[Ever Cantero|Cantero]] {{gol|5}}|
+golesvisita = [[Luis Flores Abarca|Abarca]] {{gol|41}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6497|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 12 de mayo de 2010, 20:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 1.028|
+goleslocal = [[Carlos Alzamora|Alzamora]] {{gol|71|pen.}} |
+golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|63}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6577|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 9 ===
+
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 4:2''' (0:1)|
+visita = [[Unión San Felipe]]|
+fecha = 26 de marzo de 2010, 20:00 |
+estadio = [[Estadio Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Guido Aros]]|
+asistencia = 1.950|
+goleslocal = [[Edson Puch|Puch]] {{gol|62}} <br />[[Juan Manuel Olivera|Olivera]] {{gol|71}} <br />[[Diego Rivarola|Rivarola]] {{gol|76}} <br />[[Walter Montillo|Montillo]] {{gol|83}}|
+golesvisita = [[Ceferino Denis|Denis]] {{gol|11}} <br />[[Víctor Meza|Meza]] {{gol|51}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6044|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 27 de marzo de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Francisco Caamaño]]|
+asistencia = 3.693|
+goleslocal = [[Ever Cantero|Cantero]] {{gol|72}}|
+golesvisita = [[Mauricio Aros|Aros]] {{gol|52}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6052|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 2:4''' (0:1)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 27 de marzo de 2010, 17:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 5.756|
+goleslocal = [[Rubén Darío Gigena|Gigena]] {{gol|49}} <br />[[Pablo Darío López|López]] {{gol|72}}|
+golesvisita = [[Damián Díaz|Díaz]] {{gol|43||80}} <br />[[Juan José Morales|Morales]] {{gol|85}} <br />[[Fernando Meneses|Meneses]] {{gol|89}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6050|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 1:3''' (1:2)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 27 de marzo de 2010, 19:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Claudio Puga]]|
+asistencia = 3.332|
+goleslocal = [[Gonzalo Villagra|Villagra]] {{gol|45}}|
+golesvisita = [[Luis Alegría|Alegría]] {{gol|9}} <br />[[Luis Flores Abarca|Flores]] {{gol|40}} <br />[[Renato Ramos|Ramos]] {{gol|46}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6054|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 0:2''' (0:2)|
+visita = [[Colo-Colo]]|
+fecha = 28 de marzo de 2010, 12:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Enrique Osses]]|
+asistencia = 4.353|
+golesvisita = [[Esteban Paredes|Paredes]] {{gol|4||43}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6056|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 2:1''' (0:1)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 28 de marzo de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 850|
+goleslocal = [[José Luis Cabión|Cabión]] {{gol|46}} <br />[[Álvaro Pintos|Pintos]] {{gol|90+2}}|
+golesvisita = [[Nicolás Canales|Canales]] {{gol|30|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6059|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 2:1''' (1:0)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 28 de marzo de 2010, 17:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Manuel Acosta]]|
+asistencia = 3.188|
+goleslocal = [[Juan José Ribera|Ribera]] {{gol|43}} <br />[[Gonzalo Rovira (futbolista)|Rovira]] {{gol|75}}|
+golesvisita = [[Mauro Guevgeozián|Guevgeozián]] {{gol|80|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6059|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 2:0''' (0:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 28 de marzo de 2010, 17:00 |
+estadio = [[Estadio Municipal Roberto Bravo Santibáñez|Municipal Roberto Bravo Santibáñez]]|
+ciudad = [[Melipilla]]|
+refe = [[Jorge Osorio]]|
+asistencia = 465|
+goleslocal = [[Sergio Comba|Comba]] {{gol|76|pen.}} <br />[[Michael Ríos|Ríos]] {{gol|90+4}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6057|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:2''' (0:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 10 de julio de 2010, 18:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[René de la Rosa]]|
+asistencia = 1.185|
+goleslocal = [[Nelson Rebolledo|Rebolledo]] {{gol|51}}|
+golesvisita = [[Sebastián Pinto|Pinto]] {{gol|33}} <br/>[[Christian Martínez Muñoz|Martínez]] {{gol|72}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7179|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 10 ===
+
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 0:3''' (0:1)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 1 de abril de 2010, 20:00 |
+estadio = [[La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 2.400|
+goleslocal = |
+golesvisita = [[Daúd Gazale|Gazale]] {{gol|26}} <br />[[Matías García|García]] {{gol|53}} <br />[[Manuel Villalobos|Villalobos]] {{gol|60}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6126|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 0:0|
+visita = [[Colo-Colo]]|
+fecha = 3 de abril de 2010, 12:00 |
+estadio = [[Estadio Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Pablo Pozo]]|
+asistencia = 14.452|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6128|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 2:2''' (1:1)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 3 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Claudio Puga]]|
+asistencia = 899|
+goleslocal = [[Boris Rieloff|Rieloff]] {{gol|1}}<br />[[Roberval]] {{gol|73}}|
+golesvisita = [[Guillermo Pacheco|Pacheco]] {{gol|5}}<br />[[Fernando Alves Machado|Machado]] {{gol|65}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6134|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 3 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal de Yumbel|Municipal de Yumbel]]|
+ciudad = [[Yumbel]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 966|
+goleslocal = [[Francisco Arrué|Arrué]] {{gol|35|pen.}}|
+golesvisita = [[Juan Silva|Silva]] {{gol|71}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6133|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 4:3''' (2:1)|
+visita = [[Unión Española]]|
+fecha = 3 de abril de 2010, 18:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Enrique Osses]]|
+asistencia = 20.320|
+goleslocal = [[Juan Manuel Olivera|Olivera]] {{gol|17|pen.|55||90}}<br />[[Edson Puch|Puch]] {{gol|30}}<br />|
+golesvisita = [[Miguel Aceval|Aceval]] {{gol|34|pen.|61|pen.}} <br />[[Leonardo Monje|Monje]] {{gol|84}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6119|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 4 de abril de 2010, 15:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 3.183|
+goleslocal = [[Gastón Leva|Leva]] {{gol|83}}|
+golesvisita = [[Pablo Darío López|López]] {{gol|70}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6137|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 4 de abril de 2010, 15:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 1.605|
+goleslocal = [[Gerardo Cortés|Cortés]] {{gol|5}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6118|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 4 de abril de 2010, 16:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[René de la Rosa]]|
+asistencia = 7.048|
+goleslocal = [[Gabriel Rodríguez|Rodríguez]] {{gol|14}}|
+golesvisita = [[Sandro Berríos|Berríos]] {{gol|87}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6115|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 4 de abril de 2010, 18:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Patricio Polic]]|
+asistencia = 2.413|
+goleslocal = [[Francisco Sánchez (futbolista)|Sánchez]] {{gol|53}} <br />[[Sebastián Montesinos|Montesinos]] {{gol|73}}|
+golesvisita = [[Marco Lazaga|Lazaga]] {{gol|59}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6140|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 11 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 4:2''' (1:1)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 9 de abril de 2010, 20:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 4.662|
+goleslocal = [[David Henríquez|Henríquez]] {{gol|38}} <br />[[Damián Díaz|Díaz]] {{gol|52}} <br />[[Milovan Mirosevic|Mirosevic]] {{gol|79|pen.}} <br />[[Pablo Vranjicán|Vranjicán]] {{gol|88}}|
+golesvisita = [[Renato Ramos|Ramos]] {{gol|25||68}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6205|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 10 de abril de 2010, 16:30 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Manuel Acosta]]|
+asistencia = 2.968|
+goleslocal = [[Lucas Ojeda|Ojeda]] {{gol|11}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6212|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 1:1''' (1:0)|
+visita = [[Deportes La Serena]]|
+fecha = 10 de abril de 2010, 18:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Carlos Ulloa]]|
+asistencia = 2.920|
+goleslocal = [[Jorge Ampuero|Ampuero]] {{gol|17}}|
+golesvisita = [[Pablo Bolados|Bolados]] {{gol|77}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6211|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 0:1''' (0:0)|
+visita = [[Unión San Felipe]]|
+fecha = 11 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal Ángel Navarrete Candia|Municipal Ángel Navarrete Candia]]|
+ciudad = [[Limache]]|
+refe = [[Jorge Osorio]]|
+asistencia = 1.315|
+golesvisita = [[Carlos Alzamora|Alzamora]] {{gol|77}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6218|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 0:2''' (0:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 11 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 3.759|
+golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|59|pen.}}<br />[[Matías Jara|Jara]] {{gol|83}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6219|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 3:1''' (1:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 11 de abril de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Guido Aros]]|
+asistencia = 901|
+goleslocal = [[Jean Paul Pineda|Pineda]] {{gol|3}}<br />[[Álvaro Pintos|Pintos]] {{gol|69||82}}|
+golesvisita = [[Patricio Retamal|Retamal]] {{gol|72}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6217|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = [[Clásico Porteño|2:0''' (2:0)]]|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 11 de abril de 2010, 16:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Pablo Pozo]]|
+asistencia = 9.504|
+goleslocal = [[Rodrigo Barra|Barra]] {{gol|7}}<br />[[Carlos Muñoz Rojas|Muñoz]] {{gol|42}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6214|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 3:0''' (0:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 11 de abril de 2010, 18:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 8.962|
+goleslocal = [[Cristián Bogado|Bogado]] {{gol|46}} <br />[[Andrés Scotti|Scotti]] {{gol|57}} <br />[[Ezequiel Miralles|Miralles]] {{gol|65}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6216|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 0:2''' (0:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 10 de julio de 2010, 15:30 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 4.466|
+goleslocal = |
+golesvisita = [[Gabriel Vargas Venegas|Vargas]] {{gol|22}} <br/>[[Diego Rivarola|Rivarola]] {{gol|89}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7175|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 12 ===
+
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 0:0|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 16 de abril de 2010, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Claudio Puga]]|
+asistencia = 438|
+goleslocal = |
+golesvisita = |
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6291|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 0:4''' (0:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 17 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Francisco Caamaño]]|
+asistencia = 1.832|
+goleslocal = |
+golesvisita = [[Rubén Darío Gigena|Gigena]] {{gol|54||71}}<br />[[Sebastián Méndez|Méndez]] {{gol|79}}<br />[[Franco Quiroga|Quiroga]] {{gol|90+1}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6295|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 17 de abril de 2010, 17:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Jorge Osorio]]|
+asistencia = 3.521|
+goleslocal = [[Mauricio Salazar|Salazar]] {{gol|38}}|
+golesvisita = [[Milovan Mirosevic|Mirosevic]] {{gol|48|pen.}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6294|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 4:2''' (2:1)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 17 de abril de 2010, 19:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[René de la Rosa]]|
+asistencia = 10.980|
+goleslocal = [[Juan Manuel Olivera|Olivera]] {{gol|14}} <br />[[Michael Godoy|Godoy]] {{gol|24|a.g.}} <br />[[Mauricio Victorino|Victorino]] {{gol|69}} <br />[[Matías Nicolás Rodríguez|Rodríguez]] {{gol|77}}|
+golesvisita = [[Francisco Arrué|Arrué]] {{gol|27}} <br />[[Mauricio Gómez|Gómez]] {{gol|56}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6296|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:2''' (0:0)|
+visita = [[Colo-Colo]]|
+fecha = 18 de abril de 2010, 15:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 7.190|
+goleslocal = [[José Pérez Ferrada|Pérez]] {{gol|52}}|
+golesvisita = [[Cristián Bogado|Bogado]] {{gol|57}} <br />[[Macnelly Torres|Torres]] {{gol|63}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6301|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:1''' (1:1)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 18 de abril de 2010, 15:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Patricio Polic]]|
+asistencia = 1.619|
+goleslocal = [[Eros Pérez|Pérez]] {{gol|27}}|
+golesvisita = [[Nicolás Canales|Canales]] {{gol|36|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6304|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 0:3''' (0:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 18 de abril de 2010, 15:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 4.362|
+golesvisita = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|20}}<br />[[Enzo Gutiérrez|Gutiérrez]] {{gol|70}}<br />[[Lucas Ojeda|Ojeda]] {{gol|81}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6303|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 2:2''' (0:2)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 18 de abril de 2010, 16:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Enrique Osses]]|
+asistencia = 1.810|
+goleslocal = [[Mauro Guevgeozián|Guevgeozián]] {{gol|60}} <br />[[Lisandro Henríquez|Henríquez]] {{gol|80}}|
+golesvisita = [[Román Cuello|Cuello]] {{gol|9}} <br />[[Jean Paul Pineda|Pineda]] {{gol|39}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6305|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 2:1''' (2:1)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 18 de abril de 2010, 17:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Pablo Pozo]]|
+asistencia = 2.047|
+goleslocal = [[Alexander Medina|Medina]] {{gol|35}} <br />[[Leonardo Monje|Monje]] {{gol|43}}|
+golesvisita = [[Franco Ascencio|Ascencio]] {{gol|26}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6302|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 13 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:3''' (0:2)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 24 de abril de 2010, 15:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 1.301|
+goleslocal = [[Francisco Arrué|Arrué]] {{gol|65}}|
+golesvisita = [[Bryan Carrasco|Carrasco]] {{gol|16||60}} <br />[[Mauro Olivi|Olivi]] {{gol|24}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6376|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 2:2''' (1:1)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 24 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal Ángel Navarrete Candia|Municipal Ángel Navarrete Candia]]|
+ciudad = [[Limache]]|
+refe = [[Patricio Polic]]|
+asistencia = 1.215|
+goleslocal = [[Joel Soto|Soto]] {{gol|37}} <br />[[Leonardo Zarosa|Zarosa]] {{gol|88}}|
+golesvisita = [[Fernando Manríquez|Manríquez]] {{gol|12}} <br />[[Pablo Calandria|Calandria]] {{gol|80}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6379|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 0:0|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 24 de abril de 2010, 18:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 3.808|
+goleslocal = |
+golesvisita = |
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6378|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 2:2''' (0:1)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 25 de abril de 2010, 15:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Claudio Puga]]|
+asistencia = 1.100|
+goleslocal = [[Nicolás Canales|Canales]] {{gol|61}} <br />[[Rodrigo Riquelme|Riquelme]] {{gol|72}}|
+golesvisita = [[Mauro Bogado|Bogado]] {{gol|38}} <br />[[Mauro Guevgeozián|Guevgeozián]] {{gol|54}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6391|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = [[Clásico del fútbol chileno|1:0''' (1:0)]]|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 25 de abril de 2010, 15:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Jorge Osorio]]|
+asistencia = 38.946|
+goleslocal = [[Ezequiel Miralles|Miralles]] {{gol|12}}|
+golesvisita = |
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6386|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 4:0''' (3:0)|
+visita = [[Deportes La Serena]]|
+fecha = 25 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Guido Aros]]|
+asistencia = 3.608|
+goleslocal = [[Aníbal Domeneghini|Domeneghini]] {{gol|4||89}} <br />[[Francisco Castro|Castro]] {{gol|12}} <br />[[Juan Jose Ribera|Ribera]] {{gol|25|a.g.}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6389|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1:1''' (0:0)|
+visita = [[Unión Española]]|
+fecha = 25 de abril de 2010, 16:00 |
+estadio = [[Estadio Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 6.999|
+goleslocal = [[Héctor Núñez (futbolista)|Núñez]] {{gol|85}}|
+golesvisita = [[Leonardo Monje|Monje]] {{gol|65|pen.}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6390|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 0:0|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 25 de abril de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 517|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6387|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:1''' (1:1)|
+visita = [[Unión San Felipe]]|
+fecha = 25 de abril de 2010, 18:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Enrique Osses]]|
+asistencia = 4.070|
+goleslocal = [[Milovan Mirosevic|Mirosevic]] {{gol|20}} <br />[[Francisco Pizarro (futbolista)|Pizarro]] {{gol|82}}|
+golesvisita = [[Jonathan Domínguez|Domínguez]] {{gol|18}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6393|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 14 ===
+
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 30 de abril de 2010, 16:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Manuel Acosta]]|
+asistencia = 891|
+goleslocal = [[Carlos Alzamora|Alzamora]] {{gol|41}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6454|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:3''' (1:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 30 de abril de 2010, 18:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Patricio Polic]]|
+asistencia = 5.000|
+goleslocal = [[Manuel Villalobos|Villalobos]] {{gol|25}}|
+golesvisita = [[Milovan Mirosevic|Mirosevic]] {{gol|58}} <br />[[Francisco Silva Gajardo|Silva]] {{gol|76}} <br />[[Juan José Morales|Morales]] {{gol|90+1}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6453|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 0:2''' (0:0)|
+visita = [[Colo-Colo]]|
+fecha = 30 de abril de 2010, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 3.000|
+golesvisita = [[Cristian Bogado|Bogado]] {{gol|73}} <br />[[Claudio Graf|Graf]] {{gol|82}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6455|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 3:1''' (3:1)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 2 de mayo de 2010, 12:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Francisco Caamaño]]|
+asistencia = 3.002|
+goleslocal = [[Alexander Medina|Medina]] {{gol|1||43}}<br />[[Francisco Nájera Gil|Nájera]] {{gol|38}}|
+golesvisita = [[Aníbal Domeneghini|Domeneghini]] {{gol|21}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6465|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:3''' (1:3)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 2 de mayo de 2010, 15:30 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Enrique Osses]]|
+asistencia = 1.159|
+goleslocal = [[Mauro Olivi|Olivi]] {{gol|9|pen.}}|
+golesvisita = [[Roberto Bishara|Bishara]] {{gol|2}} <br />[[Carlos Herrera Contreras|Herrera]] {{gol|15}} <br />[[Nicolás Canales|Canales]] {{gol|39}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6471|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 2:2''' (0:2)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 2 de mayo de 2010, 15:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 4.795|
+goleslocal = [[Gabriel Rodríguez|Rodríguez]] {{gol|75||79}}|
+golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|17||45}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6467|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 2 de mayo de 2010, 15:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Jorge Osorio]]|
+asistencia = 4.822|
+goleslocal = [[Jorge Torales|Torales]] {{gol|71}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6470|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 0:0|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 2 de mayo de 2010, 18:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 2.180|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6473|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 4:0''' (1:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 2 de mayo de 2010, 18:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Claudio Puga]]|
+asistencia = 7.891|
+goleslocal = [[Gabriel Vargas Venegas|Vargas]] {{gol|18||74}} <br />[[Edson Puch|Puch]] {{gol|71}} <br />[[Diego Rivarola|Rivarola]] {{gol|78}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6468|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 15 ===
+
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 0:1''' (0:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 8 de mayo de 2010, 15:30 |
+estadio = [[Estadio Municipal Roberto Bravo Santibáñez|Municipal Roberto Bravo Santibáñez]]|
+ciudad = [[Melipilla]]|
+refe = [[Claudio Puga]]|
+asistencia = 472|
+golesvisita = [[Oliver Toledo|Toledo]] {{gol|44}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6530|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 2:5''' (1:2)|
+visita = [[Colo-Colo]]|
+fecha = 8 de mayo de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Patricio Polic]]|
+asistencia = 7.607|
+goleslocal = [[Román Cuello|Cuello]] {{gol|5}} <br />[[Jean Paul Pineda|Pineda]] {{gol|71}}|
+golesvisita = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|21||33}} <br />[[Macnelly Torres|Torres]] {{gol|58}} <br />[[Ezequiel Miralles|Miralles]] {{gol|83|pen.}} <br />[[Andrés Scotti|Scotti]] {{gol|90+1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/noticia.php?id_noticia=6529|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 0:0|
+visita = [[Unión Española]]|
+fecha = 8 de mayo de 2010, 18:30 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 6.537|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6531|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 3:0''' (2:0)|
+visita = [[Deportes La Serena]]|
+fecha = 9 de mayo de 2010, 12:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Pablo Pozo]]|
+asistencia = 671|
+goleslocal = [[Nicolás Canales|Canales]] {{gol|43||90}} <br />[[Gerardo Cortés|Cortés]] {{gol|45}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6536|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:3''' (1:2)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 9 de mayo de 2010, 15:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[René De La Rosa]]|
+asistencia = 1.842|
+goleslocal = [[Juan Toloza|Toloza]] {{gol|24}}|
+golesvisita = [[Mauro Guevgeozián|Guevgeozián]] {{gol|20||82}}<br />[[Lisandro Henríquez|Henríquez]] {{gol|34}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6541|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 4:1''' (2:1)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 9 de mayo de 2010, 15:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Francisco Caamaño]]|
+asistencia = 1.520|
+goleslocal = [[Juan Cabral (futbolista)|Cabral]] {{gol|20||29||88}}<br />[[Mauricio Gómez|Gómez]] {{gol|58}}|
+golesvisita = [[Luis Alegría|Alegría]] {{gol|39}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6540|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = [[Clásico Universitario|1:2''' (0:1)]]|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 9 de mayo de 2010, 15:30 |
+estadio = [[Estadio Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Enrique Osses]]|
+asistencia = 8.220|
+goleslocal = [[Juan Manuel Olivera|Olivera]] {{gol|86|pen.}}|
+golesvisita = [[Marcos González|González]] {{gol|45+1}}<br />[[Milovan Mirosevic|Mirosevic]] {{gol|55|pen.}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6539|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 9 de mayo de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 3.340|
+goleslocal = [[Marco Lazaga|Lazaga]] {{gol|17}}|
+golesvisita = [[José Pérez Ferrada|Pérez]] {{gol|54}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6542|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 0:2''' (0:1)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 9 de mayo de 2010, 16:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Jorge Osorio]]|
+asistencia = 7.418|
+golesvisita = [[Joel Soto|Soto]] {{gol|3}}<br />[[Leonardo Zarosa|Zarosa]] {{gol|72}}|
+reporte = http://www.anfp.cl/noticia.php?id_noticia=6543|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 16 ===
+
+{{partidos|
+local = [[Unión Española]]|
+resultado = 1:2''' (1:1)|
+visita = [[Unión San Felipe]]|
+fecha = 16 de julio de 2010, 20:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Jorge Osorio]]|
+asistencia = 1.426|
+goleslocal = [[Nicolás Núñez|Núñez]] {{gol|16}}|
+golesvisita = [[Ángel Vildozo|Vildozo]] {{gol|33|pen.}} <br/>[[Juan Toloza|Toloza]] {{gol|75}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7242|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 0:2''' (0:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 17 de julio de 2010, 15:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]] |
+refe = [[Claudio Puga]]|
+asistencia = 7.052|
+golesvisita = [[Rafael Olarra|Olarra]] {{gol|29}} <br/>[[Diego Rivarola|Rivarola]] {{gol|77}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7244|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 2:0''' (0:0)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 17 de julio de 2010, 18:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]]) |
+refe = [[Patricio Polic]]|
+asistencia = 2.367|
+goleslocal = [[Christian Vilches|Vilches]] {{gol|79}} <br/>[[Omar Zalazar|Zalazar]] {{gol|81}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7247|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 0:0|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 18 de julio de 2010, 15:30 |
+estadio = [[Estadio Municipal Ángel Navarrete Candia|Municipal Ángel Navarrete Candia]]|
+ciudad = [[Limache]] |
+refe = [[Guido Aros]]|
+asistencia = 1.292|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7253|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 18 de julio de 2010, 15:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]]) |
+refe = [[Eduardo Gamboa]]|
+asistencia = 15.322|
+goleslocal = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|1}} <br/>[[Ezequiel Miralles|Miralles]] {{gol|90+1|}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7249|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 18 de julio de 2010, 15:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]] |
+refe = [[Eduardo Ponce]]|
+asistencia = 6.181|
+goleslocal = [[Carlos Muñoz Rojas|Muñoz]] {{gol|82|pen.}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7252|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 3:0''' (1:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 18 de julio de 2010, 15:30 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]] |
+refe = [[Manuel Acosta]]|
+asistencia = 2.000|
+goleslocal = [[Sebastián Jaime|Jaime]] {{gol|11||59}} <br/>[[Mauricio Salazar|Salazar]] {{gol|80}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7254|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 18 de julio de 2010, 17:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]] |
+refe = [[Julio Bascuñán]]|
+asistencia = 1.499|
+goleslocal = [[Carlos Aguiar|Aguiar]] {{gol|45}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7255|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:1''' (1:1)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 18 de julio de 2010, 18:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]]) |
+refe = [[Enrique Osses]]|
+asistencia = 6.987|
+goleslocal = [[Marcos González|González]] {{gol|12}} <br/>[[David Henríquez|Henríquez]] {{gol|76}}|
+golesvisita = [[Ever Cantero|Cantero]] {{gol|42}}|
+reporte =http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7251 |
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 17 ===
+
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 2:2''' (1:2)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 22 de julio de 2010, 15:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 3.933|
+goleslocal = [[Juan Manuel Olivera|Olivera]] {{gol|24|pen.|51}}|
+golesvisita = [[Mauro Olivi|Olivi]] {{gol|20|pen.|37}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7304|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 24 de julio de 2010, 15:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Pablo Pozo]]|
+asistencia = 5.451|
+goleslocal = [[Alex von Schwedler|von Schwedler]] {{gol|20}}|
+golesvisita = [[Lucas Pratto|Pratto]] {{gol|63}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7326|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 4:0''' (1:0)|
+visita = [[Deportes La Serena]]|
+fecha = 24 de julio de 2010, 18:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 1.620|
+goleslocal = [[Mauricio Aros|Aros]] {{gol|13|pen.}} <br/>[[Albert Acevedo|Acevedo]] {{gol|61}} <br/>[[Gonzalo Ludueña|Ludueña]] {{gol|67}} <br/>[[Samuel Teuber|Teuber]] {{gol|79}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7328|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 2:1''' (1:1)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 25 de julio de 2010, 12:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 820|
+goleslocal = [[Nicolás Canales|Canales]] {{gol|6}} <br/>[[Pablo Pereira|Pereira]] {{gol|81}}|
+golesvisita = [[Nelson Rebolledo|Rebolledo]] {{gol|45+1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7330|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 3:1''' (2:0)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 25 de julio de 2010, 15:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 1.694|
+goleslocal = [[Ángel Vildozo|Vildozo]] {{gol|17|pen.|25||66|pen.}}|
+golesvisita = [[Gonzalo Gil|Gil]] {{gol|86}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7334|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 25 de julio de 2010, 15:30 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[René de la Rosa]]|
+asistencia = 934|
+goleslocal = [[Pablo Calandria|Calandria]] {{gol|70||74}}|
+golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|59}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7333|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 2:0''' (1:0)|
+visita = [[Colo-Colo]]|
+fecha = 25 de julio de 2010, 15:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Jorge Osorio]]|
+asistencia = 12.735|
+goleslocal = [[Juan Cabral (futbolista)|Cabral]] {{gol|21}} <br/>[[Pedro Muñoz|Muñoz]] {{gol|52}}|  
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7332|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 5:0''' (3:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 25 de julio de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 3.642|
+goleslocal = [[Ever Cantero|Cantero]] {{gol|3||61|pen.}} <br/>[[Marcos Lazaga|Lazaga]] {{gol|33}} <br/>[[José Luis Jerez|Jerez]] {{gol|36}} <br/>[[Francisco Silva Gajardo|Silva]] {{gol|47}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7339|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 1:0''' (1:0)|
+visita = [[Unión Española]]|
+fecha = 25 de julio de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Francisco Caamaño]]|
+asistencia = 602|
+goleslocal = [[Álvaro Pintos|Pintos]] {{gol|6}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7336|
+}}
+<hr style="border:1px dotted" />
+
+== Segunda rueda ==
+
+=== Fecha 18 ===
+
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 1:4''' (0:1)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 31 de julio de 2010, 15:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Manuel Acosta]]|
+asistencia = 743|
+goleslocal = [[Mario Pierani|Pierani]] {{gol|47}}|
+golesvisita = [[José Luis Zelaye|Zelaye]] {{gol|20}} <br />[[José Pérez Ferrada|Pérez]] {{gol|76}} <br />[[Daúd Gazale|Gazale]] {{gol|87}} <br />[[Nelson Rebolledo|Rebolledo]] {{gol|90+1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7411|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 4:1''' (3:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 31 de julio de 2010, 16:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])||
+refe = [[Patricio Polic]]|
+asistencia = 7.275|
+goleslocal = [[Felipe Gutiérrez|F.Gutiérrez]] {{gol|13}} <br />[[Roberto Gutiérrez|R.Gutiérrez]] {{gol|33}} <br /> [[Milovan Mirosevic|Mirosevic]] {{gol|45}} <br />[[Jorge Ormeño|Ormeño]] {{gol|90+1}}|
+golesvisita = [[Lucas Ojeda|Ojeda]] {{gol|8}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7401|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 31 de julio de 2010, 18:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 850|
+goleslocal = [[Juan Cabral (futbolista)|Cabral]] {{gol|25}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7412|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 1:5''' (0:3)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 1 de agosto de 2010, 15:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Enrique Osses]]|
+asistencia = 2.755|
+goleslocal = [[Luis Alegría|Alegría]] {{gol|90}}|
+golesvisita = [[Mauro Olivi|Olivi]] {{gol|9||56}} <br />[[Lucas Domínguez|Domínguez]] {{gol|34}} <br />[[Matías Campos Toro|Campos Toro]] {{gol|41}} <br />[[Carlos Garrido|Garrido]] {{gol|46}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7415|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 2:0''' (1:0)|
+visita = [[Santiago Morning]]|
+fecha = 1 de agosto de 2010, 15:30 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Guido Aros]]|
+asistencia = 2.350|
+goleslocal = [[Diego Guidi|Guidi]] {{gol|2}} <br /> [[Sebastián Jaime|Jaime]] {{gol|58|pen.}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7409|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 1 de agosto de 2010, 15:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Francisco Caamaño Calderón|Francisco Caamaño]]|
+asistencia = 4.196|
+goleslocal = [[Pablo Darío López|López]] {{gol|22}} <br />[[Carlos Muñoz Rojas|Muñoz]] {{gol|63}}|
+golesvisita = [[José Luis Jerez|Jerez]] {{gol|53}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7416|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 5:2''' (2:0)|
+visita = [[Unión San Felipe]]|
+fecha = 1 de agosto de 2010, 18:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Pablo Pozo]]|
+asistencia = 10.066|
+goleslocal = [[Lucas Wilchez|Wilchez]] {{gol|11}} <br />[[Rodrigo Millar|Millar]] {{gol|21}} <br />[[Ezequiel Miralles|Miralles]] {{gol|48||66|pen.}} <br />[[Macnelly Torres|Torres]] {{gol|53}}|
+golesvisita = [[Victor Meza|Meza]] {{gol|80}} <br />[[Ángel Vildozo|Vildozo]] {{gol|83|pen.}} |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7414|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 1:2''' (0:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 5 de septiembre de 2010, 16:00|
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Claudio Puga]]|
+asistencia = 6.000|
+goleslocal = [[Román Cuello|Cuello]] {{gol|90+2}}|
+golesvisita = [[Gabriel Vargas Venegas|Vargas]] {{gol|54}} <br />[[Diego Rivarola|Rivarola]] {{gol|87}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7855|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 3:2''' (1:1)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 5 de septiembre de 2010, 18:30|
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 2.843|
+goleslocal = [[Fernando Cordero Fonseca|Cordero]] {{gol|11||53}} <br />[[Leonardo Monje|Monje]] {{gol|51|pen.}}|
+golesvisita = [[Mauro Guevgeozian|Guevgeozian]] {{gol|36|pen.|48}} |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7860|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 19 ===
+
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 5:2''' (1:1)|
+visita = [[Unión Española]]|
+fecha = 6 de agosto de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Claudio Puga]]|
+asistencia = 3.420|
+goleslocal = [[Matías Campos Toro|Campos Toro]] {{gol|16}} <br />[[Boris Rieloff|Rieloff]] {{gol|51}} <br />[[Sebastián Pinto|Pinto]] {{gol|61}} <br />[[Omar Zalazar|Zalazar]] {{gol|73}} <br />[[Fabián Benítez|Benítez]] {{gol|87}}|
+golesvisita = [[Miguel Aceval|Aceval]] {{gol|6|pen.}} <br />[[Leonardo Monje|Monje]] {{gol|84}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7486|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 2:1''' (1:1)|
+visita = [[Colo-Colo]]|
+fecha = 7 de agosto de 2010, 15:30 |
+estadio = [[Estadio Municipal de Calama|Muncipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Patricio Polic]]|
+asistencia = 8.490|
+goleslocal = [[Marcos Lazaga|Lazaga]] {{gol|40||53}}|
+golesvisita = [[Sebastián Toro|Toro]] {{gol|22}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7488|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 0:0|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 7 de agosto de 2010, 16:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 5.304|
+goleslocal = |
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7492|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 1:2''' (0:0)|
+visita = [[Deportes La Serena]]|
+fecha = 7 de agosto de 2010, 18:00 |
+estadio = [[Estadio Bicentenario Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Pablo Pozo]]|
+asistencia = 2.700|
+goleslocal = [[Gabriel Vargas Venegas|Vargas]] {{gol|64}}|
+golesvisita = [[Sebastián Jaime|Jaime]] {{gol|61}} <br />[[Mauricio Salazar|Salazar]] {{gol|72}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7491|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 0:1''' (0:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 8 de agosto de 2010, 15:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Jorge Osorio]]|
+asistencia = 4.719|
+goleslocal = |
+golesvisita = [[Roberto Gutiérrez|Gutiérrez]] {{gol|46}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7504|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 1:1''' (1:1)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 8 de agosto de 2010, 15:30 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 356|
+goleslocal = [[Pablo Calandria|Calandria]] {{gol|18}}|
+golesvisita = [[Álvaro Pintos|Pintos]] {{gol|23}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7508|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 3:2''' (1:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 8 de agosto de 2010, 16:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 3.948|
+goleslocal = [[Manuel Villalobos|Villalobos]] {{gol|39||79||84|pen.}}|
+golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|48||63|pen.}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7506|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 0:0|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 8 de agosto de 2010, 18:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Enrique Osses]]|
+asistencia = 1.236|
+goleslocal = |
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=7505|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 2:3''' (1:1)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 8 de septiembre de 2010, 20:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[René De la Rosa]]|
+asistencia = 2.910|
+goleslocal = [[Nicolás Peñailillo|Peñailillo]] {{gol|35}} <br />[[Rodrigo Ramírez|Ramírez]] {{gol|71}}|
+golesvisita = [[Gabriel Rodríguez|Rodríguez]] {{gol|24}} <br />[[Jonathan Cisternas|Cisternas]] {{gol|52}} <br />[[Luis Alegría|Alegría]] {{gol|89}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7901|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 20 ===
+
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:0''' (1:0)|
+visita = [[Unión San Felipe]]|
+fecha = 13 de agosto de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 4.283|
+goleslocal = [[Mauro Olivi|Olivi]] {{gol|45}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7570|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 0:1''' (0:0)|
+visita = [[Colo-Colo]]|
+fecha = 14 de agosto de 2010, 15:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 10.563|
+goleslocal = |
+golesvisita = [[Lucas Wilchez|Wilchez]] {{gol|63}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7572|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 3:2''' (3:1)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 14 de agosto de 2010, 18:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Carlos Ulloa]]|
+asistencia = 2.097|
+goleslocal = [[Rodrigo Riquelme|Riquelme]] {{gol|14|ag.}} <br />[[Mario Aravena|Aravena]] {{gol|24||39}}|
+golesvisita = [[Julio César Laffatigue|Laffatigue]] {{gol|43}} <br />[[Carlos Pérez Pérez|Pérez]] {{gol|56}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7583|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 2:1''' (2:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 14 de agosto de 2010, 18:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Guido Aros]]|
+asistencia = 1.794|
+goleslocal = [[Patricio Aguilera|Aguilera]] {{gol|10}} <br />[[Fernando Solís Núñez|Solís]] {{gol|23}}|
+golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|43}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7584|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 0:1''' (0:1)|
+visita = [[Deportes La Serena]]|
+fecha = 15 de agosto de 2010, 15:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 879|
+goleslocal = |
+golesvisita = [[Jaime Grondona|Grondona]] {{gol|41}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7588|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 0:2''' (0:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 15 de agosto de 2010, 15:30 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Claudio Puga]]|
+asistencia = 2.101|
+goleslocal = |
+golesvisita = [[Milovan Mirosevic|Mirosevic]] {{gol|9|pen.}} <br />[[Roberto Gutiérrez|Gutiérrez]] {{gol|45}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7587|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 15 de agosto de 2010, 15:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 3.378|
+goleslocal = [[Jonathan Cisternas|Cisternas]] {{gol|9}}|
+golesvisita = [[Nelson Rebolledo|Rebolledo]] {{gol|71}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7593|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 0:1''' (0:1)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 15 de agosto de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[René De La Rosa]]|
+asistencia = 975|
+goleslocal = |
+golesvisita = [[Daniel González Calvo|González]] {{gol|14}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7573|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 5:1''' (0:0)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 15 de agosto de 2010, 18:00 |
+estadio = [[Estadio Bicentenario Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Jorge Osorio]]|
+asistencia = 1.690|
+goleslocal = [[Gabriel Vargas Venegas|Vargas]] {{gol|59||64|pen.}}<br />[[Luis Felipe Gallegos|Gallegos]] {{gol|66}} <br />[[Carlos Bueno|Bueno]] {{gol|78}} <br />[[Diego Rivarola|Rivarola]] {{gol|90+1}}|
+golesvisita = [[Lucas Nanía|Nanía]] {{gol|76}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7591|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 21 ===
+
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 0:1''' (0:1)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 20 de agosto de 2010, 20:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Enrique Osses]]|
+asistencia = 2.153|
+goleslocal = |
+golesvisita = [[Jean Paul Pineda|Pineda]] {{gol|35}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7658|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:2''' (1:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 21 de agosto de 2010, 15:30 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Patricio Polic]]|
+asistencia = 8.019|
+goleslocal = [[Carlos Aguiar|Aguiar]] {{gol|1}}|
+golesvisita = [[Diego Rivarola|Rivarola]] {{gol|47}} <br />[[Carlos Bueno|Bueno]] {{gol|82}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7665|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 4:1''' (2:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 21 de agosto de 2010, 18:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 7.340|
+goleslocal = [[Darío Bottinelli|Bottinelli]] {{gol|10}} <br />[[Roberto Gutiérrez|Gutiérrez]] {{gol|45+1}} <br />[[Fernando Meneses|Meneses]] {{gol|52}} <br />[[Milovan Mirosevic|Mirosevic]] {{gol|87|pen.}} |
+golesvisita = [[Eduardo Sepúlveda|Sepúlveda]] {{gol|83}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7668|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:0''' (1:0)|
+visita = [[Santiago Morning]]|
+fecha = 22 de agosto de 2010, 15:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 1.149|
+goleslocal = [[Miguel Ángel González (futbolista)|González]] {{gol|15}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7675|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 22 de agosto de 2010, 15:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Claudio Puga]]|
+asistencia = 1.205|
+goleslocal = [[Carlos Herrera Contreras|Herrera]] {{gol|39}} <br />[[Nicolás Canales|Canales]] {{gol|66|pen.}} |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7678|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 22 de agosto de 2010, 16:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 3.136|
+goleslocal = [[Mauro Guevgeozián|Guevgeozián]] {{gol|47}}|
+golesvisita = [[Francisco Arrué|Arrué]] {{gol|90+3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7679|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 4:0''' (2:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 22 de agosto de 2010, 16:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Rene De La Rosa]]|
+asistencia = 3.243|
+goleslocal = [[Jaime Grondona|Grondona]] {{gol|23}} <br />[[Sebastián Jaime|Jaime]] {{gol|38}} <br />[[Mauricio Salazar|Salazar]] {{gol|60}} <br />[[Alexis Blanco|Blanco]] {{gol|90+1}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7681|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 1:1''' (1:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 22 de agosto de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Guido Aros]]|
+asistencia = 4.585|
+goleslocal = [[Ever Cantero|Cantero]] {{gol|45+2}}|
+golesvisita = [[Marco Medel|Medel]] {{gol|38}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7677|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 1:0''' (1:0)|
+visita = [[Unión Española]]|
+fecha = 22 de agosto de 2010, 18:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Pablo Pozo]]|
+asistencia = 10.810|
+goleslocal = [[Matías Quiroga|Quiroga]] {{gol|41}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7676|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 22 ===
+
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 27 de agosto de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Francisco Sánchez Rumoroso|Bicentenario Francisco Sánchez Rumoroso]]|
+ciudad = [[Coquimbo]]|
+refe = [[Guido Aros]]|
+asistencia = 1.862|
+goleslocal = [[Diego Rivarola|Rivarola]] {{gol|89}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7754|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:0''' (1:0)|
+visita = [[Deportes La Serena]]|
+fecha = 28 de agosto de 2010, 15:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Claudio Puga]]|
+asistencia = 1.214|
+goleslocal = [[Ángel Vildozo|Vildozo]] {{gol|29}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7767|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 28 de agosto de 2010, 16:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 3.173|
+goleslocal = [[Patricio Pérez|Pérez]] {{gol|85|ag.}}|
+golesvisita = [[Hernán Peirone|Peirone]] {{gol|68}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7762|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 3:1''' (0:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 28 de agosto de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 1.000|
+goleslocal = [[Eduardo Farías|Farías]] {{gol|52||74}} <br />[[Adrián Faúndez|Faúndez]] {{gol|83}}|
+golesvisita = [[Marcos González|González]] {{gol|56}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7758|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 2:1''' (2:0)|
+visita = [[Santiago Morning]]|
+fecha = 28 de agosto de 2010, 16:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[René De La Rosa]]|
+asistencia = 1.100|
+goleslocal = [[Pablo Pereira|Pereira]] {{gol|21}} <br />[[Nicolás Canales|Canales]] {{gol|35}}|
+golesvisita = [[Felipe Díaz (futbolista)|Díaz]] {{gol|63}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7766|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 3:0''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 28 de agosto de 2010, 18:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 1.949|
+goleslocal = [[Renato Ramos|Ramos]] {{gol|55||69}} <br />[[Juan Cabral (futbolista)|Cabral]] {{gol|89}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7769|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 5:0''' (1:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 28 de agosto de 2010, 18:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Carlos Rumiano]]|
+asistencia = 1.984|
+goleslocal = [[Miguel Aceval|Aceval]] {{gol|3|pen.}} <br />[[Braulio Leal|Leal]] {{gol|52}} <br />[[Gustavo Canales|Canales]] {{gol|56||63}} <br />[[Leonardo Monje|Monje]] {{gol|89}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7765|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 0:0|
+visita = [[Colo-Colo]]|
+fecha = 29 de agosto de 2010, 15:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 8.347|
+goleslocal = |
+golesvisita = |
+reporte =http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7774|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 2:1''' (1:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 29 de agosto de 2010, 18:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Pablo Pozo]]|
+asistencia = 5.675|
+goleslocal = [[Omar Zalazar|Zalazar]] {{gol|4}} <br />[[Mauro Olivi|Olivi]] {{gol|65}}|
+golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|43}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7776|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 23 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:0''' (2:0)|
+visita = [[Unión Española]]|
+fecha = 10 de septiembre de 2010, 20:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Pablo Pozo]]|
+asistencia = 7.289|
+goleslocal = [[Roberto Gutiérrez|Gutiérrez]] {{gol|2}} <br />[[Lucas Pratto|Pratto]] {{gol|35}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7922|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 11 de septiembre de 2010, 19:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 2.558|
+goleslocal = [[Sebastián Jaime|Jaime]] {{gol|34|pen.}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7935|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 0:0|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 12 de septiembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Patricio Polic]]|
+asistencia = 3.552|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7942|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 1:2''' (0:0)|
+visita = [[Unión San Felipe]]|
+fecha = 12 de septiembre de 2010, 16:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Guido Aros]]|
+asistencia = 2.420|
+goleslocal = [[Gonzalo Ludueña|Ludueña]] {{gol|49}}|
+golesvisita = [[Juan Toloza|Toloza]] {{gol|57}} <br />[[Ángel Vildozo|Vildozo]] {{gol|90+3|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7936|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:1''' (0:0)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 12 de septiembre de 2010, 16:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 2.806|
+goleslocal = [[Javier Elizondo|Elizondo]] {{gol|70}}|
+golesvisita = [[César Cortés|Cortés]] {{gol|48}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7941|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 0:4''' (0:3)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 12 de septiembre de 2010, 16:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 4.779|
+goleslocal = |
+golesvisita = [[Álvaro Pintos|Pintos]] {{gol|4|pen.|45+1}} <br />[[Adrián Faúndez|Faúndez]] {{gol|21||90+3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7942|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 1:3''' (1:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 12 de septiembre de 2010, 18:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Jorge Osorio]]|
+asistencia = 11.821|
+goleslocal = [[Rodrigo Millar|Millar]] {{gol|20}}|
+golesvisita = [[Sebastián Pinto|Pinto]] {{gol|26}} <br />[[Boris Rieloff|Rieloff]] {{gol|48}} <br />[[Mauro Olivi|Olivi]] {{gol|85|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7937|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 1:2''' (0:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 13 de septiembre de 2010, 19:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Enrique Osses]]|
+asistencia = 3.048|
+goleslocal = [[Fernando Manríquez|Manríquez]] {{gol|90}}|
+golesvisita = [[Carlos Bueno|Bueno]] {{gol|48}} <br />[[Diego Rivarola|Rivarola]] {{gol|74}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7957|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 15 de septiembre de 2010, 20:00 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Claudio Puga]]|
+asistencia = 7.307|
+goleslocal = [[Hernán Peirone|Peirone]] {{gol|10}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7977|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 24 ===
+
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 17 de septiembre de 2010, 12:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 2.190|
+goleslocal = [[Ángel Vildozo|Vildozo]] {{gol|63}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7989|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 0:1''' (0:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 17 de septiembre de 2010, 12:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Francisco Caamaño]]|
+asistencia = 1.099|
+goleslocal = |
+golesvisita = [[Sebastián Méndez|Méndez]] {{gol|77}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7988|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 17 de septiembre de 2010, 13:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 819|
+goleslocal = [[Adrián Faúndez|Faúndez]] {{gol|17}} <br />[[Jean Paul Pineda|Pineda]] {{gol|87}}|
+golesvisita = [[Claudio Muñoz Uribe|Muñoz]] {{gol|89|ag.}} |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7990|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 2:2''' (1:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 17 de septiembre de 2010, 15:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 1.452|
+goleslocal = [[Gustavo Canales|Canales]] {{gol|41||80}}|
+golesvisita = [[Felipe Díaz (futbolista)|Díaz]] {{gol|47}} <br />[[Sergio Comba|Comba]] {{gol|65}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7992|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 2:1''' (2:0)|
+visita = [[Deportes La Serena]]|
+fecha = 17 de septiembre de 2010, 18:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Enrique Osses]]|
+asistencia = 3.348|
+goleslocal = [[Mauro Olivi|Olivi]] {{gol|9}} <br />[[Cristian Canuhé|Canuhé]] {{gol|16}}|
+golesvisita = [[Marcelo Díaz Rojas|Díaz]] {{gol|85}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7993|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 2:2''' (1:1)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 19 de septiembre de 2010, 15:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Jorge Osorio]]|
+asistencia = 5.403|
+goleslocal = [[Pedro Muñoz Zúñiga|P.Muñoz]] {{gol|36}} <br/>[[Claudio Muñoz|C.Muñoz]] {{gol|56}}|
+golesvisita = [[Roberto Gutiérrez|Gutiérrez]] {{gol|20}} <br/>[[Milovan Mirosevic|Mirosevic]] {{gol|82|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7996|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 4:0''' (2:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 19 de septiembre de 2010, 15:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 4.526|
+goleslocal = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|37}} <br/>[[Jonathan Cisternas|Cisternas]] {{gol|44}} <br/>[[Yashir Pinto|Pinto]] {{gol|86}} <br/>[[Joel Estay|Estay]] {{gol|90+1}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=7997|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 0:1''' (0:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 22 de septiembre de 2010, 20:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])||
+refe = [[Pablo Pozo]]|
+asistencia = 38.000|
+goleslocal = |
+golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|27}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8024|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 0:2''' (0:1)|
+visita = [[Colo-Colo]]|
+fecha = 29 de septiembre de 2010, 18:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Patricio Polic]]|
+asistencia = 9.076|
+goleslocal = |
+golesvisita = [[Cristóbal Jorquera|Jorquera]] {{gol|24}} <br/>[[Esteban Paredes|Paredes]] {{gol|64}}|
+reporte = http://www.cooperativa.cl/prontus_nots/site/artic/20100929/pags/20100929111004.html
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 25 ===
+
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 24 de septiembre de 2010, 20:00 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Patricio Polic]]|
+asistencia = 3.523|
+goleslocal = [[Hernán Peirone|Peirone]] {{gol|17}}|
+golesvisita = [[Hans Salinas|Salinas]] {{gol|9}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8047|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 3:0''' (0:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 25 de septiembre de 2010, 16:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 2.074|
+goleslocal = [[Kevin Harbottle|Harbottle]] {{gol|70||78||88}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8048|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 3:0''' (2:0)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 25 de septiembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Carlos Rumiano]]|
+asistencia = 627|
+goleslocal = [[Sergio Comba|Comba]] {{gol|13}} <br />[[Pablo Calandria|Calandria]] {{gol|40}} <br />[[Michael Ríos|Ríos]] {{gol|65}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8055|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:3''' (1:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 25 de septiembre de 2010, 18:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 12.000|
+goleslocal = [[Roberto Gutiérrez|Gutiérrez]] {{gol|3||56}}|
+golesvisita = [[Lucas Domínguez|Domínguez]] {{gol|26}} <br />[[Matías Campos Toro|Campos Toro]] {{gol|46||48}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8056|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 1:2''' (1:0)|
+visita = [[Colo-Colo]]|
+fecha = 26 de septiembre de 2010, 15:30 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Claudio Puga]]|
+asistencia = 8.520|
+goleslocal = [[Mauricio Salazar|Salazar]] {{gol|33}}|
+golesvisita = [[Esteban Paredes|Paredes]] {{gol|52}} <br/>[[Cristóbal Jorquera|Jorquera]] {{gol|90+5}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8061|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 26 de septiembre de 2010, 15:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[René De La Rosa]]|
+asistencia = 6.196|
+goleslocal = [[Carlos Muñoz Rojas|Muñoz]] {{gol|9}}|
+golesvisita = [[Mauricio Aros|Aros]] {{gol|65|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8065|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 3:2''' (0:0)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 26 de septiembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 3.970|
+goleslocal = [[Alejandro Kruchowski|Kruchowski]] {{gol|80}} <br/>[[Daniel González Calvo|González]] {{gol|84}} <br/>[[Aníbal Domeneghini|Domeneghini]] {{gol|86}}|
+golesvisita = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|63}} <br/>[[Mariano Berriex|Berriex]] {{gol|73}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8067|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:1''' (0:0)|
+visita = [[Unión San Felipe]]|
+fecha = 26 de septiembre de 2010, 17:00 |
+estadio = [[Estadio CAP]]|
+ciudad =[[Talcahuano]]|
+refe = [[Enrique Osses]]|
+asistencia = 2.112|
+goleslocal = [[Daúd Gazale|Gazale]] {{gol|46}}|
+golesvisita = [[Víctor Meza|Meza]] {{gol|73}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8066|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 1:2''' (0:2)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 26 de septiembre de 2010, 18:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 21.333|
+goleslocal = [[Diego Rivarola|Rivarola]] {{gol|54}}|
+golesvisita = [[Juan José Albornoz|Albornoz]] {{gol|8}} <br/>[[Gerardo Cortés|Cortés]] {{gol|37}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8062|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 26 ===
+
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 1 de octubre de 2010, 19:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 7.016|
+goleslocal = [[Matías Campos Toro|Campos]] {{gol|66}}|
+golesvisita = [[José Pérez Ferrada|Pérez]] {{gol|3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8124|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:2''' (1:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 1 de octubre de 2010, 21:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Jorge Osorio]]|
+asistencia = 7.322|
+goleslocal = [[Ángel Vildozo|Vildozo]] {{gol|32}}|
+golesvisita = [[Carlos Bueno|Bueno]] {{gol|51}} <br/>[[Diego Rivarola|Rivarola]] {{gol|76|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8125|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 3:1''' (2:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 2 de octubre de 2010, 17:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 8.789|
+goleslocal = [[Roberto Gutiérrez|Gutiérrez]] {{gol|6}} <br/>[[Francisco Pizarro (futbolista)|Pizarro]] {{gol|37}} <br/>[[Héctor Desvaux|Desvaux]] {{gol|76|ag.}}|
+golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|47}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8128|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 0:0|
+visita = [[Santiago Morning]]|
+fecha = 2 de octubre de 2010, 19:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 1.100|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8130|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 3:1''' (2:1)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 2 de octubre de 2010, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 14.367|
+goleslocal = [[Javier Cámpora|Cámpora]] {{gol|33}} <br/>[[Cristóbal Jorquera|Jorquera]] {{gol|41}} <br/>[[Esteban Paredes|Paredes]] {{gol|80}}|
+golesvisita = [[Hernán Peirone|Peirone]] {{gol|5}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8123|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 3 de octubre de 2010, 12:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Guido Aros]]|
+asistencia = 1.149|
+goleslocal = [[Juan José Albornoz|Albornoz]] {{gol|14}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8132|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 1:1''' (0:0)|
+visita = [[Unión Española]]|
+fecha = 3 de octubre de 2010, 16:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Patricio Polic]]|
+asistencia = 5.472|
+goleslocal = [[Martín Cortés|Cortés]] {{gol|64}}|
+golesvisita = [[Luis Alegría|Alegría]] {{gol|66|ag.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8148|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 2:2''' (1:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 3 de octubre de 2010, 16:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Enrique Osses]]|
+asistencia = 4.912|
+goleslocal = [[Mauricio Aros|Aros]] {{gol|39|pen.}}<br/>[[Enzo Gutiérrez|Gutiérrez]] {{gol|51}}|
+golesvisita = [[Marcos Lazaga|Lazaga]] {{gol|67}} <br/>[[Daniel González Calvo|González]] {{gol|90+2|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8140|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 3:3''' (2:2)|
+visita = [[Deportes La Serena]]|
+fecha = 3 de octubre de 2010, 16:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Francisco Caamaño]]|
+asistencia = 4.012|
+goleslocal = [[Nicolás Freitas|Freitas]] {{gol|19}} <br/>[[Mauro Guevgeozián|Guevgeozián]] {{gol|32}} <br/>[[Hugo Díaz (futbolista)|Díaz]] {{gol|88}}|
+golesvisita = [[Marcelo Díaz Rojas|Díaz]] {{gol|26|pen.|76}}<br/>[[Javier Vatter|Vatter]] {{gol|28}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8143|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 27 ===
+
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 0:0|
+visita = [[Deportes La Serena]]|
+fecha = 15 de octubre de 2010, 20:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[René De La Rosa]]|
+asistencia = 2.491|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8273|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 2:1''' (1:0)|
+visita = [[Unión San Felipe]]|
+fecha = 16 de octubre de 2010, 16:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 5.876|
+goleslocal = [[Rubén Darío Gigena|Gigena]] {{gol|26}}<br />[[Carlos Muñoz Rojas|Muñoz]] {{gol|79|pen.}}|
+golesvisita = [[Juan Pablo Andrade|Andrade]] {{gol|72}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8282|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 16 de octubre de 2010, 17:00 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Enrique Osses]]|
+asistencia = 9.668|
+goleslocal = [[Kevin Harbottle|Harbottle]] {{gol|87}}<br />[[Gustavo Canales|Canales]] {{gol|88}}|
+golesvisita = [[Carlos Bueno|Bueno]] {{gol|71}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8281|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 1:2''' (1:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 16 de octubre de 2010, 19:30 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 4.410|
+goleslocal = [[Cristián Durán|Durán]] {{gol|34}}|
+golesvisita = [[Mauro Olivi|Olivi]] {{gol|58}}<br />[[Cristián Canuhé|Canuhé]] {{gol|66}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8283|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 4:1''' (2:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 17 de octubre de 2010, 16:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Patricio Polic]]|
+asistencia = 3.464|
+goleslocal = [[Enzo Gutiérrez|Gutiérrez]] {{gol|9||90+4}} <br/>[[Lucas Ojeda|Ojeda]] {{gol|40}} <br/>[[Cristián Abarca|Abarca]] {{gol|90}}|
+golesvisita = [[Julio César Laffatigue|Laffatigue]] {{gol|87}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8289|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 3:1''' (1:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 17 de octubre de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 704|
+goleslocal = [[Álvaro Pintos|Pintos]] {{gol|37}} <br/>[[Adrián Faúndez|Faúndez]] {{gol|46}} <br/>[[Jean Paul Pineda|Pineda]] {{gol|84}}|
+golesvisita = [[Juan José Arraya|Arraya]] {{gol|55}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8288|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 4:0''' (2:0)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 17 de octubre de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 4.591|
+goleslocal = [[Marcos Lazaga|Lazaga]] {{gol|17}} <br/>[[Daniel González Calvo|González]] {{gol|24}} <br/>[[Aníbal Domeneghini|Domeneghini]] {{gol|59}} <br/>[[Patricio Galaz|Galaz]] {{gol|86}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8287|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 4:1''' (1:1)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 17 de octubre de 2010, 16:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Pablo Pozo]]|
+asistencia = 669|
+goleslocal = [[Pablo Calandria|Calandria]] {{gol|4||53||89|pen.}} <br/>[[Sergio Comba|Comba]] {{gol|68}}|
+golesvisita = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|32}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8285|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 3:2''' (2:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 17 de octubre de 2010, 18:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Jorge Osorio]]|
+asistencia = 45.000|
+goleslocal = [[Esteban Paredes|Paredes]] {{gol|10}} <br/>[[Cristóbal Jorquera|Jorquera]] {{gol|45||46}}|
+golesvisita = [[Roberto Gutiérrez|Gutiérrez]] {{gol|86}} <br/>[[Milovan Mirosevic|Mirosevic]] {{gol|90+1|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8286|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 28 ===
+
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:2''' (1:1)|
+visita = [[Colo-Colo]]|
+fecha = 21 de octubre de 2010, 20:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Enrique Osses]]|
+asistencia = 7.895|
+goleslocal = [[Pablo Pereira|Pereira]] {{gol|25}}|
+golesvisita = [[Cristóbal Jorquera|Jorquera]] {{gol|11}} <br/>[[Esteban Paredes|Paredes]] {{gol|88}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8342|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 4:2''' (1:2)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 21 de octubre de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 4.523|
+goleslocal = [[Omar Zalazar|Zalazar]] {{gol|38}} <br/>[[Sebastián Pinto|Pinto]] {{gol|46||90}} <br/>[[Christian Vilches|Vilches]] {{gol|78}}|
+golesvisita = [[Adrián Faúndez|Faúndez]] {{gol|16}} <br/>[[Hans Salinas|Salinas]] {{gol|20}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8343|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = [[Clásico Porteño|0:2''' (0:1)]]|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 23 de octubre de 2010, 16:00 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Pablo Pozo]]|
+asistencia = 8.000|
+goleslocal = |
+golesvisita = [[Rubén Darío Gigena|Gigena]] {{gol|40}} <br/>[[Carlos Muñoz Rojas|Muñoz]] {{gol|59}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8354|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 3:0''' (1:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 23 de octubre de 2010, 18:30 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 3.269|
+goleslocal = [[Javier Elizondo|Elizondo]] {{gol|43||89}} <br/>[[Manuel Villalobos|Villalobos]] {{gol|78}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8349|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 1:4''' (0:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 24 de octubre de 2010, 17:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Claudio Puga]]|
+asistencia = 5.267|
+goleslocal = [[Jonathan Cisternas|Cisternas]] {{gol|89|pen.}}|
+golesvisita = [[Hans Martínez|Martínez]] {{gol|52}} <br/>[[Roberto Gutiérrez|Gutiérrez]] {{gol|66||69}} <br/>[[Milovan Mirosevic|Mirosevic]] {{gol|74}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8365|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 3:1''' (3:0)|
+visita = [[Unión Española]]|
+fecha = 24 de octubre de 2010, 17:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 2.317|
+goleslocal = [[Sebastián Jaime|Jaime]] {{gol|18||23}} <br/>[[Mauricio Salazar|Salazar]] {{gol|28}}|
+golesvisita = [[Rodolfo Madrid|Madrid]] {{gol|68}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8368|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 3:0''' (1:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 24 de octubre de 2010, 17:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Guido Aros]]|
+asistencia = 1.622|
+goleslocal = [[Ángel Vildozo|Vildozo]] {{gol|35}} <br/>[[Jimmy Quiroz|Quiroz]] {{gol|47}} <br/>[[Esteban Carvajal|Carvajal]] {{gol|90+3}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8369|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 24 de octubre de 2010, 17:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Jorge Osorio]]|
+asistencia = 1.112|
+goleslocal = [[Pablo Calandria|Calandria]] {{gol|12}} <br/>[[Sergio Comba|Comba]] {{gol|76}}|
+golesvisita = [[Roberto Gamarra|Gamarra]] {{gol|50}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8371|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 3:1''' (3:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 25 de octubre de 2010, 20:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Patricio Polic]]|
+asistencia = 15.450|
+goleslocal = [[Diego Rivarola|Rivarola]] {{gol|15}} <br/>[[Juan González Calderón|González]] {{gol|18}} <br/>[[Felipe Seymour|Seymour]] {{gol|34}}|
+golesvisita = [[Daniel González Calvo|González]] {{gol|56}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8366|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 29 ===
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 3:1''' (1:0)|
+visita = [[Unión Española]]|
+fecha = 29 de octubre de 2010, 20:00 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Pablo Pozo]]|
+asistencia = 2.753|
+goleslocal = [[Hernán Peirone|Peirone]] {{gol|21}} <br/>[[Patricio Pérez|Pérez]] {{gol|62}} <br/>[[Joel Soto|Soto]] {{gol|68}}|
+golesvisita = [[Leonardo Monje|Monje]] {{gol|81}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8425|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 2:2''' (0:1)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 30 de octubre de 2010, 17:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 5.456|
+goleslocal = [[Enzo Gutiérrez|Gutiérrez]] {{gol|60||83}}|
+golesvisita = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|28}} <br/>[[Julio Alberto Barroso|Barroso]] {{gol|84}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8426|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:1''' (2:0)|
+visita = [[Deportes La Serena]]|
+fecha = 30 de octubre de 2010, 19:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 5.500|
+goleslocal = [[Roberto Gutiérrez|Gutiérrez]] {{gol|34}} <br/>[[Milovan Mirosevic|Mirosevic]] {{gol|37}}|
+golesvisita = [[Marcelo Díaz Rojas|Díaz]] {{gol|60}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8436|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 2:1''' (1:1)|
+visita = [[Santiago Morning]]|
+fecha = 31 de octubre de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[René De La Rosa]]|
+asistencia = 3.895|
+goleslocal = [[Patricio Galaz|Galaz]] {{gol|13}} <br/>[[Francisco Ronaldo Silva|Silva]] {{gol|63}}|
+golesvisita = [[Pablo Calandria|Calandria]] {{gol|33}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8441|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 1:2''' (1:1)|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 31 de octubre de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Manuel Acosta]]|
+asistencia = 681|
+goleslocal = [[Álvaro Pintos|Pintos]] {{gol|6}}|
+golesvisita = [[Maximiliano Ceratto|Ceratto]] {{gol|30}} <br/>[[Nicolás Freitas|Freitas]] {{gol|90+2}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8445|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 31 de octubre de 2010, 16:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Jorge Osorio]]|
+asistencia = 15.000|
+goleslocal = [[Mauricio Gómez|Gómez]] {{gol|6}} <br/>[[Juan José Arraya|Arraya]] {{gol|86}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8440|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:0''' (1:0)|
+visita = [[Unión San Felipe]]|
+fecha = 31 de octubre de 2010, 17:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Francisco Caamaño]]|
+asistencia = 1.961|
+goleslocal = [[César Henríquez|Henríquez]] {{gol|45+3}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8444|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1:0''' (0:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 31 de octubre de 2010, 17:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Enrique Osses]]|
+asistencia = 8.000|
+goleslocal = [[Pablo Darío López|López]] {{gol|83}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8446|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 0:0|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 31 de octubre de 2010, 18:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Claudio Puga]]|
+asistencia = 17.996|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8442|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 30 ===
+
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 4:1''' (2:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 5 de noviembre de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Claudio Puga]]|
+asistencia = 4.954|
+goleslocal = [[Boris Rieloff|Rieloff]] {{gol|23||42}} <br/>[[Mauro Olivi|Olivi]] {{gol|88|pen.}}<br/>[[Lucas Domínguez|Domínguez]] {{gol|90+4}}|
+golesvisita = [[Richard Pellejero|Pellejero]] {{gol|76}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8500|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 1:3''' (0:2)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 6 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Patricio Polic]]|
+asistencia = 5.000|
+goleslocal = [[Miguel Ángel González (futbolista)|González]] {{gol|55}}|
+golesvisita = [[Fernando Meneses|Meneses]] {{gol|30}} <br/>[[Milovan Mirosevic|Mirosevic]] {{gol|35|pen.}}<br/>[[Roberto Gutiérrez|Gutiérrez]] {{gol|89}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8502|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 6 de noviembre de 2010, 18:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Guido Aros]]|
+asistencia = 2.740|
+goleslocal = [[Mauricio Salazar|Salazar]] {{gol|51}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8508|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 3:0''' (0:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 6 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 3.259|
+goleslocal = [[Gustavo Canales|Canales]] {{gol|51}} <br/>[[Kevin Harbottle|Harbottle]] {{gol|62}} <br/>[[Martín Ligüera|Ligüera]] {{gol|84}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8506|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 6 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Jorge Osorio]]|
+asistencia = 4.512|
+goleslocal = [[César Cortés|Cortés]] {{gol|64}}|
+golesvisita = [[Nicolas Canales|Canales]] {{gol|90+1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8511|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = [[Clásico del fútbol chileno|2:2''' (1:1)]]|
+visita = [[Colo-Colo]]|
+fecha = 7 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Pablo Pozo]]|
+asistencia = 30.000|
+goleslocal = [[Juan González Calderón|González]] {{gol|14}} <br/>[[Matías Nicolás Rodríguez|Rodríguez]] {{gol|59}}|
+golesvisita = [[Esteban Paredes|Paredes]] {{gol|6}} <br/>[[Javier Cámpora|Cámpora]] {{gol|90+2}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8514|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 7 de noviembre de 2010, 18:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 297|
+goleslocal = [[Sergio Comba|Comba]] {{gol|20}} <br/>[[Pablo Calandria|Calandria]] {{gol|58}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8519|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 3:1''' (2:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 7 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Enrique Osses]]|
+asistencia = 5.235|
+goleslocal = [[Gabriel Rodríguez|Rodríguez]] {{gol|8||20||57}}|
+golesvisita = [[Denis Caputo|Caputo]] {{gol|58}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8516|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 2:1''' (0:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 7 de noviembre de 2010, 18:30 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 2.892|
+goleslocal = [[Javier Elizondo|Elizondo]] {{gol|58}} <br/>[[José Pérez Ferrada|Pérez]] {{gol|86}}|
+golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|6}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8518|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 31 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:0''' (0:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 12 de noviembre de 2010, 20:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Pablo Pozo]]|
+asistencia = 7.044|
+goleslocal = [[Jorge Ormeño|Ormeño]] {{gol|50}} <br/>[[Darío Bottinelli|Bottinelli]] {{gol|72}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8572|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Archivo:Red_Arrow_Down.svg|12 px]] [[Club Deportivo San Luis|San Luis]]|
+resultado = 0:3''' (0:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 13 de noviembre de 2010, 17:30 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Claudio Puga]]|
+asistencia = 5.600|
+goleslocal = |
+golesvisita = [[Diego Rivarola|Rivarola]] {{gol|18|pen.}} <br/>[[Carlos Bueno|Bueno]] {{gol|57||67}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8579|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 0:1''' (0:0)|
+visita = [[Santiago Morning]]|
+fecha = 13 de noviembre de 2010, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 25.000|
+goleslocal = |
+golesvisita = [[Pablo Calandria|Calandria]] {{gol|70}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8581|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:0''' (0:0)|
+visita = [[Deportes La Serena]]|
+fecha = 13 de noviembre de 2010, 20:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 870|
+goleslocal = [[Renato Ramos|Ramos]] {{gol|64}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8583|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 2:2''' (1:1)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 14 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 6.181|
+goleslocal = [[Carlos Muñoz Rojas|Muñoz]] {{gol|45+3|pen.}}<br/>[[Eric Godoy|Godoy]] {{gol|58}}|
+golesvisita = [[Pablo González Reyes|González]] {{gol|30|pen.}}<br/>[[Gabriel Rodríguez|Rodríguez]] {{gol|46}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8589|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 2:5''' (1:2)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 14 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Patricio Polic]]|
+asistencia = 1.650|
+goleslocal = [[Gerardo Cortés|Cortés]] {{gol|32}} <br/>[[Nicolás Canales|Canales]] {{gol|64}}|
+golesvisita = [[Mauro Olivi|Olivi]] {{gol|21|pen.}}<br/>[[Omar Zalazar|Zalazar]] {{gol|25}} <br/>[[Matías Campos Toro|Campos Toro]] {{gol|50}} <br/>[[Marco Medel|Medel]] {{gol|59|pen.}}<br/>[[Sebastián Pinto|Pinto]] {{gol|90+3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8584|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 0:0|
+visita = [[Unión San Felipe]]|
+fecha = 14 de noviembre de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[René De La Rosa]]|
+asistencia = 776|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8595|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 3:1''' (0:1)|
+visita = [[Unión Española]]|
+fecha = 14 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Francisco Caamaño]]|
+asistencia = 4.639|
+goleslocal = [[Patricio Galaz|Galaz]] {{gol|51}} <br/>[[Daniel González Calvo|González]] {{gol|73}} <br/>[[Marco Lazaga|Lazaga]] {{gol|90+1}}|
+golesvisita = [[Raúl Estévez|Estévez]] {{gol|44}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8586|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 0:0|
+visita = [[Everton de Viña del Mar|Everton]]|
+fecha = 14 de noviembre de 2010, 18:30 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 3.501|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8591|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 32 ===
+
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 3:4''' (2:2)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 19 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 5.000|
+goleslocal = [[Alexis Flores (futbolista)|Flores]] {{gol|13|pen.}}<br/>[[Hernán Peirone|Peirone]] {{gol|31}} <br/>[[Patricio Pérez Díaz|Pérez]] {{gol|75}}|
+golesvisita = [[Eric Godoy|Godoy]] {{gol|27}} <br/>[[José Luis Jiménez|Jiménez]] {{gol|33}} <br/>[[Carlos Muñoz Rojas|Muñoz]] {{gol|52}} <br/>[[Michael Silva|Silva]] {{gol|88}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8646|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 3:0''' (1:0)|
+visita = [[Unión San Felipe]]|
+fecha = 20 de noviembre de 2010, 17:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Claudio Puga]]|
+asistencia = 4.348|
+goleslocal = [[Maximiliano Ceratto|Ceratto]] {{gol|45+2}} <br/>[[Nicolás Freitas|Freitas]] {{gol|52}} <br/>[[Gabriel Cárcamo|Cárcamo]] {{gol|63}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8649|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 20 de noviembre de 2010, 21:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 14.221|
+goleslocal = [[Matías Quiroga|Quiroga]] {{gol|58}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8655|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = [[Clásico Universitario|4:2''' (1:1)]]|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 21 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Enrique Osses]]|
+asistencia = 28.000|
+goleslocal = [[Darío Bottinelli|Bottinelli]] {{gol|19}} <br/>[[Milovan Mirosevic|Mirosevic]] {{gol|51||82|pen.}}<br/>[[Lucas Pratto|Pratto]] {{gol|90+4}}|
+golesvisita = [[Mauricio Victorino|Victorino]] {{gol|33}} <br/>[[Matías Nicolás Rodríguez|Rodríguez]] {{gol|66}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8656|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 0:0|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 21 de noviembre de 2010, 18:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Manuel Acosta]]|
+asistencia = 2.005|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8666|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 2:2''' (2:2)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 21 de noviembre de 2010, 18:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Jorge Osorio]]|
+asistencia = 5.715|
+goleslocal = [[Martín Cortés|Cortés]] {{gol|5}} <br/>[[Gabriel Rodríguez|Rodríguez]] {{gol|11}}|
+golesvisita = [[Renato Ramos|Ramos]] {{gol|20}} <br/>[[Michael Godoy|Godoy]] {{gol|37}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8660|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 2:0''' (2:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 21 de noviembre de 2010, 18:30 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 3.506|
+goleslocal = [[José Pérez Ferrada|Pérez]] {{gol|15}} <br/>[[Javier Elizondo|Elizondo]] {{gol|27}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8662|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:0''' (0:0)|
+visita = [[Santiago Morning]]|
+fecha = 21 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Pablo Pozo]]|
+asistencia = 6.014|
+goleslocal = [[Omar Zalazar|Zalazar]] {{gol|59}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8661|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 21 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 2.337|
+goleslocal = [[Gustavo Canales|Canales]] {{gol|48|pen.}}|
+golesvisita = [[Iván Vásquez|Vásquez]] {{gol|26}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8664|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 33 ===
+
+{{partidos|
+local = [[Unión San Felipe]]|
+resultado = 2:4''' (2:2)|
+visita = [[Unión Española]]|
+fecha = 26 de noviembre de 2010, 20:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Pablo Pozo]]|
+asistencia = 2.500|
+goleslocal = [[Miguel Ángel González (futbolista)|González]] {{gol|10}} <br/>[[Ángel Vildozo|Vildozo]] {{gol|21}}|
+golesvisita = [[Gustavo Canales|Canales]] {{gol|34|pen.|88}}<br/>[[Martín Ligüera|Ligüera]] {{gol|41}} <br/>[[Braulio Leal|Leal]] {{gol|71}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8714|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 2:3''' (1:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 27 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Patricio Polic]]|
+asistencia = 6.865|
+goleslocal = [[Patricio Galaz|Galaz]] {{gol|1}} <br/>[[Ever Cantero|Cantero]] {{gol|72}}|
+golesvisita = [[Milovan Mirosevic|Mirosevic]] {{gol|58|pen.}}<br/>[[Lucas Pratto|Pratto]] {{gol|68}} <br/>[[Juan Eduardo Eluchans|Eluchans]] {{gol|88}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8723|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:2''' (1:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 27 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal de Concepción]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Guido Aros]]|
+asistencia = 1.874|
+goleslocal = [[Pedro Muñoz|Muñoz]] {{gol|18}}|
+golesvisita = [[Michael Silva|Silva]] {{gol|65}} <br/>[[Óscar Opazo|Opazo]] {{gol|86}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8725|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Everton de Viña del Mar|Everton]]|
+resultado = 1:2''' (0:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 27 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Enrique Osses]]|
+asistencia = 5.813|
+goleslocal = [[Maximiliano Ceratto|Ceratto]] {{gol|47}}|
+golesvisita = [[Carlos Garrido|Garrido]] {{gol|63}} <br/>[[Sebastián Pinto|Pinto]] {{gol|66}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8724|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 2:1''' (1:0)|
+visita = [[Colo-Colo]]|
+fecha = 28 de noviembre de 2010, 16:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Jorge Osorio]]|
+asistencia = 12.168|
+goleslocal = [[Samuel Teuber|Teuber]] {{gol|18}} <br/>[[Lucas Ojeda|Ojeda]] {{gol|55}}|
+golesvisita = [[Esteban Paredes|Paredes]] {{gol|51}}| 
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8726|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 3:2''' (1:1)|
+visita = [[Club Deportivo San Luis|San Luis]]|
+fecha = 28 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Francisco Caamaño]]|
+asistencia = 562|
+goleslocal = [[Julio César Laffatigue|Laffatigue]] {{gol|37}} <br/>[[Gerardo Cortés|Cortés]] {{gol|47}} <br/>[[Nicolás Canales|Canales]] {{gol|87}}|
+golesvisita = [[Gerson Martínez|Martínez]] {{gol|22}} <br/>[[Alexis Flores (futbolista)|Flores]] {{gol|80}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8727|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Cobresal|Cobresal]]|
+resultado = 0:2''' (0:2)|
+visita = [[Deportes La Serena]]|
+fecha = 28 de noviembre de 2010, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 719|
+goleslocal = |
+golesvisita = [[Sebastián Jaime|Jaime]] {{gol|5}} <br/>[[Marcelo Díaz Rojas|Díaz]] {{gol|24}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8732|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Santiago Morning]]|
+resultado = 0:3''' (0:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 28 de noviembre de 2010, 16:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Claudio Puga]]|
+asistencia = 424|
+goleslocal = |
+golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|50}} <br/>[[Nelson Rebolledo|Rebolledo]] {{gol|55}} <br/>[[Javier Elizondo|Elizondo]] {{gol|72}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8728|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 1:2''' (0:0)|
+visita = [[Club de Deportes Ñublense|Ñublense]]|
+fecha = 28 de noviembre de 2010, 18:30 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 4.730|
+goleslocal = [[Gabriel Vargas Venegas|Vargas]] {{gol|62}}|
+golesvisita = [[Pablo González Reyes|González]] {{gol|46||54}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8729|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 34 ===
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:2''' (0:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 3 de diciembre de 2010, 20:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Carlos Rumiano]]|
+asistencia = 6.000|
+goleslocal = [[Lucas Domínguez|Domínguez]] {{gol|66}}|
+golesvisita = [[Diego Rivarola|Rivarola]] {{gol|48|pen.}}<br/>[[Edson Puch|Puch]] {{gol|62}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=8789|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes La Serena]]|
+resultado = 4:2''' (1:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 4 de diciembre de 2010, 17:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[René De La Rosa]]|
+asistencia = 2.150|
+goleslocal = [[Sebastián Jaime|Jaime]] {{gol|24}} <br/>[[Patricio Rubina|Rubina]] {{gol|48}} <br/>[[Mauricio Salazar|Salazar]] {{gol|56}} <br/>[[Diego Guidi|Guidi]] {{gol|81}}|
+golesvisita = [[Mauricio Aros|Aros]] {{gol|70|pen.}} <br/>[[Enzo Gutiérrez|Gutiérrez]] {{gol|87}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8798|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club Deportes Cobresal|Cobresal]]|
+fecha = 4 de diciembre de 2010, 19:30 |
+estadio = [[Estadio Santa Laura|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Patricio Polic]]|
+asistencia = 1.354|
+goleslocal = [[Ramses Bustos|Bustos]] {{gol|25}} <br/>[[Roberto Órdenes|Órdenes]] {{gol|67}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8797|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Ñublense|Ñublense]]|
+resultado = 2:0''' (1:0)|
+visita = [[Unión San Felipe]]|
+fecha = 5 de diciembre de 2010, 19:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 8.319|
+goleslocal = [[Gabriel Rodríguez|Rodríguez]] {{gol|30}} <br /> [[Pablo González Reyes|González]] {{gol|82}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8808|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 0:0|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 5 de diciembre de 2010, 19:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 3.810|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8809|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1:1''' (1:1)|
+visita = [[Santiago Morning]]|
+fecha = 5 de diciembre de 2010, 19:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 7.228|
+goleslocal = [[Agustín Parra|Parra]] {{gol|25}}|
+golesvisita = [[Felipe Díaz|Díaz]] {{gol|21}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8807|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo San Luis|San Luis]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 5 de diciembre de 2010, 19:00 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Manuel Acosta]]|
+asistencia = 1.733|
+goleslocal = [[Alexis Flores (futbolista)|Flores]] {{gol|48}} <br/>[[Mario Pierani|Pierani]] {{gol|51}}|
+golesvisita = [[Marcos Lazaga|Lazaga]] {{gol|89}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8810|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 4:2''' (2:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 5 de diciembre de 2010, 19:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Pablo Pozo]]|
+asistencia = 14.811|
+goleslocal = [[Ezequiel Miralles|Miralles]] {{gol|11}} <br/>[[Javier Cámpora|Cámpora]] {{gol|45||51}} <br/>[[Bryan Rabello|Rabello]] {{gol|50}}|
+golesvisita = [[Michael Godoy|Godoy]] {{gol|60}} <br/>[[Juan José Arraya|Arraya]] {{gol|84}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8801|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Archivo:Cscr-featured.png|15px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 5:0''' (2:0)|
+visita = [[Everton de Viña del Mar|Everton]] [[Archivo:Red_Arrow_Down.svg|12 px]] |
+fecha = 5 de diciembre de 2010, 19:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Jorge Osorio]]|
+asistencia = 14.828|
+goleslocal = [[Fernando Meneses|Meneses]] {{gol|3||81}} <br/>[[Marcos González Salazar|González]] {{gol|27}} <br/>[[Adán Vergara|Vergara]] {{gol|48}} <br/>[[Felipe Gutiérrez|Gutiérrez]] {{gol|77}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=8802|
+}}
+<hr style="border:1px dotted" />
+
+== Notas ==
+
+<small>
+* '''Nota 1''': Los horarios corresponden a la hora de [[Chile]] ([[Tiempo Universal Coordinado|UTC -3]] hasta el 3 de abril, [[Tiempo Universal Coordinado|UTC -4]] desde el 4 de abril)
+</small>
+
+{{listaref|1}}
+
+== Véase también ==
+* [[Primera División de Chile 2010|Campeonato Nacional 2010 (Chile)]]
+* [[Temporada 2010 del fútbol chileno]]
+* [[Primera división chilena]]
+
+{{Control de autoridades}}
+[[Categoría:Temporada 2010 de fútbol en Chile]]
+[[Categoría:Detalle de resultados Primera División de Chile|2010]]

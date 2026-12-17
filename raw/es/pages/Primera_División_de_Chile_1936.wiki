@@ -1,0 +1,131 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1936
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Audax Italiano en 1936, Estadio, 1948-04-17 (257).jpg
+|imagen_pie = Audax Italiano, campeón de la Primera División 1936
+|fecha de inicio = {{fecha|24|5|1936}}
+|fecha de cierre = {{fecha|22|11|1936}}
+|edición = 4.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Sección Profesional]] de la [[Asociación de Football de Santiago]]
+|campeón = '''[[Audax Italiano]]''' (1)
+|subcampeón = [[Club Deportivo Magallanes|Magallanes]]
+|participantes = 6 equipos
+|goles = 157 {{small|(5,23 por partido)}}
+|goleador = [[Archivo:State Flag of Costa Rica (1906-1964).svg|borde|15px]] [[Hernán Bolaños]] ([[Audax Italiano]]) (14 goles)
+|anterior = [[Primera División de Chile 1935|1935]]
+|actual = 1936
+|siguiente = [[Primera División de Chile 1937|1937]]
+}}
+
+El '''Campeonato de la Primera División de la Serie A de la Sección Profesional de la Asociación de Football de Santiago 1936''' fue la cuarta edición de la [[Liga de Primera|máxima categoría]] del [[fútbol]] profesional de [[Chile]]. Organizada por la [[Asociación Nacional de Fútbol Profesional|Sección Profesional]] de la [[Asociación de Football de Santiago]] (AFS), comenzó el 24 de mayo y terminó el 22 de noviembre de 1936.
+
+Contó con la participación de seis equipos, todos de [[Santiago de Chile|Santiago]], que disputaron el torneo bajo el [[sistema de todos contra todos]], en dos ruedas.
+
+El campeón fue [[Audax Italiano]], que consiguió su primer torneo de la categoría.
+
+== Equipos participantes ==
+Previo al inicio del certamen, el 17 de abril de 1936, en la sesión de directorio conjunto del [[Club de Deportes Santiago]] y del [[Morning Star Sport Club]] se acordó celebrar un pacto de fusión entre los dos clubes, mediante el cual fue fundado el [[Club de Deportes Santiago Morning]], hecho reconocido por la Sección Profesional de la Asociación de Football de Santiago.{{harvnp|Herrera Celis|1986|p=168}} Así, el nuevo club ocupó la plaza del primero en Primera División.
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile36.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_UES=[[Unión Española]]
+
+|ganados_AUD=7|empates_AUD=2|perdidos_AUD=1|gf_AUD=38|gc_AUD=20
+|ganados_MAG=6|empates_MAG=0|perdidos_MAG=4|gf_MAG=31|gc_MAG=21
+|ganados_COL=4|empates_COL=2|perdidos_COL=4|gf_COL=26|gc_COL=24
+|ganados_SMO=4|empates_SMO=2|perdidos_SMO=4|gf_SMO=21|gc_SMO=24
+|ganados_BAD=2|empates_BAD=3|perdidos_BAD=5|gf_BAD=23|gc_BAD=43
+|ganados_UES=1|empates_UES=3|perdidos_UES=6|gf_UES=18|gc_UES=25
+
+|orden_equipo= AUD, MAG, COL, SMO, BAD, UES
+
+|estado_AUD=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C 
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Verde e Bianco.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br />[[Audax Italiano]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+[[Archivo:Hernán Bolaños, Estadio, 1946-03-23 (149).jpg|120px|miniaturadeimagen|[[Hernán Bolaños]], de [[Audax Italiano]], goleador del campeonato con 14 goles.]]
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|[[Archivo:State Flag of Costa Rica (1906-1964).svg|borde|16px]] [[Hernán Bolaños]]
+|[[Audax Italiano]]
+|align="center" |14
+|}
+
+== Véase también ==
+* [[Campeonato Nacional de Football del Cuarto Centenario de Valparaíso]]
+* [[Serie B Profesional de Chile 1936|Serie B Profesional 1936]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro |apellido={{Versalita|Herrera Celis}}|nombre=Eduardo|título=Historia y efemérides del Internado F. C. y de la «U»: fundación del Club Deportivo de la Universidad de Chile 20 de mayo de 1902|año=1986|editorial=[[Editorial Universitaria|Universitaria]]|ubicación=Santiago}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tablesc/chile36.html RSSSF Chile 1936]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1935|1935]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1936
+| sucesor = [[Primera División de Chile 1937|1937]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1936]]
+[[Categoría:Temporada 1936 de fútbol en Chile|1]]

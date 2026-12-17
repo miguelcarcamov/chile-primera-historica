@@ -1,0 +1,140 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1952
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Everton, Estadio, 1952-07-12 (478).jpg
+|imagen_pie = Everton, campeón de la Primera División 1952
+|fecha de inicio = {{fecha|24|5|1952}}
+|fecha de cierre = {{fecha|25|1|1953}}
+|edición = 20.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Everton de Viña del Mar|Everton]]''' (2)
+|subcampeón = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|participantes = 12 equipos
+|goles = 763 {{small|(3,85 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[René Meléndez]] ([[Everton de Viña del Mar|Everton]]) (30 goles)
+|anterior = [[Primera División de Chile 1951|1951]]
+|actual = 1952
+|siguiente = [[Primera División de Chile 1953|1953]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1952''' fue la 20.º edición de la máxima categoría del [[fútbol]] de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 24 de abril de 1952 y terminó el 25 de enero de 1953.
+
+Contó con la participación de doce equipos, que disputaron el torneo en tres rondas con un [[sistema de todos contra todos]].
+
+El campeón del torneo fue [[Everton de Viña del Mar|Everton]], que logró su segundo título de la categoría.<ref>{{cita noticia|título=Everton campeón! Empataron Colo Colo y Magallanes|url=https://arpa.udp.cl/index.php/la-nacion-11-de-enero-de-1953|fechaacceso=23 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=11 de enero de 1953|páginas=16}}</ref>
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg}} [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile52.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=13|empates_AUD=10|perdidos_AUD=10|gf_AUD=59|gc_AUD=52
+|ganados_COL=17|empates_COL=11|perdidos_COL=5|gf_COL=68|gc_COL=45
+|ganados_EVE=22|empates_EVE=4|perdidos_EVE=7|gf_EVE=78|gc_EVE=48
+|ganados_FER=14|empates_FER=8|perdidos_FER=11|gf_FER=65|gc_FER=55
+|ganados_GRE=7|empates_GRE=8|perdidos_GRE=18|gf_GRE=57|gc_GRE=88
+|ganados_IBE=8|empates_IBE=7|perdidos_IBE=18|gf_IBE=70|gc_IBE=89
+|ganados_MAG=13|empates_MAG=7|perdidos_MAG=13|gf_MAG=63|gc_MAG=71
+|ganados_SMO=14|empates_SMO=5|perdidos_SMO=14|gf_SMO=64|gc_SMO=65
+|ganados_SWA=9|empates_SWA=9|perdidos_SWA=15|gf_SWA=61|gc_SWA=62
+|ganados_UCA=10|empates_UCA=9|perdidos_UCA=14|gf_UCA=59|gc_UCA=64
+|ganados_UCH=11|empates_UCH=7|perdidos_UCH=15|gf_UCH=51|gc_UCH=65
+|ganados_UNI=12|empates_UNI=11|perdidos_UNI=10|gf_UNI=68|gc_UNI=59
+
+|orden_equipo= EVE, COL, FER, AUD, UNI, SMO, MAG, UCA, UCH, SWA, IBE, GRE
+
+|estado_EVE=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Everton de Viña del Mar|Everton]]'''
+|-
+|align=center|'''{{Ord|2.|do}} título'''
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1952|Segunda División 1952]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile52.html RSSSF Chile 1952]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1951|1951]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1952
+| sucesor = [[Primera División de Chile 1953|1953]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1952]]
+[[Categoría:Temporada 1952 de fútbol en Chile|1]]

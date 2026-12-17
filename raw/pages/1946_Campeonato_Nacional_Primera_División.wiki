@@ -1,0 +1,494 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 13 April 1946 – 22 December 1946
+|champions=[[Audax Italiano]] (2nd title)
+|relegated=
+|matches=192
+|goals=780
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= [[Ubaldo Cruche]]<br />(25 goals)
+|biggest_home_win= {{nowrap|[[Everton de Viña del Mar|Everton]] 7–0 [[Bádminton F.C.|Badminton]]<br />(15 September)}}
+|biggest_away_win=
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=1,167,362
+|average_attendance=6,080
+|prev_season=[[1945 Primera División de Chile|1945]]
+|next_season=[[1947 Primera División de Chile|1947]]
+}}
+The '''1946 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 14th season. [[Audax Italiano]] was the tournament’s champion, winning its second title.<ref>{{cite web |url =http://www.audaxitaliano.cl/1946-el-segundo-titulo-audino/attachment/1946/ |title = El Segundo Título Audino | publisher = Audaxitaliano.cl | access-date = 3 March 2018}}</ref>
+
+[[File:Audax Italiano, Estadio, 1946-07-13 (165).jpg|thumb|Audax Italiano's champion team in 1946]]
+
+== First stage ==
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Bádminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Iberia|IBE]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNA]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|3–1
+|2–0
+|4–1
+|3–1
+|4–2
+|2–4
+|3–2
+|2–4
+|3–2
+|2–1
+|3–2
+|1–1
+|-
+!<small>[[Bádminton F.C.|Badminton]]</small>
+|1–6
+|bgcolor="#CCCCCC"|
+|0–0
+|4–2
+|5–2
+|8–5
+|3–3
+|0–2
+|4–2
+|3–3
+|1–1
+|1–1
+|0–1
+|-
+!<small>[[Colo-Colo]]</small>
+|3–3
+|2–1
+|bgcolor="#CCCCCC"|
+|0–2
+|1–1
+|4–0
+|3–3
+|1–5
+|2–2
+|4–1
+|3–1
+|2–2
+|3–1
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|1–0
+|7–0
+|1–2
+|bgcolor="#CCCCCC"|
+|1–5
+|2–0
+|1–1
+|2–2
+|3–3
+|0–0
+|1–4
+|1–3
+|2–1
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|3–1
+|1–5
+|2–2
+|2–4
+|bgcolor="#CCCCCC"|
+|6–2
+|3–2
+|3–3
+|6–1
+|2–0
+|0–3
+|3–7
+|2–2
+|-
+!<small>[[Deportes Iberia|Iberia]]</small>
+|2–2
+|1–4
+|1–3
+|3–1
+|2–3
+|bgcolor="#CCCCCC"|
+|0–2
+|4–2
+|2–2
+|0–2
+|6–1
+|1–1
+|1–2
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|3–1
+|1–1
+|4–4
+|2–0
+|6–2
+|0–0
+|bgcolor="#CCCCCC"|
+|1–0
+|6–4
+|3–1
+|3–2
+|3–4
+|0–1
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|2–3
+|3–3
+|1–0
+|3–2
+|1–2
+|0–1
+|1–1
+|bgcolor="#CCCCCC"|
+|3–2
+|1–4
+|0–2
+|2–2
+|4–4
+|-
+!<small>[[Santiago National|S. National]]</small>
+|2–5
+|2–2
+|1–5
+|1–2
+|1–4
+|0–0
+|1–5
+|4–3
+|bgcolor="#CCCCCC"|
+|3–2
+|0–1
+|1–5
+|3–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|1–3
+|3–1
+|1–1
+|1–1
+|1–1
+|2–1
+|2–3
+|2–3
+|2–2
+|bgcolor="#CCCCCC"|
+|3–0
+|2–1
+|0–2
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|4–1
+|1–1
+|2–2
+|2–1
+|1–2
+|1–0
+|2–2
+|3–4
+|0–1
+|1–1
+|bgcolor="#CCCCCC"|
+|1–0
+|1–0
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|1–1
+|6–1
+|0–2
+|1–3
+|2–1
+|1–0
+|2–1
+|1–0
+|5–3
+|2–4
+|2–2
+|bgcolor="#CCCCCC"|
+|3–1
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|2–1
+|5–2
+|1–1
+|2–0
+|3–4
+|1–4
+|1–1
+|2–1
+|6–2
+|2–5
+|3–0
+|1–1
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+=== Standings ===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team6=SWA|name_SWA=[[Santiago Wanderers]]
+|team7=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team8=UES|name_UES=[[Unión Española]]
+|team9=SMO|name_SMO=[[Santiago Morning]]
+|team10=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team11=BAD|name_BAD=[[Bádminton F.C.|Badminton]]
+|team12=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|team13=SNA|name_SNA=[[Santiago National]]
+|win_MAG=11|draw_MAG=9|loss_MAG=4|gf_MAG=60|ga_MAG=41
+|win_AUD=13|draw_AUD=4|loss_AUD=7|gf_AUD=59|ga_AUD=46
+|win_UCH=11|draw_UCH=7|loss_UCH=6|gf_UCH=55|ga_UCH=40
+|win_COL=9|draw_COL=11|loss_COL=4|gf_COL=50|ga_COL=38
+|win_GCR=11|draw_GCR=5|loss_GCR=8|gf_GCR=61|ga_GCR=59
+|win_SWA=10|draw_SWA=6|loss_SWA=8|gf_SWA=47|ga_SWA=42
+|win_UCA=9|draw_UCA=6|loss_UCA=9|gf_UCA=37|ga_UCA=39
+|win_UES=8|draw_UES=7|loss_UES=9|gf_UES=45|ga_UES=43
+|win_SMO=8|draw_SMO=6|loss_SMO=10|gf_SMO=50|ga_SMO=52
+|win_EVE=8|draw_EVE=5|loss_EVE=11|gf_EVE=41|ga_EVE=46
+|win_BAD=6|draw_BAD=9|loss_BAD=9|gf_BAD=52|ga_BAD=63
+|win_IBE=5|draw_IBE=5|loss_IBE=14|gf_IBE=38|ga_IBE=54
+|win_SNA=4|draw_SNA=6|loss_SNA=14|gf_SNA=47|ga_SNA=79
+
+|col_Q=#ACE1AF|text_Q=Championship Zone
+|result1=Q|result2=Q|result3=Q|result4=Q|result5=Q|result6=Q
+|update=complete|source=
+}}
+
+==Championship stage==
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|2–1
+|3–2
+|1–0
+|0–0
+|1–1
+|-
+!<small>[[Colo-Colo]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|0–2
+|0–2
+|2–2
+|0–1
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–4
+|2–2
+|3–1
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–2
+|1–2
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–1
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=AUD|name_AUD=[[Audax Italiano]]
+|team2=SWA|name_SWA=[[Santiago Wanderers]]
+|team3=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team4=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team5=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team6=COL|name_COL=[[Colo-Colo]]
+|win_AUD=3|draw_AUD=2|loss_AUD=0|gf_AUD=7|ga_AUD=4
+|win_SWA=2|draw_SWA=2|loss_SWA=1|gf_SWA=6|ga_SWA=6
+|win_GCR=2|draw_GCR=1|loss_GCR=2|gf_GCR=12|ga_GCR=10
+|win_MAG=2|draw_MAG=1|loss_MAG=2|gf_MAG=9|ga_MAG=8
+|win_UCH=0|draw_UCH=5|loss_UCH=0|gf_UCH=7|ga_UCH=7
+|win_COL=0|draw_COL=1|loss_COL=4|gf_COL=3|ga_COL=9
+|update=complete|source=
+}}
+
+==Non-Championship stage==
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Deportes Iberia|IBE]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNA]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>
+|-
+!<small>[[Badminton F.C.|Badminton]]</small>
+|bgcolor="#CCCCCC"|
+|2–2
+|3–3
+|3–1
+|3–1
+|2–2
+|2–1
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–2
+|2–2
+|3–1
+|2–4
+|3–1
+|-
+!<small>[[Deportes Iberia|Iberia]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|0–0
+|4–1
+|1–2
+|3–1
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–4
+|2–5
+|2–3
+|-
+!<small>[[Santiago National|S. National]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–4
+|4–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–1
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=BAD|name_BAD=[[Badminton F.C.|Badminton]]
+|team3=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team4=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|team5=SNA|name_SNA=[[Santiago National]]
+|team6=SMO|name_SMO=[[Santiago Morning]]
+|team7=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|win_UES=5|draw_UES=1|loss_UES=0|gf_UES=20|ga_UES=9
+|win_BAD=3|draw_BAD=3|loss_BAD=0|gf_BAD=15|ga_BAD=10
+|win_EVE=3|draw_EVE=2|loss_EVE=1|gf_EVE=15|ga_EVE=12
+|win_IBE=2|draw_IBE=2|loss_IBE=2|gf_IBE=13|ga_IBE=10
+|win_SNA=2|draw_SNA=0|loss_SNA=4|gf_SNA=12|ga_SNA=19
+|win_SMO=0|draw_SMO=2|loss_SMO=4|gf_SMO=10|ga_SMO=17
+|win_UCA=1|draw_UCA=0|loss_UCA=5|gf_UCA=9|ga_UCA=17
+|update=complete|source=
+}}
+
+== Aggregate standings ==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=AUD|name_AUD=[[Audax Italiano]]
+|team2=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=SWA|name_SWA=[[Santiago Wanderers]]
+|team5=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team6=COL|name_COL=[[Colo-Colo]]
+|team7=UES|name_UES=[[Unión Española]]
+|team8=BAD|name_BAD=[[Badminton F.C.|Badminton]]
+|team9=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team10=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team11=SMO|name_SMO=[[Santiago Morning]]
+|team12=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|team13=SNA|name_SNA=[[Santiago National]]
+|win_AUD=16|draw_AUD=6|loss_AUD=7|gf_AUD=66|ga_AUD=50
+|win_MAG=13|draw_MAG=10|loss_MAG=6|gf_MAG=69|ga_MAG=49
+|win_UCH=11|draw_UCH=12|loss_UCH=6|gf_UCH=62|ga_UCH=47
+|win_SWA=12|draw_SWA=8|loss_SWA=9|gf_SWA=53|ga_SWA=48
+|win_GCR=13|draw_GCR=6|loss_GCR=10|gf_GCR=73|ga_GCR=69
+|win_COL=9|draw_COL=12|loss_COL=8|gf_COL=53|ga_COL=47
+|win_UES=13|draw_UES=8|loss_UES=9|gf_UES=65|ga_UES=52
+|win_BAD=9|draw_BAD=12|loss_BAD=9|gf_BAD=67|ga_BAD=73
+|win_EVE=11|draw_EVE=7|loss_EVE=12|gf_EVE=56|ga_EVE=58
+|win_UCA=10|draw_UCA=6|loss_UCA=14|gf_UCA=46|ga_UCA=56
+|win_SMO=8|draw_SMO=8|loss_SMO=14|gf_SMO=60|ga_SMO=69
+|win_IBE=7|draw_IBE=7|loss_IBE=16|gf_IBE=51|ga_IBE=64
+|win_SNA=6|draw_SNA=6|loss_SNA=18|gf_SNA=59|ga_SNA=98
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1946 champions|<br>[[Audax Italiano]]|2nd}}
+
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|URY}} [[Ubaldo Cruche]]||[[Club Universidad de Chile|Universidad de Chile]]||'''25'''
+|}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile46.html RSSSF Chile 1946]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1946 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1946 in Chilean football|Primera]]
+[[Category:1946 in South American football leagues|Chile]]

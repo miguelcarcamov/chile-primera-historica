@@ -1,0 +1,712 @@
+{{AP|Primera División de Chile 1933}}
+
+== Detalle de partidos ==
+=== Fecha 1 ===
+==== Partido inaugural ====
+El 22 de julio de 1933 se jugó en el [[Estadio Santa Laura]] el primer partido de la era profesional del fútbol chileno y lo protagonizaron los equipos de Audax Italiano, que jugó con suplentes,<ref name=elmercurio>{{cita noticia|apellido1=Herrera|nombre1=Claudio|apellido2=Valencia|nombre2=Antonio|título=Todo comenzó hace 80 años en Santa Laura|publicación=[[El Mercurio]]|fecha=22 de julio de 2013|páginas=2-3|url=http://impresa.elmercurio.com/Pages/NewsDetail.aspx?dt=22-07-2013%200:00:00&PaginaId=10&BodyId=4|fechaacceso=22 de julio de 2013}}</ref> y de Morning Star.<ref>{{cita noticia|título=Morning Star no cede terreno aunque esté en desventaja|publicación=Don Severo|fecha=27 de julio de 1933|número=16|página=13}}</ref>
+
+Para arbitrar el ''match'' inaugural fue designado Pedro José Malbrán, quien además era cineasta. Sin embargo, no se presentó y su lugar fue tomado por el dirigente Jorge Bate (que había asistido al partido inicialmente como espectador). En el preliminar, jugaron los equipos suplentes, partido que ganó Morning Star, por 2-0.<ref name=latercera>{{cita noticia|nombre1=Carlos|apellidos1=González Lucay|nombre2=Luis|apellidos2=Navarrete Herrera|título=A 80 años del hito que revolucionó al fútbol chileno|url=http://www.latercera.com/noticia/deportes/2013/07/656-533934-9-a-80-anos-del-hito-que-revoluciono-al-futbol-chileno.shtml|fecha=22 de julio de 2013|fechaacceso=22 de julio de 2013|publicación=[[La Tercera]]|fechaarchivo=21 de julio de 2013|urlarchivo=https://web.archive.org/web/20130721182918/http://www.latercera.com/noticia/deportes/2013/07/656-533934-9-a-80-anos-del-hito-que-revoluciono-al-futbol-chileno.shtml|deadurl=yes}}</ref>
+
+La concurrencia al recinto de [[plaza Chacabuco]] fue «regular», según las crónicas de la época, pese a que la nueva liga fijó las entradas a $1. Esto pudo relacionarse con el temor del público a contagiarse de [[Tifus|tifus exantemático]], una enfermedad que obligó a la [[Servicio Nacional de Salubridad|Dirección General de Sanidad]] a suspender ciertas actividades ese fin de semana. La emergencia creció a tal punto que la siguiente fecha no se pudo jugar, pues se cancelaron todos los eventos en los que se aglomerara mucha gente.<ref name=latercera />
+
+Con 15 minutos de retraso, partió el duelo que en el inicio dominó Morning Star. No obstante, fueron los ''itálicos'' quienes se adelantaron en el marcador, a los 4 minutos, a través de [[Julio Miranda (futbolista)|Julio Miranda]], quien cabeceó un centro de [[José Arias (futbolista)|Arias]]. Dos minutos más tarde, [[Gino Iacoponi]] puso el 2-0, con un fuerte tiro alto, mientras que [[Isaías González]] descontó con un remate esquinado, a los 30 minutos. En el segundo tiempo las acciones se mantuvieron parejas y el empate estuvo cercano en varias ocasiones. Pese a ello, Audax Italiano logró anotar el tercer gol, cuando el partido ya terminaba. Según la crónica del diario ''[[La Nación (Chile)|La Nación]]'', Miranda se encontraba en un «evidente ''[[Fuera de juego|off side]]''» que el improvisado juez no percibió.<ref name=latercera />
+
+Por otro lado, ''[[El Mercurio]]'' señala que los goles de Miranda fueron anotados a los 15 y 85 minutos, el de Iacoponi a los 16 minutos, y el de González a los 43 minutos.<ref name=elmercurio />
+
+{{Ficha partido de fútbol
+<!-- Datos generales -->
+| NOMBRE LOCAL = {{tc negro|Audax Italiano}}
+| NOMBRE VISITA = {{tc negro|Morning Star Sport Club|Morning Star}}
+| RESULTADO LOCAL = 3
+| RESULTADO VISITA = 1
+| BANDERA LOCAL = 600px Verde e Bianco.svg
+| BANDERA VISITA = 600px bisection vertical HEX-0083D2 Black.svg
+| JORNADA = 
+| LUGAR = {{tc negro|Estadio Santa Laura}}, {{tc negro|Santiago de Chile|Santiago}}
+| FECHA = 22 de julio de 1933, 16:15
+| ASISTENTES = 
+| ARBITRO CENTRAL = Jorge Bate
+| ARBITRO ASISTENTE 1 = 
+| ARBITRO ASISTENTE 2 = 
+| REPORTE = 
+ <!-- Alineación Equipo Local -->
+| TACTICA LOCAL= 2-3-5
+
+| NUM LOCAL 1 = &nbsp;
+| POS LOCAL 1 = POR
+| JUGADOR LOCAL 1= {{bandera|CHI|tamaño=15px}} Jorge Miranda
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = &nbsp;
+| POS LOCAL 2 = DEF
+| JUGADOR LOCAL 2= {{bandera|CHI|tamaño=15px}} Belisario Salinas
+| MIN CAMBIO LOCAL 2 = 
+
+| NUM LOCAL 3 = &nbsp;
+| POS LOCAL 3 = DEF
+| JUGADOR LOCAL 3= {{bandera|CHI|tamaño=15px}} Aníbal Madrid
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = &nbsp;
+| POS LOCAL 4 = MED
+| JUGADOR LOCAL 4 = {{bandera|CHI|tamaño=15px}} Manuel Bustos
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = &nbsp;
+| POS LOCAL 5 = MED
+| JUGADOR LOCAL 5= {{bandera|CHI|tamaño=15px}} Manuel Figueroa
+| MIN CAMBIO LOCAL 5 = 
+
+| NUM LOCAL 6 = &nbsp;
+| POS LOCAL 6 = MED
+| JUGADOR LOCAL 6= {{bandera|CHI|tamaño=15px}} Ernesto Torres
+| MIN CAMBIO LOCAL 6 =
+
+| NUM LOCAL 7 = &nbsp;
+| POS LOCAL 7 = DEL
+| JUGADOR LOCAL 7= {{bandera|CHI|tamaño=15px}} José Arias
+| MIN CAMBIO LOCAL 7 = 
+
+| NUM LOCAL 8 = &nbsp;
+| POS LOCAL 8 = DEL
+| JUGADOR LOCAL 8= {{bandera|ITA|1861|tamaño=15px}} [[Gino Iacoponi]]
+| MIN CAMBIO LOCAL 8 =
+
+| NUM LOCAL 9 = &nbsp;
+| POS LOCAL 9 = DEL
+| JUGADOR LOCAL 9= {{bandera|CHI|tamaño=15px}} Julio Miranda
+| MIN CAMBIO LOCAL 9 =
+
+| NUM LOCAL 10 = &nbsp;
+| POS LOCAL 10 = DEL
+| JUGADOR LOCAL 10= {{bandera|CHI|tamaño=15px}} Salomón Melelli
+| MIN CAMBIO LOCAL 10 =
+
+| NUM LOCAL 11 = &nbsp;
+| POS LOCAL 11 = DEL
+| JUGADOR LOCAL 11= {{bandera|CHI|tamaño=15px}} Dante Giudice
+| MIN CAMBIO LOCAL 11 =
+
+| D.T. LOCAL = &nbsp;
+
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 2-3-5
+
+| NUM VISITA 1 = &nbsp;
+| POS VISITA 1 = POR
+| JUGADOR VISITA 1 = {{bandera|CHI|tamaño=15px}} Jorge Olate
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = &nbsp;
+| POS VISITA 2 = DEF
+| JUGADOR VISITA 2 = {{bandera|CHI|tamaño=15px}} Erasmo Fuentes
+| MIN CAMBIO VISITA 2 =
+
+| NUM VISITA 3 = &nbsp;
+| POS VISITA 3 = DEF
+| JUGADOR VISITA 3 = {{bandera|CHI|tamaño=15px}} Guillermo Corbari
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = &nbsp;
+| POS VISITA 4 = MED
+| JUGADOR VISITA 4 = {{bandera|CHI|tamaño=15px}} Óscar Sánchez
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = &nbsp;
+| POS VISITA 5 = MED
+| JUGADOR VISITA 5 = {{bandera|CHI|tamaño=15px}} Amador Oyanedel
+| MIN CAMBIO VISITA 5 = 
+
+| NUM VISITA 6 = &nbsp;
+| POS VISITA 6 = MED
+| JUGADOR VISITA 6 = {{bandera|CHI|tamaño=15px}} Arturo Ahumada
+| MIN CAMBIO VISITA 6 =
+
+| NUM VISITA 7 = &nbsp;
+| POS VISITA 7 = DEL
+| JUGADOR VISITA 7 = {{bandera|CHI|tamaño=15px}} [[Humberto Roa]]
+| MIN CAMBIO VISITA 7 = 
+
+| NUM VISITA 8 = &nbsp;
+| POS VISITA 8 = DEL
+| JUGADOR VISITA 8 = {{bandera|CHI|tamaño=15px}} Isaías González
+| MIN CAMBIO VISITA 8 = 
+
+| NUM VISITA 9 = &nbsp;
+| POS VISITA 9 = DEL
+| JUGADOR VISITA 9 = {{bandera|CHI|tamaño=15px}} Segundo Chaparro
+| MIN CAMBIO VISITA 9 =
+
+| NUM VISITA 10 = &nbsp;
+| POS VISITA 10 = DEL
+| JUGADOR VISITA 10 = {{bandera|CHI|tamaño=15px}} [[Osvaldo Carvajal]]
+| MIN CAMBIO VISITA 10 =
+
+| NUM VISITA 11 = &nbsp;
+| POS VISITA 11 = DEL
+| JUGADOR VISITA 11 = {{bandera|CHI|tamaño=15px}} Manuel Castro
+| MIN CAMBIO VISITA 11 =
+
+| D.T. VISITA = &nbsp;
+
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|4}}<br>{{gol|6}}<br>{{gol|85}}
+| GOLES LOCAL = Julio Miranda<br>Gino Iacoponi<br>Julio Miranda
+| RESULTADO GOLES LOCAL = 1-0<br>2-0<br>3-1
+
+| MIN GOLES VISITA = {{gol|30}}
+| GOLES VISITA = Isaías González
+| RESULTADO GOLES VISITA = 2-1
+
+<!-- Uniforme Equipo Local -->  
+|LOCAL patrón_izq=
+|LOCAL patrón_cuerpo=
+|LOCAL patrón_der=
+|LOCAL patrón_pan=
+|LOCAL patrón_med=
+|LOCAL izquierdo=008000
+|LOCAL cuerpo=008000
+|LOCAL derecho=008000
+|LOCAL shorts=FFFFFF
+|LOCAL medias=000000
+
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq=
+| VISITA patrón_cuerpo=
+| VISITA patrón_der=
+| VISITA patrón_pan=
+| VISITA patrón_med=
+| VISITA izquierdo=003399
+| VISITA cuerpo=003399
+| VISITA derecho=003399
+| VISITA shorts=000000
+| VISITA medias=000000
+}}
+
+El partido entre [[Unión Española|Unión Deportiva Española]] y [[Club Social y Deportivo Colo-Colo|Colo-Colo]] se postergó para el 18 de septiembre por la participación de ambos equipos en la final del [[Campeonato de Apertura de Chile 1933|Campeonato de Apertura «Copa César Seoane»]].<ref name=elmercurio/> Otras fuentes indican que, pese a lo anterior, el partido se jugó el 22 de octubre.
+
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />1.º fecha
+|local = [[Club de Deportes Badminton|Santiago Badminton]]
+|visita = [[Club de Deportes Green Cross|Green Cross]]
+|resultado = 5:2
+|períodos =
+|fecha = 23 de julio de 1933, 15:30
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Óscar Olivares
+|goleslocal = {{gol}} {{gol}} {{gol}} {{gol}} {{gol}}
+|golesvisita = {{gol}} {{gol}}
+|suceso =
+|reporte = http://impresa.elmercurio.com/Pages/NewsDetail.aspx?dt=22-07-2013%200:00:00&PaginaId=11&BodyId=4
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />1.º fecha
+|local = [[Deportes Magallanes|Magallanes]]
+|visita = [[Santiago National Football Club|Santiago National]]
+|resultado = 3:0
+|períodos =
+|fecha = 23 de julio de 1933, 15:30
+|estadio = [[Estadio de la Escuela Militar]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Alfredo Vargas
+|goleslocal = {{gol}} {{gol}} {{gol}}
+|golesvisita =
+|suceso =
+|reporte = http://impresa.elmercurio.com/Pages/NewsDetail.aspx?dt=22-07-2013%200:00:00&PaginaId=11&BodyId=4
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />1.º fecha
+|local = [[Unión Española|Unión Deportiva Española]]
+|visita = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado = 0:2<ref>{{cita noticia|título=Colo Colo dio ayer un paso más hacia el campeonato de Santiago|fecha=23 de octubre de 1933|agencia=[[La Nación (Chile){{!}}La Nación]]|página=10}}</ref><ref>{{cita publicación|título=En su propia cancha le pegaron a los españoles|publicación=[[Don Severo]]|fecha=28 de octubre de 1933|año=I|número=29|páginas=7-8|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos = 0:1 - 0:1
+|fecha = 22 de octubre de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =4.500
+|árbitro = Felipe Horta
+|goleslocal =
+|golesvisita = [[Luis Carvallo|Carvallo]] {{gol|17}}<br />[[Alberto Bravo|Bravo]] {{gol|65}}
+|suceso = Partido pendiente.
+|reporte =
+|formaciónlocal=R. Cortés
+E. Chaparro
+C. Lorca
+L. Piña
+G. Saavedra
+E. Zapata
+A. Bravo
+L. Carvallo
+J. Miranda
+J. Olguín
+G. Valdivia}}
+
+=== Fecha 2 ===
+{{Partido
+|competición = Primera División de Chile 1933<br />2.º fecha
+|local = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|visita = [[Deportes Magallanes|Magallanes]]
+|resultado = 1:3<ref>{{cita noticia|título=Magallanes venció holgadamente al Colo Colo|fecha=6 de agosto de 1933|agencia=[[La Nación (Chile){{!}}La Nación]]|página=28}}</ref>
+|períodos = 0:0 - 1:3<ref>{{cita publicación|título=Colocolito tomó nota de lo que vale el Magallanes|publicación=[[Don Severo]]|fecha=10 de agosto de 1933|año=I|número=18|páginas=4-5|autor=Pin Pin|ubicación=[[Santiago de Chile]]}}</ref>
+|fecha = 5 de agosto de 1933
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Roberto Aguirre
+|goleslocal = [[Alejandro Urra|Urra]] {{gol|71}}
+|golesvisita = [[Guillermo Ogaz|Ogaz]] {{gol|50}}<br />[[José Avendaño|Avendaño]] {{gol|60}}<br />[[Arturo Carmona|Carmona]] {{gol|76|pen.}}
+|suceso = {{expulsado|0|36}} Sánchez (Colo-Colo).<br />{{expulsado}} [[Lizardo Piña|Piña]] (Colo-Colo).<br />{{expulsado}} [[Julio Córdoba|Córdoba]] (Magallanes).<ref>{{Harvsp|Marín Méndez|Salviat|1975|p=20}}</ref>
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />2.º fecha
+|local = [[Audax Italiano La Florida|Audax Italiano]]
+|visita = [[Club de Deportes Green Cross|Green Cross]]
+|resultado = 2:1
+|períodos =
+|fecha = 5 de agosto de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Erasmo Zapata
+|goleslocal = {{gol}} {{gol}}
+|golesvisita = {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />2.º fecha
+|local = [[Unión Española|Unión Deportiva Española]]
+|visita = [[Santiago National Football Club|Santiago National]]
+|resultado = 1:3
+|períodos =
+|fecha = 6 de agosto de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Alfredo Vargas
+|goleslocal = {{gol}}
+|golesvisita = {{gol}} {{gol}} {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />2.º fecha
+|local = [[Morning Star Sport Club|Morning Star]]
+|visita = [[Club de Deportes Badminton|Santiago Badminton]]
+|resultado ={{Refn|1=Existe controversia sobre el resultado del partido. La mayoría de las fuentes, entre ellas [[Rec.Sport.Soccer Statistics Foundation]] (RSSSF), indica que el marcador fue 1-0, a favor de [[Club de Deportes Badminton|Santiago Badminton]]. Sin embargo, la revista ''[[Don Severo]]'' reporta que el partido lo ganó [[Morning Star Sport Club|Morning Star]] por 2-1, con goles de Aranda y uno de [[Danilo Arce]] por Santiago Badminton.<ref name=ds30>{{cita publicación|título=A pesar del "fenómeno" Cabrera, Morning se las dio al Badminton|publicación=[[Don Severo]]|fecha=4 de noviembre de 1933|año=I|número=30|páginas=8-9|ubicación=[[Santiago de Chile]]}}</ref> Es probable que la victoria por 1-0 obtenida por Santiago Badminton, haya sido concedida reglamentariamente.|group=nota}}
+|períodos =
+|fecha = 29 de octubre de 1933
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro =
+|goleslocal = Aranda {{gol}} {{gol}}
+|golesvisita = [[Danilo Arce|Arce]] {{gol}}
+|suceso = Antes del partido, se jugaron dos preliminares entre la Asociación [[Yungay (Chile)|Yungay]] y [[Club Atlético Brigada Central|Deportivo Carabineros]] (ganó este último con dos goles), y entre la Asociación [[Melipilla]] y [[Club de Deportes Green Cross|Green Cross]] (empate).<ref>{{cita publicación|título=Se juegan el porcentaje que les corresponda, Morning Star y Badminton|publicación=[[Don Severo]]|fecha=28 de octubre de 1933|año=I|número=29|página=17|ubicación=[[Santiago de Chile]]}}</ref><ref name=ds30 /><br />{{penfallo|atajado por Droguett}} Hermógenes Murúa de Santiago Bádminton.
+|reporte =
+}}
+
+=== Fecha 3 ===
+{{Partido
+|competición = Primera División de Chile 1933<br />3.º fecha
+|local = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|visita = [[Club de Deportes Badminton|Santiago Badminton]]
+|resultado = 4:2<ref>{{cita noticia|título=Colo Colo venció al Bádminton por 4 a 2|fecha=14 de agosto de 1933|agencia=[[La Nación (Chile){{!}}La Nación]]|página=8}}</ref>
+|períodos = 2:2 - 2:0
+|fecha = 13 de agosto de 1933<ref>{{cita publicación|título=El Badminton conservó la linea en su match con Calera|publicación=[[Don Severo]]|fecha=17 de agosto de 1933|año=I|número=19|páginas=2-3|ubicación=[[Santiago de Chile]]}}</ref>
+|estadio = [[Campos de Sports de Ñuñoa|Campos de Sports]]
+|ciudad = [[Ñuñoa]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Pedro J. Malbrán
+|goleslocal = [[Luis Carvallo|Carvallo]] {{gol|13}} {{gol|26}} {{gol|88}}<br />[[Lizardo Piña|Piña]] {{gol|53|pen.}}
+|golesvisita = [[Juan Becerra|Becerra]] {{gol|18}} {{gol|25}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />3.º fecha
+|local = [[Deportes Magallanes|Magallanes]]
+|visita = [[Morning Star Sport Club|Morning Star]]
+|resultado = 5:1
+|períodos =
+|fecha = 13 de agosto de 1933
+|estadio = [[Campos de Sports de Ñuñoa|Campos de Sports]]
+|ciudad = [[Ñuñoa]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Roberto Aguirre
+|goleslocal = {{gol}} {{gol}} {{gol}} {{gol}} {{gol}}
+|golesvisita = {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />3.º fecha
+|local = [[Unión Española|Unión Deportiva Española]]
+|visita = [[Club de Deportes Green Cross|Green Cross]]
+|resultado = 1:2<ref>{{cita publicación|título=Aunque perdieron, agradaron|publicación=[[Don Severo]]|fecha=17 de agosto de 1933|año=I|número=19|página=20|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos =
+|fecha = 13 de agosto de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Óscar Olivares
+|goleslocal = {{gol}}
+|golesvisita = {{gol}} {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />3.º fecha
+|local = [[Audax Italiano La Florida|Audax Italiano]]
+|visita = [[Santiago National Football Club|Santiago National]]
+|resultado = 4:1<ref>{{cita publicación|título=Está bravo el Audita|publicación=[[Don Severo]]|fecha=17 de agosto de 1933|año=I|número=19|página=20|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos =
+|fecha = 13 de agosto de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Alfredo Vargas
+|goleslocal = {{gol}} {{gol}} {{gol}} {{gol}}
+|golesvisita = {{gol}}
+|suceso =
+|reporte =
+}}
+
+=== Fecha 4 ===
+{{Partido
+|competición = Primera División de Chile 1933<br />4.º fecha
+|local = [[Club de Deportes Green Cross|Green Cross]]
+|visita = [[Santiago National Football Club|Santiago National]]
+|resultado = 2:2<ref name=ds20>{{cita publicación|título=Santiago National-Green Cross y Audax-U.D.E|publicación=[[Don Severo]]|fecha=24 de agosto de 1933|año=I|número=20|página=3|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos =
+|fecha = 19 de agosto de 1933
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Baltazar Bustamante
+|goleslocal = {{gol}} {{gol}}
+|golesvisita = {{gol}} {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />4.º fecha
+|local = [[Unión Española|Unión Deportiva Española]]
+|visita = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado = 2:1<ref name=ds20 />
+|períodos =
+|fecha = 20 de agosto de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Baltazar Bustamante
+|goleslocal = {{gol}} {{gol}}
+|golesvisita = {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />4.º fecha
+|local = [[Deportes Magallanes|Magallanes]]
+|visita = [[Club de Deportes Badminton|Santiago Badminton]]
+|resultado = 1:0{{Refn|1=El partido se resolvió reglamentariamente, acordándose el triunfo por 1-0 de [[Deportes Magallanes|Magallanes]]. El problema se suscitó cuando el [[Árbitro (deporte)|árbitro]] expulsó a Sánchez, jugador de [[Club de Deportes Badminton|Santiago Badminton]]. Como éste se negó a abandonar la cancha, se retiró el árbitro y el partido siguió como amistoso.<ref>{{Harvsp|Marín Méndez|1991|p=10}}</ref> Otra fuente agrega que el partido terminó empatado 1-1: después de haberse mantenido suspendido durante 20 minutos, el encuentro se reanudó con dos tiempos de 15 minutos por lado, bajo el arbitraje de Mac Donald. Durante esta reanudación, Bustos de Santiago Badminton y Avendaño de Magallanes marcaron los goles de la igualdad.<ref>{{cita publicación|título=Un lindo Partido que debe repetirse|publicación=[[Don Severo]]|fecha=24 de agosto de 1933|año=I|número=20|páginas=10-12|ubicación=[[Santiago de Chile]]}}</ref>|group=nota}}
+|períodos =
+|fecha = 20 de agosto de 1933
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Erasmo Zapata
+|goleslocal =
+|golesvisita =
+|suceso = El partido, poco después de iniciado el segundo tiempo, se mantuvo suspendido durante 20 minutos. Fue reanudado como partido amistoso, con dos tiempos de 15 minutos por lado, con resultado de 1-1, el cual fue anulado.
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />4.º fecha
+|local = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|visita = [[Morning Star Sport Club|Morning Star]]
+|resultado = 3:1<ref>{{cita noticia|título=Colo Colo sigue recuperando su antiguo sitial|fecha=10 de septiembre de 1933|agencia=[[La Nación (Chile){{!}}La Nación]]|página=22}}</ref><ref>{{cita publicación|título=Morning Star, ese cabro que creció de repente está haciendo pasar fiebre a los taitas|publicación=[[Don Severo]]|fecha=14 de septiembre de 1933|año=I|número=23|páginas=11-13|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos = 1:0 - 2:1
+|fecha = 9 de septiembre de 1933
+|estadio = [[Campos de Sports de Ñuñoa|Campos de Sports]]
+|ciudad = [[Ñuñoa]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Felipe Horta
+|goleslocal = [[Luis Carvallo|Carvallo]] {{gol|2}}<br />[[Alberto Bravo|Bravo]] {{gol|47}} {{gol|85}}
+|golesvisita = [[René Vega|Vega]] {{gol|60}}
+|suceso = Gol anulado a [[Guillermo Arellano|Arellano]] (Morning Star).
+|reporte =
+}}
+
+=== Fecha 5 ===
+{{Partido
+|competición = Primera División de Chile 1933<br />5.º fecha
+|local = [[Club de Deportes Green Cross|Green Cross]]
+|visita = [[Deportes Magallanes|Magallanes]]
+|resultado = 3:5<ref>{{cita publicación|título=Los de la miel no estaban como azúcar y el decano les cortó el pelo|publicación=[[Don Severo]]|fecha=31 de agosto de 1933|año=I|número=21|páginas=4-5|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos =
+|fecha = 27 de agosto de 1933
+|estadio = [[Campos de Sports de Ñuñoa|Campos de Sports]]
+|ciudad = [[Ñuñoa]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Pedro J. Malbrán
+|goleslocal = Rodríguez {{gol|pen.}}<br />{{gol}} {{gol}}
+|golesvisita = {{gol}} {{gol}} {{gol}} {{gol}} {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />5.º fecha
+|local = [[Unión Española|Unión Deportiva Española]]
+|visita = [[Morning Star Sport Club|Morning Star]]
+|resultado = 1:1<ref name=ds22>{{cita publicación|título=Los azules pusieron en amarillos aprietos a los rojos, que a su vez casi los ponen verdes|publicación=[[Don Severo]]|fecha=7 de septiembre de 1933|año=I|número=22|páginas=10-12|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos = 1:0 - 0:1
+|fecha = 3 de septiembre de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Ernesto Sepúlveda
+|goleslocal = López {{gol}}
+|golesvisita = Monserrat {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />5.º fecha
+|local = [[Audax Italiano La Florida|Audax Italiano]]
+|visita = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado = 2:7<ref name=ds22 /><ref>{{cita noticia|título=Con grandes bríos inició Colo Colo su nueva etapa|fecha=4 de septiembre de 1933|agencia=[[La Nación (Chile){{!}}La Nación]]|página=10}}</ref><ref group=nota>''[[El Mercurio]]'' señala goles de [[Luis Carvallo|Carvallo]] (2), [[Guillermo Valdivia|Valdivia]] (3) y [[Abraham Vargas|Vargas]] (2).</ref>
+|períodos = 2:1 - 0:6
+|fecha = 3 de septiembre de 1933
+|estadio = [[Campos de Sports de Ñuñoa|Campos de Sports]]
+|ciudad = [[Ñuñoa]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Óscar Olivares
+|goleslocal = López {{gol|5}}<br />[[Julio Miranda (futbolista)|Miranda]] {{gol|7}}
+|golesvisita = [[Luis Carvallo|Carvallo]] {{gol|43}} {{gol|57}}<br />[[Guillermo Valdivia|Valdivia]] {{gol|47}} {{gol|70}} {{gol|87}}<br />[[Alberto Bravo|Bravo]] {{gol|50}}<br />[[Abraham Vargas|Vargas]] {{gol|74}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />5.º fecha
+|local = [[Club de Deportes Badminton|Santiago Badminton]]
+|visita = [[Santiago National Football Club|Santiago National]]
+|resultado = 6:1<ref name=ds22 />
+|períodos =
+|fecha = 3 de septiembre de 1933
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Alfredo Vargas
+|goleslocal = {{gol}} {{gol}} {{gol}} {{gol}} {{gol}} {{gol}}
+|golesvisita = {{gol}}
+|suceso =
+|reporte =
+}}
+
+=== Fecha 6 ===
+{{Partido
+|competición = Primera División de Chile 1933<br />6.º fecha
+|local = [[Club de Deportes Green Cross|Green Cross]]
+|visita = [[Morning Star Sport Club|Morning Star]]
+|resultado = 2:4<ref name=ln>{{cita noticia|título=Colo Colo y Morning Star triunfaron ayer en Ñuñoa|fecha=25 de septiembre de 1933|agencia=[[La Nación (Chile){{!}}La Nación]]|página=10}}</ref><ref name=ds25>{{cita publicación|título=Un lindo estrellón se pegaron como caballeros los del Green Cross con los del Morning en Ñuñoa|publicación=[[Don Severo]]|fecha=28 de septiembre de 1933|año=I|número=25|páginas=10-11|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos = 0:0 - 2:4
+|fecha = 24 de septiembre de 1933
+|estadio = [[Campos de Sports de Ñuñoa|Campos de Sports]]
+|ciudad = [[Ñuñoa]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Pedro J. Malbrán
+|goleslocal = {{gol}} {{gol}}
+|golesvisita = Fuentes {{gol}}<br />[[Humberto Roa|Roa]] {{gol}} {{gol}} {{gol}}
+|suceso = Partido preliminar al de [[Club Social y Deportivo Colo-Colo|Colo-Colo]] y [[Santiago National Football Club|Santiago National]].<br />Fuentes (Morning Star) anotó un [[gol olímpico]].
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />6.º fecha
+|local = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|visita = [[Santiago National Football Club|Santiago National]]
+|resultado = 4:0<ref name=ln /><ref name=ds25 />
+|períodos = 2:0 - 2:0
+|fecha = 24 de septiembre de 1933
+|estadio = [[Campos de Sports de Ñuñoa|Campos de Sports]]
+|ciudad = [[Ñuñoa]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Óscar Olivares
+|goleslocal = [[Luis Carvallo|Carvallo]] {{gol|18}} {{gol|40}}<br />Sánchez {{gol|73}}<br />[[Alberto Bravo|Bravo]] {{gol|84}}
+|golesvisita =
+|suceso = Partido de fondo al de [[Club de Deportes Green Cross|Green Cross]] y [[Morning Star Sport Club|Morning Star]].
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />6.º fecha
+|local = [[Audax Italiano La Florida|Audax Italiano]]
+|visita = [[Club de Deportes Badminton|Santiago Badminton]]
+|resultado = 2:7
+|períodos =
+|fecha = 24 de septiembre de 1933
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Roberto Aguirre
+|goleslocal = {{gol}} {{gol}}
+|golesvisita = {{gol}} {{gol}} {{gol}} {{gol}} {{gol}} {{gol}} {{gol}}
+|suceso =
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />6.º fecha
+|local = [[Unión Española|Unión Deportiva Española]]
+|visita = [[Deportes Magallanes|Magallanes]]
+|resultado = 3:2<ref>{{cita publicación|título=De las manos se le fué el título de invicto al Magallanes|publicación=[[Don Severo]]|fecha=12 de octubre de 1933|año=I|número=27|páginas=7-8|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos =
+|fecha = 8 de octubre de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Alfredo Vargas
+|goleslocal = [[Domingo Moyano|Moyano]] {{gol}}<br />[[Raimundo Caballero|Caballero]] {{gol}}<br />[[Diego Vega|Vega]] {{gol}}
+|golesvisita = Pacheco {{gol}} {{gol}}
+|suceso =
+|reporte =
+}}
+
+=== Fecha 7 ===
+{{Partido
+|competición = Primera División de Chile 1933<br />7.º fecha
+|local = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|visita = [[Club de Deportes Green Cross|Green Cross]]
+|resultado = 2:1<ref>{{cita noticia|título=Colo Colo ganó al Green Cross por dos a uno|fecha=2 de octubre de 1933|agencia=[[La Nación (Chile){{!}}La Nación]]|página=11}}</ref><ref>{{cita publicación|título=La toma del morro de Arica en los Campos de Sports|publicación=[[Don Severo]]|fecha=5 de octubre de 1933|año=I|número=26|páginas=3-5|ubicación=[[Santiago de Chile]]}}</ref><ref>{{cita publicación|título=Donde siempre se ven buenas patadas, hubo rosca con sonoras bofetadas|publicación=[[Don Severo]]|fecha=5 de octubre de 1933|año=I|número=26|página=8|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos = 1:1 - 1:0
+|fecha = 1 de octubre de 1933
+|estadio = [[Campos de Sports de Ñuñoa|Campos de Sports]]
+|ciudad = [[Ñuñoa]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Óscar Olivares
+|goleslocal = [[José Miguel Olguín|Olguín]] {{gol|10}}<br />[[Abraham Vargas|Vargas]] {{gol|60}}
+|golesvisita = [[Eduardo Rodríguez (futbolista chileno)|Rodríguez]] {{gol|40}}
+|suceso = {{expulsado}} [[José Miguel Olguín|Olguín]] (Colo-Colo).<br />{{expulsado}} [[Eduardo Rodríguez (futbolista chileno)|Rodríguez]] (Green Cross).
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />7.º fecha
+|local = [[Morning Star Sport Club|Morning Star]]
+|visita = [[Santiago National Football Club|Santiago National]]
+|resultado = 4:3<ref name=ds26>{{cita publicación|título=La Estrella de la mañana con el decano hicieron las delicias del respetable|publicación=[[Don Severo]]|fecha=5 de octubre de 1933|año=I|número=26|páginas=6-8|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos = 1:2 - 3:1
+|fecha = 1 de octubre de 1933
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Roberto Aguirre
+|goleslocal = {{gol}}<br />[[Humberto Roa|Roa]] {{gol}} {{gol}}<br />Fuentes {{gol}}
+|golesvisita = {{gol}} {{gol}} {{gol}}
+|suceso = Partido preliminar al de [[Audax Italiano La Florida|Audax Italiano]] y [[Deportes Magallanes|Magallanes]].
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />7.º fecha
+|local = [[Audax Italiano La Florida|Audax Italiano]]
+|visita = [[Deportes Magallanes|Magallanes]]
+|resultado = 0:4<ref name=ds26 />
+|períodos = 0:3 - 0:1
+|fecha = 1 de octubre de 1933
+|estadio = [[Estadio de Carabineros]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Alfredo Vargas
+|goleslocal =
+|golesvisita = {{gol}} {{gol}} {{gol}} {{gol}}
+|suceso = Partido de fondo al de [[Morning Star Sport Club|Morning Star]] y [[Santiago National Football Club|Santiago National]].
+|reporte =
+}}
+----
+{{Partido
+|competición = Primera División de Chile 1933<br />7.º fecha
+|local = [[Unión Española|Unión Deportiva Española]]
+|visita = [[Club de Deportes Badminton|Santiago Badminton]]
+|resultado = 2:2<ref>{{cita publicación|título=Los diablos rojos volvieron a ser lo que eran|publicación=[[Don Severo]]|fecha=5 de octubre de 1933|año=I|número=26|página=8|ubicación=[[Santiago de Chile]]}}</ref>
+|períodos =
+|fecha = 1 de octubre de 1933
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]] ([[Chile]])
+|entradas =
+|asistencia =
+|árbitro = Baltazar Bustamante
+|goleslocal = {{gol}} {{gol}}
+|golesvisita = {{gol}} {{gol}}
+|suceso =
+|reporte =
+}}
+
+== Véase también ==
+* [[Primera División de Chile 1933]]
+
+== Notas ==
+<small>
+* Los horarios corresponden a la hora de [[Chile]] ([[UTC|UTC -3]]) hasta el 27 de abril, ([[UTC|UTC -4]]) desde el 28 de abril
+</small>
+{{listaref|group="nota"|1}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.anfp.cl ANFP]
+* [http://www.cooperativa.cl Radio Cooperativa]
+* [http://www.terra.cl/deportes Deportes Terra]
+* [http://www.prensafutbol.cl Prensafutbol]
+* [http://www.cdf.cl CDF]
+
+{{Control de autoridades}}
+[[Categoría:Detalle de resultados Primera División de Chile|1933]]
+[[Categoría:Temporada 1933 de fútbol en Chile]]

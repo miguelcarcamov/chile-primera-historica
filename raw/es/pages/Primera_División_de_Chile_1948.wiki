@@ -1,0 +1,197 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1948
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Audax Italiano, Estadio, 1948-11-20 (288).jpg
+|imagen_pie = Audax Italiano, campeón de la Primera División 1948
+|fecha de inicio = {{fecha|17|4|1948}}
+|fecha de cierre = {{fecha|28|11|1948}}
+|edición = 16.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Audax Italiano]]''' (3)
+|subcampeón = [[Unión Española]]
+|participantes = 13 equipos
+|goles = 639 {{small|(4,10 por partido)}}
+|goleador = {{bandera|ARG|alt|tamaño=15px}} [[Juan Zárate]] ([[Audax Italiano]]) (22 goles)
+|descendidos = [[Santiago National Football Club|Santiago National]]
+|anterior = [[Primera División de Chile 1947|1947]]
+|actual = 1948
+|siguiente = [[Primera División de Chile 1949|1949]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1948''' fue la 16.º edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 17 de abril y terminó el 28 de noviembre.
+
+Contó con la participación de trece equipos, que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]].
+
+El campeón del torneo fue [[Audax Italiano]], que logró su tercer campeonato.<ref>{{cita noticia|título=El Audax ya es campeón|url=https://arpa.udp.cl/index.php/la-nacion-15-de-noviembre-de-1948|fechaacceso=20 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=15 de noviembre de 1948|página=1}}</ref>
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px 3 stripes Black Yellow HEX-FFFF00.svg}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|Blu Con Striscia Bianca.svg}} [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px pentasection HEX-E42B2E White.svg}} [[Santiago National Football Club|Santiago National]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile48.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=15|empates_AUD=5|perdidos_AUD=4|gf_AUD=66|gc_AUD=40
+|ganados_BAD=8|empates_BAD=1|perdidos_BAD=15|gf_BAD=45|gc_BAD=69
+|ganados_COL=11|empates_COL=6|perdidos_COL=7|gf_COL=42|gc_COL=34
+|ganados_EVE=12|empates_EVE=3|perdidos_EVE=9|gf_EVE=45|gc_EVE=41
+|ganados_GRE=7|empates_GRE=4|perdidos_GRE=13|gf_GRE=41|gc_GRE=62
+|ganados_IBE=11|empates_IBE=5|perdidos_IBE=8|gf_IBE=46|gc_IBE=40
+|ganados_MAG=9|empates_MAG=7|perdidos_MAG=8|gf_MAG=59|gc_MAG=50
+|ganados_SMO=11|empates_SMO=5|perdidos_SMO=8|gf_SMO=47|gc_SMO=40
+|ganados_SNA=4|empates_SNA=0|perdidos_SNA=20|gf_SNA=39|gc_SNA=80
+|ganados_SWA=9|empates_SWA=3|perdidos_SWA=12|gf_SWA=42|gc_SWA=52
+|ganados_UCA=10|empates_UCA=4|perdidos_UCA=10|gf_UCA=52|gc_UCA=47
+|ganados_UCH=11|empates_UCH=4|perdidos_UCH=9|gf_UCH=53|gc_UCH=47
+|ganados_UNI=12|empates_UNI=5|perdidos_UNI=7|gf_UNI=62|gc_UNI=37
+
+|orden_equipo= AUD, UNI, COL, SMO, IBE, EVE, UCH, MAG, UCA, SWA, GRE, BAD, SNA
+
+|estado_AUD=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Verde e Bianco.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Audax Italiano]]'''
+|-
+|align=center|'''{{Ord|3.|er}} título'''
+|}
+
+== Tabla de descenso ==
+Incluyó las temporadas 1946, 1947 y 1948. El equipo que ocupó la última posición descendió a la [[División de Honor Amateur]]. 
+
+{| align=center style="font-size: 90%; borde-collapse:collapse" borde=0 cellspacing=0 cellpadding=2 width=70%
+|- align=center bgcolor=#F5F5F5
+!width=20|<span style="color:#000000">{{abreviación|Pos.|Posición}}</span>
+!width=20|
+!width=300|<span style="color:#000000">Equipo</span>
+!width=40|<span style="color:#000000">[[Primera División de Chile 1946|1946]]</span>
+!width=40|<span style="color:#000000">[[Primera División de Chile 1947|1947]]</span>
+!width=40|<span style="color:#000000">1948</span>
+!width=40|<span style="color:#000000">Total</span>
+!width=400|<span style="color:#000000">Clasificación</span>
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|1||||style="text-align:left;"|[[Audax Italiano]]
+||38||31||35||'''104'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|2||||style="text-align:left;"|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+||30||38||28||'''96'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|3||||style="text-align:left;"|[[Unión Española]]
+||34||27||29||'''90'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|4||||style="text-align:left;"|[[Club Universidad de Chile|Universidad de Chile]]
+||34||27||26||'''87'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|5||||style="text-align:left;"|[[Club Deportivo Magallanes|Magallanes]]
+||36||23||25||'''84'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|6||||style="text-align:left;"|[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+||32||25||21||'''78'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|7||||style="text-align:left;"|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+||26||26||24||'''76'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|8||||style="text-align:left;"|[[Club de Deportes Green Cross|Green Cross]]
+||32||23||18||'''73'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|9||||style="text-align:left;"|[[Everton de Viña del Mar|Everton]]
+||29||16||27||'''72'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|10||||style="text-align:left;"|[[Club de Deportes Badminton|Badminton]]
+||30||24||17||'''71'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|11||||style="text-align:left;"|[[Club de Deportes Santiago Morning|Santiago Morning]]
+||24||17||27||'''68'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|12||||style="text-align:left;"|[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+||21||16||27||'''64'''||
+|- align=center style="background:#FFB0B0;"
+| style="text-align:right;"|13||||style="text-align:left;"|[[Santiago National Football Club|Santiago National]]
+||18||19||8||'''45'''||Descenso a [[División de Honor Amateur 1949|División de Honor Amateur]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile48.html RSSSF Chile 1948]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1947|1947]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1948
+| sucesor = [[Primera División de Chile 1949|1949]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1948]]
+[[Categoría:Temporada 1948 de fútbol en Chile|1]]

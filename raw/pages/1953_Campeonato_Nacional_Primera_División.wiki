@@ -1,0 +1,317 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 2 May 1953 – 7 December 1953
+|champions=[[Colo-Colo]] (6th title)
+|relegated=
+|matches=182
+|goals=697
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=[[Jorge Robledo]] (26 goals)
+|biggest_home_win={{nowrap|[[Colo-Colo]] 6–0 [[Audax Italiano]]<br />(28 June)}}
+|biggest_away_win= 
+|highest_attendance=50,664 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 0–4 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(25 November)}}
+|lowest_attendance=
+|total_attendance=1,637,948
+|average_attendance=8,999
+|prev_season=[[1952 Primera División de Chile|1952]]
+|next_season=[[1954 Primera División de Chile|1954]]
+}}
+The '''1953 Campeonato Nacional de Fútbol Profesional''' was first tier's 21st season which [[Colo-Colo]] reached its sixth professional title.<ref>{{cite web |url =http://www.colocolo.cl/1953-el-ano-que-marco-la-historia-de-colo-colo/ |title = 1953, el año que marcó la historia de Colo-Colo | publisher = Colocolo.cl | date = 31 May 2017 | access-date = 27 February 2018}}</ref>
+[[File:Equipo 1953.jpg|thumb|Colo-Colo’s 1953 champion team.]]
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Ferrobádminton|FEB]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Iberia|IBE]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[C.D. Palestino|PAL]]</small>!!width="30"|<small>[[Rangers de Talca|RAN]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|1–2
+|1–4
+|2–0
+|4–2
+|3–0
+|2–1
+|3–2
+|3–0
+|2–2
+|0–0
+|2–1
+|4–0
+|1–0
+|-
+!<small>[[Colo-Colo]]</small>
+|6–0
+|bgcolor="#CCCCCC"|
+|3–1
+|3–3
+|1–1
+|0–2
+|3–3
+|3–0
+|3–2
+|4–1
+|3–0
+|5–2
+|4–0
+|2–0
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|2–0
+|1–2
+|bgcolor="#CCCCCC"|
+|2–3
+|3–0
+|1–1
+|1–0
+|1–2
+|3–2
+|3–0
+|1–2
+|0–1
+|2–2
+|2–2
+|-
+!<small>[[Ferrobádminton]]</small>
+|1–3
+|0–4
+|2–3
+|bgcolor="#CCCCCC"|
+|4–2
+|2–5
+|5–1
+|3–4
+|2–0
+|3–1
+|1–3
+|3–4
+|2–4
+|3–1
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|2–1
+|1–1
+|0–1
+|2–2
+|bgcolor="#CCCCCC"|
+|2–2
+|1–1
+|0–2
+|1–0
+|4–2
+|2–1
+|2–2
+|1–2
+|4–4
+|-
+!<small>[[Deportes Iberia|Iberia]]</small>
+|0–2
+|1–6
+|1–2
+|1–2
+|2–3
+|bgcolor="#CCCCCC"|
+|2–3
+|0–0
+|1–1
+|1–4
+|1–1
+|1–4
+|1–4
+|0–0
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|0–1
+|3–8
+|3–1
+|0–2
+|0–2
+|4–2
+|bgcolor="#CCCCCC"|
+|2–3
+|1–2
+|1–4
+|1–2
+|1–3
+|1–2
+|4–2
+|-
+!<small>[[C.D. Palestino|Palestino]]</small>
+|1–2
+|1–2
+|0–1
+|3–3
+|3–2
+|3–1
+|4–2
+|bgcolor="#CCCCCC"|
+|2–2
+|6–1
+|0–1
+|3–3
+|1–1
+|2–2
+|-
+!<small>[[Rangers de Talca|Rangers]]</small>
+|1–1
+|1–2
+|4–3
+|4–0
+|2–5
+|2–0
+|2–0
+|3–5
+|bgcolor="#CCCCCC"|
+|2–4
+|2–3
+|4–3
+|3–0
+|1–0
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|2–2
+|2–1
+|1–2
+|1–1
+|0–2
+|2–1
+|5–5
+|4–5
+|3–5
+|bgcolor="#CCCCCC"|
+|0–2
+|4–2
+|3–2
+|1–0
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|0–3
+|1–3
+|0–4
+|1–2
+|1–5
+|3–3
+|1–1
+|0–3
+|1–1
+|1–2
+|bgcolor="#CCCCCC"|
+|1–2
+|1–3
+|2–4
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|2–2
+|0–0
+|4–0
+|1–1
+|1–2
+|2–0
+|0–2
+|2–2
+|1–1
+|2–2
+|1–3
+|bgcolor="#CCCCCC"|
+|0–1
+|0–1
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|2–1
+|1–6
+|1–1
+|0–2
+|1–0
+|3–1
+|2–2
+|0–1
+|4–2
+|2–1
+|3–1
+|0–4
+|bgcolor="#CCCCCC"|
+|1–2
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|3–1
+|4–3
+|0–2
+|1–3
+|6–1
+|2–1
+|4–1
+|3–5
+|1–1
+|6–2
+|3–2
+|0–2
+|1–2
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team5=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team6=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team7=FEB|name_FEB=[[Ferrobádminton]]
+|team8=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team9=SWA|name_SWA=[[Santiago Wanderers]]
+|team10=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team11=SMO|name_SMO=[[Santiago Morning]]
+|team12=UES|name_UES=[[Unión Española]]
+|team13=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team14=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|win_COL=18|draw_COL=5|loss_COL=3|gf_COL=80|ga_COL=32
+|win_PAL=13|draw_PAL=7|loss_PAL=6|gf_PAL=63|ga_PAL=47
+|win_AUD=14|draw_AUD=5|loss_AUD=7|gf_AUD=47|ga_AUD=36
+|win_EVE=13|draw_EVE=4|loss_EVE=9|gf_EVE=47|ga_EVE=37
+|win_UCH=13|draw_UCH=4|loss_UCH=9|gf_UCH=43|ga_UCH=48
+|win_GCR=11|draw_GCR=5|loss_GCR=10|gf_GCR=49|ga_GCR=49
+|win_FEB=11|draw_FEB=5|loss_FEB=10|gf_FEB=55|ga_FEB=56
+|win_UCA=9|draw_UCA=8|loss_UCA=9|gf_UCA=49|ga_UCA=43
+|win_SWA=10|draw_SWA=5|loss_SWA=11|gf_SWA=52|ga_SWA=49
+|win_RAN=9|draw_RAN=6|loss_RAN=11|gf_RAN=50|ga_RAN=52
+|win_SMO=9|draw_SMO=5|loss_SMO=12|gf_SMO=54|ga_SMO=67
+|win_UES=7|draw_UES=5|loss_UES=14|gf_UES=34|ga_UES=54
+|win_MAG=5|draw_MAG=5|loss_MAG=16|gf_MAG=43|ga_MAG=66
+|win_IBE=2|draw_IBE=7|loss_IBE=17|gf_IBE=31|ga_IBE=61
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||Campeonato Profesional<br />1953 champions|[[Colo-Colo]]|6th}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Jorge Robledo]]||[[Colo-Colo]]||'''26'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile53.html RSSSF Chile 1953]
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1953 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1953 in Chilean football|Primera]]
+[[Category:1953 in South American football leagues|Chile]]

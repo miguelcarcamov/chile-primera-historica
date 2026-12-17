@@ -1,0 +1,641 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1976
+|tipo = XLIV Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1976
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 4 de abril de 1976<br>27 de noviembre de 1976
+|edición = 44.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1975]]
+|actual = Primera División de Chile 1976
+|siguiente = [[Primera División de Chile 1977]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|segundo = [[Archivo:600px Rosso e Giallo.png|20px]] [[Unión Española]]
+|tercero = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|cuarto = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|mayor_anotador = {{Bandera|Argentina}} [[Oscar Fabbiani]] de [[Club Deportivo Palestino|Palestino]] (23 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes = 2.120.784{{harvnp|Marín Méndez|1995|p = 297}} (6.931 por partido)
+|participantes = 18
+|partidos = 308<ref group = nota>Se incluyen los encuentros de definición por el campeonato entre [[Everton de Viña del Mar|Everton]] y [[Club Unión Española|Unión Española]].</ref>
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 968 (3,14 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:Bianco e Blu.png|20px]] [[Deportes Naval de Talcahuano|Naval]]<br>[[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+}}
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1976''' fue el torneo disputado en la 44.ª temporada de la máxima categoría del [[fútbol]] profesional [[Chile|chileno]], con la participación de 18 equipos.
+
+El torneo se jugó en dos rondas con un [[sistema de todos-contra-todos]].
+
+El campeón fue [[Everton de Viña del Mar|Everton]] que logró su tercer campeonato. Tras vencer en dos partidos de definición a [[Unión Española]] jugados en el Estadio Nacional por un 0-0 y un 3-1 favorable a los viñamarinos.
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 7
+|align=center| [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club de Deportes Aviación|Deportes Aviación]], [[Club Deportivo Palestino|Palestino]], [[Santiago Morning]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 4
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Huachipato|Huachipato]], [[Club de Deportes Lota Schwager|Lota Schwager]] y [[Club de Deportes Naval de Talcahuano|Naval]]
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 2
+|align=center| [[Club de Deportes La Serena|Deportes La Serena]] y [[Club de Deportes Ovalle|Deportes Ovalle]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[Santiago Wanderers]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Antofagasta|Regional Antofagasta]] 
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región del Maule|Maule]]
+|align=center| 1
+|align=center| [[Club Social de Deportes Rangers|Rangers]]
+|-
+|[[Archivo:Flag of La Araucanía Region.svg|25x25px|border|link=]] [[Región de la Araucanía|Araucanía]]
+|align=center| 1
+|align=center| [[Club de Deportes Temuco|Green Cross Temuco]]
+|-
+|}
+</center>
+
+
+== Tabla final ==
+
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left | '''[[Unión Española]]'''
+||34||21||11||2||69||28||41||'''53'''
+|- align=center 
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left |  '''[[Everton de Viña del Mar|Everton]]'''
+||34||22||9||3||77||44||33||'''53'''
+|- align=center
+|- align=center style="background:#D0F0C0;"
+||'''3'''|| align=left |  '''[[Club Universidad de Chile|Universidad de Chile]]'''
+||34||17||11||6||70||41||29||'''45'''
+|- align=center
+|- align=center style="background:#D0F0C0;"
+||'''4'''|| align=left |  '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' 
+||34||16||12||6||57||36||21||'''44'''
+|- align=center
+|- align=center style="background:#D0F0C0;"
+||'''5'''|| align=left |  '''[[Club Deportivo Palestino|Palestino]]'''
+||34||16||10||8||67||53||14||'''42'''
+|- align=center
+||'''6'''|| align=left |  '''[[Green Cross de Temuco|Green Cross-Temuco]]'''
+||34||16||9||9||57||38||19||'''41'''
+|- align=center
+||'''7'''|| align=left |  '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+||34||14||10||10||48||39||9||'''38'''
+|- align=center
+||'''8'''|| align=left |  '''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]'''
+||34||11||11||12||53||61||-8||'''33'''
+|- align=center
+||'''9'''|| align=left |  '''[[Club Social y de Deportes Concepción|Deportes Concepción]]'''
+||34||12||7||15||61||59||2||'''31'''
+|- align=center
+||'''10'''|| align=left |  '''[[Club de Deportes Ovalle|Deportes Ovalle]]'''
+||34||9||12||13||46||48||-2||'''30'''
+|- align=center
+||'''11'''|| align=left |  '''[[Club de Deportes Antofagasta|Regional Antofagasta]]'''
+||34||12||6||16||51||70||-19||'''30'''
+|- align=center
+||'''12'''|| align=left |  '''[[Club de Deportes Aviación|Deportes Aviación]]'''
+||34||9||10||15||49||70||-21||'''28'''
+|- align=center
+||'''13'''|| align=left |  '''[[Club de Deportes Lota Schwager|Lota Schwager]]'''
+||34||7||13||14||48||62||-14||'''27'''
+|- align=center 
+||'''14'''|| align=left |  '''[[Club de Deportes Santiago Morning|Santiago Morning]]'''
+||34||10||7||17||41||57||-16||'''27'''
+|- align=center style="background:#FFCCCC;"
+||'''15'''|| align=left |  '''[[Club Deportivo Huachipato|Huachipato]]'''
+||34||10||6||18||49||64||-15||'''26'''
+|- align=center style="background:#FFCCCC;"
+||'''16'''|| align=left |  '''[[Club Social de Deportes Rangers|Rangers]]'''
+||34||7||11||16||41||62||-21||'''25'''
+|- align=center style="background:#F08080;" 
+||'''17'''|| align=left |  '''[[Club de Deportes Naval de Talcahuano|Naval]]'''
+||34||7||8||19||39||56||-17||'''22'''
+|- align=center style="background:#F08080;"
+||'''18'''|| align=left |  '''[[Club de Deportes La Serena|Deportes La Serena]]'''
+||34||6||5||23||41||76||-35||'''17'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Juega final por el campeonato.
+|-
+| style="background: #D0F0C0;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la Liguilla Pre-Libertadores.
+|-
+| style="background: #FFCCCC;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Juega la Liguilla de Promoción.
+|-
+| style="background: #F08080;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Desciende a [[Primera B de Chile|Segunda División]].
+|}
+
+== Final ==
+
+;Primera final 
+{{Ficha partido de fútbol
+|NOMBRE LOCAL = {{tc negro|Unión Española}}
+|NOMBRE VISITA = {{tc negro|Everton de Viña del Mar|Everton}}
+|RESULTADO LOCAL = 0
+|RESULTADO VISITA = 0
+|BANDERA LOCAL = Rosso e Giallo.png
+|BANDERA VISITA = 600px Blu con striscia Gialla.png
+|JORNADA = Primera final de definición por el Campeonato Nacional de 1976<ref name=Estadio>{{cita publicación |apellidos=Vera |nombre=Antonino |título=El viaje a la gloria demoró 210 minutos |publicación=[[Estadio (Chile)|Estadio]] |fecha=1 de diciembre de 1976 |número=1738 |página=4-15 }}</ref>
+|LUGAR = {{tc negro|Estadio Nacional de Chile|Estadio Nacional}}, {{tc negro|Santiago de Chile|Santiago}}
+|FECHA = 25 de noviembre de 1976
+|ASISTENTES = 68&nbsp;515
+|ARBITRO CENTRAL = {{Bandera|tamaño=15px|CHI}} Rafael Hormazábal
+|ARBITRO ASISTENTE 1 = {{Bandera|tamaño=15px|CHI}} Gastón Castro
+|ARBITRO ASISTENTE 2 = {{Bandera|tamaño=15px|CHI}} Néstor Mondría
+|TACTICA LOCAL = 4-3-3
+|NUM LOCAL 1 = &nbsp;
+|JUGADOR LOCAL 1 = {{Bandera|tamaño=15px|CHI}} [[Enrique Enoch]]
+|NUM LOCAL 2 = &nbsp;
+|JUGADOR LOCAL 2 = {{Bandera|tamaño=15px|CHI}} [[Juan Machuca]]
+|NUM LOCAL 3 = &nbsp;
+|JUGADOR LOCAL 3 = {{Bandera|tamaño=15px|CHI}} [[Leonel Herrera Rojas|Leonel Herrera]]
+|NUM LOCAL 4 = &nbsp;
+|JUGADOR LOCAL 4 = {{Bandera|tamaño=15px|CHI}} [[Mario Soto Benavides|Mario Soto]]
+|NUM LOCAL 5 = &nbsp;
+|JUGADOR LOCAL 5 = {{Bandera|tamaño=15px|CHI}} [[Antonio Arias Mujica|Antonio Arias]]
+|NUM LOCAL 6 = &nbsp;
+|JUGADOR LOCAL 6 = {{Bandera|tamaño=15px|CHI}} [[Enzo Escobar]]
+|MIN CAMBIO LOCAL 6 = &nbsp;
+|NUM LOCAL 7 = &nbsp;
+|JUGADOR LOCAL 7 = {{Bandera|tamaño=15px|CHI}} [[Eddio Inostroza]]
+|NUM LOCAL 8 = &nbsp;
+|JUGADOR LOCAL 8 = {{Bandera|tamaño=15px|CHI}} [[Rafael González Córdova|Rafael González]]
+|NUM LOCAL 9 = &nbsp;
+|JUGADOR LOCAL 9 = {{Bandera|tamaño=15px|Argentina|alt}} [[Nicolás Novello]]
+|NUM LOCAL 10 = &nbsp;
+|JUGADOR LOCAL 10 = {{Bandera|tamaño=15px|CHI}} [[Víctor Pizarro]]
+|NUM LOCAL 11 = &nbsp;
+|JUGADOR LOCAL 11 = {{Bandera|tamaño=15px|CHI}} [[Leonardo Véliz]]
+|D.T. LOCAL = {{Bandera|tamaño=15px|CHI}} [[Luis Santibáñez]]
+|NUM SUPL LOCAL 1 = &nbsp;
+|POS SUPL LOCAL 1 = MED
+|SUPLENTE LOCAL 1 = {{Bandera|tamaño=15px|CHI}} [[Luis Miranda (futbolista)|Luis Miranda]]
+|MIN CAMBIO SUPL LOCAL 1 = &nbsp;
+|TACTICA VISITA = 4-3-3
+|NUM VISITA 1 = &nbsp;
+|JUGADOR VISITA 1 = {{Bandera|tamaño=15px|CHI}} [[Leopoldo Vallejos]]
+|NUM VISITA 2 = &nbsp;
+|JUGADOR VISITA 2 = {{Bandera|tamaño=15px|CHI}} [[Mario Galindo]]
+|NUM VISITA 3 = &nbsp;
+|JUGADOR VISITA 3 = {{Bandera|tamaño=15px|CHI}} [[Guillermo Azócar Caris|Guillermo Azócar]]
+|NUM VISITA 4 = &nbsp;
+|JUGADOR VISITA 4 = {{Bandera|tamaño=15px|URU}} [[Ángel Brunell]]
+|NUM VISITA 5 = &nbsp;
+|JUGADOR VISITA 5 = {{Bandera|tamaño=15px|CHI}} [[Julio Núñez Acuña|Julio Núñez]]
+|NUM VISITA 6 = &nbsp;
+|JUGADOR VISITA 6 = {{Bandera|tamaño=15px|CHI}} [[Humberto López]]
+|NUM VISITA 7 = &nbsp;
+|JUGADOR VISITA 7 = {{Bandera|tamaño=15px|CHI}} [[Guillermo Martínez Fernández|Guillermo Martínez]]
+|MIN CAMBIO VISITA 7 = &nbsp;
+|NUM VISITA 8 = &nbsp;
+|JUGADOR VISITA 8 = {{Bandera|tamaño=15px|CHI}} [[Mario Salinas]]
+|NUM VISITA 9 = &nbsp;
+|JUGADOR VISITA 9 = {{Bandera|tamaño=15px|CHI}} [[Carlos Cáceres Villarroel|Carlos Cáceres]]
+|NUM VISITA 10 = &nbsp;
+|JUGADOR VISITA 10 = {{Bandera|tamaño=15px|CHI}} [[Sergio Ahumada]]
+|NUM VISITA 11 = &nbsp;
+|JUGADOR VISITA 11 = {{Bandera|tamaño=15px|ARG|alt}} [[José Luis Ceballos]]
+|D.T. VISITA = {{Bandera|tamaño=15px|CHI}} [[Pedro Morales Torres|Pedro Morales]]
+|NUM SUPL VISITA 1 = &nbsp;
+|POS SUPL VISITA 1 = DEL
+|SUPLENTE VISITA 1 = {{Bandera|tamaño=15px|ARG|alt}} [[Jorge Américo Spedaletti]]
+|MIN CAMBIO SUPL VISITA 1 = &nbsp;
+|MIN GOLES LOCAL = 
+|GOLES LOCAL = 
+|RESULTADO GOLES LOCAL = 
+|MIN GOLES VISITA = 
+|GOLES VISITA = 
+|RESULTADO GOLES VISITA = 
+|LOCAL patrón_izq = |LOCAL patrón_cuerpo = |LOCAL patrón_der = 
+|LOCAL patrón_pan = |LOCAL patrón_med = |LOCAL tipo = svg
+|LOCAL izquierdo = D40000 |LOCAL cuerpo = D40000 |LOCAL derecho = D40000 |LOCAL shorts = 0D2891 |LOCAL medias = 778899
+|VISITA patrón_izq = |VISITA patrón_cuerpo = _everton09h |VISITA patrón_der =
+|VISITA patrón_pan = |VISITA patrón_med = |VISITA tipo = svg
+|VISITA izquierdo = 053190 |VISITA cuerpo = 053190 |VISITA derecho = 053190 |VISITA shorts = 053190 |VISITA medias = 053190 
+}}
+
+;Partido de desempate 
+{{Ficha partido de fútbol
+|NOMBRE LOCAL = {{tc negro|Everton de Viña del Mar|Everton}}
+|NOMBRE VISITA = {{tc negro|Unión Española}}
+|RESULTADO LOCAL = 3
+|RESULTADO VISITA = 1
+|BANDERA LOCAL = 600px Blu con striscia Gialla.png
+|BANDERA VISITA = Rosso e Giallo.png
+|JORNADA = Segunda final de definición por el Campeonato Nacional de 1976<ref name=Estadio/>
+|LUGAR = {{tc negro|Estadio Nacional de Chile|Estadio Nacional}}, {{tc negro|Santiago de Chile|Santiago}}
+|FECHA = 27 de noviembre de 1976
+|ASISTENTES = 44&nbsp;229
+|ARBITRO CENTRAL = {{Bandera|tamaño=15px|CHI}} Gastón Castro
+|ARBITRO ASISTENTE 1 = {{Bandera|tamaño=15px|CHI}} Néstor Mondría
+|ARBITRO ASISTENTE 2 = {{Bandera|tamaño=15px|CHI}} Patricio Andrade
+|TACTICA LOCAL = 4-2-4
+|NUM LOCAL 1 = &nbsp;
+|JUGADOR LOCAL 1 = {{Bandera|tamaño=15px|CHI}} [[Leopoldo Vallejos]]
+|NUM LOCAL 2 = &nbsp;
+|JUGADOR LOCAL 2 = {{Bandera|tamaño=15px|CHI}} [[Mario Galindo]]
+|NUM LOCAL 3 = &nbsp;
+|JUGADOR LOCAL 3 = {{Bandera|tamaño=15px|CHI}} [[Guillermo Azócar Caris|Guillermo Azócar]]
+|NUM LOCAL 4 = &nbsp;
+|JUGADOR LOCAL 4 = {{Bandera|tamaño=15px|URU}} [[Ángel Brunell]]
+|NUM LOCAL 5 = &nbsp;
+|JUGADOR LOCAL 5 = {{Bandera|tamaño=15px|CHI}} [[Julio Núñez Acuña|Julio Núñez]]
+|NUM LOCAL 6 = &nbsp;
+|JUGADOR LOCAL 6 = {{Bandera|tamaño=15px|CHI}} [[Humberto López]]
+|NUM LOCAL 7 = &nbsp;
+|JUGADOR LOCAL 7 = {{Bandera|tamaño=15px|CHI}} [[Mario Salinas]]
+|NUM LOCAL 8 = &nbsp;
+|JUGADOR LOCAL 8 = {{Bandera|tamaño=15px|CHI}} [[Carlos Cáceres Villarroel|Carlos Cáceres]]
+|MIN CAMBIO LOCAL 8 = &nbsp;
+|NUM LOCAL 9 = &nbsp;
+|JUGADOR LOCAL 9 = {{Bandera|tamaño=15px|CHI}} [[Jorge Américo Spedaletti]]
+|NUM LOCAL 10 = &nbsp;
+|JUGADOR LOCAL 10 = {{Bandera|tamaño=15px|CHI}} [[Sergio Ahumada]]
+|NUM LOCAL 11 = &nbsp;
+|JUGADOR LOCAL 11 = {{Bandera|tamaño=15px|ARG|alt}} [[José Luis Ceballos]]
+|D.T. LOCAL = {{Bandera|tamaño=15px|CHI}} [[Pedro Morales Torres|Pedro Morales]]
+|NUM SUPL LOCAL 1 = &nbsp;
+|POS SUPL LOCAL 1 = MED
+|SUPLENTE LOCAL 1 = {{Bandera|tamaño=15px|CHI}} [[Guillermo Martínez Fernández|Guillermo Martínez]]
+|MIN CAMBIO SUPL LOCAL 1 = &nbsp;
+|TACTICA VISITA = 4-3-3
+|NUM VISITA 1 = &nbsp;
+|JUGADOR VISITA 1 = {{Bandera|tamaño=15px|CHI}} [[Enrique Enoch]]
+|NUM VISITA 2 = &nbsp;
+|JUGADOR VISITA 2 = {{Bandera|tamaño=15px|CHI}} [[Juan Machuca]]
+|NUM VISITA 3 = &nbsp;
+|JUGADOR VISITA 3 = {{Bandera|tamaño=15px|CHI}} [[Leonel Herrera Rojas|Leonel Herrera]]
+|NUM VISITA 4 = &nbsp;
+|JUGADOR VISITA 4 = {{Bandera|tamaño=15px|CHI}} [[Mario Soto Benavides|Mario Soto]]
+|NUM VISITA 5 = &nbsp;
+|JUGADOR VISITA 5 = {{Bandera|tamaño=15px|CHI}} [[Antonio Arias Mujica|Antonio Arias]]
+|NUM VISITA 6 = &nbsp;
+|JUGADOR VISITA 6 = {{Bandera|tamaño=15px|CHI}} [[Eddio Inostroza]]
+|MIN CAMBIO VISITA 6 = &nbsp;
+|NUM VISITA 7 = &nbsp;
+|JUGADOR VISITA 7 = {{Bandera|tamaño=15px|CHI}} [[Rafael González Córdova|Rafael González]]
+|NUM VISITA 8 = &nbsp;
+|JUGADOR VISITA 8 = {{Bandera|tamaño=15px|CHI}} [[Miguel Ángel Neira]]
+|NUM VISITA 9 = &nbsp;
+|JUGADOR VISITA 9 = {{Bandera|tamaño=15px|CHI}} [[Alejandro Trujillo]]
+|MIN CAMBIO VISITA 9 = &nbsp;
+|NUM VISITA 10 = &nbsp;
+|JUGADOR VISITA 10 = {{Bandera|tamaño=15px|CHI}} [[Víctor Pizarro]]
+|NUM VISITA 11 = &nbsp;
+|JUGADOR VISITA 11 = {{Bandera|tamaño=15px|CHI}} [[Leonardo Véliz]]
+|D.T. VISITA = {{Bandera|tamaño=15px|CHI}} [[Luis Santibáñez]]
+|NUM SUPL VISITA 1 = &nbsp;
+|POS SUPL VISITA 1 = DEL
+|SUPLENTE VISITA 1 = {{Bandera|tamaño=15px|ARG|alt}} [[Nicolás Novello]]
+|MIN CAMBIO SUPL VISITA 1 = &nbsp;
+|NUM SUPL VISITA 2 = &nbsp;
+|POS SUPL VISITA 2 = MED
+|SUPLENTE VISITA 2 = {{Bandera|tamaño=15px|CHI}} [[Luis Miranda (futbolista)|Luis Miranda]]
+|MIN CAMBIO SUPL VISITA 2 = &nbsp;
+|MIN GOLES LOCAL = {{gol|44}}<br>{{gol|58}}<br>{{gol|90}}
+|GOLES LOCAL = Sergio Ahumada<br>Mario Salinas<br>José Luis Ceballos
+|RESULTADO GOLES LOCAL = 1:0<br>2:0<br>3:1
+|MIN GOLES VISITA = {{penalti|66}}
+|GOLES VISITA = Luis Miranda
+|RESULTADO GOLES VISITA = 2:1
+|LOCAL patrón_izq = |LOCAL patrón_cuerpo = _everton09h |LOCAL patrón_der =
+|LOCAL patrón_pan = |LOCAL patrón_med = |LOCAL tipo = svg
+|LOCAL izquierdo = 053190 |LOCAL cuerpo = 053190 |LOCAL derecho = 053190 |LOCAL shorts = 053190 |LOCAL medias = 053190 
+|VISITA patrón_izq = |VISITA patrón_cuerpo = |VISITA patrón_der = 
+|VISITA patrón_pan = |VISITA patrón_med = |VISITA tipo = svg
+|VISITA izquierdo = D40000 |VISITA cuerpo = D40000 |VISITA derecho = D40000 |VISITA shorts = 0D2891 |VISITA medias = 778899
+}}
+
+==Campeón==
+<br />
+{| cellspacing=0 width=100%
+|-
+|align=center|{{bandera|Chile|tamaño=50px}}
+|-
+|align=center|[[Everton de Viña del Mar|Everton]]'''
+|-
+|align=center|'''3° título'''
+|}
+
+== Liguilla Pre-Libertadores ==
+{{ap|Liguilla Pre-Libertadores 1976 (Chile)}}
+Clasificaron Unión Española (perdedor de la final por el campeonato) y los clubes ubicados entre la 3ª y 5ª posición de la Tabla Final
+
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left | '''[[Club Universidad de Chile|Universidad de Chile]]'''
+||3||1||2||0||8||6||2||'''4'''
+|- align=center 
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left |  '''[[Club Deportivo Palestino|Palestino]]'''
+||3||2||0||1||8||7||1||'''4'''
+|- align=center
+||'''3'''|| align=left |  '''[[Unión Española]]'''
+||3||1||1||1||6||5||1||'''3'''
+|- align=center
+||'''4'''|| align=left |  '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' 
+||3||0||1||2||3||7||-4||'''1'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Partido de definición
+|}
+
+Debido a la igualdad de puntaje en el primer lugar, debió jugarse un partido de desempate entre [[Club Universidad de Chile|Universidad de Chile]] y [[Club Deportivo Palestino|Palestino]].
+
+{{Partidos|
+local = [[Club Universidad de Chile|Universidad de Chile]]|
+resultado = 2:2''' (1:2) |
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 10 de diciembre de 1976 |
+estadio = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad = [[Santiago de Chile|Santiago]] |
+refe = Sergio Vásquez (Chile) |
+goleslocal = [[Jorge Luis Ghiso]] {{gol|6}}<br />[[Jorge Socías]] {{gol|48}}|
+golesvisita = {{gol|18}} [[Leonardo Zamora Balcázar|Leonardo Zamora]]<br />{{gol|43}} [[Sergio Messen]]|
+asistencia = 32.713 |
+suceso = Universidad de Chile clasificó a la [[Copa Libertadores 1977]] por mejor diferencia de gol durante la Liguilla.|
+}}
+<br />
+
+== Liguilla de Promoción ==
+
+Clasificaron a la liguilla de promoción los equipos que se ubicaron en 3° y 4° lugar de la Liguilla de ascenso de Segunda División ([[Club Deportivo Trasandino de Los Andes|Trasandino]] y [[Audax Italiano La Florida|Audax Italiano]]), con los equipos que se ubicaron en 15° y 16° lugar de la Primera División ([[Club Deportivo Huachipato|Huachipato]] y [[Club Social de Deportes Rangers|Rangers]]). Se jugó una ronda con un [[sistema de todos contra todos]], clasificando a Primera División los dos primeros equipos ubicados en la tabla de posiciones.
+
+{| class="wikitable sortable"
+|- bgcolor=#00669U9 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left |  '''[[Club Deportivo Huachipato|Huachipato]]'''
+||3||2||0||1||9||4||5||'''4'''
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left |  '''[[Audax Italiano La Florida|Audax Italiano]]'''
+||3||2||0||1||7||4||3||'''4'''
+|- align=center style="background:#F08080;"
+||'''3'''|| align=left |  '''[[Club Deportivo Trasandino de Los Andes|Trasandino]]''' 
+||3||2||0||1||7||7||0||'''4'''
+|- align=center style="background:#F08080;"
+||'''4'''|| align=left |  '''[[Club Social de Deportes Rangers|Rangers]]'''
+||3||0||0||3||2||10||-8||'''0'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" |
+| bgcolor="#ffffff" align="left" | Jugarán en [[Primera División de Chile 1977]]
+|-
+| style="background: #F08080;"  width="20" |
+| bgcolor="#ffffff" align="left" | Jugarán en [[Segunda División de Chile 1977]]
+|}
+
+'''1º Fecha'''
+
+{{Partidos|
+local      = [[Club Deportivo Huachipato|Huachipato]] |
+resultado  = 3:1''' (1:0) |
+visita     = [[Club Deportivo Trasandino de Los Andes|Trasandino]] |
+fecha      = {{fecha|8|12|1976}} |
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 7.637 |
+refe       = Víctor Ojeda |
+goleslocal = Hugo Rivero {{gol|44}}<br/>[[Luis María Carregado]] {{gol|52}}<br/>Eduardo Fabres {{gol|90}} |
+golesvisita = {{gol|72}} Alfonso Caroca|
+}}
+
+{{Partidos|
+local      = [[Rangers de Talca|Rangers]] |
+resultado  = 0:2''' (0:0) |
+visita     = [[Audax Italiano La Florida|Audax Italiano]] |
+fecha      = {{fecha|8|12|1976}} |
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 7.637 |
+refe       = Alberto Martínez |
+goleslocal = |
+golesvisita = {{gol|61}} Luis Silva<br/>{{gol|80}} Horacio Astudillo|
+}}
+
+'''2º Fecha'''
+
+{{Partidos|
+local      = [[Club Deportivo Trasandino de Los Andes|Trasandino]] |
+resultado  = 3:2 (3:1) |
+visita     = [[Rangers de Talca|Rangers]] |
+fecha      = {{fecha|11|12|1976}} |
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 7.811 |
+refe       = Lorenzo Cantillana |
+goleslocal = Luis Ahumada {{gol|2}}<br/>Víctor González {{gol|12}}<br/>Juan Carlos Gamboa {{gol|39|pen.}} |
+golesvisita = {{gol|27}} Carlos Urrunaga<br/>{{gol|77}} Juan Carlos Abatte|
+}}
+
+{{Partidos|
+local      = [[Audax Italiano La Florida|Audax Italiano]] |
+resultado  = 3:1''' (2:1) |
+visita     = [[Club Deportivo Huachipato|Huachipato]] |
+fecha      = {{fecha|11|12|1976}} |
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 7.811 |
+refe       = Néstor Mondría |
+goleslocal = Adriano Muñoz {{gol|27}}<br/>Farid Hatibovic {{gol|32}}<br/>Luis Silva {{gol|63}} |
+golesvisita = {{gol|23}} [[Luis María Carregado]] |
+suceso      = Partido se dio por finalizado a los '75, al Huachipato quedar con 6 jugadores en cancha.
+}}
+
+'''3º Fecha'''
+
+{{Partidos|
+local      = [[Club Deportivo Trasandino de Los Andes|Trasandino]] |
+resultado  = 3:2''' (2:1)|
+visita     = [[Audax Italiano La Florida|Audax Italiano]] |
+fecha      = {{fecha|15|12|1976}} |
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 10.710 |
+refe       = [[Juan Silvagno Cavanna]]|
+goleslocal = Sergio Fuentes {{gol|4||41||55}} |
+golesvisita = {{gol|29}} Farid Hatibovic<br/>{{gol|63}} Adriano Muñoz|
+}}
+
+{{Partidos|
+local      = [[Club Deportivo Huachipato|Huachipato]] |
+resultado  = 5:0''' (2:0)|
+visita     = [[Rangers de Talca|Rangers]] |
+fecha      = {{fecha|15|12|1976}} |
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 10.710 |
+refe       = Sergio Vásquez |
+goleslocal = Manuel Ulloa {{gol|26|ag.}}<br/>Javier Méndez {{gol|38||63|pen.}}<br/>Luis Godoy {{gol|70}}<br/>Eduardo Fabres {{gol|75}} |
+golesvisita = |
+}}
+
+'''Partido de Desempate'''
+
+{{Partidos|
+local       = [[Club Deportivo Trasandino de Los Andes|Trasandino]] |
+resultado   = 0:1''' (0:0) |
+visita      = [[Audax Italiano La Florida|Audax Italiano]] |
+fecha       = {{fecha|19|12|1976}} |
+estadio     = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad      = [[Santiago de Chile|Santiago]] |
+asistencia  = 17.846|
+refe        = [[Rafael Hormazábal]] |
+goleslocal = |
+golesvisita = {{gol|51|tl.}} Horacio Astudillo|
+suceso      = 
+}}
+* ''[[Audax Italiano La Florida|Audax Italiano]] asciende a [[Primera División de Chile 1977|Primera División]]. [[Trasandino de Los Andes|Trasandino]] se mantiene en [[Segunda División de Chile 1977|Segunda División]], [[Rangers de Talca|Rangers]] desciende a la [[Segunda División de Chile 1977]].''
+
+== Goleadores ==
+
+<center>
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=33|Goles
+!width=200|Equipo
+|- style="background:#dfd;"
+| {{bandera|ARG}} '''[[Oscar Fabbiani]]''' || '''23''' || '''Palestino'''
+|-
+| {{bandera|CHI}}  [[Julio Crisosto]] || 21 || Colo-Colo
+|-
+| {{bandera|CHI}}  [[Alberto Hidalgo Silva|Alberto Hidalgo]] || 20 || Palestino
+|-
+| {{bandera|CHI}}  [[Ricardo Rojas (futbolista chileno)|Ricardo Rojas]] || 18 || Regional Antofagasta
+|-
+| {{bandera|ARG}} [[Juan Domingo Loyola]] || 17 || Green Cross-Temuco
+|-
+| {{bandera|ARG}} [[Jorge Américo Spedaletti]] || 16 || Everton
+|-
+| {{bandera|CHI}}  [[Juan Carlos Orellana]] || 14 || Colo-Colo
+|-
+| {{bandera|CHI}}  [[Luis Ahumada (futbolista chileno)|Luis Ahumada]] || 13 || Lota Schwager
+|-
+| {{bandera|CHI}}  [[Héctor Pinto]] || 13 || Universidad de Chile
+|-
+| {{bandera|CHI}}  [[Víctor Estay]] || 12 || Deportes Concepción
+|-
+| {{bandera|ARG}} [[José Luis Ceballos]] || 12 || Everton
+|-
+| {{bandera|CHI}}  [[Mario Salinas]] || 12 || Everton
+|-
+| {{bandera|PER}} [[Carlos Urrunaga]] || 12 || Rangers
+|-
+| {{bandera|CHI}}  [[Víctor Tapia]] || 12 || Deportes Ovalle
+|-
+| {{bandera|CHI}}  [[Francisco Valdés Muñoz|Francisco Valdés]] || 12 || Santiago Wanderers
+|-
+| {{bandera|ARG}} [[Nicolás Novello]] || 12 || Unión Española
+|-
+| {{bandera|CHI}}  [[Víctor Pizarro]] || 12 || Unión Española
+|-
+| {{bandera|ARG}} [[Jorge Luis Ghiso]] || 12 || Universidad de Chile
+|}
+</center>
+
+== Véase también ==
+* [[Segunda División de Chile 1976]]
+
+== Bibliografía ==
+* {{cita libro | apellido = Marín Méndez | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+== Notas ==
+{{listaref|grupo=nota}}
+
+== Referencias ==
+
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile76.html RSSSF Chile 1976]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1975]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1976
+| sucesor = [[Primera División de Chile 1977]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1976 de fútbol en Chile|1ra. division]]
+[[Categoría:Temporadas de la Primera División de Chile|1976]]

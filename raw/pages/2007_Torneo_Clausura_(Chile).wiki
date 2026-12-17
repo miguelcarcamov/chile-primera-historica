@@ -1,0 +1,307 @@
+{{unreferenced|date=August 2015}}
+{{Infobox football league season
+| name               = [[Chilean Primera División|Campeonato Nacional Clausura]] Copa Banco Estado
+| dates              = 21 July – 23 December 2007
+| image              = 
+| image_size         = 
+| season             = 2007
+| champions          = [[Colo-Colo]] <br> 27th title
+| relegated          = [[Coquimbo Unido]]<br />[[Lota Schwager]]<br />[[Santiago Wanderers]] <br />[[Deportes Puerto Montt]]<small> (Rel. Liguilla)</small>
+| continental_cup1   = [[2008 Copa Libertadores]]
+| continental_cup1_qualifiers = [[Club Deportivo Universidad Católica|Universidad Católica]]<small> (Agg. Table)</small><br>[[Audax Italiano]]<small> (Clau. Table)</small>
+| top_goalscorer     = [[Carlos Villanueva (Chilean footballer)|Carlos Villanueva]]<br /><small>(20 goals)</small>
+| biggest_home_win   = [[Audax Italiano|Audax I.]] 7–1 [[Santiago Wanderers|S. Wanderers]]<br /><small>(7 October 2007)</small>
+| biggest_away_win   = 
+| highest_scoring    = 
+| highest_attendance = 40,000<br/>[[Colo-Colo]] 3–0 [[C.D. Universidad de Concepción|U. de Concepción]]<br /><small>(23 December 2007)</small>
+| total_attendance   = 1,252,404
+| average_attendance = 5,566
+| matches            = 225
+| goals              = 656
+| prev_season = [[2007 Torneo Apertura (Chile)|2007–A]]
+| next_season = [[2008 Torneo Apertura (Chile)|2008–A]]
+}}
+The '''2007 Campeonato Nacional Apertura Copa Banco Estado'''  was the 82nd [[Chilean Primera División|Chilean League top flight]] tournament, in which [[Colo-Colo]] won its 27th league title.
+
+==First stage==
+
+===Group 1===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 1
+|res_col_header=Q
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=CSL|name_CSL=[[Cobresal]]
+|team3=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team4=SER|name_SER=[[Deportes La Serena]]
+|team5=SAW|name_SAW=[[Santiago Wanderers]]
+|win_COL=11|draw_COL=6|loss_COL=3|gf_COL=40|ga_COL=21
+|win_CSL=8|draw_CSL=8|loss_CSL=4|gf_CSL=31|ga_CSL=23
+|win_PAL=6|draw_PAL=6|loss_PAL=8|gf_PAL=27|ga_PAL=23
+|win_SER=6|draw_SER=4|loss_SER=10|gf_SER=25|ga_SER=33
+|win_SAW=4|draw_SAW=5|loss_SAW=11|gf_SAW=15|ga_SAW=43
+
+|col_QP=#CCFFCC|text_QP=[[#Playoff stage|Playoffs]]
+|result1=QP|result2=QP
+|update=complete|source=
+}}</onlyinclude>
+
+===Group 2===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 2
+|res_col_header=Q
+
+|team1=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team2=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=MEL|name_MEL=[[Deportes Melipilla]]
+|team4=CON|name_CON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team5=UES|name_UES=[[Unión Española]]
+|win_UCO=9|draw_UCO=8|loss_UCO=3|gf_UCO=30|ga_UCO=19
+|win_UCA=10|draw_UCA=4|loss_UCA=6|gf_UCA=33|ga_UCA=21
+|win_MEL=7|draw_MEL=6|loss_MEL=7|gf_MEL=32|ga_MEL=34
+|win_CON=7|draw_CON=4|loss_CON=9|gf_CON=30|ga_CON=41
+|win_UES=4|draw_UES=5|loss_UES=11|gf_UES=26|ga_UES=36
+
+|col_QP=#CCFFCC|text_QP=[[#Playoff stage|Playoffs]]
+|result1=QP|result2=QP
+|update=complete|source=
+}}</onlyinclude>
+
+===Group 3===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 3
+|res_col_header=Q
+
+|team1=AUD|name_AUD=[[Audax Italiano]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=CLA|name_CLA=[[Cobreloa]]
+|team4=PMO|name_PMO=[[Deportes Puerto Montt]]
+|team5=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|win_AUD=14|draw_AUD=5|loss_AUD=1|gf_AUD=47|ga_AUD=20
+|win_UCH=13|draw_UCH=6|loss_UCH=1|gf_UCH=42|ga_UCH=21
+|win_CLA=8|draw_CLA=7|loss_CLA=5|gf_CLA=35|ga_CLA=29
+|win_PMO=5|draw_PMO=6|loss_PMO=9|gf_PMO=18|ga_PMO=22
+|win_EVE=3|draw_EVE=4|loss_EVE=13|gf_EVE=20|ga_EVE=36
+
+|col_QPCL=#D0F0C0|text_QPCL=[[#Playoff stage|Playoffs]] and [[2008 Copa Libertadores#First stage|2008 Copa Libertadores First Stage]]
+|note_res_QPCL=Audax Italiano qualified to the [[2008 Copa Libertadores]] as the team with the most points in the Clausura classification phase.
+|result1=QPCL
+|col_QP=#CCFFCC|text_QP=[[#Playoff stage|Playoffs]]
+|result2=QP
+|col_QPM=#FFFFCC|text_QPM=[[#Playoff match|Play-off Match]]
+|result3=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+===Group 4===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 4
+|res_col_header=Q
+
+|team1=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team2=ÑUB|name_ÑUB=[[Ñublense]]
+|team3=ANT|name_ANT=[[Deportes Antofagasta]]
+|team4=HUA|name_HUA=[[Huachipato]]
+|team5=LSC|name_LSC=[[Lota Schwager]]
+|team6=COQ|name_COQ=[[Coquimbo Unido]]
+|win_OHI=9|draw_OHI=7|loss_OHI=4|gf_OHI=28|ga_OHI=23
+|win_ÑUB=7|draw_ÑUB=5|loss_ÑUB=8|gf_ÑUB=32|ga_ÑUB=38
+|win_ANT=6|draw_ANT=7|loss_ANT=7|gf_ANT=22|ga_ANT=21
+|win_HUA=7|draw_HUA=4|loss_HUA=9|gf_HUA=30|ga_HUA=36
+|win_LSC=4|draw_LSC=7|loss_LSC=9|gf_LSC=22|ga_LSC=28
+|win_COQ=4|draw_COQ=1|loss_COQ=15|gf_COQ=18|ga_COQ=37
+
+|col_QP=#CCFFCC|text_QP=[[#Playoff stage|Playoffs]]
+|result1=QP
+|col_QPM=#FFFFCC|text_QPM=[[#Playoff match|Play-off Match]]
+|result2=QPM
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=November 25, 2007
+|source=[https://www.rsssf.org/tablesc/chile07.html RSSSF]
+}}</onlyinclude>
+
+===Playoff match===
+
+A playoff round was contested because there was a third-placed team who had more points than a second placed team. In a playoff round the third-placed team would have the home field advantage.
+
+{{OneLegStart}}
+{{OneLegResult|'''[[Cobreloa]]'''||3–1|[[Ñublense]]|winner=1}}
+{{end}}
+
+===Playoff stage===
+{{8TeamBracket-2Leg
+| RD1=Quarterfinals
+| RD2=Semifinals
+| RD3=Final
+| score-width=20px
+| team-width=125px
+| RD1-seed1=5
+| RD1-team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+| RD1-score1-1=5
+| RD1-score1-2=0
+| RD1-score1-agg='''5'''
+| RD1-seed2=4
+| RD1-team2='''[[Club Deportivo Universidad de Concepción|Universidad de Concepción]]''' ([[away goals rule|a]])
+| RD1-score2-1=3
+| RD1-score2-2=2
+| RD1-score2-agg='''5'''
+| RD1-seed3=8
+| RD1-team3=[[Cobreloa]]
+| RD1-score3-1=2
+| RD1-score3-2=0
+| RD1-score3-agg='''2'''
+| RD1-seed4=1
+| RD1-team4='''[[Audax Italiano]]'''
+| RD1-score4-1=2
+| RD1-score4-2=1
+| RD1-score4-agg='''3'''
+| RD1-seed5=6
+| RD1-team5=[[Club Deportivo O'Higgins|O'Higgins]]
+| RD1-score5-1=0
+| RD1-score5-2=1
+| RD1-score5-agg='''1'''
+| RD1-seed6=3
+| RD1-team6='''[[Colo-Colo]]'''
+| RD1-score6-1=5
+| RD1-score6-2=1
+| RD1-score6-agg='''6'''
+| RD1-seed7=7
+| RD1-team7=[[Cobresal]]
+| RD1-score7-1=2
+| RD1-score7-2=1
+| RD1-score7-agg='''3'''
+| RD1-seed8=2
+| RD1-team8='''[[Club Universidad de Chile|Universidad de Chile]]'''
+| RD1-score8-1=4
+| RD1-score8-2=2
+| RD1-score8-agg='''6'''
+| RD2-seed1=4
+| RD2-team1='''[[Club Deportivo Universidad de Concepción|Universidad de Concepción]]'''
+| RD2-score1-1=2
+| RD2-score1-2=3
+| RD2-score1-agg=5
+| RD2-seed2=1
+| RD2-team2=[[Audax Italiano]]
+| RD2-score2-1=3
+| RD2-score2-2=1
+| RD2-score2-agg=4
+| RD2-seed3=3
+| RD2-team3='''[[Colo-Colo]]'''
+| RD2-score3-1=2
+| RD2-score3-2=1
+| RD2-score3-agg=3
+| RD2-seed4=2
+| RD2-team4=[[Club Universidad de Chile|Universidad de Chile]]
+| RD2-score4-1=0
+| RD2-score4-2=0
+| RD2-score4-agg=0
+| RD3-seed1=4
+| RD3-team1=[[Club Deportivo Universidad de Concepción|Universidad de Concepción]]
+| RD3-score1-1=0
+| RD3-score1-2=0
+| RD3-score1-agg=0
+| RD3-seed2=3
+| RD3-team2='''[[Colo-Colo]]'''
+| RD3-score2-1=1
+| RD3-score2-2=3
+| RD3-score2-agg=4
+}}
+
+===Top goalscorers===
+
+{| class="wikitable"
+|-
+!Pos
+!Player
+!Team
+!Goals
+|-
+|align=center|1
+|{{flagicon|CHI}} [[Carlos Villanueva (Chilean footballer)|Carlos Villanueva]]
+|[[Audax Italiano]]
+|align=center|20
+|-
+| style="text-align:center;" rowspan="2"|2
+|{{flagicon|CHI}} [[Pedro Morales Flores|Pedro Morales]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align=center|13
+|-
+|{{flagicon|CHI}} [[Manuel Villalobos]]
+|[[Ñublense]]
+|align=center|13
+|-
+| style="text-align:center;" rowspan="2"|4
+|{{flagicon|CHI}} [[Cristián Canío]]
+|[[Cobreloa]]
+|align=center|12
+|-
+|{{flagicon|CHI}} [[Gabriel Vargas (footballer, born 1983)|Gabriel Vargas]]
+|[[Cobresal]]
+|align=center|12
+|-
+|align=center|6
+|{{flagicon|ARG}} [[Esteban Fuertes]]
+|[[Club Deportivo Universidad Católica|Universidad Católica]]
+|align=center|11
+|}
+
+==Relegation==
+===Relegation table===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Relegation table
+|res_col_header=QR
+
+|highest_pos = 17
+
+|team17=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team18=PMO|name_PMO=[[Deportes Puerto Montt]]
+|team19=LSC|name_LSC=[[Lota Schwager]]
+|team20=SAW|name_SAW=[[Santiago Wanderers]]
+|team21=COQ|name_COQ=[[Coquimbo Unido]]
+|win_EVE=9|draw_EVE=12|loss_EVE=19|gf_EVE=44|ga_EVE=63
+|win_PMO=9|draw_PMO=8|loss_PMO=23|gf_PMO=37|ga_PMO=62
+|win_LSC=6|draw_LSC=13|loss_LSC=21|gf_LSC=50|ga_LSC=80
+|win_SAW=8|draw_SAW=9|loss_SAW=23|gf_SAW=39|ga_SAW=76
+|win_COQ=8|draw_COQ=3|loss_COQ=29|gf_COQ=36|ga_COQ=77
+
+|adjust_points_SAW=-3
+|hth_SAW=3 points deducted due to financial issues
+
+|col_RP=red2|text_RP=Plays Relegation/promotion Liguilla
+|result18=RP
+|col_R=red1|text_R=Relegated to [[Primera B de Chile|Primera B]]
+|result19=R|result20=R|result21=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Relegation/promotion playoffs===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Relegation playoffs
+|res_col_header=PQ
+
+|team1=SAM|name_SAM=[[Santiago Morning]]
+|team2=PMO|name_PMO=[[Deportes Puerto Montt]]
+|team3=COP|name_COP=[[Deportes Copiapó]]
+|win_SAM=2|draw_SAM=1|loss_SAM=1|gf_SAM=4|ga_SAM=3
+|win_PMO=2|draw_PMO=0|loss_PMO=2|gf_PMO=9|ga_PMO=9
+|win_COP=1|draw_COP=1|loss_COP=2|gf_COP=6|ga_COP=7
+
+|col_P=green1|text_P=Promoted to [[Primera División de Chile|Primera División]]
+|result1=P
+|col_B=red1|text_B=To [[Primera B (Chile)|Primera B]]
+|result2=B|result3=B
+|update=complete|source=
+}}</onlyinclude>
+
+==Notes and references==
+{{Reflist}}
+
+==External links==
+* [https://www.rsssf.org/tablesc/chile07.html RSSSF Chile 2007]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:2007 Clausura}}
+[[Category:Primera División de Chile seasons]]
+[[Category:2007 in South American football leagues|Chile]]
+[[Category:2007 in Chilean football]]

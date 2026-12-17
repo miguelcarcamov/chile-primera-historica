@@ -1,0 +1,275 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1939
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Colo-Colo en 1939, Estadio, 1944-12-15 (85).jpg
+|imagen_pie = Colo-Colo, campeón de la Primera División 1939
+|fecha de inicio = {{fecha|15|4|1939}}
+|fecha de cierre = {{fecha|7|12|1939}}
+|edición = 7.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' (2)
+|subcampeón = [[Club de Deportes Santiago Morning|Santiago Morning]]
+|participantes = 10 equipos
+|goles = 583 {{small|(5,35 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[Alfonso Domínguez]] ([[Club Social y Deportivo Colo-Colo|Colo-Colo]]) (32 goles)
+|descendidos = [[Club Deportivo Metropolitano|Metropolitano]]
+|anterior = [[Primera División de Chile 1938|1938]]
+|actual = 1939
+|siguiente = [[Primera División de Chile 1940|1940]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Liga de Primera|Primera División]] de 1939''' fue la séptima edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 15 de abril y terminó el 7 de diciembre de 1939.
+
+Contó con la participación de diez equipos, todos de la ciudad de [[Santiago de Chile|Santiago]], que disputaron el torneo bajo el [[sistema de todos contra todos]], en tres ruedas. Al término de las primeras dos ruedas el último equipo de la tabla de posiciones quedaba eliminado.{{harvnp|Herrera Celis|1986|p=182}}
+
+El campeón del torneo fue [[Club Social y Deportivo Colo-Colo|Colo-Colo]], que obtuvo su segundo título en la categoría.<ref>{{cita noticia|título=Colo Colo y Audax terminaron su campaña con sendas victorias|url=https://arpa.udp.cl/index.php/la-nacion-4-de-diciembre-de-1939|fechaacceso=21 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=4 de diciembre de 1939|página=1}}</ref>
+
+== Equipos participantes ==
+=== Relevos ===
+[[Unión Española]] disputó un solo encuentro —cayó derrotado por 2-4 ante Colo-Colo— con el nombre de «Central», en el inicio del campeonato. Posteriormente, el club entró en receso por decisión de la directiva, a causa de la [[guerra civil española]], por lo cual el resultado fue anulado y excluido de las estadísticas, y sus jugadores en libertad de acción.{{harvnp|Herrera Celis|1986|p=182}}
+
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;"
+! align="center"|Pos.
+! width=320|{{decreciente}} Retiro
+|- style="background: #EEEEEE;"
+|align=center|{{abbr|'''Ret.'''|Retiro}}
+|'''[[Unión Española|Central]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de la [[Serie B Profesional de Chile 1938|Serie B Profesional]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Deportivo Metropolitano|Metropolitano]]'''
+|- style="background: #ACE1AF;"
+|align=center|'''2.º'''
+|'''[[Santiago National Football Club|Santiago National]]'''
+|- style="background: #ACE1AF;"
+|align=center|'''3.º'''
+|'''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|- style="background: #ACE1AF;"
+|align=center|'''4.º'''
+|'''[[Club de Deportes Green Cross|Green Cross]]'''
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Black and White Flag.svg}} [[Club Deportivo Metropolitano|Metropolitano]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco e Blu a Strisce-Flag.svg}} [[Santiago National Football Club|Santiago National]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco Con Striscia Blu.png}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|600px Blu.png}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Desarrollo ==
+=== Primera etapa ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile39.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_MET=[[Club Deportivo Metropolitano|Metropolitano]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_COL=6|empates_COL=1|perdidos_COL=2|gf_COL=38|gc_COL=19
+|ganados_BAD=6|empates_BAD=1|perdidos_BAD=2|gf_BAD=32|gc_BAD=21
+|ganados_MAG=6|empates_MAG=1|perdidos_MAG=2|gf_MAG=35|gc_MAG=27
+|ganados_UCH=5|empates_UCH=1|perdidos_UCH=3|gf_UCH=24|gc_UCH=15
+|ganados_SMO=5|empates_SMO=1|perdidos_SMO=3|gf_SMO=37|gc_SMO=29
+|ganados_AUD=4|empates_AUD=2|perdidos_AUD=3|gf_AUD=28|gc_AUD=24
+|ganados_UCA=4|empates_UCA=1|perdidos_UCA=4|gf_UCA=22|gc_UCA=28
+|ganados_SNA=1|empates_SNA=3|perdidos_SNA=5|gf_SNA=15|gc_SNA=27
+|ganados_GRE=2|empates_GRE=0|perdidos_GRE=7|gf_GRE=21|gc_GRE=34
+|ganados_MET=0|empates_MET=1|perdidos_MET=8|gf_MET=14|gc_MET=42
+
+|orden_equipo= COL, BAD, MAG, UCH, SMO, AUD, UCA, SNA, GRE, MET
+
+|encabezado_notas=Clasificación
+|color_E=rojo3|texto_E=Eliminado
+
+|resultado10=E
+}}
+
+=== Segunda etapa ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile39.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_COL=6|empates_COL=2|perdidos_COL=0|gf_COL=27|gc_COL=12
+|ganados_SMO=5|empates_SMO=1|perdidos_SMO=2|gf_SMO=25|gc_SMO=16
+|ganados_AUD=4|empates_AUD=2|perdidos_AUD=2|gf_AUD=24|gc_AUD=18
+|ganados_UCA=4|empates_UCA=2|perdidos_UCA=2|gf_UCA=18|gc_UCA=11
+|ganados_MAG=3|empates_MAG=3|perdidos_MAG=2|gf_MAG=18|gc_MAG=19
+|ganados_GRE=3|empates_GRE=1|perdidos_GRE=4|gf_GRE=22|gc_GRE=31
+|ganados_UCH=2|empates_UCH=1|perdidos_UCH=5|gf_UCH=11|gc_UCH=17
+|ganados_BAD=1|empates_BAD=1|perdidos_BAD=6|gf_BAD=14|gc_BAD=18
+|ganados_SNA=1|empates_SNA=1|perdidos_SNA=6|gf_SNA=10|gc_SNA=27
+
+|orden_equipo= COL, SMO, AUD, UCA, MAG, GRE, UCH, BAD, SNA
+
+|encabezado_notas=Clasificación
+|color_E=rojo3|texto_E=Eliminado
+
+|resultado9=E
+}}
+
+=== Tercera etapa ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile39.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_COL=5|empates_COL=1|perdidos_COL=1|gf_COL=25|gc_COL=13
+|ganados_AUD=3|empates_AUD=2|perdidos_AUD=2|gf_AUD=21|gc_AUD=17
+|ganados_SMO=4|empates_SMO=0|perdidos_SMO=3|gf_SMO=22|gc_SMO=18
+|ganados_GRE=3|empates_GRE=2|perdidos_GRE=2|gf_GRE=25|gc_GRE=20
+|ganados_UCA=2|empates_UCA=3|perdidos_UCA=2|gf_UCA=12|gc_UCA=12
+|ganados_BAD=2|empates_BAD=2|perdidos_BAD=3|gf_BAD=15|gc_BAD=24
+|ganados_UCH=1|empates_UCH=2|perdidos_UCH=4|gf_UCH=14|gc_UCH=20
+|ganados_MAG=0|empates_MAG=4|perdidos_MAG=3|gf_MAG=14|gc_MAG=24
+
+|orden_equipo= COL, AUD, SMO, GRE, UCA, BAD, UCH, MAG
+}}
+
+=== Tabla general ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile39.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_MET=[[Club Deportivo Metropolitano|Metropolitano]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_COL=17|empates_COL=4|perdidos_COL=3|gf_COL=90|gc_COL=44
+|ganados_SMO=14|empates_SMO=2|perdidos_SMO=8|gf_SMO=84|gc_SMO=63
+|ganados_AUD=11|empates_AUD=6|perdidos_AUD=7|gf_AUD=73|gc_AUD=59
+|ganados_UCA=10|empates_UCA=6|perdidos_UCA=8|gf_UCA=52|gc_UCA=51
+|ganados_MAG=9|empates_MAG=8|perdidos_MAG=7|gf_MAG=67|gc_MAG=70
+|ganados_BAD=9|empates_BAD=4|perdidos_BAD=11|gf_BAD=61|gc_BAD=63
+|ganados_UCH=8|empates_UCH=4|perdidos_UCH=12|gf_UCH=49|gc_UCH=52
+|ganados_GRE=8|empates_GRE=3|perdidos_GRE=13|gf_GRE=68|gc_GRE=85
+|ganados_SNA=2|empates_SNA=4|perdidos_SNA=11|gf_SNA=25|gc_SNA=54
+|ganados_MET=0|empates_MET=1|perdidos_MET=8|gf_MET=14|gc_MET=42
+
+|orden_equipo= COL, SMO, AUD, UCA, MAG, BAD, UCH, GRE, SNA, MET
+
+|estado_COL=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Bianco e Nero.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br />[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+|-
+|align=center|'''{{Ord|2.|do}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+[[Archivo:Alfonso Domínguez, Estadio, 1943-12-17 (59).jpg|120px|miniaturadeimagen|[[Alfonso Domínguez]], de [[Club Social y Deportivo Colo-Colo|Colo-Colo]], goleador del campeonato con 32 goles.]]
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{bandera|CHI}} [[Alfonso Domínguez]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|align="center" |32
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro |apellido={{Versalita|Herrera Celis}}|nombre=Eduardo|título=Historia y efemérides del Internado F. C. y de la «U»: fundación del Club Deportivo de la Universidad de Chile 20 de mayo de 1902|año=1986|editorial=[[Editorial Universitaria|Universitaria]]|ubicación=Santiago}}
+* {{Cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|enlaceautor=Edgardo Marín|título=La historia de los campeones: 1933-1987|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037373.pdf|año=1988|editorial=[[Empresa Periodística La Nación|La Nación]]|ubicación=Santiago|fechaacceso=24 de septiembre de 2025}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile39.html RSSSF Chile 1939]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1938|1938]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1939
+| sucesor = [[Primera División de Chile 1940|1940]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1939]]
+[[Categoría:Temporada 1939 de fútbol en Chile|1]]

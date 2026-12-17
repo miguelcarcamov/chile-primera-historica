@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primera División de Chile · datos abiertos desde 1933</title>
+<meta name="description" content="Base de datos abierta de resultados y tablas de la Primera División de Chile desde 1933, con filtros y estadísticas.">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/papaparse.min.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Primera División de Chile <span class="muted">· datos abiertos desde 1933</span></h1>
+    <p class="muted" id="summary">Cargando datos…</p>
+  </div>
+</header>
+
+<nav class="wrap tabs" role="tablist">
+  <button role="tab" data-tab="tabla" aria-selected="true">Tabla histórica</button>
+  <button role="tab" data-tab="equipo">Equipo</button>
+  <button role="tab" data-tab="h2h">Cara a cara</button>
+  <button role="tab" data-tab="partidos">Partidos</button>
+  <button role="tab" data-tab="localia">Localía</button>
+  <button role="tab" data-tab="sql">SQL</button>
+  <button role="tab" data-tab="datos">Datos y fuentes</button>
+</nav>
+
+<section class="wrap filters" aria-label="Filtros">
+  <label>Desde <select id="f-from"></select></label>
+  <label>Hasta <select id="f-to"></select></label>
+  <fieldset>
+    <legend>Fases</legend>
+    <label><input type="checkbox" name="phase" value="league" checked> Liga</label>
+    <label><input type="checkbox" name="phase" value="group" checked> Grupos</label>
+    <label><input type="checkbox" name="phase" value="playoff"> Playoffs/liguillas</label>
+    <label><input type="checkbox" name="phase" value="promotion_relegation"> Promoción</label>
+  </fieldset>
+  <label>Puntos por victoria
+    <select id="f-pts"><option value="3">3 (estándar actual)</option><option value="2">2 (sistema antiguo)</option></select>
+  </label>
+  <label><input type="checkbox" id="f-venue"> Solo partidos con localía conocida</label>
+</section>
+
+<main class="wrap">
+  <section id="tab-tabla" class="tab">
+    <div class="row-head"><h2>Tabla histórica</h2><button class="dl" data-dl="tabla">Descargar CSV</button></div>
+    <p class="muted">Calculada partido a partido con los filtros de arriba. Las tablas oficiales de cada temporada están en <code>standings.csv</code>.</p>
+    <div class="table-wrap"><table id="t-tabla"></table></div>
+  </section>
+
+  <section id="tab-equipo" class="tab" hidden>
+    <div class="row-head"><h2>Equipo</h2><select id="e-team" aria-label="Equipo"></select></div>
+    <div id="e-tiles" class="tiles"></div>
+    <h3>Puntos por partido, temporada a temporada</h3>
+    <div id="e-chart" class="chart"></div>
+    <div class="cols">
+      <div><h3>Local vs. visita</h3><div class="table-wrap"><table id="e-split"></table></div></div>
+      <div><h3>Mayores goleadas</h3><div class="table-wrap"><table id="e-big"></table></div></div>
+    </div>
+    <h3>Por temporada</h3>
+    <div class="table-wrap"><table id="e-seasons"></table></div>
+  </section>
+
+  <section id="tab-h2h" class="tab" hidden>
+    <div class="row-head"><h2>Cara a cara</h2>
+      <span><select id="h-a" aria-label="Equipo A"></select> vs <select id="h-b" aria-label="Equipo B"></select></span>
+    </div>
+    <div id="h-tiles" class="tiles"></div>
+    <div class="table-wrap"><table id="h-list"></table></div>
+  </section>
+
+  <section id="tab-partidos" class="tab" hidden>
+    <div class="row-head"><h2>Partidos</h2><button class="dl" data-dl="partidos">Descargar CSV</button></div>
+    <div class="filters inner">
+      <label>Equipo <select id="p-team"><option value="">Todos</option></select></label>
+      <label>Rival <select id="p-opp"><option value="">Todos</option></select></label>
+      <label>Diferencia mínima de goles <input id="p-margin" type="number" min="0" value="0" style="width:4em"></label>
+    </div>
+    <p class="muted" id="p-count"></p>
+    <div class="table-wrap"><table id="p-list"></table></div>
+  </section>
+
+  <section id="tab-localia" class="tab" hidden>
+    <h2>Ventaja de local por década</h2>
+    <p class="muted">Solo partidos con localía conocida (en las primeras temporadas a una rueda Wikipedia no indica quién fue local, y muchos equipos de Santiago compartían estadio).</p>
+    <div id="l-chart" class="chart"></div>
+    <div class="table-wrap"><table id="l-table"></table></div>
+  </section>
+
+  <section id="tab-sql" class="tab" hidden>
+    <h2>Consulta SQL</h2>
+    <p class="muted">DuckDB en tu navegador. Tablas: <code>matches</code>, <code>stages</code>, <code>tournaments</code>, <code>seasons</code>, <code>clubs</code>, <code>club_names</code>, <code>referees</code>, <code>goals</code>, <code>discrepancies</code>, <code>crosscheck</code>, <code>standings</code>, <code>validation</code>, <code>sources</code>; vistas con nombres: <code>v_matches</code>, <code>v_standings</code>. La primera consulta descarga el motor (~5 MB).</p>
+    <select id="q-examples" aria-label="Ejemplos"></select>
+    <textarea id="q-text" rows="8" spellcheck="false"></textarea>
+    <div><button id="q-run">Ejecutar</button> <span id="q-status" class="muted"></span></div>
+    <div class="table-wrap"><table id="q-out"></table></div>
+  </section>
+
+  <section id="tab-datos" class="tab" hidden>
+    <h2>Datos y fuentes</h2>
+    <p>Los datos se extraen de English Wikipedia (una página por temporada) y de Wikipedia en español (temporadas y anexos de resultados), con el número de revisión exacto de cada página para que cualquiera pueda reproducirlos. Licencia de los datos: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, como el texto de Wikipedia.</p>
+    <p>Descargas: <a href="data/primera.sqlite">primera.sqlite</a> (todo, con claves foráneas y vistas) · CSV: <a href="data/matches.csv">matches</a> · <a href="data/standings.csv">standings</a> · <a href="data/stages.csv">stages</a> · <a href="data/tournaments.csv">tournaments</a> · <a href="data/seasons.csv">seasons</a> · <a href="data/clubs.csv">clubs</a> · <a href="data/club_names.csv">club_names</a> · <a href="data/referees.csv">referees</a> · <a href="data/goals.csv">goals</a> · <a href="data/discrepancies.csv">discrepancies</a> · <a href="data/crosscheck.csv">crosscheck</a> · <a href="data/validation.csv">validation</a> · <a href="data/sources.csv">sources</a> · <a href="data/datapackage.json">datapackage.json</a> (diccionario de datos)</p>
+    <h3>Dos fuentes: English vs Spanish Wikipedia</h3>
+    <p>Desde 1992 (y 1933–34) cada partido de fase regular se contrasta con la Wikipedia en español, que además aporta fecha, estadio, árbitro, público y goles con minuto. Cuando las dos difieren, se prueba cuál marcador reproduce la tabla oficial publicada y se publica ese; todas las diferencias quedan abajo y en <code>discrepancies.csv</code>.</p>
+    <div class="table-wrap"><table id="d-cross"></table></div>
+    <h3>Partidos en que las fuentes no coinciden</h3>
+    <div class="table-wrap"><table id="d-disc"></table></div>
+    <h3>Validación por temporada</h3>
+    <p class="muted"><b>ok</b>: los partidos reproducen exactamente la tabla publicada · <b>mismatch</b>: hay diferencias (ver <code>validation.csv</code>) · <b>goals_only</b>: ganados/empatados/perdidos cuadran, los goles no · <b>partial</b>: algunas fases cuadran y otras no tienen partidos · <b>unverified</b>: no hay partidos con los que comparar.</p>
+    <div class="table-wrap"><table id="d-seasons"></table></div>
+  </section>
+</main>
+
+<footer class="wrap muted">
+  Datos: English y Spanish Wikipedia (CC BY-SA 4.0). Código: MIT. ¿Un error? Corrígelo en Wikipedia o abre un issue en el repositorio.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

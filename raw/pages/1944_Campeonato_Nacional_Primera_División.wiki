@@ -1,0 +1,260 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 3 June 1944 – 3 December 1944
+|champions=[[Colo-Colo]] (4th title)
+|relegated=
+|matches=132
+|goals=572
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= [[Alfonso Domínguez (Chilean footballer)|Alfonso Domínguez]]<br />[[Alfonso Domínguez (Chilean footballer)|Juan Alcántara]]<br />(19 goals)
+|biggest_home_win= {{nowrap|[[Colo-Colo]] 9–3 [[Santiago National]]<br />(2 July)}}
+|biggest_away_win=
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=785,093
+|average_attendance=5,947
+|prev_season=[[1943 Primera División de Chile|1943]]
+|next_season=[[1945 Primera División de Chile|1945]]
+}}
+The '''1944 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 12th season. [[Colo-Colo]] was the tournament’s champion, winning its fourth title.<ref>{{cite web |url =http://www.colocolo.cl/historicos/a1944/ |title = 1944: Experiencia y juventud | publisher = Colocolo.cl | access-date = 28 February 2018}}</ref>
+
+[[File:Equipo 1944.jpg|thumb|Colo-Colo's champion team in 1944]]
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNA]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|0–1
+|1–0
+|2–1
+|1–3
+|1–1
+|2–1
+|4–3
+|1–3
+|4–3
+|3–2
+|3–0
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|1–2
+|bgcolor="#CCCCCC"|
+|0–3
+|1–1
+|2–4
+|1–3
+|2–2
+|3–2
+|1–5
+|1–3
+|2–4
+|0–1
+|-
+!<small>[[Colo-Colo]]</small>
+|3–1
+|4–1
+|bgcolor="#CCCCCC"|
+|3–0
+|4–2
+|1–5
+|2–2
+|9–3
+|1–2
+|2–1
+|4–1
+|4–2
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|4–6
+|2–2
+|1–1
+|bgcolor="#CCCCCC"|
+|4–3
+|0–4
+|2–4
+|1–2
+|1–4
+|0–2
+|4–3
+|2–1
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|2–4
+|1–0
+|2–4
+|2–2
+|bgcolor="#CCCCCC"|
+|4–3
+|1–1
+|0–4
+|1–2
+|0–2
+|2–0
+|2–3
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|0–1
+|3–1
+|1–2
+|6–2
+|4–2
+|bgcolor="#CCCCCC"|
+|1–1
+|3–1
+|4–1
+|2–5
+|3–2
+|2–1
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|4–3
+|3–2
+|1–4
+|7–3
+|3–0
+|2–2
+|bgcolor="#CCCCCC"|
+|2–1
+|2–2
+|2–3
+|2–1
+|1–1
+|-
+!<small>[[Santiago National|S. National]]</small>
+|2–3
+|0–2
+|2–0
+|4–3
+|6–1
+|3–2
+|0–1
+|bgcolor="#CCCCCC"|
+|1–4
+|3–4
+|4–0
+|4–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|1–4
+|1–2
+|1–2
+|1–0
+|1–3
+|1–4
+|3–4
+|1–5
+|bgcolor="#CCCCCC"|
+|1–2
+|5–0
+|2–2
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|2–2
+|0–2
+|1–1
+|2–2
+|6–1
+|2–3
+|4–3
+|4–4
+|1–0
+|bgcolor="#CCCCCC"|
+|2–4
+|2–1
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|1–1
+|4–0
+|1–5
+|6–3
+|2–1
+|2–1
+|2–3
+|5–6
+|2–0
+|2–2
+|bgcolor="#CCCCCC"|
+|4–2
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|3–3
+|1–1
+|1–0
+|0–2
+|2–2
+|1–3
+|1–1
+|2–1
+|1–2
+|6–2
+|1–1
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team4=SMO|name_SMO=[[Santiago Morning]]
+|team5=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team6=SNA|name_SNA=[[Santiago National]]
+|team7=UES|name_UES=[[Unión Española]]
+|team8=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team9=SWA|name_SWA=[[Santiago Wanderers]]
+|team10=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team11=BAD|name_BAD=[[Badminton F.C.|Bádminton]]
+|team12=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|win_COL=14|draw_COL=3|loss_COL=5|gf_COL=59|ga_COL=32
+|win_AUD=13|draw_AUD=4|loss_AUD=5|gf_AUD=52|ga_AUD=41
+|win_MAG=13|draw_MAG=3|loss_MAG=6|gf_MAG=60|ga_MAG=37
+|win_SMO=11|draw_SMO=7|loss_SMO=4|gf_SMO=54|ga_SMO=42
+|win_UCA=11|draw_UCA=5|loss_UCA=6|gf_UCA=55|ga_UCA=46
+|win_SNA=10|draw_SNA=1|loss_SNA=11|gf_SNA=60|ga_SNA=57
+|win_UES=9|draw_UES=2|loss_UES=11|gf_UES=43|ga_UES=44
+|win_UCH=8|draw_UCH=3|loss_UCH=11|gf_UCH=49|ga_UCH=56
+|win_SWA=5|draw_SWA=6|loss_SWA=11|gf_SWA=35|ga_SWA=46
+|win_GCR=6|draw_GCR=3|loss_GCR=13|gf_GCR=39|ga_GCR=60
+|win_BAD=5|draw_BAD=4|loss_BAD=13|gf_BAD=28|ga_BAD=49
+|win_EVE=4|draw_EVE=5|loss_EVE=13|gf_EVE=41|ga_EVE=65
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1944 champions|[[Colo-Colo]]|4th}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Alfonso Domínguez (Chilean footballer)|Alfonso Domínguez]]||[[Colo-Colo]]||'''19'''
+|-
+||{{flagicon|CHI}} [[Alfonso Domínguez (Chilean footballer)|Juan Alcántara]]||[[Audax Italiano]]||'''19'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile44.html RSSSF Chile 1944]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1944 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1944 in Chilean football|Primera]]
+[[Category:1944 in South American football leagues|Chile]]

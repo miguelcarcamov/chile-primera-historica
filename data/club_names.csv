@@ -1,0 +1,171 @@
+club_id,name,first_season,last_season,n_rows
+a-c-barnechea,Barnechea,2012,2014,39
+audax-italiano,AUD,1984,1984,2
+audax-italiano,AUDI,1969,1970,4
+audax-italiano,Antofagasta,1997,1997,1
+audax-italiano,Audax,1933,2008,1639
+audax-italiano,Audax I.,1968,1970,48
+audax-italiano,Audax Italiano,1933,2026,776
+badminton-f-c,Badminton,1933,1949,117
+badminton-f-c,Bádminton,1933,1945,203
+badminton-f-c,Ferrobádminton,1950,1966,484
+c-d-arturo-fernandez-vial,Arturo Fernández Vial,1983,1983,1
+c-d-arturo-fernandez-vial,F. Vial,1983,1992,250
+c-d-arturo-fernandez-vial,F.Vial,1991,1991,30
+c-d-arturo-fernandez-vial,FVI,1984,1984,2
+c-d-arturo-fernandez-vial,Fernandez Vial,2003,2003,2
+c-d-arturo-fernandez-vial,Fernández Vial,1984,2006,14
+c-d-aviacion,Aviación,1974,1980,246
+c-d-regional-atacama,ATA,1984,1984,2
+c-d-regional-atacama,Atacama,1982,1996,186
+c-d-regional-atacama,Regional Atacama,1982,1996,16
+c-d-universidad-de-concepcion,U. Concepción,2003,2008,176
+c-d-universidad-de-concepcion,U. de Concepción,2010,2010,34
+c-d-universidad-de-concepcion,Universidad de Concepción,2003,2026,484
+carlos-walker-martinez-football-club,C. Walker,1934,1934,11
+carlos-walker-martinez-football-club,Carlos Walker,1934,1934,1
+club-de-deportes-green-cross,Green Cross,1933,1964,635
+club-deportivo-ferroviarios,Ferroviarios,1934,1934,12
+club-deportivo-metropolitano,Metropolitano,1939,1939,11
+club-deportivo-palestino,CD Palestino,2005,2005,1
+club-deportivo-palestino,PAL,1984,1984,2
+club-deportivo-palestino,PALE,1969,1970,4
+club-deportivo-palestino,Palestino,1953,2026,2431
+club-deportivo-universidad-catolica,U. Católica,1939,2008,1943
+club-deportivo-universidad-catolica,UCA,1984,1984,2
+club-deportivo-universidad-catolica,UCAT,1969,1970,4
+club-deportivo-universidad-catolica,Univ. Católica,2010,2010,34
+club-deportivo-universidad-catolica,Universidad Católica,1939,2026,843
+club-deportivo-universidad-catolica,Universidad Católica *,2006,2006,1
+club-deportivo-universidad-catolica,Universidad Católica*,1991,1991,2
+club-universidad-de-chile,U. Chile,1990,2006,466
+club-universidad-de-chile,U. de Chile,1938,2008,1585
+club-universidad-de-chile,UCH,1984,1984,2
+club-universidad-de-chile,UCHI,1969,1970,4
+club-universidad-de-chile,Univ. de Chile,2010,2010,34
+club-universidad-de-chile,Universidad de Chile,1938,2026,840
+club-universidad-de-chile,Universidad de Chile*,1992,1992,2
+cobreloa,CLO,1984,1984,2
+cobreloa,Cobreloa,1977,2024,1415
+cobresal,CSA,1984,1984,2
+cobresal,Cobresal,1982,2026,1234
+colchagua-cd,Deportes Colchagua,1994,1994,2
+colo-colo,COL,1984,1984,2
+colo-colo,COLO,1969,1970,4
+colo-colo,Colo-Colo,1933,2026,2984
+coquimbo-unido,COQ,1984,1984,2
+coquimbo-unido,Coquimbo,1963,2006,724
+coquimbo-unido,Coquimbo U.,2004,2004,17
+coquimbo-unido,Coquimbo Unido,1963,2026,323
+curico-unido,Curicó Unido,2009,2023,244
+curico-unido,Santiago Morning,2009,2009,1
+deportes-antofagasta,ANT,1984,1984,2
+deportes-antofagasta,ANTP,1969,1970,4
+deportes-antofagasta,Antofagasta,1971,2014,680
+deportes-antofagasta,Antofagasta P.,1969,1970,68
+deportes-antofagasta,Antofagasta Portuario,1969,1973,7
+deportes-antofagasta,Deportes Antofagasta,1981,2022,353
+deportes-antofagasta,Regional Antofagasta,1974,1977,4
+deportes-concepcion,Concepción,1970,2008,984
+deportes-concepcion,D. Concepción,1968,1970,88
+deportes-concepcion,DCON,1969,1970,4
+deportes-concepcion,Deportes Concepción,1968,2026,148
+deportes-copiapo,Deportes Copiapó,2003,2024,67
+deportes-iberia,Iberia,1946,1954,252
+deportes-iquique,Deportes Iquique,1980,2025,325
+deportes-iquique,IQU,1984,1984,2
+deportes-iquique,Iquique,1980,2014,566
+deportes-iquique,Municipal Iquique,2009,2010,40
+deportes-la-serena,D. La Serena,1968,2010,144
+deportes-la-serena,DLSE,1969,1970,4
+deportes-la-serena,Deportes La Serena,1958,2026,324
+deportes-la-serena,LSE,1984,1984,2
+deportes-la-serena,La Serena,1958,2012,1093
+deportes-limache,Deportes Limache,2025,2026,62
+deportes-magallanes,MAG,1984,1984,2
+deportes-magallanes,MAGA,1969,1970,4
+deportes-magallanes,Magallanes,1933,2023,1410
+deportes-melipilla,Deportes Melipilla,1992,2021,92
+deportes-melipilla,Melipilla,1993,2008,109
+deportes-naval,Deportes Talcahuano,2003,2003,1
+deportes-naval,Naval,2011,2011,2
+deportes-ovalle,Deportes Ovalle,1976,2003,6
+deportes-ovalle,Ovalle,1976,1977,68
+deportes-puerto-montt,Deportes Puerto Montt,1991,2008,82
+deportes-puerto-montt,P. Montt,1997,2001,161
+deportes-puerto-montt,Puerto Montt,2003,2008,140
+deportes-temuco,Deportes Temuco,1988,2018,127
+deportes-temuco,GCRT,1969,1970,4
+deportes-temuco,GCT,1984,1984,2
+deportes-temuco,Green Cross T.,1965,1984,624
+deportes-temuco,Green Cross Temuco,1965,1984,29
+deportes-temuco,Temuco,1992,2005,343
+deportes-valdivia,Deportes Valdivia,1988,1989,2
+deportes-valdivia,Valdivia,1988,1989,60
+deportivo-aleman,D. Alemán,1934,1934,11
+deportivo-aleman,Deportivo Alemán,1934,1934,1
+everton-de-vina-del-mar,EVE,1984,1984,2
+everton-de-vina-del-mar,EVER,1969,1970,4
+everton-de-vina-del-mar,Everton,1944,2026,2290
+huachipato-fc,HUA,1984,1984,2
+huachipato-fc,HUAC,1969,1970,4
+huachipato-fc,Huachipato,1967,2026,1863
+huachipato-fc,La Serena,2006,2006,1
+independiente-de-cauquenes,Independiente,1979,1979,1
+lota-schwager,LOTS,1970,1970,2
+lota-schwager,Lota S.,1970,1987,410
+lota-schwager,Lota Schwager,1970,2007,61
+malleco-unido,Malleco Unido,1977,1977,1
+morning-star-sport-club,Morning S.,1933,1934,18
+morning-star-sport-club,Morning Star,1933,1934,2
+naval-de-talcahuano,NAV,1984,1984,2
+naval-de-talcahuano,Naval,1972,1990,584
+nublense,Ñublense,1977,2026,611
+o-higgins-f-c,O'Higgins,1955,2026,2133
+o-higgins-f-c,OHI,1984,1984,2
+o-higgins-f-c,OHIG,1969,1970,4
+provincial-osorno,Osorno,1991,2008,279
+provincial-osorno,Provincial Osorno,1991,2008,27
+rangers-de-talca,RAN,1984,1984,2
+rangers-de-talca,RANG,1969,1970,4
+rangers-de-talca,Rangers,1953,2013,1596
+san-luis-de-quillota,SLU,1984,1984,2
+san-luis-de-quillota,San Luis,1956,2018,653
+san-luis-de-quillota,San Luis de Quillota,2015,2015,3
+san-marcos-de-arica,ARI,1984,1984,2
+san-marcos-de-arica,Arica,1982,1985,134
+san-marcos-de-arica,Deportes Arica,1979,2003,13
+san-marcos-de-arica,San Marcos,2013,2014,57
+san-marcos-de-arica,San Marcos de Arica,2009,2017,39
+santiago-morning,S. Morning,1936,2010,1224
+santiago-morning,SMOR,1969,1969,2
+santiago-morning,Santiago,1934,1935,23
+santiago-morning,Santiago Morning,1936,2011,152
+santiago-national-f-c,S. National,1933,1948,193
+santiago-national-f-c,S. National J.,1940,1941,36
+santiago-national-f-c,Santiago National,1933,1948,14
+santiago-national-f-c,Santiago National Juventus,1940,1941,2
+santiago-wanderers,S. Wanderers,1937,2010,1574
+santiago-wanderers,SWA,1984,1984,2
+santiago-wanderers,SWAN,1969,1970,4
+santiago-wanderers,Santiago Wanderers,1937,2021,474
+santiago-wanderers,U. Católica,2005,2005,1
+soinca-bata,Soinca Bata,1991,1991,3
+trasandino-de-los-andes,TRA,1984,1984,2
+trasandino-de-los-andes,Trasandino,1976,1984,70
+union-espanola,U. Española,1933,2010,2067
+union-espanola,U.D. Española,1934,1934,11
+union-espanola,UES,1984,1984,2
+union-espanola,UESP,1969,1970,4
+union-espanola,Unión Deportiva Española,1934,1934,1
+union-espanola,Unión Española,1933,2025,784
+union-espanola,Unión Española *,2006,2006,1
+union-espanola,Unión Española*,1993,1993,2
+union-la-calera,La Calera,1962,1985,378
+union-la-calera,U. La Calera,1968,1970,109
+union-la-calera,ULCA,1969,1970,4
+union-la-calera,Unión La Calera,1962,2026,516
+union-san-felipe,SFE,1984,1984,2
+union-san-felipe,San Felipe,1962,2005,668
+union-san-felipe,U. San Felipe,1968,2010,72
+union-san-felipe,Unión San Felipe,1962,2012,126

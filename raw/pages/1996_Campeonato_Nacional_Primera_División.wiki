@@ -1,0 +1,565 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] Copa Banco del Estado
+|dates=16 March – 24 November 1996
+| champions = [[Colo-Colo]] (20th title)
+|relegated=[[Regional Atacama]]<br>[[O'Higgins F.C.|O'Higgins]]
+|matches=240
+|goals=769
+|continental_cup1=[[1997 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Colo-Colo]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]] (Liguilla winners)
+|continental_cup2=[[1996 Copa CONMEBOL]]
+|continental_cup2_qualifiers=[[Cobreloa]] (Play-off winners)
+|top_goalscorer=[[Mario Véner]] (30)
+|biggest_home_win= {{nowrap|[[Unión Española]] 7–0 [[Regional Atacama]]<br />(27 August)}}
+|biggest_away_win=
+|highest_attendance=58,051 {{nowrap|[[Colo-Colo]] 1–1 [[Audax Italiano]]<br />(11 November)}} 
+|lowest_attendance=
+|total_attendance=1,698,008
+|average_attendance=7,075
+|prev_season=[[1995 Primera División of Chile|1995]]
+|next_season=[[1997 Torneo Apertura (Chile)|1997-A]]
+}}
+
+The '''1996 Campeonato Nacional''', known as Campeonato Nacional Copa [[Banco del Estado de Chile|Banco del Estado]] 1996 for sponsorship purposes, was the 64th season of top-flight football in Chile. [[Colo-Colo]] won their 20th title following a 1–1 home draw against [[Audax Italiano]] on 11 November. [[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the next [[1997 Copa Libertadores|Copa Libertadores]] as Liguilla winners.
+
+==Final table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|ptsfirst=y
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=CLO|name_CLO=[[Cobreloa]]
+|team4=AUD|name_AUD=[[Audax Italiano]]
+|team5=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team6=POS|name_POS=[[Provincial Osorno]]
+|team7=DAN|name_DAN=[[Deportes Antofagasta]]
+|team8=UES|name_UES=[[Unión Española]]
+|team9=COQ|name_COQ=[[Coquimbo Unido]]
+|team10=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team11=SWA|name_SWA=[[Santiago Wanderers]]
+|team12=HUA|name_HUA=[[Huachipato]]
+|team13=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team14=DTE|name_DTE=[[Deportes Temuco]]
+|team15=RAT|name_RAT=[[Regional Atacama]]
+|team16=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|win_COL=19|draw_COL=6|loss_COL=5|gf_COL=62|ga_COL=24
+|win_UCA=17|draw_UCA=8|loss_UCA=5|gf_UCA=70|ga_UCA=40
+|win_CLO=15|draw_CLO=6|loss_CLO=9|gf_CLO=58|ga_CLO=44
+|win_AUD=14|draw_AUD=9|loss_AUD=7|gf_AUD=51|ga_AUD=38
+|win_UCH=13|draw_UCH=8|loss_UCH=9|gf_UCH=49|ga_UCH=42
+|win_POS=11|draw_POS=10|loss_POS=9|gf_POS=54|ga_POS=40
+|win_DAN=12|draw_DAN=7|loss_DAN=11|gf_DAN=47|ga_DAN=46
+|win_UES=11|draw_UES=7|loss_UES=12|gf_UES=43|ga_UES=47
+|win_COQ=12|draw_COQ=4|loss_COQ=14|gf_COQ=46|ga_COQ=53
+|win_DCO=8|draw_DCO=15|loss_DCO=7|gf_DCO=44|ga_DCO=53
+|win_SWA=10|draw_SWA=7|loss_SWA=13|gf_SWA=49|ga_SWA=57
+|win_HUA=8|draw_HUA=11|loss_HUA=11|gf_HUA=42|ga_HUA=46
+|win_PAL=8|draw_PAL=9|loss_PAL=13|gf_PAL=40|ga_PAL=53
+|win_DTE=8|draw_DTE=4|loss_DTE=18|gf_DTE=35|ga_DTE=55
+|win_RAT=7|draw_RAT=6|loss_RAT=17|gf_RAT=38|ga_RAT=70
+|win_OHI=5|draw_OHI=7|loss_OHI=18|gf_OHI=41|ga_OHI=61
+
+|col_C=gold|text_C=Champions and qualified for the [[1997 Copa Libertadores]]
+|result1=C
+|col_LPCL=#ccffff|text_LPCL=Qualified for the Liguilla Pre-Copa Libertadores
+|result2=LPCL|result3=LPCL|result4=LPCL|result5=LPCL
+|col_RP=#FFCCFF|text_RP=Promotion/relegation play-offs
+|result13=RP|result14=RP
+|col_R=#FFCCCC|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R
+|update=complete|source=
+}}
+
+{{winners||Primera División de Chile <br />1996 champion|[[Colo-Colo]]|20th}}
+
+==Results==
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DAN|team2=RAT|team3=AUD|team4=CLO|team5=COL
+|team6=DCO|team7=COQ|team8=HUA|team9=OHI|team10=POS
+|team11=PAL|team12=DTE|team13=UCA|team14=UCH|team15=UES
+|team16=SWA
+
+|name_DAN=[[Deportes Antofagasta|Antofagasta]]
+|match_DAN_RAT=1–0
+|match_DAN_AUD=0–2
+|match_DAN_CLO=0–0
+|match_DAN_COL=4–2
+|match_DAN_DCO=3–0
+|match_DAN_COQ=2–3
+|match_DAN_HUA=0–0
+|match_DAN_OHI=1–0
+|match_DAN_POS=1–2
+|match_DAN_PAL=1–1
+|match_DAN_DTE=2–1
+|match_DAN_UCA=1–0
+|match_DAN_UCH=2–2
+|match_DAN_UES=2–0
+|match_DAN_SWA=6–0
+
+|name_RAT=[[Regional Atacama|Atacama]]
+|match_RAT_DAN=1–1
+|match_RAT_AUD=2–3
+|match_RAT_CLO=3–1
+|match_RAT_COL=0–0
+|match_RAT_DCO=2–0
+|match_RAT_COQ=4–1
+|match_RAT_HUA=1–0
+|match_RAT_OHI=3–1
+|match_RAT_POS=0–1
+|match_RAT_PAL=2–2
+|match_RAT_DTE=1–2
+|match_RAT_UCA=0–2
+|match_RAT_UCH=2–2
+|match_RAT_UES=2–0
+|match_RAT_SWA=0–5
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_DAN=1–2
+|match_AUD_RAT=2–1
+|match_AUD_CLO=2–0
+|match_AUD_COL=1–3
+|match_AUD_DCO=2–2
+|match_AUD_COQ=5–1
+|match_AUD_HUA=0–0
+|match_AUD_OHI=3–2
+|match_AUD_POS=2–0
+|match_AUD_PAL=0–1
+|match_AUD_DTE=1–1
+|match_AUD_UCA=0–0
+|match_AUD_UCH=1–2
+|match_AUD_UES=2–1
+|match_AUD_SWA=1–1
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_DAN=1–2
+|match_CLO_RAT=5–1
+|match_CLO_AUD=3–0
+|match_CLO_COL=3–0
+|match_CLO_DCO=4–3
+|match_CLO_COQ=1–0
+|match_CLO_HUA=6–2
+|match_CLO_OHI=3–1
+|match_CLO_POS=1–1
+|match_CLO_PAL=5–1
+|match_CLO_DTE=3–0
+|match_CLO_UCA=4–4
+|match_CLO_UCH=0–0
+|match_CLO_UES=5–0
+|match_CLO_SWA=2–1
+
+|name_COL=[[Colo-Colo]]
+|match_COL_DAN=2–1
+|match_COL_RAT=4–1
+|match_COL_AUD=1–1
+|match_COL_CLO=0–1
+|match_COL_DCO=7–1
+|match_COL_COQ=3–0
+|match_COL_HUA=1–0
+|match_COL_OHI=1–0
+|match_COL_POS=1–0
+|match_COL_PAL=4–2
+|match_COL_DTE=0–0
+|match_COL_UCA=3–1
+|match_COL_UCH=0–1
+|match_COL_UES=2–0
+|match_COL_SWA=3–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_DAN=2–1
+|match_DCO_RAT=5–1
+|match_DCO_AUD=2–0
+|match_DCO_CLO=1–1
+|match_DCO_COL=1–1
+|match_DCO_COQ=0–0
+|match_DCO_HUA=4–2
+|match_DCO_OHI=1–1
+|match_DCO_POS=0–5
+|match_DCO_PAL=3–0
+|match_DCO_DTE=3–2
+|match_DCO_UCA=0–0
+|match_DCO_UCH=1–1
+|match_DCO_UES=0–0
+|match_DCO_SWA=0–0
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_DAN=3–1
+|match_COQ_RAT=2–2
+|match_COQ_AUD=1–3
+|match_COQ_CLO=3–0
+|match_COQ_COL=0–1
+|match_COQ_DCO=2–1
+|match_COQ_HUA=1–1
+|match_COQ_OHI=3–0
+|match_COQ_POS=2–1
+|match_COQ_PAL=2–1
+|match_COQ_DTE=0–1
+|match_COQ_UCA=4–3
+|match_COQ_UCH=2–5
+|match_COQ_UES=2–1
+|match_COQ_SWA=2–1
+
+|name_HUA=[[Huachipato]]
+|match_HUA_DAN=1–1
+|match_HUA_RAT=5–0
+|match_HUA_AUD=1–1
+|match_HUA_CLO=1–2
+|match_HUA_COL=1–0
+|match_HUA_DCO=2–2
+|match_HUA_COQ=1–0
+|match_HUA_OHI=2–1
+|match_HUA_POS=1–1
+|match_HUA_PAL=3–2
+|match_HUA_DTE=0–1
+|match_HUA_UCA=3–3
+|match_HUA_UCH=2–3
+|match_HUA_UES=0–1
+|match_HUA_SWA=2–2
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_DAN=2–1
+|match_OHI_RAT=2–2
+|match_OHI_AUD=0–2
+|match_OHI_CLO=1–2
+|match_OHI_COL=0–5
+|match_OHI_DCO=2–2
+|match_OHI_COQ=2–1
+|match_OHI_HUA=4–0
+|match_OHI_POS=1–1
+|match_OHI_PAL=1–1
+|match_OHI_DTE=5–1
+|match_OHI_UCA=1–1
+|match_OHI_UCH=4–1
+|match_OHI_UES=2–3
+|match_OHI_SWA=1–2
+
+|name_POS=[[Provincial Osorno|Osorno]]
+|match_POS_DAN=1–1
+|match_POS_RAT=3–2
+|match_POS_AUD=2–2
+|match_POS_CLO=4–0
+|match_POS_COL=0–2
+|match_POS_DCO=1–1
+|match_POS_COQ=1–2
+|match_POS_HUA=1–1
+|match_POS_OHI=4–1
+|match_POS_PAL=2–2
+|match_POS_DTE=2–2
+|match_POS_UCA=1–1
+|match_POS_UCH=2–0
+|match_POS_UES=3–0
+|match_POS_SWA=6–1
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_DAN=1–2
+|match_PAL_RAT=1–2
+|match_PAL_AUD=2–4
+|match_PAL_CLO=1–0
+|match_PAL_COL=1–1
+|match_PAL_DCO=1–1
+|match_PAL_COQ=3–1
+|match_PAL_HUA=0–4
+|match_PAL_OHI=1–1
+|match_PAL_POS=4–0
+|match_PAL_DTE=2–0
+|match_PAL_UCA=1–3
+|match_PAL_UCH=0–3
+|match_PAL_UES=2–2
+|match_PAL_SWA=2–1
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_DAN=3–0
+|match_DTE_RAT=2–1
+|match_DTE_AUD=0–2
+|match_DTE_CLO=1–2
+|match_DTE_COL=0–1
+|match_DTE_DCO=1–2
+|match_DTE_COQ=2–2
+|match_DTE_HUA=0–1
+|match_DTE_OHI=4–2
+|match_DTE_POS=0–2
+|match_DTE_PAL=0–1
+|match_DTE_UCA=0–1
+|match_DTE_UCH=1–2
+|match_DTE_UES=1–1
+|match_DTE_SWA=3–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_DAN=5–1
+|match_UCA_RAT=2–0
+|match_UCA_AUD=3–2
+|match_UCA_CLO=3–0
+|match_UCA_COL=3–3
+|match_UCA_DCO=6–0
+|match_UCA_COQ=2–1
+|match_UCA_HUA=4–2
+|match_UCA_OHI=2–0
+|match_UCA_POS=4–3
+|match_UCA_PAL=1–0
+|match_UCA_DTE=5–2
+|match_UCA_UCH=0–3
+|match_UCA_UES=3–1
+|match_UCA_SWA=1–1
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_DAN=1–2
+|match_UCH_RAT=4–1
+|match_UCH_AUD=0–0
+|match_UCH_CLO=1–1
+|match_UCH_COL=0–2
+|match_UCH_DCO=2–3
+|match_UCH_COQ=1–0
+|match_UCH_HUA=1–3
+|match_UCH_OHI=4–2
+|match_UCH_POS=1–0
+|match_UCH_PAL=1–0
+|match_UCH_DTE=0–1
+|match_UCH_UCA=2–5
+|match_UCH_UES=1–1
+|match_UCH_SWA=1–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_DAN=6–4
+|match_UES_RAT=7–0
+|match_UES_AUD=1–2
+|match_UES_CLO=3–0
+|match_UES_COL=0–5
+|match_UES_DCO=1–1
+|match_UES_COQ=3–2
+|match_UES_HUA=1–1
+|match_UES_OHI=3–1
+|match_UES_POS=2–1
+|match_UES_PAL=1–2
+|match_UES_DTE=2–0
+|match_UES_UCA=1–0
+|match_UES_UCH=0–0
+|match_UES_SWA=1–0
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_DAN=3–1
+|match_SWA_RAT=4–1
+|match_SWA_AUD=3–4
+|match_SWA_CLO=4–2
+|match_SWA_COL=0–0
+|match_SWA_DCO=2–2
+|match_SWA_COQ=1–3
+|match_SWA_HUA=2–0
+|match_SWA_OHI=1–0
+|match_SWA_POS=2–3
+|match_SWA_PAL=2–2
+|match_SWA_DTE=4–2
+|match_SWA_UCA=0–2
+|match_SWA_UCH=2–4
+|match_SWA_UES=1–0
+
+|update=complete|source=
+}}
+
+==Top goalscorers==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||1||{{flagicon|CHI}} '''[[Mario Véner]]'''||[[Santiago Wanderers]]||30
+|-bgcolor="#F0F0F0"
+||2||{{flagicon|CHI}} [[Sebastian Rozental]]||[[Club Deportivo Universidad Católica|Universidad Católica]]||24
+|-
+||3||{{flagicon|CHI}} [[Ivo Basay]]||[[Colo-Colo]]||18
+|-bgcolor="#F0F0F0"
+||4||{{flagicon|URU}} [[Sergio Vázquez (Uruguayan footballer)|Sergio Vásquez]]||[[Deportes Antofagasta]]||16
+|-
+|| ||{{flagicon|CHI}} [[Pedro González Vera|Pedro González V.]]||[[Cobreloa]]||16
+|-bgcolor="#F0F0F0"
+||6||{{flagicon|CHI}} [[Jaime Riveros]]||[[Cobreloa]]||14
+|-
+||7||{{flagicon|PAR}} [[Hugo Brizuela]]||[[Audax Italiano]]||13
+|-
+|| ||{{flagicon|CHI}} [[Fernando Vergara]]||[[Colo-Colo]]||13
+|-bgcolor="#F0F0F0"
+|| ||{{flagicon|CHI}} [[Marcelo Corrales]]||[[Provincial Osorno]]||13
+|-
+||10||{{flagicon|CHI}} [[Juan Carreño López|Juan Carreño]]||[[Deportes Concepción (Chile)|Deportes Concepción]]||12
+|}
+
+==Liguilla Pre-Copa Libertadores==
+=== Semifinals ===
+{{football box collapsible
+|date = 30 November 1996
+|team1 = [[Audax Italiano]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Hugo Brizuela|Brizuela]] {{goal|2}}<br>Illesca {{goal|51}}<br>Delgado {{goal|82}}
+|goals2 ={{goal|44}} [[Fernando Cornejo (footballer, born 1969)|Cornejo]] 
+|stadium =[[Estadio Municipal de La Florida]]
+|attendance =2,853
+|referee =C. Robles
+}}
+{{football box collapsible
+|date = 1 December 1996
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =[[Cristián Castañeda|C. Castañeda]] {{goal|57}}
+|goals2 ={{goal|68}} [[Aníbal González (footballer, born 1964)|A. González]]<br>{{goal|75}} [[Sebastián Rozental|Rozental]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]]
+|attendance =24,765
+|referee =G. Aros
+}}
+{{football box collapsible
+|date = 4 December 1996
+|team1 = [[Cobreloa]]
+|score = 3 – 1<br> <small>(8–7 [[Penalty shootout (association football)|
+p]])</small>
+|report = <!--match report link goes here -->
+|team2 = [[Audax Italiano]]
+|goals1 =Tapia {{goal|56}}<br>Silva {{goal|60}}<br>M. Rojas {{goal|68}}
+|goals2 ={{goal|76}} [[Hugo Brizuela|Brizuela]] 
+|stadium =[[Estadio Municipal de Calama]]
+|attendance =2,178
+|referee =E. Gamboa
+}}
+{{football box collapsible
+|date = 5 December 1996
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 5 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1 =[[Sebastián Rozental|Rozental]] {{goal|24|pen.}}<br>[[Aníbal González (footballer, born 1964)|A. González]] {{goal|36}}, {{goal|43}}, {{goal|61}}, {{goal|87|pen.}}
+|goals2 ={{goal|17}}, {{goal|53}} [[Víctor Hugo Castañeda|V. Castañeda]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]]
+|attendance =16,378
+|referee =M. Sánchez
+}}
+
+=== Finals ===
+{{football box collapsible
+|date = 8 December 1996
+|team1 = [[Cobreloa]]
+|score = 3 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =Guerrero {{goal|29}}<br>[[Jaime Riveros|Riveros]] {{goal|57}}, {{goal|87}}
+|goals2 = {{goal|8}}, {{goal|73}} [[Ricardo Lunari|Lunari]] 
+|stadium =[[Estadio Municipal de Calama]]
+|attendance =7,275
+|referee =E. Gamboa
+}}
+{{football box collapsible
+|date = 18 December 1996
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 3 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Ricardo Lunari|Lunari]] {{goal|21}}<br>[[Sebastián Rozental|Rozental]] {{goal|66}}, {{goal|74}}, 
+|goals2 ={{goal|80}} [[Pedro González Vera|P. González]]<br>{{goal|90}} [[Fernando Cornejo (footballer, born 1969)|Cornejo]]
+|stadium =[[Estadio San Carlos de Apoquindo]]
+|attendance =18,031
+|referee =E. Marín
+|penalties1 = [[Mario Lepe|Lepe]] {{pengoal}}<br />[[Sebastián Rozental|Rozental]] {{penmiss}}<br />[[Ricardo Lunari|Lunari]] {{pengoal}}<br />[[Catê]] {{pengoal}}<br />[[:es:Rodrigo Gómez (futbolista chileno)|R. Gómez]] {{pengoal}}
+|penaltyscore = 4 – 2
+|penalties2 = {{pengoal}} [[Jaime Riveros|Riveros]]<br />{{penmiss}} [[Fernando Cornejo (footballer, born 1969)|Cornejo]]<br /> {{penmiss}} Silva<br />{{pengoal}} [[Pedro González Vera|P. González]]
+}}
+<small>[[Club Deportivo Universidad Católica|Universidad Católica]] qualified for the [[1997 Copa Libertadores]]</small>
+
+==Copa CONMEBOL 1996 play-off==
+Goal difference didn't count; in case of equal points, extra time was played.
+{{football box collapsible
+|date =24 August 1996
+|team1 = [[Cobresal]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =Troncoso {{goal|24|pen.}}<br />Jorquera {{goal|56}}
+|goals2 = 
+|stadium =[[Estadio El Cobre]]
+|attendance = 1,000
+|referee =G. Aros
+}}
+{{football box collapsible
+|date =31 August 1996
+|team1 = [[Cobreloa]]
+|score = 7 – 1 {{aet}}|
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 =[[Pedro González Vera|P. González]] {{goal|11}}, {{goal|17}}, {{goal|27}}, {{goal|45}}<br />Sandoval {{goal|20|o.g.}}<br />[[Jaime Riveros|Riveros]] {{goal|55|pen.}}<br />Vásquez {{goal|119}}
+|goals2 = {{goal|90}} Garrido
+|stadium =[[Estadio Municipal de Calama]]
+|attendance =1,435
+|referee =M. Peña
+}}
+<small>[[Cobreloa]] qualified for the [[1996 Copa CONMEBOL]]</small>
+
+==Promotion/relegation play-offs==
+{{football box collapsible
+|date = 1 December 1996
+|team1 = [[Cobresal]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Temuco]]
+|goals1 = Rivera {{goal|57}}<br />[[Sergio Salgado|Salgado]] {{goal|20}}<br />Garrido {{goal|73}}
+|goals2 = Alvarez {{goal|79}}
+|stadium =[[Estadio El Cobre]]
+|attendance = 4,110
+|referee = Salvador Imperatore
+}}
+{{football box collapsible
+|date = 1 December 1996
+|team1 = [[Deportes Iquique]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Palestino|Palestino]]
+|goals1 = [[Mauricio Donoso|Donoso]] {{goal|17}}
+|goals2 =
+|stadium =[[Estadio Tierra de Campeones]]
+|attendance = 7,152
+|referee = Enrique Marín
+}}
+----
+{{football box collapsible
+|date = 8 December 1996
+|team1 = [[Deportes Temuco]]<ref>Temuco and Palestino remained in the [[Primera División de Chile]]</ref>
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 = Castillo {{goal|27}}<br />Poirrier {{goal|30}}
+|goals2 =
+|stadium =[[Estadio Municipal Germán Becker|Estadio Germán Becker]]
+|attendance = 13,089
+|referee = Mariano Peña
+}}
+{{football box collapsible
+|date = 8 December 1996
+|team1 = [[Club Deportivo Palestino|Palestino]]
+|score = 5 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Iquique]]
+|goals1 = Castillo {{goal|8}}, {{goal|14}}<br />Lizana {{goal|52}}<br />Córdova {{goal|73}}, {{goal|90}}
+|goals2 = [[Mauricio Donoso|Donoso]] {{goal|88}}
+|stadium =[[Estadio Municipal de La Cisterna]]
+|attendance = 4,500
+|referee = Iván Guerrero
+}}
+
+==See also==
+*[[1996 Copa Chile]]
+
+==Notes==
+{{reflist}}
+
+==References==
+*[https://web.archive.org/web/20160111075709/http://www.rsssf.com/tablesc/chile96.html RSSSF Page]
+*[http://www.national-football-teams.com/v2/club.php?id=425&year=1996&rythm=2 national-football-teams]
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1996 Chilean Primera Division season}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1996 in South American football leagues|Chile]]
+[[Category:1996 in Chilean football]]

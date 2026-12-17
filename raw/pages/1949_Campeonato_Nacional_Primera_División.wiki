@@ -1,0 +1,258 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 28 May 1949 – 4 December 1949
+|champions=[[Club Deportivo Universidad Católica|Universidad Católica]] (1st title)
+|relegated=
+|matches=132
+|goals=510
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=Mario Lorca<br />(20 goals)
+|biggest_home_win= {{nowrap|[[Colo-Colo]] 8–1 [[Bádminton F.C.|Badminton]]<br />(20 August)}}
+|biggest_away_win=
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=1,029,266
+|average_attendance=7,797
+|prev_season=[[1948 Primera División de Chile|1948]]
+|next_season=[[1950 Primera División de Chile|1950]]
+}}
+The '''1949 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier's 17th season. [[Club Deportivo Universidad Católica|Universidad Católica]] were the champions, winning their first ever league title.<ref>{{cite web |url =http://www.cruzados.cl/el-club/historia/campeonato-nacional-1949.html |title = Campeonato Nacional 1949 | publisher = Cruzados.cl | access-date = 3 March 2018}}</ref>
+
+[[File:UC campeones 1949.jpg|thumb|Universidad Católica's champion team in 1949]]
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Bádminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Iberia|IBE]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|3–0
+|2–1
+|2–0
+|2–5
+|0–0
+|3–1
+|4–4
+|3–4
+|1–2
+|4–2
+|2–1
+|-
+!<small>[[Bádminton F.C.|Badminton]]</small>
+|1–1
+|bgcolor="#CCCCCC"|
+|3–3
+|0–4
+|1–3
+|0–1
+|0–0
+|2–0
+|2–5
+|2–3
+|2–5
+|1–5
+|-
+!<small>[[Colo-Colo]]</small>
+|2–3
+|8–1
+|bgcolor="#CCCCCC"|
+|0–1
+|3–3
+|0–0
+|1–2
+|1–0
+|3–3
+|0–2
+|3–1
+|1–2
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|0–0
+|3–0
+|2–1
+|bgcolor="#CCCCCC"|
+|5–3
+|3–2
+|3–3
+|1–3
+|1–2
+|0–2
+|1–3
+|2–1
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|0–1
+|3–2
+|2–3
+|1–3
+|bgcolor="#CCCCCC"|
+|5–1
+|3–1
+|5–2
+|4–3
+|2–3
+|4–4
+|0–2
+|-
+!<small>[[Deportes Iberia|Iberia]]</small>
+|1–3
+|3–3
+|2–6
+|2–3
+|2–2
+|bgcolor="#CCCCCC"|
+|3–2
+|0–2
+|0–4
+|1–2
+|2–2
+|2–3
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|1–0
+|5–3
+|2–2
+|0–0
+|3–1
+|3–0
+|bgcolor="#CCCCCC"|
+|1–1
+|2–3
+|3–0
+|1–1
+|0–2
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|1–1
+|4–1
+|2–0
+|3–2
+|2–1
+|1–1
+|2–2
+|bgcolor="#CCCCCC"|
+|2–1
+|1–2
+|1–1
+|3–3
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|2–1
+|2–2
+|2–2
+|1–2
+|1–2
+|3–2
+|1–1
+|2–3
+|bgcolor="#CCCCCC"|
+|2–0
+|1–4
+|1–1
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|2–3
+|1–0
+|2–0
+|3–2
+|2–1
+|1–1
+|5–3
+|1–0
+|4–1
+|bgcolor="#CCCCCC"|
+|4–1
+|0–0
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|1–6
+|6–1
+|0–5
+|4–2
+|3–2
+|3–4
+|6–0
+|1–1
+|0–4
+|1–0
+|bgcolor="#CCCCCC"|
+|1–2
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|2–0
+|3–0
+|1–1
+|7–0
+|4–0
+|2–0
+|1–3
+|3–1
+|2–1
+|0–2
+|1–2
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=SWA|name_SWA=[[Santiago Wanderers]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=SMO|name_SMO=[[Santiago Morning]]
+|team5=UES|name_UES=[[Unión Española]]
+|team6=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team7=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team8=MAG|name_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|team9=COL|name_COL=[[Colo-Colo]]
+|team10=GCR|name_GCR=[[Club de Deportes Green Cross|Green Cross]]
+|team11=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|team12=BAD|name_BAD=[[Bádminton F.C.|Badminton]]
+|win_UCA=16|draw_UCA=2|loss_UCA=4|gf_UCA=43|ga_UCA=25
+|win_SWA=13|draw_SWA=4|loss_SWA=5|gf_SWA=48|ga_SWA=23
+|win_AUD=11|draw_AUD=5|loss_AUD=6|gf_AUD=45|ga_AUD=33
+|win_SMO=8|draw_SMO=8|loss_SMO=6|gf_SMO=39|ga_SMO=36
+|win_UES=9|draw_UES=5|loss_UES=8|gf_UES=49|ga_UES=43
+|win_UCH=9|draw_UCH=5|loss_UCH=8|gf_UCH=52|ga_UCH=51
+|win_EVE=10|draw_EVE=3|loss_EVE=9|gf_EVE=40|ga_EVE=43
+|win_MAG=7|draw_MAG=8|loss_MAG=7|gf_MAG=39|ga_MAG=41
+|win_COL=6|draw_COL=7|loss_COL=9|gf_COL=46|ga_COL=38
+|win_GCR=8|draw_GCR=3|loss_GCR=11|gf_GCR=52|ga_GCR=53
+|win_IBE=3|draw_IBE=7|loss_IBE=12|gf_IBE=30|ga_IBE=53
+|win_BAD=1|draw_BAD=5|loss_BAD=16|gf_BAD=27|ga_BAD=71
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||Campeonato Profesional<br />1949 champions|[[File:LogoCDUC.png|50px|Universidad Católica]]<br />[[Club Deportivo Universidad Católica|Universidad Católica]]|1st}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} Mario Lorca||[[Unión Española]]||'''20'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile49.html RSSSF Chile 1949]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1949 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1949 in Chilean football|Primera]]
+[[Category:1949 in South American football leagues|Chile]]

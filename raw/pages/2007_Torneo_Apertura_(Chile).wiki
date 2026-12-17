@@ -1,0 +1,314 @@
+{{Use dmy dates|date=December 2023}}
+{{Infobox football league season
+| name               = [[Chilean Primera División|Campeonato Nacional Apertura]] Copa Banco del Estado
+| dates              = 26 January – 17 June 2007
+| image              = 
+| image_size         = 
+| season             = 2007
+| champions          = [[Colo-Colo]] <br> 26th title
+| relegated          = 
+| continental_cup1   = [[2008 Copa Libertadores]]
+| continental_cup1_qualifiers = [[Colo-Colo]]
+| continental_cup2   = [[2007 Copa Sudamericana]]
+| continental_cup2_qualifiers = [[Colo-Colo]]<br>[[Audax Italiano]]
+| top_goalscorer     = [[Humberto Suazo]]<br /><small>(18 goals)</small>
+| biggest_home_win   = [[Cobreloa]] 7–1 [[Deportes Antofagasta|Antofagasta]]<br /><small>(27 January 2007)</small>
+| biggest_away_win   = [[Deportes Puerto Montt|Puerto Montt]] 2–5 [[Unión Española]]<br /><small>(25 March 2006)</small>
+| highest_scoring    = 
+| longest_winning_run = 8 matches<br/>[[Colo-Colo]]
+| longest_unbeaten_run = 16 matches<br/>[[Colo-Colo]]
+| longest_winless_run = 10 matches<br/>[[Lota Schwager]]
+| longest_losing_run = 6 matches<br/>[[Santiago Wanderers]]
+| highest_attendance = 50,000<br/>[[Colo-Colo]] 1–0 [[CD Palestino|Palestino]]
+| total_attendance = 1,153,826
+| average_attendance = 5,494
+| matches            = 210
+| goals              = 617
+| prev_season = [[2006 Torneo Clausura (Chile)|2006–C]]
+| next_season = [[2007 Torneo Clausura (Chile)|2007–C]]
+}}
+The '''2007 Campeonato Nacional Apertura Copa Banco del Estado'''  was the 81st [[Chilean Primera División|Chilean League top flight]] tournament, in which [[Colo-Colo]] won its 26th league title.
+
+==Teams==
+===Stadia===
+{| class="wikitable sortable"
+! Team
+! Home city
+! Stadium
+! Capacity
+! 2006 season
+|-
+| [[Deportes Antofagasta|Antofagasta]]
+| [[Antofagasta]]
+| [[Estadio Regional de Antofagasta|Regional de Antofagasta]]
+| align="center" | {{Nts|25,000}}
+| {{Sort|11|11th in Regular Phase}}
+|-
+| [[Audax Italiano]]
+| [[Santiago]]
+| [[Estadio Bicentenario de La Florida|Municipal de La Florida]]
+| align="center" | {{Nts|10,000}}
+| {{Sort|02|Clausura runners-up}}
+|-
+| [[Cobreloa]]
+| [[Calama, Chile|Calama]]
+| [[Estadio Municipal de Calama|Municipal de Calama]]
+| align="center" | {{Nts|13,000}}
+| {{Sort|01|1st in Regular Phase}}
+|-
+| [[Cobresal]]
+| [[El Salvador, Chile|El Salvador]]
+| [[Estadio El Cobre]]
+| align="center" | {{Nts|14,000}}
+| {{Sort|15|15th in Regular Phase}}
+|-
+| [[Colo-Colo]]
+| [[Santiago]]
+| [[Estadio Monumental David Arellano|Estadio Monumental]]
+| align="center" | {{Nts|47,017}}
+| {{Sort|01|Clausura winners}}
+|-
+| [[Coquimbo Unido]]
+| [[Coquimbo]]
+| [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+| align="center" | {{Nts|10,000}}
+| {{Sort|05|5th in Regular Phase}}
+|-
+| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| [[Concepción, Chile|Concepción]]
+| [[Estadio Municipal de Concepción|Municipal de Concepción]]
+| align="center" | {{Nts|29,000}}
+| {{Sort|20|Withdraw}}
+|-
+| [[Deportes La Serena]]
+| [[La Serena, Chile|La Serena]]
+| [[Estadio La Portada|La Portada]]
+| align="center" | {{Nts|14,000}}
+| {{Sort|16|16th in Regular Phase}}
+|-
+| [[Deportes Melipilla]]
+| [[Melipilla, Chile|Melipilla]]
+| [[Estadio Municipal Roberto Bravo Santibáñez|Municipal Roberto Bravo Santibáñez]]
+| align="center" | {{Nts|12,400}}
+| {{Sort|01|Primera B Winners}}
+|-
+| [[CD Everton|Everton]]
+| [[Viña del Mar]]
+| [[Estadio Sausalito|Sausalito]]
+| align="center" | {{Nts|19,074}}
+| {{Sort|12|12th in Regular Phase}}
+|-
+| [[CD Huachipato|Huachipato]]
+| [[Talcahuano]]
+| [[Estadio CAP|Estadio Las Higueras]]
+| align="center" | {{Nts|10,500}}
+| {{Sort|14|4th in Regular Phase}}
+|-
+| [[Lota Schwager]]
+| [[Coronel, Chile|Coronel]]
+| [[Estadio Federico Schwager|Federico Schwager]]
+| align="center" | {{Nts|12,400}}
+| {{Sort|04|Primera B Liguilla winner}}
+|-
+| [[Ñublense]]
+| [[Chillán, Chile|Chillán]]
+| [[Estadio Municipal Nelson Oyarzún Arenas|Municipal Nelson Oyarzún Arenas]]
+| align="center" | {{Nts|12,400}}
+| {{Sort|02|Primera B runners-up}}
+|-
+| Palestino
+| [[Santiago]]
+| [[Estadio Municipal de La Cisterna|La Cisterna]]
+| align="center" | {{Nts|12,000}}
+| {{Sort|13|13th in Regular Phase}}
+|-
+| [[Deportes Puerto Montt|Puerto Montt]]
+| [[Santiago]]
+| [[Estadio Regional de Chinquihue|Regional de Chinquihue]]
+| align="center" | {{Nts|8,000}}
+| {{Sort|03|3rd in Regular Phase}}
+|-
+| [[CD O'Higgins|O'Higgins]]
+| [[Melipilla]]
+| [[Estadio El Teniente|El Teniente]]
+| align="center" | {{Nts|14,500}}
+| {{Sort|02|2nd in Regular Phase}}
+|-
+| [[Santiago Wanderers]]
+| [[Valparaíso]]
+| [[Estadio Regional Chiledeportes|Regional Chiledeportes]]
+| align="center" | {{Nts|18,500}}
+| {{Sort|07|7th in Regular Phase}}
+|-
+| [[Unión Española]]
+| [[Santiago]]
+| [[Estadio Santa Laura|Santa Laura]]
+| align="center" | {{Nts|18,500}}
+| {{Sort|17|17th in Regular Phase}}
+|-
+| [[CDUC|Universidad Católica]]
+| [[Santiago]]
+| [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+| align="center" | {{Nts|14,000}}
+| {{Sort|04|4th in Regular Phase}}
+|-
+| [[CF Universidad de Chile|Universidad de Chile]]
+| [[Santiago]]
+| [[Estadio Nacional Julio Martínez Prádanos|Estadio Nacional]]
+| align="center" | {{Nts|66,000}}
+| {{Sort|10|10th in Regular Phase}}
+|-
+| [[CD Universidad de Concepción|Universidad de Concepción]]
+| [[Concepción, Chile|Concepción]]
+| [[Estadio Municipal de Concepción|Municipal de Concepción]]
+| align="center" | {{Nts|29,000}}
+| {{Sort|08|8th in Regular Phase}}
+|}
+
+{{clear}}
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|note_SAW=Santiago Wanderers were docked three points for not paying their players on time in November 2006
+|adjust_points_SAW=-3
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=HUA|name_HUA=[[Huachipato]]
+|team5=CLA|name_CLA=[[Cobreloa]]
+|team6=CSL|name_CSL=[[Cobresal]]
+|team7=ÑUB|name_ÑUB=[[Ñublense]]
+|team8=UES|name_UES=[[Unión Española]]
+|team9=MEL|name_MEL=[[Deportes Melipilla]]
+|team10=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team11=SER|name_SER=[[Deportes La Serena]]
+|team12=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team13=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team14=CON|name_CON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team15=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team16=ANT|name_ANT=[[Deportes Antofagasta]]
+|team17=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team18=PMO|name_PMO=[[Deportes Puerto Montt]]
+|team19=COQ|name_COQ=[[Coquimbo Unido]]
+|team20=SAW|name_SAW=[[Santiago Wanderers]]
+|team21=LSC|name_LSC=[[Lota Schwager]]
+|win_COL=14|draw_COL=5|loss_COL=1|gf_COL=47|ga_COL=16
+|win_UCA=14|draw_UCA=4|loss_UCA=2|gf_UCA=36|ga_UCA=14
+|win_AUD=13|draw_AUD=5|loss_AUD=2|gf_AUD=39|ga_AUD=20
+|win_HUA=12|draw_HUA=4|loss_HUA=4|gf_HUA=35|ga_HUA=21
+|win_CLA=10|draw_CLA=5|loss_CLA=5|gf_CLA=44|ga_CLA=23
+|win_CSL=9|draw_CSL=5|loss_CSL=6|gf_CSL=31|ga_CSL=21
+|win_ÑUB=8|draw_ÑUB=8|loss_ÑUB=4|gf_ÑUB=31|ga_ÑUB=31
+|win_UES=8|draw_UES=4|loss_UES=8|gf_UES=29|ga_UES=25
+|win_MEL=8|draw_MEL=4|loss_MEL=8|gf_MEL=35|ga_MEL=34
+|win_OHI=8|draw_OHI=3|loss_OHI=9|gf_OHI=30|ga_OHI=38
+|win_SER=7|draw_SER=5|loss_SER=8|gf_SER=31|ga_SER=30
+|win_EVE=6|draw_EVE=8|loss_EVE=6|gf_EVE=24|ga_EVE=27
+|win_UCH=6|draw_UCH=7|loss_UCH=7|gf_UCH=20|ga_UCH=21
+|win_CON=6|draw_CON=5|loss_CON=9|gf_CON=20|ga_CON=34
+|win_PAL=5|draw_PAL=8|loss_PAL=7|gf_PAL=27|ga_PAL=30
+|win_ANT=5|draw_ANT=7|loss_ANT=8|gf_ANT=24|ga_ANT=34
+|win_UCO=4|draw_UCO=5|loss_UCO=11|gf_UCO=25|ga_UCO=33
+|win_PMO=4|draw_PMO=2|loss_PMO=14|gf_PMO=19|ga_PMO=40
+|win_COQ=4|draw_COQ=2|loss_COQ=14|gf_COQ=18|ga_COQ=40
+|win_SAW=4|draw_SAW=4|loss_SAW=12|gf_SAW=24|ga_SAW=33
+|win_LSC=2|draw_LSC=6|loss_LSC=12|gf_LSC=28|ga_LSC=52
+
+|col_CLPCS=#CCFFCC|text_CLPCS=[[2008 Copa Libertadores]] & 2007 Pre-Copa Sudamericana
+|result1=CLPCS
+|col_PCS=#D0F0C0|text_PCS=2007 Pre-Copa Sudamericana
+|result2=PCS|result3=PCS|result4=PCS
+|update=complete|source=Asociación Nacional de Fútbol Profesional
+}}</onlyinclude>
+<small>Rules for classification: 1st points; 2nd wins; 3rd goal difference; 4th goals scored; 5th away goals; 6th red cards; 7th yellow cards; 8th draw.</small>
+
+==Top goalscorers==
+{{updated|12 June 2011.}}<ref>{{cite web|url=http://www.anfp.cl/estadisticas_primeradivision.php |publisher=Anfp.cl |date=12 June 2011 |language=Spanish |title=Estadísticas de la Primera División – ANFP |url-status=dead |archiveurl=https://web.archive.org/web/20100326042612/http://anfp.cl/estadisticas_primeradivision.php |archivedate=26 March 2010 }}</ref>
+{| class="wikitable" style="text-align:center"
+|-
+! Rank 
+! Player 
+! Club 
+! Goals
+|-
+|1
+|align="left"| {{flagicon|CHI}} [[Humberto Suazo]]
+|align="left"| [[Colo-Colo]]
+| 18
+|-
+|2
+|align="left"| {{flagicon|ARG}} [[José Luis Díaz]]
+|align="left"| [[Cobreloa]]
+| 16
+|-
+|3
+|align="left"| {{flagicon|ARG}} [[Lucas Barrios]]
+|align="left"| [[Cobreloa]]
+| 14
+|-
+|rowspan="3"|4
+|-
+|align="left"| {{flagicon|CHI}} [[Luis Patricio Núñez|Luis Núñez]]
+|align="left"| [[CDUC|Universidad Católica]]
+| 11
+|-
+|align="left"| {{flagicon|CHI}} [[César Díaz (Chilean footballer)|César Díaz]]
+|align="left"| [[Cobresal]]
+| 11
+|-
+|rowspan="3"|5
+|align="left"| {{flagicon|ARG}} [[Esteban Fuertes]] 
+|align="left"| [[CDUC|Universidad Católica]]
+| 10
+|-
+|align="left"| {{flagicon|CHI}} [[Julio Gutiérrez (footballer)|Julio Gutiérrez]] 
+|align="left"| [[Unión Española]]
+| 10
+|-
+|}
+
+==Pre-Copa Sudamericana play-off==
+{{football box collapsible
+|date =18 July 2007
+|time =20:40 ([[UTC-4]]) 
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 0–3
+|report = <!--match report link goes here -->
+|team2 = [[Audax Italiano]]
+|goals1 =
+|goals2 ={{goal|11}} [[Carlos Villanueva (Chilean footballer)|Villanueva]]<br />{{goal|32}} [[Leonardo Medina (Uruguayan footballer)|Medina]]<br />{{goal|63}} [[Fabián Orellana|Orellana]]
+|stadium =[[Estadio San Carlos de Apoquindo]], [[Santiago]]
+|attendance = 7,000
+|referee =E. Osses
+}}
+
+{{football box collapsible
+|date = 19 July 2007 
+|time = 20:10 ([[UTC-4]]) 
+|team1 = [[Colo-Colo]]
+|score = 2–1
+|report = <!--match report link goes here -->
+|team2 = [[Huachipato]]
+|goals1 =[[Giovanni Hernández|Hernández]] {{goal|11}}<br />[[Miguel Aceval|Aceval]] {{goal|88}}
+|goals2 ={{goal|7}}  [[Jaime González (Chilean footballer)|J. González]]
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =8,000
+|referee =C. Chandía
+}}
+<small>[[Audax Italiano]] & [[Colo-Colo]] qualified for the [[2007 Copa Sudamericana]]</small>
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://www.rsssf.org/tablesc/chile07.html RSSSF Chile 2007]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:2007 Apertura}}
+[[Category:Primera División de Chile seasons]]
+[[Category:2007 in South American football leagues|Chile]]
+[[Category:2007 in Chilean football]]

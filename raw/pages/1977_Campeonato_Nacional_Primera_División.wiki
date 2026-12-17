@@ -1,0 +1,585 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1977
+|dates=16 April 1977 – 18 December 1977
+|champions=[[Unión Española]] (5th title)
+|relegated=[[Deportes Antofagasta|Regional Antofagasta]]<br />[[Deportes Ovalle]]<br />[[Santiago Wanderers]] (Promotion Lig.)
+|matches=307
+|goals=860
+|continental_cup1=[[1978 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Unión Española]]<br />[[Club Deportivo Palestino|Palestino]]
+|top_goalscorer=[[Oscar Fabbiani]]<br>(34 goals)
+|biggest_home_win= {{nowrap|[[Unión Española]] 7–0 [[Deportes Temuco|Green Cross Temuco]]<br />(31 July)}}<br />{{nowrap|[[Unión Española]] 7–0 [[O'Higgins F.C.|O'Higgins]]<br />(15 October)}}
+|biggest_away_win= 
+|highest_attendance= 54,336 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 4–5 [[Colo-Colo]]<br />(17 July)}} 
+|lowest_attendance=
+|total_attendance=1,970,085
+|average_attendance=6,417
+|prev_season=[[1976 Primera División de Chile|1976]]
+|next_season=[[1978 Primera División de Chile|1978]]
+}}
+The '''1977 Campeonato Nacional de Fútbol Profesional''' was first tier's 45th season. [[Unión Española]] was the tournament's champion, winning its fifth title.<ref>{{cite web |url = http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201977/Campeonato%201977.html |title = Campeonato Nacional 1977 | publisher = Solofutbol.cl | access-date = 1 September 2018}}</ref>
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team3=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team6=LOT|name_LOT=[[Lota Schwager]]
+|team7=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team8=AVI|name_AVI=[[Deportes Aviación|Aviación]]
+|team9=AUD|name_AUD=[[Audax Italiano]]
+|team10=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team11=HUA|name_HUA=[[Huachipato]]
+|team12=GCT|name_GCT=[[Deportes Temuco|Green Cross Temuco]]
+|team13=ÑUB|name_ÑUB=[[Ñublense]]
+|team14=UCA|name_UCA=[[CDUC|Universidad Católica]]
+|team15=SWA|name_SWA=[[Santiago Wanderers]]
+|team16=DOV|name_DOV=[[Deportes Ovalle]]
+|team17=SMO|name_SMO=[[Santiago Morning]]
+|team18=ANT|name_ANT=[[Deportes Antofagasta|Regional Antofagasta]]
+|win_UES=21|draw_UES=9|loss_UES=4|gf_UES=72|ga_UES=28
+|win_EVE=20|draw_EVE=9|loss_EVE=5|gf_EVE=64|ga_EVE=38
+|win_PAL=18|draw_PAL=11|loss_PAL=5|gf_PAL=70|ga_PAL=33
+|win_COL=15|draw_COL=12|loss_COL=7|gf_COL=56|ga_COL=43
+|win_UCH=13|draw_UCH=13|loss_UCH=8|gf_UCH=50|ga_UCH=35
+|win_LOT=11|draw_LOT=14|loss_LOT=9|gf_LOT=46|ga_LOT=45
+|win_DCO=14|draw_DCO=7|loss_DCO=13|gf_DCO=48|ga_DCO=52
+|win_AVI=12|draw_AVI=10|loss_AVI=12|gf_AVI=46|ga_AVI=51
+|win_AUD=12|draw_AUD=9|loss_AUD=13|gf_AUD=48|ga_AUD=53
+|win_OHI=10|draw_OHI=11|loss_OHI=13|gf_OHI=40|ga_OHI=44
+|win_HUA=9|draw_HUA=12|loss_HUA=13|gf_HUA=39|ga_HUA=46
+|win_GCT=10|draw_GCT=10|loss_GCT=14|gf_GCT=46|ga_GCT=62
+|win_ÑUB=8|draw_ÑUB=12|loss_ÑUB=14|gf_ÑUB=38|ga_ÑUB=45
+|win_UCA=8|draw_UCA=12|loss_UCA=14|gf_UCA=36|ga_UCA=48
+|win_SWA=9|draw_SWA=10|loss_SWA=15|gf_SWA=50|ga_SWA=66
+|win_DOV=6|draw_DOV=15|loss_DOV=13|gf_DOV=42|ga_DOV=52
+|win_SMO=9|draw_SMO=9|loss_SMO=16|gf_SMO=37|ga_SMO=50
+|win_ANT=5|draw_ANT=7|loss_ANT=22|gf_ANT=29|ga_ANT=66
+
+|col_CQ=#ffd700|text_CQ=Champions & qualified to [[1978 Copa Libertadores]]
+|result1=CQ
+|col_Q=#D0F0C0|text_Q=Qualified to Liguilla Pre-Libertadores
+|result2=Q|result3=Q|result4=Q|result5=Q
+|col_RP=#FFCCCC|text_RP=Qualified to promotion play-off
+|result15=RP
+|col_RPL=#F8A6A6|text_RPL=Qualified to promotion/relegation Liguilla
+|result16=RPL|result17=RPL
+|col_R=#F08080|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result18=R
+|update=complete|source=
+}}
+
+{{winners||[[Chilean Primera División|Campeonato Nacional]]<br />1977 champions|[[Unión Española]]|5th}}
+
+==Scores==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANT|team2=AUD|team3=AVI|team4=COL|team5=DCO
+|team6=EVE|team7=GCT|team8=HUA|team9=LOT|team10=ÑUB
+|team11=OHI|team12=DOV|team13=PAL|team14=SMO|team15=UCA
+|team16=UCH|team17=UES|team18=SWA
+
+|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|match_ANT_AUD=2–3
+|match_ANT_AVI=1–0
+|match_ANT_COL=0–1
+|match_ANT_DCO=1–1
+|match_ANT_EVE=1–2
+|match_ANT_GCT=1–1
+|match_ANT_HUA=2–3
+|match_ANT_LOT=1–1
+|match_ANT_ÑUB=0–0
+|match_ANT_OHI=0–2
+|match_ANT_DOV=0–2
+|match_ANT_PAL=1–1
+|match_ANT_SMO=1–5
+|match_ANT_UCA=1–0
+|match_ANT_UCH=0–0
+|match_ANT_UES=1–3
+|match_ANT_SWA=0–1
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_ANT=2–1
+|match_AUD_AVI=3–2
+|match_AUD_COL=0–2
+|match_AUD_DCO=0–0
+|match_AUD_EVE=1–2
+|match_AUD_GCT=1–1
+|match_AUD_HUA=2–0
+|match_AUD_LOT=1–2
+|match_AUD_ÑUB=3–1
+|match_AUD_OHI=1–0
+|match_AUD_DOV=1–1
+|match_AUD_PAL=1–3
+|match_AUD_SMO=1–1
+|match_AUD_UCA=2–1
+|match_AUD_UCH=2–0
+|match_AUD_UES=2–3
+|match_AUD_SWA=2–3
+
+|name_AVI=[[Deportes Aviación|Aviación]]
+|match_AVI_ANT=1–0
+|match_AVI_AUD=2–0
+|match_AVI_COL=2–1
+|match_AVI_DCO=1–2
+|match_AVI_EVE=0–2
+|match_AVI_GCT=6–4
+|match_AVI_HUA=3–1
+|match_AVI_LOT=0–2
+|match_AVI_ÑUB=3–1
+|match_AVI_OHI=2–1
+|match_AVI_DOV=1–3
+|match_AVI_PAL=1–3
+|match_AVI_SMO=1–0
+|match_AVI_UCA=0–0
+|match_AVI_UCH=0–3
+|match_AVI_UES=1–1
+|match_AVI_SWA=1–1
+
+|name_COL=[[Colo-Colo]]
+|match_COL_ANT=2–3
+|match_COL_AUD=0–1
+|match_COL_AVI=2–1
+|match_COL_DCO=2–0
+|match_COL_EVE=3–1
+|match_COL_GCT=3–1
+|match_COL_HUA=0–3
+|match_COL_LOT=2–0
+|match_COL_ÑUB=1–1
+|match_COL_OHI=1–1
+|match_COL_DOV=4–2
+|match_COL_PAL=1–0
+|match_COL_SMO=1–1
+|match_COL_UCA=3–3
+|match_COL_UCH=1–0
+|match_COL_UES=1–3
+|match_COL_SWA=2–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_ANT=4–2
+|match_DCO_AUD=1–0
+|match_DCO_AVI=2–1
+|match_DCO_COL=0–1
+|match_DCO_EVE=1–4
+|match_DCO_GCT=2–2
+|match_DCO_HUA=1–1
+|match_DCO_LOT=1–0
+|match_DCO_ÑUB=1–0
+|match_DCO_OHI=1–0
+|match_DCO_DOV=4–1
+|match_DCO_PAL=1–5
+|match_DCO_SMO=1–1
+|match_DCO_UCA=2–0
+|match_DCO_UCH=2–1
+|match_DCO_UES=0–3
+|match_DCO_SWA=4–2
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_ANT=3–0
+|match_EVE_AUD=4–2
+|match_EVE_AVI=2–0
+|match_EVE_COL=3–1
+|match_EVE_DCO=2–1
+|match_EVE_GCT=1–1
+|match_EVE_HUA=2–0
+|match_EVE_LOT=1–1
+|match_EVE_ÑUB=1–0
+|match_EVE_OHI=1–2
+|match_EVE_DOV=1–0
+|match_EVE_PAL=0–0
+|match_EVE_SMO=4–0
+|match_EVE_UCA=3–1
+|match_EVE_UCH=1–1
+|match_EVE_UES=1–1
+|match_EVE_SWA=3–1
+
+|name_GCT=[[Deportes Temuco|Green Cross T.]]
+|match_GCT_ANT=2–1
+|match_GCT_AUD=4–3
+|match_GCT_AVI=1–1
+|match_GCT_COL=2–2
+|match_GCT_DCO=1–3
+|match_GCT_EVE=3–2
+|match_GCT_HUA=1–0
+|match_GCT_LOT=3–2
+|match_GCT_ÑUB=2–1
+|match_GCT_OHI=1–0
+|match_GCT_DOV=1–1
+|match_GCT_PAL=0–1
+|match_GCT_SMO=1–1
+|match_GCT_UCA=2–1
+|match_GCT_UCH=0–0
+|match_GCT_UES=0–1
+|match_GCT_SWA=3–3
+
+|name_HUA=[[Huachipato]]
+|match_HUA_ANT=0–0
+|match_HUA_AUD=2–2
+|match_HUA_AVI=1–1
+|match_HUA_COL=0–0
+|match_HUA_DCO=1–3
+|match_HUA_EVE=1–2
+|match_HUA_GCT=3–0
+|match_HUA_LOT=1–1
+|match_HUA_ÑUB=2–2
+|match_HUA_OHI=2–1
+|match_HUA_DOV=2–1
+|match_HUA_PAL=1–1
+|match_HUA_SMO=1–0
+|match_HUA_UCA=2–2
+|match_HUA_UCH=0–1
+|match_HUA_UES=1–4
+|match_HUA_SWA=1–0
+
+|name_LOT=[[Lota Schwager|Lota S.]]
+|match_LOT_ANT=3–1
+|match_LOT_AUD=0–0
+|match_LOT_AVI=0–1
+|match_LOT_COL=2–2
+|match_LOT_DCO=4–1
+|match_LOT_EVE=2–2
+|match_LOT_GCT=3–1
+|match_LOT_HUA=1–0
+|match_LOT_ÑUB=0–0
+|match_LOT_OHI=0–2
+|match_LOT_DOV=2–2
+|match_LOT_PAL=0–1
+|match_LOT_SMO=1–0
+|match_LOT_UCA=3–0
+|match_LOT_UCH=0–3
+|match_LOT_UES=0–2
+|match_LOT_SWA=2–2
+
+|name_ÑUB=[[Ñublense]]
+|match_ÑUB_ANT=5–0
+|match_ÑUB_AUD=2–0
+|match_ÑUB_AVI=0–1
+|match_ÑUB_COL=0–1
+|match_ÑUB_DCO=3–1
+|match_ÑUB_EVE=1–1
+|match_ÑUB_GCT=1–3
+|match_ÑUB_HUA=2–1
+|match_ÑUB_LOT=1–1
+|match_ÑUB_OHI=1–3
+|match_ÑUB_DOV=0–0
+|match_ÑUB_PAL=2–1
+|match_ÑUB_SMO=2–1
+|match_ÑUB_UCA=0–0
+|match_ÑUB_UCH=2–2
+|match_ÑUB_UES=1–2
+|match_ÑUB_SWA=3–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_ANT=2–0
+|match_OHI_AUD=0–1
+|match_OHI_AVI=0–1
+|match_OHI_COL=1–1
+|match_OHI_DCO=3–1
+|match_OHI_EVE=1–1
+|match_OHI_GCT=1–1
+|match_OHI_HUA=2–0
+|match_OHI_LOT=0–0
+|match_OHI_ÑUB=5–2
+|match_OHI_DOV=2–0
+|match_OHI_PAL=1–1
+|match_OHI_SMO=1–1
+|match_OHI_UCA=1–1
+|match_OHI_UCH=1–1
+|match_OHI_UES=1–0
+|match_OHI_SWA=2–2
+
+|name_DOV=[[Deportes Ovalle|Ovalle]]
+|match_DOV_ANT=3–1
+|match_DOV_AUD=4–2
+|match_DOV_AVI=2–2
+|match_DOV_COL=0–0
+|match_DOV_DCO=0–2
+|match_DOV_EVE=2–0
+|match_DOV_GCT=1–1
+|match_DOV_HUA=1–2
+|match_DOV_LOT=1–1
+|match_DOV_ÑUB=0–0
+|match_DOV_OHI=2–1
+|match_DOV_PAL=1–2
+|match_DOV_SMO=1–1
+|match_DOV_UCA=1–0
+|match_DOV_UCH=2–3
+|match_DOV_UES=1–2
+|match_DOV_SWA=2–1
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_ANT=3–0
+|match_PAL_AUD=3–3
+|match_PAL_AVI=0–0
+|match_PAL_COL=1–1
+|match_PAL_DCO=2–0
+|match_PAL_EVE=6–1
+|match_PAL_GCT=1–1
+|match_PAL_HUA=1–0
+|match_PAL_LOT=5–1
+|match_PAL_ÑUB=3–1
+|match_PAL_OHI=4–2
+|match_PAL_DOV=2–1
+|match_PAL_SMO=3–1
+|match_PAL_UCA=1–1
+|match_PAL_UCH=0–0
+|match_PAL_UES=1–3
+|match_PAL_SWA=4–1
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_ANT=2–1
+|match_SMO_AUD=0–0
+|match_SMO_AVI=4–4
+|match_SMO_COL=1–4
+|match_SMO_DCO=0–0
+|match_SMO_EVE=0–2
+|match_SMO_GCT=2–1
+|match_SMO_HUA=2–2
+|match_SMO_LOT=1–2
+|match_SMO_ÑUB=0–0
+|match_SMO_OHI=2–0
+|match_SMO_DOV=2–0
+|match_SMO_PAL=0–5
+|match_SMO_UCA=3–1
+|match_SMO_UCH=1–1
+|match_SMO_UES=0–0
+|match_SMO_SWA=1–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_ANT=3–1
+|match_UCA_AUD=1–2
+|match_UCA_AVI=1–3
+|match_UCA_COL=2–2
+|match_UCA_DCO=1–0
+|match_UCA_EVE=1–1
+|match_UCA_GCT=2–1
+|match_UCA_HUA=2–0
+|match_UCA_LOT=0–2
+|match_UCA_ÑUB=0–1
+|match_UCA_OHI=0–0
+|match_UCA_DOV=2–1
+|match_UCA_PAL=2–1
+|match_UCA_SMO=1–1
+|match_UCA_UCH=1–1
+|match_UCA_UES=1–1
+|match_UCA_SWA=2–1
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_ANT=0–1
+|match_UCH_AUD=1–1
+|match_UCH_AVI=1–1
+|match_UCH_COL=4–5
+|match_UCH_DCO=4–2
+|match_UCH_EVE=0–2
+|match_UCH_GCT=1–0
+|match_UCH_HUA=1–1
+|match_UCH_LOT=0–1
+|match_UCH_ÑUB=1–0
+|match_UCH_OHI=4–1
+|match_UCH_DOV=3–0
+|match_UCH_PAL=3–2
+|match_UCH_SMO=3–2
+|match_UCH_UCA=2–0
+|match_UCH_UES=0–0
+|match_UCH_SWA=1–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_ANT=2–4
+|match_UES_AUD=2–0
+|match_UES_AVI=5–1
+|match_UES_COL=1–0
+|match_UES_DCO=1–0
+|match_UES_EVE=1–1
+|match_UES_GCT=7–0
+|match_UES_HUA=2–2
+|match_UES_LOT=1–1
+|match_UES_ÑUB=1–0
+|match_UES_OHI=7–0
+|match_UES_DOV=2–0
+|match_UES_PAL=0–2
+|match_UES_SMO=2–0
+|match_UES_UCA=2–3
+|match_UES_UCH=0–0
+|match_UES_SWA=3–1
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_ANT=3–0
+|match_SWA_AUD=2–3
+|match_SWA_AVI=1–1
+|match_SWA_COL=3–3
+|match_SWA_DCO=1–3
+|match_SWA_EVE=3–4
+|match_SWA_GCT=3–1
+|match_SWA_HUA=0–2
+|match_SWA_LOT=4–4
+|match_SWA_ÑUB=1–1
+|match_SWA_OHI=1–0
+|match_SWA_DOV=2–1
+|match_SWA_PAL=1–1
+|match_SWA_SMO=1–0
+|match_SWA_UCA=1–0
+|match_SWA_UCH=0–4
+|match_SWA_UES=0–2
+
+|update=complete|source=
+}}
+
+==Relegation playoff==
+{{football box collapsible
+|date       = 27 November 1977
+|team1      = [[Santiago Morning]]
+|score      = 2 – 1
+|report     = <!--match report link goes here -->
+|team2      = [[Deportes Ovalle]]
+|goals1     = [[Raúl Toro Julio|Toro]] {{goal|16}}<br/>[[Miguel Ángel Pecoraro|Pecoraro]] {{goal|90}}
+|goals2     = Ortíz {{goal|30}}
+|stadium    = [[Estadio Elías Figueroa Brander|Estadio Municipal]], [[Valparaíso]]
+|attendance = 4,812
+|referee    = Mario Castro
+}}
+[[Deportes Ovalle]] relegated to [[Primera B (Chile)|Segunda División]]
+
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[Oscar Fabbiani]]||[[CD Palestino|Palestino]]||34
+|}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =20 December 1977
+|team1 =[[Club Universidad de Chile|Universidad de Chile]]
+|score = 0 – 1
+|report = 
+|team2 =[[Club Deportivo Palestino|Palestino]]
+|goals1 =
+|goals2 ={{goal|66}} Pinto
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =33,879
+|referee =A. Martínez
+}}
+{{football box collapsible
+|date =20 December 1977
+|team1 =[[Colo-Colo]]
+|score = 1 – 0
+|report = 
+|team2 =[[Everton de Viña del Mar|Everton]]
+|goals1 = [[Juan Carlos Orellana|Orellana]] {{goal|64}} 
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =33,879
+|referee =R. Hormazábal
+}}
+----
+{{football box collapsible
+|date =22 December 1977
+|team1 =[[Club Deportivo Palestino|Palestino]]
+|score = 2 – 2
+|report = 
+|team2 =[[Everton de Viña del Mar|Everton]]
+|goals1 =[[Óscar Fabbiani|Fabbiani]] {{goal|83}}<br>[[Rodolfo Dubó|Dubó]]  {{goal|90}}
+|goals2 ={{goal|43}} [[José Luis Ceballos|Ceballos]]<br>{{goal|75}} [[Jorge Spedaletti|Spedaletti]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =29,370
+|referee =S. Vásquez
+}}
+{{football box collapsible
+|date =22 December 1977
+|team1 =[[Colo-Colo]]
+|score = 2 – 2
+|report = 
+|team2 =[[Club Universidad de Chile|Universidad de Chile]]
+|goals1 = [[Juan Carlos Orellana|Orellana]] {{goal|5}}, {{goal|78}}
+|goals2 = {{goal|7}} [[Jorge Socías|Socías]]<br>{{goal|85}} [[Manuel Pellegrini|Pellegrini]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =29,370
+|referee =J. Silvagno 
+}}
+----
+{{football box collapsible
+|date =27 December 1977
+|team1 =[[Club Universidad de Chile|Universidad de Chile]]
+|score = 2 – 4
+|report = 
+|team2 =[[Everton de Viña del Mar|Everton]]
+|goals1 =Barrera {{goal|39}}<br>[[:es:Jorge Neumann|Neumann]] {{goal|65}}
+|goals2 = {{goal|5}},{{goal|33}} [[:es:Guillermo Martínez Fernández|Martínez]]<br>{{goal|17}}, {{goal|27}} Salinas 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =56,723
+|referee =J. Carvajal
+}}
+{{football box collapsible
+|date =27 December 1977
+|team1 =[[Colo-Colo]]
+|score = 1 – 2
+|report = 
+|team2 =[[Club Deportivo Palestino|Palestino]]
+|goals1 = Brunel {{goal|67}}
+|goals2 = {{goal|8}} [[Manuel Rojas (footballer)|Rojas]] <br>{{goal|71}} [[Óscar Fabbiani|Fabbiani]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =56,723
+|referee =M. Lira
+}}
+{{#invoke:sports table|main|style=WDL
+|res_col_header=PD
+|winpoints=2
+
+|team1=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team2=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|win_PAL=2|draw_PAL=1|loss_PAL=0|gf_PAL=5|ga_PAL=3
+|win_EVE=1|draw_EVE=1|loss_EVE=1|gf_EVE=6|ga_EVE=5
+|win_COL=1|draw_COL=1|loss_COL=1|gf_COL=4|ga_COL=4
+|win_UCH=0|draw_UCH=1|loss_UCH=2|gf_UCH=4|ga_UCH=7
+
+|col_Q=#ACE1AF|text_Q=Qualified to [[1978 Copa Libertadores]]
+|result1=Q
+|update=complete|source=[https://www.rsssf.org/tablesc/chile77.html rsssf.com]
+}}
+==Promotion/relegation Liguilla==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=SMO|name_SMO=[[Santiago Morning]]
+|team2=COB|name_COB=[[Cobreloa]]
+|team3=SWA|name_SWA=[[Santiago Wanderers]]
+|team4=MAL|name_MAL=[[Malleco Unido]]
+|win_SMO=2|draw_SMO=1|loss_SMO=0|gf_SMO=7|ga_SMO=3
+|win_COB=1|draw_COB=2|loss_COB=0|gf_COB=5|ga_COB=2
+|win_SWA=0|draw_SWA=2|loss_SWA=1|gf_SWA=3|ga_SWA=6
+|win_MAL=0|draw_MAL=1|loss_MAL=2|gf_MAL=2|ga_MAL=6
+
+|col_PD=#ACE1AF|text_PD=Promoted to [[Chilean Primera División|Primera División]]
+|result2=PD
+|col_SD=#F08080|text_SD=Relegated to [[Primera B (Chile)|Segunda División]]
+|result3=SD
+|update=complete|source=[https://www.rsssf.org/tablesc/chile77.html rsssf.com]
+}}
+
+== See also ==
+* [[1977 Copa Chile]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile77.html RSSSF Chile 1977]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1977 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1977 in South American football leagues|Chile]]
+[[Category:1977 in Chilean football|Prim]]

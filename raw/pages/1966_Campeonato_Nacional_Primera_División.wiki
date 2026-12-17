@@ -1,0 +1,454 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates=7 May 1966 – 15 January 1967
+|champions=[[Club Deportivo Universidad Católica|Universidad Católica]] (4th title)
+|relegated=[[Ferrobádminton]]
+|matches=306
+|goals=933
+|continental_cup1=[[1967 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Club Deportivo Universidad Católica|Universidad Católica]]<br />[[Colo-Colo]]
+|top_goalscorer=[[Carlos Campos Silva|Carlos Campos]] (21)<br />[[Felipe Bracamonte]] (21)
+|biggest_home_win= {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 8–1 [[Unión San Felipe]]<br />(11 September)}} 
+|biggest_away_win=
+|highest_attendance=77,890 {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]] 3–5 [[Club Universidad de Chile|Universidad de Chile]]<br />(11 January 1967)}} 
+|lowest_attendance=
+|total_attendance=2,751,770
+|average_attendance=8,992
+|prev_season=[[1965 Primera División de Chile|1965]]
+|next_season=[[1967 Primera División de Chile|1967]]
+}}
+
+The '''1966 Campeonato Nacional de Fútbol Profesional''', was the 34th season of top-flight football in Chile. [[Club Deportivo Universidad Católica|Universidad Católica]] won their fourth title following a 4–2 win against [[Unión San Felipe]] on the 32nd matchday, also qualifying for the [[1967 Copa Libertadores]].<ref>{{cite web |url = https://www.cruzados.cl/el-club/historia/campeonato-nacional-1966.html |title = Campeonato Nacional 1966 | publisher = Cruzados.cl | access-date = 22 August 2018}}</ref>
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=QR
+|winpoints=2
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=SWA|name_SWA=[[Santiago Wanderers]]
+|team4=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team6=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team7=DLS|name_DLS=[[Deportes La Serena]]
+|team8=GCT|name_GCT=[[Deportes Temuco|Green Cross Temuco]]
+|team9=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team10=ULC|name_ULC=[[Unión La Calera]]
+|team11=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team12=AUD|name_AUD=[[Audax Italiano]]
+|team13=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team14=USF|name_USF=[[Unión San Felipe]]
+|team15=UES|name_UES=[[Unión Española]]
+|team16=SLU|name_SLU=[[San Luis Quillota|San Luis]]
+|team17=SMO|name_SMO=[[Santiago Morning]]
+|team18=FEB|name_FEB=[[Ferrobádminton]]
+|win_UCA=20|draw_UCA=8|loss_UCA=6|gf_UCA=70|ga_UCA=34
+|win_COL=17|draw_COL=10|loss_COL=7|gf_COL=63|ga_COL=42
+|win_SWA=16|draw_SWA=11|loss_SWA=7|gf_SWA=46|ga_SWA=33
+|win_UCH=18|draw_UCH=6|loss_UCH=10|gf_UCH=79|ga_UCH=49
+|win_PAL=14|draw_PAL=10|loss_PAL=10|gf_PAL=52|ga_PAL=40
+|win_MAG=14|draw_MAG=10|loss_MAG=10|gf_MAG=46|ga_MAG=48
+|win_DLS=12|draw_DLS=12|loss_DLS=10|gf_DLS=46|ga_DLS=42
+|win_GCT=12|draw_GCT=11|loss_GCT=11|gf_GCT=64|ga_GCT=52
+|win_OHI=12|draw_OHI=11|loss_OHI=11|gf_OHI=43|ga_OHI=48
+|win_ULC=12|draw_ULC=7|loss_ULC=15|gf_ULC=45|ga_ULC=60
+|win_RAN=10|draw_RAN=10|loss_RAN=14|gf_RAN=65|ga_RAN=65
+|win_AUD=9|draw_AUD=12|loss_AUD=13|gf_AUD=52|ga_AUD=56
+|win_EVE=12|draw_EVE=6|loss_EVE=16|gf_EVE=47|ga_EVE=57
+|win_USF=11|draw_USF=7|loss_USF=16|gf_USF=57|ga_USF=65
+|win_UES=9|draw_UES=10|loss_UES=15|gf_UES=37|ga_UES=46
+|win_SLU=8|draw_SLU=12|loss_SLU=14|gf_SLU=35|ga_SLU=49
+|win_SMO=8|draw_SMO=8|loss_SMO=18|gf_SMO=41|ga_SMO=69
+|win_FEB=8|draw_FEB=7|loss_FEB=19|gf_FEB=45|ga_FEB=78
+
+|col_C=#ffd700|text_C=Champions, qualified to the [[1967 Copa Libertadores]]
+|result1=C
+|col_QCL=#ACE1AF|text_QCL=Qualified to the [[1967 Copa Libertadores]]
+|result2=QCL
+|col_R=#F08080|text_R=Relegated to [[Primera B de Chile|Segunda División]]
+|result18=R
+|update=complete|source=
+}}</onlyinclude>
+
+{{winners||[[Primera División de Chile]]<br />1966 champions|[[File:LogoCDUC.png|50px|Universidad Católica]]<br />[[CDUC|Universidad Católica]]|4th}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=COL|team3=EVE|team4=FEB|team5=GCT
+|team6=DLS|team7=MAG|team8=OHI|team9=PAL|team10=RAN
+|team11=USF|team12=SLU|team13=SMO|team14=ULC|team15=UES
+|team16=UCA|team17=UCH|team18=SWA
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_COL=2–4
+|match_AUD_EVE=2–1
+|match_AUD_FEB=0–0
+|match_AUD_GCT=2–3
+|match_AUD_DLS=2–0
+|match_AUD_MAG=3–0
+|match_AUD_OHI=2–0
+|match_AUD_PAL=0–0
+|match_AUD_RAN=4–1
+|match_AUD_USF=1–4
+|match_AUD_SLU=2–1
+|match_AUD_SMO=1–1
+|match_AUD_ULC=1–1
+|match_AUD_UES=0–0
+|match_AUD_UCA=2–2
+|match_AUD_UCH=3–2
+|match_AUD_SWA=0–4
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=2–1
+|match_COL_EVE=1–1
+|match_COL_FEB=5–2
+|match_COL_GCT=2–1
+|match_COL_DLS=3–1
+|match_COL_MAG=0–0
+|match_COL_OHI=1–2
+|match_COL_PAL=1–3
+|match_COL_RAN=4–2
+|match_COL_USF=0–0
+|match_COL_SLU=3–1
+|match_COL_SMO=2–0
+|match_COL_ULC=4–2
+|match_COL_UES=0–0
+|match_COL_UCA=1–3
+|match_COL_UCH=3–1
+|match_COL_SWA=2–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=2–2
+|match_EVE_COL=1–0
+|match_EVE_FEB=2–1
+|match_EVE_GCT=0–2
+|match_EVE_DLS=1–1
+|match_EVE_MAG=4–2
+|match_EVE_OHI=2–0
+|match_EVE_PAL=0–2
+|match_EVE_RAN=1–0
+|match_EVE_USF=1–3
+|match_EVE_SLU=1–2
+|match_EVE_SMO=2–3
+|match_EVE_ULC=0–1
+|match_EVE_UES=1–1
+|match_EVE_UCA=0–4
+|match_EVE_UCH=1–0
+|match_EVE_SWA=1–2
+
+|name_FEB=[[Ferrobádminton]]
+|match_FEB_AUD=2–1
+|match_FEB_COL=1–6
+|match_FEB_EVE=2–1
+|match_FEB_GCT=3–2
+|match_FEB_DLS=1–1
+|match_FEB_MAG=4–1
+|match_FEB_OHI=2–2
+|match_FEB_PAL=2–2
+|match_FEB_RAN=1–7
+|match_FEB_USF=1–2
+|match_FEB_SLU=1–0
+|match_FEB_SMO=1–3
+|match_FEB_ULC=1–1
+|match_FEB_UES=3–0
+|match_FEB_UCA=0–1
+|match_FEB_UCH=0–3
+|match_FEB_SWA=3–4
+
+|name_GCT=[[Deportes Temuco|Green Cross T.]]
+|match_GCT_AUD=1–1
+|match_GCT_COL=1–1
+|match_GCT_EVE=2–0
+|match_GCT_FEB=5–0
+|match_GCT_DLS=2–4
+|match_GCT_MAG=2–0
+|match_GCT_OHI=4–1
+|match_GCT_PAL=2–2
+|match_GCT_RAN=3–3
+|match_GCT_USF=3–2
+|match_GCT_SLU=1–1
+|match_GCT_SMO=2–3
+|match_GCT_ULC=0–1
+|match_GCT_UES=0–0
+|match_GCT_UCA=3–2
+|match_GCT_UCH=2–2
+|match_GCT_SWA=0–0
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_AUD=1–1
+|match_DLS_COL=1–0
+|match_DLS_EVE=0–1
+|match_DLS_FEB=5–2
+|match_DLS_GCT=1–0
+|match_DLS_MAG=0–0
+|match_DLS_OHI=1–0
+|match_DLS_PAL=1–1
+|match_DLS_RAN=1–1
+|match_DLS_USF=2–0
+|match_DLS_SLU=4–1
+|match_DLS_SMO=0–0
+|match_DLS_ULC=5–1
+|match_DLS_UES=2–1
+|match_DLS_UCA=0–0
+|match_DLS_UCH=2–4
+|match_DLS_SWA=0–2
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_AUD=2–2
+|match_MAG_COL=3–3
+|match_MAG_EVE=4–3
+|match_MAG_FEB=1–0
+|match_MAG_GCT=2–4
+|match_MAG_DLS=2–1
+|match_MAG_OHI=2–0
+|match_MAG_PAL=1–0
+|match_MAG_RAN=2–2
+|match_MAG_USF=1–1
+|match_MAG_SLU=1–0
+|match_MAG_SMO=1–0
+|match_MAG_ULC=2–1
+|match_MAG_UES=2–1
+|match_MAG_UCA=2–1
+|match_MAG_UCH=1–0
+|match_MAG_SWA=3–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_AUD=2–3
+|match_OHI_COL=0–0
+|match_OHI_EVE=2–1
+|match_OHI_FEB=2–1
+|match_OHI_GCT=1–0
+|match_OHI_DLS=4–1
+|match_OHI_MAG=1–0
+|match_OHI_PAL=0–1
+|match_OHI_RAN=2–2
+|match_OHI_USF=4–1
+|match_OHI_SLU=0–0
+|match_OHI_SMO=1–0
+|match_OHI_ULC=3–2
+|match_OHI_UES=0–1
+|match_OHI_UCA=1–3
+|match_OHI_UCH=2–1
+|match_OHI_SWA=0–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=3–2
+|match_PAL_COL=1–2
+|match_PAL_EVE=2–3
+|match_PAL_FEB=3–0
+|match_PAL_GCT=1–1
+|match_PAL_DLS=1–1
+|match_PAL_MAG=1–2
+|match_PAL_OHI=1–1
+|match_PAL_RAN=2–1
+|match_PAL_USF=1–1
+|match_PAL_SLU=1–0
+|match_PAL_SMO=4–0
+|match_PAL_ULC=3–2
+|match_PAL_UES=1–0
+|match_PAL_UCA=1–0
+|match_PAL_UCH=3–0
+|match_PAL_SWA=0–1
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=3–3
+|match_RAN_COL=1–3
+|match_RAN_EVE=1–1
+|match_RAN_FEB=5–2
+|match_RAN_GCT=1–2
+|match_RAN_DLS=0–1
+|match_RAN_MAG=0–1
+|match_RAN_OHI=2–2
+|match_RAN_PAL=3–1
+|match_RAN_USF=3–1
+|match_RAN_SLU=0–0
+|match_RAN_SMO=3–2
+|match_RAN_ULC=7–1
+|match_RAN_UES=3–2
+|match_RAN_UCA=2–0
+|match_RAN_UCH=1–1
+|match_RAN_SWA=1–1
+
+|name_USF=[[Unión San Felipe|San Felipe]]
+|match_USF_AUD=3–1
+|match_USF_COL=2–3
+|match_USF_EVE=1–2
+|match_USF_FEB=0–1
+|match_USF_GCT=6–3
+|match_USF_DLS=4–3
+|match_USF_MAG=1–1
+|match_USF_OHI=1–1
+|match_USF_PAL=2–1
+|match_USF_RAN=1–0
+|match_USF_SLU=3–1
+|match_USF_SMO=7–0
+|match_USF_ULC=2–3
+|match_USF_UES=0–2
+|match_USF_UCA=2–4
+|match_USF_UCH=1–2
+|match_USF_SWA=0–0
+
+|name_SLU=[[San Luis de Quillota|San Luis]]
+|match_SLU_AUD=1–0
+|match_SLU_COL=1–1
+|match_SLU_EVE=0–1
+|match_SLU_FEB=3–2
+|match_SLU_GCT=3–2
+|match_SLU_DLS=1–1
+|match_SLU_MAG=0–0
+|match_SLU_OHI=1–1
+|match_SLU_PAL=2–1
+|match_SLU_RAN=1–0
+|match_SLU_USF=3–1
+|match_SLU_SMO=1–1
+|match_SLU_ULC=0–1
+|match_SLU_UES=2–2
+|match_SLU_UCA=1–2
+|match_SLU_UCH=1–1
+|match_SLU_SWA=1–3
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_AUD=3–1
+|match_SMO_COL=1–1
+|match_SMO_EVE=1–3
+|match_SMO_FEB=2–0
+|match_SMO_GCT=2–2
+|match_SMO_DLS=0–0
+|match_SMO_MAG=0–3
+|match_SMO_OHI=1–1
+|match_SMO_PAL=1–0
+|match_SMO_RAN=1–2
+|match_SMO_USF=1–1
+|match_SMO_SLU=2–5
+|match_SMO_ULC=1–2
+|match_SMO_UES=5–1
+|match_SMO_UCA=0–7
+|match_SMO_UCH=1–2
+|match_SMO_SWA=0–2
+
+|name_ULC=[[Unión La Calera|La Calera]]
+|match_ULC_AUD=1–5
+|match_ULC_COL=1–3
+|match_ULC_EVE=2–3
+|match_ULC_FEB=1–1
+|match_ULC_GCT=1–1
+|match_ULC_DLS=1–0
+|match_ULC_MAG=3–2
+|match_ULC_OHI=2–0
+|match_ULC_PAL=1–2
+|match_ULC_RAN=4–3
+|match_ULC_USF=0–1
+|match_ULC_SLU=1–0
+|match_ULC_SMO=1–2
+|match_ULC_UES=0–0
+|match_ULC_UCA=0–0
+|match_ULC_UCH=2–3
+|match_ULC_SWA=2–0
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=2–0
+|match_UES_COL=1–2
+|match_UES_EVE=3–1
+|match_UES_FEB=3–2
+|match_UES_GCT=0–3
+|match_UES_DLS=0–1
+|match_UES_MAG=0–0
+|match_UES_OHI=2–3
+|match_UES_PAL=3–1
+|match_UES_RAN=0–1
+|match_UES_USF=3–2
+|match_UES_SLU=0–0
+|match_UES_SMO=3–1
+|match_UES_ULC=0–1
+|match_UES_UCA=1–3
+|match_UES_UCH=2–0
+|match_UES_SWA=1–3
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=1–1
+|match_UCA_COL=2–0
+|match_UCA_EVE=3–2
+|match_UCA_FEB=2–1
+|match_UCA_GCT=2–1
+|match_UCA_DLS=3–1
+|match_UCA_MAG=3–0
+|match_UCA_OHI=0–2
+|match_UCA_PAL=1–1
+|match_UCA_RAN=4–1
+|match_UCA_USF=4–0
+|match_UCA_SLU=2–0
+|match_UCA_SMO=3–2
+|match_UCA_ULC=2–0
+|match_UCA_UES=0–0
+|match_UCA_UCH=3–5
+|match_UCA_SWA=2–0
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_AUD=2–1
+|match_UCH_COL=2–0
+|match_UCH_EVE=4–2
+|match_UCH_FEB=2–0
+|match_UCH_GCT=1–0
+|match_UCH_DLS=1–1
+|match_UCH_MAG=4–2
+|match_UCH_OHI=6–1
+|match_UCH_PAL=1–3
+|match_UCH_RAN=6–2
+|match_UCH_USF=8–1
+|match_UCH_SLU=6–0
+|match_UCH_SMO=2–0
+|match_UCH_ULC=1–1
+|match_UCH_UES=3–2
+|match_UCH_UCA=1–1
+|match_UCH_SWA=1–2
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_AUD=1–0
+|match_SWA_COL=0–0
+|match_SWA_EVE=1–1
+|match_SWA_FEB=0–1
+|match_SWA_GCT=1–4
+|match_SWA_DLS=1–2
+|match_SWA_MAG=1–0
+|match_SWA_OHI=1–1
+|match_SWA_PAL=2–2
+|match_SWA_RAN=4–1
+|match_SWA_USF=1–0
+|match_SWA_SLU=1–1
+|match_SWA_SMO=2–1
+|match_SWA_ULC=2–1
+|match_SWA_UES=0–0
+|match_SWA_UCA=0–0
+|match_SWA_UCH=2–1
+
+|update=complete|source=
+}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[Felipe Bracamonte]]||[[Unión San Felipe]]||'''21'''
+|-
+||{{flagicon|CHI}} [[Carlos Campos Silva|Carlos Campos]]||[[Club Universidad de Chile|Universidad de Chile]]||'''21'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile66.html RSSSF Chile 1966]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1966 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1966 in South American football leagues|Chile]]
+[[Category:1966 in Chilean football|Prim]]

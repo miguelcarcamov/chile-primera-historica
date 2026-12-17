@@ -1,0 +1,134 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 12 May 1935 – 10 November 1935
+|image = Magallanes, As, 1935-06-07 (3).jpg 
+|caption = Magallanes, champions
+|champions=[[Deportes Magallanes|Magallanes]] (3rd title)
+|relegated=
+|matches=30
+|goals=165
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=[[:es:Guillermo Ogaz|Guillermo Ogaz]]<br />[[Aurelio Domínguez]]<br />(12 goals)
+|biggest_home_win= {{nowrap|[[Audax Italiano]] 6–0 [[Unión Española]]<br />(20 October)}}
+|biggest_away_win= 
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=95,231
+|average_attendance=3,283
+|prev_season=[[1934 Primera División de Chile|1934]]
+|next_season=[[1936 Primera División de Chile|1936]]
+}}
+The '''1935 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier's 3rd season. [[Deportes Magallanes|Magallanes]] were the champions, achieving thereby three consecutive titles and being the first ever Chilean team in do it.<ref>{{cite web |url =http://redgol.cl/2013/11/magallanes-a-80-anos-del-primer-campeon-de/ |title =Magallanes: a 80 años del primer campeón del fútbol profesional |publisher =Redgol.cl |access-date =1 November 2017 |archive-url =https://web.archive.org/web/20171115212542/https://redgol.cl/2013/11/magallanes-a-80-anos-del-primer-campeon-de/ |archive-date =15 November 2017 |url-status =dead }}</ref>
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SAN]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|1–3
+|3–3
+|3–5
+|7–2
+|2–1
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|4–5
+|bgcolor="#CCCCCC"|
+|2–5
+|3–7
+|2–2
+|3–2
+|-
+!<small>[[Colo-Colo]]</small>
+|4–5
+|0–2
+|bgcolor="#CCCCCC"|
+|2–1
+|4–3
+|2–3
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|1–3
+|3–2
+|1–3
+|bgcolor="#CCCCCC"|
+|5–2
+|3–1
+|-
+!<small>[[Santiago Morning|Santiago]]</small>
+|5–5
+|1–3
+|3–3
+|0–4
+|bgcolor="#CCCCCC"|
+|2–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|0–6
+|2–4
+|0–2
+|0–5
+|3–0
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+|use_goal_ratio=y
+
+|team1=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=BAD|name_BAD=[[Badminton F.C.|Badminton]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=UES|name_UES=[[Unión Española]]
+|team6=SMO|name_SMO=[[Santiago Morning|Santiago]]
+|win_MAG=7|draw_MAG=0|loss_MAG=3|gf_MAG=35|ga_MAG=19
+|win_AUD=6|draw_AUD=2|loss_AUD=2|gf_AUD=40|ga_AUD=28
+|win_BAD=5|draw_BAD=1|loss_BAD=4|gf_BAD=28|ga_BAD=28
+|win_COL=5|draw_COL=2|loss_COL=3|gf_COL=28|ga_COL=23
+|win_UES=2|draw_UES=1|loss_UES=7|gf_UES=14|ga_UES=29
+|win_SMO=0|draw_SMO=4|loss_SMO=6|gf_SMO=20|ga_SMO=38
+
+|adjust_points_AUD=-1|hth_AUD=1 point deducted
+|adjust_points_COL=-1|hth_COL=AUD
+|adjust_points_BAD=1|hth_BAD=1 bonus point awarded
+|adjust_points_UES=1|hth_UES=BAD
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=[https://www.rsssf.org/tablesc/chile35.html rsssf.com]
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1935 champions|[[Deportes Magallanes|Magallanes]]|3rd}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|Chile}} [[:es:Guillermo Ogaz|Guillermo Ogaz]]||[[Deportes Magallanes|Magallanes]]||'''12'''
+|-
+||{{flagicon|Chile}} [[Aurelio Domínguez]]||[[Colo-Colo]]||'''12'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile35.html RSSSF Chile 1935]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1935 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1935 in Chilean football|Primera]]
+[[Category:1935 in South American football leagues|Chile]]

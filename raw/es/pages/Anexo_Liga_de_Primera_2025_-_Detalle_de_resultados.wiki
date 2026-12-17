@@ -1,0 +1,3657 @@
+En este anexo se detallan los partidos del torneo de la [[Liga de Primera 2025]], detallados para cada una de las 30 fechas de la primera y segunda rueda.<ref>{{cita web|título=Fixture Campeonato Nacional 2025: calendario de partidos, resultados, equipos y formato|url=https://www.alairelibre.cl/noticias/deportes/futbol/campeonato-nacional/fixture-campeonato-nacional-2025-calendario-de-partidos-resultados/2025-01-24/115955.html}}</ref>
+
+== Detalle de partidos ==
+=== Primera rueda ===
+==== Fecha 1 ====
+{{Partido
+|fecha        = {{fecha|14|2|2025}}, 21:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 0:3''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|3}} [[Nicolás Johansen|Johansen]]<br>{{gol|84}} [[Matías Palavecino|Palavecino]]<br>{{gol|90+7}} [[Nahuel Donadell|Donadell]] 
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 6.879
+|refe         = [[Cristián Garay]] 
+|var          = Benjamin Saravia
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-coquimbo-unido-2025-02-14/
+}}
+----
+{{Partido
+|fecha        = {{fecha|15|2|2025}}, 18:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Bryan Carrasco|Carrasco]] {{gol|61|pen.}}<br>[[Pablo Parra|Parra]] {{gol|75|pen.}}
+|golesvisita  = {{gol|86|pen.}} [[Jorge Henríquez Neira|Henríquez]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 872
+|refe         = Reinerio Alvarado
+|var          = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/palestino-cobresal-2025-02-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|15|2|2025}}, 18:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]] {{refn|group=n.|name=EstadioOHI|O'Higgins no podrá utilizar el [[Estadio El Teniente]] de [[Rancagua]] hasta el mes de octubre, por lo que hará de local en San Fernando la mayor parte del año.<ref>{{cita web|título=O'Higgins confirmó localía en San Fernando durante indisponibilidad de El Teniente|url=https://cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-confirmo-localia-en-san-fernando-durante-indisponibilidad-de/2025-01-09/223458.html|fecha=9 de enero de 2025|fechaacceso=14 de febrero de 2025|sitioweb=Al Aire Libre}}</ref>}}
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 1.351
+|refe         = Juan Lara
+|var          = Matías Assadi 
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-huachipato-2025-02-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|15|2|2025}}, 20:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 5:0''' (0:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Javier Altamirano|Altamirano]] {{gol|48}}<br>[[Lucas Di Yorio|Di Yorio]] {{gol|51||68}}<br>[[Leandro Miguel Fernández|L. Fernández]] {{gol|63}}<br>[[Nicolás Guerra|Guerra]] {{gol|89}}
+|golesvisita  = 
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]] 
+|asistencia   = 35.345
+|refe         = Nicolás Millas
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-%c3%b1ublense-2025-02-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|2|2025}}, 12:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 1:3''' (0:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Sebastián Gallegos|Gallegos]] {{gol|79}}
+|golesvisita  = {{gol|33}} [[Vicente Pizarro|Pizarro]]<br>{{gol|72}} [[Sebastián Vegas|Vegas]]<br>{{gol|80}} [[Javier Correa|Correa]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 9.936
+|refe         = Fernando Vejar
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-colo-colo-2025-02-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|2|2025}}, 20:30
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Nelson Da Silva|Da Silva]] {{gol|90+2}}
+|golesvisita  = {{gol|15}} [[Nicolás Baeza|Baeza]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 3.000
+|refe         = Diego Flores
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-everton-2025-02-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|2|2025}}, 18:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 3:1''' (2:1)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Clemente Montes|Montes]] {{gol|7||24}}<br>[[Diego Valencia|Valencia]] {{gol|80|pen.}}
+|golesvisita  = {{gol|33|pen.}} [[Lautaro Palacios|Palacios]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 6.499
+|refe         = Felipe González Alveal
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-audax-italiano-2025-02-17/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|2|2025}}, 20:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 4:0''' (2:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Erik de los Santos|de los Santos]] {{gol|40}}<br>[[Cristian Insaurralde|Insaurralde]] {{gol|43}}<br>[[Sebastián Sáez|Sáez]] {{gol|55}}<br>[[Christopher Díaz|Díaz]] {{gol|67}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = Sin {{refn|group=n.|name=CastigoCalera|Unión La Calera no recibió hinchas en este encuentro, jugándose a puertas cerradas, debido a un castigo a raíz de un incidente ocurrido en el último encuentro del equipo en el torneo 2024.<ref>{{cita web|título=Liga de Primera tendrá su primer partido que se jugará sin público: Por un castigo de 2024|url=https://redgol.cl/campeonato-nacional/liga-de-primera-2025-primer-partido-sin-publico-por-castigo-de-2024|fecha=12 de febrero de 2025|fechaacceso=18 de febrero de 2025|sitioweb=Al Aire Libre}}</ref>}}
+|refe         = Nicolás Gamboa
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-uni%c3%b3n-espa%c3%b1ola-2025-02-17/
+}}
+
+==== Fecha 2 ====
+{{Partido
+|fecha        = {{fecha|21|2|2025}}, 18:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 4:2''' (2:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Michael Fuentes|Fuentes]] {{gol|2}}<br>[[Esteban Matus|Matus]] {{gol|35}}<br>[[Luis Riveros Valenzuela|Riveros]] {{gol|54}}<br>[[Daniel Castillo Lavín|Castillo]] {{gol|70|a.g.}}
+|golesvisita  = {{gol|72}} [[Enzo Hoyos|Hoyos]]<br>{{gol|79}} [[Álvaro Ramos (futbolista)|Ramos]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 1.767
+|refe         = Mathías Riquelme
+|var          = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-deportes-iquique-2025-02-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|2|2025}}, 18:00
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = [[Clásico de colonias#Unión Española contra Palestino|0:3]]''' (0:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = 
+|golesvisita  = {{gol|42||83||88}} [[Joe Abrigo|Abrigo]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 2.151
+|refe         = Fernando Vejar
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-palestino-2025-02-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|2|2025}}, 18:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Nicolás Johansen|Johansen]] {{gol|82}}
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 8.712
+|refe         = Reinerio Alvarado
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-universidad-cat%c3%b3lica-2025-02-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|2|2025}}, 20:30
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Gabriel Graciani|Graciani]] {{gol|83}}
+|golesvisita  = {{gol|65}} [[Daniel Castro Santibáñez|Castro]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 4.174
+|refe         = Héctor Jona
+|var          = Rodrigo Rivera
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-deportes-limache-2025-02-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|2|2025}}, 12:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 4:0''' (3:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Lionel Altamirano|Altamirano]] {{gol|30||52}}<br>[[Mario Briceño|Briceño]] {{gol|39}}<br>[[Carlos Villanueva Rolland|Villanueva]] {{gol|44}}
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.775
+|refe         = Manuel Vergara
+|var          = Benjamín Saravia
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-everton-2025-02-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|2|2025}}, 18:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 3:1''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Lucas Alarcón|Alarcón]] {{gol|36|a.g.}}<br>[[Diego Coelho|Coelho]] {{gol|69}}<br>[[César Munder|Munder]] {{gol|86}}
+|golesvisita  = {{gol|78}} [[Nicolás Agustín Ferreyra|Ferreyra]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 272
+|refe         = Nicolás Millas
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-deportes-la-serena-2025-02-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|2|2025}}, 20:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Nicolás Guerra|Guerra]] {{gol|2}}
+|golesvisita  = 
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]] 
+|asistencia   = 40.167
+|refe         = Diego Flores
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-uni%c3%b3n-la-calera-2025-02-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|2|2025}}, 20:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 0:1''' (0:0) 
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = 
+|golesvisita  = {{gol|67}} [[Bryan Rabello|Rabello]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 36.545
+|refe         = Rodrigo Carvajal
+|var          = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-ohiggins-2025-02-24/
+}}
+
+==== Fecha 3 ====
+{{Partido
+|fecha        = {{fecha|28|2|2025}}, 20:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 1:2''' (1:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Felipe Fritz|Fritz]] {{gol|39}}
+|golesvisita  = {{gol|22}} [[Bruno Cabrera|B. Cabrera]]<br>{{gol|57}} [[Sebastián Cabrera|S. Cabrera]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.282
+|refe         = Benjamín Saravia
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-coquimbo-unido-2025-02-28/
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|3|2025}}, 12:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Manuel Rivera Zúñiga|Rivera]] {{gol|90+2}}
+|golesvisita  = 
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 2.944
+|refe         = Juan Lara
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-uni%c3%b3n-espa%c3%b1ola-2025-03-01/
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|3|2025}}, 18:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Eduard Bello|Bello]] {{gol|40}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 7.825
+|refe         = Gastón Philippe
+|var          = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-deportes-iquique-2025-03-01/
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|3|2025}}, 18:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = [[Clásico de colonias#Audax Italiano contra Palestino|0:2]]''' (0:1)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = 
+|golesvisita  = {{gol|31}} [[Leonardo Valencia (futbolista)|Valencia]] <br> {{gol|90+10}} [[Nicolás Orellana|Orellana]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 2.136
+|refe         = Nicolás Millas
+|var          = Héctor Jona
+|reporte      = https://www.campeonatochileno.cl/match/palestino-audax-italiano-2025-03-01/
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|3|2025}}, 20:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 1:2''' (1:2)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Juan Ignacio Ramírez|Ramírez]] {{gol|40|pen.}}
+|golesvisita  = {{gol|32}} [[Lucas Molina Canto|Molina]] <br> {{gol|45+2}} [[Pedro Sánchez Torrealba|Sánchez]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 5.876
+|refe         = Franco Jiménez
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/everton-%c3%b1ublense-2025-03-01/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|3|2025}}, 12:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Rafael Caroca|Caroca]] {{gol|85}} <br> [[Mario Briceño|Briceño]] {{gol|90+9}}
+|golesvisita  = {{gol|59|pen.}} [[Claudio Aquino|Aquino]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 5.199
+|refe         = Felipe González Alveal
+|var          = Rodrigo Rivera
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-colo-colo-2025-03-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|3|2025}}, 18:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Diego Coelho|Coelho]] {{gol|58}} <br> [[César Yanis|Yanis]] {{gol|82}}
+|golesvisita  = {{gol|71}} [[Lucas Di Yorio|Di Yorio]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 2.436
+|refe         = José Cabero
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-universidad-de-chile-2025-03-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|3|2025}}, 20:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 2:2''' (1:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Cristian Insaurralde|Insaurralde]] {{gol|6}} <br> [[Juan Méndez (futbolista)|Méndez]] {{gol|74}}
+|golesvisita  = {{gol|13}} [[Bryan Rabello|Rabello]] <br> {{gol|66}} [[Juan Ignacio Díaz|Díaz]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.861
+|refe         = Francisco Gilabert
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-ohiggins-2025-03-02/
+}}
+
+==== Fecha 4 ====
+{{Partido
+|fecha        = {{fecha|7|3|2025}}, 20:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Sebastián Sáez|Sáez]] {{gol|88}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.773
+|refe         = Miguel Araos
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-huachipato-2025-03-07/
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|3|2025}}, 18:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Lorenzo Reyes|Reyes]] {{gol|90+7}}
+|golesvisita  = {{gol|46}} [[Fernando Zuqui|Zuqui]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 6.492
+|refe         = José Cabero
+|var          = Benjamín Saravia
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-universidad-cat%c3%b3lica-2025-03-08/
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|3|2025}}, 20:30
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 3:1''' (0:1)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Nicolás Orellana|Orellana]] {{gol|48}}<br>[[Leonardo Valencia (futbolista)|Valencia]] {{gol|62}}<br>[[Esteban Matus|Matus]] {{gol|90+6}}
+|golesvisita  = {{gol|5}} [[Alfonso Parot|Parot]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 2.282
+|refe         = [[Piero Maza]]
+|var          = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-deportes-limache-2025-03-08/
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|3|2025}}, 20:30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 1:3''' (1:2)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Bryan Soto|Soto]] {{gol|16}}
+|golesvisita  = {{gol|9}} [[Jonathan Benítez|Benítez]]<br>{{gol|31}} [[Joe Abrigo|Abrigo]]<br>{{gol|79}} [[Gonzalo Tapia Pérez|Tapia]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 8.188
+|refe         = [[Cristián Garay]]
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-palestino-2025-03-08/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|3|2025}}, 12:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Francisco Salinas Concha|Salinas]] {{gol|60}}
+|golesvisita  = {{gol|75}} [[Cristopher Barrera|Barrera]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 6.521
+|refe         = Diego Flores
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-cobresal-2025-03-09/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|3|2025}}, 18:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Esteban Calderón González|Calderón]] {{gol|85}}
+|golesvisita  = {{gol|45+2}} [[Eleoterio Jhonatan|Jhonatan]]
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 2.757
+|refe         = Mathías Riquelme
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-deportes-la-serena-2025-03-09/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|3|2025}}, 20:30
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Lucas Cepeda|Cepeda]] {{gol|43|pen.|||73}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 34.450
+|refe         = Manuel Vergara
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-everton-2025-03-09/
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2025}}, 15:00 {{refn|group=n.|name=UEUCH|El partido estaba originalmente pactado para jugarse el 10 de marzo de 2025 a las 20:00 horas en el Estadio Santa Laura, pero fue suspendido debido al mal estado de la cancha y la imposibilidad de encontrar otro recinto deportivo a tiempo por parte del equipo local.<ref>{{cita web|título=Se confirmó la suspensión del duelo entre Unión Española y Universidad de Chile|url=https://www.espn.cl/futbol/chile/nota/_/id/14885337/confirmo-suspension-duelo-entre-union-espanola-universidad-de-chile|fecha=7 de marzo de 2025|fechaacceso=10 de marzo de 2025|sitioweb=ESPN.cl}}</ref>}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 0:2''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = 
+|golesvisita  = {{gol|25}} [[Matías Sepúlveda|Sepúlveda]]<br>{{gol|90+5}} [[Lucas Assadi|Assadi]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 6.615
+|refe         = Felipe Gonzalez
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-universidad-de-chile-2025-07-05/
+}}
+
+==== Fecha 5 ====
+{{Partido
+|fecha        = {{fecha|14|3|2025}}, 18:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Nicolás Orellana|Orellana]] {{gol|55}}
+|golesvisita  = {{gol|39}} [[Lucas Di Yorio|Di Yorio]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 6.816
+|refe         = Gastón Philippe
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-universidad-de-chile-2025-03-14/
+}}
+----
+{{Partido
+|fecha        = {{fecha|14|3|2025}}, 20:30
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 2:3''' (2:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Abel Francisco Romero|Romero]] {{gol|4}}<br>[[Daniel Castro Santibáñez|Castro]] {{gol|45+3}}
+|golesvisita  = {{gol|60||89|pen.}} [[Lionel Altamirano|Altamirano]]<br>{{gol|65}} [[Claudio Torres|Torres]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.610
+|refe         = Reinerio Alvarado
+|var          = Benjamín Saravia
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-huachipato-2025-03-14/
+}}
+----
+{{Partido
+|fecha        = {{fecha|15|3|2025}}, 20:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 5.458
+|refe         = Benjamín Saravia
+|var          = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/everton-coquimbo-unido-2025-03-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|3|2025}}, 12:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Sebastián Gallegos|Gallegos]] {{gol|49}}
+|golesvisita  = 
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 3.609
+|refe         = Claudio Díaz
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-uni%c3%b3n-la-calera-2025-03-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|3|2025}}, 18:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Junior Marabel|Marabel]] {{gol|43}}<br>[[Antonio Ceza|Ceza]] {{gol|86}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 2.957
+|refe         = Francisco Gilabert
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/palestino-%c3%b1ublense-2025-03-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|3|2025}}, 18:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 347
+|refe         = Cristián Galaz
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-ohiggins-2025-03-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|3|2025}}, 20:30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    =  0:4''' (0:0) {{refn|group="n."|name=IQUIUE|El encuentro fue suspendido a los 70 minutos por invasión de los hinchas de Deportes Iquique a la cancha, cuando Unión Española ganaba por 4-0. Finalmente, la ANFP dió por terminado el partido y con victoria para el equipo hispano, por ese resultado mencionado. Además, el equipo iquiqueño fué sancionado, con jugar 3 partidos de local sin público}}
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = 
+|golesvisita  = {{gol|46}} [[Ignacio Jeraldino|Jeraldino]]<br>{{gol|50}} [[Rodrigo Vásquez|Vásquez]]<br>{{gol|55}} [[Ariel Uribe|Uribe]]<br>{{gol|65}} [[Pablo Aránguiz|Aránguiz]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 8.711
+|refe         = Franco Jiménez
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-uni%c3%b3n-espa%c3%b1ola-2025-03-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|7|2025}}, 15:00 {{refn|group=n.|name=UCCCO|El partido estaba originalmente pactado para jugarse el 15 de marzo, pero fue suspendido debido a la dificultad en encontrar un estadio para jugar el encuentro por parte del equipo local. Será reprogramado.<ref>{{cita web|título=Se suspendió el partido entre Universidad Católica y Colo Colo: ¿cuándo se juega |url=https://www.espn.cl/futbol/chile/nota/_/id/14898799/partidos-universidad-catolica-colo-colo-suspendido-cuando-se-juega|fecha=10 de marzo de 2025|fechaacceso=16 de marzo de 2025|sitioweb=ESPN.cl}}</ref>}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = [[Clásico Colo-Colo - Universidad Católica|2:0]]''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Daniel González Orellana|González]] {{gol|70}}<br>[[Diego Corral|Corral]] {{gol|90+5}}
+|golesvisita  = 
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]] 
+|asistencia   = 12.807
+|refe         = Mathias Riquelme
+|var          = Gaston Philippe
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-colo-colo-2025-03-15/
+}}
+
+==== Fecha 6 ====
+{{Partido
+|fecha        = {{fecha|27|3|2025}}, 18:15
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Alexander Oroz|Oroz]] {{gol|64}}
+|golesvisita  = {{gol|24}} [[Junior Marabel|Marabel]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 27.121
+|refe         = Felipe González Alveal
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-palestino-2025-03-27/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|3|2025}}, 20:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]] 
+|goleslocal   = [[Rodrigo Piñeiro|Piñeiro]] {{gol|21}} <br> [[Alan Medina Silva|Medina]] {{gol|88}}
+|golesvisita  = 
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 7.414
+|refe         = Fernando Vejar
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/everton-universidad-de-chile-2025-03-27/
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|3|2025}}, 18:15
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 1:2''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Pablo Aránguiz|Aránguiz]] {{gol|77}}
+|golesvisita  = {{gol|15}} [[Fernando Zampedri|Zampedri]] <br> {{gol|54}} [[Eduard Bello|Bello]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad       = [[Nuñoa]]
+|asistencia   = 7.406
+|refe         = José Cabero
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-universidad-cat%c3%b3lica-2025-03-28/
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|3|2025}}, 20:30
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 1:1''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Federico Mateos|Mateos]] {{gol|18}}
+|golesvisita  = {{gol|77}} [[Misael Dávila|Dávila]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 4.313
+|refe         = Miguel Araos
+|var          = Manuel Vergara
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-deportes-iquique-2025-03-28/
+}}
+----
+{{Partido
+|fecha        = {{fecha|29|3|2025}}, 18:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 3:1''' (2:0)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]] 
+|goleslocal   = [[Joaquín Montecinos|Montecinos]] {{gol|28}} <br> [[Juan Leiva|Leiva]] {{gol|44}} <br> [[Matías Lugo|Lugo]] {{gol|90+3}}
+|golesvisita  = {{gol|80}} [[Daniel Castro Santibáñez|Castro]]
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 1.985
+|refe         = Francisco Gilabert
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-deportes-limache-2025-03-29/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|3|2025}}, 12:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 3:1''' (1:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Lionel Altamirano|Altamirano]] {{gol|11|pen.}} <br> [[Mario Briceño|Briceño]] {{gol|66}} <br> [[Claudio Torres|Torres]] {{gol|90+1}}
+|golesvisita  = {{gol|6}} [[Jeisson Vargas|Vargas]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.747
+|refe         = [[Piero Maza]]
+|var          = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-deportes-la-serena-2025-03-30/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|3|2025}}, 18:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 2:1''' (1:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Francisco Salinas Concha|Salinas]] {{gol|5}} <br> [[Nicolás Johansen|Johansen]] {{gol|90+2|pen.}}
+|golesvisita  = {{gol|90+6}} [[Paolo Guajardo|Guajardo]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 5.437
+|refe         = Héctor Jona
+|var          = [[Cristián Garay]]
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-audax-italiano-2025-03-30/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|3|2025}}, 20:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Sebastián Sáez|Sáez]] {{gol|72||81}}
+|golesvisita  = {{gol|56}} [[Diego Coelho|Coelho]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.015
+|refe         = Fabián Reyes
+|var          = Jorge Oses
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-cobresal-2025-03-30/
+}}
+
+==== Fecha 7 ====
+{{Partido
+|fecha        = {{fecha|12|4|2025}}, 12:30
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]] 
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 5.071
+|refe         = José Cabero
+|var          = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-huachipato-2025-04-12/
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|4|2025}}, 15:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 1:1''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Diego Céspedes|Céspedes]] {{gol|19}}
+|golesvisita  = {{gol|45+5}} [[Juan Francisco Rossel|Rossel]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 736
+|refe         = Diego Flores
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-universidad-cat%c3%b3lica-2025-04-12/
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|4|2025}}, 20:30
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Leonardo Valencia (futbolista)|Valencia]] {{gol|11|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 2.065
+|refe         = Nicolás Millas
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-ohiggins-2025-04-12/
+}}
+----
+{{Partido
+|fecha        = {{fecha|13|4|2025}}, 12:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 2:1''' (1:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Jeisson Vargas|Vargas]] {{gol|45+6|pen.}}<br>[[Sebastián Gallegos|Gallegos]] {{gol|64}}
+|golesvisita  = {{gol|37}} [[Joaquín Moya Fuentes|Moya]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 3.932
+|refe         = Nicolás Gamboa
+|var          = José Cabero
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-everton-2025-04-13/
+}}
+----
+{{Partido
+|fecha        = {{fecha|14|4|2025}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Junior Marabel|Marabel]] {{gol|84}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 800
+|refe         = Benjamín Saravia
+|var          = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/palestino-uni%c3%b3n-la-calera-2025-04-14/
+}}
+----
+{{Partido
+|fecha        = {{fecha|14|4|2025}}, 18:00
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 3:0''' (2:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Gabriel Norambuena|Norambuena]] {{gol|26}}<br>[[Pablo Aránguiz|Aránguiz]] {{gol|29}}<br>[[Matías Suárez|Suárez]] {{gol|87|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 934
+|refe         = Franco Jiménez
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-%c3%b1ublense-2025-04-14/
+}}
+----
+{{Partido
+|fecha        = {{fecha|14|4|2025}}, 20:30
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Nelson Da Silva|Da Silva]] {{gol|67}}<br>[[Daniel Castro Santibáñez|Castro]] {{gol|90+5}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.159
+|refe         = Manuel Vergara
+|var          = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-deportes-iquique-2025-04-14/
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|7|2025}}, 15:00 {{refn|group=n.|name=UCHCCO|El partido estaba originalmente pactado para jugarse el 13 de abril, pero fue suspendido debido a la muerte de dos hinchas de Colo-Colo, el jueves 10 de abril durante el partido frente a Fortaleza en el Estadio Monumental por Copa Libertadores de América. La ANFP informó que será reprogramado.<ref>{{cita web|título=País anti fútbol: La U vs Colo Colo en el Nacional es el tercer clásico que se suspende en tres meses|url=https://redgol.cl/campeonato-nacional/el-colo-colo-vs-u-de-chile-es-el-tercer-clasico-que-se-suspende-en-el-ano|fecha=11 de abril de 2025|fechaacceso=12 de abril de 2025|sitioweb=redgol.cl}}</ref>}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = [[Clásico del fútbol chileno|2:1]]''' (1:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Charles Aránguiz|Aránguiz]] {{gol|33|pen.|||56|pen.}}
+|golesvisita  = {{gol|39|pen.}} [[Claudio Aquino|Aquino]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]] 
+|asistencia   = 45.000
+|refe         = [[Piero Maza]]
+|var          = Cristian Garay
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-colo-colo-2025-04-13/
+}}
+
+==== Fecha 8 ====
+{{Partido
+|fecha        = {{fecha|17|4|2025}}, 20:00
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 3:1''' (2:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]] 
+|goleslocal   = [[Israel Poblete|Poblete]] {{gol|9}}<br>[[Charles Aranguiz|Aranguiz]] {{gol|45+2|pen.}}<br>[[Rodrigo Contreras|Contreras]] {{gol|81}}
+|golesvisita  = {{gol|62}} [[Ángelo Henríquez|Henríquez]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]] 
+|asistencia   = 32.752
+|refe         = [[Cristián Garay]]
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-deportes-la-serena-2025-04-17/
+}}
+----
+{{Partido
+|fecha        = {{fecha|18|4|2025}}, 18:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = [[Clásico de colonias#Audax Italiano contra Unión Española|2:0]]''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Luis Riveros Valenzuela|Riveros]] {{gol|51}}<br>[[Alexis González (futbolista)|A. González]] {{gol|90+8}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 3.221
+|refe         = [[Piero Maza]]
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-uni%c3%b3n-espa%c3%b1ola-2025-04-18/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|4|2025}}, 15:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]] 
+|goleslocal   = 
+|golesvisita  = {{gol|20}} [[Jorge Henríquez Neira|Henríquez]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 1.983
+|refe         = Dione Rissios
+|var          = Benjamín Saravia
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-cobresal-2025-04-19/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|4|2025}}, 17:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]] 
+|goleslocal   = [[Fernando Zampedri|Zampedri]] {{gol|88|pen.}} <br> [[Jader Gentil|Jader]] {{gol|90+5}}
+|golesvisita  = {{gol|20|a.g.}} [[Daniel González Orellana|D. González]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]] 
+|asistencia   = 6.518
+|refe         = Rodrigo Carvajal
+|var          = José Cabero
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-deportes-limache-2025-04-19/
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|4|2025}}, 12:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 1:1''' (1:1)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Juan Ignacio Ramírez|Ramírez]] {{gol|7|pen.}}
+|golesvisita  = {{gol|45+3}} [[Ignacio Mesías|Mesías]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 5.482
+|refe         = Mathías Riquelme
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/everton-uni%c3%b3n-la-calera-2025-04-20/
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|4|2025}}, 15:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Cristian Morales Pérez|Morales]] {{gol|65}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 2.043
+|refe         = Franco Jiménez
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-palestino-2025-04-20/
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|4|2025}}, 20:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   =
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 4.153
+|refe         = Nicolás Gamboa
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-coquimbo-unido-2025-04-20/
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|6|2025}}, 20:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 2:2''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Enric Saborit|Saborit]] {{gol|36}}<br>[[Arturo Vidal|Vidal]] {{gol|56|a.g.}}
+|golesvisita  = {{gol|53}} [[Javier Correa|Correa]]<br>{{gol|59}} [[Alexander Oroz|Oroz]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = Sin {{refn|group=n.|name=CastigoIQQ}}
+|refe         = José Cabero
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-colo-colo-2025-06-12/
+}}
+
+==== Fecha 9 ====
+{{Partido
+|fecha        = {{fecha|25|4|2025}}, 18:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Sebastián Sáez|Sáez]] {{gol|3}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.877
+|refe         = Franco Jimenez
+|var          = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-audax-italiano-2025-04-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|4|2025}}, 18:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Patricio Rubio|Rubio]] {{gol|48}} <br> [[Gonzalo Sosa|Sosa]] {{gol|90+2}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 3.472
+|refe         = Cristián Galaz
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-deportes-la-serena-2025-04-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|4|2025}}, 20:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 6:0''' (3:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Fernando Zampedri|Zampedri]] {{gol|13||45}} <br> [[Clemente Montes|Montes]] {{gol|33||79}} <br> [[Jader Gentil|Jader]] {{gol|56}} <br> [[Eugenio Mena|Mena]] {{gol|87}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 6.541
+|refe         = Juan Lara
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-everton-2025-04-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|4|2025}}, 14:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 3:1''' (2:0)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]] 
+|goleslocal   = [[Diego Coelho|Coelho]] {{gol|5}} <br> [[Cristian Toro Castañeda|Toro]] {{gol|23}} <br> [[Jorge Henríquez Neira|Henríquez]] {{gol|59}}
+|golesvisita  = {{gol|86}} [[Daniel Castro Santibáñez|Castro]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 374
+|refe         = Benjamín Saravia
+|var          = [[Cristián Garay]]
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-deportes-limache-2025-04-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|4|2025}}, 16:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 2:0''' (2:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Marcos Bolados|Bolados]] {{gol|13||43}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 17.756
+|refe         = José Cabero
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-coquimbo-unido-2025-04-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|4|2025}}, 12:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 2:2''' (2:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Leandro Benegas|Benegas]] {{gol|18}} <br> [[Esteban Calderón González|Calderón]] {{gol|39}}
+|golesvisita  = {{gol|58}} [[Álvaro Ramos (futbolista)|Ramos]] <br> {{gol|73}} [[Steffan Pino|Pino]]
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 2.461
+|refe         = [[Piero Maza]]
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-deportes-iquique-2025-04-27/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|4|2025}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 2:3''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]] 
+|goleslocal   = [[Gonzalo Tapia Pérez|Tapia]] {{gol|69}} <br> [[Junior Marabel|Marabel]] {{gol|90+8|pen.}}
+|golesvisita  = {{gol|13|pen.}} [[Charles Aránguiz|C. Aránguiz]] <br> {{gol|65}} [[Leandro Miguel Fernández|L. Fernández]] <br> {{gol|90}} [[Rodrigo Contreras|Contreras]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 3.647
+|refe         = Diego Flores
+|var          = Franco Jiménez
+|reporte      = https://www.campeonatochileno.cl/match/palestino-universidad-de-chile-2025-04-27/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|4|2025}}, 20:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 2:1''' (2:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]] 
+|goleslocal   = [[Mario Briceño|Briceño]] {{gol|19}} <br> [[Jimmy Martínez|J. Martínez]] {{gol|32}}
+|golesvisita  = {{gol|45+6|pen.}} [[Pablo Aránguiz|P. Aránguiz]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 3.207 
+|refe         = Nicolás Gamboa
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-uni%c3%b3n-espa%c3%b1ola-2025-04-27/
+}}
+
+==== Fecha 10 ====
+{{Partido
+|fecha        = {{fecha|2|5|2025}}, 16:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Daniel Castro Santibáñez|Castro]] {{gol|34}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 3.157 
+|refe         = [[Cristián Garay]]
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-colo-colo-2025-05-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|5|2025}}, 20:30
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = 
+|golesvisita  = {{gol|45+2}} [[César Munder|Munder]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 1.661 
+|refe         = Miguel Araos
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-cobresal-2025-05-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|5|2025}}, 12:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 1:2''' (1:2)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Álvaro Madrid|Madrid]] {{gol|45+2}}
+|golesvisita  = {{gol|11}} [[Joe Abrigo|Abrigo]]<br> {{gol|23}} [[Junior Marabel|Marabel]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 4.537
+|refe         = Héctor Jona
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/everton-palestino-2025-05-03/
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|5|2025}}, 16:00
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = [[Clásico Universitario|1:0]]''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Rodrigo Contreras|Contreras]] {{gol|90+7}}
+|golesvisita  = 
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad       = [[Nuñoa]]
+|asistencia   = 43.850
+|refe         = Franco Jiménez
+|var          = Benjamín Saravia
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-universidad-cat%c3%b3lica-2025-05-03/
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|5|2025}}, 18:30
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]] 
+|goleslocal   = [[Cecilio Waterman|Waterman]] {{gol|52}}<br>[[Bruno Cabrera|B. Cabrera]] {{gol|75}}
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 5.472
+|refe         = Dione Rissios
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-ohiggins-2025-05-03/
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|5|2025}}, 15:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 3:0''' (1:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]] 
+|goleslocal   = [[Álvaro Ramos (futbolista)|Ramos]] {{gol|14}}<br>[[Enric Saborit|Saborit]] {{gol|77}}<br>[[Misael Dávila|Dávila]] {{gol|84}}
+|golesvisita  = 
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = Sin {{refn|group=n.|name=CastigoIQQ|El partido se jugó sin público debido a un castigo del Tribunal de Disciplina de tres partidos sin público para Deportes Iquique por la invasión de hinchas ocurrido ante Unión Española por la fecha 5.<ref>{{cita web|título=Iquique recibe severo castigo del Tribunal de Disciplina por invasión de hinchas|url=https://redgol.cl/campeonato-nacional/iquique-recibe-severo-castigo-del-tribunal-de-disciplina-por-invasion-de-hinchas|fecha=28 de marzo de 2025|fechaacceso=4 de mayo de 2025|sitioweb=redgol.cl}}</ref>}}
+|refe         = Claudio Díaz
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-huachipato-2025-05-04/
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|5|2025}}, 17:30
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 2:1''' (1:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]  
+|goleslocal   = [[Leonardo Valencia (futbolista)|Valencia]] {{gol|21|pen.}}<br>[[Germán Guiffrey|Guiffrey]] {{gol|90+6}}
+|golesvisita  = {{gol|8}} [[Jeisson Vargas|Vargas]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 2.262 
+|refe         = Felipe González Alveal
+|var          = José Cabero
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-deportes-la-serena-2025-05-04/
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|5|2025}}, 20:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]] 
+|goleslocal   = [[Gonzalo Sosa|Sosa]] {{gol|90+10|pen.}}
+|golesvisita  = {{gol|76}} [[Sebastián Sáez|Sáez]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 4.651 
+|refe         = Nicolás Millas
+|var          = [[Cristián Garay]]
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-uni%c3%b3n-la-calera-2025-05-04/
+}}
+
+==== Fecha 11 ====
+{{Partido
+|fecha        = {{fecha|16|5|2025}}, 20:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|79}} [[Cecilio Waterman|Waterman]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.953
+|refe         = Mathías Riquelme
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-coquimbo-unido-2025-05-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|5|2025}}, 15:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = 
+|golesvisita  = [[Lautaro Palacios|Palacios]] {{gol|45+3}}
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 332 
+|refe         = Matías Assadi
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-audax-italiano-2025-05-17/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|5|2025}}, 17:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Bryan Rabello|Rabello]] {{gol|6|pen.|62}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 3.552
+|refe         = José Cabero
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-universidad-cat%c3%b3lica-2025-05-17/
+}}
+----
+{{Partido
+|fecha        = {{fecha|18|5|2025}}, 15:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]] 
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = 
+|golesvisita  = [[Junior Arias|Arias]] {{gol|59}}
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 1.839 
+ |refe        = Benjamín Saravia
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-palestino-2025-05-18/
+}}
+----
+{{Partido
+|fecha        = {{fecha|18|5|2025}}, 18:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]] 
+|resultado    = 5:1''' (5:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]] 
+|goleslocal   = [[Rodrigo Contreras|Contreras]] {{gol|10||23}} <br> [[Javier Altamirano|Altamirano]] {{gol|20}} <br> [[Fabián Hormazábal|Hormazábal]] {{gol|36}} <br> [[Leandro Miguel Fernández|L. Fernández]] {{gol|45}} 
+|golesvisita  = {{gol|48}} [[Cris Martínez|C. Martínez]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad       = [[Nuñoa]]
+|asistencia   = 33.117
+|refe         = Claudio Díaz
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-huachipato-2025-05-18/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|5|2025}}, 15:00
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 0:3''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = 
+|golesvisita  = {{gol|48}} [[Matías Campos López|Campos]]<br>{{gol|59}} [[Ramiro González Hernández|González]]<br>{{gol|88}} [[Emiliano Ramos|Ramos]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 1.361
+|refe         = Diego Flores
+|var          = Benjamín Saravia
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-everton-2025-05-19/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|5|2025}}, 18:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 2:2''' (1:2)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Claudio Aquino|Aquino]] {{gol|45+4}}<br>[[Javier Correa|Correa]] {{gol|70}}
+|golesvisita  = {{gol|7|pen.}} [[Gonzalo Sosa|Sosa]]<br>{{gol|16}} [[Matías Plaza|Plaza]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 16.965
+|refe         = Gastón Philippe
+|var          = [[Cristián Garay]]
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-%c3%b1ublense-2025-05-19/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|5|2025}}, 20:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 2:1''' (1:1)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Andrés Zanini|Zanini]] {{gol|43}}<br>[[Ángelo Henríquez|Henríquez]] {{gol|90}}
+|golesvisita  = {{gol|28}} [[Steffan Pino|Pino]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 2.574 
+|refe         = Francisco Gilabert
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-deportes-iquique-2025-05-19/
+}}
+
+==== Fecha 12 ====
+{{Partido
+|fecha        = {{fecha|23|5|2025}}, 18:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Brian Torrealba|Torrealba]] {{gol|23}}<br>[[Luis Guerra|Guerra]] {{gol|89}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 4.211
+|refe         = Mathías Riquelme
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-universidad-de-chile-2025-05-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|5|2025}}, 15:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 2:2''' (0:2)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Cristian Palacios|Palacios]] {{gol|81}}<br>[[Vicente Fernández Godoy|Fernández]] {{gol|90|a.g.}}
+|golesvisita  = {{gol|13}} [[Jorge Henríquez Neira|Henríquez]]<br>{{gol|45+6|pen.}} [[Diego Coelho|Coelho]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 3.770
+|refe         = Fabián Reyes
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/everton-cobresal-2025-05-24/
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|5|2025}}, 17:30
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 4:1''' (3:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Javier Correa|Correa]] {{gol|7}}<br>[[Vicente Pizarro|Pizarro]] {{gol|21}}<br>[[Arturo Vidal|Vidal]] {{gol|25|pen.}}<br>[[Claudio Aquino|Aquino]] {{gol|58|pen.}}
+|golesvisita  = {{gol|3|a.g.}} [[Daniel Gutiérrez|Gutiérrez]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 27.200 
+|refe         = Franco Jiménez
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-uni%c3%b3n-espa%c3%b1ola-2025-05-24/
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|5|2025}}, 20:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 5.825
+|refe         = [[Cristián Garay]]
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-palestino-2025-05-24/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|5|2025}}, 12:30
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = 
+|golesvisita  = {{gol|56}} [[Joaquín Montecinos|Montecinos]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 3.982
+|refe         = Héctor Jona
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-ohiggins-2025-05-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|5|2025}}, 15:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 1:3''' (0:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Fernando Zampedri|Zampedri]] {{gol|90+8|pen.}}
+|golesvisita  = {{gol|11}} [[Gonzalo Jara González|Jara]]<br>{{gol|57}} [[Felipe Chamorro|Chamorro]]<br>{{gol|74|pen.}} [[Jeisson Vargas|Vargas]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 10.003
+|refe         = [[Piero Maza]]
+|var          = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-deportes-la-serena-2025-05-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|5|2025}}, 20:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = 
+|golesvisita  = {{gol|62}} [[Sebastián Sáez|Sáez]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = Sin {{refn|group=n.|name=CastigoIQQ}}
+|refe         = Felipe González Alveal
+|var          = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-uni%c3%b3n-la-calera-2025-05-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|5|2025}}, 19:30
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 4:3''' (1:2)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Germán Guiffrey|Guiffrey]] {{gol|30}}<br>[[Esteban Matus|Matus]] {{gol|62}}<br>[[Leonardo Valencia (futbolista)|Valencia]] {{gol|85|pen.|90+4|pen.}}
+|golesvisita  = {{gol|9}} [[Benjamín Gazzolo|Gazzolo]]<br>{{gol|39}} [[Lionel Altamirano|Altamirano]]<br>{{gol|54|pen.}} [[Cris Martínez|C. Martínez]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 1.239
+|refe         = Juan Lara
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-huachipato-2025-05-26/
+}}
+
+==== Fecha 13 ====
+{{Partido
+|fecha        = {{fecha|31|5|2025}}, 12:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = [[Clásico de la Región de Coquimbo|2:4]]''' (1:2)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Sebastián Gallegos|Gallegos]] {{gol|16}}<br>[[Felipe Chamorro|Chamorro]] {{gol|90+7|pen.}}
+|golesvisita  = {{gol|13}} [[Bruno Cabrera|B. Cabrera]]<br>{{gol|37|pen.}} [[Matías Palavecino|Palavecino]]<br>{{gol|77|pen.}} [[Cecilio Waterman|Waterman]]<br>{{gol|90}} [[Nahuel Donadell|Donadell]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 4.961
+|refe         = Nicolás Gamboa
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-coquimbo-unido-2025-05-31/
+}}
+----
+{{Partido
+|fecha        = {{fecha|31|5|2025}}, 12:30
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = 
+|golesvisita  = {{gol|82}} [[Pedro Sánchez Torrealba|Sánchez]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.481
+|refe         = Rodrigo Farías
+|var          = Fernando Véjar
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-%c3%b1ublense-2025-05-31/
+}}
+----
+{{Partido
+|fecha        = {{fecha|31|5|2025}}, 15:00
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 6:0''' (3:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Lucas di Yorio|Di Yorio]] {{gol|6}}<br>[[Leandro Miguel Fernández|L. Fernández]] {{gol|24}}<br>[[Franco Calderón|Calderón]] {{gol|42}}<br>[[Matías Zaldivia|Zaldivia]] {{gol|75}}<br>[[Nicolás Guerra|N. Guerra]] {{gol|77}}<br>[[Lucas Assadi|Assadi]] {{gol|82}}
+|golesvisita  = 
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad       = [[Nuñoa]]
+|asistencia   = 33.269
+|refe         = Gastón Philippe
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-ohiggins-2025-05-31/
+}}
+----
+{{Partido
+|fecha        = {{fecha|31|5|2025}}, 20:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Cristian Palacios|C. Palacios]] {{gol|74}}
+|golesvisita  = {{gol|53}} [[Lautaro Palacios|L. Palacios]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 3.827
+|refe         = José Cabero
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/everton-audax-italiano-2025-05-31/
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|6|2025}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 1:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Bryan Carrasco|Carrasco]] {{gol|32}}
+|golesvisita  = {{gol|78}} [[Fernando Zampedri|Zampedri]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 3.794
+|refe         = Juan Lara
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/palestino-universidad-cat%c3%b3lica-2025-06-01/
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|6|2025}}, 17:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = 
+|golesvisita  = {{gol|45+3|pen.}} [[Arturo Vidal|Vidal]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.824
+|refe         = Benjamín Saravia
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-colo-colo-2025-06-01/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|6|2025}}, 18:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 2:1''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Diego Coelho|Coelho]] {{gol|45+5|pen.}}<br>[[Vicente Fernández Godoy|V. Fernández]] {{gol|77}}
+|golesvisita  = {{gol|78}} [[Diego Fernández Castro|D. Fernández]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 246
+|refe         = Fernando Véjar
+|var          = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-deportes-iquique-2025-06-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|6|2025}}, 15:00
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 2:2''' (0:1)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Felipe Espinoza|Espinoza]] {{gol|62}}<br>[[Ignacio Jeraldino|Jeraldino]] {{gol|90+1}}
+|golesvisita  = {{gol|34}} [[Daniel Castro Santibáñez|Castro]]<br>{{gol|64}} [[Luis Guerra|L. Guerra]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 1.341
+|refe         = Cristián Galaz
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-deportes-limache-2025-06-03/
+}}
+
+==== Fecha 14 ====
+{{Partido
+|fecha        = {{fecha|13|6|2025}}, 20:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = 
+|golesvisita  = {{gol|63}} [[Sebastián Sáez|Sáez]]
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 1.263
+|refe         = Dione Rissios
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-uni%c3%b3n-la-calera-2025-06-13/
+}}
+----
+{{Partido
+|fecha        = {{fecha|14|6|2025}}, 12:30
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Joe Abrigo|Abrigo]] {{gol|58}}<br>[[Bryan Carrasco|Carrasco]] {{gol|65}}
+|golesvisita  = {{gol|83}} [[Gonzalo Jara González|Jara]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 1.914
+|refe         = Felipe González Alveal
+|var          = Benjamin Saravia
+|reporte      = https://www.campeonatochileno.cl/match/palestino-deportes-la-serena-2025-06-14/
+}}
+----
+{{Partido
+|fecha        = {{fecha|14|6|2025}}, 15:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Fernando Zampedri|Zampedri]] {{gol|53|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 7.133
+|refe         = Nicolás Gamboa
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-huachipato-2025-06-14/
+}}
+----
+{{Partido
+|fecha        = {{fecha|15|6|2025}}, 12:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Juan Leiva|Leiva]] {{gol|90+8}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 1.109
+|refe         = Manuel Vergara
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-uni%c3%b3n-espa%c3%b1ola-2025-06-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|15|6|2025}}, 15:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Manuel Fernández (futbolista uruguayo)|Fernández]] {{gol|48}}
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 9.362
+|refe         = Franco Jiménez
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-universidad-de-chile-2025-06-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|15|6|2025}}, 20:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 2:3''' (1:2)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Gonzalo Sosa|Sosa]] {{gol|45+3}}<br>[[Federico Mateos|Mateos]] {{gol|84}}
+|golesvisita  = {{gol|5}} [[Michael Fuentes|Fuentes]]<br>{{gol|10}} [[Lautaro Palacios|Palacios]]<br>{{gol|54|pen.}} [[Leonardo Valencia (futbolista)|Valencia]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 3.034
+|refe         = Francisco Gilabert
+|var          = Mario Salvo
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-audax-italiano-2025-06-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|6|2025}}, 20:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 1:2''' (0:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Javier Parraguez|Parraguez]] {{gol|74}}
+|golesvisita  = {{gol|45+2||48}} [[Alan Medina Silva|Medina]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = Sin {{refn|group=n.|name=CastigoIQQ}}
+|refe         = Reinerio Alvarado
+|var          = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-everton-2025-06-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|6|2025}}, 18:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 4:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Sebastián Vega Caceres|Vega]] {{gol|27}}<br>[[Javier Correa|Correa]] {{gol|55||75}}<br>[[Lucas Cepeda|Cepeda]] {{gol|85|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   =41.500 
+|refe         = Gastón Philippe
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-cobresal-2025-06-17/
+}}
+
+==== Fecha 15 ====
+{{Partido
+|fecha        = {{fecha|20|6|2025}}, 17:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 1:1''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|goleslocal   = [[Fernando Zampedri|Zampedri]] {{gol|7|a.g.}}
+|golesvisita  = {{gol|39}} [[Fernando Zampedri|Zampedri]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.656 
+|refe         = Felipe Gonzalez
+|var          = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-universidad-cat%c3%b3lica-2025-06-20/
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2025}}, 12:30
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 0:2''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|42}} [[Alejandro Azócar|Azócar]]<br>{{gol|87}} [[Nicolás Johansen|Johansen]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 3.133 
+|refe         = Hector Jona
+|var          = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-coquimbo-unido-2025-06-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2025}}, 15:00
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 3:1''' (0:1)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Lucas di Yorio|Di Yorio]] {{gol|58}}<br>[[Rodrigo Contreras|Contreras]] {{gol|70|pen.}}<br>[[Matías Zaldivia|Zaldivia]] {{gol|90+4}}
+|golesvisita  = {{gol|24}} [[Álvaro Ramos (futbolista)|Ramos]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad       = [[Nuñoa]]
+|asistencia   = 31.476 
+|refe         = Mathias Riquelme
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-deportes-iquique-2025-06-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2025}}, 17:30
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 2:2''' (0:2)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Cris Martínez|C. Martínez]] {{gol|50}}<br>[[Lionel Altamirano|Altamirano]] {{gol|64}}
+|golesvisita  = {{gol|29}} [[Cristián Suárez|Suárez]]<br>{{gol|45}} [[Antonio Ceza|Ceza]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 1.606 
+|refe         = José Cabero
+|var          = Benjamin Saravia
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-palestino-2025-06-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|6|2025}}, 12:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Gonzalo Jara González|Jara]] {{gol|67}}
+|golesvisita  = {{gol|15}} [[Nelson Da Silva|Da Silva]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 2.849 
+|refe         = Miguel Araos
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-deportes-limache-2025-06-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|6|2025}}, 15:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Jorge Espejo Leppe|Espejo]] {{gol|66}}<br>[[Leonardo Valencia (futbolista)|Valencia]] {{gol|88}}
+|golesvisita  = {{gol|78}} [[Francisco Marchant|Marchant]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]] 
+|asistencia   = 4.343 
+|refe         = Fernando Vejar
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-colo-colo-2025-06-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|6|2025}}, 17:30
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 1:1''' (1:1)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Félix Triñanes|Triñanes]] {{gol|45+1}}
+|golesvisita  = {{gol|14}} [[Patricio Rubio|Rubio]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 212 
+|refe         = Diego Flores
+|var          = Felipe Gonzalez
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-%c3%b1ublense-2025-06-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|6|2025}}, 20:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = 
+|golesvisita  = {{gol|75}} [[Alan Robledo|Robledo]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 5.039 
+|refe         = Franco Jimenez
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/everton-ohiggins-2025-06-22/
+}}
+
+=== Segunda rueda ===
+==== Fecha 16 ====
+{{Partido
+|fecha        = {{fecha|18|7|2025}}, 19:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 4.603
+|refe         = Miguel Araos
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/everton-deportes-limache-2025-07-18/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|7|2025}}, 12:30
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 3:1''' (0:1)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Kevin Contreras|Contreras]] {{gol|48}}<br>[[Ignacio Jeraldino|Jeraldino]] {{gol|69}}<br>[[Pablo Aránguiz|Aránguiz]] {{gol|81}}
+|golesvisita  = {{gol|12}} [[Leandro Benegas|Benegas]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 2.923
+|refe         = Fernando Vejar
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-uni%c3%b3n-la-calera-2025-07-19/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|7|2025}}, 15:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Vicente Pizarro|Pizarro]] {{gol|68||81}}
+|golesvisita  = {{gol|53}} [[Ángelo Henríquez|Henríquez]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 24.003
+|refe         = José Cabero
+|var          = Benjamín Saravia
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-deportes-la-serena-2025-07-19/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|7|2025}}, 17:30
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 4:1''' (1:1)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Juan Cornejo|Cornejo]] {{gol|3}}<br>[[Francisco Salinas Concha|Salinas]] {{gol|66}}<br>[[Cecilio Waterman|Waterman]] {{gol|74||81}}
+|golesvisita  = {{gol|45+3|a.g.}} [[Manuel Fernández (futbolista uruguayo)|Fernández]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 4.757
+|refe         = Héctor Jona
+|var          = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-deportes-iquique-2025-07-19/
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|7|2025}}, 12:30
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|goleslocal   = [[Leonardo Valencia (futbolista)|L. Valencia]] {{gol|69}}
+|golesvisita  = {{gol|12}} [[Diego Valencia|D. Valencia]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 4.906
+|refe         = [[Cristián Garay]]
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-universidad-cat%c3%b3lica-2025-07-20/
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|7|2025}}, 15:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 2:2''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Matías Plaza|Plaza]] {{gol|61}}<br>[[Patricio Rubio|Rubio]] {{gol|89}}
+|golesvisita  = {{gol|75}} [[Felipe Salomoni|Salomoni]]<br>{{gol|81|a.g.}} [[Pablo Calderón|Calderón]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 7.604
+|refe         = Diego Flores
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-universidad-de-chile-2025-07-20/
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|7|2025}}, 19:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Lionel Altamirano|Altamirano]] {{gol|51|pen.|||90+7|pen.}}
+|golesvisita  = {{gol|21}} [[Bryan Rabello|Rabello]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.044
+|refe         = [[Piero Maza]]
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-ohiggins-2025-07-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|7|9|2025}}, 15:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Diego Coelho|Coelho]] {{gol|45}}<br>[[César Munder|Munder]] {{gol|79}}
+|golesvisita  = {{gol|90+7|a.g.}} [[José Tiznado|Tiznado]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 302
+|refe         = José Cabero
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-palestino-2025-09-07/
+}}
+
+==== Fecha 17 ====
+{{Partido
+|fecha        = {{fecha|25|7|2025}}, 19:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = 
+|golesvisita  = {{gol|66}} [[Patricio Rubio|Rubio]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.265
+|refe         = Gaston Philippe
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-%c3%b1ublense-2025-07-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|7|2025}}, 15:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 0:2''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = 
+|golesvisita  = {{gol|33|pen.|||68}} [[Jorge Henríquez Neira|Henríquez]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 3.075
+|refe         = Reinerio Alvarado
+|var          = Cristian Garay
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-cobresal-2025-07-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|7|2025}}, 17:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 4:1''' (3:1)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Sebastián Sosa Sánchez|Sosa]] {{gol|5||16}}<br>[[Cristian Palacios|Palacios]] {{gol|24}}<br>[[Nicolás Baeza|Baeza]] {{gol|79}}
+|golesvisita  = {{gol|45+2}} [[Cris Martínez|C. Martínez]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 4.021
+|refe         = Cristian Galaz
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/everton-huachipato-2025-07-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|7|2025}}, 12:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Maximiliano Romero|Romero]] {{gol|51}}
+|golesvisita  = {{gol|27}} [[Javier Correa|Correa]]
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 2.796
+|refe         = Nicolás Gamboa
+|var          = Franco Jimenez
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-colo-colo-2025-07-27/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|7|2025}}, 15:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 0:3''' (0:2)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|32}} [[Benjamín Chandía|Chandía]]<br>{{gol|38}} [[Salvador Cordero Leiva|Cordero]]<br>{{gol|82}} [[Nicolás Johansen|Johansen]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 9.790
+|refe         = Diego Flores
+|var          = Jose Cabero
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-coquimbo-unido-2025-07-27/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|7|2025}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = [[Clásico de colonias#Unión Española contra Palestino|1:0]]''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Bryan Carrasco|Carrasco]] {{gol|63}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 3.319
+|refe         = Juan Lara
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/palestino-uni%c3%b3n-espa%c3%b1ola-2025-07-27/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|7|2025}}, 18:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[César González Ramírez|González]] {{gol|49}}
+|golesvisita  = 
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 6.382
+|refe         = Rodrigo Carvajal
+|var          = Felipe Gonzalez
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-audax-italiano-2025-07-27/
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|7|2025}}, 18:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 0:4''' (0:3)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = 
+|golesvisita  = {{gol|13}} [[Lucas Assadi|Assadi]]<br>{{gol|22}} [[Fabián Hormazábal|Hormazábal]]<br>{{gol|44}} [[Rodrigo Contreras|Contreras]]<br>{{gol|76}} [[Javier Altamirano|Altamirano]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 4.630
+|refe         = Franco Jimenez
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-universidad-de-chile-2025-07-28/
+}}
+
+==== Fecha 18 ====
+{{Partido
+|fecha        = {{fecha|1|8|2025}}, 19:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Michael Fuentes|Fuentes]] {{gol|46}}
+|golesvisita  = {{gol|83}} [[Joe Abrigo|Abrigo]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 2.089
+|refe         = Héctor Jona
+|var          = Felipe González
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-palestino-2025-08-01/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|8|2025}}, 12:30
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Sebastián Pereira Arredondo|Pereira]] {{gol|75}}
+|golesvisita  = 
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 2.860
+|refe         = [[Cristián Garay]]
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-deportes-la-serena-2025-08-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|8|2025}}, 15:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Cecilio Waterman|Waterman]] {{gol|59|pen.}}<br>[[Nicolás Johansen|Johansen]] {{gol|71}}
+|golesvisita  = {{gol|23}} [[Daniel Castro Santibáñez|Castro]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 6.438
+|refe         = José Cabero
+|var          = Juan Sepulveda
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-deportes-limache-2025-08-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|8|2025}}, 17:30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 2:2''' (1:2)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|goleslocal   = [[Edson Puch|Puch]] {{gol|35|pen.}}<br>[[Steffan Pino|Pino]] {{gol|86}}
+|golesvisita  = {{gol|26|pen.}} [[Fernando Zampedri|Zampedri]]<br>{{gol|44}} [[Clemente Montes|Montes]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 7.728
+|refe         = Fernando Vejar
+|var          = Benjamin Saravia
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-universidad-cat%c3%b3lica-2025-08-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|8|2025}}, 12:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Martín Sarrafiore|Sarrafiore]] {{gol|47}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 2.030
+|refe         = Rodrigo Carvajal
+|var          = Héctor Jona
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-uni%c3%b3n-la-calera-2025-08-03/
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|8|2025}}, 15:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 2:2''' (0:1)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Javier Correa|Correa]] {{gol|52||79}}
+|golesvisita  = {{gol|32}} [[Maximiliano Gutiérrez|M. Gutiérrez]]<br>{{gol|68}} [[Jimmy Martínez|J. Martínez]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 25.585
+|refe         = Diego Flores
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-huachipato-2025-08-03/
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|8|2025}}, 17:30
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Gabriel Graciani|Graciani]] {{gol|29}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 4.932
+|refe         = [[Piero Maza]]
+|var          = Cristian Galaz
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-everton-2025-08-03/
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|8|2025}}, 18:00
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = 
+|golesvisita  = {{gol|27}} [[Diego Coelho|Coelho]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad       = [[Nuñoa]]
+|asistencia   = 26.521
+|refe         = Gastón Phillippe
+|var          = Cristian Garay
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-cobresal-2025-08-04/
+}}
+
+==== Fecha 19 ====
+{{Partido
+|fecha        = {{fecha|8|8|2025}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Facundo Ismael Castro|Castro]] {{gol|48}}<br>[[Junior Marabel|Marabel]] {{gol|86}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 1.251
+|refe         = Cristian Garay
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/palestino-deportes-iquique-2025-08-08/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|8|2025}}, 12:30
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Felipe Campos|Campos]] {{gol|85|a.g.}}
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.162
+|refe         = [[Piero Maza]]
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-uni%c3%b3n-la-calera-2025-08-09/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|8|2025}}, 15:00
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 4:1''' (1:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Javier Altamirano|Altamirano]] {{gol|28}}<br>[[Lucas di Yorio|Di Yorio]] {{gol|56}}<br>[[Lucas Assadi|Assadi]] {{gol|78}}<br>[[Rodrigo Contreras|Contreras]] {{gol|84}}
+|golesvisita  = {{gol|13|pen.}} [[Pablo Aránguiz|Aránguiz]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad       = [[Nuñoa]]
+|asistencia   = 34.949
+|refe         = Diego Flores
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-uni%c3%b3n-espa%c3%b1ola-2025-08-09/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|8|2025}}, 17:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 3:3''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Jeisson Vargas|Vargas]] {{gol|45+1||54}}<br>[[Esteban Moreira|Moreira]] {{gol|90+1}}
+|golesvisita  = {{gol|60|a.g.}} [[Nicolás Agustín Ferreyra|Ferreyra]]<br>{{gol|82||90+6}} [[Esteban Calderón González|Calderón]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 3.047
+|refe         = Juan Lara
+|var          = Juan Sepulveda
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-ohiggins-2025-08-09/
+}}
+----
+{{Partido
+|fecha        = {{fecha|10|8|2025}}, 12:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Sebastián Sosa Sánchez|Sosa]] {{gol|90+9|pen.}}
+|golesvisita  = {{gol|33}} [[Víctor Felipe Méndez|Méndez]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 6.876
+|refe         = Felipe González Alveal
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/everton-colo-colo-2025-08-10/
+}}
+----
+{{Partido
+|fecha        = {{fecha|10|8|2025}}, 15:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 1:2''' (1:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Diego Coelho|Coelho]] {{gol|44|pen.}}
+|golesvisita  = {{gol|25}} [[Cecilio Waterman|Waterman]]<br>{{gol|58}} [[Sebastián Galani|Galani]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 743
+|refe         = Rodrigo Carvajal
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-coquimbo-unido-2025-08-10/
+}}
+----
+{{Partido
+|fecha        = {{fecha|11|8|2025}}, 19:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 4:0''' (1:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Guillermo Pacheco|Pacheco]] {{gol|16}}<br>[[Felipe Fritz|Fritz]] {{gol|62}}<br>[[Luis Guerra|Guerra]] {{gol|79}}<br>[[Joaquín Plaza|Plaza]] {{gol|86}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 1.921
+|refe         = Gastón Philippe
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-audax-italiano-2025-08-11/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|10|2025}}, 20:30<ref>{{cita web|url=https://www.emol.com/noticias/Deportes/2025/08/06/1174300/universidad-catolica-nublense-suspendido-torneonacional.html|título=Oficial: El partido entre la Universidad Católica y Ñublense por el Torneo Nacional fue suspendido|obra=Emol|fechaacceso=11 de agosto de 2025}}</ref>
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Eduard Bello|Bello]] {{gol|6}}
+|golesvisita  = 
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 15.718
+|refe         = Héctor Jona
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-%c3%b1ublense-2025-10-09/
+}}
+
+==== Fecha 20 ====
+{{Partido
+|fecha        = {{fecha|15|8|2025}}, 15:00
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 2:2''' (1:1)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Ignacio Jeraldino|Jeraldino]] {{gol|42|pen.}}<br>[[Cristian Insaurralde|Insaurralde]] {{gol|87|pen.}}
+|golesvisita  = {{gol|10}} [[Edson Puch|Puch]]<br>{{gol|78|pen.}} [[Enzo Hoyos|Hoyos]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 2.418 
+|refe         = Felipe González
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-deportes-iquique-2025-08-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|15|8|2025}}, 20:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 1:1''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Javier Saldías|Saldías]] {{gol|44}}
+|golesvisita  = {{gol|86}} [[Bryan Mendoza Cruz|Mendoza]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.934 
+|refe         = Gastón Philippe
+|var          = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-deportes-la-serena-2025-08-15/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|8|2025}}, 12:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Gabriel Graciani|Graciani]] {{gol|4}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 4.772
+|refe         = Rodrigo Carvajal
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-palestino-2025-08-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|8|2025}}, 15:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = [[Clásico Colo-Colo - Universidad Católica|1:4]]''' (1:3)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|goleslocal   = [[Erick Wiemberg|Wiemberg]] {{gol|43}}
+|golesvisita  = {{gol|1||46}} [[Cristián Cuevas Jara|Cuevas]]<br>{{gol|12}} [[Tomás Asta-Buruaga|Asta-Buruaga]]<br>{{gol|33}} [[Fernando Zampedri|Zampedri]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 32.284 
+|refe         = [[Cristián Garay]]
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-universidad-cat%c3%b3lica-2025-08-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|16|8|2025}}, 18:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Maximiliano Romero|Romero]] {{gol|9}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad       = [[San Fernando (Chile)|San Fernando]]
+|asistencia   = 2.312 
+|refe         = Mathías Riquelme
+|var          = Felipe González
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-cobresal-2025-08-16/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|8|2025}}, 12:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 1:3''' (0:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Lucas di Yorio|Di Yorio]] {{gol|86}}
+|golesvisita  = {{gol|60}} [[Luis Riveros Valenzuela|Riveros]]<br>{{gol|62}} [[Eduardo Vargas|Vargas]]<br>{{gol|90+6}} [[Leonardo Valencia (futbolista)|Valencia]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad       = [[Nuñoa]]
+|asistencia   = 36.975 
+|refe         = [[Piero Maza]]
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-audax-italiano-2025-08-17/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|8|2025}}, 15:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 4:0''' (1:0)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Maximiliano Gutiérrez|M. Gutiérrez]] {{gol|45+3}}<br>[[Augusto Aguirre|Aguirre]] {{gol|52|a.g.}}<br>[[Lionel Altamirano|Altamirano]] {{gol|80}}<br>[[Mario Briceño|Briceño]] {{gol|86}}
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.655 
+|refe         = Diego Flores
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-deportes-limache-2025-08-17/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|8|2025}}, 17:30
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Manuel Fernández (futbolista uruguayo)|Fernández]] {{gol|50}} <br> [[Matías Palavecino|Palavecino]] {{gol|68}}
+|golesvisita  = {{gol|58|pen.}} [[Sebastián Sosa Sánchez|Sosa]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 8.615
+|refe         = Franco Jiménez
+|var          = Mathías Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-everton-2025-08-17/
+}}
+
+==== Fecha 21 ====
+{{Partido
+|fecha        = {{fecha|22|8|2025}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 1.978
+|refe         = Héctor Jona
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/palestino-colo-colo-2025-08-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|8|2025}}, 20:30
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 2:2''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Facundo Pons|Pons]] {{gol|36}}<br>[[Misael Llantén|Llantén]] {{gol|90+6}}
+|golesvisita  = {{gol|87}} [[Martín Sarrafiore|Sarrafiore]]<br>{{gol|90+3}} [[Arnaldo Castillo|Castillo]]
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 1.579
+|refe         = Franco Jiménez
+|var          = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-ohiggins-2025-08-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|8|2025}}, 15:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Jorge Henríquez Neira|Henríquez]] {{gol|72|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 454
+|refe         = José Cabero
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-uni%c3%b3n-la-calera-2025-08-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|8|2025}}, 17:30
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|78}} [[Sebastián Cabrera|S. Cabrera]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 4.625
+|refe         = [[Cristián Garay]]
+|var          = Héctor Jona
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-coquimbo-unido-2025-08-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|8|2025}}, 20:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]] 
+|goleslocal   = [[Fernando Zampedri|Zampedri]] {{gol|31}}<br>[[Eduard Bello|Bello]] {{gol|90+4}}
+|golesvisita  = 
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 20.141
+|refe         = Rodrigo Carvajal
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-uni%c3%b3n-espa%c3%b1ola-2025-08-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|8|2025}}, 12:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 0:2''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = 
+|golesvisita  = {{gol|50}} [[Rafael Caroca|Caroca]]<br>{{gol|90+7}} [[Mario Briceño|Briceño]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 2.755
+|refe         = Felipe González Alveal
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-huachipato-2025-08-24/
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|8|2025}}, 17:30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 0:2''' (0:1)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = 
+|golesvisita  = {{gol|36}} [[Gonzalo Sosa|Sosa]]<br>{{gol|56}} [[Gabriel Graciani|Graciani]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 7.520
+|refe         = Diego Flores
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-%c3%b1ublense-2025-08-24/
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|11|2025}}, 20:00{{refn|group=n.|Originalmente el partido fue programado para el 24 de octubre a las 15:00 horas, sin embargo el encuentro se tuvo que aplazar debido a los incidentes en el partido entre Universidad de Chile e [[Club Atlético Independiente|Independiente]] por los octavos de final de la [[Copa Sudamericana 2025|Copa Sudamericana]].<ref>{{cita web|título=Tras shock por barbarie de Avellaneda: ANFP responde al pedido de La U y suspende duelo ante Everton|url=https://www.biobiochile.cl/noticias/deportes/futbol/universidad-de-chile/2025/08/22/tras-shock-por-barbarie-de-avellaneda-anfp-responde-al-pedido-de-la-u-y-suspende-duelo-ante-everton.shtml|fechaacceso=22 de agosto de 2025|fecha=22 de agosto de 2025|sitioweb=[[Radio Bío-Bío|Bio-Bio]]}}</ref>}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Leandro Miguel Fernández|L. Fernández]] {{gol|53}}<br>[[Rodrigo Contreras|Contreras]] {{gol|90+2}}
+|golesvisita  = 
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 10.542
+|refe         = Gastón Philippe
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-everton-2025-08-24/
+}}
+
+==== Fecha 22 ====
+{{Partido
+|fecha        = {{fecha|28|8|2025}}, 19:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 3:1''' (2:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Sergio Hernández (futbolista)|Hernández]] {{gol|13}}<br>[[Emiliano Ramos|Ramos]] {{gol|27}}<br>[[Sebastián Sosa Sánchez|Sosa]] {{gol|71}}
+|golesvisita  = {{gol|82}} [[Matías Pinto|Pinto]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 3.489
+|refe         = José Cabero
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/everton-deportes-la-serena-2025-08-28/
+}}
+----
+{{Partido
+|fecha        = {{fecha|29|8|2025}}, 19:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 1:2''' (0:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Sebastián Sáez|Sáez]] {{gol|58}}
+|golesvisita  = {{gol|21}} [[Ian Garguez|Garguez]]<br>{{gol|89|pen.}} [[Junior Arias|Arias]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.579
+|refe         = Manuel Vergara
+|var          = [[Cristián Garay]]
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-palestino-2025-08-29/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|8|2025}}, 12:30
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|2}} [[Cecilio Waterman|Waterman]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 4.282
+|refe         = Mathias Riquelme
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-coquimbo-unido-2025-08-30/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|8|2025}}, 15:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 3:2''' (2:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Maximiliano Romero|Romero]] {{gol|19|pen.}}<br>[[Martín Sarrafiore|Sarrafiore]] {{gol|32}}<br>[[Arnaldo Castillo|Castillo]] {{gol|79}}
+|golesvisita  = {{gol|68|pen.}} [[Leonardo Valencia (futbolista)|L .Valencia]]<br>{{gol|84}} [[Franco Troyansky|Troyansky]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 6.339
+|refe         = Héctor Jona
+|var          = José Cabero
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-audax-italiano-2025-08-31/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|8|2025}}, 17:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Branco Ampuero|Ampuero]] {{gol|49}}<br>[[José Tiznado|Tiznado]] {{gol|86|a.g.}}
+|golesvisita  = {{gol|37}} [[Diego Coelho|Coelho]]
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 17.537
+|refe         = [[Piero Maza]]
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-cobresal-2025-08-30/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|8|2025}}, 20:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Steffan Pino|Pino]] {{gol|78}} <br> [[Misael Dávila|Dávila]] {{gol|90+5}}
+|golesvisita  = {{gol|9}} [[César Pinares|Pinares]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 6.688
+|refe         = Felipe González Alveal
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-deportes-limache-2025-08-30/
+}}
+----
+{{Partido
+|fecha        = {{fecha|31|8|2025}}, 15:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = [[Clásico del fútbol chileno|1:0]]''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Vicente Pizarro|Pizarro]] {{gol|81}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 39.222
+|refe         = [[Cristián Garay]]
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-universidad-de-chile-2025-08-31/
+}}
+----
+{{Partido
+|fecha        = {{fecha|31|8|2025}}, 18:30
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 1:2''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Patricio Rubio|Rubio]] {{gol|45}}
+|golesvisita  = {{gol|73}} [[Matías Marín|Marín]]<br>{{gol|79}} [[Pablo Aránguiz|Aránguiz]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 5.476
+|refe         = Franco Jiménez
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-uni%c3%b3n-espa%c3%b1ola-2025-08-31/
+}}
+
+==== Fecha 23 ====
+{{Partido
+|fecha        = {{fecha|12|9|2025}}, 18:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Nicolás Johansen|Johansen]] {{gol|82}}<br>[[Pablo Calderón|Calderón]] {{gol|90+3|a.g.}}
+|golesvisita  = {{gol|68}} [[Lorenzo Reyes|Reyes]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 9.617
+|refe         = Juan Lara
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-%c3%b1ublense-2025-09-12/
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|9|2025}}, 20:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Martín Hiriart|Hiriart]] {{gol|39}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.413
+|refe         = Francisco Gilabert
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-everton-2025-09-12/
+}}
+----
+{{Partido
+|fecha        = {{fecha|13|9|2025}}, 12:30
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = [[Clásico de colonias#Audax Italiano contra Unión Española|3:4]]''' (2:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Matías Marín|Marín]] {{gol|25}}<br>[[Pablo Aránguiz|Aránguiz]] {{gol|30||70|pen.}}
+|golesvisita  = {{gol|47}} [[Eduardo Vargas|Vargas]]<br>{{gol|54|pen.}} [[Leonardo Valencia (futbolista)|Valencia]]<br>{{gol|87||90+1}} [[Franco Troyansky|Troyansky]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 3.936
+|refe         = Diego Flores
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-audax-italiano-2025-09-13/
+}}
+----
+{{Partido
+|fecha        = {{fecha|13|9|2025}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 1:2''' (0:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Joe Abrigo|Abrigo]] {{gol|70}}
+|golesvisita  = {{gol|7||67}} [[Maximiliano Romero|Romero]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   =2.000 
+|refe         = [[Piero Maza]]
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/palestino-ohiggins-2025-09-13/
+}}
+----
+{{Partido
+|fecha        = {{fecha|13|9|2025}}, 17:30
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 3:2''' (1:1)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[César Munder|Munder]] {{gol|32}}<br>[[Jorge Henríquez Neira|Henríquez]] {{gol|61}}<br>[[Diego Coelho|Coelho]] {{gol|68}}
+|golesvisita  = {{gol|2}} [[Maximiliano Gutiérrez|M. Gutiérrez]]<br>{{gol|84}} [[Renzo Malanca|Malanca]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 338
+|refe         = Fernando Véjar
+|var          = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-huachipato-2025-09-13/
+}}
+----
+{{Partido
+|fecha        = {{fecha|13|9|2025}}, 20:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|goleslocal   = 
+|golesvisita  = {{gol|52}} [[Diego Valencia|D. Valencia]]
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 4.225
+|refe         = Mathias Riquelme
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-universidad-cat%c3%b3lica-2025-09-13/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|9|2025}}, 19:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 4:0''' (1:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Marcos Bolados|Bolados]] {{gol|38}}<br>[[Mauricio Isla|Isla]] {{gol|64}}<br>[[Claudio Aquino|Aquino]] {{gol|81|pen.}}<br>[[Arturo Vidal|Vidal]] {{gol|86}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 19.934
+|refe         = Juan Lara
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-deportes-iquique-2025-09-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|9|2025}}, 15:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Jeisson Vargas|Vargas]] {{gol|64}}
+|golesvisita  = {{gol|86}} [[Lucas di Yorio|Di Yorio]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 4.364
+|refe         = Mathías Riquelme
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-universidad-de-chile-2025-09-28/
+}}
+
+==== Fecha 24 ====
+{{Partido
+|fecha        = {{fecha|12|10|2025}}, 12:00
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 4:2''' (3:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Franco Ratotti|Ratotti]] {{gol|17}}<br>[[Pablo Aránguiz|Aránguiz]] {{gol|39}}<br>[[Ignacio Jeraldino|Jeraldino]] {{gol|45+1||64}}
+|golesvisita  = {{gol|61|pen.}} [[Lionel Altamirano|Altamirano]]<br>{{gol|72|pen.}} [[Cris Martínez|C. Martínez]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 3.004
+|refe         = [[Cristián Garay]]
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-huachipato-2025-10-12/
+}}
+----
+{{Partido
+|fecha        = {{fecha|13|10|2025}}, 16:00
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 2:1''' (2:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Lucas di Yorio|Di Yorio]] {{gol|4||18}}
+|golesvisita  = {{gol|32}} [[Fernando Meza|Meza]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 10.576
+|refe         = Miguel Araos
+|var          = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-palestino-2025-10-13/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|10|2025}}, 18:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 4:3''' (1:3)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Leonardo Valencia (futbolista)|Valencia]] {{gol|11}}<br>[[Michael Vadulli|Vadulli]] {{gol|54||66}}<br>[[Germán Guiffrey|Guiffrey]] {{gol|75}}
+|golesvisita  = {{gol|39}} [[Sebastián Sáez|Sáez]]<br>{{gol|42}} [[Leandro Benegas|Benegas]]<br>{{gol|45|a.g.}} [[Martín Jiménez|Jiménez]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 1.628
+|refe         = Fernando Vejar
+|var          = Felipe González
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-uni%c3%b3n-la-calera-2025-10-17/
+}}
+----
+{{Partido
+|fecha        = {{fecha|17|10|2025}}, 20.30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 2:3''' (1:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Steffan Pino|Pino]] {{gol|13|pen.}}<br>[[Álvaro Ramos (futbolista)|Ramos]] {{gol|55}}
+|golesvisita  = {{gol|20}} [[Felipe Faúndez|Faúndez]]<br>{{gol|51}} [[Arnaldo Castillo|Castillo]]<br>{{gol|90+2}} [[Bryan Rabello|Rabello]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 7.348
+|refe         = Juan Lara
+|var          = [[Cristián Garay]]
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-ohiggins-2025-10-17/
+}}
+----
+{{Partido
+|fecha        = {{fecha|18|10|2025}}, 15:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Joaquín Fernández Pertusso|Fernández]] {{gol|47}}
+|golesvisita  = {{gol|90+3|pen.}} [[Patricio Rubio|Rubio]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 2.255
+|refe         = Rodrigo Carvajal
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-%c3%b1ublense-2025-10-18/
+}}
+----
+{{Partido
+|fecha        = {{fecha|18|10|2025}}, 17:30
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 2:0''' (2:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Facundo Pons|Pons]] {{gol|30}}<br>[[Daniel Castro Santibáñez|Castro]] {{gol|43|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 1.920
+|refe         = Miguel Araos
+|var          = Nicolas Millas
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-cobresal-2025-10-18/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|10|2025}}, 12:30
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Bruno Cabrera|B. Cabrera]] {{gol|53}}
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 13.406
+|refe         = Mathias Riquelme
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-colo-colo-2025-10-19/
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|10|2025}}, 15:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 0:3''' (0:2)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|goleslocal   = 
+|golesvisita  = {{gol|26||39|pen.|||54}} [[Fernando Zampedri|Zampedri]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 6.124
+|refe         = Manuel Vergara
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/everton-universidad-cat%c3%b3lica-2025-10-19/
+}}
+
+==== Fecha 25 ====
+{{Partido
+|fecha        = {{fecha|24|10|2025}}, 17:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Jason León|León]] {{gol|61}}<br>[[Junior Arias|Arias]] {{gol|72}}
+|golesvisita  = {{gol|54|pen.}} [[Sebastián Sosa Sánchez|Sosa]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 1.222
+|refe         = Cristián Galaz
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/palestino-everton-2025-10-24/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|10|2025}}, 15:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 2:1''' (1:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Jeisson Vargas|Vargas]] {{gol|45|pen.|||56|pen.}}
+|golesvisita  = {{gol|63|pen.}} [[Franco Troyansky|Troyansky]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 4.034 
+|refe         = Nicolás Millas
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-audax-italiano-2025-10-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|10|2025}}, 17:30
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Santiago Silva Silva|Silva]] {{gol|54}}
+|golesvisita  = {{gol|66}} [[Álvaro Ramos (futbolista)|Ramos]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.557
+|refe         = Víctor Abarzúa
+|var          = Reinerio Alvarado
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-deportes-iquique-2025-10-25/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|10|2025}}, 12:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = [[Clásico Universitario|1:0]]''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Alfred Canales|Canales]] {{gol|72}}
+|golesvisita  = 
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 20.233
+|refe         = Juan Lara
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-universidad-de-chile-2025-10-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|10|2025}}, 16:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Félix Triñanes|Triñares]] {{gol|80}}
+|golesvisita  = 
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 469
+|refe         = Héctor Jona
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-uni%c3%b3n-espa%c3%b1ola-2025-10-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|10|2025}}, 18:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 3:0''' (1:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Sebastián Sáez|Sáez]] {{gol|6}} <br> [[Christopher Díaz|Díaz]] {{gol|71}} <br> [[Camilo Moya|Moya]] {{gol|89}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.793
+|refe         = Matías Assadi
+|var          = Felipe González Alveal
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-%c3%b1ublense-2025-10-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|10|2025}}, 18:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|46}} [[Matías Palavecino|Palavecino]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 9.648
+|refe         = Claudio Díaz
+|var          = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-coquimbo-unido-2025-10-26/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|10|2025}}, 20:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 2:2''' (1:0)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Claudio Aquino|Aquino]] {{gol|17}} <br> [[Lucas Cepeda|Cepeda]] {{gol|69}}
+|golesvisita  = {{gol|83}} [[Daniel Castro Santibáñez|Castro]] <br> {{gol|90+6}} [[Luis Hernández Maluenda|Maluenda]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]{{refn|group=n.|El partido deberá jugarse en el Estadio Nacional debido a que el Estadio Monumental, tras ser sede de dos conciertos consecutivos, no se encuentra en condiciones para ser utilizado.<ref>{{cita web|título=La explicación de por qué Colo Colo será local en el Estadio Nacional frente a Deportes Limache|url=https://redgol.cl/colocolo/la-explicacion-de-por-que-colo-colo-sera-local-en-el-estadio-nacional-frente-a-deportes-limache|fechaacceso=20 de octubre de 2025|fecha=26 de octubre de 2025|sitioweb=redgol.cl}}</ref>}}
+|ciudad       = [[Nuñoa]]
+|asistencia   = 21.043
+|refe         = Diego Flores
+|var          = Carlos Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-deportes-limache-2025-10-27/
+}}
+
+==== Fecha 26 ====
+{{Partido
+|fecha        = {{fecha|31|10|2025}}, 15:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 1:2''' (0:2)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Leonardo Valencia (futbolista)|Valencia]] {{gol|51|pen.}}
+|golesvisita  = {{gol|22}} [[Sergio Carrasco Espinoza|Carrasco]]<br>{{gol|40|pen.}} [[Jorge Henríquez Neira|Henríquez]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 1.611
+|refe         = Gastón Philippe
+|var          = [[Cristián Garay]]
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-cobresal-2025-10-31/
+}}
+----
+{{Partido
+|fecha        = {{fecha|31|10|2025}}, 17:30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 1:2''' (0:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Edson Puch|Puch]] {{gol|74}}
+|golesvisita  = {{gol|15||70}} [[Jeisson Vargas|Vargas]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 5.987
+|refe         = Cristian Galaz
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-deportes-la-serena-2025-10-31/
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|11|2025}}, 18:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = 
+|golesvisita  = [[Vicente Pizarro|Pizarro]] {{gol|55}}
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 7.163
+|refe         = Mario Salvo
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-colo-colo-2025-11-01/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|11|2025}}, 12:30
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Lionel Altamirano|Altamirano]] {{gol|90+9}}
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 4.827
+|refe         = Claudio Díaz
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-universidad-de-chile-2025-11-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|11|2025}}, 17:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 0:2''' (0:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = 
+|golesvisita  = {{gol|35}} [[Luis Pavez Muñoz|Pavez]]<br>{{gol|47}} [[Bryan Rabello|Rabello]]
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 16.950 
+|refe         = Héctor Jona
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-ohiggins-2025-11-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|11|2025}}, 17:30
+|local        =  [[Archivo:Cscr-featured.png|15px]] [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Cecilio Waterman|Waterman]] {{gol|20}}<br>[[Benjamín Chandía|Chandía]] {{gol|75}}
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 17.900
+|refe         = Franco Jiménez
+|var          = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-uni%c3%b3n-la-calera-2025-11-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|11|2025}}, 20:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 5.542
+|refe         = José Cabero{{refn|group=n.|El árbitro principal José Cabero, se lesionó durante el primer tiempo, por lo que fué reemplazado por Reinerio Alvarado, que ejercía como cuarto árbitro.}}
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/everton-uni%c3%b3n-espa%c3%b1ola-2025-11-02/
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|11|2025}}, 19:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 2:1''' (1:0)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Junior Marabel|Marabel]] {{gol|36}}<br>[[Junior Arias|Arias]] {{gol|59}}
+|golesvisita  = {{gol|56}} [[Facundo Pons|Pons]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 1.854
+|refe         = [[Piero Maza]]
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/palestino-deportes-limache-2025-11-03/
+}}
+
+==== Fecha 27 ====
+{{Partido
+|fecha        = {{fecha|7|11|2025}}, 20:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 1:2''' (1:2)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Joaquín Soto|Soto]] {{gol|29}}
+|golesvisita  = {{gol|9}} [[Álvaro Ramos (futbolista)|Ramos]]<br>{{gol|33}} [[Misael Dávila|Dávila]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.670
+|refe         = Fabián Reyes
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-deportes-iquique-2025-11-07/
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|11|2025}}, 12:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|goleslocal   = 
+|golesvisita  = {{gol|49}} [[Fernando Zampedri|Zampedri]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 4.221
+|refe         = [[Cristián Garay]]
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-universidad-cat%c3%b3lica-2025-11-08/
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|11|2025}}, 15:00
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 1:2''' (1:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Pablo Aránguiz|Aránguiz]] {{gol|43}}
+|golesvisita  = {{gol|28}} [[Marcelo Javier Correa|Correa]]<br>{{gol|79}} [[Tomás Alarcón|Alarcón]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 2.723
+|refe         = Héctor Jona
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-colo-colo-2025-11-08/
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|11|2025}}, 17:30
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 1:2''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Junior Arias|Arias]] {{gol|73}}
+|golesvisita  = {{gol|68}} [[Alejandro Camargo|Camargo]]<br>{{gol|85}} [[Francisco Salinas Concha|Salinas]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 1.921
+|refe         = Nicolás Gamboa
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/palestino-coquimbo-unido-2025-11-08/
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|11|2025}}, 20:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 4:2''' (1:1)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Maximiliano Romero|Romero]] {{gol|12}}<br>[[Bryan Rabello|Rabello]] {{gol|75}}<br>[[Luis Pavez Muñoz|Pavez]] {{gol|80}}<br>[[Francisco Agustín González|F. González]] {{gol|90+9}}
+|golesvisita  = {{gol|37|pen.}} [[Federico Mateos|Mateos]]<br>{{gol|64}} [[Matías Plaza|Plaza]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 6.099
+|refe         = [[Piero Maza]]
+|var          = Benjamín Saravia
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-%c3%b1ublense-2025-11-08/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|11|2025}}, 15:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 2:1''' (1:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Santiago Silva Silva|S. Silva]] {{gol|20}}<br>[[Rafael Caroca|Caroca]] {{gol|72}}
+|golesvisita  = {{gol|79}} [[Lautaro Palacios|Palacios]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.805
+|refe         = Miguel Araos
+|var          = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-audax-italiano-2025-11-09/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|11|2025}}, 17:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 4:3''' (1:2)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Charles Aránguiz|Aránguiz]] {{gol|39|pen.}}<br>[[Leandro Miguel Fernández|L. Fernández]] {{gol|46||67}}<br>[[Javier Altamirano|Altamirano]] {{gol|56}}
+|golesvisita  = {{gol|11}} [[Bastián Silva|B. Silva]]<br>{{gol|15||65}} [[Facundo Pons|Pons]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 14.082
+|refe         = Felipe González Alveal
+|var          = Reinerio Alvarado
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-deportes-limache-2025-11-09/
+}}
+----
+{{Partido
+|fecha        = {{fecha|9|11|2025}}, 20:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 1:2''' (0:2)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Christopher Barrera|Barrera]] {{gol|83}}
+|golesvisita  = {{gol|14}} [[Alan Medina Silva|Medina]]<br>{{gol|38}} [[Julián Alfaro Gaete|Alfaro]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 428
+|refe         = Franco Jiménez
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-everton-2025-11-09/
+}}
+
+==== Fecha 28 ====
+{{Partido
+|fecha        = {{fecha|21|11|2025}}, 20:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Álvaro Ramos (futbolista)|Ramos]] {{gol|48||56}}
+|golesvisita  = {{gol|45+3}} [[César Munder|Munder]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 7.612
+|refe         = Héctor Jona
+|var          = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-cobresal-2025-11-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|11|2025}}, 20:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Facundo Pons|Pons]] {{gol|80}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 7.000
+|refe         = Diego Flores
+|var          = Benjamin Saravia
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-uni%c3%b3n-espa%c3%b1ola-2025-11-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|11|2025}}, 20:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Luis Riveros Valenzuela|Riveros]] {{gol|87}}<br>[[Esteban Matus|Matus]] {{gol|90+6}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 1.909
+|refe         = Cristian Galaz
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-everton-2025-11-21/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|11|2025}}, 18:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = [[Clásico de la Región de Coquimbo|2:1]]''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Cecilio Waterman|Waterman]] {{gol|83|pen.}}<br>[[Francisco Salinas Concha|Salinas]] {{gol|90+1}}
+|golesvisita  = {{gol|74}} [[Andrés Zanini|Zanini]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 12.142
+|refe         = Miguel Araos
+|var          = Reinerio Alvarado
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-deportes-la-serena-2025-11-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|22|11|2025}}, 20:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Fernando Zampedri|Zampedri]] {{gol|33|pen.}}<br>[[Eduard Bello|Bello]] {{gol|59}}
+|golesvisita  = {{gol|56}} [[Junior Marabel|Marabel]]
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 15.832
+|refe         = Mathias Riquelme
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-palestino-2025-11-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|11|2025}}, 18:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = 
+|golesvisita  = {{gol|24}} [[Maximiliano Guerrero|Guerrero]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 10.255
+|refe         = Franco Jiménez
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-universidad-de-chile-2025-11-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|11|2025}}, 20:30
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 4:1''' (3:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Lucas Cepeda|Cepeda]] {{gol|8}}<br>[[Javier Correa|Correa]] {{gol|16}}<br>[[Víctor Felipe Méndez|Méndez]] {{gol|25}}<br>[[Salomón Rodríguez|Rodríguez]] {{gol|85}}
+|golesvisita  = {{gol|55}} [[Ignacio Mesías|Mesías]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 29.664
+|refe         = Nicolás Millas
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-uni%c3%b3n-la-calera-2025-11-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|11|2025}}, 20:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = 
+|golesvisita  = {{gol|69}} [[Carlo Villanueva Fuentes|Villanueva]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 4.397
+|refe         = Manuel Vergara
+|var          = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-huachipato-2025-11-24/
+}}
+
+==== Fecha 29 ====
+{{Partido
+|fecha        = {{fecha|28|11|2025}}, 18:30<ref>{{cita web|url=https://www.alairelibre.cl/futbol/campeonato-nacional/cobresal-vs-colo-colo-inesperado-cambio-horario/|título=El duelo de Colo Colo ante Cobresal sufrió un cambio inesperado que altera la planificación|obra=alairelibre|fechaacceso=26 de noviembre de 2025}}</ref>
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 3:0''' (2:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[César Munder|Munder]] {{gol|12||50}}<br>[[Diego Coelho|Coelho]] {{gol|44}}
+|golesvisita  = 
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 2.252
+|refe         = Juan Lara
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-colo-colo-2025-11-28/
+}}
+----
+{{Partido
+|fecha        = {{fecha|29|11|2025}}, 12:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 0:0''
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 3.578
+|refe         = Cristian Galaz
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-universidad-cat%c3%b3lica-2025-11-29/
+}}
+----
+{{Partido
+|fecha        = {{fecha|29|11|2025}}, 18:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 0:3''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = 
+|golesvisita  = {{gol|71}} [[José Bizama|Bizama]]<br>{{gol|74}} [[Ian Garguez|Garguez]]<br>{{gol|90+2}} [[Joe Abrigo|Abrigo]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 2.712
+|refe         = Gastón Philippe
+|var          = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-palestino-2025-11-29/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|11|2025}}, 18:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = 
+|golesvisita  = {{gol|77}} [[Daniel Castro Santibáñez|Castro]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.539
+|refe         = Felipe González
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-deportes-limache-2025-11-30/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|11|2025}}, 18:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = 
+|golesvisita  = {{gol|44}} [[Álvaro Ramos (futbolista)|Ramos]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = Sin {{refn|group=n.|name=CastigoEVE|El partido se jugó sin público debido a un castigo del Tribunal de Disciplina de tres partidos sin público para Everton por los disturbios ocurridos durante la fecha 24 ante Universidad Católica.<ref>{{cita web|título=El castigo que complica a Everton en su lucha por la permanencia: jugarán sin público en partido clave tras sanción de la ANFP por incidentes en el Sausalito|url=https://www.theclinic.cl/2025/11/06/el-castigo-que-complica-a-everton-en-su-lucha-por-la-permanencia-jugaran-sin-publico-en-partido-clave-tras-sancion-de-la-anfp-por-incidentes-en-el-sausalito/|fecha=6 de noviembre de 2025|fechaacceso=30 de noviembre de 2025|sitioweb=theclinic.cl}}</ref>}}
+|refe         = Nicolás Gamboa
+|var          = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/everton-deportes-iquique-2025-11-30/
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|11|2025}}, 18:00
+|local        = [[Archivo:Red Arrow Down.svg|15px]] [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado    = 2:4''' (1:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Gonzalo Castellani|Castellani]] {{gol|14}}<br>[[Bruno Jáuregui|Jáuregui]] {{gol|83}}
+|golesvisita  = {{gol|25}} [[Martín Sarrafiore|Sarrafiore]]<br>{{gol|49}} [[Maximiliano Romero|Romero]]<br>{{gol|90+2}} [[Juan Leiva|Leiva]]<br>{{gol|90+7}} [[Francisco Agustín González|F. González]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 5.618
+|refe         = [[Piero Maza]]
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-ohiggins-2025-11-30/
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|12|2025}}, 20:00<ref name=fecha29>{{cita web|url=https://www.espn.cl/futbol/chile/nota/_/id/16001238/anfp-reprograma-dos-partidos-de-la-penultima-fecha-liga-de-primera-2025|título=ANFP reprogramó dos encuentros de la penúltima fecha de la Liga de Primera|obra=ESPN Chile|fechaacceso=26 de noviembre de 2025}}</ref>
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Eduardo Vargas|Vargas]] {{gol|1}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 2.484
+|refe         = Nicolás Millas
+|var          = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-%c3%b1ublense-2025-11-29/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|12|2025}}, 20:00<ref name=fecha29/>
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Charles Aránguiz|Aránguiz]] {{gol|48}}
+|golesvisita  = {{gol|44}} [[Martín Mundaca|Mundaca]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 14.854
+|refe         = Diego Flores
+|var          = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-coquimbo-unido-2025-12-01/
+}}
+
+==== Fecha 30 ====
+{{Partido
+|fecha        = {{fecha|5|12|2025}}, 20:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 2:2''' (1:1)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Joe Abrigo|Abrigo]] {{gol|45+4}}<br>[[Junior Arias|Arias]] {{gol|90+5}}
+|golesvisita  = {{gol|18}} [[Cris Martínez|C. Martínez]]<br>{{gol|82}} [[Brayan Garrido|Garrido]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 
+|refe         = Héctor Jona
+|var          = Felipe González
+|reporte      = https://www.campeonatochileno.cl/match/palestino-huachipato-2025-12-05/
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|12|2025}}, 18:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Clemente Montes|Montes]] {{gol|54}}<br>[[Eduard Bello|Bello]] {{gol|70}}
+|golesvisita  = {{gol|38}} [[Ignacio Mesías|Mesías]]
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 16.356
+|refe         = Fernando Vejar
+|var          = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-uni%c3%b3n-la-calera-2025-12-06/
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|12|2025}}, 18:00
+|local        = [[Archivo:Red Arrow Down.svg|15px]] [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro_e_Nero2.svg|18x18px|border]]
+|resultado    = 2:3''' (1:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Álvaro Ramos (futbolista)|Ramos]] {{gol|4}}<br>[[Bryan Soto|Soto]] {{gol|47}}
+|golesvisita  = {{gol|30}} [[Matías Sepúlveda|Sepúlveda]]<br>{{gol|51}} [[Maximiliano Guerrero|Guerrero]]<br>{{gol|56}} [[Lucas di Yorio|Di Yorio]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 10.312
+|refe         = Mathias Riquelme
+|var          = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-universidad-de-chile-2025-12-06/
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|12|2025}}, 18:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 4:2''' (2:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal   = [[Cristián Zavala|Zavala]] {{gol|33||58}}<br>[[Diego Sánchez Carvajal|Sánchez]] {{gol|45|pen.}}<br>[[Francisco Salinas Concha|Salinas]] {{gol|77}}
+|golesvisita  = {{gol|19}} [[Felipe Massri|Massri]]<br>{{gol|80}} [[Ignacio Núñez Estrada|Núñez]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 6.339
+|refe         = Claudio Díaz
+|var          = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-uni%c3%b3n-espa%c3%b1ola-2025-12-06/
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|12|2025}}, 18:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Daniel Castro Santibáñez|Castro]] {{gol|85|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 3.915
+|refe         = Mario Salvo
+|var          = Franco Jiménez
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-deportes-la-serena-2025-12-06/
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|12|2025}}, 18:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Francisco Agustín González|F. González]] {{gol|90+7|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 6.343
+|refe         = Felipe González
+|var          = Juan Lara
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-everton-2025-12-06/
+}}
+----
+{{Partido
+|fecha        = {{fecha|7|12|2025}}, 18:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 1:2''' (0:2)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Vicente Pizarro|Pizarro]] {{gol|88}}
+|golesvisita  = {{gol|16}} [[Eduardo Vargas|Vargas]]<br>{{gol|22|pen.}} [[Leonardo Valencia (futbolista)|Valencia]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 35.000
+|refe         = [[Piero Maza]]
+|var          = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-audax-italiano-2025-12-07/
+}}
+----
+{{Partido
+|fecha        = {{fecha|7|12|2025}}, 18:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 5:0''' (3:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Gonzalo Sosa|Sosa]] {{gol|32|pen.|||39||45||81}}<br>[[Federico Mateos|Mateos]] {{gol|65}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 4.382
+|refe         = Gastón Philippe
+|var          = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-cobresal-2025-12-07/
+}}
+
+== Véase también ==
+* [[Anexo:Temporada 2025 del fútbol chileno|Temporada 2025 del fútbol chileno]]
+* [[Anexo:Estadísticas de la Liga de Primera 2025|Estadísticas de la Liga de Primera 2025]]
+* [[Anexo:Transferencias de la Liga de Primera 2025|Transferencias de la Liga de Primera 2025]]
+* [[Anexo:Liga de Ascenso de Chile 2025 - Detalle de resultados|Detalle de resultados Liga de Ascenso 2025]]
+
+== Notas ==
+{{listaref|2|group="n."}}
+
+==Referencias==
+{{listaref|2}}
+
+{{sucesión
+|predecesor = [[Anexo:Primera División de Chile 2024 - Detalle de resultados|Detalle de resultados 2024]]<br />febrero de 2024 - noviembre de 2024
+|título = Liga de Primera<br />Detalle de resultados 2025
+|período = febrero de 2025 - diciembre de 2025
+|sucesor = [[Anexo:Liga de Primera 2026 - Detalle de resultados|Detalle de resultados 2026]]<br />2026
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 2025 de fútbol en Chile|Resultados]]
+[[Categoría:Detalle de resultados Primera División de Chile|2025]]

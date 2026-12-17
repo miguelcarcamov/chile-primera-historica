@@ -1,0 +1,51 @@
+name: Publicar sitio
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "data/**", "raw/**", "scraper/**", "config/**"]
+  workflow_run:
+    workflows: ["Actualizar datos desde Wikipedia"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # Rebuild from the pinned raw pages (offline: uses the committed redirect/langlink caches).
+      # This also produces primera.sqlite, which is not committed, and proves the build is reproducible.
+      - name: Reconstruir datos
+        run: |
+          python -m scraper.build --offline
+          git diff --stat -- data/ || true
+      - name: Armar sitio
+        run: |
+          mkdir -p _site/data
+          cp -r site/* _site/
+          cp data/*.csv data/datapackage.json data/primera.sqlite data/LICENSE.md _site/data/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

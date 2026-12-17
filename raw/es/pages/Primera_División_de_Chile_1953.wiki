@@ -1,0 +1,161 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1953
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Colo-Colo, Estadio, 1953-06-27 (528).jpg
+|imagen_pie = Colo-Colo, campeón de la Primera División 1953
+|fecha de inicio = 
+|fecha de cierre = {{fecha|7|12|1953}}
+|edición = 21.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' (6)
+|subcampeón = [[Club Deportivo Palestino|Palestino]]
+|participantes = 14 equipos
+|goleador = {{bandera|CHI|tamaño=15px}} [[Jorge Robledo Oliver|Jorge Robledo]] ([[Club Social y Deportivo Colo-Colo|Colo-Colo]]) (26 goles)
+|anterior = [[Primera División de Chile 1952|1952]]
+|actual = 1953
+|siguiente = [[Primera División de Chile 1954|1954]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1953''' fue la 21.º edición de la máxima categoría del [[fútbol]] de [[Chile]].
+
+Fue organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], y contó con la participación de catorce equipos, luego de que ascendieran dos equipos de la recién creada [[Liga de Ascenso de Chile|Segunda División]], que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]].
+
+El campeón del torneo fue [[Club Social y Deportivo Colo-Colo|Colo-Colo]], que logró su sexto título de la categoría.<ref>{{cita noticia|título=Bien el triunfo; pero exagerado el score|url=https://arpa.udp.cl/index.php/la-nacion-16-de-noviembre-de-1953|fechaacceso=24 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=16 de noviembre de 1953|página=2}}</ref>
+
+== Equipos participantes ==
+=== Ascensos ===
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1952|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Deportivo Palestino|Palestino]]'''
+|- style="background: #ACE1AF;"
+|align=center|'''2.º'''
+|'''[[Club Social de Deportes Rangers|Rangers]]'''
+|}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg}} [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile53.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=14|empates_AUD=5|perdidos_AUD=7|gf_AUD=47|gc_AUD=36
+|ganados_COL=18|empates_COL=5|perdidos_COL=3|gf_COL=80|gc_COL=32
+|ganados_EVE=13|empates_EVE=4|perdidos_EVE=9|gf_EVE=47|gc_EVE=37
+|ganados_FER=11|empates_FER=5|perdidos_FER=10|gf_FER=55|gc_FER=56
+|ganados_GRE=11|empates_GRE=5|perdidos_GRE=10|gf_GRE=49|gc_GRE=49
+|ganados_IBE=2|empates_IBE=7|perdidos_IBE=17|gf_IBE=31|gc_IBE=61
+|ganados_MAG=5|empates_MAG=5|perdidos_MAG=16|gf_MAG=43|gc_MAG=66
+|ganados_PAL=13|empates_PAL=7|perdidos_PAL=6|gf_PAL=63|gc_PAL=47
+|ganados_RAN=9|empates_RAN=6|perdidos_RAN=11|gf_RAN=50|gc_RAN=52
+|ganados_SMO=9|empates_SMO=5|perdidos_SMO=12|gf_SMO=54|gc_SMO=67
+|ganados_SWA=10|empates_SWA=5|perdidos_SWA=11|gf_SWA=52|gc_SWA=49
+|ganados_UCA=9|empates_UCA=8|perdidos_UCA=9|gf_UCA=49|gc_UCA=43
+|ganados_UCH=13|empates_UCH=4|perdidos_UCH=9|gf_UCH=43|gc_UCH=48
+|ganados_UNI=7|empates_UNI=5|perdidos_UNI=14|gf_UNI=34|gc_UNI=54
+
+|orden_equipo= COL, PAL, AUD, EVE, UCH, GRE, FER, UCA, SWA, RAN, SMO, UNI, MAG, IBE
+
+|estado_COL=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Bianco e Nero.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+|-
+|align=center|'''{{Ord|6.|to}} título'''
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1953|Segunda División 1953]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile53.html RSSSF Chile 1953]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1952|1952]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1953
+| sucesor = [[Primera División de Chile 1954|1954]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1953]]
+[[Categoría:Temporada 1953 de fútbol en Chile|1]]

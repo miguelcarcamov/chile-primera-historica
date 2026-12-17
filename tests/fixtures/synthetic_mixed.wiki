@@ -1,0 +1,49 @@
+Synthetic page mixing the formats used between the 1960s and 2010s.
+
+==Torneo Apertura==
+===Standings===
+{| class="wikitable" style="text-align:center"
+!Pos!!Team!!Pld!!W!!D!!L!!GF!!GA!!GD!!Pts
+|-
+|1||align="left"|[[Colo-Colo]] '''(C)'''||3||2||1||0||5||2||+3||7
+|-
+|rowspan=2|2||align="left"|[[Club Universidad de Chile|U. de Chile]]||3||1||1||1||4||4||0||4
+|-
+|align="left"|[[Everton de Viña del Mar|Everton]]<ref>Note</ref>||3||1||0||2||2||4||−2||3
+|-
+|4||align="left"|[[Club Deportivo Universidad Católica|U. Católica]] (R)||3||0||2||1||2||3||−1||2
+|}
+
+===Results===
+{| class="wikitable" style="text-align:center; font-size:90%"
+!Home \ Away!![[Colo-Colo|COL]]!![[Club Universidad de Chile|UCH]]!![[Club Deportivo Universidad Católica|UC]]!![[Everton de Viña del Mar|EVE]]
+|-
+!align="left"|[[Colo-Colo]]
+|—||2–1||||
+|-
+!align="left"|[[Club Universidad de Chile|U. de Chile]]
+|||—||[[Clásico Universitario|1–1]]||
+|-
+!align="left"|[[Club Deportivo Universidad Católica|U. Católica]]
+|1–1||||—||
+|-
+!align="left"|[[Everton de Viña del Mar|Everton]]
+|0–2||1–2{{efn|Match awarded.}}||1–0||—
+|}
+
+==Torneo Clausura==
+{{Fb cl header}}
+{{Fb cl2 team |p=1 |t=[[Club Universidad de Chile|U. de Chile]] |w=2 |d=0 |l=0 |gf=4 |ga=1}}
+{{Fb cl2 team |p=2 |t=[[Colo-Colo]] |w=0 |d=0 |l=2 |gf=1 |ga=4}}
+{{Fb cl footer}}
+
+==Liguilla Pre-Libertadores==
+{{footballbox collapsible
+|date=10 December 1999
+|team1=[[Colo-Colo]]
+|score=[[Chilean football derby|3–3]] (a.e.t.)
+|team2=[[Club Universidad de Chile|Universidad de Chile]]
+|penaltyscore=4–2
+|stadium=[[Estadio Nacional Julio Martínez Prádanos|Estadio Nacional]]
+|referee=[[Juan Pérez (referee)|Juan Pérez]]
+}}

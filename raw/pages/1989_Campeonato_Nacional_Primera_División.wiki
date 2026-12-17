@@ -1,0 +1,500 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1989
+|dates=9 September 1989 – 11 February 1990
+|champions=[[Colo-Colo]] (16th title)
+|relegated=[[Deportes Valdivia]]<br>[[Rangers de Talca|Rangers]]<br>[[Unión San Felipe]] (Play-off)
+|matches=240
+|goals=606
+|continental_cup1=[[1990 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Colo-Colo]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]] (Liguilla winners)
+|top_goalscorer=[[Rubén Martínez (footballer, born 1964)|Rubén Martínez]]<br>(25 goals)
+|biggest_home_win= {{nowrap|[[Unión San Felipe|U. San Felipe]] 6–0 [[Deportes Valdivia|D. Valdivia]] (25 November)}}<br />{{nowrap|[[Deportes La Serena|D. La Serena]] 6–0 [[Deportes Valdivia|D. Valdivia]]<br />(16 December)}} 
+|biggest_away_win= 
+|highest_attendance= 76,118 {{nowrap|[[Unión Española]] 0–2 [[Colo-Colo]]<br />(7 January 1990)}} 
+|lowest_attendance=
+|total_attendance=1,420,750
+|average_attendance=5,919
+|prev_season=[[1988 Primera División de Chile|1988]]
+|next_season=[[1990 Primera División de Chile|1990]]
+}}
+
+The '''1989 Campeonato Nacional''', was the 57th season of top-flight football in Chile. [[Colo-Colo]] won its sixteenth title.<ref>{{cite web |url = http://www.colocolo.cl/historicos/1989/ | title = 1989: Campeones en la Ruca | publisher = [[Colo-Colo]] Official Web Site | access-date = 1 September 2018}}</ref> [[Club Deportivo Universidad Católica|Universidad Católica]], as Liguilla winners, also qualified for the next [[1990 Copa Libertadores|Copa Libertadores]].
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=QR
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=CLO|name_CLO=[[Cobreloa]]
+|team4=CSA|name_CSA=[[Cobresal]]
+|team5=DLS|name_DLS=[[Deportes La Serena]]
+|team6=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team7=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team8=UES|name_UES=[[Unión Española]]
+|team9=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team10=HUA|name_HUA=[[Huachipato]]
+|team11=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team12=DIQ|name_DIQ=[[Deportes Iquique]]
+|team13=FVI|name_FVI=[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|team14=USF|name_USF=[[Unión San Felipe]]
+|team15=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team16=DVA|name_DVA=[[Deportes Valdivia]]
+|win_COL=20|draw_COL=5|loss_COL=5|gf_COL=60|ga_COL=28
+|win_UCA=17|draw_UCA=8|loss_UCA=5|gf_UCA=59|ga_UCA=22
+|win_CLO=16|draw_CLO=7|loss_CLO=7|gf_CLO=52|ga_CLO=27
+|win_CSA=13|draw_CSA=10|loss_CSA=7|gf_CSA=50|ga_CSA=31
+|win_DLS=10|draw_DLS=14|loss_DLS=6|gf_DLS=39|ga_DLS=27
+|win_OHI=9|draw_OHI=13|loss_OHI=8|gf_OHI=37|ga_OHI=29
+|win_DCO=9|draw_DCO=13|loss_DCO=8|gf_DCO=21|ga_DCO=25
+|win_UES=9|draw_UES=12|loss_UES=9|gf_UES=45|ga_UES=45
+|win_NAV=8|draw_NAV=12|loss_NAV=10|gf_NAV=31|ga_NAV=39
+|win_HUA=9|draw_HUA=10|loss_HUA=11|gf_HUA=25|ga_HUA=37
+|win_EVE=9|draw_EVE=10|loss_EVE=11|gf_EVE=26|ga_EVE=40
+|win_DIQ=6|draw_DIQ=14|loss_DIQ=10|gf_DIQ=32|ga_DIQ=38
+|win_FVI=5|draw_FVI=13|loss_FVI=12|gf_FVI=31|ga_FVI=44
+|win_USF=7|draw_USF=9|loss_USF=14|gf_USF=43|ga_USF=61
+|win_RAN=7|draw_RAN=7|loss_RAN=16|gf_RAN=34|ga_RAN=48
+|win_DVA=3|draw_DVA=9|loss_DVA=18|gf_DVA=21|ga_DVA=65
+
+|col_C=#ffd700|text_C=Champions & qualified to [[1990 Copa Libertadores]]
+|result1=C
+|col_LPCL=#D0F0C0|text_LPCL=Qualified to Liguilla Pre-Copa Libertadores
+|result2=LPCL|result3=LPCL|result4=LPCL|result5=LPCL
+|col_RP=#FFCCCC|text_RP=Promotion/relegation Liguilla
+|result14=RP
+|col_R=#F8A6A6|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R
+|update=complete|source=
+}}</onlyinclude>
+
+{{winners||[[Primera División de Chile|Campeonato Nacional]]<br />1989 champions|[[Colo-Colo]]|16th}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CLO|team2=CSA|team3=COL|team4=DCO|team5=EVE
+|team6=FVI|team7=HUA|team8=DIQ|team9=DLS|team10=NAV
+|team11=OHI|team12=UCA|team13=UES|team14=USF|team15=RAN
+|team16=DVA
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_CSA=5–1
+|match_CLO_COL=2–1
+|match_CLO_DCO=0–0
+|match_CLO_EVE=3–1
+|match_CLO_FVI=1–0
+|match_CLO_HUA=2–0
+|match_CLO_DIQ=1–0
+|match_CLO_DLS=2–1
+|match_CLO_NAV=3–1
+|match_CLO_OHI=1–0
+|match_CLO_UCA=3–2
+|match_CLO_UES=2–2
+|match_CLO_USF=4–0
+|match_CLO_RAN=5–1
+|match_CLO_DVA=4–0
+
+|name_CSA=[[Cobresal]]
+|match_CSA_CLO=0–0
+|match_CSA_COL=1–2
+|match_CSA_DCO=2–0
+|match_CSA_EVE=0–1
+|match_CSA_FVI=2–0
+|match_CSA_HUA=3–1
+|match_CSA_DIQ=3–1
+|match_CSA_DLS=5–0
+|match_CSA_NAV=5–0
+|match_CSA_OHI=1–1
+|match_CSA_UCA=0–0
+|match_CSA_UES=3–1
+|match_CSA_USF=2–2
+|match_CSA_RAN=2–0
+|match_CSA_DVA=4–1
+
+|name_COL=[[Colo-Colo]]
+|match_COL_CLO=3–1
+|match_COL_CSA=1–1
+|match_COL_DCO=0–0
+|match_COL_EVE=3–1
+|match_COL_FVI=6–2
+|match_COL_HUA=2–0
+|match_COL_DIQ=2–1
+|match_COL_DLS=1–2
+|match_COL_NAV=4–1
+|match_COL_OHI=1–3
+|match_COL_UCA=0–0
+|match_COL_UES=1–5
+|match_COL_USF=4–0
+|match_COL_RAN=1–0
+|match_COL_DVA=4–1
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_CLO=1–0
+|match_DCO_CSA=1–0
+|match_DCO_COL=0–2
+|match_DCO_EVE=1–3
+|match_DCO_FVI=0–0
+|match_DCO_HUA=0–2
+|match_DCO_DIQ=0–0
+|match_DCO_DLS=1–0
+|match_DCO_NAV=1–0
+|match_DCO_OHI=1–2
+|match_DCO_UCA=0–0
+|match_DCO_UES=1–1
+|match_DCO_USF=2–0
+|match_DCO_RAN=1–0
+|match_DCO_DVA=2–2
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_CLO=3–2
+|match_EVE_CSA=0–0
+|match_EVE_COL=0–0
+|match_EVE_DCO=0–0
+|match_EVE_FVI=1–3
+|match_EVE_HUA=0–0
+|match_EVE_DIQ=2–2
+|match_EVE_DLS=1–0
+|match_EVE_NAV=0–0
+|match_EVE_OHI=1–0
+|match_EVE_UCA=0–1
+|match_EVE_UES=0–0
+|match_EVE_USF=3–1
+|match_EVE_RAN=0–2
+|match_EVE_DVA=1–0
+
+|name_FVI=[[C.D. Arturo Fernández Vial|F. Vial]]
+|match_FVI_CLO=0–0
+|match_FVI_CSA=2–0
+|match_FVI_COL=2–3
+|match_FVI_DCO=1–2
+|match_FVI_EVE=1–0
+|match_FVI_HUA=1–1
+|match_FVI_DIQ=1–1
+|match_FVI_DLS=0–0
+|match_FVI_NAV=2–2
+|match_FVI_OHI=1–1
+|match_FVI_UCA=0–3
+|match_FVI_UES=0–0
+|match_FVI_USF=4–0
+|match_FVI_RAN=0–0
+|match_FVI_DVA=4–0
+
+|name_HUA=[[Huachipato]]
+|match_HUA_CLO=0–2
+|match_HUA_CSA=0–2
+|match_HUA_COL=0–3
+|match_HUA_DCO=0–1
+|match_HUA_EVE=3–0
+|match_HUA_FVI=1–1
+|match_HUA_DIQ=1–0
+|match_HUA_DLS=0–1
+|match_HUA_NAV=0–0
+|match_HUA_OHI=1–1
+|match_HUA_UCA=2–1
+|match_HUA_UES=1–0
+|match_HUA_USF=2–2
+|match_HUA_RAN=1–0
+|match_HUA_DVA=1–0
+
+|name_DIQ=[[Deportes Iquique|Iquique]]
+|match_DIQ_CLO=1–1
+|match_DIQ_CSA=0–0
+|match_DIQ_COL=0–1
+|match_DIQ_DCO=0–0
+|match_DIQ_EVE=3–1
+|match_DIQ_FVI=1–1
+|match_DIQ_HUA=1–1
+|match_DIQ_DLS=2–0
+|match_DIQ_NAV=1–1
+|match_DIQ_OHI=0–0
+|match_DIQ_UCA=1–0
+|match_DIQ_UES=2–0
+|match_DIQ_USF=1–4
+|match_DIQ_RAN=3–1
+|match_DIQ_DVA=2–0
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_CLO=0–0
+|match_DLS_CSA=1–1
+|match_DLS_COL=1–0
+|match_DLS_DCO=0–0
+|match_DLS_EVE=3–1
+|match_DLS_FVI=4–1
+|match_DLS_HUA=5–0
+|match_DLS_DIQ=1–1
+|match_DLS_NAV=1–1
+|match_DLS_OHI=0–0
+|match_DLS_UCA=1–1
+|match_DLS_UES=2–2
+|match_DLS_USF=1–1
+|match_DLS_RAN=3–2
+|match_DLS_DVA=6–0
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_CLO=1–0
+|match_NAV_CSA=2–0
+|match_NAV_COL=1–2
+|match_NAV_DCO=0–1
+|match_NAV_EVE=1–1
+|match_NAV_FVI=2–0
+|match_NAV_HUA=1–0
+|match_NAV_DIQ=1–1
+|match_NAV_DLS=0–1
+|match_NAV_OHI=0–0
+|match_NAV_UCA=1–2
+|match_NAV_UES=1–0
+|match_NAV_USF=2–1
+|match_NAV_RAN=3–3
+|match_NAV_DVA=1–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_CLO=3–1
+|match_OHI_CSA=1–1
+|match_OHI_COL=0–2
+|match_OHI_DCO=1–1
+|match_OHI_EVE=1–1
+|match_OHI_FVI=1–0
+|match_OHI_HUA=1–2
+|match_OHI_DIQ=3–2
+|match_OHI_DLS=0–0
+|match_OHI_NAV=3–0
+|match_OHI_UCA=1–1
+|match_OHI_UES=1–2
+|match_OHI_USF=4–0
+|match_OHI_RAN=0–0
+|match_OHI_DVA=2–0
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_CLO=2–0
+|match_UCA_CSA=3–0
+|match_UCA_COL=1–3
+|match_UCA_DCO=2–1
+|match_UCA_EVE=6–1
+|match_UCA_FVI=6–1
+|match_UCA_HUA=0–0
+|match_UCA_DIQ=5–0
+|match_UCA_DLS=1–0
+|match_UCA_NAV=2–1
+|match_UCA_OHI=3–0
+|match_UCA_UES=2–2
+|match_UCA_USF=3–0
+|match_UCA_RAN=5–1
+|match_UCA_DVA=2–0
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_CLO=1–2
+|match_UES_CSA=2–4
+|match_UES_COL=0–2
+|match_UES_DCO=1–1
+|match_UES_EVE=1–1
+|match_UES_FVI=2–2
+|match_UES_HUA=2–2
+|match_UES_DIQ=3–2
+|match_UES_DLS=0–2
+|match_UES_NAV=1–1
+|match_UES_OHI=1–4
+|match_UES_UCA=2–1
+|match_UES_USF=2–1
+|match_UES_RAN=3–1
+|match_UES_DVA=3–0
+
+|name_USF=[[Unión San Felipe|San Felipe]]
+|match_USF_CLO=0–4
+|match_USF_CSA=2–2
+|match_USF_COL=0–2
+|match_USF_DCO=2–1
+|match_USF_EVE=3–0
+|match_USF_FVI=1–0
+|match_USF_HUA=2–3
+|match_USF_DIQ=1–1
+|match_USF_DLS=1–1
+|match_USF_NAV=2–2
+|match_USF_OHI=3–2
+|match_USF_UCA=1–2
+|match_USF_UES=2–2
+|match_USF_RAN=2–3
+|match_USF_DVA=6–0
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_CLO=0–0
+|match_RAN_CSA=1–2
+|match_RAN_COL=2–4
+|match_RAN_DCO=3–0
+|match_RAN_EVE=0–1
+|match_RAN_FVI=2–0
+|match_RAN_HUA=3–0
+|match_RAN_DIQ=1–1
+|match_RAN_DLS=1–1
+|match_RAN_NAV=0–2
+|match_RAN_OHI=1–0
+|match_RAN_UCA=0–0
+|match_RAN_UES=1–2
+|match_RAN_USF=0–1
+|match_RAN_DVA=3–1
+
+|name_DVA=[[Deportes Valdivia|Valdivia]]
+|match_DVA_CLO=2–1
+|match_DVA_CSA=0–3
+|match_DVA_COL=0–0
+|match_DVA_DCO=1–1
+|match_DVA_EVE=0–1
+|match_DVA_FVI=1–1
+|match_DVA_HUA=0–0
+|match_DVA_DIQ=2–1
+|match_DVA_DLS=1–1
+|match_DVA_NAV=1–2
+|match_DVA_OHI=1–1
+|match_DVA_UCA=0–2
+|match_DVA_UES=0–2
+|match_DVA_USF=2–2
+|match_DVA_RAN=4–2
+
+|update=complete|source=
+}}
+
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Rubén Martínez (footballer, born 1964)|Rubén Martínez]]||[[Cobresal]]||25
+|}
+
+==Liguilla Pre-Copa Libertadores==
+=== Semifinals ===
+{{football box collapsible
+|date = 15 February 1990
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 3 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 =[[Rodrigo Barrera|Barrera]] {{goal|9}}, {{goal|37}}<br />[[Fabián Estay|Estay]] {{goal|24}}
+|goals2 =
+|stadium =[[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]], [[Santiago]]
+|attendance =5,143
+|referee = S. Imperatore 	 
+}}
+{{football box collapsible
+|date = 15 February 1990
+|team1 = [[Cobreloa]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes La Serena]]
+|goals1 =[[Own-goal]] {{goal|8}}<br />[[Adrián Czornomaz|Czornomaz]]{{goal|21}}<br />[[:es:Marcelo Álvarez (futbolista)|Álvarez]] {{goal|63}}
+|goals2 =[[Gustavo De Luca|De Luca]] {{goal|90}}
+|stadium =[[Estadio Municipal de Calama|Estadio Municipal]], [[Calama, Chile|Calama]]
+|attendance =4,868
+|referee =I. Guerrero 	 	  
+}}
+{{football box collapsible
+|date = 18 February 1990
+|team1 = [[Cobresal]]
+|score = 3 – 2 {{aet}}|
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =Matuszyczk {{goal|46}}, {{goal| 57}}<br />Bravo {{goal|65}}
+|goals2 =[[Andrés Romero (Chilean footballer)|Romero]] {{goal|110}}<br />[[Fabián Estay|Estay]] {{goal|114}} 
+|stadium =[[Estadio El Cobre de El Salvador|Estadio El Cobre]], [[El Salvador, Chile|El Salvador]]
+|attendance =3,239
+|referee =H. Silva 
+}}
+{{football box collapsible
+|date = 18 February 1990
+|team1 = [[Deportes La Serena]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Leonel Contreras|L. Contreras]] {{goal|73}}
+|goals2 =
+|stadium =[[Estadio La Portada]], [[La Serena, Chile|La Serena]] 
+|attendance = 9,708
+|referee =C. Robles 	 
+}}
+=== Final ===
+{{football box collapsible
+|date = 21 February 1990
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 4 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =Olivarez  {{goal|7}}, {{goal|76}}<br>[[Jorge Contreras|J. Contreras]]  {{goal|73}}<br>[[Raimundo Tupper|Tupper]]  {{goal|90}} 
+|goals2 = [[Claudio Tello|Tello]]  {{goal|54}} 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =21,384 
+|referee =H. Silva
+}}
+<small>[[Club Deportivo Universidad Católica|Universidad Católica]] qualified for the [[1989 Copa Libertadores]]</small>
+
+==Promotion/relegation Liguilla==
+{{football box collapsible
+|date =14 February 1990
+|team1 = [[Santiago Wanderers]]
+|score = 5 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Magallanes|Magallanes]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =10,680
+|referee =J. Massardo
+}}
+{{football box collapsible
+|date =17 February 1990
+|team1 = [[Unión San Felipe]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Magallanes|Magallanes]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =2,359
+|referee =I. Guerrero
+}}
+{{football box collapsible
+|date =20 February 1990
+|team1 = [[Santiago Wanderers]]
+|score = 2 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Unión San Felipe]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =25,778
+|referee =S. Imperatore
+}}
+=== Promotion play-off match ===
+{{football box collapsible
+|date =24 February 1990
+|team1 = [[Santiago Wanderers]]
+|score = 4 – 1 {{aet}}|
+|report = <!--match report link goes here -->
+|team2 = [[Unión San Felipe]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance =17,809
+|referee =H. Silva
+}}
+*[[Santiago Wanderers]] promoted to [[Primera División de Chile|Primera División]]
+
+== See also ==
+* [[1989 Copa Digeder]]
+* [[1989 Copa Invierno]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile89.html RSSSF Chile 1989]
+
+{{Primera División de Chile}}
+{{DEFAULTSORT:1989 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1989 in South American football leagues|Chile]]
+[[Category:1989 in Chilean football|Primera]]

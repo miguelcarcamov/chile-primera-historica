@@ -1,0 +1,2869 @@
+{{evento|futuro=sí|deporte|fútbol}}
+{{Ficha de competición deportiva
+| nombre          = Liga de Primera 2027
+| deporte         = Fútbol
+| tipo            = 
+| imagen          = Estadiozorrosdeldesierto2017-01.jpg 
+| imagen_tamaño   = 
+| imagen_pie      = El [[Estadio Zorros del Desierto]] acogerá partidos de la [[Liga de Primera]], después de dos años de ausencia, luego del ascenso de [[Club de Deportes Cobreloa|Cobreloa]] desde la [[Liga de Ascenso de Chile|Liga de Ascenso]]
+| ubicación       = {{Bandera|CHI|tamaño=15px}} [[Chile]]
+| categoría       = [[Liga de Primera|Primera División]]
+| fecha de inicio = {{fecha||1|2027}}
+| fecha de cierre = {{fecha||12|2027}}
+| edición         = {{ord|111.|a}}
+| patrocinador    = [[Mercado Libre]]
+| campeón         = 
+| subcampeón      = 
+| participantes   = 16 equipos
+| partidos        = 0 de 240
+| goles           = 0 (0 por partido)
+| goleador        = 
+| descendidos     = <!-- este espacio es para los resultados finales del campeonato, no los movimientos que lo precedieron -->
+| anterior        = [[Liga de Primera 2026|2026]]
+| actual          = [[Liga de Primera]] 2027
+| siguiente       = [[Liga de Primera 2028|2028]]
+| página web      = https://www.campeonatochileno.cl/
+| televisión      = {{lsv|[[TNT Sports (Chile)|TNT Sports]]|[[HBO Max]]|[[Canal 13 (Chile)|Canal 13]]|[[T13 En Vivo]]}}
+}}
+
+La '''[[Liga de Primera]] 2027''', llamada «'''Liga de Primera Mercado Libre 2027'''» por fines de patrocinio, será la {{ord|111.|a}} edición de la primera categoría del [[Fútbol en Chile|fútbol chileno]]. 
+
+Las novedades para este torneo son: el retorno de [[Club de Deportes Cobreloa|Cobreloa]] a la primera categoría del fútbol chileno tras dos años en la [[Liga de Ascenso de Chile|Liga de Ascenso]] al coronarse campeón de la segunda categoría en la temporada 2026 tras derrotar en definición por penales a [[San Luis de Quillota|San Luis]] (5-4) en partido de definición jugado en el [[Estadio Santa Laura]], en Santiago, y el propio cuadro de Quillota que se impuso en la liguilla consiguiendo volver después de nueve años en la división de plata.
+
+[[Mercado Libre]] cumplirá su segundo año como auspiciador del torneo de la edición 2027.<ref>{{Cita web|url=https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2025/12/11/anfp-firma-millonario-acuerdo-con-mercado-libre-y-la-liga-de-primera-tendra-nuevo-nombre-en-2026.shtml|título=ANFP firma millonario acuerdo con Mercado Libre y la Liga de Primera tendrá nuevo nombre en 2026|fechaacceso=2025-12-11|apellido=Vega|nombre=Francisco Solís|fecha=2025-12-11|sitioweb=BioBioChile|idioma=}}</ref>
+
+== Formato ==
+
+Los 16 equipos juegan 30 partidos cada uno a lo largo de 30 fechas, en 2 ruedas de 15 fechas, bajo el [[sistema de todos contra todos]]. En este torneo se usará el sistema de puntos, de acuerdo a la reglamentación de la Internacional [[International Football Association Board|F. A. Board]], asignándose tres puntos al equipo que resulte ganador, un punto a cada uno en caso de empate y cero puntos al perdedor. 
+
+El equipo que resulte campeón, además del {{ord|2.|o}} y el campeón de la [[Copa de la Liga de Chile 2027]], clasificarán a la [[Copa Libertadores 2028]], el {{ord|3.|er}} lugar jugará un partido de [[#Serie Pre-Libertadores|Serie Pre-Libertadores]] para la [[Copa Libertadores 2028]] contra el campeón de la [[Copa Chile 2027]], mientras el {{ord|4.|o}}, {{ord|5.|o}} y {{ord|6.|o}} y el perdedor de la [[#Serie Pre-Libertadores|Serie Pre-Libertadores]] se llevaran un cupo a la [[Copa Sudamericana 2028]]. 
+
+En la zona baja de la tabla, los 2 últimos equipos ubicados en la tabla de posiciones, serán los que pierdan la categoría de forma directa.
+
+El orden de clasificación de los equipos, se determinará en una tabla de cómputo general, de la siguiente manera:<ref>{{cita web|título=Bases campeonato nacional de primera división temporada 2024|url=https://www.anfp.cl/documentos/8a39e04f489e954fc046f5f9303fe585.pdf#page=38|página=38|sitioweb=ANFP|fechaacceso=15 de febrero de 2024}}</ref>
+
+#Mayor cantidad de puntos; 
+#Mayor diferencia de goles a favor; en caso de igualdad;
+#Mayor cantidad de partidos ganados; en caso de igualdad;
+#Mayor cantidad de goles convertidos; en caso de igualdad;
+#Mayor cantidad de goles de visita marcados; en caso de igualdad;
+#Menor cantidad de tarjetas rojas recibidas; en caso de igualdad;
+#Menor cantidad de tarjetas amarillas recibidas; en caso de igualdad;
+#Sorteo.
+
+En cuanto al campeón del torneo, se definirá de acuerdo al siguiente sistema:
+
+#Mayor cantidad de puntos obtenidos; en caso de igualdad;
+#Partido de definición en cancha neutral.
+
+En caso de que la igualdad, sea de más de dos equipos, esta se dejará reducida a dos clubes, de acuerdo al orden de clasificación de los equipos determinado anteriormente.
+
+== Relevos ==
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Liga de Ascenso de Chile 2027|Liga de Ascenso]]
+|- style="background: #FFB0B0;"
+|align=center|'''15.º'''
+|'''[[Club de Deportes Unión La Calera|Unión La Calera]]'''
+|- style="background: #FFB0B0;"
+|align=center|'''16.º'''
+|'''[[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Liga de Ascenso de Chile 2026|Liga de Ascenso]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club de Deportes Cobreloa|Cobreloa]]
+|- style="background: #ACE1AF;"
+|align=center|{{abbr|'''PO'''|Play-offs}}
+|'''[[San Luis de Quillota|San Luis]]
+|}
+{{Final columnas}}
+
+== Localización ==
+{|
+|- style="vertical-align: top;"
+|
+{|class="wikitable" style="background:whitesmoke; white-space:nowrap; text-align:center; margin:auto; width:50%;"
+!width=200|Equipo
+!width=200|Región
+!width=200|Ciudad
+|-
+|[[Club de Deportes Cobreloa|Cobreloa]]
+|{{Bandera2|Antofagasta|tamaño=18px}}
+|[[Calama]]
+|-
+|[[Club de Deportes Cobresal|Cobresal]]
+|{{Bandera2|Atacama|tamaño=18px}}
+|[[El Salvador (Chile)|El Salvador]]
+|-
+|[[Coquimbo Unido]]
+|rowspan=2|{{Bandera2|Coquimbo|tamaño=18px}}
+|[[Coquimbo]]
+|-
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|-
+|[[Club de Deportes Limache|Deportes Limache]]
+|rowspan=3|{{Bandera2|Valparaíso|tamaño=18px}}
+|[[Limache]]
+|-
+|[[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|[[San Luis de Quillota|San Luis]]
+|[[Quillota]]
+|-
+|[[Audax Italiano]]
+|rowspan=5|{{Bandera|Región Metropolitana|tamaño=18px}} [[Región Metropolitana de Santiago|Metropolitana]]
+|rowspan=5|[[Santiago de Chile|Santiago]]
+|-
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|-
+|[[Club Deportivo Palestino|Palestino]]
+|-
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Club Deportivo O'Higgins|O'Higgins]]
+|{{Bandera2|O'Higgins|tamaño=18px}}
+|[[Rancagua]]
+|-
+|[[Club Deportivo Ñublense|Ñublense]]
+|{{Bandera2|Ñuble|tamaño=18px}}
+|[[Chillán]]
+|-
+|[[Club Deportivo Huachipato|Huachipato]]
+|rowspan=2|{{Bandera2|Biobío|tamaño=18px}}
+|[[Talcahuano]]
+|-
+|[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|[[Concepción (Chile)|Concepción]]
+|}
+
+</td><td valign=top>
+
+{| class="wikitable mw-collapsible" style="font-size:50%; text-align: center; width: 30%;"
+! colspan="1" align="center" style="with: 100%;" |Ubicación de los equipos 
+|-
+|{{Mapa de localización+|Chile|mapa_alternativo=Chile loc map.svg|float=right|ancho=300|etiqueta=|lugares=
+{{Etiqueta imagen pequeña|x=-135.0|y=-101.0|escala=-1|texto='''[[Club de Deportes Cobreloa|Cobreloa]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-166.70|y=-162.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes Cobresal|Cobresal]]'''}}
+{{Etiqueta imagen pequeña|x=-64.0|y=-230.0|escala=-1|texto='''[[Coquimbo Unido]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-143.70|y=-229.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes La Serena|Deportes La Serena]]'''}}
+{{Etiqueta imagen pequeña|x=-100.0|y=-263.0|escala=-1|texto= '''Valparaiso'''[[Archivo:Red pog.svg|12px]] }}
+{{Etiqueta imagen pequeña|x=-152.0|y=-276.0|escala=-1|texto=[[Archivo:Red pog.svg|12px]] '''Equipos de Santiago'''}}
+{{Etiqueta imagen pequeña|x=-155.0|y=-287.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo O'Higgins|O'Higgins]]'''}}
+{{Etiqueta imagen pequeña|x=-136|y=-327.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo Ñublense|Ñublense]]'''}}
+{{Etiqueta imagen pequeña|x=-70.0|y=-330.0|escala=-1|texto='''[[Club Deportivo Huachipato|Huachipato]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-125.0|y=-333.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Social y de Deportes Concepción|Deportes Concepción]]''' }}
+}}
+|}
+|}
+
+{|
+|- style="vertical-align: top;"
+|
+{| class="wikitable mw-collapsible" style="font-size:50%; text-align: center; width: 30%;"
+! colspan="1" align="center" style="with: 100%;" |Equipos de Santiago
+|-
+|{{Mapa de localización+|Chile|mapa_alternativo=Comunas de Santiago (plain).svg|float=center|ancho=300|etiqueta=Ubicación de los clubes del [[Gran Santiago]]|lugares=
+{{Etiqueta imagen pequeña|x=-190.70|y=-95.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''}}
+{{Etiqueta imagen pequeña|x=-190.70|y=-180.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Audax Italiano]]'''}}
+{{Etiqueta imagen pequeña|x=-88.51|y=-185|escala=-1|texto='''[[Club Deportivo Palestino|Palestino]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-170.70|y=-150.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''}}
+{{Etiqueta imagen pequeña|x=-170.70|y=-130.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Universidad de Chile|Universidad de Chile]]'''}} 
+}}
+|}
+</td><td valign=top>
+
+{|
+|- style="vertical-align: top;"
+|
+{| class="wikitable mw-collapsible" style="font-size:50%; text-align: center; width: 30%;"
+! colspan="1" align="center" style="with: 100%;" |Equipos de la Región de Valparaiso
+|-
+|{{Mapa de localización+|Chile|mapa_alternativo=Provincias de Valparaiso.svg|float=center|ancho=300|etiqueta=Ubicación de los clubes de la [[Región de Valparaíso]]|lugares=
+{{Etiqueta imagen pequeña|x=-108.70|y=-175.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[San Luis de Quillota|San Luis]]'''}} 
+{{Etiqueta imagen pequeña|x=-102.70|y=-195.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes Limache|Deportes Limache]]'''}}
+{{Etiqueta imagen pequeña|x=-25.51|y=-200|escala=-1|texto='''[[Everton de Viña del Mar|Everton]]''' [[Archivo:Red pog.svg|6px]]}}
+}}
+|}
+</td><td valign=top>
+
+|}
+|}
+{{espacio}}
+
+== Información ==
+{| class="wikitable" style="white-space:nowrap; font-size:90%; text-align:left; margin:auto; width:100%;"
+|- 
+! Equipo
+! Entrenador
+! Estadio
+! Capacidad
+! Proveedor
+! Auspiciador
+|-
+| {{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]] 
+| {{Bandera|tamaño=15px|?}}
+| [[Estadio Bicentenario de La Florida|Bicentenario de La Florida]]
+| 12{{esd}}275
+| {{Bandera|tamaño=15px|ITA}} [[Macron (marca)|Macron]] 
+| {{Bandera|tamaño=15px|CUW}} Apuestas Royal 
+|-
+| {{flagbdr|600px solid HEX-FF8000.svg}} [[Club de Deportes Cobreloa|Cobreloa]]
+| {{Bandera|tamaño=15px|CHI}} [[Mario Salas]]
+| [[Estadio Zorros del Desierto|Zorros del Desierto]]
+| 12{{esd}}102
+| {{Bandera|tamaño=15px|CHI}} [[Siker (marca)|Siker]]
+| {{Bandera|tamaño=15px|CHI}} Minera El Abra
+|-
+| {{flagbdr|600px Bianco Arancio e Bianco.svg}} [[Club de Deportes Cobresal|Cobresal]]
+| {{Bandera|tamaño=15px|CHI}} [[Ronald Fuentes]]
+| [[Estadio El Cobre|El Cobre]]
+| 11{{esd}}230
+| {{Bandera|tamaño=15px|CHI}} [[KS7 (marca)|KS7]] 
+| {{Bandera|tamaño=15px|CUW}} JetBet 
+|-
+| {{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| {{Bandera|tamaño=15px|ARG}} [[Fernando Ortiz (futbolista)|Fernando Ortiz]]
+| [[Estadio Monumental (Chile)|Monumental]]
+| 43{{esd}}667
+| {{Bandera|tamaño=15px|ALE}} [[Adidas]]
+| {{Bandera|tamaño=15px|CUW}} Jugabet
+|-
+| {{flagbdr|Giallo e Nero.svg}} [[Coquimbo Unido]]
+| {{Bandera|tamaño=15px|CHI}} [[Hernán Caputto]]
+| [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+| 20{{esd}}126
+| {{Bandera|tamaño=15px|ESP}} [[Kelme]]
+| {{Bandera|tamaño=15px|CUW}} Pin-Up Casino
+|-
+| {{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]]
+| {{Bandera|tamaño=15px|CHI}} [[Fernando Díaz (entrenador)|Fernando Díaz]]
+| [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Ester Roa]]
+| 33{{esd}}000
+| {{Bandera|tamaño=15px|ESP}} [[Kelme]]
+| {{Bandera|tamaño=15px|CHI}} Amen Leather
+|-
+| {{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+| {{Bandera|tamaño=15px|?}} 
+| [[Estadio La Portada|La Portada]]
+| 18{{esd}}500
+| {{Bandera|tamaño=15px|ARG}} Fiume
+| {{Bandera|tamaño=15px|CUW}} Apuestas Royal
+|-
+| {{flagbdr|600px solid HEX-FF0000.svg}} [[Club de Deportes Limache|Deportes Limache]]
+| {{Bandera|tamaño=15px|CHI}} [[Víctor Rivero]]
+| [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+| 7700
+| {{Bandera|tamaño=15px|CHI}} [[Claus-7]]
+| {{Bandera|tamaño=15px|CUR}} Apuestas Royal
+|-
+| {{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+| {{Bandera|tamaño=15px|ARG}} [[Walter Ribonetto]]
+| [[Estadio Sausalito|Sausalito]]
+| 20{{esd}}298
+| {{Bandera|tamaño=15px|USA}} [[Skechers]]
+| {{Bandera|tamaño=15px|USA}} TerraWind
+|-
+| {{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]]
+| {{Bandera|tamaño=15px|CHI}} [[Jaime García Arévalo|Jaime García]]
+| [[Estadio Huachipato-CAP Acero|Huachipato-CAP Acero]]
+| 10{{esd}}000
+| {{Bandera|tamaño=15px|ECU}} [[Marathon Sports|Marathon]]
+| {{Bandera|tamaño=15px|CUW}} JetBet
+|-
+| {{flagbdr|600px solid HEX-FF0000.svg}} [[Club Deportivo Ñublense|Ñublense]]
+| {{Bandera|tamaño=15px|CHI}} Vicente Núñez
+| [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+| 12{{esd}}130
+| {{Bandera|tamaño=15px|ITA}} [[Macron (marca)|Macron]]
+| {{Bandera|tamaño=15px|CUW}} Apuestas Royal
+|- 
+| {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+| {{Bandera|tamaño=15px|ARG}}  [[Lucas Bovaglio]]
+| [[Estadio El Teniente|El Teniente]]
+| 12{{esd}}476
+| {{Bandera|tamaño=15px|ESP}} [[Joma]]
+| {{Bandera|tamaño=15px|CUW}} BC.Game
+|-
+| {{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+| {{Bandera|tamaño=15px|ARG}} [[Francisco Meneghini]]
+| [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] 
+| 7500
+| {{Bandera|tamaño=15px|USA}} [[Capelli Sport|Capelli]]
+| {{Bandera|tamaño=15px|PLE}} [[Bank of Palestine]]
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[San Luis de Quillota|San Luis]]
+|{{Bandera|CHI|tamaño=15px}} [[Humberto Suazo]]
+|[[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|7700
+|{{Bandera|CHI|tamaño=15px}} [[Claus-7]]
+|{{Bandera|EST|tamaño=15px}} Coolbet
+|-
+| {{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+| {{Bandera|tamaño=15px|?}}
+| [[Claro Arena]]
+| 20{{esd}}249
+| {{Bandera|tamaño=15px|ALE}} [[Puma (marca)|Puma]]
+| {{Bandera|tamaño=15px|CHI}} [[Banco Bice|BICE]]
+|- 
+| {{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+| {{Bandera|tamaño=15px|ARG}} [[Fernando Gago]]
+| [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+| 48{{esd}}665
+| {{Bandera|tamaño=15px|ALE}} [[Adidas]]
+| {{Bandera|tamaño=15px|CUW}} Jugabet
+|}
+
+== Desarrollo ==
+=== Clasificación ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado={{fecha|1|1|2027}}
+
+<!-- Actualizar -->
+|fuente=[https://www.campeonatochileno.cl/ligas/liga-de-primera-mercado-libre/ Campeonato Chileno]
+
+<!-- Enlaces -->
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COB=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_CCO=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_COQ=[[Coquimbo Unido]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_DLS=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_LIM=[[Club de Deportes Limache|Deportes Limache]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_ÑUB=[[Club Deportivo Ñublense|Ñublense]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SLQ=[[San Luis de Quillota|San Luis]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+<!-- Resultados -->
+|ganados_AUD=0|empates_AUD=0|perdidos_AUD=0|gf_AUD=0|gc_AUD=0<!-- Audax Italiano -->
+|ganados_COB=0|empates_COB=0|perdidos_COB=0|gf_COB=0|gc_COB=0<!-- Cobreloa -->
+|ganados_CSL=0|empates_CSL=0|perdidos_CSL=0|gf_CSL=0|gc_CSL=0<!-- Cobresal -->
+|ganados_CCO=0|empates_CCO=0|perdidos_CCO=0|gf_CCO=0|gc_CCO=0<!-- Colo-Colo -->
+|ganados_COQ=0|empates_COQ=0|perdidos_COQ=0|gf_COQ=0|gc_COQ=0<!-- Coquimbo Unido -->
+|ganados_CON=0|empates_CON=0|perdidos_CON=0|gf_CON=0|gc_CON=0<!-- Deportes Concepción -->
+|ganados_DLS=0|empates_DLS=0|perdidos_DLS=0|gf_DLS=0|gc_DLS=0<!-- Deportes La Serena -->
+|ganados_LIM=0|empates_LIM=0|perdidos_LIM=0|gf_LIM=0|gc_LIM=0<!-- Deportes Limache -->
+|ganados_EVE=0|empates_EVE=0|perdidos_EVE=0|gf_EVE=0|gc_EVE=0<!-- Everton -->
+|ganados_HUA=0|empates_HUA=0|perdidos_HUA=0|gf_HUA=0|gc_HUA=0<!-- Huachipato -->
+|ganados_ÑUB=0|empates_ÑUB=0|perdidos_ÑUB=0|gf_ÑUB=0|gc_ÑUB=0<!-- Ñublense -->
+|ganados_OHI=0|empates_OHI=0|perdidos_OHI=0|gf_OHI=0|gc_OHI=0<!-- O'Higgins -->
+|ganados_PAL=0|empates_PAL=0|perdidos_PAL=0|gf_PAL=0|gc_PAL=0<!-- Palestino -->
+|ganados_SLQ=0|empates_SLQ=0|perdidos_SLQ=0|gf_SLQ=0|gc_SLQ=0<!-- San Luis -->
+|ganados_UCA=0|empates_UCA=0|perdidos_UCA=0|gf_UCA=0|gc_UCA=0<!-- Universidad Católica -->
+|ganados_UCH=0|empates_UCH=0|perdidos_UCH=0|gf_UCH=0|gc_UCH=0<!-- Universidad de Chile -->
+
+<!-- Ubicaciones -->
+|orden_equipo=AUD, COB, CSL, CCO, COQ, CON, DLS, LIM, EVE, HUA, ÑUB, OHI, PAL, SLQ, UCA, UCH
+
+<!-- Ajustes -->
+
+<!-- Colores -->
+|color_CHA = #FFDD66
+|color_LIB = #FFEE99
+|color_PLI = #FFFFBB
+|color_SUD = #CCDDEE
+|color_REL = #FFCCCC
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado2  = LIB
+|resultado3  = PLI
+|resultado4  = SUD
+|resultado5  = SUD
+|resultado6  = SUD
+|resultado15 = REL
+|resultado16 = REL
+
+|encabezado_notas= Clasificación
+|texto_CHA = {{nowrap|Campeón y fase de grupos de [[Copa Libertadores de América|Copa Libertadores]]}}
+|texto_LIB = {{nowrap|Fase de grupos de [[Copa Libertadores de América|Copa Libertadores]]}}
+|texto_PLI = {{nowrap|[[#Definición Pre-Libertadores|Definición Pre-Libertadores]]}}
+|texto_SUD = {{nowrap|[[Copa Sudamericana]]}}
+|texto_REL = {{nowrap|Descenso a [[Liga de Ascenso de Chile|Liga de Ascenso]]}}
+}}
+
+=== Evolución ===
+{| class="wikitable" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:100%;"
+|- 
+!width=18|Equipo / Fecha
+!width=40|01
+!width=40|02
+!width=40|03
+!width=40|04
+!width=40|05
+!width=40|06
+!width=40|07
+!width=40|08
+!width=40|09
+!width=40|10
+!width=40|11
+!width=40|12
+!width=40|13
+!width=40|14
+!width=40|15
+!width=40|16
+!width=40|17
+!width=40|18
+!width=40|19
+!width=40|20
+!width=40|21
+!width=40|22
+!width=40|23
+!width=40|24
+!width=40|25
+!width=40|26
+!width=40|27
+!width=40|28
+!width=40|29
+!width=40|30
+|-
+|align=left|Audax Italiano
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Cobreloa
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Cobresal
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Colo-Colo
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Coquimbo Unido
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Deportes Concepción
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Deportes La Serena
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Deportes Limache
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Everton
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Huachipato
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Ñublense
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|O'Higgins
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Palestino
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+| align="left" |San Luis
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Universidad Católica
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|-
+|align=left|Universidad de Chile
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|.°
+|}
+
+== Resultados ==
+* {{pequeño|''Los horarios corresponden al [[huso horario]] de [[Chile]]: [[UTC−04:00|UTC-4]] en horario estándar y [[UTC−03:00|UTC-3]] en [[Horario de verano europeo|horario de verano]].''}}
+
+=== Primera rueda ===
+{{AP|Anexo:Liga de Primera 2027 - Detalle de resultados#Primera rueda|l1=Resultados}}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 1
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|Cobreloa
+|vs
+|Colo-Colo
+|Zorros del Desierto
+| rowspan="8" |31 de enero
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 2
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |7 de febrero
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 3
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |14 de febrero
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 4
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |21 de febrero
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 5
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |28 de febrero
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 6
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |7 de marzo
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 7
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |14 de marzo
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 8
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |21 de marzo
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 9
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |4 de abril
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 10
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |11 de abril
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 11
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |18 de abril
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 12
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |25 de abril
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 13
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |9 de mayo
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 14
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |16 de mayo
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 15
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |23 de mayo
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+
+=== Segunda rueda ===
+{{AP|Anexo:Liga de Primera 2027 - Detalle de resultados#Segunda rueda|l1=Resultados}}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 16
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |1 de agosto
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 17
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |8 de agosto
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 18
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |15 de agosto
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 19
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |22 de agosto
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 20
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |29 de agosto
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 21
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |5 de septiembre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 22
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |12 de septiembre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 23
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |10 de octubre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 24
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |17 de octubre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 25
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |24 de octubre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 26
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |31 de octubre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 27
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |7 de noviembre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 28
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |21 de noviembre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 29
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |28 de noviembre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:950px;"
+!colspan=6|Fecha 30
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+!width=85|Hora
+|-
+|
+|vs
+|
+|
+| rowspan="8" |5 de diciembre
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|- 
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|-
+|
+|vs
+|
+|
+|
+|}
+
+== Estadísticas ==
+{{AP|Anexo:Estadísticas de la Liga de Primera 2027}}
+=== Goleadores ===
+{{Extracto|Anexo:Estadísticas de la Liga de Primera 2027|Máximos goleadores|negritas=sí|aviso=no}}
+
+=== Asistencias ===
+{{Extracto|Anexo:Estadísticas de la Liga de Primera 2027|Máximos asistentes|negritas=sí|aviso=no}}
+
+=== Sub-20 ===
+{{smaller|Esta es la tabla del minutaje, de los equipos que participan en este torneo. Según la ANFP, si un jugador de un equipo que participa en el torneo, suma minutos en la Selección Chilena de categorías menores, hará que su equipo sume minutos, en la tabla de sumatoria del minutaje.}}
+
+{| class="striped col1izq" style="background:#f9f9f9; border:1px #aaa solid; border-collapse:collapse; white-space:nowrap; font-size:90%; margin:auto; width:750px; text-align:center;"
+|- style="background:#cdc; color:#000;"
+!width=400|Equipo
+!width=100|{{abbr|Req.|Minutaje Requeridos}}
+!width=100|{{abbr|Dis.|Minutaje Disputados}}
+!width=100|{{abbr|Pen.|Minutaje Pendiente}}
+!width=100|{{abbr|%|Porcentaje}}
+|- 
+|Audax Italiano
+|0
+|0
+|0
+|0%
+|- 
+|Cobreloa
+|0
+|0
+|0
+|0%
+|- 
+|Cobresal
+|0
+|0
+|0
+|0%
+|-
+|Colo-Colo
+|0
+|0
+|0
+|0%
+|-
+|Coquimbo Unido
+|0
+|0
+|0
+|0%
+|- 
+|Deportes Concepción
+|0
+|0
+|0
+|0%
+|- 
+|Deportes La Serena
+|0
+|0
+|0
+|0%
+|-
+|Deportes Limache
+|0
+|0
+|0
+|0%
+|-
+|Everton
+|0
+|0
+|0
+|0%
+|-
+|Huachipato
+|0
+|0
+|0
+|0%
+|-
+|Ñublense
+|0
+|0
+|0
+|0%
+|- 
+|O'Higgins
+|0
+|0
+|0
+|0%
+|-
+|Palestino
+|0
+|0
+|0
+|0%
+|- 
+|San Luis
+|0
+|0
+|0
+|0%
+|-
+|Universidad Católica
+|0
+|0
+|0
+|0%
+|- 
+|Universidad de Chile
+|0
+|0
+|0
+|0%
+|}
+{{centrar|Fuente: [https://www.campeonatochileno.cl/ligas/liga-de-primera-itau/ Campeonato Chileno]}}
+
+== Véase también ==
+* [[Anexo:Temporada 2027 del fútbol chileno|Temporada 2027 - Chile]]
+* [[Anexo:Transferencias de la Liga de Primera 2027|Mercado de Pases 2027]]
+* [[Liga de Ascenso de Chile 2027|Liga de Ascenso 2027]]
+* [[Liga de Segunda 2027]]
+* [[Tercera División A de Chile 2027|Tercera División A 2027]]
+* [[Tercera División B de Chile 2027|Tercera División B 2027]]
+* [[Copa Chile 2027]]
+* [[Copa de la Liga de Chile 2027]]
+* [[Supercopa de Chile 2027|Supercopa 2027]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://campeonatochileno.cl/ Página del Campeonato Chileno]
+
+{{Sucesión
+| predecesor = [[Liga de Primera 2026|2026]]
+| título = [[Liga de Primera]] 
+| período = 2027
+| sucesor = [[Liga de Primera 2028|2028]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|2027]]
+[[Categoría:Temporada 2027 de fútbol en Chile|L1]]

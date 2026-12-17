@@ -1,0 +1,350 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1962
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = {{fecha|14|7|1962}}
+|fecha de cierre = {{fecha|16|3|1963}}
+|edición = 30.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Universidad de Chile|Universidad de Chile]]''' (3)
+|subcampeón = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|participantes = 18 equipos
+|partidos = 307
+|goles = 1060 (3,45 goles por partido)
+|goleador = {{bandera|CHI|tamaño=15px}} [[Carlos Campos]] ([[Club Universidad de Chile|Universidad de Chile]]) (34 goles)
+|torneo1 = [[Copa de Campeones de América 1963|Copa de Campeones de América]]
+|clasificado1 = [[Club Universidad de Chile|Universidad de Chile]]
+|descendidos = [[Club de Deportes Green Cross|Green Cross]]
+|anterior = [[Primera División de Chile 1961|1961]]
+|actual = 1962
+|siguiente = [[Primera División de Chile 1963|1963]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1962''' fue el torneo disputado en la 30ª temporada de la máxima categoría del [[fútbol]] profesional [[Chile|chileno]], con la participación de dieciocho equipos.
+
+El torneo se jugó en dos rondas con un [[sistema de todos-contra-todos]]. El balón oficial fue [[Crack (balón)|Crack (n.º 607)]].
+
+El campeón resultó ser [[Club de Fútbol Universidad de Chile|Universidad de Chile]], luego de vengar la derrota sufrida la temporada anterior a manos de su clásico rival, la [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]. Al igual que en 1961, fueron necesarios partidos de definición entre ambos equipos, por estar igualados en puntaje al terminar el campeonato. Además, se clasifica a la [[Copa de Campeones de América 1963]].
+
+Para este campeonato, la [[ANFP|Asociación Central de Fútbol]] decidió aumentar a dieciocho el número de participantes, por lo que cuatro clubes procedentes de la [[Primera B (Chile)|Segunda División]] ascendieron a la máxima categoría. De los elencos ascendidos, [[Club Deportivo Magallanes|Magallanes]] y [[Club de Deportes La Serena|Deportes La Serena]] ya registraban pasos por la serie de honor, mientras que [[Unión La Calera]] y [[Unión San Felipe]] hicieron su debut absoluto en la división.
+
+== Equipos participantes ==
+=== Ascensos ===
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1961|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club de Deportes Unión La Calera|Unión La Calera]]
+|- style="background: #ACE1AF;"
+|align=center|'''2.º'''
+|'''[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|- style="background: #ACE1AF;"
+|align=center|'''4.º'''
+|'''[[Club de Deportes La Serena|Deportes La Serena]]
+|- style="background: #D0F0C0;"
+|align=center|{{abbr|'''Adm.'''|Administrativo}}
+|'''[[Club Deportivo Magallanes|Magallanes]]
+|}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[San Luis de Quillota|San Luis]]
+|[[Quillota]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-FF0000 White.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]]
+|[[La Calera (Chile)|La Calera]]
+|-
+|{{flagbdr|Bisection vertical White HEX-FF0000.svg}} [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|[[San Felipe (Chile)|San Felipe]]
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile62.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UNI=[[Unión Española]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=8|empates_AUD=14|perdidos_AUD=12|gf_AUD=54|gc_AUD=61
+|ganados_COL=17|empates_COL=7|perdidos_COL=10|gf_COL=94|gc_COL=67
+|ganados_EVE=10|empates_EVE=15|perdidos_EVE=9|gf_EVE=53|gc_EVE=55
+|ganados_SER=17|empates_SER=7|perdidos_SER=10|gf_SER=67|gc_SER=58
+|ganados_FER=8|empates_FER=13|perdidos_FER=13|gf_FER=45|gc_FER=61
+|ganados_GRE=9|empates_GRE=7|perdidos_GRE=18|gf_GRE=58|gc_GRE=79
+|ganados_MAG=9|empates_MAG=11|perdidos_MAG=14|gf_MAG=41|gc_MAG=62
+|ganados_OHI=8|empates_OHI=14|perdidos_OHI=12|gf_OHI=54|gc_OHI=66
+|ganados_PAL=7|empates_PAL=14|perdidos_PAL=13|gf_PAL=44|gc_PAL=59
+|ganados_RAN=10|empates_RAN=8|perdidos_RAN=16|gf_RAN=42|gc_RAN=53
+|ganados_SLU=8|empates_SLU=10|perdidos_SLU=16|gf_SLU=49|gc_SLU=66
+|ganados_SMO=13|empates_SMO=11|perdidos_SMO=10|gf_SMO=53|gc_SMO=51
+|ganados_SWA=12|empates_SWA=11|perdidos_SWA=11|gf_SWA=49|gc_SWA=50
+|ganados_UNI=15|empates_UNI=8|perdidos_UNI=11|gf_UNI=63|gc_UNI=50
+|ganados_ULC=12|empates_ULC=5|perdidos_ULC=17|gf_ULC=52|gc_ULC=63
+|ganados_USF=10|empates_USF=11|perdidos_USF=13|gf_USF=54|gc_USF=54
+|ganados_UCA=22|empates_UCA=6|perdidos_UCA=6|gf_UCA=78|gc_UCA=47
+|ganados_UCH=21|empates_UCH=8|perdidos_UCH=5|gf_UCH=100|gc_UCH=48
+
+|orden_equipo= UCH, UCA, COL, SER, UNI, SMO, SWA, EVE, USF, AUD, OHI, ULC, FER, MAG, RAN, PAL, SLU, GRE
+
+|estado_GRE=D
+
+|encabezado_notas=Clasificación
+|color_F=#FFFFBB|texto_F=[[#Final|Final]]
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1963|Segunda División]]
+
+|resultado1=F|resultado2=F|resultado18=D
+}}
+
+== Final ==
+{{Ficha partido de fútbol
+|NOMBRE LOCAL = {{tc negro|Club Universidad de Chile|Universidad de Chile}}
+|NOMBRE VISITA = {{tc negro|Club Deportivo Universidad Católica (fútbol)|Universidad Católica}}
+|RESULTADO LOCAL = 5
+|RESULTADO VISITA = 3
+|BANDERA LOCAL = Blu.png
+|BANDERA VISITA = 600px Bianco Con Striscia Blu.png
+|JORNADA = Final de definición del Campeonato Nacional de 1962
+|LUGAR = {{tc negro|Estadio Nacional de Chile|Estadio Nacional}}, {{tc negro|Santiago de Chile|Santiago}}
+|FECHA = 16 de marzo de 1963
+|ASISTENTES = 74&nbsp;163
+|ARBITRO CENTRAL = {{Bandera|tamaño=15px|Chile}} Domingo Massaro
+|REPORTE =
+|TACTICA LOCAL = 3-2-5
+|NUM LOCAL 1 = &nbsp;
+|JUGADOR LOCAL 1 = {{Bandera|tamaño=15px|Chile}} [[Manuel Astorga]]
+|NUM LOCAL 2 = &nbsp;
+|JUGADOR LOCAL 2 = {{Bandera|tamaño=15px|Chile}} [[Luis Eyzaguirre]]
+|NUM LOCAL 3 = &nbsp;
+|JUGADOR LOCAL 3 = {{Bandera|tamaño=15px|Chile}} [[Humberto Donoso]]
+|NUM LOCAL 4 = &nbsp;
+|JUGADOR LOCAL 4 = {{Bandera|tamaño=15px|Chile}} [[Sergio Navarro Rodríguez|Sergio Navarro]]
+|NUM LOCAL 5 = &nbsp;
+|JUGADOR LOCAL 5 = {{Bandera|tamaño=15px|Chile}} [[Carlos Contreras Guillaume|Carlos Contreras]]
+|NUM LOCAL 6 = &nbsp;
+|JUGADOR LOCAL 6 = {{Bandera|tamaño=15px|Chile}} [[Alfonso Sepúlveda]]
+|NUM LOCAL 7 = &nbsp;
+|JUGADOR LOCAL 7 = {{Bandera|tamaño=15px|Chile}} [[Braulio Musso]]
+|NUM LOCAL 8 = &nbsp;
+|JUGADOR LOCAL 8 = {{Bandera|tamaño=15px|Argentina|alt}} [[Ernesto Álvarez]]
+|NUM LOCAL 9 = &nbsp;
+|JUGADOR LOCAL 9 = {{Bandera|tamaño=15px|Chile}} [[Carlos Campos]]
+|NUM LOCAL 10 = &nbsp;
+|JUGADOR LOCAL 10 = {{Bandera|tamaño=15px|Chile}} [[Rubén Marcos]]
+|NUM LOCAL 11 = &nbsp;
+|JUGADOR LOCAL 11 = {{Bandera|tamaño=15px|Chile}} [[Leonel Sánchez]]
+|D.T. LOCAL = {{Bandera|tamaño=15px|Chile}} [[Luis Álamos]]
+|TACTICA VISITA = 3-2-5
+|NUM VISITA 1 = &nbsp;
+|JUGADOR VISITA 1 = {{Bandera|tamaño=15px|Argentina|alt}} [[Walter Behrends]]
+|NUM VISITA 2 = &nbsp;
+|JUGADOR VISITA 2 = {{Bandera|tamaño=15px|Chile}} [[Sergio Valdés (futbolista)|Sergio Valdés]]
+|NUM VISITA 3 = &nbsp;
+|JUGADOR VISITA 3 = {{Bandera|tamaño=15px|Chile}} [[Washington Villarroel]]
+|NUM VISITA 4 = &nbsp;
+|JUGADOR VISITA 4 = {{Bandera|tamaño=15px|Chile}} [[Jorge Sullivan]]
+|NUM VISITA 5 = &nbsp;
+|JUGADOR VISITA 5 = {{Bandera|tamaño=15px|Chile}} [[Luis Olivares]]
+|NUM VISITA 6 = &nbsp;
+|JUGADOR VISITA 6 = {{Bandera|tamaño=15px|Chile}} [[Hugo Rivera]]
+|NUM VISITA 7 = &nbsp;
+|JUGADOR VISITA 7 = {{Bandera|tamaño=15px|Chile}} [[Alberto Fouillioux]]
+|NUM VISITA 8 = &nbsp;
+|JUGADOR VISITA 8 = {{Bandera|tamaño=15px|Chile}} [[Ignacio Prieto]]
+|NUM VISITA 9 = &nbsp;
+|JUGADOR VISITA 9 = {{Bandera|tamaño=15px|Chile}} [[Armando Tobar]]
+|NUM VISITA 10 = &nbsp;
+|JUGADOR VISITA 10 = {{Bandera|tamaño=15px|Chile}} [[Orlando Ramírez]]
+|NUM VISITA 11 = &nbsp;
+|JUGADOR VISITA 11 = {{Bandera|tamaño=15px|Chile}} [[Fernando Ibáñez]]
+|D.T. VISITA = {{Bandera|tamaño=15px|Argentina|alt}} [[Miguel Mocciola]]
+|MIN GOLES LOCAL = {{gol|12}}<br>{{gol|29}}<br>{{gol|52}}<br>{{gol|68}}<br>{{gol|87}}
+|GOLES LOCAL = Carlos Campos<br>Carlos Campos<br>Ernesto Álvarez<br>Ernesto Álvarez<br>Leonel Sánchez
+|RESULTADO GOLES LOCAL = 1-0<br>2-0<br>3-2<br>4-2<br>5-3
+|MIN GOLES VISITA = {{gol|41}}<br>{{gol|49}}<br>{{gol|80}}
+|GOLES VISITA = Armando Tobar<br>Alberto Fouillioux<br>Alberto Fouillioux
+|RESULTADO GOLES VISITA = 2-1<br>2-2<br>4-3
+|LOCAL patrón_izq = _whiteborder |LOCAL patrón_cuerpo = _cuelloblanco |LOCAL patrón_der = _whiteborder
+|LOCAL patrón_pan = _bordeblanco |LOCAL patrón_med = 
+|LOCAL izquierdo = 0D54A9 |LOCAL cuerpo = 0D54A9 |LOCAL derecho = 0D54A9 |LOCAL shorts = 0D54A9 |LOCAL medias = 0D54A9
+|LOCAL tipo izq = svg |LOCAL tipo cuerpo = svg |LOCAL tipo der = svg |LOCAL tipo pan = svg
+|VISITA patrón_izq = _borderonwhite |VISITA patrón_cuerpo = _católica1954h |VISITA patrón_der = _borderonwhite
+|VISITA patrón_pan = _bordeblanco |VISITA patrón_med = 
+|VISITA izquierdo = 125DAF |VISITA cuerpo = FFFFFF |VISITA derecho = 125DAF |VISITA shorts = 125DAF |VISITA medias = D8D8D8
+|VISITA tipo izq = svg |VISITA tipo cuerpo = svg |VISITA tipo der = svg |VISITA tipo pan = svg
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Flag blue HEX-0434B1.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Universidad de Chile|Universidad de Chile]]'''
+|-
+|align=center|'''{{Ord|3.|er}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+La tabla de goleadores fue la siguiente:<ref>{{cita web|título=Goleadores Campeonato Nacional 1962|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Goleadores/Goleadores%201962.htm|sitioweb=Solofutbol.cl|fechaacceso=2 de diciembre de 2026}}</ref>
+
+{| class="wikitable"  style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{Bandera|CHI}} [[Carlos Campos]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align="center" |34
+|-
+|align="center" |2
+|{{Bandera|CHI}} [[Luis Hernán Álvarez]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|align="center" |25
+|-
+|align="center" |3
+|{{Bandera|CHI}} [[Francisco Valdés Muñoz|Francisco Valdés]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|align="center" |24
+|-
+|align="center" |4
+|{{Bandera|CHI}} [[Jorge Fuenzalida]]
+|[[Club de Deportes Santiago Morning|Santiago Morning]]
+|align="center" |22
+|-
+|rowspan="3" align="center" |5
+|{{Bandera|CHI}} [[Carlos Verdejo]]
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|rowspan="3" align="center" |20
+|-
+|{{Bandera|CHI}} [[Orlando Ramírez]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+|{{Bandera|CHI}} [[Honorino Landa]]
+|[[Unión Española]]
+|-
+|rowspan="2" align="center" |6
+|{{Bandera|CHI}} [[Alberto Fouilloux]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|rowspan="2" align="center" |18
+|-
+|{{Bandera|CHI}} [[Leonel Sánchez]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|align="center" |7
+|{{Bandera|CHI}} [[Ricardo Cabrera (futbolista)|Ricardo Cabrera]]
+|[[Club Deportivo O'Higgins|O'Higgins]]
+|align="center" |17
+|-
+|rowspan="3" align="center" |8
+|{{Bandera|CHI}} [[Ricardo Sepúlveda Johnston|Ricardo Sepúlveda]]
+|[[Club de Deportes Green Cross|Green Cross]]
+|rowspan="3" align="center" |16
+|-
+|{{Bandera|CHI}} [[Cristián González Camus|Cristián González]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|-
+|{{Bandera|ARG|alt}} [[Ernesto Álvarez]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|align="center" |9
+|{{Bandera|ARG|alt}} [[Roberto Bellomo]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|align="center" |15
+|-
+|align="center" |10
+|{{Bandera|ARG|alt}} [[Felipe Bracamonte]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|align="center" |14
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1962|Segunda División 1962]]
+* [[Copa Preparación 1962]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile62.html RSSSF Chile 1962]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1961|1961]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1962
+| sucesor = [[Primera División de Chile 1963|1963]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1962]]
+[[Categoría:Temporada 1962 de fútbol en Chile|1]]

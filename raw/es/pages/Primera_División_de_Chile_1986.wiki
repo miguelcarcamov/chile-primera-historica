@@ -1,0 +1,520 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1986
+|tipo = LIV Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1986
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 5 de julio de 1986<br />28 de enero de 1987
+|edición = 54.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1985]]
+|actual = Primera División de Chile 1986
+|siguiente = [[Primera División de Chile 1987]]
+|página web = https://www.anfp.cl
+|primero = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|segundo = [[Archivo:600px Bianco e Verde e Rosso.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|tercero = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|cuarto = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|mayor_anotador = {{Bandera|Chile}} [[Sergio Salgado]] de [[Club de Deportes Cobresal|Cobresal]] (18 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes = 2.067.4313{{harvnp|Marín Méndez|1995|p = 297}} (6.756 por partido)
+|participantes = 18
+|partidos = 307<ref group = nota>Se incluye el encuentro de definición por el título entre [[Club Social y Deportivo Colo-Colo|Colo-Colo]] y [[Club Deportivo Palestino|Palestino]].</ref>
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 770 (2,51 por partido)
+|Ascendidos =[[Archivo:600px Bianco Rosso Nero Verde e Bianco.png|20px]] [[Club de Deportes Lota Schwager|Lota Schwager]]
+|Descendidos = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]<br />[[Archivo:Sports flag icons - Green with red and white.svg|20px]] [[Audax Italiano La Florida|Audax Italiano]]<br />[[Archivo:600px Azzurro e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+}}
+
+El '''Campeonato Nacional de [[Primera División de Chile|Primera División]] de 1986''' fue el torneo disputado en la 54.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]].
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 18 equipos, dos menos que en 1985, entre los que finalmente se consagró campeón [[Club Social y Deportivo Colo-Colo|Colo-Colo]], institución que obtuvo el décimo quinto campeonato de su historia, luego de superar a [[Club Deportivo Palestino|Palestino]], en un encuentro de definición. 
+
+Siguiendo con la política de reducción de equipos en Primera División, establecida por la [[Asociación Central de Fútbol]] un año atrás, descendieron a la [[Primera B de Chile|Segunda División]] para el siguiente año, los equipos de [[Club Deportivo Unión San Felipe|Unión San Felipe]], [[Audax Italiano La Florida|Audax Italiano]] y [[Club Deportivo Magallanes|Magallanes]], lo cual había sido la participación final de este último en Primera División, hasta su regreso en [[Primera División de Chile 2023|2023]].
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 7
+|align=center| [[Audax Italiano La Florida|Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Deportes Magallanes|Magallanes]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 4
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Arturo Fernández Vial|Fernández Vial]], [[Club Deportivo Huachipato|Huachipato]] y [[Deportes Naval de Talcahuano|Naval]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 3
+|align=center| [[Everton de Viña del Mar|Everton]], [[San Luis de Quillota|San Luis]] y [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|-
+|[[Archivo:Flag of Tarapaca, Chile.svg|25x25px|border|link=]] [[Región de Tarapacá|Tarapacá]]
+|align=center| 1
+|align=center| [[Club de Deportes Iquique|Deportes Iquique]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Atacama, Chile.svg|25x25px|border|link=]] [[Región de Atacama|Atacama]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobresal|Cobresal]]
+|-
+|[[Archivo:Flag of Maule, Chile.svg|25x25px|border|link=]] [[Región del Maule|Maule]]
+|align=center| 1
+|align=center| [[Club Social de Deportes Rangers|Rangers]]
+|-
+|}
+</center>
+
+== Tabla de posiciones ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_NAV=[[Deportes Naval de Talcahuano|Naval]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_CON=[[Club Deportes Concepción|Deportes Concepción]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_IQU=[[Club de Deportes Iquique|Deportes Iquique]]
+|nombre_FVI=[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|nombre_UES=[[Unión Española]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|nombre_AUD=[[Audax Italiano La Florida|Audax Italiano]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+
+<!-- Estadísticas -->
+|ganados_COL=19|empates_COL=10|perdidos_COL=5 |gf_COL=49|gc_COL=23 <!-- Colo-Colo -->
+|ganados_PAL=18|empates_PAL=12|perdidos_PAL=4 |gf_PAL=63|gc_PAL=42 <!-- Palestino -->
+|ganados_CLO=15|empates_CLO=14|perdidos_CLO=5 |gf_CLO=53|gc_CLO=28 <!-- Cobreloa -->
+|ganados_CSL=13|empates_CSL=14|perdidos_CSL=7 |gf_CSL=53|gc_CSL=35 <!-- Cobresal -->
+|ganados_HUA=15|empates_HUA=10|perdidos_HUA=9 |gf_HUA=50|gc_HUA=38 <!-- Huachipato -->
+|ganados_UCA=15|empates_UCA=8 |perdidos_UCA=11|gf_UCA=56|gc_UCA=41 <!-- Universidad Católica -->
+|ganados_NAV=12|empates_NAV=14|perdidos_NAV=8 |gf_NAV=41|gc_NAV=35 <!-- Naval -->
+|ganados_UCH=14|empates_UCH=7 |perdidos_UCH=13|gf_UCH=41|gc_UCH=40 <!-- Universidad de Chile -->
+|ganados_CON=10|empates_CON=15|perdidos_CON=9 |gf_CON=40|gc_CON=44 <!-- Deportes Concepción -->
+|ganados_SLU=7 |empates_SLU=17|perdidos_SLU=10|gf_SLU=39|gc_SLU=43 <!-- San Luis -->
+|ganados_IQU=8 |empates_IQU=15|perdidos_IQU=11|gf_IQU=35|gc_IQU=44 <!-- Deportes Iquique -->
+|ganados_FVI=7 |empates_FVI=16|perdidos_FVI=11|gf_FVI=34|gc_FVI=37 <!-- Fernández Vial -->
+|ganados_UES=9 |empates_UES=12|perdidos_UES=13|gf_UES=45|gc_UES=51 <!-- Unión Española -->
+|ganados_EVE=6 |empates_EVE=17|perdidos_EVE=11|gf_EVE=33|gc_EVE=38 <!-- Everton -->
+|ganados_RAN=6 |empates_RAN=17|perdidos_RAN=11|gf_RAN=33|gc_RAN=42 <!-- Rangers -->
+|ganados_USF=8 |empates_USF=13|perdidos_USF=13|gf_USF=37|gc_USF=50 <!-- Unión San Felipe -->
+|ganados_AUD=4 |empates_AUD=11|perdidos_AUD=19|gf_AUD=28|gc_AUD=70 <!-- Audax Italiano -->
+|ganados_MAG=5 |empates_MAG=8 |perdidos_MAG=21|gf_MAG=38|gc_MAG=67 <!-- Magallanes -->
+
+<!-- Ubicaciones -->
+|orden_equipo= COL, PAL, CLO, CSL, HUA, UCA, NAV, UCH, CON, SLU, IQU, FVI, UES, EVE, RAN, USF, AUD, MAG
+
+<!-- Colores -->
+|color_FIN = #ACE1AF
+|color_PRE = #D0F0C0
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1  = FIN
+|resultado2  = FIN
+|resultado3  = PRE
+|resultado4  = PRE
+|resultado5  = PRE
+|resultado16 = REL
+|resultado17 = REL
+|resultado18 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Juega la final por el campeonato.}}
+{{Leyenda|#D0F0C0|border=white|Clasifica a la [[Liguilla Pre-Libertadores de Chile|Liguilla Pre-Libertadores]].}}
+{{Leyenda|#F08080|border=white|Desciende a la [[Primera B (Chile)|Segunda División]].}}
+
+== Final por el campeonato ==
+Debido a la igualdad de puntaje en el primer lugar, debió jugarse un partido de desempate entre [[Club Social y Deportivo Colo-Colo|Colo-Colo]] y [[Club Deportivo Palestino|Palestino]].<br> 
+{{Partidos|
+fecha       = 28 de enero de 1987 |
+local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] |
+resultado   = 2:0''' (0:0) |
+visita      = [[Club Deportivo Palestino|Palestino]] |
+estadio     = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad      = [[Santiago de Chile|Santiago]] |
+refe        = [[Salvador Imperatore]] (Chile) |
+goleslocal  = [[Jaime Vera Rodríguez|Jaime Vera]] {{gol|66}} <br/>[[Hugo Eduardo Rubio|Hugo Rubio]] {{gol|89}} |
+golesvisita = |
+reporte     = https://historiadecolocolo.com/nacional/1986/palestino1986-d.html |
+asistencia  = 73.967|
+estado      = no plegable |
+}}
+<br />
+{{Ficha partido de fútbol
+<!-- Datos generales -->
+| NOMBRE LOCAL = {{tc negro|Club Social y Deportivo Colo-Colo|Colo-Colo}} 
+| NOMBRE VISITA = {{tc negro|Club Deportivo Palestino|Palestino}}
+| RESULTADO LOCAL = 2
+| RESULTADO VISITA = 0
+| BANDERA LOCAL = Bianco e Nero.svg
+| BANDERA VISITA = Flag of Palestine (3-2).svg
+| JORNADA = Final Campeonato Nacional 1986'''
+| LUGAR = {{tc negro|Estadio Nacional de Chile|Estadio Nacional}}, {{tc negro|Santiago de Chile|Santiago}}
+| FECHA = 28 de enero de 1987
+| ASISTENTES = 73 967
+| ARBITRO CENTRAL = {{bandera|tamaño=15px|Chile}} [[Salvador Imperatore]]
+| ARBITRO ASISTENTE 1 = {{bandera|tamaño=15px|Chile}} [[Enrique Marín]]
+| ARBITRO ASISTENTE 2 = {{bandera|tamaño=15px|Chile}} [[Gastón Castro]]
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL = 
+| NUM LOCAL 1 = &nbsp;
+| POS LOCAL 1 = {{por}}
+| JUGADOR LOCAL 1 = {{bandera|tamaño=15px|CHI}} [[Roberto Rojas]] {{cap}}
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = 
+| POS LOCAL 2 = {{def}}
+| JUGADOR LOCAL 2 =  {{bandera|tamaño=15px|CHI}} [[Alfonso Neculñir]]
+| MIN CAMBIO LOCAL 2 = 
+
+| NUM LOCAL 3 = 
+| POS LOCAL 3 = {{def}}
+| JUGADOR LOCAL 3 = {{bandera|tamaño=15px|CHI}} [[Fernando Astengo]]
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 
+| POS LOCAL 4 = {{def}}
+| JUGADOR LOCAL 4 = {{bandera|tamaño=15px|CHI}} [[Óscar Vladimir Rojas|Óscar Rojas]]
+| MIN CAMBIO LOCAL 4 =
+
+| NUM LOCAL 5 = 
+| POS LOCAL 5 = {{def}}
+| JUGADOR LOCAL 5 = {{bandera|tamaño=15px|CHI}} [[Luis Hormazábal]]
+| MIN CAMBIO LOCAL 5 =
+
+| NUM LOCAL 6 = 
+| POS LOCAL 6 = {{mdc}}
+| JUGADOR LOCAL 6 = {{bandera|tamaño=15px|CHI}} [[Jaime Pizarro]] 
+| MIN CAMBIO LOCAL 6 = 
+
+| NUM LOCAL 7 = 
+| POS LOCAL 7 = {{mdc}}
+| JUGADOR LOCAL 7 = {{bandera|tamaño=15px|CHI}} [[Hugo Bello]]  
+| MIN CAMBIO LOCAL 7 =
+
+| NUM LOCAL 8 = 
+| POS LOCAL 8 = {{mdc}}
+| JUGADOR LOCAL 8 = {{bandera|tamaño=15px|CHI}} [[Jaime Vera Rodríguez|Jaime Vera]]
+| MIN CAMBIO LOCAL 8 = 
+
+| NUM LOCAL 9 = 
+| POS LOCAL 9 = {{del}}
+| JUGADOR LOCAL 9 =  {{bandera|tamaño=15px|URU}} [[Hebert Revetria]]   
+| MIN CAMBIO LOCAL 9 = 
+
+| NUM LOCAL 10 = 
+| POS LOCAL 10 = {{del}}
+| JUGADOR LOCAL 10 = {{bandera|tamaño=15px|CHI}} [[Juan Gutiérrez Acosta|Juan Gutiérrez]]
+| MIN CAMBIO LOCAL 10 = 78
+
+| NUM LOCAL 11 = 
+| POS LOCAL 11 = {{del}}
+| JUGADOR LOCAL 11 = {{bandera|tamaño=15px|CHI}} [[Hugo Eduardo Rubio|Hugo Rubio]] {{ama}}
+| MIN CAMBIO LOCAL 11 = 
+| D.T. LOCAL = {{bandera|tamaño=15px|CHI}} [[Arturo Salah]]
+ 
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 
+| NUM VISITA 1 = &nbsp;
+| POS VISITA 1 = {{por}}
+| JUGADOR VISITA 1 = {{bandera|tamaño=15px|CHI}} [[Marco Antonio Cornez|Marco Cornez]]
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 
+| POS VISITA 2 = {{def}}
+| JUGADOR VISITA 2 = {{bandera|tamaño=15px|CHI}} [[Marco Opazo]]
+| MIN CAMBIO VISITA 2 = 
+
+| NUM VISITA 3 = 
+| POS VISITA 3 = {{def}}
+| JUGADOR VISITA 3 = {{bandera|tamaño=15px|CHI}} [[Ricardo Toro Vergara|Ricardo Toro]]
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = 
+| POS VISITA 4 = {{def}}
+| JUGADOR VISITA 4 = {{bandera|tamaño=15px|CHI}} [[Carlos Soto Sandoval|Carlos Soto]]
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = 
+| POS VISITA 5 = {{def}}
+| JUGADOR VISITA 5 = {{bandera|tamaño=15px|CHI}} Mario Salinas
+| MIN CAMBIO VISITA 5 = 66
+
+| NUM VISITA 6 = 
+| POS VISITA 6 = {{mdc}}
+| JUGADOR VISITA 6 = {{bandera|tamaño=15px|CHI}} [[Rodolfo Dubó]] {{cap}} {{ama}}
+| MIN CAMBIO VISITA 6 = 
+
+| NUM VISITA 7 = 
+| POS VISITA 7 = {{mdc}}
+| JUGADOR VISITA 7 = {{bandera|tamaño=15px|CHI}} [[Luis Rojas Álvarez|Luis Rojas]]
+| MIN CAMBIO VISITA 7 = 
+
+| NUM VISITA 8 = 
+| POS VISITA 8 = {{mdc}}
+| JUGADOR VISITA 8 = {{bandera|tamaño=15px|CHI}} [[Leonardo Montenegro]]
+| MIN CAMBIO VISITA 8 = 
+
+| NUM VISITA 9 = 
+| POS VISITA 9 = {{del}}
+| JUGADOR VISITA 9 = {{bandera|tamaño=15px|CHI}} [[Oscar Fabbiani]]
+| MIN CAMBIO VISITA 9 = 
+
+| NUM VISITA 10 = 
+| POS VISITA 10 = {{del}}
+| JUGADOR VISITA 10 = {{bandera|tamaño=15px|CHI}} [[Cristián Olguín Acuña|Cristian Olguin]] 
+| MIN CAMBIO VISITA 10 = 74
+
+| NUM VISITA 11 = 
+| POS VISITA 11 = {{del}}
+| JUGADOR VISITA 11 = {{bandera|tamaño=15px|CHI}} [[Julio Osorio]]
+| MIN CAMBIO VISITA 11 = 
+| D.T. VISITA = {{bandera|tamaño=15px|CHI}} [[Orlando Aravena]]
+<!-- Cambios Equipo Local -->
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = &nbsp;
+| POS SUPL LOCAL 1 = {{def}}
+| SUPLENTE LOCAL 1 = {{bandera|tamaño=15px|CHI}} [[Hugo González Muñoz|Hugo González]]
+| MIN CAMBIO SUPL LOCAL 1 = 78
+
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = &nbsp;
+| POS SUPL VISITA 1 = {{del}} 
+| SUPLENTE VISITA 1 = {{bandera|tamaño=15px|CHI}} [[Wilson Miranda]] 
+| MIN CAMBIO SUPL VISITA 1= 66
+
+| NUM SUPL VISITA 2 = 
+| POS SUPL VISITA 2 = {{mdc}} 
+| SUPLENTE VISITA 2 = {{bandera|tamaño=15px|CHI}} [[Alfredo Núñez Mendoza|Alfredo Núñez]]
+| MIN CAMBIO SUPL VISITA 2= 74
+
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|66}} <br/>{{gol|89}}
+| GOLES LOCAL = [[Jaime Vera Rodríguez|Jaime Vera]] <br/>[[Hugo Eduardo Rubio|Hugo Rubio]]
+| RESULTADO GOLES LOCAL = 
+| MIN TARJETAS AMARILLAS LOCAL = 
+| TARJETAS AMARILLAS LOCAL = 
+| MIN TARJETAS ROJAS LOCAL = 
+| TARJETAS ROJAS LOCAL = 
+
+| MIN GOLES VISITA = 
+| GOLES VISITA = 
+| RESULTADO GOLES VISITA =
+| MIN TARJETAS AMARILLAS VISITA = 
+| TARJETAS AMARILLAS VISITA = 
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+
+| LOCAL patrón_izq     = 
+| LOCAL patrón_cuerpo  = 
+| LOCAL patrón_der     = 
+| LOCAL patrón_pan     = 
+| LOCAL patrón_med     = 
+| LOCAL izquierdo      = FFFFFF
+| LOCAL cuerpo         = FFFFFF
+| LOCAL derecho        = FFFFFF
+| LOCAL shorts         = 000000
+| LOCAL medias         = FFFFFF
+|VISITA patrón_izq = _palestino1975h |VISITA patrón_cuerpo = _palestino1975 |VISITA patrón_der = _palestino1975h
+|VISITA patrón_pan = _adidasblanco |VISITA patrón_med = _palestino1975h |VISITA tipo = svg
+|VISITA izquierdo = FFFFFF |VISITA cuerpo = FFFFFF |VISITA derecho = FFFFFF |VISITA shorts = 000000 |VISITA medias = 000000
+}}
+
+== Campeón ==
+{| cellspacing="0" width="100%"
+|-
+| align=center| 
+|-
+| align="center" |'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]<br> 15.º título
+|-
+| align=center width=500|[[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]]
+|}
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores (Chile) 1986}}
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+
+<!-- Estadísticas -->
+|ganados_CLO=2|empates_CLO=1|perdidos_CLO=0|gf_CLO=5|gc_CLO=3 <!-- Cobreloa -->
+|ganados_PAL=1|empates_PAL=1|perdidos_PAL=1|gf_PAL=4|gc_PAL=4 <!-- Palestino -->
+|ganados_CSL=0|empates_CSL=2|perdidos_CSL=1|gf_CSL=3|gc_CSL=4 <!-- Cobresal -->
+|ganados_HUA=1|empates_HUA=0|perdidos_HUA=2|gf_HUA=2|gc_HUA=3 <!-- Huachipato -->
+
+<!-- Ubicaciones -->
+|orden_equipo= CLO, PAL, CSL, HUA
+
+<!-- Colores -->
+|color_LIB = #ACE1AF
+
+<!-- Claves -->
+|resultado1 = LIB
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Copa Libertadores 1987]].}}
+
+== Goleadores ==
+
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left| {{bandera|CHI}} '''[[Sergio Salgado]]''' || '''Cobresal''' || align=center|'''18'''
+|- 
+|align=left| {{bandera|CHI}} [[Ángel Bustos]] || Huachipato || align=center|16
+|- 
+|align=left| {{bandera|CHI}} [[Juan Carlos Letelier]] || Cobreloa || align=center|14
+|- 
+|align=left| {{bandera|CHI}} [[Jaime Vera Rodríguez|Jaime Vera]] || Colo-Colo || align=center|14
+|- 
+|align=left| {{bandera|CHI}} [[Ivo Basay]]  || Everton || align=center|13
+|- 
+|align=left| {{bandera|CHI}} [[Juan Carlos Vera Rivera|Juan Carlos Vera]] || Huachipato || align=center|12
+|- 
+|align=left| {{bandera|CHI}} [[Alfredo Núñez Mendoza|Alfredo Nuñez]] || Palestino || align=center|12
+|- 
+|align=left| {{bandera|CHI}} [[Oscar Fabbiani]] || Palestino || align=center|12
+|- 
+|align=left| {{bandera|CHI}} [[Naín Rostión]] || Unión San Felipe || align=center|12
+|-
+|align=left| {{bandera|CHI}} [[Miguel Ángel Neira]] || Universidad Católica || align=center|12
+|- 
+|align=left| {{bandera|CHI}} [[Sandrino Castec]]  || Universidad de Chile || align=center|12
+|- 
+|align=left| {{bandera|CHI}} [[Juan Rojas Carvacho|Juan Rojas]] || Unión Española || align=center|12
+|-
+|align=left| {{bandera|CHI}} [[Eduardo Nazar]] || Deportes Concepción || align=center|11
+|- 
+|align=left| {{bandera|CHI}} [[Julio Osorio]] || Palestino || align=center|11
+|- 
+|align=left| {{bandera|CHI}} [[Héctor Román]] || San Luis || align=center|11
+|-
+|align=left| {{bandera|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]] || Cobresal || align=center|10
+|- 
+|align=left| {{bandera|CHI}} [[Rodrigo Santander]] || Fernández Vial || align=center|10
+|}
+
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=100|Goles
+!width=200|Partido
+|-
+|{{fecha|13|7|1986}}
+|{{Bandera|tamaño=15px|CHI}} [[Franklin Lobos]]
+|3
+|align=left|'''Deportes Iquique''' vs. Audax Italiano
+|-
+|{{fecha|10|8|1986}}
+|{{Bandera|tamaño=15px|CHI}} [[Ángel Bustos]]
+|3
+|align=left|'''Huachipato''' vs. Palestino
+|-
+|{{fecha|21|9|1986}}
+|{{bandera|tamaño=15px|CHI}} [[Juan Gutiérrez Acosta|Juan Gutiérrez]]
+|3
+|align=left|'''Colo-Colo''' vs. Audax Italiano
+|-
+|{{fecha|5|10|1986}}
+|{{Bandera|tamaño=15px|CHI}} [[Ángel Bustos]]
+|3
+|align=left|'''Huachipato''' vs. Audax Italiano
+|-
+|{{fecha|18|10|1986}}
+|{{Bandera|tamaño=15px|CHI}} [[Cristián Olguín]]
+|3
+|align=left|'''Palestino''' vs. Unión San Felipe
+|-
+|{{fecha|26|10|1986}}
+|{{Bandera|tamaño=15px|CHI}} [[Víctor Hugo Castañeda]]
+|3
+|align=left|Huachipato vs. '''Deportes Concepción'''
+|-
+|{{fecha|12|11|1986}}
+|{{Bandera|tamaño=15px|CHI}} Luis Castro
+|3
+|align=left|'''Naval''' vs. Everton
+|-
+|{{fecha|3|1|1987}}
+|{{Bandera|tamaño=15px|CHI}} [[Juan Carlos Vera Rivera|Juan Carlos Vera]]
+|3
+|align=left|Everton vs. '''Huachipato''' 
+|}
+
+== Véase también ==
+* [[Copa Polla LAN Chile 1986]]
+* [[Segunda División de Chile 1986]]
+* [[Tercera División de Chile 1986]]
+
+== Bibliografía ==
+* {{cita libro | apellido = Marín Méndez | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+== Notas ==
+{{listaref|grupo=nota}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tablesc/chilehist.html Chile - Final Tables]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1985]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1986
+| sucesor = [[Primera División de Chile 1987]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1986]]
+[[Categoría:Temporada 1986 de fútbol en Chile|1ra. división]]

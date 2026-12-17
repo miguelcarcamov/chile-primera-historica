@@ -1,0 +1,2218 @@
+== Detalle de partidos ==
+
+=== Fecha 1 ===
+
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=157694 1:1 (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 25 de enero de 2013, 19:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = Christian Rojas
+|asistencia  = 1.815
+|goleslocal  = [[José Vizcarra|Vizcarra]] {{goal|78}}
+|golesvisita = [[Javier Capelli|Capelli]] {{goal|13|a.g.}}
+|reporte     = http://www.anfp.cl/noticia/16438/rangers-y-audax-italiano-hicieron-tablas-en-talca
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=157699 0:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 25 de enero de 2013, 22:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] 
+|refe        = Manuel Acosta
+|asistencia  = 2.803
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16439/huachipato-y-san-marcos-igualaron-en-el-duelo-de-campeones
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=157700 2:1''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 26 de enero de 2013, 18:30
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 1.124
+|goleslocal  = [[Arnaldo Giménez|Giménez]] {{gol|61|pen.}} <br> [[Leandro Benegas|Benegas]] {{gol|71}}
+|golesvisita = [[Daniel Arismendi|Arismendi]] {{gol|7}}
+|reporte     = http://www.anfp.cl/noticia/16443/union-la-calera-se-impuso-a-deportes-antofagasta-en-la-quinta-region
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=157702 1:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 26 de enero de 2013, 21:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Rafael Troncoso
+|asistencia  = 3.985
+|goleslocal  = [[Javier Grbec|Grbec]] {{gol|79}}
+|golesvisita = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|69}}
+|reporte     = http://www.anfp.cl/noticia/16445/nublense-y-everton-igualaron-en-choque-de-recien-ascendidos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=157701 0:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 26 de enero de 2013, 22:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Cristián Andaur
+|asistencia  = 4.620
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16447/iquique-y-palestino-empataron-en-el-cierre-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=157704 1:2''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Unión Española|Unión Española]]
+|fecha       = 27 de enero de 2013, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = José Campusano
+|asistencia  = 520
+|goleslocal  = [[Néstor Martinena|Martinena]] {{gol|67}}
+|golesvisita = [[Nicolás Berardo|Berardo]] {{gol|75}} <br> [[Rodrigo Gattas|Gattas]] {{gol|86}}
+|reporte     = http://www.anfp.cl/noticia/16454/union-espanola-estuvo-a-la-altura-y-derroto-a-cobresal
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=157703 5:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Colo-Colo]]
+|fecha       = 27 de enero de 2013, 16:00
+|estadio     = [[Estadio Municipal de Calama|Municipal de Calama]]
+|ciudad      = [[Calama]]
+|refe        = Carlos Ulloa
+|asistencia  = 7.584
+|goleslocal  = [[Leandro Gracián|Gracián]] {{gol|38}} <br> [[Miguel Ángel Cuéllar|Cuéllar]] {{gol|49|pen.|50}} <br> [[Bryan Cortés|Cortés]] {{gol|57}} <br> [[Sebastián Pol|Pol]] {{gol|65}}
+|golesvisita = [[Mauro Olivi|Olivi]] {{gol|77|pen.|79}}
+|reporte     = http://www.anfp.cl/noticia/16453/cobreloa-debuto-con-una-goleada-sobre-colo-colo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=157705 0:1''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 27 de enero de 2013, 18:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 6.042
+|goleslocal  = 
+|golesvisita = [[Sixto Peralta|Peralta]] {{gol|30}}
+|reporte     = http://www.anfp.cl/noticia/16456/la-uc-vencio-a-ohiggins-en-el-cierre-de-la-primera-fecha
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4308&vid=160248 2:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 27 de febrero de 2013, 19:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 6.979
+|goleslocal  = [[Andrés Robles (futbolista)|Robles]] {{gol|58}} <br> [[Boris Sandoval|Sandoval]] {{gol|80}}
+|golesvisita = [[Isaac Díaz|Díaz]] {{gol|70}}
+|reporte     = http://www.anfp.cl/noticia/16762/wanderers-sigue-en-racha-tras-superar-a-la-u
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 2 ===
+
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158325 1:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 1 de febrero de 2013, 19:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 10.543
+|goleslocal  = [[César Cortés|Cortés]] {{gol|44}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16510/la-u-debuto-con-un-triunfo-sobre-audax-italiano
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158323 3:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 1 de febrero de 2013, 22:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 3.642
+|goleslocal  = [[Emiliano Romero|Romero]] {{gol|51||54}}<br> [[Nicolás Peñailillo|Peñailillo]] {{gol|83}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16512/everton-se-hace-respetar-en-quillota-y-derrota-a-huachipato
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158324 1:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 2 de febrero de 2013, 16:00 
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Las Condes]] ([[Santiago de Chile|Santiago]])
+|refe        = Manuel Acosta
+|asistencia  = 5.584
+|goleslocal  = [[Ismael Sosa|Sosa]] {{gol|22}}
+|golesvisita = [[Marcelo Morales (futbolista chileno)|Morales]] {{gol|77}}
+|reporte     = http://www.anfp.cl/noticia/16518/palestino-rescato-un-empate-ante-la-uc-en-la-precordillera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158330 2:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 2 de febrero de 2013, 18:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 6.261
+|goleslocal  = [[Pablo Calandria|Calandria]] {{gol|71}} <br> [[Rodrigo Rojas|Rojas]] {{gol|83}} 
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16519/ohiggins-se-despide-de-el-teniente-con-un-triunfo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158331 1:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 2 de febrero de 2013, 21:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 2.049
+|goleslocal  = [[Diego Scotti|Scotti]] {{gol|74}}
+|golesvisita = [[Juan Silva|Silva]] {{gol|27}} <br> [[Javier Capelli|Capelli]] {{gol|47}}
+|reporte     = http://www.anfp.cl/noticia/16521/rangers-sorprende-a-union-espanola-en-santa-laura
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158322 3:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 2 de febrero de 2013, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Patricio Blanca
+|asistencia  = 8.327
+|goleslocal  = [[Nicolás Trecco|Trecco]] {{gol|5}} <br> [[Sebastián Rivera|Rivera]] {{gol|67}} <br> [[Francisco Ibáñez Campos|Ibañez]] {{gol|73}}
+|golesvisita = [[Jean Paul Pineda|Pineda]] {{gol|56}} <br> 
+|reporte     = http://www.anfp.cl/noticia/16522/san-marcos-de-arica-celebra-en-primera-tras-27-anos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158327 4:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 3 de febrero de 2013, 16:00
+|estadio     = [[Estadio Municipal de Calama|Municipal de Calama]]
+|ciudad      = [[Calama]]
+|refe        = Rafael Troncoso
+|asistencia  = 6.951
+|goleslocal  = [[Francisco Pizarro (futbolista)|Pizarro]] {{gol|45}} <br> [[Miguel Ángel Cuéllar|Cuéllar]] {{gol|53||73}} <br> [[Sebastián Pol|Pol]] {{gol|89|pen.}}
+|golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|51}}
+|reporte     = http://www.anfp.cl/noticia/16528/cobreloa-derroto-en-forma-contudente-a-iquique-y-es-lider
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158333 0:2''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 3 de febrero de 2013, 16:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Carlos Ulloa
+|asistencia  = 2.817
+|goleslocal  = 
+|golesvisita = [[Cristián Canío|Canío]] {{gol|62}} <br> [[Daniel Arismendi|Arismendi]] {{gol|71}}
+|reporte     = http://www.anfp.cl/noticia/16527/antofagasta-sorprende-a-nublense-en-chillan
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158326 2:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 3 de febrero de 2013, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 10.842
+|goleslocal  = [[Esteban Pavez|Pavez]] {{gol|42}} <br> [[José Pedro Fuenzalida|Fuenzalida]] {{gol|53}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16529/colo-colo-vence-en-su-debut-como-local-a-union-la-calera
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 3 ===
+
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158948 1:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 8 de febrero de 2013, 19:30
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal de La Florida]]
+|ciudad      = [[La Florida (Chile)|La Florida]] ([[Santiago de Chile|Santiago]])
+|refe        = Carlos Ulloa
+|asistencia  = 1.843
+|goleslocal  = [[Sebastián Sáez|Sáez]] {{gol|37|pen.}}
+|golesvisita = [[José Félix Pedroso|Pedroso]] {{gol|68}}
+|reporte     = http://www.anfp.cl/noticia/16569/audax-y-san-marcos-abrieron-la-fecha-con-un-empate
+|suceso      = El encuentro estuvo detenido 17 minutos debido a un corte de luz, que estuvo a punto de suspenderse.
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158950 0:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 8 de febrero de 2013, 22:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] ([[Gran Concepción|Concepción]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 2.862
+|goleslocal  = 
+|golesvisita = [[Gonzalo Barriga|Barriga]] {{gol|26}} <br> [[Rodrigo Rojas|Rojas]] {{gol|61}}
+|reporte     = http://www.anfp.cl/noticia/16570/ohiggins-tuvo-apronte-ganador-para-la-copa
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158952 2:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 9 de febrero de 2013, 16:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 6.832
+|goleslocal  = [[Manuel Villalobos|Villalobos]] {{gol|54}} <br> [[Rodrigo Díaz (futbolista)|Díaz]] {{gol|57}}
+|golesvisita = [[Emiliano Vecchio|Vecchio]] {{gol|77|pen.}}
+|reporte     = http://www.anfp.cl/noticia/16572/deportes-iquique-impuso-su-localia-ante-colo-colo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158953 0:3''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Unión Española|Unión Española]]
+|fecha       = 9 de febrero de 2013, 18:30
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]] ([[Santiago de Chile|Santiago]])
+|refe        = Cristián Andaur
+|asistencia  = 12.816
+|goleslocal  = 
+|golesvisita = [[Diego Scotti|Scotti]] {{gol|41}} <br> [[Óscar Hernández Polanco|Hernández]] {{gol|44|pen.}} <br> [[Francisco Castro|Castro]] {{gol|73|pen.}}
+|reporte     = http://www.anfp.cl/noticia/16574/union-espanola-sorprendio-a-la-u-en-nunoa
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158954 3:4''' (2:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 9 de febrero de 2013, 21:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 4.020
+|goleslocal  = [[Matías Donoso|Donoso]] {{gol|13}} <br> [[Ariel Cólzera|Cólzera]] {{gol|16}} <br> [[Jefferson Castillo|Castillo]] {{gol|52}}
+|golesvisita = [[Arnaldo Giménez|Giménez]] {{gol|3|pen.}} <br> [[Leandro Benegas|Benegas]] {{gol|35||88}} <br> [[Fabian Beas|Beas]] {{gol|75}}
+|reporte     = http://www.anfp.cl/noticia/16578/union-la-calera-supero-en-guerra-de-goles-a-wanderers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158955 0:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 10 de febrero de 2013, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Claudio Aranda
+|asistencia  = 640
+|goleslocal  = 
+|golesvisita = [[Diego Barrios Suárez|Barrios]] {{gol|73}}
+|reporte     = http://www.anfp.cl/noticia/16589/everton-sorprende-a-cobresal-como-visitante
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158956 0:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 10 de febrero de 2013, 16:30
+|estadio     = [[Estadio Parque Juan López|Parque Juan López]]
+|ciudad      = [[Antofagasta]]
+|refe        = José Campusano
+|asistencia  = 3.167
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16583/al-clasico-nortino-solo-le-faltaron-los-goles
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158957 0:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 10 de febrero de 2013, 16:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]
+|ciudad      = [[La Cisterna]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 1.030
+|goleslocal  = 
+|golesvisita = [[Javier Grbec|Grbec]] {{gol|82}}
+|reporte     = http://www.anfp.cl/noticia/16584/nublense-se-llevo-los-puntos-desde-la-cisterna
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=158958 0:3''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 10 de febrero de 2013, 19:00
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 6.951
+|goleslocal  = 
+|golesvisita = [[Francisco Tapia|Tapia]] {{gol|26|a.g.}} <br> [[Carlos Bueno|Bueno]] {{gol|33}} <br> [[Fernando Cordero Fonseca|Cordero]] {{gol|76}}
+|reporte     = http://www.anfp.cl/noticia/16588/la-uc-goleo-a-rangers-a-domicilio-en-cierre-de-la-fecha
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 4 ===
+
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159410 3:2''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 15 de febrero de 2013, 18:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 8.562
+|goleslocal  = [[Miguel Escalona (futbolista chileno)|Escalona]] {{gol|19|a.g.}} <br> [[Boris Sagredo|Sagredo]] {{gol|83}} <br> [[Pablo Calandria|Calandria]] {{gol|89}}
+|golesvisita = [[Jason Silva|Silva]] {{gol|15||62}}
+|reporte     = http://www.anfp.cl/noticia/16638/triunfo-y-homenaje-de-ohiggins-en-cierre-de-el-teniente
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159412 4:0''' (4:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 15 de febrero de 2013, 21:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 2.038
+|goleslocal  = [[Patricio Rubio|Rubio]] {{gol|24||32}} <br> [[Sebastián Jaime|Jaime]] {{gol|38||45}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16639/union-espanola-goleo-a-audax-italiano-en-el-clasico-de-colonias
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159407 1:1''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 16 de febrero de 2013, 16:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = Carlos Ulloa
+|asistencia  = 6.044
+|goleslocal  = [[Jorge Romo (Everton)|Romo]] {{gol|44}}
+|golesvisita = [[Sebastián Ubilla|Ubilla]] {{gol|45}}
+|reporte     = http://www.anfp.cl/noticia/16645/everton-y-la-u-repartieron-los-puntos-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159409 1:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 16 de febrero de 2013, 18:30
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 1.453
+|goleslocal  = [[Maximiliano Bajter|Bajter]] {{gol|22}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16649/union-la-calera-vencio-por-la-cuenta-minima-a-iquique
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159411 4:2''' (3:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 16 de febrero de 2013, 21:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Las Condes]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Patricio Polic]]
+|asistencia  = 7.330
+|goleslocal  = [[Ismael Sosa|Sosa]] {{gol|8||54}} <br> [[Carlos Bueno|Bueno]] {{gol|10||33}}
+|golesvisita = [[Fernando Cordero Fonseca|Cordero]] {{gol|27|a.g.}} <br> [[Esteban Eduardo González|González]] {{gol|67}}
+|reporte     = http://www.anfp.cl/noticia/16650/la-uc-impuso-sus-terminos-frente-a-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159402 0:4''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 16 de febrero de 2013, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Rafael Troncoso
+|asistencia  = 8.037
+|goleslocal  = 
+|golesvisita = [[Javier Grbec|Grbec]] {{gol|13}} <br> [[Mathías Riquero|Riquero]] {{gol|36}} <br> [[Mauricio Gómez|Gómez]] {{gol|84||87}}
+|reporte     = http://www.anfp.cl/noticia/16652/nublense-sorprendio-a-san-marcos-a-domicilio
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159406 2:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 17 de febrero de 2013, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Christian Rojas
+|asistencia  = 591
+|goleslocal  = [[Felipe Salinas|Salinas]] {{gol|81}} <br> [[Ever Cantero|Cantero]] {{gol|87}}
+|golesvisita = [[Diego Leonardo Martínez|Martínez]] {{gol|13}} <br> [[Juan Casado (futbolista)|Casado]] {{gol|68}}
+|reporte     = http://www.anfp.cl/noticia/16658/cobresal-iguala-en-la-agonia-frente-a-rangers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159404 3:3''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 17 de febrero de 2013, 16:00
+|estadio     = [[Estadio Parque Juan López|Parque Juan López]]
+|ciudad      = [[Antofagasta]]
+|refe        = Claudio Aranda
+|asistencia  = 1.641
+|goleslocal  = [[Sebastián Pol|Pol]] {{gol|22||64}} <br> [[Cristián Suárez|Suárez]] {{gol|92}}
+|golesvisita = [[David Llanos|Llanos]] {{gol|50}} <br> [[Nicolás Núñez|Núñez]] {{gol|65||88}}
+|reporte     = http://www.anfp.cl/noticia/16659/cobreloa-y-huachipato-protagonizaron-un-electrizante-empate
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4365&vid=159403 1:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 17 de febrero de 2013, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 14.693
+|goleslocal  = [[Juan Guillermo Domínguez|Domínguez]] {{gol|55}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16662/colo-colo-recupero-el-paso-ganador-ante-wanderers
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 5 ===
+
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160049 1:1''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 22 de febrero de 2013, 19:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Patricio Blanca
+|asistencia  = 4.801
+|goleslocal  = [[Javier Grbec|Grbec]] {{gol|15}}
+|golesvisita = [[Gonzalo Barriga|Barriga]] {{gol|13}}
+|reporte     = http://www.anfp.cl/noticia/16707/nublense-y-ohiggins-reparten-puntos-en-el-inicio-de-la-5a-fecha
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160050 3:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 22 de febrero de 2013, 22:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal de La Florida]]
+|ciudad      = [[La Florida (Chile)|La Florida]] ([[Santiago de Chile|Santiago]])
+|refe        = Claudio Aranda
+|asistencia  = 1.309
+|goleslocal  = [[Bryan Carrasco|Carrasco]] {{gol|30}} <br> [[Sebastián Sáez|Sáez]] {{gol|83||90+2}}
+|golesvisita = [[Ever Cantero|Cantero]] {{gol|60}} <br> [[Jean Paul Pineda|Pineda]] {{gol|90+1}}
+|reporte     = http://www.anfp.cl/noticia/16708/audax-italiano-vencio-en-la-agonia-a-cobresal
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160051 2:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 23 de febrero de 2013, 16:00
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 2.521
+|goleslocal  = [[Sebastián Varas|Varas]] {{gol|4}} <br> [[Juan Gonzalo Lorca|Lorca]] {{gol|81}}
+|golesvisita = [[Sebastián Pol|Pol]] {{gol|76}} {{gol|90}}
+|reporte     = http://www.anfp.cl/noticia/16710/cobreloa-rescato-un-valioso-empate-de-visita-ante-rangers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160052 1:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 23 de febrero de 2013, 18:30
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 6.845
+|goleslocal  = [[Jason Silva|Silva]] {{gol|77}}
+|golesvisita = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|5}} <br> [[Emiliano Vecchio|Vecchio]] {{gol|47}}
+|reporte     = http://www.anfp.cl/noticia/16715/colo-colo-vence-a-palestino-a-domicilio
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160053 0:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Unión Española|Unión Española]]
+|fecha       = 23 de febrero de 2013, 21:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] ([[Gran Concepción|Concepción]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 2.892
+|goleslocal  = 
+|golesvisita = [[Jorge Ampuero|Ampuero]] {{gol|83}}
+|reporte     = http://www.anfp.cl/noticia/16717/union-espanola-supero-a-huachipato-y-se-toma-revancha
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160054 0:2''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 23 de febrero de 2013, 22:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Rafael Troncoso
+|asistencia  = 2.855
+|goleslocal  = 
+|golesvisita = [[Matías Donoso|Donoso]] {{gol|65||75}}
+|reporte     = http://www.anfp.cl/noticia/16719/wanderers-consigue-sus-primeros-tres-puntos-en-iquique
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160056 4:0''' (2:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 24 de febrero de 2013, 16:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Las Condes]] ([[Santiago de Chile|Santiago]])
+|refe        = Christian Rojas
+|asistencia  = 9.312
+|goleslocal  = [[Enzo Andía|Andía]] {{gol|2}} <br> [[Ismael Sosa|Sosa]] {{gol|32||62}} <br> [[Nicolás Castillo|Castillo]] {{gol|77}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16724/la-uc-goleo-a-union-la-calera-en-san-carlos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160055 1:2''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 24 de febrero de 2013, 17:00
+|estadio     = [[Estadio Parque Juan López|Parque Juan López]]
+|ciudad      = [[Antofagasta]]
+|refe        = José Campusano
+|asistencia  = 3.210
+|goleslocal  = [[Daniel Arismendi|Arismendi]] {{gol|23}}
+|golesvisita = [[Mario Cáceres|Cáceres]] {{gol|12}} <br> [[Franco Ragusa|Ragusa]] {{gol|88}}
+|reporte     = http://www.anfp.cl/noticia/16725/everton-se-impone-de-visita-a-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160057 6:1''' (2:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 24 de febrero de 2013, 19:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 8.997
+|goleslocal  = [[Charles Aránguiz|Aránguiz]] {{gol|24|pen.}} <br> [[Ramón Ignacio Fernández|Fernández]] {{gol|32}} <br> [[Albert Acevedo|Acevedo]] {{gol|51}} <br> [[Juan Ignacio Duma|Duma]] {{gol|64||79}} <br> [[César Cortés|Cortés]] {{gol|80}}
+|golesvisita = [[Mauricio Segovia|Segovia]] {{gol|44}}
+|reporte     = http://www.anfp.cl/noticia/16729/la-u-se-rehabilito-con-una-goleada-sobre-san-marcos
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 6 ===
+
+{{partidos
+|local       = [[Club Unión Española|Unión Española]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160651 2:2''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 1 de marzo de 2013, 20:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = Cristián Andaur
+|asistencia  = 2.760
+|goleslocal  = [[Diego Scotti|Scotti]] {{gol|60}} <br> [[Sebastián Jaime|Jaime]] {{gol|62}}
+|golesvisita = [[Emanuel Croce|Croce]] {{gol|12}} <br> [[Juan Gutiérrez Arenas|Gutiérrez]] {{gol|20}}
+|reporte     = http://www.anfp.cl/noticia/16787/union-espanola-y-nublense-abrieron-la-fecha-con-vibrante-empate
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160652 1:3''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 2 de marzo de 2013, 15:30
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 3.774
+|goleslocal  = [[Ever Cantero|Cantero]] {{gol|90}}
+|golesvisita = [[Michael Contreras|Contreras]] {{gol|45}} <br> [[Sebastián Ubilla|Ubilla]] {{gol|65||86}}
+|reporte     = http://www.anfp.cl/noticia/16793/la-u-logro-un-triunfo-revitalizador-ante-cobresal
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160653 3:1''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 2 de marzo de 2013, 18:00
+|estadio     = [[Estadio La Granja|La Granja]]
+|ciudad      = [[Curicó]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 2.688
+|goleslocal  = [[Luis Pedro Figueroa|Figueroa]] {{gol|25}} <br> [[Pablo Calandria|Calandria]] {{gol|80|pen.}} <br> [[Rodrigo Rojas|Rojas]] {{gol|90}}
+|golesvisita = [[Gamadiel García|García]] {{gol|16}}
+|reporte     = http://www.anfp.cl/noticia/16796/ohiggins-escala-en-la-tabla-tras-vencer-al-audax
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160655 2:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 2 de marzo de 2013, 20:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] ([[Gran Concepción|Concepción]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 2.328
+|goleslocal  = [[Federico Falcone|Falcone]] {{gol|3}} <br> [[Nicolás Núñez|Nuñez]] {{gol|80}}
+|golesvisita = [[Sebastián Ereros|Ereros]] {{gol|60|pen.}}
+|reporte     = http://www.anfp.cl/noticia/16803/huachipato-supero-a-deportes-iquique-en-duelo-de-coperos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160657 2:2''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 2 de marzo de 2013, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Christian Rojas
+|asistencia  = 6.257
+|goleslocal  = [[Francisco Piña|Piña]] {{gol|59}} <br> [[Francisco Ibáñez Campos|Ibañez]] {{gol|90+3}}
+|golesvisita = [[Franco Ragusa|Ragusa]] {{gol|74}} <br> [[Ángel Rojas Ortega|Rojas]] {{gol|88}}
+|reporte     = http://www.anfp.cl/noticia/16802/san-marcos-rescato-agonico-empate-ante-everton
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160658 2:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 3 de marzo de 2013, 16:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = José Campusano
+|asistencia  = 1.918
+|goleslocal  = [[Leandro Benegas|Benegas]] {{gol|26}} <br> [[Rubén Farfán|Farfán]] {{gol|61}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16808/valioso-triunfo-de-union-la-calera-sobre-rangers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160659 4:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 3 de marzo de 2013, 16:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Carlos Ulloa
+|asistencia  = 3.248
+|goleslocal  = [[Francisco Pizarro (futbolista)|Pizarro]] {{gol|50}} <br> [[Pablo González Reyes|González]] {{gol|82}} <br> [[Álvaro López Ojeda|López]] {{gol|90+1}} <br> [[Alejandro Vásquez|Vásquez]] {{gol|90+4}}
+|golesvisita = [[Ismael Sosa|Sosa]] {{gol|9}} <br> [[Fernando Cordero Fonseca|Cordero]] {{gol|69}}
+|reporte     = http://www.anfp.cl/noticia/16807/cobreloa-freno-al-puntero-universidad-catolica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160660 3:3''' (2:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 3 de marzo de 2013, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = Patricio Blanca
+|asistencia  = 16.515
+|goleslocal  = [[Carlos Muñoz Rojas|Muñoz]] {{gol|12||90+3}} <br> [[Emilio Hernández|Hernández]] {{gol|24}}
+|golesvisita = [[Christian Vilches|Vilches]] {{gol|14|a.g.}} <br> [[Daniel Arismendi|Arismendi]] {{gol|29||50}}
+|reporte     = http://www.anfp.cl/noticia/16809/colo-colo-y-antofagasta-brindaron-un-empate-espectacular
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=160662 0:0''' [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 3 de marzo de 2013, 21:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 2.753
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16812/wanderers-y-palestino-no-se-superaron-en-el-cierre-de-la-fecha
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 7 ===
+
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161278 2:1''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 8 de marzo de 2013, 19:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 3.673
+|goleslocal  = [[Javier Grbec|Grbec]] {{gol|60||72}}
+|golesvisita = [[Hans Salinas|Salinas]] {{gol|35}}
+|reporte     = http://www.anfp.cl/noticia/16875/nublense-no-permitio-el-despegue-de-cobresal
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161280 0:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 8 de marzo de 2013, 22:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 4.976
+|goleslocal  = 
+|golesvisita = [[Bryan Cortés|Cortés]] {{gol|46}}
+|reporte     = http://www.anfp.cl/noticia/16876/cobreloa-mantuvo-el-invicto-y-es-puntero-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161282 1:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 9 de marzo de 2013, 16:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]
+|ciudad      = [[La Cisterna]] ([[Santiago de Chile|Santiago]])
+|refe        = Cristián Andaur
+|asistencia  = 1.124
+|goleslocal  = [[Lucas Simón|Simón]] {{gol|27}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16880/palestino-obtuvo-ante-la-calera-su-primer-triunfo-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161283 2:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 9 de marzo de 2013, 18:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = Manuel Acosta
+|asistencia  = 9.830
+|goleslocal  = [[César Cortés|Cortés]] {{gol|20}} <br> [[Isaac Díaz|Díaz]] {{gol|90}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16884/la-u-se-impuso-a-iquique-en-duelo-de-coperos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161284 0:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 9 de marzo de 2013, 21:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal de La Florida]]
+|ciudad      = [[La Florida (Chile)|La Florida]] ([[Santiago de Chile|Santiago]])
+|refe        = Claudio Aranda
+|asistencia  = 1.512
+|goleslocal  = 
+|golesvisita = [[David Llanos|Llanos]] {{gol|90+4}}
+|reporte     = http://www.anfp.cl/noticia/16887/huachipato-se-llevo-el-premio-desde-la-florida
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161285 0:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Unión Española|Unión Española]]
+|fecha       = 9 de marzo de 2013, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Patricio Blanca
+|asistencia  = 7.527
+|goleslocal  = 
+|golesvisita = [[Óscar Hernández Polanco|Hernández]] {{gol|68|pen.}}
+|reporte     = http://www.anfp.cl/noticia/16888/union-espanola-sigue-en-la-cima-tras-vencer-a-arica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161286 1:3''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 10 de marzo de 2013, 16:00
+|estadio     = [[Estadio Parque Juan López|Parque Juan López]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 2.518
+|goleslocal  = [[Javier Elizondo|Elizondo]] {{gol|64}}
+|golesvisita = [[Pablo Calandria|Calandria]] {{gol|36|pen.}} {{gol|79}} <br> [[Lucas Acosta|Acosta]] {{gol|87}}
+|reporte     = http://www.anfp.cl/noticia/16893/ohiggins-alcanzo-un-triunfo-y-el-liderato-en-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161287 1:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 10 de marzo de 2013, 16:00
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = Rafael Troncoso
+|asistencia  = 7.197
+|goleslocal  = [[Diego Leonardo Martínez|Martínez]] {{gol|35}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16892/rangers-marco-la-diferencia-sobre-colo-colo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161289 2:3''' (1:3) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 10 de marzo de 2013, 18:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Las Condes]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 11.175
+|goleslocal  = [[Carlos Bueno|Bueno]] {{gol|40}} <br> [[Fernando Meneses|Meneses]] {{gol|83|pen.}}
+|golesvisita = [[Nicolás López Macri|López]] {{gol|7}} <br> [[Matías Donoso|Donoso]] {{gol|10}} <br> [[Carlos Bueno|Bueno]] {{gol|17|a.g.}}
+|reporte     = http://www.anfp.cl/noticia/16896/wanderers-se-impuso-a-la-uc-en-su-visita-a-san-carlos
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 8 ===
+
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161815 1:4''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 15 de marzo de 2013, 19:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = Rafael Troncoso
+|asistencia  = 2.914
+|goleslocal  = [[Rodrigo Toloza|Toloza]] {{gol|38}}
+|golesvisita = [[Luis Valenzuela Toledo|Valenzuela]] {{gol|17}} <br> [[Javier Elizondo|Elizondo]] {{gol|82||84||90+3}}
+|reporte     = http://www.anfp.cl/noticia/16960/antofagasta-goleo-a-wanderers-en-el-inicio-de-la-fecha
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161816 2:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 15 de marzo de 2013, 22:00
+|estadio     = [[Estadio La Granja|La Granja]]
+|ciudad      = [[Curicó]]
+|refe        = Christian Rojas
+|asistencia  = 2.755
+|goleslocal  = [[Pablo Calandria|Calandria]] {{gol|67}} <br> [[Boris Sagredo|Sagredo]] {{gol|79}}
+|golesvisita = [[Federico Scoppa|Scoppa]] {{gol|49}}
+|reporte     = http://www.anfp.cl/noticia/16962/ohiggins-sigue-puntero-tras-vencer-a-san-marcos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161817 2:3''' (2:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 16 de marzo de 2013, 16:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 4.393
+|goleslocal  = [[Mario Berríos|Berríos]] {{gol|33}} <br> [[Sebastián González (futbolista)|González]] {{gol|37}}
+|golesvisita = [[Nicolás Maturana|Maturana]] {{gol|44||61}} <br> [[Charles Aránguiz|Aránguiz]] {{gol|67}}
+|reporte     = http://www.anfp.cl/noticia/16964/la-u-vencio-a-la-calera-con-una-reaccion-espectacular
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161818 1:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 16 de marzo de 2013, 18:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] ([[Gran Concepción|Concepción]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 8.346
+|goleslocal  = [[David Llanos|Llanos]] {{gol|54}}
+|golesvisita = [[Carlos Bueno|Bueno]] {{gol|14}} <br> [[Fernando Meneses|Meneses]] {{gol|82|pen.}}
+|reporte     = http://www.anfp.cl/noticia/16965/catolica-recobro-altura-ante-el-campeon
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161820 5:0''' (3:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 16 de marzo de 2013, 21:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Patricio Polic]]
+|asistencia  = 3.683
+|goleslocal  = [[Patricio Rubio|Rubio]] {{gol|14||63}} <br> [[Jorge Ampuero|Ampuero]] {{gol|32}} <br> [[Óscar Hernández Polanco|Hernández]] {{gol|39}} <br> [[Francisco Castro|Castro]] {{gol|77}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/16969/union-espanola-goleo-a-everton-y-se-instala-en-la-cima
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161823 1:1''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 17 de marzo de 2013, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 347
+|goleslocal  = [[Cristián Suárez|Suárez]] {{gol|23}}
+|golesvisita = [[Fabián Benítez|Benítez]] {{gol|5}}
+|reporte     = http://www.anfp.cl/noticia/16975/audax-rescato-un-empate-ante-cobreloa-en-el-salvador
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161821 0:2''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 17 de marzo de 2013, 16:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = José Campusano
+|asistencia  = 3.051
+|goleslocal  = 
+|golesvisita = [[Juan Gonzalo Lorca|Lorca]] {{gol|77}} <br> [[Juan Silva|Silva]] {{gol|89}}
+|reporte     = http://www.anfp.cl/noticia/16974/rangers-obtuvo-un-valioso-triunfo-en-su-visita-a-iquique
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161824 3:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 17 de marzo de 2013, 16:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]
+|ciudad      = [[La Cisterna]] ([[Santiago de Chile|Santiago]])
+|refe        = Manuel Acosta
+|asistencia  = 1.325
+|goleslocal  = [[Miguel Escalona (futbolista chileno)|Escalona]] {{gol|33}} <br> [[Lucas Simón|Simón]] {{gol|50}} <br> [[César Valenzuela|Valenzuela]] {{gol|65}}
+|golesvisita = [[Hans Salinas|Salinas]] {{gol|53}} <br> [[Mariano Torres|Torres]] {{gol|59}}
+|reporte     = http://www.anfp.cl/noticia/16976/palestino-aprovecho-las-ventajas-que-le-dio-el-colista
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=161826 1:1 '''(1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 17 de marzo de 2013, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 17.356
+|goleslocal  = [[Carlos Muñoz Rojas|Muñoz]] {{gol|3}}
+|golesvisita = [[Jonathan Cisternas|Cisternas]] {{gol|45}}
+|reporte     = http://www.anfp.cl/noticia/16982/nublense-le-quito-un-punto-a-colo-colo-en-el-monumental
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 9 ===
+
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162774 0:0''' [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 28 de marzo de 2013, 20:00
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 2.269
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17098/wanderers-se-llevo-un-valioso-punto-tras-empatar-con-rangers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162775 1:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 30 de marzo de 2013, 12:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = Christian Rojas
+|asistencia  = 3.103
+|goleslocal  = [[Patricio Rubio|Rubio]] {{gol|76}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17108/union-espanola-se-afianza-como-lider-tras-vencer-a-iquique
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162776 2:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 30 de marzo de 2013, 15:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = Cristián Andaur
+|asistencia  = 5.798
+|goleslocal  = [[Diego Barrios Suárez|Barrios]] {{gol|81}} <br> [[José Luis Muñoz Muñoz|Muñoz]] {{gol|90+2}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17110/everton-derribo-a-uno-de-los-punteros-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162777 1:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 30 de marzo de 2013, 18:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 14.229
+|goleslocal  = [[Sebastián Ubilla|Ubilla]] {{gol|84}}
+|golesvisita = [[Sebastián Pol|Pol]] {{gol|77}}
+|reporte     = http://www.anfp.cl/noticia/17114/cobreloa-le-guapeo-a-la-u-en-el-estadio-nacional
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162778 0:3''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 30 de marzo de 2013, 20:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Patricio Blanca
+|asistencia  = 5.199
+|goleslocal  = 
+|golesvisita = [[José Contreras Arrau|Contreras]] {{gol|39}} <br> [[Nicolás Crovetto|Crovetto]] {{gol|73}} <br> [[Braian Rodríguez|Rodríguez]] {{gol|79|pen.}}
+|reporte     = http://www.anfp.cl/noticia/17117/huachipato-corto-la-racha-de-nublense
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162779 1:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 30 de marzo de 2013, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Claudio Aranda
+|asistencia  = 5.927
+|goleslocal  = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|46}}
+|golesvisita = [[Rubén Farfán|Farfán]] {{gol|66}}
+|reporte     = http://www.anfp.cl/noticia/17119/union-la-calera-impidio-despegue-de-san-marcos-en-arica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162781 1:2 '''(1:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 31 de marzo de 2013, 15:30
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = José Campusano
+|asistencia  = 1.492
+|goleslocal  = [[Ever Cantero|Cantero]] {{gol|3}}
+|golesvisita = [[Matías Mier|Mier]] {{gol|9||34}}
+|reporte     = http://www.anfp.cl/noticia/17126/catolica-es-sublider-tras-ganar-de-visita-a-cobresal
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162780 1:2 '''(1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 31 de marzo de 2013, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 10.124
+|goleslocal  = [[Luis Valenzuela Toledo|Valenzuela]] {{gol|40}}
+|golesvisita = [[Sergio López (futbolista)|López]] {{gol|27}} <br> [[Alejandro Contreras|Contreras]] {{gol|68}}
+|reporte     = http://www.anfp.cl/noticia/17127/palestino-se-impuso-como-forastero-en-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=162782 3:1 '''(3:1) [[Archivo:Play icon.png|15px]]]<ref group="nota">El partido se suspendió al minuto 56 (2º tiempo) debido a que hinchas de Colo-Colo agreden lanzando proyectiles y sillas del estadio, sin embargo, la ANFP dio por finalizado el partido al día siguiente con el mismo marcador.</ref>
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 31 de marzo de 2013, 18:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal de La Florida]]
+|ciudad      = [[La Florida (Chile)|La Florida]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 7.961
+|goleslocal  = [[Sebastián Sáez|Sáez]] {{gol|9||19|pen.|27}}
+|golesvisita = [[Gonzalo Fierro|Fierro]] {{gol|45+2}}
+|reporte     = http://www.cooperativa.cl/noticias/deportes/futbol/campeonato-2013/marcador-virtual-audax-italiano-vs-colo-colo/2013-03-31/131854.html
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 10 ===
+
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163434 3:3''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 5 de abril de 2013, 20:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = Christian Rojas
+|asistencia  = 1.328
+|goleslocal  = [[Maximiliano Bajter|Bajter]] {{gol|49}} <br> [[Ariel Roberto Pereyra|Pereyra]] {{gol|59||77|pen.}}
+|golesvisita = [[Sebastián Sáez|Sáez]] {{gol|26||40||51}}
+|reporte     = http://www.anfp.cl/noticia/17204/festival-de-goles-en-iguadad-de-la-calera-y-audax-italiano
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163435 2:2''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 6 de abril de 2013, 12:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]
+|ciudad      = [[La Cisterna]] ([[Santiago de Chile|Santiago]])
+|refe        = José Campusano
+|asistencia  = 1.461
+|goleslocal  = [[Diego Chaves (futbolista)|Chaves]] {{gol|42||62}}
+|golesvisita = [[Rodrigo Riquelme|Riquelme]] {{gol|26|a.g.}} <br> [[Diego Leonardo Martínez|Martínez]] {{gol|48}}
+|reporte     = http://www.anfp.cl/noticia/17208/palestino-y-rangers-emparejaron-sus-fuerzas
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163437 3:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 6 de abril de 2013, 15:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = Manuel Acosta
+|asistencia  = 3.219
+|goleslocal  = [[Luis Salmerón|Salmerón]] {{gol|10}} <br> [[Jorge Ormeño|Ormeño]] {{gol|77||81}}
+|golesvisita = [[Daniel Briceño Jalabert|Briceño]] {{gol|86}}
+|reporte     = http://www.anfp.cl/noticia/17209/wanderers-hizo-pesar-su-localia-ante-san-marcos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163440 1:1''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 6 de abril de 2013, 16:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Claudio Aranda
+|asistencia  = 2.492
+|goleslocal  = [[Víctor Sarabia|Sarabia]] {{gol|40}}
+|golesvisita = [[Cristián Canío|Canío]] {{gol|9}}
+|reporte     = http://www.anfp.cl/noticia/17210/deportes-iquique-y-antofagasta-hicieron-tablas-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163438 1:3''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Unión Española|Unión Española]]
+|fecha       = 6 de abril de 2013, 18:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Las Condes]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 11.982
+|goleslocal  = [[Nicolás Castillo|Castillo]] {{gol|70}}
+|golesvisita = [[Nicolás Berardo|Berardo]] {{gol|59}} <br> [[Gustavo Canales|Canales]] {{gol|76}} <br> [[Patricio Rubio|Rubio]] {{gol|90+2}}
+|reporte     = http://www.anfp.cl/noticia/17211/union-espanola-dejo-su-huella-de-lider-en-san-carlos-de-apoquindo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163439 2:2''' (2:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 6 de abril de 2013, 20:30
+|estadio     = [[Estadio La Granja|La Granja]]
+|ciudad      = [[Curicó]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 2.967
+|goleslocal  = [[Mariano Uglessich|Uglessich]] {{gol|33||41}}
+|golesvisita = [[Johan Fuentes|Fuentes]] {{gol|4}} <br> [[Jean Paul Pineda|Pineda]] {{gol|90+4}}
+|reporte     = http://www.anfp.cl/noticia/17214/cobresal-le-quito-un-punto-al-sublider-en-rancagua
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163444 3:4''' (2:4) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 7 de abril de 2013, 15:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] ([[Gran Concepción|Concepción]])
+|refe        = Rafael Troncoso
+|asistencia  = 8.519
+|goleslocal  = [[Braian Rodríguez|Rodríguez]] {{gol|19}} {{gol|89}} <br> [[David Llanos|Llanos]] {{gol|30}}
+|golesvisita = [[Sebastián Ubilla|Ubilla]] {{gol|7}} <br> [[Charles Aránguiz|Aránguiz]] {{gol|17}} <br> [[Ramón Ignacio Fernández|Fernández]] {{gol|33}} <br> [[Sergio Velázquez|Velázquez]] {{gol|45+2}}
+|reporte     = http://www.anfp.cl/noticia/17223/la-u-no-respeto-al-campeon-en-talcahuano
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163443 0:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 7 de abril de 2013, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = Cristián Andaur
+|asistencia  = 4.893
+|goleslocal  = 
+|golesvisita = [[Jonathan Cisternas|Cisternas]] {{gol|3}} <br> [[Javier Grbec|Grbec]] {{gol|84}}
+|reporte     = http://www.anfp.cl/noticia/17224/nublense-se-llevo-un-triunfo-valioso-de-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=163445 3:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 7 de abril de 2013, 18:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 10.561
+|goleslocal  = [[Carlos Muñoz Rojas|Muñoz]] {{gol|1||65}} <br> [[Felipe Ignacio Flores|Flores]] {{gol|90+1}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17228/colo-colo-recupero-la-memoria-ganadora-en-el-monumental
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 11 ===
+
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164005 3:3''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 12 de abril de 2013, 20:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 5.315
+|goleslocal  = [[Javier Elizondo|Elizondo]] {{gol|48||60|pen.|87}}
+|golesvisita = [[Federico Falcone|Falcone]] {{gol|37||39}} <br> [[Felipe Reynero|Reynero]] {{gol|83}}
+|reporte     = http://www.anfp.cl/noticia/17294/el-campeon-rescato-un-empate-en-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164006 0:0''' [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 13 de abril de 2013, 12:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 5.340
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17296/cobreloa-freno-la-marcha-del-puntero
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164007 3:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 13 de abril de 2013, 17:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal de La Florida]]
+|ciudad      = [[La Florida (Chile)|La Florida]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 1.387
+|goleslocal  = [[Rafael Olarra|Olarra]] {{gol|27}} <br> [[Diego Vallejos|Vallejos]] {{gol|66}} <br> [[Sebastián Sáez|Sáez]] {{gol|72}}
+|golesvisita = [[Misael Dávila|Dávila]] {{gol|49}}
+|reporte     = http://www.anfp.cl/noticia/17298/audax-italiano-se-hizo-respetar-en-la-florida
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164009 1:2''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 13 de abril de 2013, 19:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = Patricio Blanca
+|asistencia  = 3.105
+|goleslocal  = [[Juan Gonzalo Lorca|Lorca]] {{gol|53}}
+|golesvisita = [[Braulio Leal|Leal]] {{gol|78|pen.}} <br> [[Carlos Escobar Ortiz|Escobar]] {{gol|90}}
+|reporte     = http://www.anfp.cl/noticia/17302/ohiggins-vence-a-rangers-y-no-le-pierde-pisada-al-lider
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164010 2:3''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 13 de abril de 2013, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Claudio Aranda
+|asistencia  = 9.228
+|goleslocal  = [[Francisco Ibáñez Campos|Ibañez]] {{gol|49}} <br> [[Néstor Contreras|Contreras]] {{gol|60}}
+|golesvisita = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|13}} <br> [[Gonzalo Fierro|Fierro]] {{gol|42|pen.}} <br> [[Carlos Muñoz Rojas|Muñoz]] {{gol|55}}
+|reporte     = http://www.anfp.cl/noticia/17305/colo-colo-fue-un-invitado-ingrato-en-la-fiesta-de-arica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164013 1:3''' (1:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 14 de abril de 2013, 15:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 8.054
+|goleslocal  = [[Mathías Riquero|Riquero]] {{gol|8}}
+|golesvisita = [[Michael Ríos|Ríos]] {{gol|1}} <br> [[Rodrigo Valenzuela|Valenzuela]] {{gol|40}} <br> [[Nicolás Castillo|Castillo]] {{gol|90+2}}
+|reporte     = http://www.anfp.cl/noticia/17308/catolica-gano-en-chillan-y-sigue-en-la-pelea-por-la-vanguardia
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164011 1:2''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 14 de abril de 2013, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Cristián Andaur
+|asistencia  = 619
+|goleslocal  = [[Álvaro Navarro (futbolista)|Navarro]] {{gol|21}}
+|golesvisita = [[Luis Salmerón|Salmerón]] {{gol|45}} <br> [[Boris Sandoval|Sandoval]] {{gol|87}}
+|reporte     = http://www.anfp.cl/noticia/17309/wanderers-hundio-mas-a-cobresal-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164012 2:3''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 14 de abril de 2013, 18:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = Manuel Acosta
+|asistencia  = 4.897
+|goleslocal  = [[Francisco Ronaldo Silva|Silva]] {{gol|46}} <br> [[Fernando Saavedra|Saavedra]] {{gol|78}}
+|golesvisita = [[Sebastián González (futbolista)|González]] {{gol|3}} <br> [[Maximiliano Bajter|Bajter]] {{gol|7}} <br> [[Rubén Farfán|Farfán]] {{gol|58}}
+|reporte     = http://www.anfp.cl/noticia/17312/union-la-calera-derribo-a-everton-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164014 4:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 14 de abril de 2013, 18:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 9.340
+|goleslocal  = [[Isaac Díaz|Díaz]] {{gol|6}} <br> [[Sebastián Ubilla|Ubilla]] {{gol|51}} <br> [[Luciano Civelli|Civelli]] {{gol|56||83}}
+|golesvisita = [[Diego Chaves (futbolista)|Chaves]] {{gol|79}}
+|reporte     = http://www.anfp.cl/noticia/17311/la-u-vuelve-a-ser-candidato-tras-golear-a-palestino
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 12 ===
+
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164767 2:1''' (2:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 19 de abril de 2013, 20:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = Claudio Aranda
+|asistencia  = 3.042
+|goleslocal  = [[Leandro Torres|Torres]] {{gol|9}} <br> [[Nicolás López Macri|López]] {{gol|12}}
+|golesvisita = [[Sebastián Sáez|Sáez]] {{gol|44}}
+|reporte     = http://www.anfp.cl/noticia/17380/wanderers-se-acerca-a-los-puestos-de-avanzada-tras-vencer-a-audax
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164768 2:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 20 de abril de 2013, 12:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]
+|ciudad      = [[La Cisterna]] ([[Santiago de Chile|Santiago]])
+|refe        = Cristián Andaur
+|asistencia  = 1.825
+|goleslocal  = [[Lucas Simón|Simón]] {{gol|49}} <br> [[Sergio López (futbolista)|López]] {{gol|57}}
+|golesvisita = [[Ángel Rojas Ortega|Rojas]] {{gol|82|pen.}}
+|reporte     = http://www.anfp.cl/noticia/17383/palestino-mando-en-casa-frente-a-everton
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164769 2:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 20 de abril de 2013, 15:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 8.362
+|goleslocal  = [[Carlos Escobar Ortiz|Escobar]] {{gol|21}} <br> [[Braulio Leal|Leal]] {{gol|57|pen.}}
+|golesvisita = [[Isaac Díaz|Díaz]] {{gol|46||72}}
+|reporte     = http://www.anfp.cl/noticia/17384/los-sublideres-se-neutralizaron-en-santa-laura
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164772 0:1''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 20 de abril de 2013, 16:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Christian Rojas
+|asistencia  = 2.180
+|goleslocal  = 
+|golesvisita = [[Andrés Reyes (futbolista)|Reyes]] {{gol|24}}
+|reporte     = http://www.anfp.cl/noticia/17385/nublense-se-hizo-fuerte-en-el-tierra-de-campeones
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164770 2:1''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Unión Española|Unión Española]]
+|fecha       = 20 de abril de 2013, 18:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 2.902
+|goleslocal  = [[Maximiliano Bajter|Bajter]] {{gol|3}} <br> [[Leandro Benegas|Benegas]] {{gol|67}}
+|golesvisita = [[Sebastián Jaime|Jaime]] {{gol|36}}
+|reporte     = http://www.anfp.cl/noticia/17387/el-lider-choco-contra-un-muro-en-la-calera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164771 4:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 20 de abril de 2013, 20:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 3.315
+|goleslocal  = [[Javier Capelli|Capelli]] {{gol|14}} <br> [[Adrián Rojas|Rojas]] {{gol|46}} <br> [[Gervasio Núñez|Núñez]] {{gol|51}} <br> [[Sebastián Sciorilli|Sciorilli]] {{gol|59}}
+|golesvisita = [[Javier Capelli|Capelli]] {{gol|56|a.g.}}
+|reporte     = http://www.anfp.cl/noticia/17392/rangers-festeja-en-talca-a-costa-de-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164774 0:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 21 de abril de 2013, 15:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 32.649
+|goleslocal  = 
+|golesvisita = [[Hans Martínez|Martínez]] {{gol|73}}
+|reporte     = http://www.anfp.cl/noticia/17401/catolica-se-quedo-con-el-clasico-y-acecha-al-puntero-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164773 2:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 21 de abril de 2013, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = Rafael Troncoso
+|asistencia  = 2.923
+|goleslocal  = [[Sebastián Pol|Pol]] {{gol|79|pen.|90}}
+|golesvisita = [[Daniel Kabir Mustafa|Mustafá]] {{gol|90+2}}
+|reporte     = http://www.anfp.cl/noticia/17404/cobreloa-escalo-otro-peldano-en-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=1938&vid=164775 0:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 21 de abril de 2013, 18:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] ([[Gran Concepción|Concepción]])
+|refe        = Patricio Blanca
+|asistencia  = 3.284
+|goleslocal  = 
+|golesvisita = [[Mariano Torres|Torres]] {{gol|25|pen.}} <br> [[Álvaro Navarro (futbolista)|Navarro]] {{gol|56}}
+|reporte     = http://www.anfp.cl/noticia/17410/cobresal-le-propino-un-nuevo-golpe-bajo-al-campeon
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 13 ===
+
+{{partidos
+|local       = [[Club Unión Española|Unión Española]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165455 0:2''' (0:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 26 de abril de 2013, 20:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = Manuel Acosta
+|asistencia  = 7.181
+|goleslocal  = 
+|golesvisita = [[Carlos Escobar Ortiz|Escobar]] {{gol|18}} <br> [[Luis Pedro Figueroa|Figueroa]] {{gol|56}}
+|reporte     = http://www.anfp.cl/noticia/17477/ohiggins-vence-a-union-espanola-y-duerme-como-lider-exclusivo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165451 3:0''' (2:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 27 de abril de 2013, 12:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 6.211
+|goleslocal  = [[Emiliano Romero|Romero]] {{gol|18}} <br> [[Alex Von-Schwedler|Von-Schwedler]] {{gol|29}} <br> [[José Luis Muñoz Muñoz|Muñoz]] {{gol|77}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17482/everton-se-vistio-de-gloria-en-el-clasico-porteno
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165457 1:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 27 de abril de 2013, 17:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal de La Florida]]
+|ciudad      = [[La Florida (Chile)|La Florida]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 1.594
+|goleslocal  = [[Sebastián Sáez|Sáez]] {{gol|66}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17483/la-inspiracion-de-saez-le-basto-a-audax-para-vencer-a-palestino
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165454 1:1''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 27 de abril de 2013, 19:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Las Condes]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 12.351
+|goleslocal  = [[Enzo Roco|Andia]] {{gol|38}}
+|golesvisita = [[Rodrigo Díaz (futbolista)|Díaz]] {{gol|45+1}}
+|reporte     = http://www.anfp.cl/noticia/17484/universidad-catolica-desperdicio-una-oportunidad-de-oro
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165448 1:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 27 de abril de 2013, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Christian Rojas
+|asistencia  = 5.061
+|goleslocal  = [[Néstor Contreras|Contreras]] {{gol|70}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17486/san-marcos-de-arica-vence-a-rangers-y-suena-con-la-permanencia
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165452 1:4''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 28 de abril de 2013, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Cristián Andaur
+|asistencia  = 644
+|goleslocal  = [[Jean Paul Pineda|Pineda]] {{gol|28}}
+|golesvisita = [[Gastón Lezcano|Lezcano]] {{gol|51}} <br> [[Pablo González Reyes|González]] {{gol|69}} <br> [[Sebastián Pol|Pol]] {{gol|74}} <br> [[René Lima|Lima]] {{gol|90}}
+|reporte     = http://www.anfp.cl/noticia/17499/cobreloa-vuelve-a-la-lucha-con-goleada-en-clasico-minero
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165453 0:2''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 28 de abril de 2013, 16:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = José Campusano
+|asistencia  = 4.185
+|goleslocal  = 
+|golesvisita = [[Maximiliano Bajter|Bajter]] {{gol|9}} <br> [[Joao Ortiz|Ortiz]] {{gol|29}}
+|reporte     = http://www.anfp.cl/noticia/17497/union-la-calera-dio-un-paso-gigante-en-chillan
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165449 4:2''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 28 de abril de 2013, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 18.752
+|goleslocal  = [[Javier Elizondo|Elizondo]] {{gol|28||49||56||87}}
+|golesvisita = [[Isaac Díaz|Díaz]] {{gol|8}} <br> [[Juan Ignacio Duma|Duma]] {{gol|86}}
+|reporte     = http://www.anfp.cl/noticia/17495/antofagasta-freno-la-gran-ilusion-de-la-u
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4549&vid=165450 2:2''' (2:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 28 de abril de 2013, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = Rafael Troncoso
+|asistencia  = 6.984
+|goleslocal  = [[Carlos Muñoz Rojas|Muñoz]] {{gol|15}} <br> [[Gonzalo Fierro|Fierro]] {{gol|43}}
+|golesvisita = [[Braian Rodríguez|Rodríguez]] {{gol|59}} <br> [[Felipe Reynero|Reynero]] {{gol|69}}
+|reporte     = http://www.anfp.cl/noticia/17498/el-campeon-rescato-un-valioso-empate-en-el-monumental
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 14 ===
+
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166039 1:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 3 de mayo de 2013, 20:00
+|estadio     = [[Estadio La Granja|La Granja]]
+|ciudad      = [[Curicó]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 5.368
+|goleslocal  = [[Gonzalo Barriga|Barriga]] {{gol|81}}
+|golesvisita = [[Pablo González Reyes|González]] {{gol|59}}
+|reporte     = http://www.anfp.cl/noticia/17564/cobreloa-freno-el-avance-de-ohiggins-en-curico
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166046 2:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 4 de mayo de 2013, 12:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]
+|ciudad      = [[La Cisterna]] ([[Santiago de Chile|Santiago]])
+|refe        = Rafael Troncoso
+|asistencia  = 1.415
+|goleslocal  = [[Sergio López (futbolista)|López]] {{gol|7}} <br> [[Diego Chaves (futbolista)|Chaves]] {{gol|49}}
+|golesvisita = [[Renato Ramos|Ramos]] {{gol|52||85}}
+|reporte     = http://www.anfp.cl/noticia/17567/san-marcos-de-arica-se-llevo-un-punto-vital-de-la-cisterna
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166047 0:2''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Unión Española|Unión Española]]
+|fecha       = 4 de mayo de 2013, 15:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = Carlos Ulloa
+|asistencia  = 2.604
+|goleslocal  = 
+|golesvisita = [[Patricio Rubio|Rubio]] {{gol|76}} <br> [[Gustavo Canales|Canales]] {{gol|87}}
+|reporte     = http://www.anfp.cl/noticia/17571/union-espanola-volvio-a-la-punta-del-torneo-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166050 3:0''' (2:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 4 de mayo de 2013, 16:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Christian Rojas
+|asistencia  = 2.437
+|goleslocal  = [[Manuel Villalobos|Villalobos]] {{gol|1||84}} <br> [[Nicolás Ortiz|Ortiz]] {{gol|38}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17572/deportes-iquique-se-rehabilito-a-costa-del-colista
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166048 2:0''' (2:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 4 de mayo de 2013, 18:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Las Condes]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Patricio Polic]]
+|asistencia  = 11.349
+|goleslocal  = [[Hans Martínez|Martínez]] {{gol|6}} <br> [[Ismael Sosa|Sosa]] {{gol|22}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17576/catolica-tambien-llego-a-la-cima-con-triunfo-sobre-everton
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166051 1:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 4 de mayo de 2013, 18:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = Patricio Blanca
+|asistencia  = 6.851
+|goleslocal  = [[Eric Pino|Pino]] {{gol|11}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17577/antofagasta-sigue-en-racha-como-local-al-vencer-a-audax
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166049 0:0''' [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 4 de mayo de 2013, 20:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 2.346
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17579/rangers-y-nublense-dividieron-puntos-en-talca
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166052 3:2''' (1:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 5 de mayo de 2013, 12:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 40.618
+|goleslocal  = [[Juan Ignacio Duma|Duma]] {{gol|27||51}} <br> [[Charles Aránguiz|Aránguiz]] {{gol|88}}
+|golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|8}} <br> [[José Pedro Fuenzalida|Fuenzalida]] {{gol|43}}
+|reporte     = http://www.anfp.cl/noticia/17581/la-u-sorteo-el-superclasico-y-sigue-en-carrera-por-el-titulo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4560&vid=166053 0:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 5 de mayo de 2013, 18:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 3.942
+|goleslocal  = 
+|golesvisita = [[Felipe Reynero|Reynero]] {{gol|85}}
+|reporte     = http://www.anfp.cl/noticia/17590/huachipato-freno-la-ilusion-de-union-la-calera
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 15 ===
+
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166717 3:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 10 de mayo de 2013, 20:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] ([[Gran Concepción|Concepción]])
+|refe        = Claudio Aranda
+|asistencia  = 2.425
+|goleslocal  = [[José Contreras Arrau|Contreras]] {{gol|58}} <br> [[Braian Rodríguez|Rodríguez]] {{gol|72}} <br> [[Nicolás Núñez|Núñez]] {{gol|74}}
+|golesvisita = [[Ariel Cólzera|Cólzera]] {{gol|69}}
+|reporte     = http://www.anfp.cl/noticia/17648/el-campeon-derribo-a-wanderers-en-el-sur
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166719 3:1''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 11 de mayo de 2013, 12:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 4.761
+|goleslocal  = [[Gustavo Canales|Canales]] {{gol|28||67||77|pen.}}
+|golesvisita = [[Erick Pulgar|Pulgar]] {{gol|50}}
+|reporte     = http://www.anfp.cl/noticia/17650/union-espanola-se-consolida-como-lider-tras-ganar-a-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166721 1:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 11 de mayo de 2013, 15:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 8.549
+|goleslocal  = [[Renato Ramos|Ramos]] {{gol|46}}
+|golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|87}}
+|reporte     = http://www.anfp.cl/noticia/17651/san-marcos-no-pudo-dejar-en-arica-el-clasico-nortino
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166722 1:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 11 de mayo de 2013, 17:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal de La Florida]]
+|ciudad      = [[La Florida (Chile)|La Florida]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 7.918
+|goleslocal  = [[Sebastián Sáez|Sáez]] {{gol|35}}
+|golesvisita = [[Milovan Mirosevic|Mirosevic]] {{gol|50}} <br> [[Carlos Villanueva Rolland|Villanueva]] {{gol|64}}
+|reporte     = http://www.anfp.cl/noticia/17652/catolica-gano-a-audax-y-no-le-pierde-pisada-al-puntero
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166723 2:1''' (1:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 11 de mayo de 2013, 19:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 3.150
+|goleslocal  = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|26|pen.}} <br> [[Francisco Bahamondes|Bahamondes]] {{gol|79}}
+|golesvisita = [[Carlos Garrido|Garrido]] {{gol|1}}
+|reporte     = http://www.anfp.cl/noticia/17654/everton-aseguro-tres-puntos-de-alivio-ante-rangers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166726 1:3''' (1:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 12 de mayo de 2013, 15:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 11.317
+|goleslocal  = [[Benjamín Ruiz|Ruiz]] {{gol|9}}
+|golesvisita = [[Isaac Díaz|Díaz]] {{gol|23}} <br> [[Charles Aránguiz|Aránguiz]] {{gol|28}} <br> [[Juan Ignacio Duma|Duma]] {{gol|48}}
+|reporte     = http://www.anfp.cl/noticia/17664/la-u-vencio-en-chillan-y-sigue-la-persecucion-del-lider
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166725 2:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 12 de mayo de 2013, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Cristián Andaur
+|asistencia  = 604
+|goleslocal  = [[Álvaro Navarro (futbolista)|Navarro]] {{gol|51}} <br> [[Ever Cantero|Cantero]] {{gol|80}}
+|golesvisita = [[Leandro Benegas|Benegas]] {{gol|59}}
+|reporte     = http://www.anfp.cl/noticia/17666/cobresal-consiguio-un-triunfo-vital-sobre-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166724 1:0''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 12 de mayo de 2013, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = José Campusano
+|asistencia  = 2.258
+|goleslocal  = [[Cristián Suárez|Suárez]] {{gol|52}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17667/cobreloa-supero-a-palestino-y-continua-en-carrera-por-el-titulo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4579&vid=166727 1:2''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 12 de mayo de 2013, 18:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = Carlos Ulloa
+|asistencia  = 9.002
+|goleslocal  = [[Esteban Pavez|Pavez]] {{gol|88}}
+|golesvisita = [[Gonzalo Barriga|Barriga]] {{gol|11}} <br> [[Rodrigo Rojas|Rojas]] {{gol|18}}
+|reporte     = http://www.anfp.cl/noticia/17669/ohiggins-vence-a-colo-colo-para-mantener-encendida-su-ilusion
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 16 ===
+
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167393 1:3''' (0:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 17 de mayo de 2013, 20:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal de La Florida]]
+|ciudad      = [[La Florida (Chile)|La Florida]] ([[Santiago de Chile|Santiago]])
+|refe        = Claudio Aranda
+|asistencia  = 1.207
+|goleslocal  = [[Bryan Carrasco|Carrasco]] {{gol|88}}
+|golesvisita = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|12}} <br> [[Luciano Goux|Goux]] {{gol|14}} <br> [[Diego Barrios Suárez|Barrios]] {{gol|89}}
+|reporte     = http://www.anfp.cl/noticia/17732/everton-fue-mas-certero-que-audax-italiano-en-la-florida
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167394 1:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Unión Española|Unión Española]]
+|fecha       = 18 de mayo de 2013, 12:30
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]] ([[Santiago de Chile|Santiago]])
+|refe        = Carlos Ulloa
+|asistencia  = 4.985
+|goleslocal  = [[Sergio López (futbolista)|López]] {{gol|24}}
+|golesvisita = [[Gustavo Canales|Canales]] {{gol|67}} <br> [[Jorge Ampuero|Ampuero]] {{gol|73}}
+|reporte     = http://www.anfp.cl/noticia/17735/union-espanola-quedo-a-90-minutos-del-titulo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167395 1:2''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 18 de mayo de 2013, 15:30
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = Rafael Troncoso
+|asistencia  = 1.463
+|goleslocal  = [[Joao Ortiz|Ortiz]] {{gol|40}}
+|golesvisita = [[Francisco Pizarro (futbolista)|Pizarro]] {{gol|46||73}}
+|reporte     = http://www.anfp.cl/noticia/17736/cobreloa-vence-a-la-calera-y-se-ilusiona-con-la-sudamericana
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167396 2:0''' (2:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 18 de mayo de 2013, 18:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = Christian Rojas
+|asistencia  = 5.622
+|goleslocal  = [[Gonzalo Fierro|Fierro]] {{gol|9|pen.}} <br> [[Carlos Muñoz Rojas|Muñoz]] {{gol|11}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17738/colo-colo-condeno-a-cobresal-a-la-promocion
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167398 3:1''' (2:1) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 18 de mayo de 2013, 18:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 6.500
+|goleslocal  = [[Javier Elizondo|Elizondo]] {{gol|12||41}} <br> [[Juan Luis González|González]] {{gol|66}}
+|golesvisita = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|32}}
+|reporte     = http://www.anfp.cl/noticia/17737/derrota-con-antofagasta-sello-el-descenso-de-san-marcos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167397 3:1''' (2:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 18 de mayo de 2013, 20:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = Patricio Blanca
+|asistencia  = 1.608
+|goleslocal  = [[Leandro Torres|Torres]] {{gol|16|pen.}} <br> [[Matías Donoso|Donoso]] {{gol|33}} {{gol|73}}
+|golesvisita = [[Juan Gutiérrez Arenas|Gutiérrez]] {{gol|72}}
+|reporte     = http://www.anfp.cl/noticia/17741/wanderers-se-impuso-a-nublense-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167402 3:0''' (1:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 19 de mayo de 2013, 12:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Las Condes]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 11.735
+|goleslocal  = [[Michael Ríos|Ríos]] {{gol|26}}<br>[[Ismael Sosa|Sosa]] {{gol|46}}<br>[[Hans Martínez|Martínez]] {{gol|49}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17745/catolica-goleo-en-el-clasico-y-tambien-se-ilusiona-con-la-corona
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167403 2:1''' (0:0) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 19 de mayo de 2013, 16:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 3.154
+|goleslocal  = [[Manuel Villalobos|Villalobos]] {{gol|70}} <br> [[Cristian Bogado|Bogado]] {{gol|90+2}}
+|golesvisita = [[Pablo Calandria|Calandria]] {{gol|74}}
+|reporte     = http://www.anfp.cl/noticia/17747/deportes-iquique-frustro-el-sueno-de-ohiggins
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = [http://www.cdf.cl/videos/?vcat=4589&vid=167400 5:2''' (4:2) [[Archivo:Play icon.png|15px]]]
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 19 de mayo de 2013, 18:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|refe        = Cristián Andaur
+|asistencia  = 1.721
+|goleslocal  = [[Carlos Garrido|Garrido]] {{gol|17}} <br> [[Sebastián Varas|Varas]] {{gol|18}} <br> [[Javier Capelli|Capelli]] {{gol|21|pen.}} <br> [[Sebastián Sciorilli|Sciorilli]] {{gol|31}} <br> [[Diego Leonardo Martínez|Martínez]] {{gol|90}}
+|golesvisita = [[Felipe Reynero|Reynero]] {{gol|14}} <br> [[Nicolás Núñez|Núñez]] {{gol|32}}
+|reporte     = http://www.anfp.cl/noticia/17751/rangers-goleo-a-huachipato-en-el-fiscal-de-talca
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 17 ===
+
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = 1:2 '''(1:1)
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 24 de mayo de 2013, 20:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]] ([[Santiago de Chile|Santiago]])
+|refe        = Manuel Acosta
+|asistencia  = 13.749
+|goleslocal  = [[Isaac Díaz|Díaz]] {{gol|5}}
+|golesvisita = [[Sebastián Varas|Varas]] {{gol|43||82}}
+|reporte     = http://www.anfp.cl/noticia/17804/rangers-amargo-la-despedida-de-la-u-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 2:4 '''(2:0)
+|visita      = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 25 de mayo de 2013, 12:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Rafael Troncoso
+|asistencia  = 1.955
+|goleslocal  = [[Benjamin Ruiz|Ruiz]] {{gol|4}} <br /> [[Mathías Riquero|Riquero]] {{gol|8}}
+|golesvisita = [[Sebastián Sáez|Sáez]] {{gol|57}} <br /> [[Camilo Melivilú|Melivilú]] {{gol|65||80}} <br /> [[Gamadiel García|García]] {{gol|72}}
+|reporte     = http://www.anfp.cl/noticia/17806/audax-italiano-se-despidio-con-una-victoria-en-chillan
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = 0:1 '''(0:0)
+|visita      = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 25 de mayo de 2013, 16:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 2.974
+|goleslocal  = 
+|golesvisita = [[Rubén Farfán|Farfán]] {{gol|71}}
+|reporte     = http://www.anfp.cl/noticia/17808/union-la-calera-dejo-a-ohggins-sin-pan-ni-pedazo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = 2:0 '''(1:0)
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 25 de mayo de 2013, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = Cristián Andaur
+|asistencia  = 2.526
+|goleslocal  = [[Sebastián Pol|Pol]] {{gol|37}} <br /> [[Francisco Pizarro (futbolista)|Pizarro]] {{gol|86}}
+|golesvisita = 
+|reporte     = http://www.anfp.cl/noticia/17807/cobreloa-cumplio-su-mision-y-jugara-la-copa-sudamericana
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = 3:2 '''(3:0)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 25 de mayo de 2013, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = José Campusano
+|asistencia  = 510
+|goleslocal  = [[Luis Alegría|Alegría]] {{gol|4}} <br /> [[Néstor Martinena|Martinena]] {{gol|12||45+2}}
+|golesvisita = [[Erick Pulgar|Pulgar]] {{gol|60}}  <br /> [[Javier Elizondo|Elizondo]] {{gol|65}}
+|reporte     = http://www.anfp.cl/noticia/17809/cobresal-gano-a-antofagasta-como-apronte-para-la-promocion
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = 0:2 '''(0:0)
+|visita      = [[Club Deportivo Palestino|Palestino]]
+|fecha       = 25 de mayo de 2013, 18:15
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]] ([[Gran Concepción|Concepción]])
+|refe        = Patricio Blanca
+|asistencia  = 2.180
+|goleslocal  = 
+|golesvisita = [[Jason Silva|Silva]] {{gol|62}} <br /> [[Jorge Guajardo|Guajardo]] {{gol|77}}
+|reporte     = http://www.anfp.cl/noticia/17811/huachipato-cae-ante-palestino-en-el-cap
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]]
+|resultado   = 2:1 '''(0:1)
+|visita      = [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 25 de mayo de 2013, 20:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 3.371
+|goleslocal  = [[Luciano Goux|Goux]] {{gol|48}} <br /> [[Emiliano Romero|Romero]] {{gol|68}}
+|golesvisita = [[Cristián Bogado|Bogado]] {{gol|62}}
+|reporte     = http://www.anfp.cl/noticia/17812/everton-se-impone-a-deportes-iquique-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:Cscr-featured.png|15px]]
+|resultado   = 1:0 ''' (0:0)
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 26 de mayo de 2013, 15:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]] ([[Santiago de Chile|Santiago]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 15.208
+|goleslocal  = [[Patricio Rubio|Rubio]] {{gol|74}}
+|golesvisita = 
+|reporte     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = 1:2 ''' (1:0)
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 26 de mayo de 2013, 15:30
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 9.744
+|goleslocal  = [[Renato Ramos|Ramos]] {{gol|45}}
+|golesvisita = [[Fernando López Flores|López]] {{gol|58|a.g.}} <br /> [[Matías Mier|Mier]] {{gol|90+3}}
+|reporte     = 
+}}
+<hr style="border:1px dotted" />
+
+== Véase también ==
+* [[Torneo Transición 2013 (Chile)]]
+
+== Notas ==
+<small>
+* Los horarios corresponden a la hora de [[Chile]] ([[UTC|UTC -3]]) hasta el 27 de abril, ([[UTC|UTC -4]]) desde el 28 de abril
+</small>
+{{listaref|group="nota"|1}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.anfp.cl ANFP]
+* [http://www.cooperativa.cl Radio Cooperativa]
+* [http://www.terra.cl/deportes Deportes Terra]
+* [http://www.prensafutbol.cl Prensafutbol]
+* [http://www.cdf.cl CDF]
+
+{{Control de autoridades}}
+[[Categoría:Temporada 2013 de fútbol en Chile]]
+[[Categoría:Detalle de resultados Primera División de Chile|2013-T]]

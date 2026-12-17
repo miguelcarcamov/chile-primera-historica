@@ -1,0 +1,587 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates=7 May 1956 – 21 December 1956
+|champions=[[Club Deportivo Palestino|Palestino]] (1st title)
+|relegated=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|matches=225
+|goals=815
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=[[Nicolás Moreno (footballer, born 1928)|Nicolás Moreno]] (27 goals)
+|biggest_home_win=
+|biggest_away_win= {{nowrap|[[Ferrobádminton]] 3–9 [[Club Deportivo Palestino|Palestino]]<br />(1 November)}}
+|highest_attendance=42,843 {{nowrap|[[Audax Italiano]] 1–0 [[Colo-Colo]]<br />(12 June)}}
+|lowest_attendance=
+|total_attendance=1,821,503
+|average_attendance=8,095
+|prev_season=[[1954 Primera División de Chile|1954]]
+|next_season=[[1956 Primera División de Chile|1956]]
+}}
+
+The '''1955 Campeonato Nacional de Fútbol Profesional''', was the 23rd season of top-flight football in Chile. [[Club Deportivo Palestino|Palestino]] was the tournament’s champion, winning its first ever title.<ref>{{cite web |url = https://palestinohistorico.cl/es/1955/01/01/1955-los-millonarios-del-gol/ |title = 1955: Los millonarios del gol | publisher = Palestinohistorico.cl | access-date = 4 March 2018}}</ref>
+
+==First stage==
+
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Ferrobádminton|FEB]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[O'Higgins F.C.|OHI]]</small>!!width="30"|<small>[[C.D. Palestino|PAL]]</small>!!width="30"|<small>[[Rangers de Talca|RAN]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|1–0
+|2–2
+|3–2
+|3–3
+|0–0
+|4–3
+|0–4
+|2–2
+|1–1
+|1–2
+|2–1
+|1–1
+|4–2
+|-
+!<small>[[Colo-Colo]]</small>
+|2–1
+|bgcolor="#CCCCCC"|
+|0–0
+|1–3
+|1–1
+|2–1
+|2–1
+|2–0
+|5–1
+|4–2
+|1–1
+|2–1
+|1–1
+|3–1
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|2–0
+|4–3
+|bgcolor="#CCCCCC"|
+|2–1
+|4–1
+|2–0
+|2–0
+|0–0
+|1–0
+|0–0
+|2–1
+|1–0
+|0–4
+|1–1
+|-
+!<small>[[Ferrobádminton]]</small>
+|2–2
+|1–2
+|3–3
+|bgcolor="#CCCCCC"|
+|0–2
+|3–4
+|0–1
+|3–9
+|1–3
+|2–2
+|1–1
+|3–3
+|2–2
+|2–1
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|0–2
+|1–1
+|1–1
+|3–3
+|bgcolor="#CCCCCC"|
+|1–1
+|6–1
+|1–2
+|5–1
+|2–0
+|1–1
+|3–2
+|1–0
+|2–1
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|3–1
+|2–2
+|4–3
+|2–0
+|3–1
+|bgcolor="#CCCCCC"|
+|3–3
+|2–3
+|0–1
+|1–0
+|1–2
+|2–0
+|2–2
+|2–1
+|-
+!<small>[[O'Higgins F.C.|O'Higgins]]</small>
+|3–3
+|3–1
+|3–2
+|3–2
+|1–1
+|3–3
+|bgcolor="#CCCCCC"|
+|2–2
+|4–2
+|2–0
+|3–1
+|0–0
+|0–1
+|1–1
+|-
+!<small>[[C.D. Palestino|Palestino]]</small>
+|3–3
+|3–2
+|2–1
+|1–1
+|2–1
+|2–0
+|4–2
+|bgcolor="#CCCCCC"|
+|5–3
+|3–0
+|1–1
+|5–3
+|2–4
+|3–1
+|-
+!<small>[[Rangers de Talca|Rangers]]</small>
+|2–2
+|2–2
+|2–0
+|1–1
+|1–1
+|1–1
+|1–1
+|0–0
+|bgcolor="#CCCCCC"|
+|3–0
+|1–3
+|0–1
+|4–1
+|0–0
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|1–1
+|2–1
+|2–2
+|1–3
+|2–0
+|4–3
+|2–0
+|1–1
+|2–1
+|bgcolor="#CCCCCC"|
+|0–1
+|0–0
+|0–3
+|1–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|3–3
+|1–0
+|1–4
+|1–1
+|0–1
+|3–0
+|2–0
+|2–6
+|1–1
+|2–0
+|bgcolor="#CCCCCC"|
+|2–3
+|4–2
+|4–0
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|4–5
+|1–6
+|1–0
+|5–3
+|1–3
+|2–3
+|0–1
+|1–2
+|3–0
+|0–2
+|2–0
+|bgcolor="#CCCCCC"|
+|1–3
+|1–3
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|3–5
+|2–2
+|1–0
+|0–2
+|3–0
+|2–3
+|7–2
+|1–2
+|3–3
+|3–1
+|0–0
+|0–1
+|bgcolor="#CCCCCC"|
+|6–1
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|3–2
+|2–1
+|1–1
+|1–1
+|4–3
+|3–0
+|1–2
+|2–2
+|0–0
+|4–1
+|1–2
+|1–1
+|2–2
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team2=UES|name_UES=[[Unión Española]]
+|team3=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team4=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=COL|name_COL=[[Colo-Colo]]
+|team6=AUD|name_AUD=[[Audax Italiano]]
+|team7=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team8=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team9=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team10=SWA|name_SWA=[[Santiago Wanderers]]
+|team11=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team12=FEB|name_FEB=[[Ferrobádminton]]
+|team13=SMO|name_SMO=[[Santiago Morning]]
+|team14=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|win_PAL=16|draw_PAL=8|loss_PAL=2|gf_PAL=69|ga_PAL=39
+|win_UES=11|draw_UES=8|loss_UES=7|gf_UES=42|ga_UES=36
+|win_EVE=10|draw_EVE=9|loss_EVE=7|gf_EVE=40|ga_EVE=34
+|win_UCH=10|draw_UCH=8|loss_UCH=8|gf_UCH=57|ga_UCH=42
+|win_COL=10|draw_COL=8|loss_COL=8|gf_COL=49|ga_COL=39
+|win_AUD=8|draw_AUD=12|loss_AUD=6|gf_AUD=54|ga_AUD=54
+|win_GCR=9|draw_GCR=9|loss_GCR=8|gf_GCR=45|ga_GCR=41
+|win_MAG=10|draw_MAG=7|loss_MAG=9|gf_MAG=46|ga_MAG=47
+|win_OHI=9|draw_OHI=8|loss_OHI=9|gf_OHI=45|ga_OHI=53
+|win_SWA=7|draw_SWA=9|loss_SWA=10|gf_SWA=40|ga_SWA=48
+|win_RAN=5|draw_RAN=12|loss_RAN=9|gf_RAN=36|ga_RAN=45
+|win_FEB=4|draw_FEB=11|loss_FEB=11|gf_FEB=46|ga_FEB=59
+|win_SMO=6|draw_SMO=7|loss_SMO=13|gf_SMO=27|ga_SMO=45
+|win_UCA=7|draw_UCA=4|loss_UCA=15|gf_UCA=38|ga_UCA=52
+
+|col_Q=#ACE1AF|text_Q=Qualified to the Championship stage
+|result1=Q|result2=Q|result3=Q|result4=Q|result5=Q|result6=Q|result7=Q|result8=Q
+|update=complete|source=
+}}
+
+==Championship stage==
+
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[C.D. Palestino|PAL]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|1–4
+|4–2
+|1–1
+|1–1
+|3–5
+|1–1
+|1–2
+|-
+!<small>[[Colo-Colo]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–6
+|1–3
+|2–2
+|6–2
+|3–1
+|5–1
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–2
+|1–0
+|2–3
+|1–1
+|5–2
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–1
+|5–3
+|0–1
+|0–3
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|4–3
+|2–0
+|2–2
+|-
+!<small>[[C.D. Palestino|Palestino]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–1
+|4–5
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|0–4
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team4=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team5=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team6=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team7=AUD|name_AUD=[[Audax Italiano]]
+|team8=UES|name_UES=[[Unión Española]]
+|win_COL=4|draw_COL=1|loss_COL=2|gf_COL=23|ga_COL=16
+|win_UCH=4|draw_UCH=1|loss_UCH=2|gf_UCH=19|ga_UCH=17
+|win_EVE=3|draw_EVE=2|loss_EVE=2|gf_EVE=19|ga_EVE=14
+|win_GCR=3|draw_GCR=2|loss_GCR=2|gf_GCR=13|ga_GCR=12
+|win_MAG=2|draw_MAG=3|loss_MAG=2|gf_MAG=12|ga_MAG=11
+|win_PAL=3|draw_PAL=0|loss_PAL=4|gf_PAL=22|ga_PAL=26
+|win_AUD=1|draw_AUD=3|loss_AUD=3|gf_AUD=12|ga_AUD=16
+|win_UES=1|draw_UES=2|loss_UES=4|gf_UES=5|ga_UES=13
+|update=complete|source=
+}}
+
+===Aggregate table===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team5=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team6=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team7=UES|name_UES=[[Unión Española]]
+|team8=AUD|name_AUD=[[Audax Italiano]]
+|win_PAL=19|draw_PAL=8|loss_PAL=6|gf_PAL=91|ga_PAL=65
+|win_COL=14|draw_COL=9|loss_COL=10|gf_COL=72|ga_COL=55
+|win_UCH=14|draw_UCH=9|loss_UCH=10|gf_UCH=76|ga_UCH=59
+|win_EVE=13|draw_EVE=11|loss_EVE=9|gf_EVE=59|ga_EVE=48
+|win_GCR=12|draw_GCR=11|loss_GCR=10|gf_GCR=58|ga_GCR=53
+|win_MAG=12|draw_MAG=10|loss_MAG=11|gf_MAG=58|ga_MAG=58
+|win_UES=12|draw_UES=10|loss_UES=11|gf_UES=47|ga_UES=49
+|win_AUD=9|draw_AUD=15|loss_AUD=9|gf_AUD=66|ga_AUD=70
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Nacional]]<br />1955 champions|[[Club Deportivo Palestino|Palestino]]|1st}}
+
+==Relegation stage==
+
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Ferrobádminton|FEB]]</small>!!width="30"|<small>[[O'Higgins F.C.|OHI]]</small>!!width="30"|<small>[[Rangers de Talca|RAN]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Ferrobádminton]]</small>
+|bgcolor="#CCCCCC"|
+|1–1
+|2–0
+|0–1
+|4–4
+|0–4
+|-
+!<small>[[O'Higgins F.C.|O'Higgins]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–5
+|5–2
+|3–2
+|2–1
+|-
+!<small>[[Rangers de Talca|Rangers]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–3
+|1–0
+|1–1
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–1
+|1–1
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|4–1
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{| class="wikitable sortable"
+! Pos
+! Team 
+! GP
+! W
+! D
+! L
+! GF
+! GA
+! GD
+! Pts
+|- align=center
+|- align=center
+||1|| align=left | [[Santiago Morning]]
+||5||3||1||1||10||8||2||'''7'''
+|- align=center
+||1|| align=left |  [[O'Higgins F.C.|O'Higgins]]
+||5||3||1||1||12||11||1||'''7'''
+|- align=center
+||3|| align=left | [[Rangers de Talca|Rangers]]
+||5||2||1||2||8||7||1||'''5'''
+|- align=center
+||4|| align=left | [[Santiago Wanderers]] 
+||5||1||2||2||8||8||0||'''4'''
+|- align=center
+||5|| align=left | [[Ferrobádminton]]
+||5||1||2||2||7||10||-3||'''4'''
+|- align=center
+||6|| align=left | [[Club Deportivo Universidad Católica|Universidad Católica]]
+||5||1||1||3||11||12||-1||'''3'''
+|}
+
+===Aggregate table===
+{| class="wikitable sortable"
+! Pos
+! Team 
+! GP
+! W
+! D
+! L
+! GF
+! GA
+! GD
+! Pts
+|- align=center
+|- align=center
+||9|| align=left | [[O'Higgins F.C.|O'Higgins]]
+||31||12||9||10||57||64||-7||'''33'''
+|- align=center
+||10|| align=left |  [[Santiago Wanderers]]
+||31||8||11||12||48||56||-8||'''27'''
+|- align=center
+||11|| align=left |  [[Rangers de Talca|Rangers]]
+||31||7||13||11||44||52||-8||'''27'''
+|- align=center
+||12|| align=left | [[Santiago Morning]] 
+||31||9||8||14||37||53||-16||'''26'''
+|- align=center
+||13|| align=left | [[Ferrobádminton]]
+||31||5||13||13||53||69||-16||'''23'''
+|- align=center style="background:#F08080;"
+||14|| align=left | [[Club Deportivo Universidad Católica|Universidad Católica]]
+||31||8||5||18||49||64||-15||'''21'''
+|}
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+| style="background: #F08080;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Relegated to [[Primera B (Chile)|Segunda División]]
+|}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[Nicolás Moreno (footballer, born 1928)|Nicolás Moreno]]||[[C.D. Green Cross|Green Cross]]||'''27'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile55.html RSSSF Chile 1955]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1955 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1955 in Chilean football|Primera]]
+[[Category:1955 in South American football leagues|Chile]]

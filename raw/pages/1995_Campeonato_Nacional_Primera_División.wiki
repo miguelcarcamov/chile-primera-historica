@@ -1,0 +1,518 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] Copa Banco del Estado
+|dates=1 April – 3 December 1995
+|champions=[[Club Universidad de Chile|Universidad de Chile]] (9th title)
+|relegated=[[Deportes La Serena]]<br>[[Everton de Viña del Mar|Everton]]
+|matches=240
+|goals=718
+|continental_cup1=[[1996 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Club Universidad de Chile|Universidad de Chile]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]] (Liguilla winners)
+|continental_cup2=[[1995 Copa CONMEBOL]]
+|continental_cup2_qualifiers=[[Cobreloa]] (Liguilla 1994 <small>2nd place</small>)
+|top_goalscorer=[[Gabriel Caballero]] (18)<br>[[Aníbal González (footballer, born 1964)|Aníbal González]] (18)
+|biggest_home_win= {{nowrap|[[Colo-Colo]] 10–0 [[Regional Atacama]]<br />(27 August)}}
+|biggest_away_win=
+|highest_attendance=77,357 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 2–0 [[Deportes Temuco]]<br />(3 December)}} 
+|lowest_attendance=
+|total_attendance=2,008,094
+|average_attendance=8,367
+|prev_season=[[1994 Primera División of Chile|1994]]
+|next_season=[[1996 Primera División of Chile|1996]]
+}}
+
+The '''1995 Campeonato Nacional''', known as Campeonato Nacional Copa [[Banco del Estado de Chile|Banco del Estado]] 1995 for sponsorship purposes, was the 63rd season of top-flight football in Chile. [[Club Universidad de Chile|Universidad de Chile]] won their ninth title following a 2–0 home win against [[Deportes Temuco]] on 3 December. [[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the next [[1996 Copa Libertadores|Copa Libertadores]] as Liguilla winners.
+
+==Final table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|ptsfirst=y
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=DTE|name_DTE=[[Deportes Temuco]]
+|team5=CLO|name_CLO=[[Cobreloa]]
+|team6=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team7=COQ|name_COQ=[[Coquimbo Unido]]
+|team8=DAN|name_DAN=[[Deportes Antofagasta]]
+|team9=UES|name_UES=[[Unión Española]]
+|team10=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team11=POS|name_POS=[[Provincial Osorno]]
+|team12=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team13=RAT|name_RAT=[[Regional Atacama]]
+|team14=HUA|name_HUA=[[Huachipato]]
+|team15=DLS|name_DLS=[[Deportes La Serena]]
+|team16=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|win_UCH=18|draw_UCH=8|loss_UCH=4|gf_UCH=64|ga_UCH=30
+|win_UCA=17|draw_UCA=9|loss_UCA=4|gf_UCA=50|ga_UCA=22
+|win_COL=15|draw_COL=7|loss_COL=8|gf_COL=61|ga_COL=35
+|win_DTE=12|draw_DTE=9|loss_DTE=9|gf_DTE=49|ga_DTE=34
+|win_CLO=11|draw_CLO=11|loss_CLO=8|gf_CLO=49|ga_CLO=40
+|win_OHI=10|draw_OHI=12|loss_OHI=8|gf_OHI=52|ga_OHI=41
+|win_COQ=11|draw_COQ=9|loss_COQ=10|gf_COQ=47|ga_COQ=40
+|win_DAN=12|draw_DAN=6|loss_DAN=12|gf_DAN=44|ga_DAN=49
+|win_UES=11|draw_UES=7|loss_UES=12|gf_UES=45|ga_UES=47
+|win_PAL=11|draw_PAL=5|loss_PAL=14|gf_PAL=45|ga_PAL=49
+|win_POS=9|draw_POS=11|loss_POS=10|gf_POS=34|ga_POS=49
+|win_DCO=8|draw_DCO=10|loss_DCO=12|gf_DCO=38|ga_DCO=44
+|win_RAT=7|draw_RAT=9|loss_RAT=14|gf_RAT=35|ga_RAT=65
+|win_HUA=6|draw_HUA=11|loss_HUA=13|gf_HUA=40|ga_HUA=55
+|win_DLS=7|draw_DLS=8|loss_DLS=15|gf_DLS=35|ga_DLS=60
+|win_EVE=7|draw_EVE=4|loss_EVE=19|gf_EVE=30|ga_EVE=58
+
+|col_C=gold|text_C=Champions and qualified for the [[1996 Copa Libertadores]]
+|result1=C
+|col_LPCL=#ccffff|text_LPCL=Qualified for the Liguilla Pre-Copa Libertadores
+|result2=LPCL|result3=LPCL|result4=LPCL|result5=LPCL
+|col_RP=#FFCCFF|text_RP=Play promotion/relegation play-offs
+|result13=RP|result14=RP
+|col_R=#FFCCCC|text_R=Relegated to [[Primera B de Chile|Segunda División]]
+|result15=R|result16=R
+|update=complete|source=
+}}
+
+{{winners||Primera División Chilena <br />1995 champion|[[File:UdeChileLogo.png|70px|Universidad de Chile]]<br>[[Club Universidad de Chile|Universidad de Chile]]|9th}}
+
+==Results==
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DAN|team2=RAT|team3=CLO|team4=COL|team5=DCO
+|team6=COQ|team7=EVE|team8=HUA|team9=DLS|team10=OHI
+|team11=POS|team12=PAL|team13=DTE|team14=UCA|team15=UCH
+|team16=UES
+
+|name_DAN=[[Deportes Antofagasta|Antofagasta]]
+|match_DAN_RAT=1–2
+|match_DAN_CLO=1–0
+|match_DAN_COL=1–1
+|match_DAN_DCO=0–0
+|match_DAN_COQ=4–1
+|match_DAN_EVE=2–1
+|match_DAN_HUA=3–2
+|match_DAN_DLS=1–2
+|match_DAN_OHI=0–3
+|match_DAN_POS=1–1
+|match_DAN_PAL=2–0
+|match_DAN_DTE=3–0
+|match_DAN_UCA=0–1
+|match_DAN_UCH=0–3
+|match_DAN_UES=2–2
+
+|name_RAT=[[Regional Atacama|Atacama]]
+|match_RAT_DAN=0–1
+|match_RAT_CLO=0–0
+|match_RAT_COL=0–5
+|match_RAT_DCO=1–1
+|match_RAT_COQ=0–0
+|match_RAT_EVE=0–2
+|match_RAT_HUA=4–2
+|match_RAT_DLS=0–1
+|match_RAT_OHI=1–1
+|match_RAT_POS=0–0
+|match_RAT_PAL=1–0
+|match_RAT_DTE=1–1
+|match_RAT_UCA=2–1
+|match_RAT_UCH=2–2
+|match_RAT_UES=2–1
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_DAN=2–3
+|match_CLO_RAT=5–2
+|match_CLO_COL=2–0
+|match_CLO_DCO=1–1
+|match_CLO_COQ=3–0
+|match_CLO_EVE=3–1
+|match_CLO_HUA=7–1
+|match_CLO_DLS=3–0
+|match_CLO_OHI=3–1
+|match_CLO_POS=2–2
+|match_CLO_PAL=1–0
+|match_CLO_DTE=2–1
+|match_CLO_UCA=2–2
+|match_CLO_UCH=0–0
+|match_CLO_UES=2–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_DAN=2–1
+|match_COL_RAT=10–0
+|match_COL_CLO=0–0
+|match_COL_DCO=2–1
+|match_COL_COQ=2–0
+|match_COL_EVE=3–1
+|match_COL_HUA=2–0
+|match_COL_DLS=6–1
+|match_COL_OHI=2–1
+|match_COL_POS=4–1
+|match_COL_PAL=1–2
+|match_COL_DTE=0–2
+|match_COL_UCA=1–0
+|match_COL_UCH=3–0
+|match_COL_UES=3–2
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_DAN=2–3
+|match_DCO_RAT=1–0
+|match_DCO_CLO=1–1
+|match_DCO_COL=3–0
+|match_DCO_COQ=2–0
+|match_DCO_EVE=0–0
+|match_DCO_HUA=3–1
+|match_DCO_DLS=0–1
+|match_DCO_OHI=3–5
+|match_DCO_POS=2–2
+|match_DCO_PAL=3–1
+|match_DCO_DTE=1–0
+|match_DCO_UCA=1–1
+|match_DCO_UCH=3–2
+|match_DCO_UES=0–0
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_DAN=1–1
+|match_COQ_RAT=1–2
+|match_COQ_CLO=5–0
+|match_COQ_COL=0–1
+|match_COQ_DCO=3–2
+|match_COQ_EVE=3–0
+|match_COQ_HUA=1–1
+|match_COQ_DLS=5–2
+|match_COQ_OHI=2–2
+|match_COQ_POS=3–1
+|match_COQ_PAL=4–1
+|match_COQ_DTE=1–0
+|match_COQ_UCA=0–0
+|match_COQ_UCH=0–1
+|match_COQ_UES=3–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_DAN=1–1
+|match_EVE_RAT=3–0
+|match_EVE_CLO=3–2
+|match_EVE_COL=3–2
+|match_EVE_DCO=1–2
+|match_EVE_COQ=1–4
+|match_EVE_HUA=1–3
+|match_EVE_DLS=1–2
+|match_EVE_OHI=0–3
+|match_EVE_POS=1–2
+|match_EVE_PAL=2–1
+|match_EVE_DTE=0–2
+|match_EVE_UCA=0–3
+|match_EVE_UCH=1–5
+|match_EVE_UES=0–1
+
+|name_HUA=[[Huachipato]]
+|match_HUA_DAN=0–1
+|match_HUA_RAT=1–1
+|match_HUA_CLO=1–1
+|match_HUA_COL=2–3
+|match_HUA_DCO=4–0
+|match_HUA_COQ=0–0
+|match_HUA_EVE=2–0
+|match_HUA_DLS=2–1
+|match_HUA_OHI=0–0
+|match_HUA_POS=2–2
+|match_HUA_PAL=3–3
+|match_HUA_DTE=0–0
+|match_HUA_UCA=0–1
+|match_HUA_UCH=1–1
+|match_HUA_UES=0–0
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_DAN=2–3
+|match_DLS_RAT=4–3
+|match_DLS_CLO=1–0
+|match_DLS_COL=0–0
+|match_DLS_DCO=0–0
+|match_DLS_COQ=2–4
+|match_DLS_EVE=1–3
+|match_DLS_HUA=1–2
+|match_DLS_OHI=2–2
+|match_DLS_POS=3–1
+|match_DLS_PAL=0–2
+|match_DLS_DTE=2–2
+|match_DLS_UCA=1–1
+|match_DLS_UCH=1–5
+|match_DLS_UES=0–0
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_DAN=2–3
+|match_OHI_RAT=4–1
+|match_OHI_CLO=1–2
+|match_OHI_COL=1–1
+|match_OHI_DCO=1–0
+|match_OHI_COQ=1–2
+|match_OHI_EVE=0–0
+|match_OHI_HUA=5–3
+|match_OHI_DLS=0–0
+|match_OHI_POS=2–2
+|match_OHI_PAL=3–2
+|match_OHI_DTE=2–3
+|match_OHI_UCA=1–1
+|match_OHI_UCH=0–0
+|match_OHI_UES=5–2
+
+|name_POS=[[Provincial Osorno|Osorno]]
+|match_POS_DAN=1–0
+|match_POS_RAT=3–1
+|match_POS_CLO=2–0
+|match_POS_COL=2–1
+|match_POS_DCO=2–0
+|match_POS_COQ=0–0
+|match_POS_EVE=1–1
+|match_POS_HUA=0–2
+|match_POS_DLS=1–0
+|match_POS_OHI=0–0
+|match_POS_PAL=0–0
+|match_POS_DTE=0–0
+|match_POS_UCA=2–1
+|match_POS_UCH=0–1
+|match_POS_UES=1–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_DAN=2–0
+|match_PAL_RAT=4–0
+|match_PAL_CLO=2–1
+|match_PAL_COL=1–1
+|match_PAL_DCO=2–2
+|match_PAL_COQ=3–1
+|match_PAL_EVE=0–1
+|match_PAL_HUA=3–1
+|match_PAL_DLS=2–0
+|match_PAL_OHI=0–3
+|match_PAL_POS=6–1
+|match_PAL_DTE=2–1
+|match_PAL_UCA=2–1
+|match_PAL_UCH=1–3
+|match_PAL_UES=2–2
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_DAN=2–1
+|match_DTE_RAT=4–1
+|match_DTE_CLO=1–1
+|match_DTE_COL=0–0
+|match_DTE_DCO=2–0
+|match_DTE_COQ=1–1
+|match_DTE_EVE=3–1
+|match_DTE_HUA=3–3
+|match_DTE_DLS=4–1
+|match_DTE_OHI=0–1
+|match_DTE_POS=4–1
+|match_DTE_PAL=5–1
+|match_DTE_UCA=1–2
+|match_DTE_UCH=1–0
+|match_DTE_UES=4–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_DAN=5–1
+|match_UCA_RAT=2–1
+|match_UCA_CLO=1–1
+|match_UCA_COL=2–1
+|match_UCA_DCO=1–0
+|match_UCA_COQ=3–1
+|match_UCA_EVE=3–0
+|match_UCA_HUA=3–0
+|match_UCA_DLS=1–1
+|match_UCA_OHI=0–0
+|match_UCA_POS=5–1
+|match_UCA_PAL=2–0
+|match_UCA_DTE=2–1
+|match_UCA_UCH=0–0
+|match_UCA_UES=1–0
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_DAN=3–1
+|match_UCH_RAT=2–2
+|match_UCH_CLO=2–2
+|match_UCH_COL=2–0
+|match_UCH_DCO=4–2
+|match_UCH_COQ=1–1
+|match_UCH_EVE=2–0
+|match_UCH_HUA=3–1
+|match_UCH_DLS=2–0
+|match_UCH_OHI=4–2
+|match_UCH_POS=5–2
+|match_UCH_PAL=3–0
+|match_UCH_DTE=2–0
+|match_UCH_UCA=1–3
+|match_UCH_UES=4–1
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_DAN=5–3
+|match_UES_RAT=1–3
+|match_UES_CLO=4–0
+|match_UES_COL=4–4
+|match_UES_DCO=3–2
+|match_UES_COQ=2–0
+|match_UES_EVE=2–1
+|match_UES_HUA=2–0
+|match_UES_DLS=3–2
+|match_UES_OHI=2–0
+|match_UES_POS=2–0
+|match_UES_PAL=1–0
+|match_UES_DTE=1–1
+|match_UES_UCA=0–1
+|match_UES_UCH=0–1
+
+|update=complete|source=
+}}
+
+==Top goalscorers==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||1||{{flagicon|ARG}} [[Gabriel Caballero]]||[[Deportes Antofagasta]]||18
+|-bgcolor="#F0F0F0"
+|| ||{{flagicon|CHI}} [[Aníbal González (footballer, born 1964)|Aníbal González]]||[[Club Deportivo Palestino|Palestino]]||18
+|}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =10 December 1995
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Nestor Gorosito|Gorosito]] {{goal|26}}, {{goal|79}} 
+|goals2 ={{goal|83}} Gamboa
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =30,050
+|referee =R. Hormazábal
+}}
+{{football box collapsible
+|date = 10 December 1995
+|team1 = [[Colo-Colo]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Temuco]]
+|goals1 =
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =30,050
+|referee =S. Imperatore
+}}
+----
+{{football box collapsible
+|date =13 December 1995
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Temuco]]
+|goals1 =[[:es:Juan Carlos Madrid|Madrid]] {{goal|87}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 21,466 
+|referee =E. Gamboa
+}}
+{{football box collapsible
+|date =13 December 1995
+|team1 = [[Colo-Colo]]
+|score = 3 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Ivo Basay|Basay]] {{goal|68}}<br>[[Hugo Rubio|Rubio]] {{goal|73}}<br>[[Fernando Vergara|Vergara]] {{goal|81}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 21,466 
+|referee =M. Sanchez
+}}
+----
+{{football box collapsible
+|date =17 December 1995
+|team1 = [[Deportes Temuco]]
+|score = 3 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[:es:Franz Arancibia|Arancibia]] {{goal|3}}<br>[[Gustavo De Luca|De Luca]] {{goal|4}}<br>Silva {{goal|88}}
+|goals2 =[[Jaime Riveros|Riveros]] {{goal|31|pen.}}<br>Latorre {{goal|76}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 72,693
+|referee =N. Mondría
+}}
+{{football box collapsible
+|date =17 December 1995
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Colo-Colo]]
+|goals1 =Ceballos {{goal|78}}<br>[[Mario Lepe|Lepe]] {{goal|83}}
+|goals2 =[[Marco Etcheverry|Etcheverry]] {{goal|67}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]] 
+|attendance = 72,693
+|referee =E. Marín
+}}
+<small>[[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the [[1996 Copa Libertadores]]</small>
+
+==Promotion/relegation play-offs==
+{{football box collapsible
+|date =9 December 1995
+|team1 = [[Cobresal]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Huachipato]]
+|goals1 =J. Neira {{goal|74|pen.}} 
+|goals2 =
+|stadium =[[Estadio El Cobre]], [[El Salvador, Chile|El Salvador]]
+|attendance =4,629
+|referee =J. Toro
+}}
+{{football box collapsible
+|date =9 December 1995
+|team1 = [[Unión San Felipe]]
+|score = 2 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Regional Atacama]]
+|goals1 =[[Fernando Martel|Martel]] {{goal|33}}<br>Alonso {{goal|73}} 
+|goals2 ={{goal|73}}, {{goal|73}} Malbrán
+|stadium =[[Estadio Municipal de San Felipe|Estadio Municipal]], [[San Felipe, Chile|San Felipe]]
+|attendance =4,978
+|referee =L. Osorio
+}}
+<br>
+{{football box collapsible
+|date =16 December 1995
+|team1 = [[Huachipato]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 =Castillo {{goal|6}}<br>[[:es:Jorge Torres Vega|Torres]] {{goal|9|pen.}}<br>Fuentes {{goal|40}} 
+|goals2 ={{goal|3}} Troncoso  
+|stadium =[[Estadio Las Higueras]], [[Talcahuano]]
+|attendance =8,109
+|referee =I. Guerrero
+}}
+{{football box collapsible
+|date =16 December 1995
+|team1 = [[Regional Atacama]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Unión San Felipe]]
+|goals1 =Correa {{goal|30}} 
+|goals2 ={{goal|6}} Castro
+|stadium =[[Estadio Luis Valenzuela Hermosilla]], [[Copiapo]]
+|attendance =4,537
+|referee =S. Imperatore
+}}
+<small>[[Regional Atacama]] and [[Huachipato]] stayed in the [[Primera División Chilena 1996|Primera División Chilena]]</small>
+
+==See also==
+*[[1995 Copa Chile]]
+
+==Notes==
+{{reflist}}
+
+==References==
+*[https://www.rsssf.org/tablesc/chile95.html RSSSF Page]
+*[http://www.national-football-teams.com/v2/club.php?id=435&year=1995&rythm=2 national-football-teams]
+*[https://web.archive.org/web/20021028043628/http://www.geocities.com/Colosseum/7673/anuarios/ca1995.html Statistics]
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1995 Chilean Primera Division season}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1995 in South American football leagues|Chile]]
+[[Category:1995 in Chilean football]]

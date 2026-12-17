@@ -1,0 +1,471 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 28 April 1951 – 13 December 1951
+|champions=[[Unión Española]] (2nd title)
+|relegated=
+|matches=163
+|goals=634
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=Carlos Tello<br />Rubén Aguilera<br />(21 goals)
+|biggest_home_win=
+|biggest_away_win= {{nowrap|[[Deportes Magallanes|Magallanes]] 0–6 [[Santiago Morning]]<br />(21 July)}}<br />{{nowrap|[[C.D. Green Cross|Green Cross]] 0–6 [[Deportes Magallanes|Magallanes]]<br />(15 September)}}
+|highest_attendance=59,843 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 2–2 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(31 October)}}
+|lowest_attendance=
+|total_attendance=1,760,903
+|average_attendance=10,803
+|prev_season=[[1950 Primera División de Chile|1950]]
+|next_season=[[1952 Primera División de Chile|1952]]
+}}
+The '''1951 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 19th season. [[Unión Española]] was the tournament’s champion, winning its second title.<ref>{{cite web |url =http://www.unionespanola.cl/bienvenido/palmares/ |title =Palmarés Unión Española |publisher =Unionespanola.cl |access-date =3 March 2018 |archive-url =https://web.archive.org/web/20180323092512/http://www.unionespanola.cl/bienvenido/palmares/ |archive-date =23 March 2018 |url-status =dead }}</ref>
+[[File:Unión Española, Estadio, 1951-08-04 (429).jpg|thumb|Unión Española’s champion team in 1951]]
+
+==First stage==
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Ferrobádminton|FEB]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Iberia|IBE]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|3–2
+|0–3
+|3–3
+|4–1
+|2–1
+|2–1
+|4–1
+|1–1
+|2–1
+|1–2
+|2–1
+|-
+!<small>[[Colo-Colo]]</small>
+|3–1
+|bgcolor="#CCCCCC"|
+|1–2
+|5–3
+|2–0
+|4–2
+|2–1
+|1–3
+|3–3
+|2–1
+|2–2
+|2–0
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|1–1
+|2–2
+|bgcolor="#CCCCCC"|
+|6–1
+|2–0
+|3–1
+|4–0
+|1–3
+|4–3
+|2–4
+|3–1
+|4–2
+|-
+!<small>[[Ferrobádminton]]</small>
+|0–4
+|1–3
+|2–4
+|bgcolor="#CCCCCC"|
+|1–3
+|3–2
+|3–0
+|0–4
+|1–3
+|4–4
+|0–3
+|1–1
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|1–2
+|1–1
+|0–4
+|2–6
+|bgcolor="#CCCCCC"|
+|0–3
+|0–6
+|4–4
+|6–4
+|1–0
+|1–2
+|0–1
+|-
+!<small>[[Deportes Iberia|Iberia]]</small>
+|0–1
+|2–1
+|2–1
+|4–0
+|5–3
+|bgcolor="#CCCCCC"|
+|5–0
+|4–2
+|1–3
+|2–4
+|2–3
+|1–0
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|1–4
+|1–1
+|2–3
+|3–1
+|1–3
+|4–1
+|bgcolor="#CCCCCC"|
+|0–6
+|4–2
+|2–1
+|1–1
+|2–2
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|0–2
+|0–1
+|4–1
+|2–0
+|3–0
+|0–0
+|3–2
+|bgcolor="#CCCCCC"|
+|4–2
+|1–1
+|0–1
+|5–0
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|0–3
+|1–0
+|2–2
+|1–0
+|3–2
+|3–2
+|4–2
+|1–3
+|bgcolor="#CCCCCC"|
+|2–1
+|4–0
+|5–2
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|3–0
+|2–3
+|0–0
+|5–2
+|2–0
+|3–0
+|1–1
+|1–0
+|2–2
+|bgcolor="#CCCCCC"|
+|3–1
+|3–4
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|1–1
+|1–2
+|2–2
+|3–0
+|2–0
+|2–2
+|1–1
+|1–1
+|1–4
+|2–2
+|bgcolor="#CCCCCC"|
+|1–0
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|2–1
+|2–2
+|3–0
+|0–1
+|2–2
+|1–2
+|7–2
+|3–1
+|0–0
+|1–2
+|0–0
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=AUD|name_AUD=[[Audax Italiano]]
+|team2=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=UES|name_UES=[[Unión Española]]
+|team5=SMO|name_SMO=[[Santiago Morning]]
+|team6=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team7=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team8=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|team9=SWA|name_SWA=[[Santiago Wanderers]]
+|team10=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team11=FEB|name_FEB=[[Ferrobádminton]]
+|team12=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|win_AUD=13|draw_AUD=4|loss_AUD=5|gf_AUD=44|ga_AUD=29
+|win_EVE=12|draw_EVE=5|loss_EVE=5|gf_EVE=54|ga_EVE=36
+|win_COL=11|draw_COL=6|loss_COL=5|gf_COL=45|ga_COL=35
+|win_UES=11|draw_UES=5|loss_UES=6|gf_UES=53|ga_UES=44
+|win_SMO=11|draw_SMO=4|loss_SMO=7|gf_SMO=50|ga_SMO=30
+|win_UCH=8|draw_UCH=9|loss_UCH=5|gf_UCH=33|ga_UCH=32
+|win_UCA=9|draw_UCA=6|loss_UCA=7|gf_UCA=46|ga_UCA=34
+|win_IBE=9|draw_IBE=2|loss_IBE=11|gf_IBE=44|ga_IBE=43
+|win_SWA=6|draw_SWA=6|loss_SWA=10|gf_SWA=35|ga_SWA=39
+|win_MAG=5|draw_MAG=5|loss_MAG=12|gf_MAG=37|ga_MAG=57
+|win_FEB=4|draw_FEB=3|loss_FEB=15|gf_FEB=33|ga_FEB=65
+|win_GCR=4|draw_GCR=3|loss_GCR=15|gf_GCR=30|ga_GCR=60
+
+|col_QCP=#ACE1AF|text_QCP=Qualifies to Championship stage
+|result1=QCP|result2=QCP|result3=QCP|result4=QCP|result5=QCP|result6=QCP
+|update=complete|source=
+}}
+
+==Championship stage==
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|0–3
+|4–2
+|4–2
+|2–6
+|1–0
+|-
+!<small>[[Colo-Colo]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–0
+|1–2
+|2–4
+|0–1
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–4
+|2–4
+|4–1
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–4
+|0–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–1
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=SMO|name_SMO=[[Santiago Morning]]
+|team6=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|win_UES=4|draw_UES=1|loss_UES=0|gf_UES=19|ga_UES=10
+|win_AUD=3|draw_AUD=0|loss_AUD=2|gf_AUD=11|ga_AUD=13
+|win_UCH=2|draw_UCH=1|loss_UCH=2|gf_UCH=5|ga_UCH=6
+|win_COL=2|draw_COL=0|loss_COL=3|gf_COL=7|ga_COL=7
+|win_SMO=2|draw_SMO=0|loss_SMO=3|gf_SMO=11|ga_SMO=12
+|win_EVE=1|draw_EVE=0|loss_EVE=4|gf_EVE=9|ga_EVE=14
+|update=complete|source=
+}}
+===Aggregate top standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team5=SMO|name_SMO=[[Santiago Morning]]
+|team6=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|win_UES=15|draw_UES=6|loss_UES=6|gf_UES=72|ga_UES=54
+|win_AUD=16|draw_AUD=4|loss_AUD=7|gf_AUD=55|ga_AUD=42
+|win_COL=13|draw_COL=6|loss_COL=8|gf_COL=52|ga_COL=42
+|win_EVE=13|draw_EVE=5|loss_EVE=9|gf_EVE=63|ga_EVE=50
+|win_SMO=13|draw_SMO=4|loss_SMO=10|gf_SMO=61|ga_SMO=42
+|win_UCH=10|draw_UCH=10|loss_UCH=7|gf_UCH=38|ga_UCH=38
+
+|col_QF=#ACE1AF|text_QF= Qualified to Championship play-off
+|result1=QF|result2=QF
+|update=complete|source=
+}}
+
+===Championship play-off===
+{{football box
+|date =13 December 1951
+|team1 = [[Unión Española]]
+|score = 1–0
+|report = <!--match report link goes here -->
+|team2 = [[Audax Italiano]]
+|goals1 =Lorca {{goal|74|pen.}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =41,877 
+|referee = W. Crawford
+}}
+
+{{winners||Chilean Campeonato<br>de Fútbol Profesional<br />1951 champions|[[Unión Española]]|2nd}}
+
+==Relegation stage==
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Ferrobádminton|FEB]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Iberia|IBE]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Ferrobádminton]]</small>
+|bgcolor="#CCCCCC"|
+|2–1
+|2–3
+|2–4
+|4–3
+|1–2
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–2
+|3–2
+|4–1
+|2–0
+|-
+!<small>[[Deportes Iberia|Iberia]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–2
+|4–5
+|2–2
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–2
+|0–0
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–3
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team2=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team3=SWA|name_SWA=[[Santiago Wanderers]]
+|team4=FEB|name_FEB=[[Ferrobádminton]]
+|team5=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|team6=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|win_GCR=4|draw_GCR=0|loss_GCR=1|gf_GCR=13|ga_GCR=7
+|win_MAG=3|draw_MAG=1|loss_MAG=1|gf_MAG=11|ga_MAG=8
+|win_SWA=2|draw_SWA=2|loss_SWA=1|gf_SWA=7|ga_SWA=7
+|win_FEB=2|draw_FEB=0|loss_FEB=3|gf_FEB=11|ga_FEB=13
+|win_IBE=1|draw_IBE=1|loss_IBE=3|gf_IBE=12|ga_IBE=14
+|win_UCA=1|draw_UCA=0|loss_UCA=4|gf_UCA=13|ga_UCA=18
+|update=complete|source=
+}}
+
+===Aggregate bottom standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=R
+|winpoints=2
+
+|highest_pos = 7
+
+|team7=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team8=SWA|name_SWA=[[Santiago Wanderers]]
+|team9=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|team10=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team11=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team12=FEB|name_FEB=[[Ferrobádminton]]
+|win_UCA=10|draw_UCA=6|loss_UCA=11|gf_UCA=59|ga_UCA=52
+|win_SWA=8|draw_SWA=8|loss_SWA=11|gf_SWA=42|ga_SWA=46
+|win_IBE=10|draw_IBE=3|loss_IBE=14|gf_IBE=56|ga_IBE=57
+|win_MAG=8|draw_MAG=6|loss_MAG=13|gf_MAG=48|ga_MAG=65
+|win_GCR=8|draw_GCR=3|loss_GCR=16|gf_GCR=43|ga_GCR=67
+|win_FEB=6|draw_FEB=3|loss_FEB=18|gf_FEB=44|ga_FEB=78
+
+|col_RLR=#97DEFF|text_RLR=Relegated (Later revoked)
+|result12=RLR
+|update=complete|source=
+}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} Carlos Tello||[[Audax Italiano]]||'''21'''
+|-
+||{{flagicon|CHI}} Rubén Aguilera||[[Santiago Morning]]||'''21'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile51.html RSSSF Chile 1951]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1951 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1951 in Chilean football|Primera]]
+[[Category:1951 in South American football leagues|Chile]]

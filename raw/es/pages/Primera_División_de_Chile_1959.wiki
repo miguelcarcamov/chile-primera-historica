@@ -1,0 +1,389 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1959
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = {{fecha|18|4|1959}}
+|fecha de cierre = {{fecha|11|11|1959}}
+|edición = 27.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Universidad de Chile|Universidad de Chile]]''' (2)
+|subcampeón = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|participantes = 14 equipos
+|partidos = 183
+|goles = 620 (3,39 goles por partido)
+|goleador = {{bandera|CHI|tamaño=15px}} [[José Benito Ríos]] ([[Club Deportivo O'Higgins|O'Higgins]]) (27 goles)
+|torneo1 = [[Copa de Campeones de América 1960|Copa de Campeones de América]]
+|clasificado1 = [[Club Universidad de Chile|Universidad de Chile]]
+|descendidos = [[Club de Deportes La Serena|Deportes La Serena]]
+|anterior = [[Primera División de Chile 1958|1958]]
+|actual = 1959
+|siguiente = [[Primera División de Chile 1960|1960]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1959''' fue la 27.º edición de la máxima categoría del [[fútbol]] de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 18 de abril y terminó el 11 de noviembre de 1959.
+
+Contó con la participación de catorce equipos, que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]].
+
+El campeón del torneo fue [[Club Universidad de Chile|Universidad de Chile]], que derrotó en la definición del torneo por 2-1 a [[Club Social y Deportivo Colo-Colo|Colo-Colo]], y alcanzó su segundo título de la categoría.<ref>{{cita noticia|título=¡La "U" campeón!|url=https://arpa.udp.cl/index.php/la-nacion-12-de-noviembre-de-1959|fechaacceso=6 de noviembre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=12 de noviembre de 1959|página=1}}</ref> Con este triunfo, fue el representante chileno a la primera edición a la [[Copa de Campeones de América 1960|Copa de Campeones de América]].
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1959|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''{{abbr|Prom.|Promedio}}'''
+|'''[[Club de Deportes Green Cross|Green Cross]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1958|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[San Luis de Quillota|San Luis]]
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+!width=200|Entrenador
+!width=200|Estadio
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|{{Bandera|Chile}} [[Luis Tirado]]
+|
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|{{Bandera|Brasil|1889}} [[Flávio Costa]]
+|
+|-
+|{{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|{{Bandera|Chile}} [[Sergio Lecea]]
+|[[Estadio La Portada|La Portada]]
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|{{Bandera|Argentina|alt}} [[Salvador Biondi]]
+|[[Estadio Sausalito|El Tranque]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|{{Bandera|Hungría|1957}} [[János Schwanner]]
+|
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|{{Bandera|Chile}} [[Sergio Cruzat]]
+|
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|{{Bandera|Argentina|alt}} [[José Salerno]]
+|[[Estadio El Teniente|Braden Copper Co.]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|{{Bandera|Argentina|alt}} [[Antonio de Mare]]
+|
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|{{Bandera|Chile}} [[Guillermo Báez]]
+|[[Estadio Bicentenario Iván Azócar Bernales|Fiscal de Talca]]
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[San Luis de Quillota|San Luis]]
+|[[Quillota]]
+|{{Bandera|Hungría|1957}} [[Ladislao Pakozdi]]
+|[[Estadio Municipal Lucio Fariña Fernández|Municipal de Quillota]]
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|{{Bandera|Argentina|alt}} [[José Pérez (entrenador)|José Pérez]]
+|[[Estadio Elías Figueroa Brander|Playa Ancha]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|{{Bandera|Chile}} [[Francisco Hormazábal]]
+|[[Estadio Santa Laura|Santa Laura]]
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|{{Bandera|Chile}} [[Alberto Buccicardi]]
+|[[Estadio Independencia (Chile)|Independencia]]
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|{{Bandera|Chile}} [[Luis Álamos]]
+|
+|}
+
+=== Cambios de entrenadores ===
+{| class="wikitable" style="font-size: 90%;"
+!Equipo
+!Entrenador (jornadas)
+|-
+|[[Audax Italiano]]
+|{{Bandera|Chile}} [[Luis Tirado]] (1-24)<ref name=":0">{{Cita publicación|url=|título=Glosas de la fecha|apellidos=|nombre=|fecha=5 de noviembre de 1959|publicación=[[Estadio (Chile)|Estadio]]|número=858|fechaacceso=17 de junio de 2016|página=9|doi=|pmid=|cita=Luis Tirado no alcanzó a terminar el campeonato en Audax Italiano. Su cotizado nombre se agrega así a la lista iniciada por Stefanovic en San Luis, y engrosada más tarde por Adolfo Rodríguez y Cuesta Silva en La Serena, Orlandelli en Magallanes y Guillermo Báez en Rangers.}}</ref>
+|-
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|{{Bandera|Uruguay}} [[Adolfo Rodríguez Barrueto|Adolfo Rodríguez]] (1-10)<ref name=":0" /><br>{{Bandera|Chile}} [[Sergio Lecea]] (11-13)<ref>{{Cita publicación|url=|título=Lo de siempre|apellidos=|nombre=|fecha=2 de julio de 1959|publicación=[[Estadio (Chile)|Estadio]]|número=840|fechaacceso=17 de junio de 2016|página=27|doi=|pmid=|cita=Así es explicable que en La Serena se haya destituido a Rodríguez, separándolo del cuadro superior y entregándole otras labores hasta el término de su contrato. El sábado vino otro coach, un muchacho Lecea (...)}}</ref><br>{{Bandera|Argentina|alt}} [[José Cuesta Silva]] (14-23)<ref name=":0" /><ref>{{Cita publicación|url=|título=Migajas|apellidos=[[Julio Martínez Prádanos|Julio Martínez]]|nombre=|fecha=23 de julio de 1959|publicación=[[Estadio (Chile)|Estadio]]|número=843|fechaacceso=|página=32|doi=|pmid=|cita=Ya está en funciones Cuesta Silva, el nuevo entrenador de La Serena. Hombre experimentado y con muchos años de oficio, ha iniciado su labor como corresponde.}}</ref><br>{{Bandera|Chile}} [[Sergio Lecea]] (24-26)<ref>{{Cita publicación|url=|título=Glosas de la fecha|apellidos=|nombre=|fecha=22 de octubre de 1959|publicación=[[Estadio (Chile)|Estadio]]|número=856|fechaacceso=17 de junio de 2016|página=22|doi=|pmid=|cita=Los serenenses, ya sin esperanzas, echaron mano de un muchacho que tenían en casa —de apellido Lecea y que hizo el curso de Fernando Riera— y, por lo menos, ya saborearon un buen triunfo, goleando a Magallanes.}}</ref>
+|-
+|[[Club Deportivo Magallanes|Magallanes]]
+|{{Bandera|Argentina|alt}} [[Carlos Orlandelli]] (1-18)<ref name=":0" /><br>{{Bandera|Chile}} [[Sergio Cruzat]] (19-26)<ref>{{Cita publicación|url=|título=Glosas de la fecha|apellidos=|nombre=|fecha=27 de agosto de 1959|publicación=[[Estadio (Chile)|Estadio]]|número=848|fechaacceso=17 de junio de 2016|página=24|doi=|pmid=|cita=Magallanes, con el mismo cuadro que alistó el sábado, con los mismos planteos y aún jugando mejor, perdía y perdía. Se hizo cargo Sergio Cruzat de la preparación y dirección del con junto albiceleste y ganó un match que se presentaba mucho más difícil que varios de los que perdió.}}</ref>
+|-
+|[[Club Social de Deportes Rangers|Rangers]]
+|{{Bandera|Chile}} [[Guillermo Báez]]
+|-
+|[[San Luis de Quillota|San Luis]]
+|{{Bandera|Yugoslavia}} [[Miodrag Stefanovic]] (1-6)<ref name=":0" /><br>{{Bandera|Hungría|1957}} [[Ladislao Pakozdi]] (7-26)<ref>{{Cita publicación|url=|título=Glosas de la fecha|apellidos=[[Renato González Moraga|Renato González]]|nombre=|fecha=4 de junio de 1959|publicación=[[Estadio (Chile)|Estadio]]|número=836|fechaacceso=17 de junio de 2016|página=9|doi=|pmid=|cita=San Luis decidió cambiar a Estefanovic (sic) por Pakozsdi e inmediatamente San Luis ganó y jugando bien.}}</ref>
+|}
+
+== Desarrollo ==
+=== Clasificación ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile59.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=7|empates_AUD=6|perdidos_AUD=13|gf_AUD=33|gc_AUD=41
+|ganados_COL=16|empates_COL=6|perdidos_COL=4|gf_COL=57|gc_COL=32
+|ganados_SER=6|empates_SER=5|perdidos_SER=15|gf_SER=41|gc_SER=61
+|ganados_EVE=8|empates_EVE=6|perdidos_EVE=12|gf_EVE=44|gc_EVE=42
+|ganados_FER=9|empates_FER=9|perdidos_FER=8|gf_FER=42|gc_FER=40
+|ganados_MAG=11|empates_MAG=1|perdidos_MAG=14|gf_MAG=42|gc_MAG=49
+|ganados_OHI=13|empates_OHI=8|perdidos_OHI=5|gf_OHI=51|gc_OHI=42
+|ganados_PAL=9|empates_PAL=1|perdidos_PAL=16|gf_PAL=48|gc_PAL=55
+|ganados_RAN=6|empates_RAN=9|perdidos_RAN=11|gf_RAN=36|gc_RAN=47
+|ganados_SLU=8|empates_SLU=6|perdidos_SLU=12|gf_SLU=39|gc_SLU=50
+|ganados_SWA=13|empates_SWA=8|perdidos_SWA=5|gf_SWA=46|gc_SWA=33
+|ganados_UCA=9|empates_UCA=5|perdidos_UCA=12|gf_UCA=45|gc_UCA=53
+|ganados_UCH=16|empates_UCH=6|perdidos_UCH=4|gf_UCH=61|gc_UCH=34
+|ganados_UNI=9|empates_UNI=8|perdidos_UNI=9|gf_UNI=32|gc_UNI=38
+
+|orden_equipo= UCH, COL, SWA, OHI, FER, UNI, MAG, UCA, EVE, SLU, RAN, AUD, PAL, SER
+
+|encabezado_notas=Clasificación
+|color_F=#FFFFBB|texto_F=[[#Final por el campeonato|Final por el campeonato]]
+|color_D=rojo3|texto_D=[[#Tabla de descenso por promedios|Tabla de descenso por promedios]]
+
+|resultado1=F|resultado2=F|resultado12=D|resultado13=D|resultado14=D
+}}
+
+=== Final por el campeonato ===
+{{Ficha partido de fútbol
+|NOMBRE LOCAL = {{tc negro|Club Universidad de Chile|Universidad de Chile}}
+|NOMBRE VISITA = {{tc negro|Club Social y Deportivo Colo-Colo|Colo-Colo}}
+|RESULTADO LOCAL = 2
+|RESULTADO VISITA = 1
+|BANDERA LOCAL = Blu.png
+|BANDERA VISITA = Bianco e Nero.svg
+|JORNADA = 
+|LUGAR = {{tc negro|Estadio Nacional de Chile|Estadio Nacional}}, {{tc negro|Santiago de Chile|Santiago}}
+|FECHA = 11 de noviembre de 1959
+|ASISTENTES = 40&nbsp;744<ref>{{cita publicación|autor=Aver|título=Fue para la "U"|publicación=[[Estadio (Chile)|Estadio]]|fecha=19 de noviembre de 1959|número=860|editorial=[[Editorial Zig-Zag|Zig-Zag]]|ubicación=Santiago}}</ref>
+|ARBITRO CENTRAL = {{Bandera|Argentina|alt|tamaño=15px}} José Praddaude
+|REPORTE =
+|TACTICA LOCAL = 3-2-5
+|NUM LOCAL 1 = &nbsp;
+|JUGADOR LOCAL 1 = {{Bandera|tamaño=15px|Chile}} [[René Pacheco]]
+|NUM LOCAL 2 = &nbsp;
+|JUGADOR LOCAL 2 = {{Bandera|tamaño=15px|Chile}} [[Luis Eyzaguirre]]
+|NUM LOCAL 3 = &nbsp;
+|JUGADOR LOCAL 3 = {{Bandera|tamaño=15px|Chile}} [[Humberto Donoso]]
+|NUM LOCAL 4 = &nbsp;
+|JUGADOR LOCAL 4 = {{Bandera|tamaño=15px|Chile}} [[Sergio Navarro Rodríguez|Sergio Navarro]]
+|NUM LOCAL 5 = &nbsp;
+|JUGADOR LOCAL 5 = {{Bandera|tamaño=15px|Chile}} [[Hugo Núñez]]
+|NUM LOCAL 6 = &nbsp;
+|JUGADOR LOCAL 6 = {{Bandera|tamaño=15px|Chile}} [[Alfonso Sepúlveda]]
+|NUM LOCAL 7 = &nbsp;
+|JUGADOR LOCAL 7 = {{Bandera|tamaño=15px|Chile}} [[Braulio Musso]]
+|NUM LOCAL 8 = &nbsp;
+|JUGADOR LOCAL 8 = {{Bandera|tamaño=15px|Argentina|alt}} [[Ernesto Álvarez]]
+|NUM LOCAL 9 = &nbsp;
+|JUGADOR LOCAL 9 = {{Bandera|tamaño=15px|Chile}} [[Carlos Campos]]
+|NUM LOCAL 10 = &nbsp;
+|JUGADOR LOCAL 10 = {{Bandera|tamaño=15px|Chile}} [[Leonel Sánchez]]
+|NUM LOCAL 11 = &nbsp;
+|JUGADOR LOCAL 11 = {{Bandera|tamaño=15px|Chile}} [[Osvaldo Díaz (futbolista chileno)|Osvaldo Díaz]]
+|D.T. LOCAL = {{Bandera|tamaño=15px|Chile}} [[Luis Álamos]]
+|TACTICA VISITA = 3-2-5
+|NUM VISITA 1 = &nbsp;
+|JUGADOR VISITA 1 = {{Bandera|tamaño=15px|Chile}} [[Misael Escuti]]
+|NUM VISITA 2 = &nbsp;
+|JUGADOR VISITA 2 = {{Bandera|tamaño=15px|Chile}} [[Caupolicán Peña]]
+|NUM VISITA 3 = &nbsp;
+|JUGADOR VISITA 3 = {{Bandera|tamaño=15px|Chile}} [[Fernando Navarro Navarro|Fernando Navarro]]
+|NUM VISITA 4 = &nbsp;
+|JUGADOR VISITA 4 = {{Bandera|tamaño=15px|Chile}} [[Isaac Carrasco]]
+|NUM VISITA 5 = &nbsp;
+|JUGADOR VISITA 5 = {{Bandera|tamaño=15px|Chile}} [[Gastón Guevara]]
+|NUM VISITA 6 = &nbsp;
+|JUGADOR VISITA 6 = {{Bandera|tamaño=15px|Chile}} [[Mario Ortiz Vallejos|Mario Ortiz]]
+|NUM VISITA 7 = &nbsp;
+|JUGADOR VISITA 7 = {{Bandera|tamaño=15px|Chile}} [[Mario Moreno Burgos|Mario Moreno]]
+|NUM VISITA 8 = &nbsp;
+|JUGADOR VISITA 8 = {{Bandera|tamaño=15px|Chile}} [[Hernán Rodríguez]]
+|NUM VISITA 9 = &nbsp;
+|JUGADOR VISITA 9 = {{Bandera|tamaño=15px|Chile}} [[Juan Soto Mura|Juan Soto]]
+|NUM VISITA 10 = &nbsp;
+|JUGADOR VISITA 10 = {{Bandera|tamaño=15px|Chile}} [[Jorge Toro]]
+|NUM VISITA 11 = &nbsp;
+|JUGADOR VISITA 11 = {{Bandera|tamaño=15px|Chile}} [[Bernardo Bello]]
+|D.T. VISITA = {{Bandera|tamaño=15px|Brasil|1889}} [[Flávio Costa]]
+|MIN GOLES LOCAL = {{gol|39}}<br>{{gol|50}}
+|GOLES LOCAL = Leonel Sánchez<br>Ernesto Álvarez
+|RESULTADO GOLES LOCAL = 1-0<br>2-0
+|MIN GOLES VISITA = {{gol|70}}
+|GOLES VISITA = Juan Soto
+|RESULTADO GOLES VISITA = 2-1
+|LOCAL patrón_izq = _whiteborder |LOCAL patrón_cuerpo = _cuelloblanco |LOCAL patrón_der = _whiteborder
+|LOCAL patrón_pan = |LOCAL patrón_med = _blancoarriba |LOCAL tipo = svg
+|LOCAL izquierdo = 0D54A9 |LOCAL cuerpo = 0D54A9 |LOCAL derecho = 0D54A9 |LOCAL shorts = 0D54A9 |LOCAL medias = 0D54A9
+|LOCAL tipo izq = svg |LOCAL tipo cuerpo = svg |LOCAL tipo der = svg |LOCAL tipo med = svg
+|VISITA patrón_izq = |VISITA patrón_cuerpo = _cuello |VISITA patrón_der = _chile1961h
+|VISITA patrón_pan = _bordeblanco |VISITA patrón_med = |VISITA tipo = svg
+|VISITA izquierdo = FFFFFF |VISITA cuerpo = FFFFFF |VISITA derecho = FFFFFF |VISITA shorts = 000000 |VISITA medias = FFFFFF
+|VISITA tipo cuerpo = svg |VISITA tipo der = svg |VISITA tipo pan = svg
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Flag blue HEX-0434B1.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Universidad de Chile|Universidad de Chile]]'''
+|-
+|align=center|'''{{Ord|2.|do}} título'''
+|}
+
+== Tabla de descenso por promedios ==
+Incluyó las temporadas 1957, 1958 y 1959. El equipo que ocupó la última posición dentro de los tres últimos de la temporada 1959 descendió a la [[Liga de Ascenso de Chile|Segunda División]].
+
+{| align=center style="font-size: 90%; borde-collapse:collapse" borde=0 cellspacing=0 cellpadding=2 width=70%
+|- align=center bgcolor=#F5F5F5
+!width=20|<span style="color:#000000">{{abreviación|Pos.|Posición}}</span>
+!width=20|
+!width=250|<span style="color:#000000">Equipo</span>
+!width=40|<span style="color:#000000">[[Primera División de Chile 1957|1957]]</span>
+!width=40|<span style="color:#000000">[[Primera División de Chile 1958|1958]]</span>
+!width=40|<span style="color:#000000">1959</span>
+!width=40|<span style="color:#000000">Promedio</span>
+!width=250|<span style="color:#000000">Clasificación</span>
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|1||||style="text-align:left;"|[[Club Universidad de Chile|Universidad de Chile]]
+||31||31||38||'''33,33'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|2||||style="text-align:left;"|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+||25||33||38||'''32,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|3||||style="text-align:left;"|[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+||27||34||34||'''31,67'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|4||||style="text-align:left;"|[[Club Deportivo O'Higgins|O'Higgins]]
+||21||23||34||'''26,00'''||
+|- align=center style="background:#FFFFC1;"
+| style="text-align:right;"|5||||style="text-align:left;"|[[Club Deportivo Palestino|Palestino]]
+||28||31||19||'''26,00'''||Dentro de los tres últimos
+|- align=center style="background:#FFFFC1;"
+| style="text-align:right;"|6||||style="text-align:left;"|[[Audax Italiano]]
+||34||22||20||'''25,33'''||Dentro de los tres últimos
+|- align=center style="background:#FFB0B0;"
+| style="text-align:right;"|7||||style="text-align:left;"|[[Club de Deportes La Serena|Deportes La Serena]]
+||--||33||17||'''25,00'''||Descenso a [[Segunda División de Chile 1960|Segunda División]]
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|8||||style="text-align:left;"|[[Unión Española]]
+||26||22||26||'''24,67'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|9||||style="text-align:left;"|[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+||21||24||27||'''24,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|10||||style="text-align:left;"|[[Everton de Viña del Mar|Everton]]
+||26||24||22||'''24,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|11||||style="text-align:left;"|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+||21||27||23||'''23,67'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|12||||style="text-align:left;"|[[Club Social de Deportes Rangers|Rangers]]
+||26||21||21||'''22,67'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|13||||style="text-align:left;"|[[Club Deportivo Magallanes|Magallanes]]
+||25||18||23||'''22,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|14||||style="text-align:left;"|[[San Luis de Quillota|San Luis]]
+||--||--||22||'''22,00'''||
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|1
+|{{Bandera|Chile}} [[José Benito Ríos]]
+|[[Club Deportivo O'Higgins|O'Higgins]]
+|22
+|-
+|2
+|{{Bandera|Chile}} [[Leonel Sánchez]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|21
+|-
+|3
+|{{Bandera|Chile}} [[Juan Soto Mura|Juan Soto]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|19
+|-
+|4
+|{{Bandera|Chile}} [[Armando Tobar]]
+|[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|17
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1959|Segunda División 1959]]
+* [[Copa Chile 1959]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile59.html RSSSF Chile 1959]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1958|1958]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1959
+| sucesor = [[Primera División de Chile 1960|1960]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1959]]
+[[Categoría:Temporada 1959 de fútbol en Chile|1]]

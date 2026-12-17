@@ -1,0 +1,2424 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1992
+|tipo = LX Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1992
+|imagen = Estadio Germán Becker.jpg
+|imagen_tamaño = 300px
+|imagen_pie = El [[Estadio Germán Becker]] de [[Temuco]] volvió a acoger partidos de la Primera División, tras el regreso de [[Deportes Temuco]] a la máxima categoría, luego de 7 años de estadía en la Segunda División.
+|ubicación =
+|país = {{CHI}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = {{fecha|30|5|1992}}<br />{{fecha|19|12|1992}}
+|edición = 60.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1991]]
+|actual = Primera División de Chile 1992
+|siguiente = [[Primera División de Chile 1993]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|segundo = [[Archivo:Bianco e Nero.svg|20px]] [[Colo-Colo]]
+|tercero = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|cuarto = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|mayor_anotador = {{Bandera|Chile}} [[Aníbal González Espinoza|Aníbal González]] de [[Colo-Colo]] (24 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes =
+|participantes = 16
+|partidos = 240
+|victorias =
+|derrotas =
+|est_nombre1 = Socio de TV
+|est1 = [[Mega (Chile)|Megavisión]]
+|anotaciones =
+|goles = 684 (2,85 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]<br />[[Archivo:600px Nero e Azzurro (Strisce)2.png|18px]] [[Club Deportivo Huachipato|Huachipato]]
+}}
+El Campeonato '''Nacional [[Primera División de Chile|Primera División]] de 1992''' fue la 60.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]].
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 16 equipos, entre los que finalmente se consagró campeón [[Cobreloa]], institución que obtuvo el quinto campeonato de su historia. El equipo loino además batió la marca de partidos invictos en una temporada, con 26 (entre las fechas 4 y 29).{{refn|group=n.|name=racha|Fue batida por el [[club Universidad de Chile]] con [[Anexo:Estadísticas del Club Universidad de Chile#Mayor periodo de invicto logrado|33 partidos]] en [[Primera División de Chile 1999|1999]] (vigente).}}
+
+En la parte baja de la tabla de posiciones, descendieron a [[Primera B de Chile|Segunda División]] para el año 1993, los equipos de [[Cobresal]] (lo hizo por la Liguilla de Promoción), [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] y [[Club Deportivo Huachipato|Huachipato]], siendo, a la fecha, la última participación de Fernández Vial en la División de Honor del [[fútbol]] [[chileno]].
+
+== Ascensos y descensos ==
+<center>
+{|
+|- style="vertical-align: top"
+|
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{creciente}} Ascendidos de la [[Segunda División de Chile 1991]]
+|- style="background: #ACE1AF" 
+|align=center|'''1°
+|'''[[Deportes Temuco]] 
+|- style="background: #ACE1AF" 
+|align=center|'''2°
+|'''[[Club Deportivo Huachipato|Huachipato]]
+|}
+
+</td><td valign=top>
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{decreciente}} Descendidos en la [[Primera División de Chile 1991|temporada 1991]]
+|- style="background: #FF8888" 
+|align=center|'''15º
+|'''[[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|- style="background: #FF8888" 
+|align=center|'''16º
+|'''[[Santiago Wanderers]]
+|}
+|}
+</center>
+== Equipos por región ==
+{{cuadro imagen|
+{{Etiqueta imagen inicio|imagen=Chile loc map.svg|ancho=300|posición=center}}
+{{Etiqueta imagen pequeña|x=-135.0|y=-101.0|escala=-1|texto='''[[Club de Deportes Cobreloa|Cobreloa]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-56.0|y=-121.0|escala=-1|texto='''[[Club de Deportes Antofagasta|Deportes Antofagasta]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-170.70|y=-162.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes Cobresal|Cobresal]]'''}}
+{{Etiqueta imagen pequeña|x=-145.70|y=-228.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes La Serena|Deportes La Serena]]'''}}
+{{Etiqueta imagen pequeña|x=-64.0|y=-233.0|escala=-1|texto='''[[Coquimbo Unido]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-105.0|y=-269.0|escala=-1|texto='''[[Everton de Viña del Mar|Everton]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-152.0|y=-278.0|escala=-1|texto=[[Archivo:Red pog.svg|10px]]}}
+{{Etiqueta imagen pequeña|x=-152.0|y=-288.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo O'Higgins|O'Higgins]]'''}}
+{{Etiqueta imagen pequeña|x=-70.0|y=-330.0|escala=-1|texto='''[[Club Deportivo Huachipato|Huachipato]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-125.0|y=-333.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]''' }}
+{{Etiqueta imagen pequeña|x=-130.0|y=-342.0|escala=-1|texto= '''[[Club Social y de Deportes Concepción|Deportes Concepción]]'''}}
+{{Etiqueta imagen pequeña|x=-50.0|y=-358.0|escala=-1|texto='''[[Club de Deportes Temuco|Deportes Temuco]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-150.01|y=-500|escala=-1|texto=}}
+{{Etiqueta imagen fin}}}}
+
+<center>
+{{nueva columna}}
+<center>
+{| border=0
+| <div style="position:relative;">
+[[Archivo:Comunas de Santiago (plain).svg|thumb|310px|Ubicación de los clubes del [[Gran Santiago]].]]
+{{Etiqueta imagen|x=0.76 |y=0.57 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Universidad de Chile|Universidad de Chile]]</small>}}
+{{Etiqueta imagen|x=0.78 |y=0.70 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]</small>}}
+{{Etiqueta imagen|x=0.66 |y=0.32 |escala=250|texto=<small>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.30 |y=0.39 |escala=250|texto=<small> [[Unión Española]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.61 |y=0.77 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]][[Club Deportivo Palestino|Palestino]]</small>}}
+</center>
+{{fin columnas}}
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 5
+|align=center| [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 3
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] y [[Club Deportivo Huachipato|Huachipato]] 
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 2
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] y [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 2
+|align=center| [[Coquimbo Unido]] y [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Archivo:Flag of Atacama, Chile.svg|25x25px|border|link=]] [[Región de Atacama|Atacama]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobresal|Cobresal]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 1
+|align=center| [[Everton de Viña del Mar|Everton]] 
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Archivo:Flag of La Araucanía Region.svg|25x25px|border|link=]] [[Región de la Araucanía|Araucanía]]
+|align=center| 1
+|align=center| [[Club de Deportes Temuco|Deportes Temuco]]
+|-
+|}
+</center>
+
+== Tabla de posiciones ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UES=[[Unión Española]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_ANT=[[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|nombre_TEM=[[Club de Deportes Temuco|Deportes Temuco]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_COQ=[[Coquimbo Unido]]
+|nombre_CON=[[Club Deportes Concepción|Deportes Concepción]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_FVI=[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+
+<!-- Estadísticas -->
+|ganados_CLO=17|empates_CLO=10|perdidos_CLO=3 |gf_CLO=56|gc_CLO=31 <!-- Cobreloa -->
+|ganados_COL=18|empates_COL=6 |perdidos_COL=6 |gf_COL=68|gc_COL=36 <!-- Colo-Colo -->
+|ganados_UCA=16|empates_UCA=9 |perdidos_UCA=5 |gf_UCA=67|gc_UCA=29 <!-- Universidad Católica -->
+|ganados_UCH=12|empates_UCH=10|perdidos_UCH=8 |gf_UCH=38|gc_UCH=29 <!-- Universidad de Chile -->
+|ganados_UES=14|empates_UES=4 |perdidos_UES=12|gf_UES=50|gc_UES=46 <!-- Unión Española -->
+|ganados_OHI=11|empates_OHI=7 |perdidos_OHI=12|gf_OHI=45|gc_OHI=43 <!-- O'Higgins -->
+|ganados_ANT=10|empates_ANT=9 |perdidos_ANT=11|gf_ANT=34|gc_ANT=35 <!-- Deportes Antofagasta -->
+|ganados_TEM=8 |empates_TEM=12|perdidos_TEM=10|gf_TEM=35|gc_TEM=40 <!-- Deportes Temuco -->
+|ganados_SER=9 |empates_SER=9 |perdidos_SER=12|gf_SER=30|gc_SER=35 <!-- Deportes La Serena -->
+|ganados_COQ=9 |empates_COQ=9 |perdidos_COQ=12|gf_COQ=41|gc_COQ=53 <!-- Coquimbo Unido -->
+|ganados_CON=9 |empates_CON=9 |perdidos_CON=12|gf_CON=35|gc_CON=47 <!-- Deportes Concepción -->
+|ganados_PAL=10|empates_PAL=7 |perdidos_PAL=13|gf_PAL=44|gc_PAL=61 <!-- Palestino -->
+|ganados_EVE=9 |empates_EVE=8 |perdidos_EVE=13|gf_EVE=43|gc_EVE=47 <!-- Everton -->
+|ganados_CSL=9 |empates_CSL=7 |perdidos_CSL=14|gf_CSL=35|gc_CSL=46 <!-- Cobresal -->
+|ganados_FVI=5 |empates_FVI=14|perdidos_FVI=11|gf_FVI=29|gc_FVI=39 <!-- Fernández Vial -->
+|ganados_HUA=6 |empates_HUA=6 |perdidos_HUA=18|gf_HUA=34|gc_HUA=67 <!-- Huachipato -->
+
+<!-- Ubicaciones -->
+|orden_equipo= CLO, COL, UCA, UCH, UES, OHI, ANT, TEM, SER, COQ, CON, PAL, EVE, CSL, FVI, HUA
+
+<!-- Notas -->
+|estado_CLO=C
+
+<!-- Colores -->
+|color_CHA = #FFD700
+|color_PRE = #ACE1AF
+|color_PRO = #FFCCCC
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado2  = PRE
+|resultado3  = PRE
+|resultado4  = PRE
+|resultado5  = PRE
+|resultado6  = PRE
+|resultado7  = PRE
+|resultado13 = PRO
+|resultado14 = PRO
+|resultado15 = REL
+|resultado16 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFD700|border=white|Campeón. Clasifica a la [[Copa Libertadores 1993]].}}
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Liguilla Pre-Libertadores 1992 (Chile)|Liguilla Pre-Libertadores]].}}
+{{Leyenda|#FFCCCC|border=white|Juega la Liguilla de promoción.}}
+{{Leyenda|#F08080|border=white|Desciende a la [[Segunda División de Chile 1993|Segunda División]].}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:COBRELOALOGO2.png|50px]]
+|-
+|align=center|'''Campeón<br>[[Club de Deportes Cobreloa|Cobreloa]]'''
+|-
+|align=center|'''{{ord|5.|o}} título'''
+|}
+
+== Resultados ==
+=== Primera rueda ===
+{{AP|Anexo:Primera División de Chile 1992 - Detalle de resultados}}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 1
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Unión Española
+| bgcolor="#D0E7FF" |'''2-2'''
+|Palestino
+|Santa Laura
+|30 de mayo
+|-
+|Deportes La Serena
+| 0-1
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+|La Portada
+|rowspan=6|31 de mayo
+|-
+|Everton
+| 1-2
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+|Sausalito
+|-
+|O'Higgins
+| 0-1
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+|El Teniente
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 4-2
+|Cobreloa
+|Monumental
+|-
+| bgcolor="#D0E7FF" |'''Fernández Vial'''
+| 3-1
+|Coquimbo Unido
+|Municipal de Concepción
+|-
+|Deportes Temuco
+| bgcolor="#D0E7FF" |'''1-1'''
+|Huachipato
+|Municipal Germán Becker
+|-
+|Cobresal
+| 1-4
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+|El Cobre
+|18 de junio
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 2
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 2-1
+|Palestino
+|Municipal de Calama
+|rowspan=5|7 de junio
+|-
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+| 1-0
+|Everton
+|Regional de Antofagasta
+|-
+|O'Higgins
+| 0-1
+| bgcolor="#D0E7FF" |'''Unión Española'''
+|El Teniente
+|-
+|Deportes Concepción
+| bgcolor="#D0E7FF" |'''0-0'''
+|Fernández Vial
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Huachipato'''
+| 1-0
+|Colo-Colo
+|Municipal de Concepción
+|-
+|Coquimbo Unido
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes Temuco
+|Francisco Sánchez Rumoroso
+|18 de junio
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 2-0
+|Cobresal
+|Santa Laura
+|24 de junio
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 2-1
+|Deportes La Serena
+|San Carlos de Apoquindo
+|29 de junio
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 3
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 2-0
+|Cobreloa
+|Santa Laura
+|rowspan=2|13 de junio
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 3-2
+|Coquimbo Unido
+|Monumental
+|-
+|Cobresal
+| 0-1
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+|El Cobre
+|rowspan=6|14 de junio
+|-
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+| 2-0
+|Universidad de Chile
+|La Portada
+|-
+|Everton
+| bgcolor="#D0E7FF" |'''0-0'''
+|O'Higgins
+|Sausalito
+|-
+| bgcolor="#D0E7FF" |'''Palestino'''
+| 1-0
+|Huachipato
+|Municipal de La Cisterna
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''0-0'''
+|Universidad Católica
+|Municipal de Concepción
+|-
+|Deportes Temuco
+| bgcolor="#D0E7FF" |'''0-0'''
+|Deportes Concepción
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 4
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Deportes Antofagasta
+| bgcolor="#D0E7FF" |'''0-0'''
+|Deportes La Serena
+|Regional de Antofagasta
+|rowspan=8|21 de junio
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 4-1
+|Palestino
+|Francisco Sánchez Rumoroso
+|-
+| bgcolor="#D0E7FF" |'''Everton'''
+| 2-1
+|Unión Española
+|Sausalito
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 1-0
+|Fernández Vial
+|Santa Laura
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 2-1
+|Deportes Temuco
+|San Carlos de Apoquindo
+|-
+|O'Higgins
+| 1-2
+| bgcolor="#D0E7FF" |'''Cobresal'''
+|El Teniente
+|-
+|Deportes Concepción
+| 1-4
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+|Municipal de Concepción
+|-
+|Huachipato
+| bgcolor="#D0E7FF" |'''2-2'''
+|Cobreloa
+|Municipal de Concepción
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 5
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 2-1
+|Huachipato
+|Santa Laura
+|4 de julio
+|-
+|Cobreloa
+| bgcolor="#D0E7FF" |'''1-1'''
+|Coquimbo Unido
+|Municipal de Calama
+|rowspan=7|5 de julio
+|-
+| bgcolor="#D0E7FF" |'''Cobresal'''
+| 2-0
+|Everton
+|El Cobre
+|-
+|Deportes La Serena
+| bgcolor="#D0E7FF" |'''1-1'''
+|O'Higgins
+|La Portada
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 4-2
+|Universidad Católica
+|Monumental
+|-
+| bgcolor="#D0E7FF" |'''Palestino'''
+| 2-1
+|Deportes Concepción
+|Municipal de La Cisterna
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''0-0'''
+|Deportes Antofagasta
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Deportes Temuco'''
+| 2-1
+|Universidad de Chile
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 6
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 4-1
+|Huachipato
+|Francisco Sánchez Rumoroso
+|11 de julio
+|-
+|Deportes Antofagasta
+| bgcolor="#D0E7FF" |'''0-0'''
+|Deportes Temuco
+|Regional de Antofagasta
+|rowspan=7|12 de julio
+|-
+| bgcolor="#D0E7FF" |'''Cobresal'''
+| 4-0
+|Unión Española
+|El Cobre
+|-
+| bgcolor="#D0E7FF" |'''Everton'''
+| 2-1
+|Deportes La Serena
+|Sausalito
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 3-2
+|Palestino
+|San Carlos de Apoquindo
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 2-0
+|Colo-Colo
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+| 2-0
+|Fernández Vial
+|El Teniente
+|-
+|Deportes Concepción
+| 2-4
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+|Municipal de Concepción
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 7
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Deportes La Serena
+| 1-2
+| bgcolor="#D0E7FF" |'''Cobresal'''
+|La Portada
+|rowspan=2|18 de julio
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 3-0
+|Coquimbo Unido
+|Santa Laura
+|-
+|Cobreloa
+| bgcolor="#D0E7FF" |'''1-1'''
+|Universidad Católica
+|Municipal de Calama
+|rowspan=6|19 de julio
+|-
+|Palestino
+| bgcolor="#D0E7FF" |'''0-0'''
+|Universidad de Chile
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 2-0
+|Deportes Antofagasta
+|Monumental
+|-
+| bgcolor="#D0E7FF" |'''Huachipato'''
+| 3-1
+|Deportes Concepción
+|Las Higueras
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''1-1'''
+|Everton
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Deportes Temuco'''
+| 2-0
+|O'Higgins
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 8
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+| 4-0
+|Palestino
+|Regional de Antofagasta
+|rowspan=8|26 de julio
+|-
+| bgcolor="#D0E7FF" |'''Cobresal'''
+| 1-0
+|Fernández Vial
+|El Cobre
+|-
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+| 1-0
+|Unión Española
+|La Portada
+|-
+|Everton
+| bgcolor="#D0E7FF" |'''2-2'''
+|Deportes Temuco
+|Sausalito
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 6-0
+|Huachipato
+|San Carlos de Apoquindo
+|-
+|Universidad de Chile
+| bgcolor="#D0E7FF" |'''0-0'''
+|Cobreloa
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+| 3-2
+|Coquimbo Unido
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+| 1-0
+|Colo-Colo
+|El Teniente
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 9
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 3-2
+|Deportes Concepción
+|Santa Laura
+|1 de agosto
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 2-0
+|Deportes Antofagasta
+|Municipal de Calama
+|rowspan=7|2 de agosto
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 2-1
+|Universidad Católica
+|Francisco Sánchez Rumoroso
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 3-0
+|Everton
+|Monumental
+|-
+|Palestino
+| bgcolor="#D0E7FF" |'''1-1'''
+|O'Higgins
+|Municipal de La Cisterna
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes La Serena
+|Municipal de Concepción
+|-
+|Huachipato
+| bgcolor="#D0E7FF" |'''2-2'''
+|Universidad de Chile
+|Municipal de Concepción
+|-
+|Deportes Temuco
+| 2-3
+| bgcolor="#D0E7FF" |'''Cobresal'''
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 10
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+| 3-0
+|Huachipato
+|Regional de Antofagasta
+|rowspan=6|6 de agosto
+|-
+|Cobresal
+| bgcolor="#D0E7FF" |'''2-2'''
+|Colo-Colo
+|El Cobre
+|-
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+| 1-0
+|Deportes Temuco
+|La Portada
+|-
+|Universidad de Chile
+| bgcolor="#D0E7FF" |'''0-0'''
+|Coquimbo Unido
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 2-0
+|Deportes Concepción
+|San Carlos de Apoquindo
+|-
+|Fernández Vial
+| 1-3
+| bgcolor="#D0E7FF" |'''Unión Española'''
+|El Morro
+|-
+|O'Higgins
+| bgcolor="#D0E7FF" |'''0-0'''
+|Cobreloa
+|El Teniente
+|22 de agosto
+|-
+| bgcolor="#D0E7FF" |'''Everton'''
+| 3-2
+|Palestino
+|Sausalito
+|23 de agosto
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 11
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Cobreloa
+| bgcolor="#D0E7FF" |'''1-1'''
+|Everton
+|Municipal de Calama
+|rowspan=8|9 de agosto
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 1-0
+|Deportes Antofagasta
+|Francisco Sánchez Rumoroso
+|-
+| bgcolor="#D0E7FF" |'''Palestino'''
+| 2-0
+|Cobresal
+|Municipal de La Cisterna
+|-
+|Unión Española
+| bgcolor="#D0E7FF" |'''1-1'''
+|Universidad Católica
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 1-0
+|Deportes La Serena
+|Monumental
+|-
+|Huachipato
+| bgcolor="#D0E7FF" |'''1-1'''
+|O'Higgins
+|Municipal de Concepción
+|-
+|Deportes Concepción
+| bgcolor="#D0E7FF" |'''2-2'''
+|Universidad de Chile
+|Municipal de Concepción
+|-
+|Deportes Temuco
+| 0-3
+| bgcolor="#D0E7FF" |'''Fernández Vial'''
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 12
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+| 3-0
+|Deportes Concepción
+|Regional de Antofagasta
+|rowspan=3|15 de agosto
+|-
+|Deportes La Serena
+| bgcolor="#D0E7FF" |'''2-2'''
+|Palestino
+|La Portada
+|-
+| bgcolor="#D0E7FF" |'''Everton'''
+| 2-0
+|Huachipato
+|Sausalito
+|-
+|Cobresal
+| 1-2
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+|El Cobre
+|rowspan=5|16 de agosto
+|-
+|Universidad de Chile
+| bgcolor="#D0E7FF" |'''1-1'''
+|Universidad Católica
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+| 4-1
+|Coquimbo Unido
+|El Teniente
+|-
+|Fernández Vial
+| 1-2
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Deportes Temuco'''
+| 2-0
+|Unión Española
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 13
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Cobreloa
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes La Serena
+|Municipal de Calama
+|rowspan=3|30 de agosto
+|-
+|Deportes Concepción
+| 1-2
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+|Municipal de Concepción
+|-
+|Huachipato
+| 1-2
+| bgcolor="#D0E7FF" |'''Cobresal'''
+|Las Higueras
+|-
+|Coquimbo Unido
+| bgcolor="#D0E7FF" |'''1-1'''
+|Everton
+|Francisco Sánchez Rumoroso
+|rowspan=4|1 de septiembre
+|-
+| bgcolor="#D0E7FF" |'''Palestino'''
+| 4-3
+|Fernández Vial
+|Municipal de La Cisterna
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 5-2
+|Deportes Antofagasta
+|San Carlos de Apoquindo
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 3-2
+|Deportes Temuco
+|Monumental
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 3-1
+|Universidad de Chile
+|Nacional
+|2 de septiembre
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 14
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 1-0
+|Unión Española
+|Monumental
+|5 de septiembre
+|-
+|Everton
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes Concepción
+|Sausalito
+|rowspan=7|6 de septiembre
+|-
+|Deportes Antofagasta
+| 2-3
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+|Regional de Antofagasta
+|-
+|Cobresal
+| bgcolor="#D0E7FF" |'''1-1'''
+|Coquimbo Unido
+|El Cobre
+|-
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+| 1-0
+|Huachipato
+|La Portada
+|-
+|O'Higgins
+| 0-5
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+|El Teniente
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''0-0'''
+|Cobreloa
+|Municipal de Concepción
+|-
+|Deportes Temuco
+| 2-4
+| bgcolor="#D0E7FF" |'''Palestino'''
+|Municipal Germán Becker
+|}
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 15
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Unión Española
+| bgcolor="#D0E7FF" |'''2-2'''
+|Deportes Antofagasta
+|Nacional
+|12 de septiembre
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 4-0
+|Deportes Temuco
+|Municipal de Calama
+|rowspan=7|13 de septiembre
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 1-0
+|Deportes La Serena
+|Francisco Sánchez Rumoroso
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 2-1
+|Everton
+|San Carlos de Apoquindo
+|-
+|Palestino
+| 1-3
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 2-0
+|O'Higgins
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+| 2-1
+|Cobresal
+|Municipal de Concepción
+|-
+|Huachipato
+| bgcolor="#D0E7FF" |'''1-1'''
+|Fernández Vial
+|Las Higueras
+|}
+
+=== Segunda rueda ===
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 16
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 3-2
+|Everton
+|Nacional
+|17 de septiembre
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 1-0
+|Colo-Colo
+|Municipal de Calama
+|rowspan=3|18 de septiembre
+|-
+|Coquimbo Unido
+| bgcolor="#D0E7FF" |'''1-1'''
+|Fernández Vial
+|Francisco Sánchez Rumoroso
+|-
+|Palestino
+| 1-3
+| bgcolor="#D0E7FF" |'''Unión Española'''
+|Municipal de La Cisterna
+|-
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+| 1-0
+|O'Higgins
+|Regional de Antofagasta
+|rowspan=4|20 de septiembre
+|-
+|Universidad Católica
+| 0-1
+| bgcolor="#D0E7FF" |'''Cobresal'''
+|San Carlos de Apoquindo
+|-
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+| 2-0
+|Deportes La Serena
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Huachipato'''
+| 4-3
+|Deportes Temuco
+|Las Higueras
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 17
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 5-1
+|Huachipato
+|Monumental
+|rowspan=2|26 de septiembre
+|-
+|Deportes La Serena
+| 1-5
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+|La Portada
+|-
+|Cobresal
+| 0-1
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+|El Cobre
+|rowspan=6|27 de septiembre
+|-
+|Everton
+| 1-3
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+|Sausalito
+|-
+|Palestino
+| 0-2
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+|Municipal de La Cisterna
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 2-0
+|O'Higgins
+|Nacional
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''2-2'''
+|Deportes Concepción
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Deportes Temuco'''
+| 2-1
+|Coquimbo Unido
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 18
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 2-1
+|Colo-Colo
+|Francisco Sánchez Rumoroso
+|rowspan=3|3 de octubre
+|-
+|Universidad Católica
+| bgcolor="#D0E7FF" |'''1-1'''
+|Fernández Vial
+|San Carlos de Apoquindo
+|-
+|Universidad de Chile
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes La Serena
+|Nacional
+|-
+|Deportes Antofagasta
+| bgcolor="#D0E7FF" |'''1-1'''
+|Cobresal
+|Regional de Antofagasta
+|rowspan=5|4 de octubre
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 4-1
+|Unión Española
+|Municipal de Calama
+|-
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+| 3-1
+|Everton
+|El Teniente
+|-
+|Deportes Concepción
+| bgcolor="#D0E7FF" |'''0-0'''
+|Deportes Temuco
+|Municipal de Concepción
+|-
+|Huachipato
+| 3-4
+| bgcolor="#D0E7FF" |'''Palestino'''
+|Las Higueras
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 19
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+| 2-1
+|Deportes Antofagasta
+|La Portada
+|rowspan=2|10 de octubre
+|-
+| bgcolor="#D0E7FF" |'''Fernández Vial'''
+| 1-0
+|Universidad de Chile
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 2-0
+|Huachipato
+|Municipal de Calama
+|rowspan=5|11 de octubre
+|-
+|Cobresal
+| 1-2
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+|El Cobre
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 5-2
+|Everton
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Palestino'''
+| 2-0
+|Coquimbo Unido
+|Municipal de La Cisterna
+|-
+|Deportes Temuco
+| bgcolor="#D0E7FF" |'''0-0'''
+|Universidad Católica
+|Municipal Germán Becker
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 3-0
+|Deportes Concepción
+|Monumental
+|12 de octubre
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 20
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Coquimbo Unido
+| 2-3
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+|Francisco Sánchez Rumoroso
+|rowspan=4|17 de octubre
+|-
+| bgcolor="#D0E7FF" |'''Everton'''
+| 6-1
+|Cobresal
+|Sausalito
+|-
+|Universidad Católica
+| bgcolor="#D0E7FF" |'''1-1'''
+|Colo-Colo
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+| 3-1
+|Deportes La Serena
+|El Teniente
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 2-0
+|Deportes Temuco
+|Nacional
+|rowspan=4|18 de octubre
+|-
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+| 3-1
+|Palestino
+|Municipal de Concepción
+|-
+|Huachipato
+| 1-2
+| bgcolor="#D0E7FF" |'''Unión Española'''
+|Las Higueras
+|-
+|Deportes Antofagasta
+| bgcolor="#D0E7FF" |'''1-1'''
+|Fernández Vial
+|Regional de Antofagasta
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 21
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Deportes La Serena
+| 1-2
+| bgcolor="#D0E7FF" |'''Everton'''
+|La Portada
+|rowspan=4|24 de octubre
+|-
+|Unión Española
+| bgcolor="#D0E7FF" |'''1-1'''
+|Cobresal
+|Nacional
+|-
+|Palestino
+| 0-5
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+|Municipal de La Cisterna
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''0-0'''
+|O'Higgins
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 2-1
+|Deportes Concepción
+|Municipal de Calama
+|rowspan=4|25 de octubre
+|-
+|Huachipato
+| bgcolor="#D0E7FF" |'''2-2'''
+|Coquimbo Unido
+|Las Higueras
+|-
+|Colo-Colo
+| bgcolor="#D0E7FF" |'''1-1'''
+|Universidad de Chile
+|Monumental
+|-
+| bgcolor="#D0E7FF" |'''Deportes Temuco'''
+| 2-0
+|Deportes Antofagasta
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 22
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 4-2
+|Unión Española
+|Francisco Sánchez Rumoroso
+|rowspan=3|31 de octubre
+|-
+| bgcolor="#D0E7FF" |'''Everton'''
+| 3-1
+|Fernández Vial
+|Sausalito
+|-
+|O'Higgins
+| bgcolor="#D0E7FF" |'''2-2'''
+|Deportes Temuco
+|El Teniente
+|-
+|Deportes Antofagasta
+| bgcolor="#D0E7FF" |'''1-1'''
+|Colo-Colo
+|Regional de Antofagasta
+|rowspan=5|1 de noviembre
+|-
+|Cobresal
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes La Serena
+|El Cobre
+|-
+|Universidad Católica
+| bgcolor="#D0E7FF" |'''0-0'''
+|Cobreloa
+|San Carlos de Apoquindo
+|-
+|Universidad de Chile
+| 0-2
+| bgcolor="#D0E7FF" |'''Palestino'''
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+| 2-1
+|Huachipato
+|Municipal de Concepción
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 23
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Coquimbo Unido
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes Concepción
+|Francisco Sánchez Rumoroso
+|rowspan=3|7 de noviembre
+|-
+| bgcolor="#D0E7FF" |'''Fernández Vial'''
+| 2-1
+|Cobresal
+|Municipal de Concepción
+|-
+|Huachipato
+| 0-2
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 2-1
+|Universidad de Chile
+|Municipal de Calama
+|rowspan=5|8 de noviembre
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 1-0
+|Deportes La Serena
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 4-3
+|O'Higgins
+|Monumental
+|-
+|Palestino
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes Antofagasta
+|Municipal de La Cisterna
+|-
+|Deportes Temuco
+| bgcolor="#D0E7FF" |'''0-0'''
+|Everton
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 24
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Deportes Antofagasta
+| 1-3
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+|Regional de Antofagasta
+|rowspan=5|14 de noviembre
+|-
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+| 1-0
+|Fernández Vial
+|La Portada
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 7-0
+|Coquimbo Unido
+|San Carlos de Apoquindo
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 4-0
+|Huachipato
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+| 5-2
+|Palestino
+|El Teniente
+|-
+|Cobresal
+| bgcolor="#D0E7FF" |'''0-0'''
+|Deportes Temuco
+|El Cobre
+|rowspan=3|15 de noviembre
+|-
+| bgcolor="#D0E7FF" |'''Everton'''
+| 4-1
+|Colo-Colo
+|Sausalito
+|-
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+| 3-0
+|Unión Española
+|Municipal de Concepción
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 25
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 2-1
+|Universidad de Chile
+|Francisco Sánchez Rumoroso
+|rowspan=3|18 de noviembre
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 3-0
+|Cobresal
+|Monumental
+|-
+| bgcolor="#D0E7FF" |'''Deportes Temuco'''
+| 1-0
+|Deportes La Serena
+|Municipal Germán Becker
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 3-1
+|O'Higgins
+|Municipal de Calama
+|rowspan=5|19 de noviembre
+|-
+| bgcolor="#D0E7FF" |'''Palestino'''
+| 2-0
+|Everton
+|Municipal de La Cisterna
+|-
+| bgcolor="#D0E7FF" |'''Unión Española'''
+| 3-0
+|Fernández Vial
+|Nacional
+|-
+|Deportes Concepción
+| 0-1
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Huachipato'''
+| 1-0
+|Deportes Antofagasta
+|Las Higueras
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 26
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Deportes La Serena
+| bgcolor="#D0E7FF" |'''2-2'''
+|Colo-Colo
+|La Portada
+|21 de noviembre
+|-
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+| 2-1
+|Coquimbo Unido
+|Regional de Antofagasta
+|rowspan=7|22 de noviembre
+|-
+|Cobresal
+| bgcolor="#D0E7FF" |'''1-1'''
+|Palestino
+|El Cobre
+|-
+|Everton
+| 1-3
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+|Sausalito
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 2-1
+|Unión Española
+|San Carlos de Apoquindo
+|-
+|Universidad de Chile
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes Concepción
+|Nacional
+|-
+|O'Higgins
+| 2-3
+| bgcolor="#D0E7FF" |'''Huachipato'''
+|El Teniente
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes Temuco
+|Municipal de Concepción
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 27
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Cobreloa'''
+| 4-0
+|Cobresal
+|Municipal de Calama
+|rowspan=8|29 de noviembre
+|-
+|Coquimbo Unido
+| 0-2
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+|Francisco Sánchez Rumoroso
+|-
+|Unión Española
+| 1-2
+| bgcolor="#D0E7FF" |'''Deportes Temuco'''
+|Nacional
+|-
+|Universidad Católica
+| bgcolor="#D0E7FF" |'''0-0'''
+|Universidad de Chile
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 3-0
+|Fernández Vial
+|Monumental
+|-
+|Palestino
+| 0-1
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+|Municipal de La Cisterna
+|-
+|Deportes Concepción
+| bgcolor="#D0E7FF" |'''1-1'''
+|Deportes Antofagasta
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Huachipato'''
+| 1-0
+|Everton
+|Las Higueras
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 28
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Deportes Antofagasta'''
+| 2-1
+|Universidad Católica
+|Regional de Antofagasta
+|5 de diciembre
+|-
+| bgcolor="#D0E7FF" |'''Cobresal'''
+| 5-1
+|bgcolor=#fcc|'''Huachipato [[Archivo:1downarrow_red.svg|12x12px]]'''
+|El Cobre
+|rowspan=7|6 de diciembre
+|-
+|Deportes La Serena
+| bgcolor="#D0E7FF" |'''1-1'''
+|Cobreloa
+|La Portada
+|-
+|Everton
+| bgcolor="#D0E7FF" |'''1-1'''
+|Coquimbo Unido
+|Sausalito
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 1-0
+|Unión Española
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+| 5-0
+|Deportes Concepción
+|El Teniente
+|-
+|Fernández Vial
+| bgcolor="#D0E7FF" |'''0-0'''
+|Palestino
+|Municipal de Concepción
+|-
+|Deportes Temuco
+| bgcolor="#D0E7FF" |'''0-0'''
+|Colo-Colo
+|Municipal Germán Becker
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 29
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+| bgcolor="#D0E7FF" |'''Universidad Católica'''
+| 4-2
+|O'Higgins
+|San Carlos de Apoquindo
+|rowspan=2|12 de diciembre
+|-
+|Unión Española
+| 3-5
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+|Nacional
+|-
+|bgcolor=#fd6|'''Cobreloa {{abbr|(C)|Campeón}}
+| 3-2
+|Fernández Vial
+|Municipal de Calama
+|rowspan=6|13 de diciembre
+|-
+| bgcolor="#D0E7FF" |'''Coquimbo Unido'''
+| 1-0
+|Cobresal
+|Francisco Sánchez Rumoroso
+|-
+| bgcolor="#D0E7FF" |'''Palestino'''
+| 3-1
+|Deportes Temuco
+|Municipal de La Cisterna
+|-
+| bgcolor="#D0E7FF" |'''Universidad de Chile'''
+| 2-0
+|Deportes Antofagasta
+|Nacional
+|-
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+| 1-0
+|Everton
+|Municipal de Concepción
+|-
+|Huachipato
+| 0-2
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+|Las Higueras
+|}
+
+{|class="wikitable collapsible collapsed" style="background-color:whitesmoke; margin:auto; text-align:center; font-size:smaller; white-space:nowrap; width:865px;"
+|-
+!colspan=5|Fecha 30
+|- 
+!width=200|Local
+!width=90|Resultado
+!width=200|Visita
+!width=200|Estadio
+!width=100|Fecha
+|-
+|Deportes Antofagasta
+| 0-2
+| bgcolor="#D0E7FF" |'''Unión Española'''
+|Regional de Antofagasta
+|rowspan=8|19 de diciembre
+|-
+|Cobresal
+| 0-1
+| bgcolor="#D0E7FF" |'''Deportes Concepción'''
+|El Cobre
+|-
+| bgcolor="#D0E7FF" |'''Deportes La Serena'''
+| 3-1
+|Coquimbo Unido
+|La Portada
+|-
+| bgcolor="#D0E7FF" |'''Everton'''
+| 3-1
+|Universidad Católica
+|Sausalito
+|-
+| bgcolor="#D0E7FF" |'''Colo-Colo'''
+| 6-0
+|Palestino
+|Monumental
+|-
+| bgcolor="#D0E7FF" |'''O'Higgins'''
+| 2-1
+|Universidad de Chile
+|El Teniente
+|-
+|bgcolor=#fcc|'''Fernández Vial [[Archivo:1downarrow_red.svg|12x12px]]'''
+| 3-2
+|Huachipato
+|Municipal de Concepción
+|-
+| bgcolor="#D0E7FF" |'''Deportes Temuco'''
+| 4-1
+|Cobreloa
+|Municipal Germán Becker
+|}
+
+== Evolución de la clasificación ==
+
+
+{| class="wikitable sortable" style="text-align: center;"
+! width="110" align="center"|Equipo / Jornada
+! width="16" align="center"|1
+! width="16" align="center"|2
+! width="16" align="center"|3
+! width="16" align="center"|4
+! width="16" align="center"|5
+! width="16" align="center"|6
+! width="16" align="center"|7
+! width="16" align="center"|8
+! width="16" align="center"|9
+! width="16" align="center"|10
+! width="16" align="center"|11
+! width="16" align="center"|12
+! width="16" align="center"|13
+! width="16" align="center"|14
+! width="16" align="center"|15
+! width="16" align="center"|16
+! width="16" align="center"|17
+! width="16" align="center"|18
+! width="16" align="center"|19
+! width="16" align="center"|20
+! width="16" align="center"|21
+! width="16" align="center"|22
+! width="16" align="center"|23
+! width="16" align="center"|24
+! width="16" align="center"|25
+! width="16" align="center"|26
+! width="16" align="center"|27
+! width="16" align="center"|28
+! width="16" align="center"|29
+! width="16" align="center"|30
+|-
+|[[Club de Deportes Cobreloa|Cobreloa]]|| style="background:#F08080"| 15 || 8 || 11 || style="background:#FFCCCC"|  14 || 12 || 9 || 8 || 8 || style="background:#ACE1AF"| 7 || 8 || 8 || style="background:#ACE1AF"| 6 || style="background:#ACE1AF"| 6 || style="background:#ACE1AF"| 5 || style="background:#ACE1AF"| 3 || style="background:#ACE1AF"| 3 || style="background:#ACE1AF"| 3 || style="background:#ACE1AF"| 3 || style="background:#ACE1AF"| 3 || style="background:#ACE1AF"| 2 || style="background: #FFD700"| 1|| style="background: #FFD700"| 1 || style="background: #FFD700"| 1|| style="background: #FFD700"| 1 || style="background: #FFD700"| 1 ||  style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #FFD700"| 1 
+|-
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]] || style="background: #FFD700"| 1 || style="background:#ACE1AF"| 6 || style="background:#ACE1AF"| 3 || style="background:#ACE1AF"| 2 || style="background: #FFD700"| 1 || style="background:#ACE1AF"| 3 || style="background: #FFD700"| 1 ||  style="background:#ACE1AF"| 3 || style="background:#ACE1AF"| 2 || style="background:#ACE1AF"| 2 || style="background:#ACE1AF"| 2 || style="background: #FFD700"| 1 ||   style="background: #FFD700"| 1 ||   style="background: #FFD700"| 1 ||   style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #ACE1AF"| 2 || style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 ||style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 2
+|-
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] || 11 || 12 || 12 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 || style="background: #FFD700"| 1 || style="background: #ACE1AF"| 2 || style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #FFD700"| 1 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #FFD700"| 1 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 3
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 7 || 10 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 6 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 6 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 
+|-
+|[[Unión Española]] || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 2 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 6 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 6 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 ||style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 5 
+|-
+|[[Club Deportivo O'Higgins|O'Higgins]] || style="background: #FFCCCC" | 14 || style="background: #F08080"| 16 || style="background: #F08080"| 15 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #FFCCCC" | 14 || style="background: #F08080"| 15 || 12 || 11 || 12 ||style="background: #FFCCCC"| 13 || 10 || 8 || 12 || 12 || 12 || style="background: #FFCCCC" | 14 || 10 || 10 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 7 || 8 || 9 || 8 || 9 || 10 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 6 
+|-
+|[[Club de Deportes Antofagasta|Deportes Antofagasta]] ||style="background: #ACE1AF"| 4||style="background: #FFD700"| 1||tyle="background: #FFD700"| 1||style="background: #FFD700"| 1||style="background: #ACE1AF"| 2||style="background: #ACE1AF"| 2||style="background: #ACE1AF"| 5||style="background: #ACE1AF"| 2||style="background: #ACE1AF"| 5||style="background: #ACE1AF"| 3||style="background: #ACE1AF"| 3 ||style="background: #ACE1AF"| 3||style="background: #ACE1AF"| 4||style="background: #ACE1AF"| 7||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6 ||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 5||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6 ||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6 ||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 6||style="background: #ACE1AF"| 7
+|-
+|[[Club de Deportes Temuco|Deportes Temuco]] ||9||9||9||12||style="background: #ACE1AF"| 7||8||style="background: #ACE1AF"| 7||style="background: #ACE1AF"| 6||8||9||12||8||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 14 ||style="background: #F08080"| 15 ||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 13 ||style="background: #F08080"| 15 ||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 14 ||11||11||8||8||10||8
+|-
+|[[Club de Deportes La Serena|Deportes La Serena]]||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 13 ||8||8||10||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC" | 14||11||10||10||9||11||12||10||11||11||12||12||12||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC" | 14||style="background: #F08080"| 15||style="background: #F08080"| 15 ||style="background: #F08080"| 15||style="background: #F08080"| 15 ||style="background: #F08080"| 15||style="background: #FFCCCC" | 14||style="background: #FFCCCC"| 13 ||11||9
+|-
+|[[Coquimbo Unido]]||style="background: #F08080"| 16||style="background: #F08080"| 15||style="background: #F08080"| 16||9||9||style="background: #ACE1AF"| 6||9||10||9||style="background: #ACE1AF"| 7||style="background: #ACE1AF"| 7||9||10||11||8||8||8||8||8||9||9||style="background: #ACE1AF"| 7||style="background: #ACE1AF"| 7||10||style="background: #ACE1AF"| 7||style="background: #ACE1AF"| 7||9||10||8||10
+|-
+|[[Club Deportes Concepción|Deportes Concepción]] ||style="background: #ACE1AF"| 5||style="background: #ACE1AF"| 5||style="background: #ACE1AF"| 5||style="background: #ACE1AF"| 7||style="background: #FFCCCC" | 14||style="background: #F08080"| 16||style="background: #F08080"| 16 ||style="background: #FFCCCC" | 14||style="background: #F08080"| 16||style="background: #F08080"| 16 ||style="background: #F08080"| 16||style="background: #F08080"| 16 ||style="background: #F08080"| 16||style="background: #F08080"| 15||style="background: #F08080"| 15 ||style="background: #FFCCCC" | 14||style="background: #F08080"| 15||style="background: #F08080"| 15 ||style="background: #F08080"| 15||style="background: #FFCCCC" | 14||style="background: #F08080"| 15||style="background: #FFCCCC" | 14||style="background: #FFCCCC"| 14 ||11||style="background: #FFCCCC"| 13 ||style="background: #FFCCCC"| 13 ||12||style="background: #FFCCCC" | 14||style="background: #FFCCCC"| 13 ||11
+|-
+|[[Club Deportivo Palestino|Palestino]]||style="background: #ACE1AF"| 6||10||style="background: #ACE1AF"| 6||style="background: #FFCCCC"| 13 ||8||12||style="background: #FFCCCC"| 13 ||style="background: #F08080"| 15||style="background: #FFCCCC" | 14||style="background: #FFCCCC"| 14 ||10||style="background: #FFCCCC"| 13 ||11||9||10||10||10||9||9||10||12||11||11||12||10||8||10||11||9||12
+|-
+|[[Everton de Viña del Mar|Everton]] ||12||style="background: #FFCCCC" |14||style="background: #FFCCCC"| 14 ||11||style="background: #F08080"| 15||11||12||9||style="background: #FFCCCC"| 13 ||11||style="background: #FFCCCC" | 14||12||9||8||9||9||9||style="background: #FFCCCC" | 14||style="background: #FFCCCC"| 14 ||12||11||10||8||style="background: #ACE1AF"| 7||8||9||11||12||style="background: #FFCCCC" |14||style="background: #FFCCCC" | 13
+|-
+|[[Club de Deportes Cobresal|Cobresal]] || 10 || 11 || style="background: #FFCCCC" | 13 || style="background: #F08080"| 15 || style="background: #FFCCCC" | 13 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 6 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 3 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 6 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 5 || style="background: #ACE1AF"| 4 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 7 || style="background: #ACE1AF"| 7 || 8 || 8 || 9 || 10 || 9 || 12 || 12 || style="background: #FFCCCC" | 13 || 9 || 12 || style="background: #FFCCCC" | 14 
+|-
+|[[Club Deportivo Arturo Fernández Vial|Fernández Vial]] ||style="background: #ACE1AF"| 2 || 2 ||style="background: #ACE1AF"| 4 ||style="background: #ACE1AF"| 5 ||style="background: #ACE1AF"| 6 || 10 || 10 || style="background: #FFCCCC" | 13 || 12 || style="background: #FFCCCC" | 13 || 11 || style="background: #FFCCCC" | 14 || style="background: #FFCCCC" | 14 || style="background: #FFCCCC" | 14 || style="background: #FFCCCC" | 13 || style="background: #FFCCCC" | 13 || 11 || 11 || 11 || 11 || 10 || 12 || 12 || style="background: #FFCCCC" | 13 || style="background: #FFCCCC" | 14 || style="background: #FFCCCC" | 14 || style="background: #F08080"| 15 || style="background: #F08080"| 15 || style="background: #F08080"| 15 || style="background: #F08080"| 15
+|-
+|[[Club Deportivo Huachipato|Huachipato]] || 8 ||style="background: #ACE1AF"| 4 ||style="background: #ACE1AF"| 7 || 10 || 11 || style="background: #F08080"| 15 || 11 || style="background: #F08080"| 16 || style="background: #F08080"| 15 || style="background: #F08080"| 15 || style="background: #F08080"| 15 || style="background: #F08080"| 15 || style="background: #F08080"| 15 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 || style="background: #F08080"| 16 
+|}  
+
+Fuente: Elaboración propia a partir de [http://www.solofutbol.cl Solo Futbol]
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores (Chile) 1992}}
+=== Pre-Liguilla Libertadores ===
+{| class="wikitable center" style="text-align:center"
+! Equipo Ida
+! Equipo Vuelta
+! Resultado Ida
+! Resultado Vuelta
+! Resultado Global
+|- 
+|Deportes Antofagasta
+|'''Colo-Colo'''
+| 0-3
+| 1-1
+|'''1-4'''
+|- 
+|'''Unión Española'''
+|Universidad de Chile{{refn|group=n.|name=U|Universidad de Chile clasifica a la Liguilla Pre - Libertadores como mejor perdedor debido a su posición en la tabla.}}
+|0-1
+|4-1
+|'''4-2'''
+|- 
+|O'Higgins
+|'''Universidad Católica'''
+|3-6
+|1-0
+|'''4-6'''
+|}
+
+=== Liguilla Pre-Libertadores ===
+* Esta Liguilla se disputó, en los 2 estadios más importantes del país, en el [[Estadio Nacional de Chile|Nacional]] y en el [[Estadio Monumental (Chile)|Monumental]].
+
+{| class="wikitable center" style="text-align:center"
+!colspan=10 align=center|Liguilla Pre-Libertadores''
+|- align=center bgcolor=#D0E7FF style="color:black;"
+! Fecha
+! Lugar
+! Local
+! Resultado
+! Visita
+|- 
+!colspan=6|Fecha 1
+|-
+|{{fecha|2|1|1993}}
+|Estadio Nacional, Santiago
+|Colo-Colo
+|1-2
+|bgcolor=#def|'''Unión Española'''
+|-align=center
+|{{fecha|3|1|1993}}
+|Estadio Nacional, Santiago
+|bgcolor=#def|'''Universidad de Chile'''
+|3-1
+|Universidad Católica
+|-
+!colspan=6|Fecha 2
+|-
+|{{fecha|6|1|1993}}
+|Estadio Nacional, Santiago
+|Colo-Colo
+|bgcolor=#def|'''2-2'''
+|Universidad Católica
+|-
+|{{fecha|7|1|1993}}
+|Estadio Nacional, Santiago
+|Universidad de Chile
+|bgcolor=#def|'''0-0'''
+|Unión Española
+|-
+!colspan=6|Fecha 3
+|-
+|{{fecha|10|1|1993}}
+|Estadio Nacional, Santiago
+|bgcolor=#def|'''Colo-Colo'''
+|1-0
+|Universidad de Chile
+|-
+|{{fecha|10|1|1993}}
+|Estadio Monumental, Santiago
+|bgcolor=#def|'''Universidad Católica'''
+|2-0
+|Unión Española
+|}
+
+=== Tabla de posiciones ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_UES=[[Unión Española]]
+
+<!-- Estadísticas -->
+|ganados_UCH=1|empates_UCH=1|perdidos_UCH=1|gf_UCH=3|gc_UCH=2 <!-- Universidad de Chile -->
+|ganados_UCA=1|empates_UCA=1|perdidos_UCA=1|gf_UCA=5|gc_UCA=5 <!-- Universidad Católica -->
+|ganados_COL=1|empates_COL=1|perdidos_COL=1|gf_COL=4|gc_COL=4 <!-- Colo-Colo -->
+|ganados_UES=1|empates_UES=1|perdidos_UES=1|gf_UES=2|gc_UES=3 <!-- Unión Española -->
+
+<!-- Ubicaciones -->
+|orden_equipo= UCH, UCA, COL, UES
+
+<!-- Colores -->
+|color_DES = #B0C4DE
+
+<!-- Claves -->
+|resultado1 = DES
+|resultado2 = DES
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#B0C4DE|border=white|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]] clasifican a un partido de desempate.}}
+=== Desempate Liguilla Pre-Libertadores ===
+
+{{Partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 3:1''' (2:1) |
+visita = [[Club Universidad de Chile|Universidad de Chile]]|
+suceso = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] se corona '''Campeón de la''' [[Liguilla Pre-Libertadores 1992 (Chile)|Liguilla Pre-Libertadores 1992]], por lo demás clasifica para la [[Copa Libertadores 1993]] como '''"Chile 2"'''.|
+fecha = 13 de enero de 1993 |
+estadio = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad = [[Santiago de Chile|Santiago]] |
+refe = Enrique Marín (Chile) |
+goleslocal =  [[Juan Carlos Almada|Almada]]  {{gol|14||45||90}} |
+golesvisita = {{gol|10}} [[Cristián Mora|Mora]]|
+asistencia = 72.740 |
+}}
+
+== Liguilla de Promoción ==
+
+Los 4 equipos que participaron en esa liguilla, tenían que jugar en una sola sede, en este caso en [[Viña del Mar]] y lo disputaron en un formato de todos contra todos en 3 fechas. Los 2 primeros jugarán en [[Primera División de Chile 1993|Primera División]] para el año 1993, mientras que los 2 últimos jugarán en [[Segunda División de Chile 1993|Segunda División]] para el mismo año mencionado.
+
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_MEL=[[Club de Deportes Melipilla|Deportes Melipilla]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_ATA=[[Regional Atacama]]
+
+<!-- Estadísticas -->
+|ganados_EVE=3|empates_EVE=0|perdidos_EVE=0|gf_EVE=8|gc_EVE=2 <!-- Everton -->
+|ganados_MEL=1|empates_MEL=1|perdidos_MEL=1|gf_MEL=4|gc_MEL=4 <!-- Deportes Melipilla -->
+|ganados_CSL=0|empates_CSL=2|perdidos_CSL=1|gf_CSL=2|gc_CSL=5 <!-- Cobresal -->
+|ganados_ATA=0|empates_ATA=1|perdidos_ATA=2|gf_ATA=1|gc_ATA=4 <!-- Regional Atacama -->
+
+<!-- Ubicaciones -->
+|orden_equipo= EVE, MEL, CSL, ATA
+
+<!-- Colores -->
+|color_PER = #ACE1AF
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1 = PER
+|resultado2 = PER
+|resultado3 = REL
+|resultado4 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Jugarán en la [[Primera División de Chile 1993]].}}
+{{Leyenda|#F08080|border=white|Jugarán en la [[Segunda División de Chile 1993]].}}
+
+;Fecha 1
+
+{{Partidos|
+fecha     = {{fecha|26|12|1992}} |
+local     = [[Cobresal]] | 	
+resultado = 1:1''' (1:0)| 	
+visita    = [[Club de Deportes Melipilla|Deportes Melipilla]] |	
+estadio   = [[Estadio Sausalito]] | 	  	
+ciudad    = [[Viña del Mar]] |
+asistencia  = 4.912 |
+refe        = Juan Pablo Torrens |
+goleslocal  = Gerardo Villalba {{gol|29}} |
+golesvisita = {{gol|79}} [[Luis Cueto Ortiz|Luis Cueto]]|
+}}
+
+{{Partidos|
+fecha     = {{fecha|26|12|1992}} |
+local     = [[Everton de Viña del Mar|Everton]] | 
+resultado = 2:0''' (0:0)|
+visita    = [[Club de Deportes Regional Atacama|Regional Atacama]] |	
+estadio   = [[Estadio Sausalito]] | 	  	
+ciudad    = [[Viña del Mar]] |
+asistencia  = 4.912 |
+refe        = Jorge Massardo |
+goleslocal  = [[Nelson Enríquez]] {{gol|66}} <br> [[Juan González Aliaga|Juan González]] {{gol|84}} |
+golesvisita =  |
+}}
+
+;Fecha 2
+
+{{Partidos|
+fecha     = {{fecha|28|12|1992}} |
+local     = [[Club de Deportes Melipilla|Deportes Melipilla]] | 	
+resultado = 1:0''' (0:0)| 	
+visita    = [[Club de Deportes Regional Atacama|Regional Atacama]] |
+estadio   = [[Estadio Sausalito]] | 	  	
+ciudad    = [[Viña del Mar]] |
+asistencia  = 3.802 |
+refe        = Néstor Mondría |
+goleslocal  = [[Luis Cueto Ortiz|Luis Cueto]] {{gol|61}} |
+golesvisita =  |
+}}
+
+{{Partidos|
+fecha     = {{fecha|28|12|1992}} |
+local     = [[Everton de Viña del Mar|Everton]] |
+resultado = 3:0''' (0:0)| 	
+visita    = [[Cobresal]] |
+estadio   = [[Estadio Sausalito]] | 	  	
+ciudad    = [[Viña del Mar]] |
+asistencia  = 3.802 |
+refe        = Sergio Vásquez |
+goleslocal  = [[Juan González Aliaga|Juan González]] {{gol|78|pen.|84}}<br>[[Carlos Rojas Espinal|Carlos Rojas]] {{gol|90}} |
+golesvisita =  |
+}}
+
+;Fecha 3
+
+{{Partidos|
+fecha     = {{fecha|30|12|1992}} |
+local     = [[Club de Deportes Regional Atacama|Regional Atacama]] |	
+resultado = 1:1''' (1:1)| 	
+visita    = [[Cobresal]] |		
+estadio   = [[Estadio Sausalito]] | 	  	
+ciudad    = [[Viña del Mar]] |
+asistencia  = 2.705 |
+refe        = [[Víctor Ojeda]] |
+goleslocal  = Alberto Schenfeld {{gol|8}} |
+golesvisita = {{gol|33}} Gerardo Villalba|
+}}
+
+{{Partidos|
+fecha     = {{fecha|30|12|1992}} |
+local     = [[Everton de Viña del Mar|Everton]] | 	
+resultado = 3:2''' (1:1)| 	
+visita    = [[Club de Deportes Melipilla|Deportes Melipilla]] |	
+estadio   = [[Estadio Sausalito]] | 	  	
+ciudad    = [[Viña del Mar]] |
+asistencia  = 2.705 |
+refe        = Segundo Toledo |
+goleslocal  = [[Nelson Enríquez]] {{gol|44}} <br> [[Héctor Francino]] {{gol|63}} <br> [[Juan González Aliaga|Juan González]] {{gol|90|pen.}} |
+golesvisita = {{gol|9}} Fernando Muñoz<br>{{gol|88}} [[Luis Cueto Ortiz|Luis Cueto]] |
+}}
+
+* [[Club de Deportes Melipilla|Deportes Melipilla]] ascendió a la [[Primera División de Chile 1993|Primera División]] para el año 1993 y [[Club de Deportes Cobresal|Cobresal]] descendió a la [[Segunda División de Chile 1993|Segunda División]] para el mismo año mencionado. En tanto, [[Everton de Viña del Mar|Everton]] y [[Regional Atacama]] mantienen sus puestos en sus respectivas categorías para ese mencionado año.
+
+== Goleadores ==
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left|'''{{bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]'''
+|'''Colo-Colo'''
+|'''24'''
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Juan Carlos Almada]]
+|Universidad Católica
+|20
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|O'Higgins
+|18
+|-
+|align=left|{{Bandera|tamaño=15px|PAN}} [[Jorge Dely Valdés]]
+|Unión Española
+|13
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Marcelo Corrales]]
+|Palestino
+|12
+|-
+|align=left|{{Bandera|tamaño=15px|PAR}} [[José Cardozo]]
+|Universidad Católica
+|12
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Carreño López|Juan Carreño]]
+|Coquimbo Unido
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Covarrubias]]
+|Cobreloa
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Castillo Balcázar|Juan Castillo]]
+|Unión Española
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Claudio Álvarez]]
+|Cobresal
+|10
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Leonel Herrera Silva|Leonel Herrera]]
+|Deportes La Serena
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|URU}} [[Wilson Núñez (futbolista uruguayo)|Wilson Núñez]]
+|Huachipato
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Ariel Bravo]]
+|Palestino
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Guillermo Carreño]]
+|O'Higgins
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Jorge Contreras Lira|Jorge Contreras]]
+|Universidad Católica
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Marco Antonio Figueroa]]
+|Cobreloa
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Marcelo Barticciotto]]
+|Colo-Colo
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Cristián Olguín Acuña|Cristián Olguín]]
+|Coquimbo Unido
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Pedro González Vera|Pedro González]]
+|Coquimbo Unido
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[José Horacio Lugo]]
+|Deportes Concepción
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Carlos Barraza]]
+|Deportes Concepción
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Carlos María Morales|Carlos Morales]]
+|Deportes Temuco
+|8
+|}
+
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=15%|Goles
+!width=200|Partido
+|-
+|{{fecha|6|9|1992}}
+|{{Bandera|tamaño=15px|PAR}} [[José Cardozo]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|O'Higgins vs. '''Universidad Católica'''
+|-
+|{{fecha|20|9|1992}}
+|{{Bandera|tamaño=15px|URU}} [[Wilson Núñez (futbolista uruguayo)|Wilson Núñez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Huachipato''' vs Deportes Temuco
+|-
+|{{fecha|4|10|1992}}
+|{{Bandera|tamaño=15px|CHI}} [[Juan Ramón Garrido]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Huachipato vs '''Palestino'''
+|-
+|{{fecha|11|10|1992}}
+|{{Bandera|tamaño=15px|CHI}} [[Cristián Montecinos]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Unión Española''' vs Everton
+|-
+|{{fecha|12|12|1992}}
+|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|Unión Española vs '''Colo-Colo'''
+|-
+|{{fecha|19|12|1992}}
+|{{Bandera|tamaño=15px|CHI}} [[Aníbal González Espinoza|Aníbal González]]
+|{{gol}} {{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Colo-Colo''' vs Palestino
+|}
+
+== Entrenadores ==
+{| class="wikitable collapsible collapsed" style="margin: auto; margin-top: 2%; font-size: 90%; text-align: left;" width="750"
+|-
+! colspan="4"  style="with:100%; text-align:center;"|<center>Listado de Entrenadores
+|-
+!width="300"|<center>Equipo
+!width="300"|<center>Entrenador
+!width="300"|<center>Jornadas
+|-
+|rowspan=2|Cobreloa
+|{{bandera|CHI}} ''[[Mario Osbén]]''
+|align=center | 1.º
+|-
+|{{bandera|CHI}} [[José Sulantay]]
+|align=center | 2.º en adelante.
+|-
+|rowspan=2|Deportes Concepción
+|{{bandera|URU}} [[Julio César Antúnez]]
+|align=center | 1.º - 8.º
+|-
+|{{bandera|CHI}} [[Luis Vera Avendaño|Luis Vera]]
+|align=center | 9.º en adelante.
+|-
+|rowspan=2|Coquimbo Unido
+|{{bandera|URU}} [[Jorge Luis Siviero]]
+|align=center | 1.º - 27.º
+|-
+|{{bandera|CHI}} Hugo Valdivia
+|align=center | 28.º en adelante.
+|-
+|rowspan=3|Huachipato
+|{{bandera|URU}} [[Manuel Keosseian]]
+|align=center | 1.º - 18.º
+|-
+|{{bandera|CHI}} ''Carlos Felipe Pedemonte''
+|align=center | 19.º 
+|-
+|{{bandera|CHI}} [[Rolando García Jiménez|Rolando García]]
+|align=center | 20.º en adelante.
+|-
+|rowspan=2|O'Higgins
+|{{bandera|CHI}} [[Germán Cornejo]]
+|align=center | 1.º - 4.º
+|-
+|{{bandera|CHI}} [[Manuel Pellegrini]]
+|align=center | 5.° en adelante
+|-
+|rowspan=2|Palestino
+|{{bandera|ARG}} [[Fernando Cavalleri]]
+|align=center | 1.º - 21.º
+|-
+|{{bandera|CHI}} [[Gustavo Cortés]]
+|align=center | 22.º en adelante
+|-
+|rowspan=3|Deportes Temuco 
+|{{bandera|PAR}} [[Cayetano Ré]]
+|align=center | 1.º - 16.º
+|-
+|{{bandera|CHI}} ''Carlos Romero''
+|align=center | 17.º 
+|-
+|{{bandera|CHI}} [[Guillermo Páez]]
+|align=center | 18.º en adelante.
+|-
+|rowspan=5|Unión Española 
+|{{bandera|URU}} [[Nelson Acosta]]
+|align=center | 1.º - 3.º
+|-
+|{{bandera|CHI}} ''Ricardo Contreras''
+|align=center | 4.º - 5.º
+|-
+|{{bandera|CHI}} [[Guillermo Yávar]]
+|align=center | 6.º - 29.º
+|-
+|{{bandera|CHI}} ''[[Miguel Ángel Neira]]''
+|align=center | 30.º
+|-
+|{{bandera|URU}} [[Nelson Acosta]]
+|align=center | Liguilla Prelibertadores
+|}
+
+== Estadísticas ==
+
+*'''El equipo con mayor cantidad de partidos ganados:''' [[Colo-Colo]] 18 triunfos.
+*'''El equipo con menor cantidad de partidos perdidos:''' [[Club de Deportes Cobreloa|Cobreloa]] 3 derrotas.
+*'''El equipo con menor cantidad de partidos ganados:''' [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] 5 triunfos.
+*'''El equipo con mayor cantidad de partidos perdidos:''' [[Club Deportivo Huachipato|Huachipato]] 18 derrotas.
+*'''El equipo con mayor cantidad de empates:''' [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] 15 empates.
+*'''El equipo con menor cantidad de empates:''' [[Unión Española]] 4 empates.
+*'''El equipo más goleador del torneo:''' [[Colo-Colo]] 68 goles a favor.
+*'''El equipo más goleado del torneo:''' [[Club Deportivo Huachipato|Huachipato]] 67 goles en contra.
+*'''El equipo menos goleado del torneo:''' [[Club Universidad de Chile|Universidad de Chile]] 29 goles en contra.
+*'''El equipo menos goleador del torneo:''' [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] 29 goles a favor.
+*'''Mejor diferencia de gol del torneo:''' [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] convirtió 38 goles más de los que recibió.
+*'''Peor diferencia de gol del torneo:''' [[Club Deportivo Huachipato|Huachipato]] recibió 33 goles más de los convirtió.
+*'''Mayor goleada del torneo:''' [[Club Deportivo Universidad Católica|Universidad Católica]] 7-0 [[Coquimbo Unido]].
+
+== Véase también ==
+* [[Copa Chile 1992]]
+* [[Segunda División de Chile 1992]]
+* [[Tercera División de Chile 1992]]
+* [[Cuarta División de Chile 1992]]
+
+== Bibliografía ==
+* {{cita libro | apellido = Mᴀʀíɴ Méɴᴅᴇᴢ | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+== Notas ==
+{{listaref|group=n.}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tablesc/chilehist.html RSSSF Chile - Final Tables]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1991]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1992
+| sucesor = [[Primera División de Chile 1993]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1992 de fútbol en Chile|1ra. division]]
+[[Categoría:Temporadas de la Primera División de Chile|1992]]
+[[Categoría:Fútbol en 1992]]
+[[Categoría:Deporte en Chile en 1992]]

@@ -1,0 +1,340 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates=11 May 1957 – 18 January 1958
+|champions=[[Audax Italiano]] (4th title)
+|relegated=[[San Luis de Quillota|San Luis]]
+|matches=185
+|goals=672
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=[[Gustavo Albella]] (27 goals)
+|biggest_home_win={{nowrap|[[Club Deportivo Palestino|Palestino]] 7–0 [[Deportes Magallanes|Magallanes]]<br />(28 November)}}
+|biggest_away_win= 
+|highest_attendance=38,228 {{nowrap|[[Colo-Colo]] 4–1 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(23 November)}}
+|lowest_attendance=
+|total_attendance=1,343,458
+|average_attendance=7,262
+|prev_season=[[1956 Primera División de Chile|1956]]
+|next_season=[[1958 Primera División de Chile|1958]]
+}}
+The '''1957 Campeonato Nacional de Fútbol Profesional''', was the 25th season of top-flight football in Chile. [[Audax Italiano]] won their fourth title.<ref>{{cite web |url = http://www.cnxradio.cl/planteles-campeones-audax-italiano-1957-el-ultimo-titulo-de-los-tanos/ |title = Planteles Campeones; Audax Italiano 1957, el último título de Los Tanos |publisher = cnxradio.cl |access-date = 4 March 2018 |archive-url = https://web.archive.org/web/20180620102151/http://www.cnxradio.cl/planteles-campeones-audax-italiano-1957-el-ultimo-titulo-de-los-tanos/ |archive-date = 20 June 2018 |url-status = usurped }}</ref>
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Ferrobádminton|FEB]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[O'Higgins F.C.|OHI]]</small>!!width="30"|<small>[[C.D. Palestino|PAL]]</small>!!width="30"|<small>[[Rangers de Talca|RAN]]</small>!!width="30"|<small>[[San Luis de Quillota|SLU]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|2–1
+|5–1
+|2–2
+|3–2
+|3–4
+|3–0
+|3–3
+|3–2
+|2–0
+|3–2
+|1–0
+|1–0
+|1–0
+|-
+!<small>[[Colo-Colo]]</small>
+|4–5
+|bgcolor="#CCCCCC"|
+|3–0
+|2–2
+|3–0
+|4–4
+|5–2
+|4–4
+|2–1
+|2–3
+|1–2
+|4–1
+|1–1
+|2–1
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|0–2
+|2–3
+|bgcolor="#CCCCCC"|
+|1–0
+|2–4
+|2–1
+|3–0
+|1–0
+|4–1
+|2–0
+|3–1
+|2–1
+|1–3
+|2–1
+|-
+!<small>[[Ferrobádminton]]</small>
+|1–2
+|3–2
+|2–3
+|bgcolor="#CCCCCC"|
+|3–2
+|4–0
+|4–0
+|2–1
+|0–1
+|2–0
+|2–3
+|0–1
+|1–2
+|1–3
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|3–1
+|3–1
+|2–4
+|1–2
+|bgcolor="#CCCCCC"|
+|4–2
+|1–1
+|3–2
+|2–2
+|0–2
+|2–1
+|4–1
+|4–4
+|5–1
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|3–2
+|1–2
+|1–1
+|2–1
+|3–1
+|bgcolor="#CCCCCC"|
+|1–0
+|3–1
+|2–1
+|0–2
+|1–0
+|1–2
+|0–3
+|1–0
+|-
+!<small>[[O'Higgins F.C.|O'Higgins]]</small>
+|1–1
+|1–1
+|4–3
+|1–1
+|3–2
+|3–1
+|bgcolor="#CCCCCC"|
+|2–1
+|0–0
+|1–2
+|3–0
+|0–1
+|1–1
+|3–3
+|-
+!<small>[[C.D. Palestino|Palestino]]</small>
+|2–1
+|1–2
+|8–3
+|1–1
+|3–3
+|7–0
+|4–3
+|bgcolor="#CCCCCC"|
+|2–0
+|2–1
+|3–2
+|4–1
+|5–2
+|1–3
+|-
+!<small>[[Rangers de Talca|Rangers]]</small>
+|2–0
+|1–5
+|4–1
+|2–1
+|1–1
+|1–0
+|0–1
+|1–3
+|bgcolor="#CCCCCC"|
+|1–0
+|3–0
+|2–1
+|3–1
+|1–0
+|-
+!<small>[[San Luis de Quillota|San Luis]]</small>
+|1–2
+|2–1
+|0–2
+|2–2
+|3–3
+|6–2
+|3–0
+|0–0
+|2–1
+|bgcolor="#CCCCCC"|
+|4–3
+|3–0
+|1–1
+|1–0
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|1–2
+|4–3
+|6–0
+|2–1
+|3–2
+|2–2
+|2–1
+|6–1
+|1–0
+|5–1
+|bgcolor="#CCCCCC"|
+|4–4
+|1–1
+|1–0
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|2–0
+|2–0
+|4–3
+|1–0
+|1–1
+|1–3
+|0–1
+|2–5
+|3–1
+|1–2
+|0–0
+|bgcolor="#CCCCCC"|
+|1–3
+|0–1
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|4–0
+|3–2
+|3–3
+|0–1
+|4–2
+|2–2
+|2–1
+|1–1
+|2–2
+|1–1
+|3–1
+|1–1
+|bgcolor="#CCCCCC"|
+|3–2
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|1–1
+|2–0
+|3–0
+|3–1
+|2–1
+|3–3
+|2–1
+|4–3
+|0–1
+|0–0
+|3–1
+|3–3
+|2–0
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+== Standings ==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=AUD|name_AUD=[[Audax Italiano]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team4=SWA|name_SWA=[[Santiago Wanderers]]
+|team5=UES|name_UES=[[Unión Española]]
+|team6=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team7=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team8=COL|name_COL=[[Colo-Colo]]
+|team9=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team10=GCR|name_GCR=[[Club de Deportes Green Cross|Green Cross]]
+|team11=FEB|name_FEB=[[Ferrobádminton]]
+|team12=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team13=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team14=SLQ|name_SLQ=[[San Luis de Quillota|San Luis]]
+|win_AUD=15|draw_AUD=4|loss_AUD=7|gf_AUD=51|ga_AUD=42
+|win_UCH=10|draw_UCH=11|loss_UCH=5|gf_UCH=51|ga_UCH=41
+|win_PAL=11|draw_PAL=6|loss_PAL=9|gf_PAL=68|ga_PAL=54
+|win_SWA=11|draw_SWA=5|loss_SWA=10|gf_SWA=43|ga_SWA=37
+|win_UES=11|draw_UES=4|loss_UES=11|gf_UES=54|ga_UES=49
+|win_RAN=11|draw_RAN=4|loss_RAN=11|gf_RAN=35|ga_RAN=37
+|win_EVE=12|draw_EVE=2|loss_EVE=12|gf_EVE=49|ga_EVE=62
+|win_COL=10|draw_COL=5|loss_COL=11|gf_COL=60|ga_COL=53
+|win_MAG=10|draw_MAG=5|loss_MAG=11|gf_MAG=43|ga_MAG=58
+|win_GCR=8|draw_GCR=7|loss_GCR=11|gf_GCR=58|ga_GCR=58
+|win_FEB=8|draw_FEB=5|loss_FEB=13|gf_FEB=40|ga_FEB=40
+|win_OHI=7|draw_OHI=7|loss_OHI=12|gf_OHI=34|ga_OHI=47
+|win_UCA=8|draw_UCA=5|loss_UCA=13|gf_UCA=35|ga_UCA=49
+|win_SLQ=12|draw_SLQ=6|loss_SLQ=8|gf_SLQ=42|ga_SLQ=36
+
+|adjust_points_SLQ=-13|hth_SLQ=San Luis got sanctioned due to a wrong player registration, with a 13 points reduction, after the relegation play-off were played.
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|col_RP=#FFCCCC|text_RP=Relegation play-off
+|result11=RP|result12=RP|result13=RP
+|col_R=#F08080|text_R=Relegated to [[1958 Segunda División de Chile|Segunda División]]
+|result14=R
+|update=complete|source=
+}}
+===Relegation play-off===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=R
+|winpoints=2
+
+|team1=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team2=FEB|name_FEB=[[Ferrobádminton]]
+|team3=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]] 
+|win_OHI=1|draw_OHI=0|loss_OHI=1|gf_OHI=4|ga_OHI=3
+|win_FEB=1|draw_FEB=0|loss_FEB=1|gf_FEB=1|ga_FEB=1
+|win_UCA=1|draw_UCA=0|loss_UCA=1|gf_UCA=3|ga_UCA=4
+
+|hth_UCA=Universidad Católica finally stayed in Primera, due to the sanction against San Luis.
+
+|col_R=#F08080|text_R=
+|result3=R
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile]]<br />1957 champions|[[Audax Italiano]]|4th}}
+
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[Gustavo Albella]]||[[Club de Deportes Green Cross|Green Cross]]||'''27'''
+|}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile57.html RSSSF Chile 1957]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1957 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1957 in Chilean football|Primera]]
+[[Category:1957 in South American football leagues|Chile]]

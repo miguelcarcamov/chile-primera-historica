@@ -1,0 +1,309 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1965
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = {{fecha|5|4|1965}}
+|fecha de cierre = {{fecha|26|2|1966}}
+|edición = 33.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Universidad de Chile|Universidad de Chile]]''' (5)
+|subcampeón = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|participantes = 18 equipos
+|partidos = 306
+|goles = 1025 (3,35 goles por partido)
+|goleador = {{bandera|ARG|alt|tamaño=15px}} [[Héctor Scandoli]] ([[Club Social de Deportes Rangers|Rangers]]) (25 goles)
+|torneo1 = [[Copa Libertadores 1966|Copa Libertadores]]
+|clasificado1 = [[Club Universidad de Chile|Universidad de Chile]]<br>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|descendidos = [[Coquimbo Unido]]
+|anterior = [[Primera División de Chile 1964|1964]]
+|actual = 1965
+|siguiente = [[Primera División de Chile 1966|1966]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1965''' fue el torneo disputado en la 33.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]], con la participación de 18 equipos.
+
+El torneo se jugó en dos rondas con un [[sistema de todos-contra-todos]]. El campeón fue [[Club Universidad de Chile|Universidad de Chile]], que logró su quinta estrella y su primer bicampeonato.
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1965|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''18.º'''
+|'''[[Club Deportivo Ferrobádminton|Ferrobádminton]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1964|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Deportivo O'Higgins|O'Higgins]]
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[Coquimbo Unido]]
+|[[Coquimbo]]
+|-
+|{{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Bianco e Verde.svg}} [[Club de Deportes Temuco|Green Cross-Temuco]]{{refn|group="nota"|El 19 de febrero de 1965 [[Club de Deportes Green Cross|Green Cross]] realizó su fusión con [[Corporación Club de Deportes Temuco|Deportes Temuco]] de la [[Liga de Ascenso de Chile|Segunda División]] para formar a Green Cross-Temuco.{{harvnp|Gatica Wiermann|2019|p=506}}}}
+|[[Temuco]]
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[San Luis de Quillota|San Luis]]
+|[[Quillota]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-FF0000 White.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]]
+|[[La Calera (Chile)|La Calera]]
+|-
+|{{flagbdr|Bisection vertical White HEX-FF0000.svg}} [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|[[San Felipe (Chile)|San Felipe]]
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile65.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_COQ=[[Coquimbo Unido]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UNI=[[Unión Española]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=12|empates_AUD=10|perdidos_AUD=12|gf_AUD=43|gc_AUD=39
+|ganados_COL=11|empates_COL=12|perdidos_COL=11|gf_COL=65|gc_COL=55
+|ganados_COQ=1|empates_COQ=8|perdidos_COQ=25|gf_COQ=24|gc_COQ=81
+|ganados_EVE=17|empates_EVE=7|perdidos_EVE=10|gf_EVE=76|gc_EVE=52
+|ganados_SER=12|empates_SER=10|perdidos_SER=12|gf_SER=57|gc_SER=59
+|ganados_GRE=14|empates_GRE=7|perdidos_GRE=13|gf_GRE=51|gc_GRE=46
+|ganados_MAG=11|empates_MAG=9|perdidos_MAG=14|gf_MAG=41|gc_MAG=57
+|ganados_OHI=11|empates_OHI=11|perdidos_OHI=12|gf_OHI=49|gc_OHI=53
+|ganados_PAL=16|empates_PAL=11|perdidos_PAL=7|gf_PAL=70|gc_PAL=42
+|ganados_RAN=18|empates_RAN=8|perdidos_RAN=8|gf_RAN=76|gc_RAN=63
+|ganados_SLU=5|empates_SLU=13|perdidos_SLU=16|gf_SLU=45|gc_SLU=66
+|ganados_SMO=4|empates_SMO=18|perdidos_SMO=12|gf_SMO=43|gc_SMO=59
+|ganados_SWA=13|empates_SWA=7|perdidos_SWA=14|gf_SWA=55|gc_SWA=54
+|ganados_UNI=12|empates_UNI=7|perdidos_UNI=15|gf_UNI=73|gc_UNI=65
+|ganados_ULC=8|empates_ULC=7|perdidos_ULC=19|gf_ULC=41|gc_ULC=73
+|ganados_USF=13|empates_USF=3|perdidos_USF=18|gf_USF=59|gc_USF=86
+|ganados_UCA=21|empates_UCA=9|perdidos_UCA=4|gf_UCA=71|gc_UCA=39
+|ganados_UCH=25|empates_UCH=7|perdidos_UCH=2|gf_UCH=86|gc_UCH=36
+
+|orden_equipo= UCH, UCA, RAN, PAL, EVE, GRE, COL, AUD, SER, SWA, OHI, UNI, MAG, USF, SMO, SLU, ULC, COQ
+
+|estado_UCH=C
+|estado_COQ=D
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón y [[Copa Libertadores 1966|Copa Libertadores]]
+|color_L=amarillo1|texto_L=[[Copa Libertadores 1966|Copa Libertadores]]
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1966|Segunda División]]
+
+|resultado1=C|resultado2=L|resultado18=D
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Flag blue HEX-0434B1.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Universidad de Chile|Universidad de Chile]]'''
+|-
+|align=center|'''{{Ord|5.|to}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+La tabla de goleadores fue la siguiente:<ref>{{cita web|título=Goleadores Campeonato Nacional 1965|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Goleadores/Goleadores%201965.htm|sitioweb=Solofutbol.cl|fechaacceso=2 de diciembre de 2026}}</ref>
+
+{| class="wikitable"  style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{Bandera|ARG|alt}} [[Héctor Scandoli]]
+|[[Club Social de Deportes Rangers|Rangers]]
+|align="center" |25
+|-
+|rowspan="2" align="center" |2
+|{{Bandera|CHI}} [[Daniel Escudero]]
+|[[Everton de Viña del Mar|Everton]]
+|rowspan="2" align="center" |24
+|-
+|{{Bandera|CHI}} [[Luis Vásquez Méndez|Luis Vásquez]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|-
+|rowspan="2" align="center" |3
+|{{Bandera|ARG|alt}} [[Edgardo D'Ascenzo]]
+|[[Club de Deportes Temuco|Green Cross-Temuco]]
+|rowspan="2" align="center" |20
+|-
+|{{Bandera|CHI}} [[Carlos Campos]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|rowspan="4" align="center" |4
+|{{Bandera|ARG|alt}} [[Mario Griguol]]
+|[[San Luis de Quillota|San Luis]]
+|rowspan="4" align="center" |19
+|-
+|{{Bandera|CHI}} [[Armando Tobar]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+|{{Bandera|ARG|alt}} [[Néstor Isella]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+|{{Bandera|CHI}} [[Honorino Landa]]
+|[[Unión Española]]
+|-
+|align="center" |5
+|{{Bandera|CHI}} [[Orlando Ramírez]]
+|[[Club Deportivo Palestino|Palestino]]
+|align="center" |17
+|-
+|rowspan="2" align="center" |6
+|{{Bandera|ARG|alt}} [[Felipe Bracamonte]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|rowspan="2" align="center" |16
+|-
+|{{Bandera|CHI}} [[Leonel Sánchez]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|rowspan="3" align="center" |7
+|{{Bandera|BRA|1960}} [[Elson Beyruth]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|rowspan="3" align="center" |15
+|-
+|{{Bandera|CHI}} [[Mario Desiderio]]
+|[[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|{{Bandera|CHI}} [[Carlos Villagarcía]]
+|[[Club Deportivo Palestino|Palestino]]
+|-
+|rowspan="3" align="center" |8
+|{{Bandera|PAR|1954}} [[Saturnino Duarte]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|rowspan="3" align="center" |13
+|-
+|{{Bandera|CHI}} [[Santiago Leiva]]
+|[[Club de Deportes Santiago Morning|Santiago Morning]]
+|-
+|{{Bandera|ESP|1945}} [[Clemente Iriarte]]
+|[[Unión Española]]
+|-
+|rowspan="5" align="center" |9
+|{{Bandera|CHI}} [[Juan Carvajal Mesa|Juan Carvajal]]
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|rowspan="5" align="center" |12
+|-
+|{{Bandera|CHI}} [[Juan Soto Mura|Juan Soto]]
+|[[Club Social de Deportes Rangers|Rangers]]
+|-
+|{{Bandera|CHI}} [[René Cárdenas (futbolista)|René Cárdenas]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|-
+|{{Bandera|CHI}} [[Freddy Molina Gardés|Freddy Molina]]
+|[[Unión Española]]
+|-
+|{{Bandera|CHI}} [[Rubén Marcos]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|rowspan="3" align="center" |10
+|{{Bandera|CHI}} [[Leonardo Véliz]]
+|[[Everton de Viña del Mar|Everton]]
+|rowspan="3" align="center" |11
+|-
+|{{Bandera|ARG|alt}} [[Sergio Cantú]]
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|{{Bandera|CHI}} [[Ricardo Cabrera Mendoza|Ricardo Cabrera]]
+|[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1965|Segunda División 1965]]
+
+== Notas ==
+{{listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro|apellido={{Versalita|Gatica Wiermann}}|nombre=Héctor|título=Almanaque del fútbol chileno. Clubes|editorial=Hueders|ubicación=Santiago|año=2019|isbn=978-956-365-114-0}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile65.html RSSSF Chile 1965]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1964|1964]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1965
+| sucesor = [[Primera División de Chile 1966|1966]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1965]]
+[[Categoría:Temporada 1965 de fútbol en Chile|1]]

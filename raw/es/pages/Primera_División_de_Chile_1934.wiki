@@ -1,0 +1,230 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1934
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Magallanes en 1934, Estadio, 1948-02-14 (248).jpg
+|imagen_pie = Magallanes, campeón de la Primera División 1934
+|fecha de inicio = {{fecha|17|6|1934}}
+|fecha de cierre = {{fecha|9|12|1934}}
+|edición = 2.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Sección Profesional]] de la [[Asociación de Football de Santiago]]
+|campeón = '''[[Club Deportivo Magallanes|Magallanes]]''' (2)
+|subcampeón = [[Audax Italiano]]
+|participantes = 12 equipos
+|goles = 402 {{small|({{#expr:402/66 round2}} por partido)}}
+|goleador = {{bandera|tamaño=15px|CHI}} [[Carlos Giudice]] ([[Audax Italiano]]) (19 goles){{Refn|1=De acuerdo a lo registrado por [[Rec.Sport.Soccer Statistics Foundation|RSSSF]], el máximo goleador del campeonato fue Carlos Giudice de Audax Italiano, con 19 goles;<ref>{{cita web|autor=Juan Pablo Andrés|título=Chile - List of Topscorers|url=http://rsssf.com/tablesc/chiletops.html|fechaacceso=4 de agosto de 2014|fecha=28 de enero de 2011|idioma=inglés|editor=[[Rec.Sport.Soccer Statistics Foundation]] (RSSSF)}}</ref> sin embargo, según [[Edgardo Marín]], en su libro ''Centenario historia total del fútbol chileno: 1895-1995'', el goleador fue [[José Avendaño]] de Magallanes, con 18 anotaciones en 11 partidos.<ref>{{Harvsp|Marín Méndez|1995|p=113}}</ref>|group=nota}}
+|descendidos = [[Santiago National Football Club|Santiago National]]<br>[[Carlos Walker Martínez Football Club|Carlos Walker]]<br>[[Club Deportivo Ferroviarios de Chile|Ferroviarios]]<br>[[Club de Deportes Green Cross|Green Cross]]<br>[[Club Deportivo Alemán|Deportivo Alemán]]<br>[[Morning Star Sport Club|Morning Star]]
+|anterior = [[Primera División de Chile 1933|1933]]
+|actual = 1934
+|siguiente = [[Primera División de Chile 1935|1935]]
+}}
+
+El '''Campeonato Oficial de la Primera División de la Sección Profesional de la Asociación de Football de Santiago 1934''' fue la segunda edición de la [[Liga de Primera|máxima categoría]] del [[fútbol]] profesional de [[Chile]]. Organizada por la [[Asociación Nacional de Fútbol Profesional|Sección Profesional]] de la [[Asociación de Football de Santiago]] (AFS), comenzó el 17 de junio y terminó el 9 de diciembre de 1934.
+
+Contó con la participación de doce equipos, todos de [[Santiago de Chile|Santiago]], que disputaron el torneo bajo el [[sistema de todos contra todos]], en una sola rueda.
+
+El campeón fue [[Club Deportivo Magallanes|Magallanes]], que se adjudicó en forma invicta su segundo título de Primera División y se convirtió en el primer equipo [[Anexo:Bicampeón del fútbol chileno|bicampeón]] de dicha categoría, récord que mantuvo por 31 años, hasta que [[Club Universidad de Chile|Universidad de Chile]] ganó los campeonatos nacionales de [[Primera División de Chile 1964|1964]] y [[Primera División de Chile 1965|1965]].
+
+== Antecedentes ==
+Luego de realizado el [[Primera División de Chile 1933|primer campeonato]] de la [[Asociación Nacional de Fútbol Profesional de Chile|Liga Profesional de Football de Santiago]] (LPF), la cual, estuvo formada por los ocho clubes «grandes» del fútbol [[Santiago de Chile|capitalino]], la [[Asociación de Football de Santiago]] (AFS) reconoció al incipiente profesionalismo y, por disposición de la [[Federación de Fútbol de Chile|Federación de Football de Chile]], reincorporó a los disidentes dentro de sus filas.{{harvnp|Herrera Celis|1986|pp=154-155}}{{harvnp|Marín|1988|p=14}}{{harvnp|Marín|1995|p=111}}
+
+En un comienzo, esta reorganización consistió en la creación de dos series profesionales: la Serie A o División de Honor y la Serie B o División de Ascenso. En la Serie A permanecerían seis de los ocho clubes fundadores de la Liga Profesional de Football de Santiago, excepto [[Club de Deportes Green Cross|Green Cross]] y [[Santiago National Football Club|Santiago National]], últimos posicionados en el campeonato profesional de 1933. Estos se integrarían a la Serie B, junto a los tres clubes mejor posicionados de la División de Honor de la Asociación de Football de Santiago: [[Carlos Walker Martínez Football Club|Carlos Walker]], [[Club de Deportes Ferroviarios de Chile|Ferroviarios]] y [[Club de Deportes Santiago|Santiago]], más [[Club Deportivo Alemán|Deportivo Alemán]], club elegido por derecho privativo de la AFS; todos de carácter ''amateur''.{{harvnp|Herrera Celis|1986|pp=154-155}}
+
+Finalmente, el 9 de febrero de 1934, se firmó un pacto cuyas bases establecieron la creación de un directorio central en la Asociación de Football de Santiago, que cobijaría dos secciones: una Sección Amateur y una Sección Profesional.{{harvnp|Marín|1988|p=14}}{{harvnp|Marín|1995|p=111}}{{harvnp|Herrera Celis|1986|p=156}} Cada una tendría su propio directorio, con absoluta independencia entre ambas. Así, según el artículo 12 del pacto de fusión,{{harvnp|Herrera Celis|1986|p=156}} la Sección Profesional quedó compuesta por doce clubes en total: los ocho de la Liga Profesional de Football de Santiago y los cuatro de la Asociación de Football de Santiago ya mencionados, los que participaron en el [[Campeonato de Apertura de Chile 1934|Campeonato de Apertura]] y en el campeonato profesional de la temporada 1934.{{harvnp|Marín|1988|p=14}}
+
+Se convino que los seis mejores clubes, ya declarados profesionales —[[Audax Italiano]], [[Club de Deportes Badminton|Badminton]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Magallanes|Magallanes]], [[Morning Star Sport Club|Morning Star]] y [[Unión Española]]— jugaran los domingos, mientras que los otros seis, de carácter ''amateur'', lo hicieran los sábados. Además, en lo relativo a los ingresos económicos del campeonato profesional, se fijó el reparto del 75{{esd}}% para los clubes profesionales y el reparto del 25{{esd}}% para los ''amateurs''.<ref name=establecida>{{cita publicación|título=Forma en que quedó establecida la rueda única en la sección profesional|publicación=[[La Nación (Chile)|La Nación]]|fecha=5 de junio de 1934}}</ref>
+
+== Sistema de competición ==
+La competición se jugó bajo el [[sistema de todos contra todos]] y en una sola rueda de once fechas, resultando [[campeón]] aquel equipo que acumulase más puntos en la tabla de posiciones.
+
+=== Sistema de descenso ===
+Inicialmente, se estableció que los equipos que se ubicasen entre la séptima y la undécima ubicación quedarían excluidos de la División de Honor y descenderían en forma automática a la [[Serie B Profesional de Chile|Serie B Profesional]], categoría que se hizo efectiva en la [[Temporada 1935 del fútbol chileno|temporada 1935]]; mientras que el último posicionado disputaría un partido de definición contra el campeón de la [[División de Honor de la Sección Amateur de la Asociación de Football de Santiago 1934]], por la permanencia en la nueva categoría.<ref>{{cita web|título=Tabla de posiciones - 1935|url=http://chuncho.com/tablas/tb1935.html|fechaacceso=14 de octubre de 2014|editor=chuncho.com}}</ref>
+
+Finalmente, se determinó que, terminada la competición, los equipos que se ubicasen en las seis últimas posiciones de la tabla de clasificación, descenderían en forma automática a la Serie B Profesional.<ref name=establecida/>
+
+== Equipos participantes ==
+=== Ascensos ===
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de la [[División de Honor de la Asociación de Football de Santiago 1933|División de Honor de la AFS]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Carlos Walker Martínez Football Club|Carlos Walker]]'''
+|- style="background: #ACE1AF;"
+|align=center|'''2.º'''
+|'''[[Club Deportivo Ferroviarios de Chile|Ferroviarios]]'''
+|- style="background: #ACE1AF;"
+|align=center|'''3.º'''
+|'''[[Club de Deportes Santiago|Santiago]]'''
+|- style="background: #D0F0C0;"
+|align=center|'''Priv.'''{{refn|group="nota"|Elegido por derecho privativo de la Asociación de Football de Santiago.}}
+|'''[[Club Deportivo Alemán|Deportivo Alemán]]'''
+|}
+
+=== Información ===
+El 12 de abril de 1934, tuvo lugar la fusión final entre el Centro Español de Instrucción y Recreación y la Unión Deportiva Española, de manera que el club tomó definitivamente el nombre de Unión Española.<ref name=adu2>{{Harvsp|Agüero de la Torre|Álvarez Nieto|Marino Conde|Martínez Urrengoechea|2014|pp=14-15}}</ref><ref name=ln>{{cita noticia|apellidos1=Jaque|nombre1=José Miguel|título=La primavera roja|url=http://www.lanacion.cl/prontus_noticias/site/artic/20041218/pags/20041218181710.html|fechaacceso=13 de abril de 2015|obra=La Nación|fecha=19 de diciembre de 2004|urlarchivo=https://web.archive.org/web/20150414061600/http://www.lanacion.cl/prontus_noticias/site/artic/20041218/pags/20041218181710.html|fechaarchivo=14 de abril de 2015}}</ref>
+
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce).svg}} [[Carlos Walker Martínez Football Club|Carlos Walker]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px bisection Red Black.svg}} [[Club Deportivo Alemán|Deportivo Alemán]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-2BAA49.png}} [[Club Deportivo Ferroviarios de Chile|Ferroviarios]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-0083D2 Black.svg}} [[Morning Star Sport Club|Morning Star]]
+|Santiago
+|-
+|{{flagbdr|600px Nero e Bianco.png}} [[Club de Deportes Santiago|Santiago]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco e Blu a Strisce-Flag.svg}} [[Santiago National Football Club|Santiago National]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|}
+
+== Desarrollo ==
+{{AP|Anexo:Primera División de Chile 1934 - Resultados}}
+
+=== Clasificación ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile34.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_CWA=[[Carlos Walker Martínez Football Club|Carlos Walker]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_CDA=[[Club Deportivo Alemán|Deportivo Alemán]]
+|nombre_FER=[[Club Deportivo Ferroviarios de Chile|Ferroviarios]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_MOR=[[Morning Star Sport Club|Morning Star]]
+|nombre_SAN=[[Club de Deportes Santiago|Santiago]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_UES=[[Unión Española]]
+
+|ganados_MAG=10|empates_MAG=1|perdidos_MAG=0|gf_MAG=63|gc_MAG=11
+|ganados_AUD=9|empates_AUD=2|perdidos_AUD=0|gf_AUD=50|gc_AUD=21
+|ganados_COL=7|empates_COL=2|perdidos_COL=2|gf_COL=51|gc_COL=19
+|ganados_UES=7|empates_UES=0|perdidos_UES=4|gf_UES=46|gc_UES=20
+|ganados_BAD=6|empates_BAD=3|perdidos_BAD=2|gf_BAD=42|gc_BAD=23
+|ganados_SAN=6|empates_SAN=0|perdidos_SAN=5|gf_SAN=34|gc_SAN=24
+|ganados_SNA=5|empates_SNA=1|perdidos_SNA=5|gf_SNA=23|gc_SNA=45
+|ganados_CWA=3|empates_CWA=0|perdidos_CWA=8|gf_CWA=21|gc_CWA=40
+|ganados_FER=2|empates_FER=1|perdidos_FER=8|gf_FER=21|gc_FER=36
+|ganados_GRE=2|empates_GRE=1|perdidos_GRE=8|gf_GRE=19|gc_GRE=53
+|ganados_CDA=2|empates_CDA=1|perdidos_CDA=8|gf_CDA=15|gc_CDA=42
+|ganados_MOR=0|empates_MOR=2|perdidos_MOR=9|gf_MOR=17|gc_MOR=68
+
+|orden_equipo= MAG, AUD, COL, UES, BAD, SAN, SNA, CWA, FER, GRE, CDA, MOR
+
+|estado_MAG=C
+|estado_SNA=D
+|estado_CWA=D
+|estado_FER=D
+|estado_GRE=D
+|estado_CDA=D
+|estado_MOR=D
+
+|ajustar_puntos_AUD=-1
+|ajustar_puntos_COL=+1
+|ajustar_puntos_UES=+2
+|ajustar_puntos_BAD=-2
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+|color_D=rojo1|texto_D=Descenso a [[Serie B Profesional de Chile 1935|Serie B Profesional]]
+
+|resultado1=C |resultado7=D |resultado8=D |resultado9=D |resultado10=D |resultado11=D |resultado12=D 
+
+|hth_AUD=Se le sumó un punto y se le restaron dos puntos.
+|hth_COL=Se le sumó un punto.
+|hth_UES=Se le sumó dos puntos.
+|hth_BAD=Se le restaron dos puntos.
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px H Stripes Blue HEX-83D2F3 White.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br />[[Club Deportivo Magallanes|Magallanes]]'''
+|-
+|align=center|'''{{Ord|2.|do}} título'''
+|}
+
+== Estadísticas ==
+[[Archivo:Carlos Giudice, Estadio, 1943-06-18 (46).jpg|120px|miniaturadeimagen|[[Carlos Giudice]], de [[Audax Italiano]], goleador del campeonato con 19 goles.]]
+=== Goleadores ===
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{Bandera|CHI}} [[Carlos Giudice]]
+|[[Audax Italiano]]
+|align="center" |19
+|-
+|align="center" |2
+|{{Bandera|CHI}} [[José Avendaño]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|align="center" |18
+|}
+
+== Información adicional ==
+En este campeonato tuvieron lugar las dos mayores [[goleada]]s en la historia de la Primera División: el 19 de agosto de 1934, con el resultado de 14-1 de Unión Deportiva Española sobre Morning Star, y una victoria por el mismo marcador, el 10 de noviembre de 1934, de Magallanes sobre Santiago National.
+
+== Véase también ==
+* [[Campeonato de Apertura de Chile 1934|Campeonato de Apertura 1934]]
+* [[División de Honor de la Sección Amateur de la Asociación de Football de Santiago 1934]]
+
+== Notas ==
+{{listaref|grupo=nota}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Bibliografía ==
+* {{cita libro|apellidos1={{Versalita|Agüero de la Torre}}|nombre1=Vinko|apellidos2={{Versalita|Álvarez Nieto}}|nombre2=Manuel|apellidos3={{Versalita|Marino Conde}}|nombre3=José|apellidos4={{Versalita|Martínez Urrengoechea}}|nombre4=Rafael|apellidos5={{Versalita|Prado Álvarez}}|nombre5=Fernando|apellidos6={{Versalita|Vizcaya Jaramillo}}|nombre6=Cristián|título=Años de Unión|año=2014|editorial=Imprenta Atelier|ubicación=Chile|isbn=978-956-353-672-0|edición=1.º|url=http://issuu.com/elmarinocl/docs/a__os_de_union_|fechaacceso=7 de abril de 2015}}
+* {{Cita libro |apellido={{Versalita|Herrera Celis}}|nombre=Eduardo|título=Historia y efemérides del Internado F. C. y de la «U»: fundación del Club Deportivo de la Universidad de Chile 20 de mayo de 1902|año=1986|editorial=[[Editorial Universitaria|Universitaria]]|ubicación=Santiago}}
+* {{Cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|enlaceautor=Edgardo Marín|título=La historia de los campeones: 1933-1987|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037373.pdf|año=1988|editorial=[[Empresa Periodística La Nación|La Nación]]|ubicación=Santiago|fechaacceso=24 de septiembre de 2025}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tablesc/chile34.html RSSSF Chile 1934]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1933|1933]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1934
+| sucesor = [[Primera División de Chile 1935|1935]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1934]]
+[[Categoría:Temporada 1934 de fútbol en Chile|1]]

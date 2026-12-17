@@ -1,0 +1,319 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates=5 May 1956 – 18 November 1956
+|champions=[[Colo-Colo]] (7th title)
+|relegated=[[Santiago Morning]]
+|matches=182
+|goals=586
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=Guillermo Villarroel (19 goals)
+|biggest_home_win={{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 5–1 [[Unión Española]]<br />(29 June)}}
+|biggest_away_win= 
+|highest_attendance=40,277 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 1–4 [[Colo-Colo]]<br />(3 June)}}
+|lowest_attendance=
+|total_attendance=1,474,158
+|average_attendance=8,099
+|prev_season=[[1955 Primera División de Chile|1955]]
+|next_season=[[1957 Primera División de Chile|1957]]
+}}
+The '''1956 Campeonato Nacional de Fútbol Profesional''', was the 24th season of top-flight football in Chile. [[Colo-Colo]] won their seventh title.<ref>{{cite web |url = http://www.colocolo.cl/historicos/a1956/ |title = 1956: Estos sí eran galácticos | publisher = Colocolo.cl | access-date = 4 March 2018}}</ref>
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Ferrobádminton|FEB]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[O'Higgins F.C.|OHI]]</small>!!width="30"|<small>[[C.D. Palestino|PAL]]</small>!!width="30"|<small>[[Rangers de Talca|RAN]]</small>!!width="30"|<small>[[San Luis de Quillota|SLU]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|2–1
+|0–1
+|4–1
+|1–1
+|1–1
+|0–0
+|4–5
+|1–0
+|2–2
+|2–1
+|0–2
+|2–0
+|3–0
+|-
+!<small>[[Colo-Colo]]</small>
+|2–2
+|bgcolor="#CCCCCC"|
+|0–0
+|1–0
+|3–1
+|3–2
+|3–0
+|3–1
+|1–2
+|1–0
+|3–2
+|3–1
+|4–2
+|1–1
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|4–1
+|2–2
+|bgcolor="#CCCCCC"|
+|2–2
+|3–1
+|2–3
+|2–2
+|3–2
+|2–3
+|0–0
+|4–3
+|1–1
+|3–1
+|2–2
+|-
+!<small>[[Ferrobádminton]]</small>
+|1–2
+|0–3
+|1–3
+|bgcolor="#CCCCCC"|
+|1–1
+|1–3
+|3–2
+|2–3
+|2–2
+|2–1
+|1–1
+|3–2
+|0–3
+|2–2
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|3–1
+|0–4
+|3–0
+|2–1
+|bgcolor="#CCCCCC"|
+|1–1
+|0–0
+|1–1
+|2–2
+|4–1
+|2–2
+|2–2
+|1–3
+|1–1
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|2–2
+|3–2
+|1–1
+|4–0
+|1–0
+|bgcolor="#CCCCCC"|
+|2–4
+|1–1
+|1–1
+|0–3
+|2–2
+|1–1
+|2–0
+|1–1
+|-
+!<small>[[O'Higgins F.C.|O'Higgins]]</small>
+|3–0
+|1–3
+|1–0
+|2–1
+|2–0
+|3–3
+|bgcolor="#CCCCCC"|
+|1–1
+|2–2
+|0–1
+|2–3
+|3–2
+|2–2
+|1–0
+|-
+!<small>[[C.D. Palestino|Palestino]]</small>
+|2–5
+|3–4
+|3–3
+|0–1
+|1–1
+|1–3
+|4–2
+|bgcolor="#CCCCCC"|
+|3–1
+|3–1
+|1–0
+|3–2
+|4–2
+|0–2
+|-
+!<small>[[Rangers de Talca|Rangers]]</small>
+|2–0
+|1–2
+|2–2
+|0–0
+|1–3
+|2–0
+|1–1
+|1–0
+|bgcolor="#CCCCCC"|
+|2–0
+|2–1
+|1–1
+|2–1
+|2–1
+|-
+!<small>[[San Luis de Quillota|San Luis]]</small>
+|1–1
+|0–1
+|5–2
+|1–1
+|3–0
+|0–1
+|0–1
+|3–2
+|0–0
+|bgcolor="#CCCCCC"|
+|0–2
+|0–1
+|1–1
+|0–1
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|2–0
+|2–4
+|2–5
+|2–4
+|1–0
+|0–3
+|1–1
+|1–2
+|0–4
+|2–0
+|bgcolor="#CCCCCC"|
+|0–3
+|0–2
+|1–1
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|0–3
+|2–0
+|0–0
+|1–1
+|2–0
+|3–2
+|5–2
+|2–1
+|2–1
+|2–3
+|4–2
+|bgcolor="#CCCCCC"|
+|2–0
+|2–4
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|1–1
+|1–4
+|3–1
+|1–1
+|0–3
+|1–1
+|2–1
+|2–1
+|1–2
+|3–2
+|0–1
+|5–1
+|bgcolor="#CCCCCC"|
+|1–2
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|3–0
+|3–2
+|3–1
+|3–1
+|1–1
+|3–0
+|2–2
+|1–4
+|2–0
+|0–0
+|4–2
+|0–2
+|1–0
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=SWA|name_SWA=[[Santiago Wanderers]]
+|team3=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team4=UES|name_UES=[[Unión Española]]
+|team5=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team6=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team7=AUD|name_AUD=[[Audax Italiano]]
+|team8=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team9=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team10=GCR|name_GCR=[[Club de Deportes Green Cross|Green Cross]]
+|team11=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team12=SLQ|name_SLQ=[[San Luis de Quillota|San Luis]]
+|team13=FEB|name_FEB=[[Ferrobádminton]]
+|team14=SMO|name_SMO=[[Santiago Morning]]
+
+|win_COL=17|draw_COL=4|loss_COL=5|gf_COL=60|ga_COL=34
+|win_SWA=12|draw_SWA=9|loss_SWA=5|gf_SWA=44|ga_SWA=32
+|win_RAN=11|draw_RAN=9|loss_RAN=6|gf_RAN=39|ga_RAN=31
+|win_UES=12|draw_UES=6|loss_UES=8|gf_UES=48|ga_UES=41
+|win_MAG=9|draw_MAG=11|loss_MAG=6|gf_MAG=44|ga_MAG=39
+|win_EVE=8|draw_EVE=11|loss_EVE=7|gf_EVE=49|ga_EVE=47
+|win_AUD=9|draw_AUD=8|loss_AUD=9|gf_AUD=40|ga_AUD=41
+|win_OHI=8|draw_OHI=10|loss_OHI=8|gf_OHI=41|ga_OHI=43
+|win_PAL=10|draw_PAL=5|loss_PAL=11|gf_PAL=52|ga_PAL=52
+|win_GCR=6|draw_GCR=11|loss_GCR=9|gf_GCR=34|ga_GCR=39
+|win_UCH=8|draw_UCH=5|loss_UCH=13|gf_UCH=38|ga_UCH=45
+|win_SLQ=6|draw_SLQ=7|loss_SLQ=13|gf_SLQ=28|ga_SLQ=35
+|win_FEB=5|draw_FEB=9|loss_FEB=12|gf_FEB=33|ga_FEB=51
+|win_SMO=6|draw_SMO=5|loss_SMO=15|gf_SMO=36|ga_SMO=56
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|col_R=#F08080|text_R=Relegated to [[1957 Segunda División de Chile|Segunda División]]
+|result14=R
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato de Fútbol Profesional]]<br />1956 champions|[[Colo-Colo]]|7th}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} Guillermo Villarroel||[[O'Higgins F.C.|O'Higgins]]||'''19'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile56.html RSSSF Chile 1956]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1956 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1956 in Chilean football|Primera]]
+[[Category:1956 in South American football leagues|Chile]]

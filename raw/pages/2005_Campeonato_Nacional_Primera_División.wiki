@@ -1,0 +1,97 @@
+The '''2005 Primera División de Chile season''' was both 77th and 78th season of top-flight [[football in Chile]].
+
+==Torneo Apertura==
+{{main|2005 Torneo Apertura (Chile)}}
+{{Infobox football league season
+| name                       = [[Primera División de Chile|Torneo Apertura]]
+| image                      = 
+| image_size                 =
+| season                     = 2005
+| champions                  = [[Unión Española]] <br> 7th title
+| relegated                  = 
+| continental_cup1           = [[2005 Copa Sudamericana]]
+| continental_cup1_qualifiers = [[CDUC|Universidad Católica]]<br>[[CF Universidad de Chile|Universidad de Chile]]
+| top_goalscorer             = [[Joel Estay]]<br />[[Álvaro Sarabia]]<br />[[Héctor Mancilla]]<br /><small>(13 goals)</small>
+| biggest_home_win           = [[Cobreloa]] 5–0 [[Coquimbo Unido]]<br /><small>(13 May)</small>
+| biggest_away_win           = [[Deportes La Serena|La Serena]] 3–7 [[Colo-Colo]]<br /><small>(19 February)</small>
+| highest_scoring            =
+| highest_attendance         = 58,000<br/>[[CF Universidad de Chile|Universidad de Chile]] 1–1 [[Colo-Colo]]<br /><small>(10 April)</small>
+| lowest_attendance          =
+| average_attendance         =
+| matches                    = 215
+| goals                      = 604
+| prev_season                = [[2004 Campeonato Nacional Primera División|2004]]
+| next_season                = [[2006 Campeonato Nacional Primera División|2006]]
+}}
+The '''2005 Torneo Apertura''' was the season's first tournament. [[Cobreloa]] was the defending champions.<ref>{{cite web |title=Y Cobreloa campeón de nuevo |url=http://www.lanacion.cl/noticias/deportes/y-cobreloa-campeon-de-nuevo/2004-12-19/181334.html |publisher=[[La Nación (Chile)|La Nación]] |date=19 December 2004 | access-date = 20 August 2015}}</ref>
+
+===Qualification stage===
+====Group standings====
+{{:2005 Torneo Apertura (Chile)|transcludesection=Group A|title=Group A}}
+{{:2005 Torneo Apertura (Chile)|transcludesection=Group B|title=Group B}}
+{{:2005 Torneo Apertura (Chile)|transcludesection=Group C|title=Group C}}
+{{:2005 Torneo Apertura (Chile)|transcludesection=Group D|title=Group D}}
+====Aggregate table====
+{{:2005 Torneo Apertura (Chile)|transcludesection=Aggregate table}}
+'''Repechaje'''
+{{trim|{{#section-h:2005 Torneo Apertura (Chile)|Repechaje}}}}
+===Playoffs===
+{{trim|{{#section-h:2005 Torneo Apertura (Chile)|Playoffs}}}}
+===Finals===
+{{trim|{{#section-h:2005 Torneo Apertura (Chile)|Finals}}}}
+===Top goalscorers===
+{{trim|{{#section-h:2005 Torneo Apertura (Chile)|Top goalscorers}}}}
+==Torneo Clausura==
+{{main|2005 Torneo Clausura (Chile)}}
+{{Infobox football league season
+| name                       = [[Primera División de Chile|Torneo Clausura]]
+| image                      = 
+| image_size                 =
+| season                     = 2005
+| champions                  = [[CDUC|Universidad Católica]] <br> 9th title
+| relegated                  = 
+| continental_cup1           = [[2006 Copa Libertadores]]
+| continental_cup1_qualifiers = [[CDUC|Universidad Católica]]<br>[[Colo-Colo]]
+| top_goalscorer             = [[Patricio Galaz]]<br /><small>(19 goals)</small>
+| biggest_home_win           = [[Audax Italiano]] 6–0 [[Deportes Concepción (Chile)|Concepción]]<br /><small>(31 July)</small>
+| biggest_away_win           = [[Audax Italiano]] 4–5 [[Unión Española]]<br /><small>(20 November)</small>
+| highest_scoring            =
+| highest_attendance         = 60,000<br/>[[CDUC|Universidad Católica]] 2–1 [[CF Universidad de Chile|Universidad de Chile]]<br /><small>(22 December)</small>
+| lowest_attendance          =
+| average_attendance         =
+| matches                    = 215
+| goals                      = 561
+| prev_season                = [[2005 Torneo Apertura (Chile)|2005–A]]
+| next_season                = [[2006 Torneo Apertura (Chile)|2006–A]]
+}}
+The '''2005 Torneo Clausura''' was the season's second tournament. [[Unión Española]] was the defending champion after beating [[Coquimbo Unido]] in the Torneo Apertura final.<ref>{{cite web |title=Unión Española, campeón del Torneo de Apertura |url=http://www.lanacion.cl/noticias/deportes/union-espanola-campeon-del-torneo-de-apertura/2005-07-09/220436.html |publisher=[[La Nación (Chile)|La Nación]] |date=9 August 2005 | access-date = 17 August 2015}}</ref>
+
+===Qualification stage===
+====Group standings====
+{{:2005 Torneo Clausura (Chile)|transcludesection=Group A|title=Group A}}
+{{:2005 Torneo Clausura (Chile)|transcludesection=Group B|title=Group B}}
+{{:2005 Torneo Clausura (Chile)|transcludesection=Group C|title=Group C}}
+{{:2005 Torneo Clausura (Chile)|transcludesection=Group D|title=Group D}}
+====Aggregate table====
+{{:2005 Torneo Clausura (Chile)|transcludesection=Aggregate table}}
+'''Repechaje'''
+{{trim|{{#section-h:2005 Torneo Clausura (Chile)|Repechaje}}}}
+===Playoffs===
+{{trim|{{#section-h:2005 Torneo Clausura (Chile)|Playoffs}}}}
+===Season table===
+{{trim|{{#section-h:2005 Torneo Clausura (Chile)|Season table}}}}
+===Promotion playoffs===
+{{trim|{{#section-h:2005 Torneo Clausura (Chile)|Promotion / relegation playoffs}}}}
+
+===Top goalscorers===
+{{trim|{{#section-h:2005 Torneo Clausura (Chile)|Top goalscorers}}}}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesc/chile05.html RSSSF Chile 2005]
+
+{{Primera División de Chile}}
+
+[[Category:2005 Primera División de Chile season|Apertura]]

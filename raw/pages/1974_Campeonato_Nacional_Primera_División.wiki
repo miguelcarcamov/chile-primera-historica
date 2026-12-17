@@ -1,0 +1,569 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol]] 
+|dates=1 September 1974 – 2 February 1975
+|champions=[[Huachipato]] (1st title)
+|relegated=[[Unión San Felipe]]<br />[[Unión La Calera]]
+|matches=306
+|goals=962
+|continental_cup1=[[1975 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Huachipato]]<br />[[Unión Española]]
+|top_goalscorer=[[Julio Crisosto]]<br>(28 goals)
+|biggest_home_win= 
+|biggest_away_win={{nowrap|[[Unión La Calera]] 1–8 [[Club Deportivo Palestino|Palestino]]<br />(2 February 1975)}}
+|highest_attendance=53,880 {{nowrap|[[Colo-Colo]] 2–2 [[Huachipato]]<br />(11 January 1975)}}
+|lowest_attendance=
+|total_attendance=1,366,411
+|average_attendance=4,480
+|prev_season=[[1973 Primera División de Chile|1973]]
+|next_season=[[1975 Primera División de Chile|1975]]
+}}
+
+The '''1974 Campeonato Nacional de Fútbol Profesional''' was the Chilean football top tier's 42nd season. [[Huachipato]] was the tournament's champion, winning their first top-level title, and became the first team from Southern Chile to be national champions.<ref>{{cite web |url =https://www.cdf.cl/cdf/cdf-noticias/a-40-anos-del-primer-titulo-de-huachipato-el-campeon-del-sur/2015-02-02/174501.html |title = A 40 años del primer título de Huachipato, el Campeón del Sur | publisher = [[Canal del Fútbol (Chile)|Canal del Fútbol]] | date = 2 February 2015 | access-date = 29 August 2018}}</ref>
+
+==Standing==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=HUA|name_HUA=[[Huachipato]]
+|team2=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=UES|name_UES=[[Unión Española]]
+|team5=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team6=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team7=GCT|name_GCT=[[Deportes Temuco|Green Cross Temuco]]
+|team8=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team9=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team10=AVI|name_AVI=[[Deportes Aviación|Aviación]]
+|team11=LOT|name_LOT=[[Lota Schwager]]
+|team12=ANT|name_ANT=[[Deportes Antofagasta|Regional Antofagasta]]
+|team13=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team14=LSE|name_LSE=[[Deportes La Serena]]
+|team15=SWA|name_SWA=[[Santiago Wanderers]]
+|team16=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team17=LCA|name_LCA=[[Unión La Calera]]
+|team18=SFE|name_SFE=[[Unión San Felipe]]
+|win_HUA=24|draw_HUA=6|loss_HUA=4|gf_HUA=63|ga_HUA=30
+|win_PAL=21|draw_PAL=10|loss_PAL=3|gf_PAL=74|ga_PAL=41
+|win_COL=21|draw_COL=9|loss_COL=4|gf_COL=78|ga_COL=43
+|win_UES=18|draw_UES=10|loss_UES=6|gf_UES=68|ga_UES=42
+|win_MAG=16|draw_MAG=7|loss_MAG=11|gf_MAG=61|ga_MAG=47
+|win_DCO=13|draw_DCO=10|loss_DCO=11|gf_DCO=47|ga_DCO=45
+|win_GCT=9|draw_GCT=16|loss_GCT=9|gf_GCT=36|ga_GCT=40
+|win_NAV=11|draw_NAV=11|loss_NAV=12|gf_NAV=43|ga_NAV=43
+|win_OHI=11|draw_OHI=10|loss_OHI=13|gf_OHI=44|ga_OHI=45
+|win_AVI=10|draw_AVI=12|loss_AVI=12|gf_AVI=51|ga_AVI=59
+|win_LOT=8|draw_LOT=14|loss_LOT=12|gf_LOT=49|ga_LOT=48
+|win_ANT=11|draw_ANT=8|loss_ANT=15|gf_ANT=45|ga_ANT=64
+|win_UCH=11|draw_UCH=6|loss_UCH=17|gf_UCH=63|ga_UCH=63
+|win_LSE=8|draw_LSE=12|loss_LSE=14|gf_LSE=55|ga_LSE=56
+|win_SWA=9|draw_SWA=10|loss_SWA=15|gf_SWA=55|ga_SWA=61
+|win_RAN=9|draw_RAN=7|loss_RAN=18|gf_RAN=45|ga_RAN=72
+|win_LCA=5|draw_LCA=9|loss_LCA=20|gf_LCA=43|ga_LCA=87
+|win_SFE=4|draw_SFE=7|loss_SFE=23|gf_SFE=42|ga_SFE=76
+
+|col_CQ=#ffd700|text_CQ=Champions & Qualified to the [[1975 Copa Libertadores]]
+|result1=CQ
+|col_Q=#ACE1AF|text_Q=Qualified to the Pre-[[1975 Copa Libertadores|Copa Libertadores]] Liguilla
+|result2=Q|result3=Q|result4=Q|result15=Q
+|col_R=#F08080|text_R=Relegated to [[1975 Segunda División de Chile]]
+|result17=R|result18=R
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1974 champions|<br />[[Huachipato]]|1st}}
+
+==Scores==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANT|team2=AVI|team3=COL|team4=DCO|team5=GCT
+|team6=HUA|team7=LSE|team8=LOT|team9=MAG|team10=NAV
+|team11=OHI|team12=PAL|team13=RAN|team14=SFE|team15=LCA
+|team16=UCH|team17=UES|team18=SWA
+
+|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|match_ANT_AVI=1–1
+|match_ANT_COL=0–1
+|match_ANT_DCO=4–0
+|match_ANT_GCT=1–1
+|match_ANT_HUA=3–2
+|match_ANT_LSE=1–1
+|match_ANT_LOT=2–0
+|match_ANT_MAG=2–1
+|match_ANT_NAV=1–0
+|match_ANT_OHI=1–1
+|match_ANT_PAL=2–2
+|match_ANT_RAN=4–2
+|match_ANT_SFE=2–1
+|match_ANT_LCA=2–2
+|match_ANT_UCH=3–2
+|match_ANT_UES=1–1
+|match_ANT_SWA=2–1
+
+|name_AVI=[[Deportes Aviación|Aviación]]
+|match_AVI_ANT=3–2
+|match_AVI_COL=0–4
+|match_AVI_DCO=1–0
+|match_AVI_GCT=4–1
+|match_AVI_HUA=0–2
+|match_AVI_LSE=4–2
+|match_AVI_LOT=1–1
+|match_AVI_MAG=2–4
+|match_AVI_NAV=2–2
+|match_AVI_OHI=1–0
+|match_AVI_PAL=0–1
+|match_AVI_RAN=5–2
+|match_AVI_SFE=0–0
+|match_AVI_LCA=2–2
+|match_AVI_UCH=2–1
+|match_AVI_UES=1–3
+|match_AVI_SWA=2–2
+
+|name_COL=[[Colo-Colo]]
+|match_COL_ANT=2–1
+|match_COL_AVI=3–1
+|match_COL_DCO=1–1
+|match_COL_GCT=4–0
+|match_COL_HUA=2–2
+|match_COL_LSE=2–1
+|match_COL_LOT=5–2
+|match_COL_MAG=1–0
+|match_COL_NAV=3–1
+|match_COL_OHI=2–0
+|match_COL_PAL=1–1
+|match_COL_RAN=4–3
+|match_COL_SFE=2–1
+|match_COL_LCA=5–2
+|match_COL_UCH=2–1
+|match_COL_UES=1–1
+|match_COL_SWA=6–2
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_ANT=2–1
+|match_DCO_AVI=1–1
+|match_DCO_COL=1–1
+|match_DCO_GCT=2–2
+|match_DCO_HUA=1–2
+|match_DCO_LSE=1–1
+|match_DCO_LOT=1–1
+|match_DCO_MAG=2–1
+|match_DCO_NAV=0–1
+|match_DCO_OHI=1–0
+|match_DCO_PAL=0–2
+|match_DCO_RAN=2–0
+|match_DCO_SFE=2–1
+|match_DCO_LCA=6–0
+|match_DCO_UCH=1–0
+|match_DCO_UES=2–2
+|match_DCO_SWA=2–1
+
+|name_GCT=[[Deportes Temuco|Green Cross T.]]
+|match_GCT_ANT=2–0
+|match_GCT_AVI=1–2
+|match_GCT_COL=1–1
+|match_GCT_DCO=0–0
+|match_GCT_HUA=1–1
+|match_GCT_LSE=1–1
+|match_GCT_LOT=0–0
+|match_GCT_MAG=1–1
+|match_GCT_NAV=1–0
+|match_GCT_OHI=1–1
+|match_GCT_PAL=1–2
+|match_GCT_RAN=1–1
+|match_GCT_SFE=1–0
+|match_GCT_LCA=1–1
+|match_GCT_UCH=0–0
+|match_GCT_UES=0–1
+|match_GCT_SWA=1–0
+
+|name_HUA=[[Huachipato]]
+|match_HUA_ANT=1–0
+|match_HUA_AVI=1–0
+|match_HUA_COL=1–0
+|match_HUA_DCO=3–0
+|match_HUA_GCT=2–1
+|match_HUA_LSE=3–0
+|match_HUA_LOT=0–0
+|match_HUA_MAG=3–1
+|match_HUA_NAV=3–2
+|match_HUA_OHI=1–0
+|match_HUA_PAL=0–0
+|match_HUA_RAN=3–0
+|match_HUA_SFE=3–1
+|match_HUA_LCA=4–1
+|match_HUA_UCH=1–0
+|match_HUA_UES=2–1
+|match_HUA_SWA=3–0
+
+|name_LSE=[[Deportes La Serena|La Serena]]
+|match_LSE_ANT=8–2
+|match_LSE_AVI=0–1
+|match_LSE_COL=1–4
+|match_LSE_DCO=4–2
+|match_LSE_GCT=1–4
+|match_LSE_HUA=0–1
+|match_LSE_LOT=2–0
+|match_LSE_MAG=1–2
+|match_LSE_NAV=1–1
+|match_LSE_OHI=4–4
+|match_LSE_PAL=2–3
+|match_LSE_RAN=3–0
+|match_LSE_SFE=5–1
+|match_LSE_LCA=1–0
+|match_LSE_UCH=1–0
+|match_LSE_UES=1–1
+|match_LSE_SWA=4–1
+
+|name_LOT=[[Lota Schwager|Lota S.]]
+|match_LOT_ANT=0–1
+|match_LOT_AVI=3–1
+|match_LOT_COL=0–1
+|match_LOT_DCO=4–0
+|match_LOT_GCT=1–1
+|match_LOT_HUA=3–0
+|match_LOT_LSE=0–0
+|match_LOT_MAG=2–0
+|match_LOT_NAV=2–2
+|match_LOT_OHI=2–0
+|match_LOT_PAL=0–3
+|match_LOT_RAN=3–0
+|match_LOT_SFE=2–2
+|match_LOT_LCA=5–1
+|match_LOT_UCH=1–2
+|match_LOT_UES=0–0
+|match_LOT_SWA=2–2
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_ANT=4–1
+|match_MAG_AVI=2–2
+|match_MAG_COL=1–1
+|match_MAG_DCO=2–0
+|match_MAG_GCT=0–1
+|match_MAG_HUA=1–2
+|match_MAG_LSE=1–0
+|match_MAG_LOT=2–2
+|match_MAG_NAV=1–0
+|match_MAG_OHI=0–0
+|match_MAG_PAL=3–0
+|match_MAG_RAN=1–2
+|match_MAG_SFE=2–4
+|match_MAG_LCA=3–1
+|match_MAG_UCH=0–1
+|match_MAG_UES=0–3
+|match_MAG_SWA=3–1
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_ANT=4–0
+|match_NAV_AVI=0–0
+|match_NAV_COL=3–1
+|match_NAV_DCO=0–2
+|match_NAV_GCT=2–0
+|match_NAV_HUA=1–2
+|match_NAV_LSE=2–0
+|match_NAV_LOT=2–2
+|match_NAV_MAG=1–5
+|match_NAV_OHI=0–2
+|match_NAV_PAL=0–0
+|match_NAV_RAN=4–3
+|match_NAV_SFE=2–1
+|match_NAV_LCA=3–1
+|match_NAV_UCH=3–2
+|match_NAV_UES=1–0
+|match_NAV_SWA=1–0
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_ANT=3–2
+|match_OHI_AVI=1–0
+|match_OHI_COL=4–2
+|match_OHI_DCO=0–0
+|match_OHI_GCT=2–2
+|match_OHI_HUA=2–2
+|match_OHI_LSE=1–1
+|match_OHI_LOT=1–0
+|match_OHI_MAG=2–0
+|match_OHI_NAV=0–0
+|match_OHI_PAL=0–3
+|match_OHI_RAN=5–0
+|match_OHI_SFE=0–0
+|match_OHI_LCA=2–1
+|match_OHI_UCH=0–3
+|match_OHI_UES=1–2
+|match_OHI_SWA=2–3
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_ANT=1–1
+|match_PAL_AVI=2–1
+|match_PAL_COL=3–5
+|match_PAL_DCO=1–1
+|match_PAL_GCT=3–1
+|match_PAL_HUA=2–1
+|match_PAL_LSE=0–0
+|match_PAL_LOT=1–0
+|match_PAL_MAG=3–3
+|match_PAL_NAV=0–0
+|match_PAL_OHI=5–1
+|match_PAL_RAN=3–0
+|match_PAL_SFE=3–2
+|match_PAL_LCA=2–1
+|match_PAL_UCH=3–2
+|match_PAL_UES=1–2
+|match_PAL_SWA=2–1
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_ANT=3–1
+|match_RAN_AVI=2–2
+|match_RAN_COL=1–1
+|match_RAN_DCO=1–3
+|match_RAN_GCT=2–1
+|match_RAN_HUA=2–2
+|match_RAN_LSE=2–0
+|match_RAN_LOT=1–1
+|match_RAN_MAG=0–2
+|match_RAN_NAV=1–0
+|match_RAN_OHI=2–0
+|match_RAN_PAL=1–2
+|match_RAN_SFE=3–1
+|match_RAN_LCA=1–0
+|match_RAN_UCH=0–0
+|match_RAN_UES=0–2
+|match_RAN_SWA=3–3
+
+|name_SFE=[[Unión San Felipe|San Felipe]]
+|match_SFE_ANT=0–1
+|match_SFE_AVI=5–2
+|match_SFE_COL=2–4
+|match_SFE_DCO=0–3
+|match_SFE_GCT=0–1
+|match_SFE_HUA=0–2
+|match_SFE_LSE=4–1
+|match_SFE_LOT=2–1
+|match_SFE_MAG=2–3
+|match_SFE_NAV=0–0
+|match_SFE_OHI=0–3
+|match_SFE_PAL=2–5
+|match_SFE_RAN=2–3
+|match_SFE_LCA=1–1
+|match_SFE_UCH=0–2
+|match_SFE_UES=2–1
+|match_SFE_SWA=2–2
+
+|name_LCA=[[Unión La Calera|La Calera]]
+|match_LCA_ANT=1–0
+|match_LCA_AVI=2–2
+|match_LCA_COL=2–2
+|match_LCA_DCO=2–4
+|match_LCA_GCT=0–0
+|match_LCA_HUA=1–2
+|match_LCA_LSE=3–3
+|match_LCA_LOT=3–2
+|match_LCA_MAG=2–4
+|match_LCA_NAV=1–0
+|match_LCA_OHI=0–1
+|match_LCA_PAL=1–8
+|match_LCA_RAN=3–2
+|match_LCA_SFE=3–0
+|match_LCA_UCH=0–4
+|match_LCA_UES=1–3
+|match_LCA_SWA=1–4
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_ANT=2–0
+|match_UCH_AVI=3–4
+|match_UCH_COL=1–3
+|match_UCH_DCO=1–4
+|match_UCH_GCT=2–3
+|match_UCH_HUA=1–4
+|match_UCH_LSE=3–3
+|match_UCH_LOT=2–2
+|match_UCH_MAG=2–3
+|match_UCH_NAV=3–2
+|match_UCH_OHI=2–3
+|match_UCH_PAL=2–2
+|match_UCH_RAN=3–2
+|match_UCH_SFE=3–2
+|match_UCH_LCA=7–2
+|match_UCH_UES=1–1
+|match_UCH_SWA=4–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_ANT=3–0
+|match_UES_AVI=2–0
+|match_UES_COL=0–2
+|match_UES_DCO=2–0
+|match_UES_GCT=1–1
+|match_UES_HUA=3–1
+|match_UES_LSE=3–2
+|match_UES_LOT=3–4
+|match_UES_MAG=1–1
+|match_UES_NAV=3–3
+|match_UES_OHI=2–1
+|match_UES_PAL=2–3
+|match_UES_RAN=3–0
+|match_UES_SFE=5–2
+|match_UES_LCA=2–1
+|match_UES_UCH=3–1
+|match_UES_SWA=2–1
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_ANT=6–0
+|match_SWA_AVI=1–1
+|match_SWA_COL=2–1
+|match_SWA_DCO=2–1
+|match_SWA_GCT=1–2
+|match_SWA_HUA=0–1
+|match_SWA_LSE=0–0
+|match_SWA_LOT=4–1
+|match_SWA_MAG=1–2
+|match_SWA_NAV=0–0
+|match_SWA_OHI=2–1
+|match_SWA_PAL=2–4
+|match_SWA_RAN=2–0
+|match_SWA_SFE=1–1
+|match_SWA_LCA=0–0
+|match_SWA_UCH=1–0
+|match_SWA_UES=4–4
+
+|update=complete|source=
+}}
+
+==Top goalscorers==
+{| class="wikitable"
+|-
+! Rank
+! Name
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|CHI}} [[Julio Crisosto]]
+|[[Colo-Colo]]
+|align=center| 28
+|-
+| align=center | 2
+|{{flagicon|ARG}} [[Juan Carlos Sarnari]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align=center| 24
+|-
+| align=center | 3
+|{{flagicon|URY}} [[Carlos Sintas]]
+|[[Huachipato]]
+|align=center| 23
+|-
+| align=center | 4
+|{{flagicon|CHI}} Alberto Hidalgo
+|[[C.D. Palestino|Palestino]]
+|align=center| 20
+|-
+| align=center | 5
+|{{flagicon|CHI}} [[Sergio Ahumada]]
+|[[Unión Española]]
+|align=center| 17
+|-
+|}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =5 February 1975
+|team1 = [[Club Deportivo Palestino|Palestino]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Santiago Wanderers]]
+|goals1 =[[:es:Sergio Ramírez Maulen|Ramírez]] {{goal|61|pen.}} 
+|goals2 ={{goal|37}} [[:es:Jorge Dubanced|Dubanced]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =43,335
+|referee =S. Vásquez
+}}
+{{football box collapsible
+|date =5 February 1975
+|team1 = [[Colo-Colo]]
+|score = 0 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 =
+|goals2 = {{goal|76}} [[:es:Luis Miranda (futbolista)|Miranda]]<br />{{goal|86}} Palacios 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =43,335
+|referee =C. Robles
+}}
+----
+{{football box collapsible
+|date =8 February 1975
+|team1 = [[Unión Española]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Palestino|Palestino]]
+|goals1 =[[Own-goal]] {{goal|33}}
+|goals2 = {{goal|90}} [[:es:Nelson Vásquez|Vásquez]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =25,296
+|referee =J. Silvagno
+}}
+{{football box collapsible
+|date =8 February 1975
+|team1 = [[Colo-Colo]]
+|score = 5 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Santiago Wanderers]]
+|goals1 =[[:es:Luis Araneda Jorquera|Araneda]] {{goal|30}}<br />[[Miguel Ángel Gamboa|Gamboa]] {{goal|23}}, {{goal|44}}, {{goal|73}}<br />[[Julio Crisosto|Crisosto]] {{goal|80}} 
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =25,296
+|referee =R. Hormazábal 
+}}
+----
+{{football box collapsible
+|date =11 February 1975
+|team1 = [[Colo-Colo]]
+|score = 4 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Palestino|Palestino]]
+|goals1 =[[Julio Crisosto|Crisosto]] {{goal|24}}, {{goal|75}}<br />[[Leonardo Véliz|Véliz]] {{goal|51}}<br />[[Francisco Valdés|Valdés]] {{goal|57}}
+|goals2 = {{goal|9}} [[Óscar Fabbiani|Fabbiani]]<br />{{goal|78}} [[:es:Nelson Vásquez|Vásquez]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =35,609 
+|referee =J. Silvagno
+}}
+{{football box collapsible
+|date =11 February 1975
+|team1 = [[Unión Española]]
+|score = 2 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Santiago Wanderers]]
+|goals1 =[[Jorge Spedaletti|Spedaletti]] {{goal|52}}<br />[[:es:Luis Miranda (futbolista)|Miranda]] {{goal|59}}
+|goals2 ={{goal|63}} Mena<br>{{goal|72}} [[:es:Jorge Dubanced|Dubanced]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =35,609 
+|referee =M. Lira
+}}
+
+===Final play-off===
+{{football box collapsible
+|date =13 February 1975
+|team1 = [[Colo-Colo]]
+|score = 1 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 =[[Own-goal]] {{goal|53}}
+|goals2 ={{goal|59}} [[:es:Luis Araneda Jorquera|Araneda]]<br>{{goal|75}} [[Jorge Spedaletti|Spedaletti]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =48,886
+|referee =M. Lira
+}}
+[[Unión Española]] also qualified for the [[1975 Copa Libertadores]]
+
+==See also==
+* [[1974 Copa Chile]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1974 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1974 in South American football leagues|Chile]]
+[[Category:1974 in Chilean football|Prim]]

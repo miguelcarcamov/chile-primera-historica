@@ -1,0 +1,504 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1988
+|dates=9 July 1988 – 15 January 1989
+|champions=[[Cobreloa]] (4th title)
+|relegated=[[Club Universidad de Chile|Universidad de Chile]]<br>[[C.D. Palestino|Palestino]]
+|matches=240
+|goals=601
+|continental_cup1=[[1989 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Cobreloa]]<br>[[Colo-Colo]] (Liguilla winners)
+|top_goalscorer=[[Gustavo De Luca]]<br>[[Juan José Oré]]<br>(18 goals)
+|biggest_home_win= {{nowrap|[[Cobresal]] 7–0 [[Deportes La Serena|D. La Serena]]<br />(13 November)}} 
+|biggest_away_win= 
+|highest_attendance= 71,372 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 3–0 [[Colo-Colo]]<br />(11 January 1989)}} 
+|lowest_attendance=
+|total_attendance=1,632,209
+|average_attendance=6,801
+|prev_season=[[1987 Primera División de Chile|1987]]
+|next_season=[[1989 Primera División de Chile|1989]]
+}}
+The '''1988 Campeonato Nacional''' was Chilean football league top tier's 56th season. [[Cobreloa]] was the tournament's champion, winning its fourth title.<ref>{{cite web |url = http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201988/Campeonato%201988.html | title = Campeonato Nacional 1988 | publisher = Solofutbol.cl | access-date = 1 September 2018}}</ref>
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=QR
+|winpoints=2
+
+|team1=CLO|name_CLO=[[Cobreloa]]
+|team2=CSA|name_CSA=[[Cobresal]]
+|team3=DIQ|name_DIQ=[[Deportes Iquique]]
+|team4=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team5=DLS|name_DLS=[[Deportes La Serena]]
+|team6=COL|name_COL=[[Colo-Colo]]
+|team7=FVI|name_FVI=[[C.D. Arturo Fernández Vial|Fernández Vial]]
+|team8=HUA|name_HUA=[[Huachipato]]
+|team9=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team10=DVA|name_DVA=[[Deportes Valdivia]]
+|team11=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team12=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team13=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team14=UES|name_UES=[[Unión Española]]
+|team15=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team16=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|win_CLO=17|draw_CLO=6|loss_CLO=7|gf_CLO=47|ga_CLO=27
+|win_CSA=14|draw_CSA=9|loss_CSA=7|gf_CSA=51|ga_CSA=30
+|win_DIQ=13|draw_DIQ=8|loss_DIQ=9|gf_DIQ=46|ga_DIQ=35
+|win_UCA=14|draw_UCA=5|loss_UCA=11|gf_UCA=41|ga_UCA=35
+|win_DLS=10|draw_DLS=12|loss_DLS=8|gf_DLS=37|ga_DLS=41
+|win_COL=11|draw_COL=9|loss_COL=10|gf_COL=31|ga_COL=30
+|win_FVI=10|draw_FVI=10|loss_FVI=10|gf_FVI=38|ga_FVI=42
+|win_HUA=8|draw_HUA=13|loss_HUA=9|gf_HUA=37|ga_HUA=32
+|win_DCO=11|draw_DCO=7|loss_DCO=12|gf_DCO=30|ga_DCO=32
+|win_DVA=10|draw_DVA=8|loss_DVA=12|gf_DVA=40|ga_DVA=46
+|win_EVE=10|draw_EVE=8|loss_EVE=12|gf_EVE=32|ga_EVE=39
+|win_NAV=9|draw_NAV=9|loss_NAV=12|gf_NAV=39|ga_NAV=45
+|win_OHI=10|draw_OHI=6|loss_OHI=14|gf_OHI=36|ga_OHI=43
+|win_UES=9|draw_UES=8|loss_UES=13|gf_UES=34|ga_UES=41
+|win_UCH=7|draw_UCH=12|loss_UCH=11|gf_UCH=26|ga_UCH=34
+|win_PAL=8|draw_PAL=8|loss_PAL=14|gf_PAL=36|ga_PAL=49
+
+|col_C=#ffd700|text_C=Champions; Qualified to [[1988 Copa Libertadores]]
+|result1=C
+|col_LPCL=#D0F0C0|text_LPCL=Qualified to Liguilla Pre-Copa Libertadores
+|result3=LPCL|result4=LPCL|result5=LPCL|result6=LPCL
+|col_RP=#FFCCCC|text_RP= Promotion/relegation Liguilla
+|result13=RP
+|col_R=#F8A6A6|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R
+|update=complete|source=
+}}</onlyinclude>
+
+{{winners||[[Primera División de Chile|Campeonato Nacional]]<br />1988 champions|[[Cobreloa]]|4th}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CLO|team2=CSA|team3=COL|team4=DCO|team5=EVE
+|team6=FVI|team7=HUA|team8=DIQ|team9=DLS|team10=NAV
+|team11=OHI|team12=PAL|team13=UES|team14=UCA|team15=UCH
+|team16=DVA
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_CSA=2–1
+|match_CLO_COL=1–0
+|match_CLO_DCO=3–0
+|match_CLO_EVE=1–0
+|match_CLO_FVI=5–1
+|match_CLO_HUA=2–1
+|match_CLO_DIQ=3–3
+|match_CLO_DLS=2–0
+|match_CLO_NAV=2–0
+|match_CLO_OHI=5–1
+|match_CLO_PAL=3–0
+|match_CLO_UES=2–0
+|match_CLO_UCA=2–1
+|match_CLO_UCH=1–0
+|match_CLO_DVA=2–1
+
+|name_CSA=[[Cobresal]]
+|match_CSA_CLO=1–0
+|match_CSA_COL=2–1
+|match_CSA_DCO=1–1
+|match_CSA_EVE=2–0
+|match_CSA_FVI=3–4
+|match_CSA_HUA=2–2
+|match_CSA_DIQ=2–1
+|match_CSA_DLS=7–0
+|match_CSA_NAV=1–0
+|match_CSA_OHI=2–0
+|match_CSA_PAL=5–0
+|match_CSA_UES=0–1
+|match_CSA_UCA=3–1
+|match_CSA_UCH=5–0
+|match_CSA_DVA=2–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_CLO=0–2
+|match_COL_CSA=2–0
+|match_COL_DCO=2–1
+|match_COL_EVE=1–1
+|match_COL_FVI=2–0
+|match_COL_HUA=2–1
+|match_COL_DIQ=1–0
+|match_COL_DLS=3–1
+|match_COL_NAV=2–3
+|match_COL_OHI=0–4
+|match_COL_PAL=1–2
+|match_COL_UES=2–2
+|match_COL_UCA=0–0
+|match_COL_UCH=1–0
+|match_COL_DVA=0–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_CLO=0–0
+|match_DCO_CSA=0–0
+|match_DCO_COL=1–0
+|match_DCO_EVE=3–0
+|match_DCO_FVI=0–0
+|match_DCO_HUA=0–0
+|match_DCO_DIQ=3–0
+|match_DCO_DLS=3–0
+|match_DCO_NAV=1–0
+|match_DCO_OHI=1–2
+|match_DCO_PAL=0–4
+|match_DCO_UES=2–0
+|match_DCO_UCA=2–0
+|match_DCO_UCH=1–1
+|match_DCO_DVA=1–2
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_CLO=2–0
+|match_EVE_CSA=2–0
+|match_EVE_COL=0–2
+|match_EVE_DCO=3–0
+|match_EVE_FVI=0–0
+|match_EVE_HUA=0–0
+|match_EVE_DIQ=1–0
+|match_EVE_DLS=1–3
+|match_EVE_NAV=2–0
+|match_EVE_OHI=0–2
+|match_EVE_PAL=3–1
+|match_EVE_UES=1–0
+|match_EVE_UCA=0–2
+|match_EVE_UCH=1–0
+|match_EVE_DVA=1–2
+
+|name_FVI=[[C.D. Arturo Fernández Vial|F. Vial]]
+|match_FVI_CLO=0–0
+|match_FVI_CSA=2–2
+|match_FVI_COL=2–1
+|match_FVI_DCO=0–0
+|match_FVI_EVE=2–0
+|match_FVI_HUA=2–3
+|match_FVI_DIQ=1–2
+|match_FVI_DLS=0–0
+|match_FVI_NAV=4–0
+|match_FVI_OHI=2–2
+|match_FVI_PAL=2–0
+|match_FVI_UES=3–0
+|match_FVI_UCA=1–3
+|match_FVI_UCH=2–1
+|match_FVI_DVA=4–1
+
+|name_HUA=[[Huachipato]]
+|match_HUA_CLO=3–0
+|match_HUA_CSA=1–1
+|match_HUA_COL=0–0
+|match_HUA_DCO=0–1
+|match_HUA_EVE=4–1
+|match_HUA_FVI=0–0
+|match_HUA_DIQ=1–1
+|match_HUA_DLS=2–2
+|match_HUA_NAV=0–0
+|match_HUA_OHI=1–3
+|match_HUA_PAL=1–0
+|match_HUA_UES=3–1
+|match_HUA_UCA=1–0
+|match_HUA_UCH=0–1
+|match_HUA_DVA=5–1
+
+|name_DIQ=[[Deportes Iquique|Iquique]]
+|match_DIQ_CLO=2–0
+|match_DIQ_CSA=0–0
+|match_DIQ_COL=1–1
+|match_DIQ_DCO=1–0
+|match_DIQ_EVE=4–2
+|match_DIQ_FVI=4–0
+|match_DIQ_HUA=2–1
+|match_DIQ_DLS=2–1
+|match_DIQ_NAV=1–1
+|match_DIQ_OHI=3–0
+|match_DIQ_PAL=5–0
+|match_DIQ_UES=0–2
+|match_DIQ_UCA=2–1
+|match_DIQ_UCH=0–0
+|match_DIQ_DVA=0–1
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_CLO=1–1
+|match_DLS_CSA=2–2
+|match_DLS_COL=0–0
+|match_DLS_DCO=2–0
+|match_DLS_EVE=0–0
+|match_DLS_FVI=2–0
+|match_DLS_HUA=1–1
+|match_DLS_DIQ=1–0
+|match_DLS_NAV=1–2
+|match_DLS_OHI=1–0
+|match_DLS_PAL=0–0
+|match_DLS_UES=2–0
+|match_DLS_UCA=1–2
+|match_DLS_UCH=3–2
+|match_DLS_DVA=4–4
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_CLO=3–2
+|match_NAV_CSA=2–1
+|match_NAV_COL=0–2
+|match_NAV_DCO=0–1
+|match_NAV_EVE=1–1
+|match_NAV_FVI=2–1
+|match_NAV_HUA=4–2
+|match_NAV_DIQ=1–2
+|match_NAV_DLS=0–0
+|match_NAV_OHI=1–1
+|match_NAV_PAL=3–5
+|match_NAV_UES=3–2
+|match_NAV_UCA=1–1
+|match_NAV_UCH=0–0
+|match_NAV_DVA=5–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_CLO=1–0
+|match_OHI_CSA=0–1
+|match_OHI_COL=1–0
+|match_OHI_DCO=2–1
+|match_OHI_EVE=1–1
+|match_OHI_FVI=1–2
+|match_OHI_HUA=0–0
+|match_OHI_DIQ=1–2
+|match_OHI_DLS=1–1
+|match_OHI_NAV=0–2
+|match_OHI_PAL=1–2
+|match_OHI_UES=0–1
+|match_OHI_UCA=3–1
+|match_OHI_UCH=2–1
+|match_OHI_DVA=2–1
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_CLO=1–2
+|match_PAL_CSA=1–1
+|match_PAL_COL=0–2
+|match_PAL_DCO=0–1
+|match_PAL_EVE=1–2
+|match_PAL_FVI=0–1
+|match_PAL_HUA=0–0
+|match_PAL_DIQ=4–2
+|match_PAL_DLS=3–3
+|match_PAL_NAV=1–1
+|match_PAL_OHI=2–1
+|match_PAL_UES=2–0
+|match_PAL_UCA=0–1
+|match_PAL_UCH=0–0
+|match_PAL_DVA=3–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_CLO=0–2
+|match_UES_CSA=0–1
+|match_UES_COL=2–2
+|match_UES_DCO=3–1
+|match_UES_EVE=2–2
+|match_UES_FVI=1–1
+|match_UES_HUA=1–0
+|match_UES_DIQ=1–2
+|match_UES_DLS=2–3
+|match_UES_NAV=1–1
+|match_UES_OHI=2–0
+|match_UES_PAL=1–1
+|match_UES_UCA=1–2
+|match_UES_UCH=1–0
+|match_UES_DVA=3–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_CLO=4–2
+|match_UCA_CSA=0–1
+|match_UCA_COL=0–0
+|match_UCA_DCO=3–2
+|match_UCA_EVE=4–1
+|match_UCA_FVI=3–0
+|match_UCA_HUA=2–0
+|match_UCA_DIQ=0–0
+|match_UCA_DLS=0–1
+|match_UCA_NAV=2–1
+|match_UCA_OHI=2–0
+|match_UCA_PAL=3–2
+|match_UCA_UES=1–3
+|match_UCA_UCH=0–0
+|match_UCA_DVA=1–2
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_CLO=0–0
+|match_UCH_CSA=2–2
+|match_UCH_COL=3–0
+|match_UCH_DCO=2–1
+|match_UCH_EVE=0–3
+|match_UCH_FVI=1–1
+|match_UCH_HUA=1–1
+|match_UCH_DIQ=3–2
+|match_UCH_DLS=0–1
+|match_UCH_NAV=2–1
+|match_UCH_OHI=3–2
+|match_UCH_PAL=1–1
+|match_UCH_UES=1–1
+|match_UCH_UCA=0–1
+|match_UCH_DVA=0–0
+
+|name_DVA=[[Deportes Valdivia|Valdivia]]
+|match_DVA_CLO=0–0
+|match_DVA_CSA=3–0
+|match_DVA_COL=0–1
+|match_DVA_DCO=1–2
+|match_DVA_EVE=1–1
+|match_DVA_FVI=3–0
+|match_DVA_HUA=1–3
+|match_DVA_DIQ=2–2
+|match_DVA_DLS=1–0
+|match_DVA_NAV=3–1
+|match_DVA_OHI=2–2
+|match_DVA_PAL=1–0
+|match_DVA_UES=0–0
+|match_DVA_UCA=3–0
+|match_DVA_UCH=0–1
+
+|update=complete|source=
+}}
+== Topscorers ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[Gustavo De Luca]]||[[Deportes La Serena]]||18
+|-
+||{{flagicon|PER}} [[Juan José Oré]]||[[Deportes Iquique]]||18
+|}
+
+==Liguilla Pre-Copa Libertadores==
+=== Semifinals ===
+{{football box collapsible
+|date = 18 January 1989
+|team1 = [[Deportes La Serena]]
+|score = 1 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Colo-Colo]]
+|goals1 =Fré {{goal|73}}
+|goals2 =[[Marcelo Barticciotto|Barticciotto]] {{goal|14}}, {{goal|83}}
+|stadium =[[Estadio La Portada]], [[La Serena, Chile|La Serena]] 
+|attendance =12,156
+|referee = S. Vásquez
+}}
+{{football box collapsible
+|date = 18 January 1989
+|team1 = [[Deportes Iquique]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =[[Guillermo Carreño|Carreño]] {{goal|13}}
+|goals2 =
+|stadium =[[:es:Estadio Municipal de Cavancha|Estadio Municipal]], [[Iquique]]
+|attendance =9,430
+|referee =C. Robles M. 	  
+}}
+{{football box collapsible
+|date = 21 January 1989
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Iquique]]
+|goals1 =[[Juvenal Olmos|Olmos]] {{goal|9}}<br>[[Patricio Mardones|Mardones]] {{goal|17}}<br>C. Soto {{goal|41}}
+|goals2 =E. Díaz {{goal|76}}  
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =29,308 
+|referee =S. Vásquez
+}}
+<small>[[Deportes Iquique]] qualified for the final due to its better League head-to-head results (2-1 & 0-0)</small>
+{{football box collapsible
+|date = 21 January 1989
+|team1 = [[Colo-Colo]]
+|score = 0 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes La Serena]]
+|goals1 =
+|goals2 =[[Gustavo De Luca|De Luca]] {{goal|70}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =29,308 
+|referee =E. Marín
+}}
+<small>[[Colo-Colo]] qualified for the final due to its better League head-to-head results (3-1 & 0-0)</small>
+=== Final ===
+{{football box collapsible
+|date = 25 January 1989
+|team1 = [[Colo-Colo]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Iquique]]
+|goals1 =[[Jaime Pizarro|Pizarro]] {{goal|16}}<br>[[:es:Arturo Jáuregui Peña|Jáuregui]] {{goal|35}}
+|goals2 = Russo {{goal|51}} 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =20,287 
+|referee =E. Marín
+}}
+[[Colo-Colo]] qualified for the [[1989 Copa Libertadores]]
+
+==Promotion/relegation Liguilla==
+{{football box collapsible
+|date =18 January 1989
+|team1 = [[Deportes Temuco]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[San Marcos de Arica|Deportes Arica]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Elías Figueroa Brander|Estadio Municipal]], [[Valparaíso]]
+|attendance =1,085
+|referee =S. Imperatore
+}}
+{{football box collapsible
+|date =21 January 1989
+|team1 = [[O'Higgins F.C.|O'Higgins]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Temuco]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Elías Figueroa Brander|Estadio Municipal]], [[Valparaíso]]
+|attendance =3,871
+|referee =J. Massardo
+}}
+{{football box collapsible
+|date =28 January 1989
+|team1 = [[O'Higgins F.C.|O'Higgins]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[San Marcos de Arica|Deportes Arica]]
+|goals1 = 
+|goals2 = 
+|stadium =[[Estadio Elías Figueroa Brander|Estadio Municipal]], [[Valparaíso]]
+|attendance =4,708
+|referee =S. Imperatore
+}}
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team2=ARI|name_ARI=[[San Marcos de Arica|Deportes Arica]]
+|team3=TEM|name_TEM=[[Deportes Temuco]]
+|win_OHI=2|draw_OHI=0|loss_OHI=0|gf_OHI=4|ga_OHI=1
+|win_ARI=0|draw_ARI=1|loss_ARI=1|gf_ARI=1|ga_ARI=2
+|win_TEM=0|draw_TEM=1|loss_TEM=1|gf_TEM=0|ga_TEM=2
+
+|col_PD=#ACE1AF|text_PD=Remains in [[Primera División de Chile|Primera División]]
+|result1=PD
+|col_SD=#F8A6A6|text_SD=Remains in [[Primera B (Chile)|Segunda División]]
+|result2=SD|result3=SD
+|update=complete|source=[https://www.rsssf.org/tablesc/chile88.html rsssf.com]
+}}
+
+== See also ==
+* [[1988 Copa Digeder]]
+
+==References==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile88.html RSSSF Chile 1988]
+
+{{Primera División de Chile}}
+{{DEFAULTSORT:1988 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1988 in South American football leagues|Chile]]
+[[Category:1988 in Chilean football|Primera]]

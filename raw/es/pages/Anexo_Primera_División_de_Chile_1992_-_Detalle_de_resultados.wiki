@@ -1,0 +1,3287 @@
+En este anexo se detallan los partidos del torneo de la [[Primera División de Chile 1992]], detallados para cada una de las 30 fechas de la primera y segunda rueda.
+
+== Detalles de partidos ==
+=== Primera rueda ===
+==== Fecha 1 ====
+{{Partido
+|fecha         = {{fecha|30|5|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = [[Clásico de colonias|2:2]]''' (1:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Jorge Dely Valdés|Dely Valdés]] {{gol|23||55|pen.}}
+|golesvisita   = {{gol|16||51}} [[Severino Vasconcelos|Vasconcelos]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.516
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|5|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:1''' (0:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|golesvisita   ={{gol|18}} [[José Horacio Lugo|Lugo]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 3.246
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|5|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Nelson Enríquez|Enríquez]] {{gol|19}}
+|golesvisita   = {{gol|32}} [[Rogelio Delgado|Delgado]] <br />{{gol|63}} [[José Díaz Meza|Díaz]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 15.062
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|5|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:1''' (0:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|golesvisita   = {{gol|33}} [[Álvaro Vergara|A. Vergara]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 6.038
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|5|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = [[Clásico Colo-Colo - Cobreloa|4:2]]''' (3:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Claudio Borghi|Borghi]] {{gol|18|pen.|27}}<br />[[Jaime Pizarro|Pizarro]] {{gol|34}}<br />[[Aníbal González Espinoza|González]] {{gol|49}}
+|golesvisita   = {{gol|67}} [[Jaime Vera Rodríguez|Vera]]<br />{{gol|73}} [[Marcelo Miranda Díaz|Miranda]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 26.323
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|5|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 3:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Mario Pérez Miranda|M. Pérez]] {{gol|60|pen.}}<br />J. Pérez {{gol|81}}<br />[[Fernando Vergara|F. Vergara]] {{gol|83}}
+|golesvisita   = {{gol|62}} [[Cristián Olguín Acuña|Olguín]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 1.424
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|5|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Gustavo Poirrier|Poirrier]] {{gol|27|pen.}}
+|golesvisita   = {{gol|29}} [[Luis Zambrano Arce|Zambrano]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.046
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|6|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:4''' (0:2)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Nelson Lizana|Lizana]] {{gol|87|pen.}}
+|golesvisita   = {{gol|19||51}} [[Luis Pérez Ramírez|Pérez]]<br />{{gol|31}} [[Juan Carlos Almada|Almada]]<br />{{gol|84}} [[Daniel López Rojas|López]] 
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.536
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+
+==== Fecha 2 ====
+{{Partido
+|fecha         = {{fecha|7|6|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]] {{gol|54|pen.}}<br />[[Juan Covarrubias|Covarrubias]] {{gol|90}}
+|golesvisita   = {{gol|38}} [[Severino Vasconcelos|Vasconcelos]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 5.015
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|6|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Álvaro Vergara|A. Vergara]] {{gol|22}}
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.849
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|6|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|84}} [[Mario Lucca|Lucca]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.877
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|6|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = [[Clásico Penquista|0:0]]
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 18.194
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|6|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Luis Zambrano Arce|Zambrano]] {{gol|63}}
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 18.194
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|6|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = Araya {{gol|47}}
+|golesvisita   = {{gol|44}} [[José Enrique Peña|Peña]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 1.866
+|refe          = Luis Navarrete
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|6|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Ariel Beltramo|Beltramo]] {{gol|80}}<br />[[Claudio Leonardo Rodríguez|Rodríguez]] {{gol|85}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 8.146
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|6|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Rodrigo Gómez (futbolista chileno)|R. Gómez]] {{gol|23}}<br />[[Juan Carlos Almada|Almada]]  {{gol|85}}
+|golesvisita   = {{gol|89}} [[Alberto Valenzuela Lavados|Valenzuela]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 9.156
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 3 ====
+{{Partido
+|fecha         = {{fecha|13|6|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Alejandro Bernal Gutiérrez|Bernal]] {{gol|22}}<br />[[Marcelo Vega|Vega]] {{gol|85}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.270
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|6|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:2''' (3:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Aníbal González Espinoza|A. González]] {{gol|30||44}}<br />[[Jaime Muñoz Zúñiga|Muñoz]] {{gol|37|a.g.}}
+|golesvisita   = {{gol|32}} [[Pedro González Vera|P. González]]<br />{{gol|68}} [[Cristián Olguín Acuña|Olguín]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 11.094
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|6|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|golesvisita   = {{gol|75}} [[Eric Lecaros|Lecaros]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 3.526
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|6|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Danilo Chacón|Chacón]] {{gol|53}}<br />[[Leonel Herrera Silva|Herrera]] {{gol|61}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 6.976
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|6|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 1.778
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|6|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|90}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.925
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|6|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 3.825
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|6|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 6.365
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+
+==== Fecha 4 ====
+{{Partido
+|fecha         = {{fecha|21|6|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 0:0
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 6.788
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|6|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 4:1''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Cristián Olguín Acuña|Olguín]] {{gol|33}}<br />[[Juan Carreño López|Carreño]] {{gol|55||79}}<br />[[Pedro González Vera|González]] {{gol|74|pen.}}
+|golesvisita   = {{gol|70|pen.}} [[Juan Alvariño|Alvariño]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 1.821
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|6|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Edgardo Arasa|Arasa]] {{gol|59}}<br />[[Nelson Enríquez|Enríquez]] {{gol|87}}
+|golesvisita   = {{gol|6}} [[Marcelo Vega|Vega]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.980
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|6|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Eduardo Cofré|Cofré]] {{gol|90}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 11.162
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|6|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:1''' (1:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Jorge Contreras Lira|J. Contreras]] {{gol|24|pen.|72|pen.}}
+|golesvisita   = {{gol|40}} [[Carlos María Morales Maeso|Morales]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 7.454
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|6|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:2''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Miguel Ardiman|Ardiman]] {{gol|59}}
+|golesvisita   = {{gol|69}} [[Christian Bravo Franke|Bravo]]<br />{{gol|75}} [[Erick Guerrero|Guerrero]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.218
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|6|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 1:4''' (1:2)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Alberto Cisternas|Cisternas]] {{gol|11}}
+|golesvisita   = {{gol|11}} [[Gabriel Mendoza|Mendoza]]<br />{{gol|24}} [[Aníbal González Espinoza|González]]<br />{{gol|71}} [[Marcelo Barticciotto|Barticciotto]]<br />{{gol|90}} [[Hugo Rubio|Rubio]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 11.879
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|6|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 2:2''' (0:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Ricardo Moya|Moya]] {{gol|68}}<br />[[Mario Pérez Miranda|M. Pérez]] {{gol|90}}
+|golesvisita   = {{gol|15||53}} [[Jaime Vera Rodríguez|Vera]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 11.879
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+
+==== Fecha 5 ====
+{{Partido
+|fecha         = {{fecha|4|7|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[José Luis Sierra Pando|Sierra]] {{gol|15}}<br />[[Juan Castillo Balcázar|Castillo]] {{gol|73}}
+|golesvisita   = {{gol|75|pen.}} [[Sandro Navarrete|Navarrete]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.769
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|7|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Marco Antonio Figueroa|Figueroa]] {{gol|19}}
+|golesvisita   = {{gol|36}} [[Cristián Olguín Acuña|Olguín]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 5.148
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|7|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Gerardo Villalba|Villalba]] {{gol|56}}<br />[[Christian Bravo Franke|Bravo]] {{gol|82}}
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.470
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|7|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|87|pen.}}
+|golesvisita   = {{gol|33}} [[Guillermo Carreño|Carreño]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 3.550
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|7|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = [[Clásico Colo-Colo - Universidad Católica|4:2]]''' (2:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Aníbal González Espinoza|González]] {{gol|14||70}}<br />[[Héctor Adomaitis|Adomaitis]] {{gol|34}}<br />[[Gabriel Mendoza|Mendoza]] {{gol|59}}
+|golesvisita   = {{gol|42|pen.}} [[Jorge Contreras Lira|J. Contreras]]<br />{{gol|79}} [[Rodrigo Barrera|Barrera]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 27.801
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|7|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[José Luis Sepúlveda|Sepúlveda]] {{gol|62||70}}
+|golesvisita   = {{gol|46}} [[José Horacio Lugo|Lugo]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.035
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|7|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 0:0
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.012
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|7|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|15||53|pen.}}
+|golesvisita   = {{gol|60}} [[Cristián Romero|Romero]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 22.583
+|refe          = Gastón Castro
+|reporte       = 
+}}
+
+==== Fecha 6 ====
+{{Partido
+|fecha         = {{fecha|11|7|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 4:1''' (2:1)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Pedro González Vera|González]] {{gol|25}}<br />[[Patricio Marzán|Marzán]] {{gol|30}}<br />[[Cristián Olguín Acuña|Olguín]] {{gol|82}}<br />[[Fernando Pérez Varela|Pérez]] {{gol|89}}
+|golesvisita   = {{gol|16}} [[Wilson Núñez (futbolista uruguayo)|Núñez]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 6.651
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|7|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 6.651
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|7|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 4:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Claudio Álvarez|Álvarez]] {{gol|60||84}}<br />[[Nelson Pizarro Donoso|Pizarro]] {{gol|62||80}}
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.722
+|refe          = Luis Navarrete
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|7|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Carlos Rojas Espinal|C. Rojas]] {{gol|63||76}}
+|golesvisita   = {{gol|15}} [[Luis Riquelme Bustos|Riquelme]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.062
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|7|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 3:2''' (2:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Luis Pérez Ramírez|Pérez]] {{gol|14||34}}<br />[[Andrés Romero Samaniego|Romero]] {{gol|90}}
+|golesvisita   = {{gol|38}} [[Marcelo Corrales|Corrales]]<br />{{gol|73}} [[Ariel Bravo|Bravo]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.192
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|7|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = [[Clásico del fútbol chileno|2:0]]''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Eduardo Cofré|Cofré]] {{gol|36||63}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 65.228
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|7|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Guillermo Carreño|Carreño]] {{gol|21}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|54}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.187
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|7|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 2:4''' (1:2)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = Barraza {{gol|11|pen.}}<br />[[Walter Pajón|Pajón]] {{gol|54}}
+|golesvisita   = {{gol|8}} [[Ramón Pérez Araya|Pérez]]<br />{{gol|18}} [[Marco Antonio Figueroa|Figueroa]]<br />{{gol|71||81}} [[Juan Covarrubias|Covarrubias]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.804
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+
+==== Fecha 7 ====
+{{Partido
+|fecha         = {{fecha|18|7|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:2''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|25}}
+|golesvisita   = {{gol|70|pen.}} [[Nelson Lizana|Lizana]]<br />{{gol|88}} [[Gerardo Villalba|Villalba]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 2.879
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|7|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|24}}<br />[[Jorge Dely Valdés|Dely Valdés]] {{gol|53||58}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.806
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|7|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Ramón Pérez Araya|Pérez]] {{gol|38|pen.}}
+|golesvisita   = {{gol|47}} [[Juan Carlos Almada|Almada]]  
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 6.523
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|7|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 20.705
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|7|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Aníbal González Espinoza|A. González]] {{gol|18}}<br />[[Rubén Martínez Núñez|Martínez]] {{gol|33}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 30.994
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|7|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 3:1''' (2:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Marcelo Caro|Caro]] {{gol|4}}<br />[[Oscar Quagliata|Quagliatta]] {{gol|39|pen.}}<br />Pérez {{gol|65}}
+|golesvisita   = {{gol|69|pen.}} Barraza
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 2.658
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|7|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Mario Pérez Miranda|M. Pérez M.]] {{gol|55|pen.}}
+|golesvisita   = {{gol|78|pen.}} [[Héctor Francino|Francino]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.198
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|7|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|56||69}}
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 7.463
+|refe          = 
+|reporte       = 
+}}
+
+==== Fecha 8 ====
+{{Partido
+|fecha         = {{fecha|26|7|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 4:0''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Mario Véner|Véner]] {{gol|28}}<br />[[Florencio Villalba|Villalba]] {{gol|57}}<br />[[Álvaro Vergara|A. Vergara]] {{gol|74}}<br />[[Félix Darío León|F. León]] {{gol|82}}
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.252
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|7|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Claudio Álvarez|Álvarez]] {{gol|29}}
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 3.165
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|7|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Martín Gálvez Asún|Gálvez]] {{gol|34}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 3.007
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|7|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:2''' (1:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Héctor Francino|Francino]] {{gol|2}}<br />[[Mario Salas|Salas]] {{gol|90}}
+|golesvisita   = {{gol|43|pen.}} [[Carlos María Morales Maeso|Morales]]<br />{{gol|78}} [[Marcelo Fracchia|Fracchia]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.156
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|7|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 6:0''' (2:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Juan Carlos Almada|Almada]]  {{gol|31||34}}<br />[[Mario Lepe|Lepe]] {{gol|49}}<br />[[Rodrigo Barrera|Barrera]] {{gol|78}}<br />[[Leonel Contreras|L. Contreras]] {{gol|83}}<br />[[José Saturnino Cardozo|Cardozo]] {{gol|89}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 7.571
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|7|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    =  24.352
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|7|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 3:2''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = Barraza {{gol|40}}<br />[[José Horacio Lugo|Lugo]] {{gol|60}}<br />[[Nelson Sandoval|Sandoval]] {{gol|75}}
+|golesvisita   = {{gol|74||85}} [[Juan Carreño López|Carreño]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.008
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|7|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Francisco Ugarte Hidalgo|Ugarte]] {{gol|84}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 15.703
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 9 ====
+{{Partido
+|fecha         = {{fecha|1|8|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:2''' (2:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Mario Lucca|Lucca]] {{gol|13}}<br />[[Jorge Dely Valdés|Dely Valdés]]  {{gol|34|pen.}}<br />[[Marcelo Vega|Vega]] {{gol|47}}
+|golesvisita   = {{gol|45}} [[Mauricio Pozo|Pozo]]<br />{{gol|87|pen.}} [[Eduardo Ovalle|Ovalle]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.203
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|8|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Carlos Alcídes González|C. González]] {{gol|73||89}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 7.697
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|8|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Juan Carreño López|Carreño]] {{gol|17}}<br />[[Roberto Corro|Corro]] {{gol|76}}
+|golesvisita   = {{gol|64}} [[Juan Carlos Almada|Almada]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 5.493
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|8|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Aníbal González Espinoza|A. González]] {{gol|16}}<br />[[Rubén Martínez Núñez|Martínez]] {{gol|88}}<br />Rubio {{gol|89}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 24.254
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|8|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|29}}
+|golesvisita   = {{gol|10}} [[Guillermo Carreño|Carreño]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.145
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|8|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 1:1''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Ángel Bustos|Bustos]] {{gol|55}}
+|golesvisita   = {{gol|76}} [[Leonel Herrera Silva|Herrera]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 8.037
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|8|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 2:2''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Roberto Rosales Álvarez|Rosales]] {{gol|67}}<br />[[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|81}}
+|golesvisita   = {{gol|39}} [[Víctor Hugo Castañeda|V. H. Castañeda]]<br />{{gol|62}} [[Fabián Guevara|Guevara]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 8.037
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|8|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:3''' (0:3)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Sergio Marchant|Marchant]] {{gol|51}}<br />[[Carlos María Morales Maeso|Morales]] {{gol|77}}
+|golesvisita   = {{gol|3}} [[Gerardo Villalba|Villalba]]<br />{{gol|29}} [[Nelson Pizarro Donoso|Pizarro]]<br />{{gol|39}} [[Claudio Álvarez|Álvarez]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 10.007
+|refe          = Javier Campos
+|reporte       = 
+}}
+
+==== Fecha 10 ====
+{{Partido
+|fecha         = {{fecha|6|8|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Pedro Reyes (futbolista)|Reyes]] {{gol|5}}<br />[[Óscar Lee-Chong|Lee-Chong]] {{gol|49}}<br />[[Mario Véner|Véner]] {{gol|57}}
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.051
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|8|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 2:2''' (1:2)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Claudio Álvarez|Álvarez]] {{gol|11}}<br />[[Christian Bravo Franke|Bravo]] {{gol|86}}
+|golesvisita   = {{gol|2}} [[Claudio Borghi|Borghi]]<br />{{gol|42}} [[Jaime Pizarro|Pizarro]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 7.477
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|8|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|25}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 
+|refe          = 
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|8|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 10.329
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|8|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Jorge Contreras Lira|J. Contreras]] {{gol|15}}<br />[[Luis Pérez Ramírez|Pérez]] {{gol|18}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.998
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|8|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 1:3''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Ángel Bustos|Bustos]] {{gol|75}}
+|golesvisita   = {{gol|24}} [[Cristián Montecinos|Montecinos]]<br />{{gol|57}} [[Jorge Dely Valdés|Dely Valdés]]<br />{{gol|87}} [[Juan Castillo Balcázar|Castillo]] 
+|estadio       = [[Estadio El Morro|El Morro]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 935
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|8|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 6.680
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|8|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 3:2''' (1:2)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Héctor Francino|Francino]] {{gol|4}}<br />[[Juan Salinas|Salinas]] {{gol|50}}<br />Herrera {{gol|73}}
+|golesvisita   = {{gol|26}} [[Hugo Bravo|H. Bravo]]<br />{{gol|36}} [[Marco Fajre|Fajre]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.768
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+
+==== Fecha 11 ====
+{{Partido
+|fecha         = {{fecha|9|8|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Norberto Retamar|Retamar]] {{gol|38}}
+|golesvisita   = {{gol|75}} [[Nelson Enríquez|Enríquez]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 5.913
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|8|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = Araya {{gol|87}}
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 4.668
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|8|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Hugo Bravo|H. Bravo]] {{gol|12||77}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.369
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|8|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|39}}
+|golesvisita   = {{gol|74}} [[Andrés Romero Samaniego|Romero]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 9.418
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|8|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[George Biehl|Biehl]] {{gol|89}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 20.204
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|8|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Sandro Navarrete|Navarrete]] {{gol|40}}
+|golesvisita   = {{gol|14}} [[Hugo Brizuela|Brizuela]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 7.258
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|8|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = Barraza {{gol|9|pen.}}<br />[[Mauricio Pozo|Pozo]] {{gol|52}}
+|golesvisita   = {{gol|53}} [[Víctor Hugo Castañeda|V. H. Castañeda]]<br />{{gol|76}} [[Rogelio Delgado|Delgado]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 7.528
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|8|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:3''' (0:1)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|golesvisita   = {{gol|38|pen.}} [[Mario Pérez Miranda|M. Pérez]]<br />{{gol|50}} [[Héctor Bidoglio|Bidoglio]]<br />{{gol|73}} [[Javier Araujo-Ríos|Araujo]] 
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 6.367
+|refe          = Luis Navarrete
+|reporte       = 
+}}
+
+==== Fecha 12 ====
+{{Partido
+|fecha         = {{fecha|15|8|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Florencio Villalba|Villalba]] {{gol|25}}<br />[[Eric Lecaros|Lecaros]] {{gol|84||89}} 
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.366
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|8|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 2:2''' (1:2)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|30}}<br />[[José Luis Sánchez Moretti|Moretti]] {{gol|89}}
+|golesvisita   = {{gol|38}} [[Hugo Bravo|H. Bravo]]<br />{{gol|44}} [[Marcelo Corrales|Corrales]] 
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 2.497
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|8|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Juan Salinas|Salinas]] {{gol|52}}<br />[[Nelson Enríquez|Enríquez]] {{gol|75}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.068
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|8|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:2''' (0:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Robinson Mora|Mora]] {{gol|75}}
+|golesvisita   =  {{gol|45}} [[Marcelo Miranda Díaz|Miranda]]<br />{{gol|48}} [[Jaime Vera Rodríguez|Vera]] 
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 3.173
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|8|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = [[Clásico Universitario|1:1]]''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Claudio Leonardo Rodríguez|Rodríguez]] {{gol|37}}
+|golesvisita   = {{gol|15}} [[Jorge Contreras Lira|J. Contreras]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 46.174
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|8|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 4:1''' (2:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Carlos Gustavo De Luca|De Luca]] {{gol|3||76}}<br />[[Daniel Fuentes|Fuentes]] {{gol|38|pen.|86}}
+|golesvisita   = {{gol|9}} [[Rubén Tanucci|Tanucci]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.818
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|8|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 1:2''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = {{gol|40}} [[Ángel Bustos|Bustos]] 
+|golesvisita   = {{gol|55}} [[Héctor Adomaitis|Adomaitis]]<br />{{gol|74}} [[Alejandro Hisis|Hisis]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 9.812
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|8|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Marcelo Fracchia|Fracchia]] {{gol|25}}<br />[[Gustavo Poirrier|Poirrier]] {{gol|76}}
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 7.552
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+
+==== Fecha 13 ====
+{{Partido
+|fecha         = {{fecha|30|8|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Juan Covarrubias|Covarrubias]] {{gol|36}}
+|golesvisita   = {{gol|29}} [[Leonel Herrera Silva|Herrera]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 5.210
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|8|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 1:2''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[José Horacio Lugo|Lugo]] {{gol|64}}
+|golesvisita   = {{gol|69||84}} [[Hugo Brizuela|Brizuela]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.230
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|8|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 1:2''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|40}}
+|golesvisita   = {{gol|75}} [[Nelson Lizana|Lizana]]<br />{{gol|86}} [[Gerardo Villalba|G. Villalba]] 
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 919
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|9|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Pedro González Vera|P. González]] {{gol|25}}
+|golesvisita   = {{gol|17}} [[Héctor Francino|Francino]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.732
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|9|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 4:3''' (1:3)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Juan Ramón Garrido|Garrido]] {{gol|13}}<br />[[Marcelo Corrales|Corrales]] {{gol|58||89}}<br />[[Héctor Robles|Robles]] {{gol|61|pen.}}
+|golesvisita   = {{gol|1}} [[Fernando Vergara|F. Vergara]]<br />{{gol|24}} [[Lorenzo Merino|Merino]]<br />{{gol|34|pen.}} [[Mario Pérez Miranda|M. Pérez]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.872
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|9|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 5:2''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[José Saturnino Cardozo|Cardozo]] {{gol|17||47}}<br />[[Juan Carlos Almada|Almada]] {{gol|46||72}}<br />[[Ian Mac Niven|Mac-Niven]] {{gol|90}}
+|golesvisita   = {{gol|55}} [[Mario Véner|Véner]]<br />{{gol|65}} [[Florencio Villalba|F. Villalba]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 5.368
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|9|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:2''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Marcelo Barticciotto|Barticciotto]] {{gol|3||55}}<br />[[Héctor Adomaitis|Adomaitis]] {{gol|66}}
+|golesvisita   = {{gol|54}} [[Franz Arancibia|Arancibia]]<br />{{gol|75}} [[Jaime Matamala|Matamala]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 19.905
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|9|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:1''' (2:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Cristián Montecinos|Montecinos]] {{gol|5||68}}<br />[[Juan Castillo Balcázar|Castillo]] {{gol|24}}
+|golesvisita   = {{gol|24|a.g.}} [[Claudio Figueroa|Figueroa]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 17.941
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 14 ====
+{{Partido
+|fecha         = {{fecha|5|9|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Aníbal González Espinoza|González]] {{gol|83|pen.}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 42.534
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|9|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Héctor Roco|Roco]] {{gol|55}}
+|golesvisita   = {{gol|12}} E. Díaz
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 6.305
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|9|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:3''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Álvaro Vergara|A. Vergara]] {{gol|26}}<br />[[Florencio Villalba|Villalba]] {{gol|52}}
+|golesvisita   = {{gol|65}} [[Mariano Puyol|Puyol]]<br />{{gol|80}} [[Marcelo Jara|Jara]]<br />{{gol|84}} [[Luis Abarca|Abarca]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|9|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Erick Guerrero|Guerrero]] {{gol|12}}
+|golesvisita   = {{gol|44|a.g.}} [[José Cantillana|Cantillana]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 3.069
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|9|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Christian Torres Hidalgo|Torres]] {{gol|78}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 2.570
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|9|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:5''' (0:3)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|15||34||70}} [[José Saturnino Cardozo|Cardozo]]<br />{{gol|40|pen.|87}} [[Juan Carlos Almada|Almada]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 10.234
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|9|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.914
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|9|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:4''' (0:2)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Jaime Matamala|Matamala]] {{gol|46||62}}
+|golesvisita   = {{gol|29||53}} [[Marcelo Corrales|Corrales]]<br />{{gol|30||60}} [[Ariel Bravo|A. Bravo]] 
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 6.643
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+
+==== Fecha 15 ====
+{{Partido
+|fecha         = {{fecha|12|9|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|29}}<br />[[Jorge Dely Valdés|Dely Valdés]] {{gol|79}}
+|golesvisita   = {{gol|52||64}} [[Pedro Reyes (futbolista)|Reyes]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.449
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|9|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 4:0''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Luis Guarda|Guarda]] {{gol|6||88}}<br />[[Edgardo Fuentes|E. Fuentes]] {{gol|65}}<br />[[Juan Covarrubias|Covarrubias]] {{gol|87}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.449
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|9|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = [[Clásico de la Región de Coquimbo|1:0]]''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Pedro González Vera|P. González]] {{gol|34}}
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 6.006
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|9|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:1''' (1:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Jorge Contreras Lira|J. Contreras]] {{gol|32}}<br />[[José Saturnino Cardozo|Cardozo]] {{gol|55}}
+|golesvisita   = {{gol|20}} Herrera
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 8.246
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|9|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:3''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Ariel Bravo|A. Bravo]] {{gol|10}}
+|golesvisita   = {{gol|48}} [[Claudio Borghi|Borghi]]<br />{{gol|76}} [[Marcelo Barticciotto|Barticciotto]]<br />{{gol|90}} [[Hugo Rubio|Rubio]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 49.320
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|9|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Ariel Beltramo|Beltramo]] {{gol|25||55}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 49.320
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|9|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = Barraza {{gol|40|pen.}}<br />[[Óscar Lepe|Lepe]] {{gol|59}}
+|golesvisita   = {{gol|74|pen.}} [[Nelson Lizana|Lizana]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 3.132
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|9|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Mario Pérez Miranda|M. Pérez]] {{gol|90}}
+|golesvisita   = {{gol|21}} [[Alexis Garrido|Garrido]] 
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 2.196
+|refe          = Hernán Silva
+|reporte       = 
+}}
+
+=== Segunda rueda ===
+==== Fecha 16 ====
+{{Partido
+|fecha         = {{fecha|17|9|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 3:2''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Ariel Beltramo|Beltramo]] {{gol|44||88}}<br />[[Mariano Puyol|Puyol]] {{gol|80|pen.}}
+|golesvisita   = {{gol|56|pen.}} [[Héctor Roco|Roco]]<br />{{gol|63}} [[Pedro Pablo Díaz|Díaz]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 15.123
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|9|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = [[Clásico Colo-Colo - Cobreloa|1:0]]''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Héctor Puebla|Puebla]] {{gol|35}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 10.373
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|9|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Cristián Olguín Acuña|Olguín]] {{gol|11}}
+|golesvisita   = {{gol|63}} [[Javier Araujo-Ríos|Araujo]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.174
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|9|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = [[Clásico de colonias|1:3]]''' (1:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|40}}
+|golesvisita   = {{gol|44|a.g.}} [[Carlos Soto Sandoval|Soto]]<br />{{gol|57}} [[José Luis Sierra Pando|Sierra]]<br />{{gol|90|pen.}} [[Jorge Dely Valdés|Dely Valdés]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.302
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|9|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Mario Véner|Véner]] {{gol|64}}
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 6.222
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|9|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|golesvisita   = {{gol|71}} [[Claudio Álvarez|Álvarez]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 13.810
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|9|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = Barraza {{gol|70|pen.}}<br />[[José Horacio Lugo|Lugo]] {{gol|85}}
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 3.169
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|9|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 4:3''' (3:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|3||11||67}}<br />[[Sandro Navarrete|Navarrete]] {{gol|32}}
+|golesvisita   = {{gol|36}} [[Rodrigo Córdova|Córdova]]<br />{{gol|58}} [[Marcelo Fracchia|Fracchia]]<br />{{gol|75}} [[Mario Araya|Araya]] 
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.391 
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+
+==== Fecha 17 ====
+{{Partido
+|fecha         = {{fecha|26|9|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 5:1''' (3:1)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Claudio Borghi|Borghi]] {{gol|2}}<br />[[Marcelo Barticciotto|Barticciotto]] {{gol|15}}<br />[[Jaime Pizarro|Pizarro]] {{gol|43}}<br />[[Gabriel Mendoza|Mendoza]] {{gol|78||84}}
+|golesvisita   = {{gol|43}} [[Eduardo Espinoza (futbolista chileno)|Espinoza]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 22.736
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|9|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:5''' (0:2)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Juan Carlos Kopriva|Kopriva]] {{gol|76}}
+|golesvisita   = {{gol|5|pen.}} [[Juan Carlos Almada|Almada]]<br />{{gol|41}} [[Daniel López Rojas|López]]<br />{{gol|70}} [[Jorge Contreras Lira|J. Contreras]]<br />{{gol|72}} [[José Saturnino Cardozo|Cardozo]]<br />{{gol|80}} [[Raimundo Tupper|Tupper]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 5.894
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|9|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|golesvisita   = {{gol|75|pen.}} [[Mariano Puyol|Puyol]] 
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 7.038
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|9|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:3''' (1:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Ramón Climent Labra|Climent]] {{gol|4}}
+|golesvisita   = {{gol|32||46}} [[Mario Véner|Véner]]<br />{{gol|86}} [[Florencio Villalba|Villalba]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.876
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|9|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|golesvisita   = {{gol|29}} [[Carlos Alcídes González|C. González]]<br />{{gol|82|pen.}} [[Camilo Pino Pedreros|Pino]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 5.495
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|9|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Jorge Dely Valdés|Dely Valdés]] {{gol|82}}<br />[[Juan Castillo Balcázar|Castillo]] {{gol|85}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.335
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|9|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = [[Clásico Penquista|2:2]]''' (0:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Fernando Vergara|F. Vergara]] {{gol|71}}<br />[[Roberto Muñoz Álvarez|Muñoz]] {{gol|90}}
+|golesvisita   = {{gol|44|pen.|55|pen.}} Barraza
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 8.034
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|9|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:1''' (2:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Franz Arancibia|Arancibia]] {{gol|9}}<br />[[Sergio Marchant|Marchant]] {{gol|35}}
+|golesvisita   = {{gol|31}} [[Cristián Olguín Acuña|Olguín]] 
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 6.002
+|refe          = Hernán Silva
+|reporte       = 
+}}
+
+==== Fecha 18 ====
+{{Partido
+|fecha         = {{fecha|3|10|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:1''' (2:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Cristián Olguín Acuña|Olguín]] {{gol|23}}<br />Araya {{gol|40}}
+|golesvisita   = {{gol|89|pen.}} [[Aníbal González Espinoza|González]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 11.161
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|10|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Juan Carlos Almada|Almada]] {{gol|54}}
+|golesvisita   = {{gol|21}} [[Roberto Muñoz Álvarez|R. Muñoz]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.987
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|10|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Sergio Salgado|Salgado]] {{gol|3}}
+|golesvisita   = {{gol|32}} [[José Luis Sánchez Moretti|Sánchez]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 23.440
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|10|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Mario Véner|Véner]] {{gol|4}}
+|golesvisita   = {{gol|41|pen.}} [[Claudio Álvarez|Álvarez]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 6.976
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|10|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 4:1''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Marcelo Álvarez Rivera|Álvarez]] {{gol|31||46}}<br />[[Juan Covarrubias|Covarrubias]] {{gol|88||89}}
+|golesvisita   = {{gol|53}} [[Juan Castillo Balcázar|Castillo]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 6.251
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|10|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 3:1''' (2:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Guillermo Carreño|Carreño]] {{gol|9}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|32}}<br />[[Mauro Meléndez|Meléndez]] {{gol|76}}
+|golesvisita   = {{gol|73}} [[Pedro Pablo Díaz|Díaz]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.630
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|10|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 4.345
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|10|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 3:4''' (2:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|12}}<br />[[Luis Zambrano Arce|Zambrano]] {{gol|39}}<br />[[Marcelo Caro|Caro]] {{gol|89}}
+|golesvisita   = {{gol|36||68||88}} [[Juan Ramón Garrido|Garrido]]<br />{{gol|84}} [[Hugo Bravo|H. Bravo]] 
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.459
+|refe          = Hernán Silva
+|reporte       = 
+}}
+
+==== Fecha 19 ====
+{{Partido
+|fecha         = {{fecha|10|10|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 2:1''' (1:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Eugenio Julio|Julio]] {{gol|34}}<br />[[Francesco Manassero|Manassero]] {{gol|52}}
+|golesvisita   = {{gol|20}} [[Florencio Villalba|Villalba]] 
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 2.391
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|10|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Juan Domingo Rojas|J. Rojas]] {{gol|42}}
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 10.354
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|10|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Norberto Retamar|Retamar]] {{gol|27}}<br />[[Marcelo Álvarez Rivera|Álvarez]] {{gol|43}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 5.480
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|10|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:2''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Marco Tamayo|Tamayo]] {{gol|27}}
+|golesvisita   = {{gol|77|pen.}} [[Rubén Espinoza|Espinoza]]<br />{{gol|87}} [[Carlos Gustavo De Luca|De Luca]] 
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.883
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|10|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 5:2''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Jorge Dely Valdés|Dely Valdés]] {{gol|23}}<br />[[Cristián Montecinos|Montecinos]] {{gol|67||84||90}}<br />[[José Luis Sierra Pando|Sierra]] {{gol|80}}
+|golesvisita   = {{gol|68||88}} [[Juan Salinas|Salinas]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 8.717
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|10|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Nelson Soto|Soto]] {{gol|61|pen.}}<br />[[Ariel Bravo|A. Bravo]] {{gol|80}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.450
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|10|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 15.560
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|10|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Héctor Adomaitis|Adomaitis]] {{gol|25|pen.}}<br />[[Jaime Pizarro|Pizarro]] {{gol|65}}<br />[[Hugo Rubio|Rubio]] {{gol|74}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 41.260
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+
+==== Fecha 20 ====
+{{Partido
+|fecha         = {{fecha|17|10|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:3''' (1:2)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Patricio Marzán|Marzán]] {{gol|37}}<br />[[Roberto Corro|Corro]] {{gol|46}}
+|golesvisita   = {{gol|4||79}} [[Marcelo Álvarez Rivera|Álvarez]]<br />{{gol|23}} [[Norberto Retamar|Retamar]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 7.264
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|10|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 6:1''' (3:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Héctor Roco|Roco]] {{gol|3||25|pen.}}<br />[[Héctor Francino|Francino]] {{gol|21}}<br />[[Rolando Santelices|Santelices]] {{gol|72}}<br />[[Mario Salas|Salas]] {{gol|85||90}}
+|golesvisita   = {{gol|88}} [[Víctor Retamal Rivera|Retamal]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.376
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|10|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = [[Clásico Colo-Colo - Universidad Católica|1:1]]''' (1:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Nelson Parraguez|Parraguez]] {{gol|35}}
+|golesvisita   = {{gol|18}} [[Marcelo Barticciotto|Barticciotto]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 63.362
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|10|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 3:1''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Guillermo Carreño|Carreño]] {{gol|30}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|59||61}}
+|golesvisita   = {{gol|86}} [[Eugenio Julio|Julio]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.119
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|10|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Luis Musrri|Musrri]] {{gol|63}}<br />[[Mariano Puyol|Puyol]] {{gol|88|pen.}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 24.293
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|10|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 3:1''' (2:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Eduardo Nazar|Nazar]] {{gol|1||20}}<br />[[Nelson Sandoval|Sandoval]] {{gol|62}}
+|golesvisita   = {{gol|78}} [[Cristián Castañeda|C. Castañeda]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.357
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|10|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 1:2''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Sandro Navarrete|Navarrete]] {{gol|29}}
+|golesvisita   = {{gol|75}} [[Ricardo Perdomo|Perdomo]]<br />{{gol|88}} [[Juan Jesús Monje|Monje]]
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.568
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|10|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Félix Darío León|F. León]] {{gol|24}}
+|golesvisita   = {{gol|5}} [[Alexis Garrido|Garrido]]
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.363
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+
+==== Fecha 21 ====
+{{Partido
+|fecha         = {{fecha|24|10|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Eugenio Julio|Julio]] {{gol|44}}
+|golesvisita   = {{gol|38}} [[Rolando Santelices|Santelices]]<br />{{gol|55}} [[Juan Salinas|Salinas]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 2.613
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|10|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Jorge Dely Valdés|Dely Valdés]] {{gol|81}}
+|golesvisita   = {{gol|23}} [[Nelson Pizarro Donoso|Pizarro]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.812
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|10|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:5''' (0:2)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|5||89|pen.}} [[Juan Carlos Almada|Almada]]<br />{{gol|22}} [[Luis Pérez Ramírez|Pérez]]<br />{{gol|73||76}} [[Rodrigo Barrera|Barrera]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.861
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|10|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 0:0
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.288
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|10|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Edgardo Fuentes|E. Fuentes]] {{gol|75||87}} 
+|golesvisita   = {{gol|89}} [[Juan Cruz Rivera|Cruz]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 6.644
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|10|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 2:2''' (2:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|7}}<br />[[Luis Zambrano Arce|Zambrano]] {{gol|44}}
+|golesvisita   = {{gol|58||74}} [[Juan Carreño López|Carreño]] 
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.350
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|10|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = [[Clásico del fútbol chileno|1:1]]''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Aníbal González Espinoza|A. González]] {{gol|53}}
+|golesvisita   = {{gol|52}} [[Fabián Guevara|Guevara]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 69.305
+|refe          = {{bandera|URU}} Saúl Feldman
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|10|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Franz Arancibia|Arancibia]] {{gol|34}}<br />[[Marcelo Fracchia|Fracchia]] {{gol|44}}
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.670
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+
+==== Fecha 22 ====
+{{Partido
+|fecha         = {{fecha|31|10|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 4:2''' (1:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = Araya {{gol|28}}<br />[[Pedro González Vera|P. González]] {{gol|57|pen.}}<br />[[Rubén Tanucci|Tanucci]] {{gol|62}}<br />[[Juan Carreño López|Carreño]] {{gol|76}}
+|golesvisita   = {{gol|18||53}} [[Rodrigo Ruiz|Ruiz]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 5.037
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|10|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 3:1''' (2:1)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Rolando Santelices|Santelices]] {{gol|4||90}}<br />[[Héctor Roco|Roco]] {{gol|45}}
+|golesvisita   = {{gol|10}} [[Sergio Ceballos Bustos|Ceballos]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.882
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|10|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:2''' (1:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Luis Medina Arévalo|Medina]] {{gol|23}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|89}}
+|golesvisita   = {{gol|45}} [[Franz Arancibia|Arancibia]]<br />{{gol|83}} [[Sergio Marchant|Marchant]]  
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.510
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|11|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Florencio Villalba|Villalba]] {{gol|11}}
+|golesvisita   = {{gol|58}} [[Marcelo Barticciotto|Barticciotto]] 
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 19.350
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|11|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Erick Guerrero|Guerrero]] {{gol|64}}
+|golesvisita   = {{gol|80}} [[Héctor Cabello|Cabello]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.408
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|11|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 20.936
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|11|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 0:2''' (0:2)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|golesvisita   = {{gol|32||37}} [[Ariel Bravo|A. Bravo]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 26.428
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|11|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[José Horacio Lugo|Lugo]] {{gol|64||73}}
+|golesvisita   = {{gol|54}} [[Luis Zambrano Arce|Zambrano]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 5.944
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+
+==== Fecha 23 ====
+{{Partido
+|fecha         = {{fecha|7|11|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Carlos Zúñiga Barrera|Zúñiga]] {{gol|90}}
+|golesvisita   = {{gol|55}} [[Nelson Sandoval|Sandoval]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 4.033
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|11|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 2:1''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Sergio Ceballos Bustos|Ceballos]] {{gol|11}}<br />[[Héctor Bidoglio|Bidoglio]] {{gol|90}}
+|golesvisita   = {{gol|15}} [[Claudio Álvarez|Álvarez]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 5.474
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|11|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|28}} [[José Saturnino Cardozo|Cardozo]]<br />{{gol|58}} [[Raimundo Tupper|Tupper]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 5.474
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|11|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Luis Abarca|Abarca]] {{gol|37|a.g.}}<br />[[Edgardo Fuentes|E. Fuentes]] {{gol|86}}
+|golesvisita   = {{gol|57}} [[Marcelo Jara|Jara]] 
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 9.881
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|11|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Jorge Dely Valdés|Dely Valdés]] {{gol|68}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.424
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|11|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 4:3''' (2:2)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Héctor Adomaitis|Adomaitis]] {{gol|17|pen.}}<br />[[Rubén Martínez Núñez|Martínez]] {{gol|35||50||81}}
+|golesvisita   = {{gol|18||40}} [[Carlos Gustavo De Luca|De Luca]]<br />{{gol|56}} [[Guillermo Carreño|Carreño]] 
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 33.135
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|11|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Marcelo Corrales|Corrales]] {{gol|23}}
+|golesvisita   = {{gol|5}} [[Eric Lecaros|Lecaros]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.688
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|11|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 8.815
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+
+==== Fecha 24 ====
+{{Partido
+|fecha         = {{fecha|14|11|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:3''' (0:3)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Álvaro Vergara|A. Vergara]] {{gol|89}}
+|golesvisita   = {{gol|12}} [[Edgardo Fuentes|E. Fuentes]]<br />{{gol|29}} [[Marcelo Miranda Díaz|Miranda]]<br />{{gol|44}} [[Marcelo Álvarez Rivera|Álvarez]] 
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 21.256
+|refe          = Gastón Castro
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[José Luis Sánchez Moretti|Sánchez]] {{gol|46}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.750
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 7:0''' (2:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Jorge Contreras Lira|J. Contreras]] {{gol|31||71}}<br />[[Mario Lepe|Lepe]] {{gol|35}}<br />[[Juan Carlos Almada|Almada]] {{gol|53||69}}<br />[[José Saturnino Cardozo|Cardozo]] {{gol|59}}<br />[[Javier Toledo Ponce|Toledo]] {{gol|84|a.g.}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 10.063 
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 4:0''' (1:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Mariano Puyol|Puyol]] {{gol|3}}<br />[[Marcelo Jara|Jara]] {{gol|49||56}}<br />García {{gol|85}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 14.672
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|11|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 5:2''' (2:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Guillermo Carreño|Carreño]] {{gol|19||63}}<br />[[Roque Alfaro|Alfaro]] {{gol|28}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|50}}<br />[[Joel Molina|Molina]] {{gol|84}}
+|golesvisita   = {{gol|20||77}} [[Ariel Bravo|A. Bravo]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.256
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|11|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.238
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|11|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 4:1''' (2:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Pedro Pablo Díaz|Díaz]] {{gol|10||26}}<br />[[Juan González Aliaga|J. González]] {{gol|75}}<br />Herrera {{gol|85}}
+|golesvisita   =  {{gol|4}} [[Aníbal González Espinoza|A. González]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 24.108
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|11|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Juan Cruz Rivera|Cruz]] {{gol|31}}<br />[[Walter Pajón|Pajón]] {{gol|67|pen.|83}}
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 4.908
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+
+==== Fecha 25 ====
+{{Partido
+|fecha         = {{fecha|18|11|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Juan Carreño López|Carreño]] {{gol|58}}<br />[[Roberto Corro|Corro]] {{gol|73}}
+|golesvisita   = {{gol|14}} [[Marcelo Jara|Jara]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 7.598
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|11|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Claudio Álvarez|Álvarez]] {{gol|44|a.g.}}<br />[[Gabriel Mendoza|Mendoza]] {{gol|56}}<br />[[Jaime Pizarro|Pizarro]] {{gol|84}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 14.629
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|11|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Sergio Marchant|Marchant]]  {{gol|71|pen.}}
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 7.108
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 3:1''' (1:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Juan Covarrubias|Covarrubias]] {{gol|24}}<br />[[Ramón Pérez Araya|Pérez]] {{gol|48}}<br />[[Marco Antonio Figueroa|Figueroa]] {{gol|74}}
+|golesvisita   = {{gol|11}} [[Juvenal Olmos|Olmos]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 6.297
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[José Luis Sepúlveda|Sepúlveda]] {{gol|61}}<br />[[Marcelo Corrales|Corrales]] {{gol|90}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.967
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Ricardo González Reinoso|R. González]] {{gol|54|pen.}}<br />[[Cristián Montecinos|Montecinos]] {{gol|60}}<br />[[José Luis Sierra Pando|Sierra]] {{gol|75}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.748
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|68}} [[José Saturnino Cardozo|Cardozo]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 10.784
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Wilson Núñez (futbolista uruguayo)|Núñez]] {{gol|33}}
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 549
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+
+==== Fecha 26 ====
+{{Partido
+|fecha         = {{fecha|21|11|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 2:2''' (0:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|57|pen.}}<br />[[Juan Carlos Kopriva|Kopriva]] {{gol|60}}
+|golesvisita   = {{gol|26}} [[Marcelo Barticciotto|Barticciotto]]<br />{{gol|72}} [[Aníbal González Espinoza|González]]  
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 10.000
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|11|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Álvaro Vergara|A. Vergara]] {{gol|71||90|pen.}}
+|golesvisita   = {{gol|28}} [[Juan Carreño López|Carreño]] 
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 4.426
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|11|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Nelson Pizarro Donoso|Pizarro]] {{gol|4}}
+|golesvisita   = {{gol|71}} [[José Luis Sepúlveda|Sepúlveda]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.952
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|11|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:3''' (0:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[José Milton Melgar|Melgar]] {{gol|79|pen.}}
+|golesvisita   = {{gol|29||60}} [[Marco Antonio Figueroa|Figueroa]]<br />{{gol|78}} [[Juan Covarrubias|Covarrubias]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 9.828
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|11|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:1''' (2:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Juan Carlos Almada|Almada]] {{gol|34||43}}
+|golesvisita   = {{gol|44|pen.}} [[José Luis Sierra Pando|Sierra]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 14.051
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|11|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:1
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Marcelo Jara|Jara]] {{gol|16}}
+|golesvisita   = {{gol|85}} [[Ramón Castillo Díaz|Castillo]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 15.954
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|11|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:3''' (1:2)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Carlos Gustavo De Luca|De Luca]] {{gol|20}}<br />[[Rubén Espinoza|Espinoza]] {{gol|90}}
+|golesvisita   = {{gol|24}} [[Roberto Rosales Álvarez|Rosales]]<br />{{gol|41||60}} [[Marcelo Caro|Caro]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.267
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|11|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Roberto Muñoz Álvarez|R. Muñoz]] {{gol|35}}
+|golesvisita   = {{gol|20|pen.}} [[Sergio Marchant|Marchant]]  
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.936
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+
+==== Fecha 27 ====
+{{Partido
+|fecha         = {{fecha|29|11|1992}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 4:0''' (2:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Norberto Retamar|Retamar]] {{gol|17}}<br />[[Juan Covarrubias|Covarrubias]] {{gol|44}}<br />[[Marco Antonio Figueroa|Figueroa]] {{gol|51}}<br />[[Ramón Pérez Araya|Pérez]] {{gol|87|pen.}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 6.741
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:2''' (0:2)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|golesvisita   = {{gol|7||29}} [[Carlos Gustavo De Luca|De Luca]] 
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.200
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Jorge Dely Valdés|Dely Valdés]] {{gol|35}}
+|golesvisita   = {{gol|6}} [[Marcelo Fracchia|Fracchia]]<br />{{gol|83}} [[Carlos María Morales Maeso|Morales]] 
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 
+|refe          = 
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = [[Clásico Universitario|0:0]]
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 40.976
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[George Biehl|Biehl]] {{gol|52}}<br />[[Aníbal González Espinoza|González]] {{gol|57||90}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 12.133
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|golesvisita   = {{gol|87}} [[José Luis Sánchez Moretti|Sánchez]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.387
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Juan Cruz Rivera|Cruz]] {{gol|28}}
+|golesvisita   = {{gol|50}} [[Óscar Lee-Chong|Lee-Chong]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 3.992
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Jorge Torres Vega|Torres]] {{gol|68}}
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.109
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+
+==== Fecha 28 ====
+{{Partido
+|fecha         = {{fecha|5|12|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:1''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Eric Lecaros|Lecaros]] {{gol|15||53}}
+|golesvisita   = {{gol|8}} [[Juan Carlos Almada|Almada]]  
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 8.772
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|12|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 5:1''' (2:1)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Red Arrow Down.svg|15px]]
+|goleslocal    = [[Gerardo Villalba|Villalba]] {{gol|40||74}}<br />[[Claudio Álvarez|Álvarez]] {{gol|44|pen.|70}}<br />[[Jorge Carrasco Monsalves|Carrasco]] {{gol|57|a.g.}}
+|golesvisita   = {{gol|18}} [[Jorge Carrasco Monsalves|Carrasco]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.116
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|12|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Juan Carlos Kopriva|Kopriva]] {{gol|18}}
+|golesvisita   = {{gol|25}} [[Marco Antonio Figueroa|Figueroa]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 7.000
+|refe          = Juan Pablo Torrens
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|12|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[José Milton Melgar|Melgar]] {{gol|68|pen.}}
+|golesvisita   = {{gol|30}} [[Juan Carreño López|Carreño]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.602
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|12|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Fabián Guevara|Guevara]] {{gol|72}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 20.055
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|12|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 5:0''' (2:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal    = [[Guillermo Carreño|Carreño]] {{gol|30}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|44||64}}<br />[[Patricio Mardones|Mardones]] {{gol|59}}<br />[[Hugo Brizuela|Brizuela]] {{gol|82}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.044
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|12|1992}}
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.879
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|12|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 24.011
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+
+==== Fecha 29 ====
+{{Partido
+|fecha         = {{fecha|12|12|1992}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 4:2''' (0:2)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Juan Carlos Almada|Almada]]  {{gol|65|pen.}}<br />[[Rodrigo Barrera|Barrera]] {{gol|72||90}}<br />[[José Saturnino Cardozo|Cardozo]] {{gol|89}}
+|golesvisita   = {{gol|5}} [[Carlos Gustavo De Luca|De Luca]]<br />{{gol|33}} [[Juvenal Olmos|Olmos]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 5.069
+|refe          = [[Salvador Imperatore]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|12|1992}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:5''' (2:3)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|9||24}}<br />[[José Luis Sierra Pando|Sierra]] {{gol|56}}
+|golesvisita   = {{gol|22||44||54||89}} [[Aníbal González Espinoza|A. González]]<br />{{gol|26}} [[Rubén Martínez Núñez|Martínez]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 7.588
+|refe          = [[Víctor Ojeda]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|12|1992}}
+|local        = [[Archivo:Cscr-featured.png|15px]] [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 3:2''' (1:0)
+|visita       = [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal    = [[Juan Covarrubias|Covarrubias]] {{gol|23}}<br />[[Jaime Vera Rodríguez|Vera]] {{gol|50}}<br />[[Ramón Pérez Araya|Pérez]] {{gol|59}}
+|golesvisita   = {{gol|52||89}} [[Fernando Vergara|F. Vergara]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 11.536
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|12|1992}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Pedro González Vera|P. González]] {{gol|28|pen.}}
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.050
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|12|1992}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 3:1''' (1:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = J. Toro {{gol|2}}<br />[[Marcelo Corrales|Corrales]] {{gol|48}}<br />[[José Luis Sepúlveda|Sepúlveda]] {{gol|90}}
+|golesvisita   = {{gol|14}} [[Marcelo Fracchia|Fracchia]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.643
+|refe          = Segundo Toledo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|12|1992}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Mariano Puyol|Puyol]] {{gol|37}}<br />[[Víctor Hugo Castañeda| V. H. Castañeda]] {{gol|89}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 12.133
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|12|1992}}
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[José Horacio Lugo|Lugo]] {{gol|65}}
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 6.401
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|12|1992}}
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|golesvisita   = {{gol|25||51}} [[José Luis Sánchez Moretti|Sánchez]]
+|estadio       = [[Estadio Las Higueras|Las Higueras]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 469
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 30 ====
+{{Partido
+|fecha         = {{fecha|19|12|1992}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|26}} [[José Luis Sierra Pando|Sierra]]<br />{{gol|51}} [[Juan Castillo Balcázar|J. Castillo]] 
+|estadio        = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.706
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1992}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:1''' (0:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|golesvisita   = {{gol|33}} [[Ramón Castillo Díaz|R. Castillo]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.574
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1992}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = [[Clásico de la Región de Coquimbo|3:1]]''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|40}}<br />[[Luis Rodríguez Muelas|Rodríguez]] {{gol|71}}<br />[[Alberto Valenzuela Lavados|Valenzuela]] {{gol|88}}
+|golesvisita   = {{gol|65}} [[Pedro González Vera|P. González]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 4.906
+|refe          = [[Iván Guerrero (árbitro)|Iván Guerrero]]
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1992}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 3:1''' (2:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Juan Salinas|Salinas]] {{gol|7||21}}<br />[[Jaime Baeza|Baeza]] {{gol|52}}
+|golesvisita   = {{gol|81}} [[Luis Pérez Ramírez|Pérez]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.481
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1992}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 6:0''' (3:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[George Biehl|Biehl]] {{gol|10}}<br /> [[Aníbal González Espinoza|A. González]] {{gol|14||44|pen.|52||76||84}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 18.346
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1992}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Roque Alfaro|Alfaro]] {{gol|41}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|50}}
+|golesvisita   = {{gol|69}} [[Ariel Beltramo|Beltramo]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 7.115
+|refe          = Jorge Massardo
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1992}}
+|local        = [[Archivo:Red Arrow Down.svg|15px]] [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]] 
+|resultado     = 3:2''' (2:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Lorenzo Merino|Merino]] {{gol|9}}<br />[[Pablo Yoma|Yoma]] {{gol|40}}<br />[[Fernando Vergara|F. Vergara]] {{gol|66}}
+|golesvisita   = {{gol|70||86|pen.}} [[Roberto Rosales Álvarez|Rosales]] 
+|estadio        = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.361
+|refe          = Sergio Vásquez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|12|1992}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 4:1''' (4:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[José Pérez Cisternas|Pérez]] {{gol|3||28}}<br />[[Franz Arancibia|Arancibia]] {{gol|6||38}}
+|golesvisita   = {{gol|48}} [[Norberto Retamar|Retamar]] 
+|estadio       = [[Estadio Germán Becker|Municipal]]
+|ciudad        = [[Temuco]]
+|asistencia    = 10.780
+|refe          = Gastón Castro
+|reporte       = 
+}}
+
+== Véase también ==
+* [[Anexo:Temporada 1992 del fútbol chileno|Temporada 1992 del fútbol chileno]]
+
+==Bibliografía==
+* [[Minuto 90]].
+
+{{sucesión
+|predecesor = [[Anexo:Primera División de Chile 1991 - Detalle de resultados|Detalle de resultados 1991]]<br />abril de 1991-diciembre de 1991
+|título = Primera División<br />Detalle de resultados 1992
+|período = mayo de 1992-diciembre de 1992
+|sucesor = [[Anexo:Primera División de Chile 1993 - Detalle de resultados|Detalle de resultados 1993]]<br />julio de 1993-enero de 1994
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1992 de fútbol en Chile|Resultados]]
+[[Categoría:Detalle de resultados Primera División de Chile|1992]]

@@ -1,0 +1,308 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1975
+|tipo = XLIII Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1975
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 12 de abril de 1975<br />11 de enero de 1976
+|edición = 43.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1974]]
+|actual = Primera División de Chile 1975
+|siguiente = [[Primera División de Chile 1976]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|segundo = [[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|tercero = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|cuarto = [[Archivo:600px Bianco e Verde (Strisce orizzontale).png|20px]] [[Club de Deportes Temuco|Green Cross-Temuco]]
+|mayor_anotador = {{Bandera|Chile}} [[Víctor Pizarro]] de [[Club de Deportes Santiago Morning|Santiago Morning]] (27 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes =
+|participantes = 18
+|partidos = 306
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 932 (3,05 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:600px Celeste e Bianco (Strisce).png|18px]] [[Deportes Magallanes|Magallanes]]<br />[[Archivo:Azzurro.png|18px]] [[Club Deportivo O'Higgins|O'Higgins]]
+}}
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1975''' fue el torneo disputado en la 43.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]], con la participación de 18 equipos.
+
+El torneo se jugó en dos rondas con un [[sistema de todos-contra-todos]].
+
+El campeón fue [[Unión Española]] que logró su cuarto campeonato en la historia.
+
+== Equipos por provincia ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Provincia
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Provincia de Santiago (1826-1976)|Santiago]]
+|align=center| 7
+|align=center| [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club de Deportes Aviación|Deportes Aviación]], [[Club Deportivo Magallanes|Magallanes]], [[Club Deportivo Palestino|Palestino]], [[Santiago Morning]], [[Unión Española]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Provincia de Concepción (Chile, 1826-1974)|Concepción]]
+|align=center| 4
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Huachipato|Huachipato]], [[Club de Deportes Lota Schwager|Lota Schwager]] y [[Club de Deportes Naval de Talcahuano|Naval]]
+|-
+|[[Provincia de Valparaíso (1842-1976)|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[Santiago Wanderers]]
+|-
+|[[Provincia de Antofagasta (1888-1974)|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Antofagasta|Regional Antofagasta]] 
+|-
+|[[Provincia de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Provincia de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Provincia de Talca (1833-1976)|Talca]]
+|align=center| 1
+|align=center| [[Club Social de Deportes Rangers|Rangers]]
+|-
+|[[Provincia de Cautín (1887-1976)|Cautín]]
+|align=center| 1
+|align=center| [[Club de Deportes Temuco|Green Cross Temuco]]
+|-
+|}
+</center>
+
+== Tabla Final ==
+
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ffd700;"
+||'''1'''|| align=left | '''[[Unión Española]]'''
+||34||20||10||4||76||36||40||'''50'''
+|- align=center style="background: #ACE1AF;" 
+||'''2'''|| align=left | '''[[Deportes Concepción]]'''
+||34||20||8||6||56||30||26||'''48'''
+|- align=center style="background: #ACE1AF;"
+||'''3'''|| align=left | '''[[Club Deportivo Huachipato|Huachipato]]'''
+||34||18||6||10||57||40||17||'''42'''
+|- align=center style="background: #ACE1AF;"
+||'''4'''|| align=left | '''[[Green Cross de Temuco|Green Cross-Temuco]]''' 
+||34||15||12||7||51||38||13||'''42'''
+|- align=center style="background: #ACE1AF;"
+||'''5'''|| align=left | '''[[Club Deportivo Palestino|Palestino]]'''
+||34||13||13||8||66||49||17||'''39'''
+|- align=center
+||'''6'''|| align=left | '''[[Colo-Colo]]'''
+||34||16||7||11||56||44||12||'''39'''
+|- align=center
+||'''7'''|| align=left | '''[[Lota Schwager]]'''
+||34||14||9||11||44||46||-2||'''37'''
+|- align=center
+||'''8'''|| align=left | '''[[Club de Deportes Santiago Morning|Santiago Morning]]'''
+||34||13||7||14||59||68||-9||'''33'''
+|- align=center
+||'''9'''|| align=left | '''[[Deportes Antofagasta|Regional Antofagasta]]'''
+||34||9||13||12||64||62||2||'''31'''
+|- align=center
+||'''10'''|| align=left | '''[[Santiago Wanderers]]'''
+||34||9||12||13||33||43||-10||'''30'''
+|- align=center
+||'''11'''|| align=left | '''[[Deportes La Serena]]'''
+||34||11||8||15||50||61||-11||'''30'''
+|- align=center
+||'''12'''|| align=left | '''[[Everton de Viña del Mar|Everton]]'''
+||34||8||13||13||57||59||-2||'''29'''
+|- align=center
+||'''13'''|| align=left | '''[[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]'''
+||34||10||9||15||50||56||-6||'''29'''
+|- align=center 
+||'''14'''|| align=left | '''[[Deportes Naval de Talcahuano|Naval]]'''
+||34||9||11||14||32||47||-15||'''29'''
+|- align=center 
+||'''15'''|| align=left | '''[[Rangers de Talca|Rangers]]'''
+||34||9||9||16||50||66||-16||'''27'''
+|- align=center style="background:#FFCCCC;"
+||'''16'''|| align=left | '''[[Club Deportivo Magallanes|Magallanes]]'''
+||34||9||8||17||45||65||-20||'''26'''
+|- align=center style="background:#FFCCCC;"
+||'''17'''|| align=left | '''[[Club de Deportes Aviación|Deportes Aviación]]'''
+||34||8||10||16||40||63||-23||'''26'''
+|- align=center style="background:#F08080;"
+||'''18'''|| align=left | '''[[Club Deportivo O'Higgins|O'Higgins]]'''
+||34||8||9||17||46||59||-13||'''25'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ffd700;" width="20" | 
+| bgcolor="#ffffff" align="left" | Campeón. Clasifica a [[Copa Libertadores 1976]].
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la [[Liguilla Pre-Libertadores (Chile)|Liguilla Pre-Libertadores]].
+|-
+| style="background: #FFCCCC;" width="20" | 
+| bgcolor="#ffffff" align="left" | Juega definición por el descenso.
+|-
+| style="background: #F08080;" width="20" | 
+| bgcolor="#ffffff" align="left" | Desciende a [[Primera B de Chile|Segunda División]].
+|}
+
+== Campeón ==
+{| cellspacing=0 width=100%
+|-
+|align=center| 
+|-
+|align=center|'''Campeón<br />[[Unión Española]]'''
+|-
+|align=center|'''4.° título'''
+|-
+|align=center|[[Archivo:Star.svg|15x15px]][[Archivo:Star.svg|15x15px]][[Archivo:Star.svg|15x15px]][[Archivo:Star.svg|15x15px]]
+|-
+|}
+
+== Desempate por el Descenso ==
+
+{{Partidos|
+local = [[Club de Deportes Aviación|Deportes Aviación]]|
+resultado = 1:0''' (1:0) |
+visita = [[Club Deportivo Magallanes|Magallanes]]|
+fecha = 14 de enero de 1976|
+estadio = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]|
+ciudad = [[Santiago de Chile|Santiago]]|
+asistencia = 24.780|
+refe = [[Rafael Hormazábal]]|
+goleslocal =  [[Luis Rojas Álvarez|Luis Rojas]] {{gol|43}}|
+golesvisita = 
+}}
+
+'''Magallanes''' desciende a [[Primera B (Chile)|Segunda División]]
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores (Chile) 1975}}
+
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left |  '''[[Club Deportivo Palestino|Palestino]]'''
+||3||1||2||0||6||4||2||'''4'''
+|- align=center
+||'''2'''|| align=left |  '''[[Deportes Concepción]]'''
+||3||1||1||1||4||4||0||'''3'''
+|- align=center
+||'''3'''|| align=left |  '''[[Club Deportivo Huachipato|Huachipato]]''' 
+||3||1||1||1||3||3||0||'''3'''
+|- align=center
+||'''4'''|| align=left |  '''[[Green Cross de Temuco|Green Cross-Temuco]]'''
+||3||0||2||1||3||5||-2||'''2'''
+|}
+
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la [[Copa Libertadores 1976]]
+|}
+
+== Goleadores ==
+
+<center>
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=33|Goles
+!width=200|Equipo
+|- style="background:#dfd;"
+| {{bandera|CHI}} '''[[Víctor Pizarro]]''' ||'''27'''|| '''Santiago Morning'''
+|-
+| {{bandera|CHI}} [[Sergio González Rivadeneira|Sergio González]] ||'''20'''|| Everton
+|-
+| {{bandera|CHI}} [[Alberto Hidalgo Silva|Alberto Hidalgo]] || 19 || Palestino
+|-
+| {{bandera|CHI}} [[Francisco de la Cueva (futbolista)|Francisco Cuevas]] || 18 || O'Higgins
+|-
+| {{bandera|CHI}} [[Enrique Graf (futbolista)|Enrique Graf]] || 17 || Green Cross-Temuco
+|-
+| {{bandera|CHI}} [[Ricardo Rojas (futbolista chileno)|Ricardo Rojas]] || 16 || Regional Antofagasta
+|-
+| {{bandera|CHI}} [[Julio Crisosto]] || 16 || Colo-Colo
+|-
+| {{bandera|CHI}} [[Fernando Espinoza (futbolista chileno)|Fernando Espinoza]] || 16 || Magallanes
+|-
+| {{bandera|CHI}} [[Jaime Barrera]] || 15 || Deportes La Serena
+|-
+| {{bandera|CHI}} [[Carlos Rivas Torres|Carlos Rivas]] || 14 || Regional Antofagasta
+|-
+| {{bandera|CHI}} [[Juan Carlos Orellana]] || 14 || Colo-Colo
+|-
+| {{bandera|CHI}} [[Miguel Ángel Neira]] || 14 || Huachipato
+|-
+| {{bandera|CHI}} [[Julio Guerrero]] || 13 || Deportes La Serena
+|-
+| {{bandera|CHI}} [[Luis Miranda (futbolista)|Luis Miranda]] || 13 || Unión Española
+|-
+| {{bandera|CHI}} [[José Manuel Vásquez (futbolista)|José Manuel Vásquez]] || 12 || Antofagasta Portuario
+|-
+| {{bandera|CHI}} [[Patricio Romero (futbolista chileno)|Patricio Romero]] || 12 || Green Cross-Temuco
+|-
+| {{bandera|CHI}} [[Jorge Américo Spedaletti]] || 12 || Unión Española
+|-
+|}
+</center>
+
+== Véase también ==
+* [[Copa Chile 1975]]
+* [[Segunda División de Chile 1975]]
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile75.html RSSSF Chile 1975]
+* [http://www.chuncho.com/tablas/ta1975.html Tablas 1975]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1974]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1975
+| sucesor = [[Primera División de Chile 1976]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1975 de fútbol en Chile|1ra. division]]
+[[Categoría:Temporadas de la Primera División de Chile|1975]]

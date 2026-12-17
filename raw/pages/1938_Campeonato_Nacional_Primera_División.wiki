@@ -1,0 +1,143 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 29 May 1938 – 18 December 1938
+|image = Magallanes1938.jpg 
+|caption = Magallanes, champions
+|champions=[[Deportes Magallanes|Magallanes]] (4th title)
+|relegated=
+|matches=42
+|goals=250
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= Gustavo Pizarro<br />(17 goals)
+|biggest_home_win= 
+|biggest_away_win= 
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=84,300
+|average_attendance=2,007
+|prev_season=[[1937 Primera División de Chile|1937]]
+|next_season=[[1939 Primera División de Chile|1939]]
+}}
+The '''1938 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 6th season.  [[Deportes Magallanes|Magallanes]] was the tournament’s champion, returning to its triumphant path that led them to win three consecutive titles between 1933 and 1935.<ref>{{cite web |url =http://www.cnxradio.cl/planteles-campeones-magallanes-tricampeon-la-academia-chilena-haciendo-historia/ |title =Planteles Campeones: Magallanes Tricampeón: La Academia Chilena haciendo historia |publisher =Cnxradio.cl |access-date =27 February 2018 |archive-url =https://web.archive.org/web/20180617121316/http://www.cnxradio.cl/planteles-campeones-magallanes-tricampeon-la-academia-chilena-haciendo-historia/ |archive-date =17 June 2018 |url-status =usurped }}</ref>
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|5–3
+|4–3
+|1–3
+|2–2
+|3–0
+|4–0
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|1–5
+|bgcolor="#CCCCCC"|
+|6–7
+|4–7
+|10–2
+|0–5
+|2–1
+|-
+!<small>[[Colo-Colo]]</small>
+|4–5
+|7–2
+|bgcolor="#CCCCCC"|
+|2–6
+|7–4
+|2–3
+|6–0
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|2–3
+|4–3
+|3–4
+|bgcolor="#CCCCCC"|
+|4–3
+|1–2
+|3–1
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|1–0
+|6–5
+|3–2
+|3–6
+|bgcolor="#CCCCCC"|
+|2–1
+|1–1
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|1–0
+|2–3
+|2–7
+|0–0
+|4–2
+|bgcolor="#CCCCCC"|
+|3–4
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|3–0
+|2–6
+|1–6
+|2–2
+|2–4
+|0–2
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=UES|name_UES=[[Unión Española]]
+|team5=SMO|name_SMO=[[Santiago Morning]]
+|team6=BAD|name_BAD=[[Badminton F.C.|Badminton]]
+|team7=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|win_MAG=7|draw_MAG=2|loss_MAG=3|gf_MAG=41|ga_MAG=28
+|win_AUD=7|draw_AUD=1|loss_AUD=4|gf_AUD=32|ga_AUD=23
+|win_COL=7|draw_COL=0|loss_COL=5|gf_COL=57|ga_COL=39
+|win_UES=6|draw_UES=1|loss_UES=5|gf_UES=25|ga_UES=24
+|win_SMO=5|draw_SMO=2|loss_SMO=5|gf_SMO=33|ga_SMO=44
+|win_BAD=4|draw_BAD=0|loss_BAD=8|gf_BAD=45|ga_BAD=53
+|win_UCH=2|draw_UCH=2|loss_UCH=8|gf_UCH=17|ga_UCH=39
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1938 champions|[[Deportes Magallanes|Magallanes]]|4th}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} Gustavo Pizarro||[[Badminton F.C.|Badminton]]||'''17'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile38.html RSSSF Chile 1938]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1938 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1938 in Chilean football|Primera]]
+[[Category:1938 in South American football leagues|Chile]]

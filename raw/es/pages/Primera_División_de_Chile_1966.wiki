@@ -1,0 +1,296 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1966
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = 
+|fecha de cierre = {{fecha|15|1|1967}}
+|edición = 34.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]''' (4)
+|subcampeón = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|participantes = 18 equipos
+|partidos = 306
+|goles = 933 (3,05 goles por partido)
+|goleador = {{bandera|ARG|alt|tamaño=15px}} [[Felipe Bracamonte]] ([[Club Deportivo Unión San Felipe|Unión San Felipe]]) y {{bandera|CHI|tamaño=15px}} [[Carlos Campos]] ([[Club Universidad de Chile|Universidad de Chile]]) (21 goles)
+|torneo1 = [[Copa Libertadores 1967|Copa Libertadores]]
+|clasificado1 = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|descendidos = [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|anterior = [[Primera División de Chile 1965|1965]]
+|actual = 1966
+|siguiente = [[Primera División de Chile 1967|1967]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1966''' fue el torneo disputado en la 34.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]], con la participación de 18 equipos.
+
+El torneo se jugó en dos rondas con un [[sistema de todos-contra-todos]].
+
+El campeón fue [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] que logró su cuarto campeonato.
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1966|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''18.º'''
+|'''[[Coquimbo Unido]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1965|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Verde.svg}} [[Club de Deportes Temuco|Green Cross-Temuco]]
+|[[Temuco]]
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[San Luis de Quillota|San Luis]]
+|[[Quillota]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-FF0000 White.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]]
+|[[La Calera (Chile)|La Calera]]
+|-
+|{{flagbdr|Bisection vertical White HEX-FF0000.svg}} [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|[[San Felipe (Chile)|San Felipe]]
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile66.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UNI=[[Unión Española]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=9|empates_AUD=12|perdidos_AUD=13|gf_AUD=52|gc_AUD=56
+|ganados_COL=17|empates_COL=10|perdidos_COL=7|gf_COL=63|gc_COL=42
+|ganados_SER=12|empates_SER=12|perdidos_SER=10|gf_SER=46|gc_SER=42
+|ganados_EVE=12|empates_EVE=6|perdidos_EVE=16|gf_EVE=47|gc_EVE=57
+|ganados_FER=8|empates_FER=7|perdidos_FER=19|gf_FER=45|gc_FER=78
+|ganados_GRE=12|empates_GRE=11|perdidos_GRE=11|gf_GRE=64|gc_GRE=52
+|ganados_MAG=14|empates_MAG=10|perdidos_MAG=10|gf_MAG=46|gc_MAG=48
+|ganados_OHI=12|empates_OHI=11|perdidos_OHI=11|gf_OHI=43|gc_OHI=48
+|ganados_PAL=14|empates_PAL=10|perdidos_PAL=10|gf_PAL=52|gc_PAL=40
+|ganados_RAN=10|empates_RAN=10|perdidos_RAN=14|gf_RAN=65|gc_RAN=65
+|ganados_SLU=8|empates_SLU=12|perdidos_SLU=14|gf_SLU=35|gc_SLU=49
+|ganados_SMO=8|empates_SMO=8|perdidos_SMO=18|gf_SMO=41|gc_SMO=69
+|ganados_SWA=16|empates_SWA=11|perdidos_SWA=7|gf_SWA=46|gc_SWA=33
+|ganados_UNI=9|empates_UNI=10|perdidos_UNI=15|gf_UNI=37|gc_UNI=46
+|ganados_ULC=12|empates_ULC=7|perdidos_ULC=15|gf_ULC=45|gc_ULC=60
+|ganados_USF=11|empates_USF=7|perdidos_USF=16|gf_USF=57|gc_USF=65
+|ganados_UCA=20|empates_UCA=8|perdidos_UCA=6|gf_UCA=70|gc_UCA=34
+|ganados_UCH=18|empates_UCH=6|perdidos_UCH=10|gf_UCH=79|gc_UCH=49
+
+|orden_equipo= UCA, COL, SWA, UCH, PAL, MAG, SER, GRE, OHI, ULC, RAN, AUD, EVE, USF, UNI, SLU, SMO, FER
+
+|estado_UCA=C
+|estado_FER=D
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón y [[Copa Libertadores 1967|Copa Libertadores]]
+|color_L=amarillo1|texto_L=[[Copa Libertadores 1967|Copa Libertadores]]
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1967|Segunda División]]
+
+|resultado1=C|resultado2=L|resultado18=D
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Bianco con striscia Blu centrale.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|-
+|align=center|'''{{Ord|4.|to}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+La tabla de goleadores fue la siguiente:<ref>{{cita web|título=Goleadores Campeonato Nacional 1966|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Goleadores/Goleadores%201966.htm|sitioweb=Solofutbol.cl|fechaacceso=2 de diciembre de 2026}}</ref>
+
+{| class="wikitable"  style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|rowspan="2" align="center" |1
+|{{Bandera|ARG|alt}} [[Felipe Bracamonte]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|rowspan="2" align="center" |21
+|-
+|{{Bandera|CHI}} [[Carlos Campos]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|rowspan="2" align="center" |2
+|{{Bandera|CHI}} [[Honorino Landa]]
+|[[Club de Deportes Temuco|Green Cross-Temuco]]
+|rowspan="2" align="center" |19
+|-
+|{{Bandera|CHI}} [[Osvaldo Castro]]
+|[[Club de Deportes Unión La Calera|Unión La Calera]]
+|-
+|align="center" |3
+|{{Bandera|CHI}} [[Juan Soto Mura|Juan Soto]]
+|[[Club Social de Deportes Rangers|Rangers]]
+|align="center" |18
+|-
+|rowspan="2" align="center" |4
+|{{Bandera|ARG|alt}} [[Rodolfo Begorre]]
+|[[Everton de Viña del Mar|Everton]]
+|rowspan="2" align="center" |16
+|-
+|{{Bandera|ARG|alt}} [[Héctor Scandoli]]
+|[[Club Social de Deportes Rangers|Rangers]]
+|-
+|rowspan="3" align="center" |5
+|{{Bandera|CHI}} [[José Eduardo Lagos]]
+|[[Club Social de Deportes Rangers|Rangers]]
+|rowspan="3" align="center" |15
+|-
+|{{Bandera|CHI}} [[Juan Álvarez Rubiño|Juan Álvarez]]
+|[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|-
+|{{Bandera|CHI}} [[Julio Gallardo]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+|rowspan="3" align="center" |6
+|{{Bandera|BRA|1960}} [[Elson Beyruth]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|rowspan="3" align="center" |14
+|-
+|{{Bandera|CHI}} [[Víctor Zelada]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|-
+|{{Bandera|CHI}} [[Luis Hernán Álvarez]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|-
+|rowspan="3" align="center" |7
+|{{Bandera|CHI}} [[Luis Vargas (futbolista)|Luis Vargas]]
+|[[Audax Italiano]]
+|rowspan="3" align="center" |13
+|-
+|{{Bandera|ARG|alt}} [[Mario Desiderio]]
+|[[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|{{Bandera|ARG|alt}} Antonio Sastre
+|[[Club Deportivo Palestino|Palestino]]
+|-
+|rowspan="2" align="center" |8
+|{{Bandera|CHI}} [[Francisco Valdés Muñoz|Francisco Valdés]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|rowspan="2" align="center" |12
+|-
+|{{Bandera|CHI}} [[Luis Aracena]]
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|align="center" |9
+|{{Bandera|CHI}} [[Guillermo Yávar]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align="center" |11
+|-
+|rowspan="4" align="center" |10
+|{{Bandera|CHI}} [[Carlos Reinoso]]
+|[[Audax Italiano]]
+|rowspan="4" align="center" |10
+|-
+|{{Bandera|CHI}} [[Daniel Escudero]]
+|[[Everton de Viña del Mar|Everton]]
+|-
+|{{Bandera|CHI}} [[Santiago Leiva]]
+|[[Club de Deportes Santiago Morning|Santiago Morning]]
+|-
+|{{Bandera|URU}} [[Pedro Graffigna]]
+|[[Club de Deportes Unión La Calera|Unión La Calera]]
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1966|Segunda División 1966]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile66.html RSSSF Chile 1966]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1965|1965]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1966
+| sucesor = [[Primera División de Chile 1967|1967]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1966]]
+[[Categoría:Temporada 1966 de fútbol en Chile|1]]

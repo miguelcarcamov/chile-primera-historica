@@ -1,0 +1,490 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 15 April 1939 – 7 December 1939
+|image = Colocolo1939.JPG
+|caption = Colo-Colo, champions
+|champions=[[Colo-Colo]] (2nd title)
+|relegated=
+|matches=109
+|goals=583
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= [[Alfonso Domínguez (Chilean footballer)|Alfonso Domínguez]]<br />(32 goals)
+|biggest_home_win= 
+|biggest_away_win= 
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=481,533
+|average_attendance=4,417
+|prev_season=[[1938 Primera División de Chile|1938]]
+|next_season=[[1940 Primera División de Chile|1940]]
+}}
+
+The '''1939 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier's 7th season. [[Colo-Colo]] was the tournament's champion, winning its second title.<ref>{{cite web |url =http://www.colocolo.cl/historicos/a1939/ |title = 1939: La primera de Platko | publisher = Colocolo.cl | access-date = 28 February 2018}}</ref>
+
+==First stage==
+
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[:es:Club Deportivo Metropolitano|MET]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNA]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|3–3
+|1–7
+|6–1
+|1–2
+|5–2
+|2–3
+|3–0
+|3–3
+|4–3
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|5–1
+|6–2
+|3–8
+|6–0
+|3–1
+|2–0
+|1–4
+|3–2
+|-
+!<small>[[Colo-Colo]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|4–1
+|9–1
+|5–3
+|3–3
+|5–1
+|3–2
+|1–2
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–3
+|3–1
+|5–7
+|5–1
+|3–4
+|0–2
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|5–2
+|8–3
+|3–3
+|3–4
+|2–1
+|-
+!<small>[[:es:Club Deportivo Metropolitano|Metropolitano]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–7
+|4–4
+|1–2
+|0–5
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–0
+|8–2
+|3–5
+|-
+!<small>[[Santiago National|S. National]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|4–1
+|2–2
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|0–2
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=BAD|name_BAD=[[Badminton F.C.|Badminton]]
+|team3=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team4=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=SMO|name_SMO=[[Santiago Morning]]
+|team6=AUD|name_AUD=[[Audax Italiano]]
+|team7=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team8=SNA|name_SNA=[[Santiago National]]
+|team9=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team10=MET|name_MET=[[:es:Club Deportivo Metropolitano|Metropolitano]]
+|win_COL=6|draw_COL=1|loss_COL=2|gf_COL=38|ga_COL=19
+|win_BAD=6|draw_BAD=1|loss_BAD=2|gf_BAD=32|ga_BAD=21
+|win_MAG=6|draw_MAG=1|loss_MAG=2|gf_MAG=35|ga_MAG=27
+|win_UCH=5|draw_UCH=1|loss_UCH=3|gf_UCH=24|ga_UCH=15
+|win_SMO=5|draw_SMO=1|loss_SMO=3|gf_SMO=37|ga_SMO=29
+|win_AUD=4|draw_AUD=2|loss_AUD=3|gf_AUD=28|ga_AUD=24
+|win_UCA=4|draw_UCA=1|loss_UCA=4|gf_UCA=22|ga_UCA=28
+|win_SNA=1|draw_SNA=3|loss_SNA=5|gf_SNA=15|ga_SNA=27
+|win_GCR=2|draw_GCR=0|loss_GCR=7|gf_GCR=21|ga_GCR=34
+|win_MET=0|draw_MET=1|loss_MET=8|gf_MET=14|ga_MET=42
+
+|col_E=red3|text_E= Eliminated from Second Stage
+|result10=E
+|update=complete|source=
+}}
+
+== Second stage==
+
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNA]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|4–3
+|2–4
+|8–2
+|1–1
+|2–4
+|3–1
+|1–1
+|3–2
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–4
+|4–0
+|0–1
+|1–4
+|1–1
+|1–2
+|1–2
+|-
+!<small>[[Colo-Colo]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|6–2
+|5–1
+|2–2
+|4–1
+|1–1
+|1–0
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|4–4
+|2–1
+|5–2
+|4–5
+|3–1
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|5–6
+|4–2
+|1–0
+|1–1
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|4–0
+|2–1
+|2–3
+|-
+!<small>[[Santiago National|S. National]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|0–5
+|3–1
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|3–1
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=SMO|name_SMO=[[Santiago Morning]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team5=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team6=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team7=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team8=BAD|name_BAD=[[Badminton F.C.|Bádminton]]
+|team9=SNA|name_SNA=[[Santiago National]]
+|win_COL=6|draw_COL=2|loss_COL=0|gf_COL=27|ga_COL=12
+|win_SMO=5|draw_SMO=1|loss_SMO=2|gf_SMO=25|ga_SMO=16
+|win_AUD=4|draw_AUD=2|loss_AUD=2|gf_AUD=24|ga_AUD=18
+|win_UCA=4|draw_UCA=2|loss_UCA=2|gf_UCA=18|ga_UCA=11
+|win_MAG=3|draw_MAG=3|loss_MAG=2|gf_MAG=18|ga_MAG=19
+|win_GCR=3|draw_GCR=1|loss_GCR=4|gf_GCR=22|ga_GCR=31
+|win_UCH=2|draw_UCH=1|loss_UCH=5|gf_UCH=11|ga_UCH=17
+|win_BAD=1|draw_BAD=1|loss_BAD=6|gf_BAD=14|ga_BAD=18
+|win_SNA=1|draw_SNA=1|loss_SNA=6|gf_SNA=10|ga_SNA=27
+
+|col_E=red3|text_E=Eliminated from Third Stage
+|result9=E
+|update=complete|source=
+}}
+
+== Third stage==
+
+===Scores===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|3–4
+|3–2
+|3–3
+|6–2
+|2–1
+|1–1
+|3–4
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|0–7
+|2–4
+|3–3
+|1–4
+|2–0
+|3–3
+|-
+!<small>[[Colo-Colo]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|4–3
+|3–3
+|3–1
+|3–1
+|3–2
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|5–1
+|5–7
+|2–2
+|3–1
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|1–3
+|2–2
+|2–2
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–4
+|4–2
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|2–0
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=SMO|name_SMO=[[Santiago Morning]]
+|team4=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team5=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team6=BAD|name_BAD=[[Badminton F.C.|Bádminton]]
+|team7=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team8=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|win_COL=5|draw_COL=1|loss_COL=1|gf_COL=25|ga_COL=13
+|win_AUD=3|draw_AUD=2|loss_AUD=2|gf_AUD=21|ga_AUD=17
+|win_SMO=4|draw_SMO=0|loss_SMO=3|gf_SMO=22|ga_SMO=18
+|win_GCR=3|draw_GCR=2|loss_GCR=2|gf_GCR=25|ga_GCR=20
+|win_UCA=2|draw_UCA=3|loss_UCA=2|gf_UCA=12|ga_UCA=12
+|win_BAD=2|draw_BAD=2|loss_BAD=3|gf_BAD=15|ga_BAD=24
+|win_UCH=1|draw_UCH=2|loss_UCH=4|gf_UCH=14|ga_UCH=20
+|win_MAG=0|draw_MAG=4|loss_MAG=3|gf_MAG=14|ga_MAG=24
+|update=complete|source=
+}}
+
+== Final standings ==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=SMO|name_SMO=[[Santiago Morning]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team5=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team6=BAD|name_BAD=[[Badminton F.C.|Bádminton]]
+|team7=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team8=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team9=SNA|name_SNA=[[Santiago National]]
+|team10=MET|name_MET=[[:es:Club Deportivo Metropolitano|Metropolitano]]
+|win_COL=17|draw_COL=4|loss_COL=3|gf_COL=90|ga_COL=44
+|win_SMO=14|draw_SMO=2|loss_SMO=8|gf_SMO=84|ga_SMO=63
+|win_AUD=11|draw_AUD=6|loss_AUD=7|gf_AUD=73|ga_AUD=59
+|win_UCA=10|draw_UCA=6|loss_UCA=8|gf_UCA=52|ga_UCA=51
+|win_MAG=9|draw_MAG=8|loss_MAG=7|gf_MAG=67|ga_MAG=70
+|win_BAD=9|draw_BAD=4|loss_BAD=11|gf_BAD=61|ga_BAD=63
+|win_UCH=8|draw_UCH=4|loss_UCH=12|gf_UCH=49|ga_UCH=52
+|win_GCR=8|draw_GCR=3|loss_GCR=13|gf_GCR=68|ga_GCR=85
+|win_SNA=2|draw_SNA=4|loss_SNA=11|gf_SNA=25|ga_SNA=54
+|win_MET=0|draw_MET=1|loss_MET=8|gf_MET=14|ga_MET=42
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1939 champions|[[Colo-Colo]]|2nd}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Alfonso Domínguez (Chilean footballer)|Alfonso Domínguez]]||[[Colo-Colo]]||'''32'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile39.html RSSSF Chile 1939]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1939 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1939 in Chilean football|Primera]]
+[[Category:1939 in South American football leagues|Chile]]

@@ -1,0 +1,3293 @@
+En este anexo se detallan los partidos del torneo de la [[Primera División de Chile 1994]], detallados para cada una de las 30 fechas de la primera y segunda rueda.
+
+== Detalles de partidos ==
+=== Primera rueda ===
+==== Fecha 1 ====
+{{Partido
+|fecha         = {{fecha|7|5|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 5:1''' (1:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|11||81}}<br />[[Luka Tudor|Tudor]] {{gol|47}}<br />[[Rodrigo Barrera|Barrera]] {{gol|80}}<br />[[Sergio Vázquez|S. Vásquez]] {{gol|86}}
+|golesvisita   = {{gol|57}} [[Héctor Puebla|Puebla]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 17.720
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|5|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 0:5''' (0:2)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|golesvisita   = {{gol|11||59}} [[Marcelo Salas|Salas]]<br />{{gol|35}} [[Raúl Aredes|Aredes]]<br />{{gol|58|pen.}} [[Esteban Valencia|Valencia]]<br />{{gol|80}} [[Cristián Castañeda|C. Castañeda]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 8.279
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|5|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.008
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|5|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.732
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|5|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Rolando Santelices|Santelices]] {{gol|71}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 1.445
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|5|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 5:1''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Aníbal González Espinoza|A. González]] {{gol|54||77}}<br />[[Juan Castillo Balcázar|Castillo]] {{gol|67}}<br />[[Toninho dos Santos|Toninho]] {{gol|70|pen.}}<br />[[Rubén Vallejos|Vallejos]] {{gol|85}}
+|golesvisita   = {{gol|88}} [[Carlos Barraza Berenguela|Barraza]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 9.518
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|5|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Gabriel Caballero|Caballero]] {{gol|64}}<br />[[Fernando Vergara|Vergara]] {{gol|80}}
+|golesvisita   = {{gol|25}} [[Ricardo Rojas Trujillo|Rojas]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 4.950
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|5|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 3.359
+|refe          = Luis Osorio
+|reporte       = 
+}}
+
+==== Fecha 2 ====
+{{Partido
+|fecha         = {{fecha|14|5|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Gilberto Torres|Torres]] {{gol|85}}
+|golesvisita   = {{gol|78}} [[José Luis Sierra Pando|Sierra]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 3.800
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|5|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Luka Tudor|Tudor]] {{gol|87}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 15.702
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|5|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Alejandro Glaría|Glaría]] {{gol|46||54|pen.}}
+|golesvisita   = {{gol|84||90}} [[Mariano Puyol|Puyol]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 3.165
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|5|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 4:1''' (2:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Christian Riadi|Riadi]] {{gol|31}}<br />[[Eric Lecaros|Lecaros]] {{gol|41||50||79}}
+|golesvisita   = {{gol|35}} [[Ariel Bravo|A. Bravo]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.997 
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|5|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 3:1''' (2:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Juan Carlos Ibáñez|Ibáñez]] {{gol|5}}<br />[[Marcelo Salas|Salas]] {{gol|14||88|pen.}}
+|golesvisita   = {{gol|30}} [[Toninho dos Santos|Toninho]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 64.992 
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|5|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Clarence Acuña|Acuña]] {{gol|12}}<br />[[Jorge Manuel Díaz|Díaz]] {{gol|58}}<br />[[Joel Molina|Molina]] {{gol|76}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.165
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|5|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|golesvisita   = {{gol|69}} [[Rolando Santelices|Santelices]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 2.137
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|5|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 4:2''' (2:1)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Miguel Latín|Latín]] {{gol|1}}<br />[[Sergio Vázquez (futbolista uruguayo)|Vázquez]] {{gol|3}}<br />[[Carlos Soto Olivares|C. Soto]] {{gol|48}}<br />[[Mario Véner|Véner]] {{gol|60}}
+|golesvisita   = {{gol|41|pen.}} [[Daniel Fuentes Sánchez|Fuentes]]<br />{{gol|62}} [[Claudio Álvarez|Álvarez]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 3.595
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+
+==== Fecha 3 ====
+{{Partido
+|fecha         = {{fecha|20|5|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 5:1''' (2:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|32}}<br />[[Ricardo Rojas Trujillo|Rojas]] {{gol|38}}<br />[[Rodrigo Ruiz|Ruiz]] {{gol|48}}<br />[[José Luis Sánchez Moretti|Sánchez]] {{gol|59||61}}
+|golesvisita   = {{gol|50}} [[Juan Quiroga|Quiroga]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.248
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|5|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Claudio Arturi|Arturi]] {{gol|66}}
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 4.316
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|5|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 2:4''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Sergio Marchant|Marchant]] {{gol|51|pen.}}<br />[[Valdir Pereira Silva|Valdir Pereira]] {{gol|65}}
+|golesvisita   = {{gol|12}} [[Alberto Federico Acosta|Acosta]]<br />{{gol|70}} [[Daniel López Rojas|López]]<br />{{gol|72}} [[Raimundo Tupper|Tupper]]<br />{{gol|84}} [[Juvenal Olmos|Olmos]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 13.120
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|5|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 3:2''' (1:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Pablo Lenci|Lenci]] {{gol|37}}<br />[[Adolfo Esparza|Esparza]] {{gol|50}}<br />Barraza {{gol|87|pen.}}
+|golesvisita   = {{gol|11|pen.}} [[Alejandro Glaría|Glaría]]<br />{{gol|59}} [[Juan Covarrubias|Covarrubias]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.627
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|5|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:2''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Rolando Santelices|Santelices]] {{gol|44}}
+|golesvisita   = {{gol|49}} [[Juan Carlos Ibáñez|Ibáñez]]<br />{{gol|71|pen.}} [[Esteban Valencia|Valencia]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 10.351
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|5|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:2''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Jorge Contreras Lira|Contreras]] {{gol|90}}
+|golesvisita   = {{gol|52||80}} [[Carlos Soto Olivares|C. Soto]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 10.811
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|5|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Nelson Lizana|Lizana]] {{gol|88}}
+|golesvisita   = {{gol|27}} [[Malcom Moyano|Moyano]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 1.801
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|5|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Claudio Álvarez|Álvarez]] {{gol|81}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 1.631
+|refe          = Hernán Silva
+|reporte       = 
+}}
+
+==== Fecha 4 ====
+{{Partido
+|fecha         = {{fecha|28|5|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Pedro González Vera|P. González]] {{gol|50}}<br />[[Alejandro Glaría|Glaría]] {{gol|83}}<br />[[Fernando Cornejo|Cornejo]] {{gol|86}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.746
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|5|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Néstor Gorosito|Gorosito]] {{gol|35}}<br />[[Alberto Federico Acosta|Acosta]] {{gol|79}}
+|golesvisita   = {{gol|85}} [[Nelson Sandoval|Sandoval]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 13.728
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|5|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 3:7''' (1:3)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Juan Quiroga|Quiroga]] {{gol|16}}<br />Sosa {{gol|73}}<br />[[Gastón Cid|Cid]] {{gol|78|pen.}}
+|golesvisita   = {{gol|14||33||57||63}} [[Diego Oyarbide|Oyarbide]]<br />{{gol|42}} [[Hugo Monardes|Monardes]]<br />{{gol|54|pen.}} [[Marco Antonio Cornez|Cornez]]<br />{{gol|83}} [[Gilberto Torres|Torres]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.690
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|5|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:2''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|golesvisita   = {{gol|63}} [[Rubén Vallejos|Vallejos]]<br />{{gol|80}} [[Juan Castillo Balcázar|Castillo]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|5|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Mauro Meléndez|Meléndez]] {{gol|8|pen.}}
+|golesvisita   = {{gol|79}} [[Claudio Álvarez|Álvarez]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 2.785
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|5|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Sergio Orzuza|Orzuza]] {{gol|24}}
+|golesvisita   = {{gol|4}} [[Gabriel Caballero|Caballero]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 2.686
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|5|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 5:2''' (1:2)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Cristián Castañeda|C. Castañeda]] {{gol|44}}<br />[[Marcelo Salas|Salas]] {{gol|53}}<br />[[Esteban Valencia|Valencia]] {{gol|71}}<br />[[Juan Carlos Ibáñez|Ibáñez]] {{gol|87}}<br />[[Cristián Mora|Mora]] {{gol|89}}
+|golesvisita   = {{gol|19}} [[Ricardo Rojas Trujillo|Rojas]]<br />{{gol|39}} [[Rodrigo Ruiz|Ruiz]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 27.542
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|5|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Carlos Soto Olivares|C. Soto]] {{gol|57}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.886
+|refe          = Hernán Silva
+|reporte       = 
+}}
+
+==== Fecha 5 ====
+{{Partido
+|fecha         = {{fecha|2|6|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Claudio Arturi|Arturi]] {{gol|42}}<br />[[Fernando Vergara|Vergara]] {{gol|53}}
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 4.360
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|6|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 2:3''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Ariel Bravo|A. Bravo]] {{gol|64||83}}
+|golesvisita   = {{gol|13}} [[Rodrigo Barrera|Barrera]]<br />{{gol|48}} [[Alberto Federico Acosta|Acosta]]<br />{{gol|50|a.g.}} [[Juan Alvariño|Alvariño]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 3.487
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|6|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Nelson Sandoval|Sandoval]] {{gol|90}}
+|golesvisita   = {{gol|40}} [[Sergio Orzuza|Orzuza]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.082
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|6|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:1''' (2:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[José Luis Sierra Pando|Sierra]] {{gol|20}}<br />[[José Luis Sánchez Moretti|Sánchez]] {{gol|25}}<br />[[Mario Lucca|Lucca]] {{gol|83|pen.}}
+|golesvisita   = {{gol|87}} [[Franz Arancibia|Arancibia]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.500
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|6|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Luis Avelino Ceballos|Ceballos]] {{gol|42}}<br />[[Toninho dos Santos|Toninho]] {{gol|84}}
+|golesvisita   = {{gol|80}} [[Malcom Moyano|Moyano]]<br />{{gol|87}} [[Moisés Ávila|Ávila]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 14.109
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|6|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 2:1''' (2:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    =  [[Daniel Fuentes Sánchez|Fuentes]] {{gol|27|pen.}}<br />[[José Ortega Retamal|Ortega]] {{gol|33}}
+|golesvisita   = {{gol|56}} [[Alejandro Glaría|Glaría]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.668
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|6|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Marcos Rodríguez Toledo|Rodríguez]] {{gol|29}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.088
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|6|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Wilson Fre|Fre]] {{gol|76}}
+|golesvisita   = {{gol|49}} [[Juan Carlos Ibáñez|Ibáñez]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 12.422
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 6 ====
+{{Partido
+|fecha         = {{fecha|4|6|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:3''' (0:2)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|25}} [[Rodrigo Ruiz|Ruiz]]<br />{{gol|35}} [[José Luis Sánchez Moretti|Sánchez]]<br />{{gol|50}} [[Ricardo Rojas Trujillo|R. Rojas]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 752
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|6|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 9.152
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|6|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Carlos Rojas Medina|C. Rojas]] {{gol|76}}
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.094
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|6|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Luka Tudor|Tudor]] {{gol|70}}
+|golesvisita   = {{gol|67}} [[José Ortega Retamal|Ortega]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 12.169
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|6|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 5:2''' (3:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Malcom Moyano|Moyano]] {{gol|8||10||55}}<br />[[Mauricio Illesca|Illesca]] {{gol|44}}<br />[[Clarence Acuña|Acuña]] {{gol|57}}
+|golesvisita   = {{gol|14}} [[Carlos Rojas Espinal|C. Rojas]]<br />{{gol|51}} [[Marcos Rodríguez Toledo|Rodríguez]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.054
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|6|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 1:3''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Sergio Orzuza|Orzuza]] {{gol|61}}
+|golesvisita   = {{gol|70}} [[Luis Rodríguez Muelas|L. Rodríguez]]<br />{{gol|74||83}} [[Sergio Salgado|Salgado]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 2.895
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|6|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Franz Arancibia|Arancibia]] {{gol|67||74}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.081
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|6|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Marcelo Salas|Salas]] {{gol|9}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 17.346
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+
+==== Fecha 7 ====
+{{Partido
+|fecha         = {{fecha|11|6|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:3''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Fernando Vergara|Vergara]] {{gol|69}}<br />[[Leonel Herrera Silva|Herrera]] {{gol|74}}
+|golesvisita   = {{gol|28||57||67}} [[Marcelo Salas|Salas]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|6|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[José Carlos Roldán|Roldán]] {{gol|20}}<br />[[Luis Castillo Araya|Castillo]] {{gol|39}}<br />[[Luis Caballero Chandía|Caballero]] {{gol|88}}
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 2.216
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|6|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|golesvisita   = {{gol|52}} [[Malcom Moyano|Moyano]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.662
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|6|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 4:0''' (1:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Sergio Salgado|Salgado]] {{gol|41|pen.}}<br />[[Osvaldo Ozzán|Ozzán]] {{gol|52||63}}<br />[[Ariel Bravo|A. Bravo]] {{gol|69}}
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.485
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|6|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 3:1''' (0:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = Sosa {{gol|67||79}}<br />[[Yerko Gálvez|Gálvez]] {{gol|89}}
+|golesvisita   = {{gol|41}} [[José Pérez Cisternas|Pérez]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.927
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|6|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 3:2''' (1:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Héctor Puebla|Puebla]] {{gol|14|a.g.}}<br />[[Luis Bustos Valdés|Bustos]] {{gol|52}}<br />[[Carlos Rojas Espinal|Rojas]] {{gol|75}}
+|golesvisita   = {{gol|7}} [[Alejandro Glaría|Glaría]]<br />{{gol|72}} [[Pedro González Vera|P. González]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.268
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|6|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|41|pen.|88}} [[Alberto Federico Acosta|Acosta]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 42.505
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|6|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Daniel Fuentes Sánchez|Fuentes]] {{gol|51|pen.}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.256
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+
+==== Fecha 8 ====
+{{Partido
+|fecha         = {{fecha|23|7|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 8:1''' (3:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|9|pen.|28||66}}<br />[[Miguel Ardiman|Ardiman]] {{gol|23}}<br />[[Rodrigo Barrera|Barrera]] {{gol|70}}<br />[[Luka Tudor|Tudor]] {{gol|72||90}}<br />[[Jorge Gabriel Vázquez|J. Vásquez]] {{gol|74}}
+|golesvisita   = {{gol|84|pen.}} [[Luis Bustos Valdés|Bustos]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 8.204
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|7|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Hugo Brizuela|Brizuela]] {{gol|90}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 2.702
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|7|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 2:2''' (0:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Sergio Salgado|Salgado]] {{gol|51}}<br />[[Nelson Lizana|Lizana]] {{gol|83}}
+|golesvisita   = {{gol|44}} [[Leonel Herrera Silva|Herrera]]<br />{{gol|65|pen.}} [[Fernando Vergara|Vergara]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 1.774
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|7|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = Parra {{gol|74}}
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.241
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|7|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:2''' (0:2)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|golesvisita   = {{gol|10||38}} [[Juan Quiroga|Quiroga]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 495
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|7|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|67}} [[Cristián Montecinos|Montecinos]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.539
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|9|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|golesvisita   = {{gol|64}} [[Marcelo Salas|Salas]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 12.338
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|9|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 10.185
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+
+==== Fecha 9 ====
+{{Partido
+|fecha         = {{fecha|30|7|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 3.225
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|7|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Fernando Vergara|Vergara]] {{gol|15}}<br />[[Mario Araya|Araya]] {{gol|25}}
+|golesvisita   = {{gol|55}} [[Mario Véner|Véner]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 3.046
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|7|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Roberto Corro|Corro]] {{gol|72}}
+|golesvisita   = {{gol|81}} [[Marcelo Álvarez Rivera|Álvarez]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 2.205
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|7|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Toninho dos Santos|Toninho]] {{gol|78|pen.}}
+|golesvisita   = {{gol|56}} [[Claudio Valz|Valz]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 10.242
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|7|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Marcelo Salas|Salas]] {{gol|83}}<br />[[Luis Guarda|Guarda]] {{gol|85}}
+|golesvisita   = {{gol|41}} [[Hugo Bravo|Bravo]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 12.802
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|7|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:2''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|64}}
+|golesvisita   = {{gol|27}} [[Néstor Gorosito|Gorosito]]<br />{{gol|59}} [[Alberto Federico Acosta|Acosta]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 12.000
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|7|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:0
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Félix Brítez Román|Britez]] {{gol|84}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.500
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|7|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Víctor Monje|V. Monje]] {{gol|55}}
+|golesvisita   = {{gol|33}} [[Ariel Bravo|A. Bravo]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.046
+|refe          = Luis Osorio
+|reporte       = 
+}}
+
+==== Fecha 10 ====
+{{Partido
+|fecha         = {{fecha|6|8|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|43||67|pen.}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 8.669
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|8|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 2:3''' (1:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Juan Carlos Araya Sánchez|Araya]] {{gol|44||47}}
+|golesvisita   = {{gol|32||72}} [[Félix Brítez Román|Britez]]<br />{{gol|58}} [[Omar Gómez Ortigoza|Gómez]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.044
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Marcelo Álvarez Rivera|Álvarez]] {{gol|50}}<br />[[Norberto Retamar|Retamar]] {{gol|62}}
+|golesvisita   = {{gol|26}} [[Juan Quiroga|Quiroga]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.650
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Nelson Soto|Soto]] {{gol|61}}<br />[[Nelson Pizarro Donoso|Pizarro]] {{gol|85}}
+|golesvisita   = {{gol|75}} [[Rubén Silva|Silva]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.909
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Moisés Ávila|Ávila]] {{gol|11}}<br />[[Mauro Meléndez|Meléndez]] {{gol|84|pen.}}<br />[[Malcom Moyano|Moyano]] {{gol|90}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 10.026
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 2:1''' (2:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Ricardo Lee|Lee]] {{gol|10}}<br />[[Valdir Pereira Silva|Valdir Pereira]] {{gol|25}}
+|golesvisita   = {{gol|12}} [[Carlos María Morales Maeso|Morales]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 2.806
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|golesvisita   = {{gol|51}} [[Miguel Ramírez|Ramírez]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 5.036
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|8|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 1:2''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Rolando Azas|Azas]] {{gol|25}}
+|golesvisita   = {{gol|74}} [[Leonel Herrera Silva|Herrera]]<br />{{gol|85}} Hormazábal
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.347
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+
+==== Fecha 11 ====
+{{Partido
+|fecha         = {{fecha|13|8|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 2:2''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = Ceballos {{gol|61||81}}
+|golesvisita   = {{gol|20}} [[Juvenal Olmos|Olmos]]<br />{{gol|90}} [[Néstor Gorosito|Gorosito]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 8.000
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|8|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 4:2''' (2:2)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Ricardo Rojas Trujillo|Rojas]] {{gol|32||60}}<br />[[Cristián Montecinos|Montecinos]] {{gol|43}}<br />[[José Luis Sánchez Moretti|Sánchez]] {{gol|65}}
+|golesvisita   = {{gol|41|pen.|45|pen.}} Barraza
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.995
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|8|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:2''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|46}}
+|golesvisita   = {{gol|57}} [[Álvaro Barco|Barco]]<br />{{gol|70}} [[Eric Lecaros|Lecaros]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 3.935
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|8|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.367
+|refe          = Juan Carlos Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|8|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 13.268
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|8|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 5:0''' (3:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Ricardo González Reinoso|R. González]] {{gol|10}}<br />[[Patricio Yáñez|Yáñez]] {{gol|20}}<br />[[Marcelo Vega|Vega]] {{gol|41}}<br />[[Toninho dos Santos|Toninho]] {{gol|61|pen.|75}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 14.007
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|8|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 4:0''' (2:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Wilson Contreras|Contreras]] {{gol|9}}<br />[[Luis Castillo Araya|Castillo]] {{gol|45}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|46||51}}
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 1.774
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|8|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Sergio Vázquez (futbolista uruguayo)|Vásquez]] {{gol|57}}
+|golesvisita   = {{gol|80}} [[Mauricio Illesca|Illesca]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.953
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+
+==== Fecha 12 ====
+{{Partido
+|fecha         = {{fecha|20|8|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|golesvisita   = {{gol|37}} [[Luis Castillo Araya|Castillo]]<br />{{gol|64}} [[Carlos Gustavo De Luca|De Luca]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.665
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|8|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:0''' (0:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Miguel Ramírez|M. Ramírez]] {{gol|48}}<br />[[Marcelo Vega|Vega]] {{gol|89}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 11.205
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|8|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Jorge Manuel Díaz|Díaz]] {{gol|20}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.855
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|8|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:2''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Ariel Bravo|A. Bravo]] {{gol|50}}
+|golesvisita   = {{gol|39}} [[Carlos María Morales Maeso|C. Morales]]<br />{{gol|47}} [[Cristián Montecinos|Montecinos]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.391
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|8|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Sergio Vázquez|S. Vásquez]] {{gol|59}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 64.862
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|8|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 1:2''' (1:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Cristián Olguín Acuña|Olguín]] {{gol|4}}
+|golesvisita   = {{gol|23||54}} [[Carlos Ramón González (futbolista)|C. González]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 1.625
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|8|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:2''' (1:2)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Alejandro Glaría|Glaría]] {{gol|20}}<br />[[Daniel Fascioli|Fascioli]] {{gol|72}}
+|golesvisita   = {{gol|12}} [[Mario Véner|Véner]]<br />{{gol|24}} [[Franz Arancibia|Arancibia]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.957
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|8|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 3:3''' (2:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Claudio Álvarez|Álvarez]] {{gol|5||17}}<br />[[Daniel Fuentes Sánchez|Fuentes]] {{gol|60|pen.}}
+|golesvisita   = {{gol|34|pen.}} [[Luis Bustos Valdés|Bustos]]<br />{{gol|67}} [[Félix Brítez Román|Brítez]]<br />{{gol|75}} [[Miguel Ponce|Ponce]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.165
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+
+==== Fecha 13 ====
+{{Partido
+|fecha         = {{fecha|27|8|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Jaime Baeza|Baeza]] {{gol|7}}
+|golesvisita   = {{gol|87}} [[Rubén Vallejos|Vallejos]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 15.035
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|8|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 1:2''' (0:1)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[José Luis Sánchez Moretti|Sánchez]] {{gol|49}}
+|golesvisita   = {{gol|42}} [[Daniel Fuentes Sánchez|Fuentes]]<br />{{gol|77}} [[Rolando Azas|Azas]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.487
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|8|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Patricio Mardones|Mardones]] {{gol|30}}
+|golesvisita   = {{gol|59}} [[Sergio Orzuza|Orzuza]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 11.873
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|8|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 3:2''' (1:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Diego Oyarbide|Oyarbide]] {{gol|6||54}}<br />[[Luis Castillo Araya|Castillo]] {{gol|61}}
+|golesvisita   = {{gol|38||87}} [[Marco Fajre|Fajre]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 4.169
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|8|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|8|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.012
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|8|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Gabriel Caballero|Caballero]] {{gol|45}}
+|golesvisita   = {{gol|77}} [[Malcom Moyano|Moyano]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.688
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|8|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 11.873
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+
+==== Fecha 14 ====
+{{Partido
+|fecha         = {{fecha|3|9|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|golesvisita   = {{gol|2}} [[Fabián Guevara|Guevara]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 6.785
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|9|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 10:1''' (2:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Luka Tudor|Tudor]] {{gol|10||62||68|pen.|77}}<br />[[Jorge Gabriel Vázquez|J. Vázquez]] {{gol|45}}<br />[[Nelson Parraguez|Parraguez]] {{gol|57}}<br />[[Néstor Gorosito|Gorosito]] {{gol|65|pen.}}<br />[[Rodrigo Barrera|Barrera]] {{gol|70||81}}<br />[[Sergio Vázquez|S. Vásquez]] {{gol|87}}
+|golesvisita   = {{gol|16}} [[Eric Lecaros|Lecaros]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 13.282
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|9|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Marcelo Vega|Vega]] {{gol|57}}<br />[[Marco Etcheverry|Etcheverry]] {{gol|64}}
+|golesvisita   = {{gol|37}} [[Claudio Figueroa|Figueroa]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 18.567
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|9|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 3:3''' (3:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Sergio Salgado|Salgado]] {{gol|12||24}}<br />[[Ariel Bravo|A. Bravo]] {{gol|40}}
+|golesvisita   = {{gol|51||67}} [[Carlos Ramón González (futbolista)|C. González]]<br />{{gol|70}} [[Leonel Herrera Silva|Herrera]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.022
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|9|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Luis Bustos Valdés|Bustos]] {{gol|45}}
+|golesvisita   = {{gol|62}} [[Leonel Herrera Silva|Herrera]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.320
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|9|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Sergio Orzuza|Orzuza]] {{gol|1}}
+|golesvisita   = {{gol|89}} [[Roberto Reynero|Reynero]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 2.394
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|9|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 8:1''' (3:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = Rojas {{gol|19}}<br />[[Juan Covarrubias|Covarrubias]] {{gol|29}}<br />[[Daniel Fascioli|Fascioli]] {{gol|41||58||68}}<br />[[Alejandro Glaría|Glaría]] {{gol|55||65||80}}
+|golesvisita   = {{gol|82}} [[Malcom Moyano|Moyano]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.776
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|9|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 0:1''' (0:1)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|golesvisita   = {{gol|8}} [[Carlos Gustavo De Luca|De Luca]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 3.605
+|refe          = Carlos Robles
+|reporte       = 
+}}
+==== Fecha 15 ====
+{{Partido
+|fecha         = {{fecha|10|9|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 1:3''' (1:2)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Luis Castillo Araya|Castillo]] {{gol|40}}
+|golesvisita   = {{gol|24||30}} [[Patricio Yáñez|Yáñez]]<br />{{gol|70}} [[Toninho dos Santos|Toninho]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 11.081
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|9|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Pablo Galdames|Galdames]] {{gol|50}}<br />[[Ricardo Rojas Trujillo|Rojas]] {{gol|57}}<br />[[José Luis Sánchez Moretti|Sánchez]] {{gol|84}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.594
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|9|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Malcom Moyano|Moyano]] {{gol|82}}
+|golesvisita   = {{gol|64}} [[Luka Tudor|Tudor]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|9|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Juan Quiroga|Quiroga]] {{gol|44}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|9|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Fabián Guevara|Guevara]] {{gol|26}}<br />[[Marcelo Salas|Salas]] {{gol|87}}
+|golesvisita   = {{gol|67}} [[Sergio Salgado|Salgado]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 13.216
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|9|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 3:2''' (1:1)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Walter Pajón|Pajón]] {{gol|27}}<br />[[Nelson Pizarro Donoso|Pizarro]] {{gol|87}}<br />[[Álvaro Barco|Barco]] {{gol|90}}
+|golesvisita   = {{gol|15}} [[Mario Cruz Fernández|Cruz]]<br />{{gol|88|pen.}} [[Sergio Marchant|Marchant]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.357
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|9|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Mario Araya|Araya]] {{gol|3}}<br />[[Leonel Herrera Silva|Herrera]] {{gol|90}}
+|golesvisita   = {{gol|47}} [[Alejandro Glaría|Glaría]]<br />{{gol|54}} [[Pedro González Vera|P. González]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 8.000
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|9|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Gustavo Poirrier|Poirrier]] {{gol|1||8}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 3.920
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+
+=== Segunda rueda ===
+==== Fecha 16 ====
+{{Partido
+|fecha         = {{fecha|24|9|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Luis Castillo Araya|Castillo]] {{gol|15}}
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 1.946
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|9|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 9.949
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|9|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = Gutiérrez {{gol|35}}<br />[[Alejandro Bernal Gutiérrez|Bernal]] {{gol|81}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.498
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|9|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 5:1''' (1:1)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Juan Carlos Ibáñez|Ibáñez]] {{gol|21}}<br />[[Marcelo Salas|Salas]] {{gol|57||73||86}}<br />[[Rodrigo Goldberg|Goldberg]] {{gol|89}}
+|golesvisita   = {{gol|27|a.g.}} [[Ronald Fuentes|R. Fuentes]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 12.446
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|9|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 4:1''' (2:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Jorge Manuel Díaz|Díaz]] {{gol|14||37||63}}<br />[[Malcom Moyano|Moyano]] {{gol|55}}
+|golesvisita   = {{gol|57}} [[Sergio Orzuza|Orzuza]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.224
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|9|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Alejandro Glaría|Glaría]] {{gol|87|pen.}}
+|golesvisita   = {{gol|78}} [[Luka Tudor|Tudor]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 5.687
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|9|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 3:1''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[César Díaz Escobar|Díaz]] {{gol|73}}<br />[[José Horacio Lugo|Lugo]] {{gol|75}}<br />[[Nelson Pizarro Donoso|Pizarro]] {{gol|78}}
+|golesvisita   = {{gol|31}} Araya
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.580
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|9|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Sergio Vázquez (futbolista uruguayo)|Vásquez]] {{gol|54}}<br />[[Mario Véner|Véner]] {{gol|59}}<br />Chávez {{gol|89}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.596
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+
+==== Fecha 17 ====
+{{Partido
+|fecha         = {{fecha|1|10|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[George Biehl|Biehl]] {{gol|48}}<br />[[Lester Lacroix|Lacroix]] {{gol|69}}
+|golesvisita   = {{gol|25}} [[Luka Tudor|Tudor]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 15.000
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|10|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 3:1''' (0:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = Barraza {{gol|54|pen.}}<br />[[Adolfo Esparza|Esparza]] {{gol|64}}<br />[[Carlos Rojas Medina|C. Rojas]] {{gol|76}}
+|golesvisita   = {{gol|24}} [[Jorge Manuel Díaz|Díaz]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.778
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|10|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 3:1''' (2:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Rubén Espinoza|Espinoza]] {{gol|27|pen.}}<br />[[Alejandro Bernal Gutiérrez|Bernal]] {{gol|32}}<br />[[Carlos María Morales Maeso|Morales]] {{gol}}
+|golesvisita   = {{gol|86|pen.}} [[Marco Antonio Cornez|Cornez]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.548
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|10|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Félix Brítez Román|Brítez]] {{gol|38}}<br />[[Marcos Rodríguez Toledo|Rodríguez]] {{gol|83}}
+|golesvisita   = {{gol|87}} Ceballos
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 1.887
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|10|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 65.516
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|10|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 2:2''' (1:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Sergio Orzuza|Orzuza]] {{gol|28||85}}
+|golesvisita   = {{gol|25|pen.}} [[Alejandro Glaría|Glaría]]<br />{{gol|47}} Rojas
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 4.184
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|10|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 2:2''' (0:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Ariel Bravo|A. Bravo]] {{gol|58}}<br />[[Sergio Salgado|Salgado]] {{gol|84}}
+|golesvisita   = {{gol|30|pen.}} [[Hugo Bravo|H. Bravo]]<br />{{gol|86}} Huerta
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 1.827
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|10|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 2:2''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Francisco Ugarte Hidalgo|Ugarte]] {{gol|48}}<br />[[Rolando Azas|Azas]] {{gol|62}}
+|golesvisita   = {{gol|71}} [[Franz Arancibia|Arancibia]]<br />{{gol|78}} [[Gustavo Poirrier|Poirrier]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.654
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+
+==== Fecha 18 ====
+{{Partido
+|fecha         = {{fecha|8|10|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Alejandro Glaría|Glaría]] {{gol|90|pen.}}
+|golesvisita   = {{gol|34}} [[Jorge Cerino|Cerino]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.729
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|10|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:1''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|3}} [[Carlos María Morales Maeso|Morales]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 3.079
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|10|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 4:1''' (1:1)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|41||46|pen.|57}}<br />[[Néstor Gorosito|Gorosito]] {{gol|70}}
+|golesvisita   = {{gol|30}} [[Mariano Puyol|Puyol]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 16.307 
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|10|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Juan Carlos Ibáñez|Ibáñez]] {{gol|19}}
+|golesvisita   = {{gol|69}} [[Carlos Rojas Espinal|Rojas]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 18.737
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|10|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Moisés Ávila|Ávila]] {{gol|20}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.856
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|10|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|golesvisita   = {{gol|3}} [[Leonel Herrera Silva|Herrera]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 2.000
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|10|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 3:1''' (2:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Nelson Pizarro Donoso|Pizarro]] {{gol|2}}<br />[[José Horacio Lugo|Lugo]] {{gol|32}}<br />[[Walter Pajón|Pajón]] {{gol|80|pen.}}
+|golesvisita   = {{gol|88}} [[Francisco Ugarte Hidalgo|Ugarte]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.629
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|10|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Franz Arancibia|Arancibia]] {{gol|90}}
+|golesvisita   = {{gol|24}} [[Héctor Tapia|Tapia]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 20.105
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+
+==== Fecha 19 ====
+{{Partido
+|fecha         = {{fecha|11|10|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:3''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|golesvisita   = {{gol|53}} [[Néstor Gorosito|Gorosito]]<br />{{gol|55}} [[Rodrigo Barrera|Barrera]]<br />{{gol|88}} [[Sebastián Rozental|Rozental]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 6.551
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|10|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 3:1''' (1:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Gabriel Caballero|Caballero]] {{gol|25}}<br />[[Leonel Herrera Silva|Herrera]] {{gol|52}}<br />[[Jorge Gómez|Gómez]] {{gol|62}}
+|golesvisita   = {{gol|65}} [[Sergio Orzuza|Orzuza]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 3.384
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|10|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 2:3''' (2:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = Neira {{gol|18}}<br />[[Sergio Salgado|Salgado]] {{gol|34}}
+|golesvisita   = {{gol|70||81||90}} [[Alejandro Glaría|Glaría]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 2.008
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|10|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[David Gómez Parada|Gómez]] {{gol|47|a.g.}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 2.268
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|10|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:5''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Mario Lucca|Lucca]] {{gol|54}}<br />[[Rubén Espinoza|Espinoza]] {{gol|58}}
+|golesvisita   = {{gol|31}} [[Patricio Mardones|Mardones]]<br />{{gol|51||87}} [[Marcelo Salas|Salas]]<br />{{gol|69}} [[Cristián Castañeda|C. Castañeda]]<br />{{gol|89}} [[Juan Carlos Ibáñez|Ibáñez]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 19.983
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|10|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 1:2''' (0:2)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Daniel Fuentes Sánchez|Fuentes]] {{gol|81|pen.}}
+|golesvisita   = {{gol|1}} [[Jorge Manuel Díaz|Díaz]]<br />{{gol|5}} [[Luis Medina Arévalo|Medina]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.600
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|10|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 4:2''' (1:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Carlos Gustavo De Luca|De Luca]] {{gol|39||78}}<br />[[Wilson Contreras|W. Contreras]] {{gol|86}}<br />[[Roberto Corro|Corro]] {{gol|89}}
+|golesvisita   = {{gol|81}} [[Carlos Ramón González (futbolista)|C. González]]<br />{{gol|85}} [[Eugenio Julio|Julio]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 1.199
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|11|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Jaime Pizarro|J. Pizarro]] {{gol|11|pen.}}<br />[[Miguel Ramírez|M. Ramírez]] {{gol|63}}
+|golesvisita   = {{gol|49}} [[Hugo Bravo|Bravo]]<br />{{gol|52}} [[Nelson Pizarro Donoso|N. Pizarro]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 7.174
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+
+==== Fecha 20 ====
+{{Partido
+|fecha         = {{fecha|15|10|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Carlos Ramón González (futbolista)|C. González]] {{gol|38}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.902
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|10|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|48|pen.}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = Mario Sánchez
+|refe          = 13.918
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|10|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Juan Carlos Ibáñez|Ibáñez]] {{gol|47||63||79}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 16.255
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|10|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|golesvisita   = {{gol|1}} [[Jorge Cerino|Cerino]]<br />{{gol|47|pen.}} Barraza
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 985
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|10|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 7:2''' (5:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Daniel Fascioli|Fascioli]] {{gol|1||24}}<br />[[Alejandro Glaría|Glaría]] {{gol|4||32}}<br />[[José Milton Melgar|Melgar]] {{gol|14}}<br />[[Juan Covarrubias|Covarrubias]] {{gol|55}}<br />[[Marcelo Álvarez Rivera|Álvarez]] {{gol|90}}
+|golesvisita   = {{gol|50}} [[Ricardo Monje|Monje]]<br />{{gol|51}} [[Rolando Azas|Azas]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.590
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|10|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Hugo Bravo|Bravo]] {{gol|49}}<br />[[Nelson Pizarro Donoso|Pizarro]] {{gol|80}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 3.046
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|10|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Malcom Moyano|Moyano]] {{gol|13}}
+|golesvisita   = {{gol|58}} [[Juan Castillo Balcázar|Castillo]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 11.555
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|16|10|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 5:2''' (2:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Gustavo Poirrier|Poirrier]] {{gol|16||65}}<br />[[Sergio Vázquez (futbolista uruguayo)|Vásquez]] {{gol|43||51}}<br />[[Mario Véner|Véner]] {{gol|69}}
+|golesvisita   = {{gol|34}} [[Carlos María Morales Maeso|Morales]]<br />{{gol|86}} [[Ricardo Rojas Trujillo|Rojas]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.233
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+
+==== Fecha 21 ====
+{{Partido
+|fecha         = {{fecha|22|10|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Carlos Ramón González (futbolista)|C. González]] {{gol|80}}
+|golesvisita   = {{gol|17}} [[Víctor Hugo Castañeda|V. H. Castañeda]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 9.959
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|10|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Alejandro Bernal Gutiérrez|Bernal]] {{gol|69||80}}
+|golesvisita   = {{gol|11}} Toledo
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.050
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|10|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 0:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|golesvisita   = {{gol|57}} [[Jorge Cerino|Cerino]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 3.265
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|10|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|golesvisita   = {{gol|20}} [[Mariano Puyol|Puyol]]<br />{{gol|62}} [[Ademilton Pereira|Dema]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 1.963
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|10|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Walter Capozucchi|Capozzuchi]] {{gol|44}}<br />[[Marcos Rodríguez Toledo|Rodríguez]] {{gol|83|pen.}}
+|golesvisita   = {{gol|61||77}} [[Malcom Moyano|Moyano]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.716
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|10|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:3''' (1:2)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Juan Castillo Balcázar|Castillo]] {{gol|3}}<br />[[Marcelo Fracchia|Fracchia]] {{gol|48}}
+|golesvisita   = {{gol|35}} [[Juan Covarrubias|Covarrubias]]<br />{{gol|44|a.g.}} [[Hugo González Muñoz|H. González]]<br />{{gol|79}} [[Alejandro Glaría|Glaría]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 21.882
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|10|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Marco Antonio Cornez|Cornez]] {{gol|39|pen.}}<br />[[Luis Castillo Araya|Castillo]] {{gol|90}}
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 2.690
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|10|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Rolando Azas|Azas]] {{gol|44}}
+|golesvisita   = {{gol|51}} [[Alberto Federico Acosta|Acosta]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 6.959
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+
+==== Fecha 22 ====
+{{Partido
+|fecha         = {{fecha|29|10|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:2''' (1:2)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Nelson Sandoval|Sandoval]] {{gol|33}}
+|golesvisita   = {{gol|19}} [[Sergio Salgado|Salgado]]<br />{{gol|39}} Neira
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.044
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|10|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 5:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Patricio Mardones|Mardones]] {{gol|30|pen.|51}}<br />[[Esteban Valencia|Valencia]] {{gol|54}}<br />[[Marcelo Salas|Salas]] {{gol|67|pen.}}<br />[[Luis Musrri|Musrri]] {{gol|89}}
+|golesvisita   = {{gol|83}} [[Leonel Herrera Silva|Herrera]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 20.000
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|10|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|35||90|pen.}}<br />[[Rodrigo Barrera|Barrera]] {{gol|44}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 34.910
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|10|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:2''' (1:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Malcom Moyano|Moyano]] {{gol|44}}<br />[[Mauro Meléndez|Meléndez]] {{gol|63|pen.}}
+|golesvisita   = {{gol|53}} [[Hugo Rubio|Rubio]]<br />{{gol|77|pen.}} [[Mario Lucca|Lucca]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.452
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|10|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Juan Covarrubias|Covarrubias]] {{gol|2}}<br />[[Norberto Retamar|Retamar]] {{gol|90}}
+|golesvisita   = {{gol|63}} [[Walter Capozucchi|Capozzuchi]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 3.604
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|10|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Álvaro Barco|Barco]] {{gol|69||83}}
+|golesvisita   = {{gol|76}} [[Carlos Gustavo De Luca|De Luca]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.200
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|10|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 1:1''' (1:1)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Sergio Marchant|Marchant]] {{gol|4|pen.}}
+|golesvisita   = {{gol|23}} [[Francisco Ugarte Hidalgo|Ugarte]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 3.361
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|10|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:2''' (2:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Guillermo Álvaro Peña|Peña]] {{gol|17|pen.|21}}
+|golesvisita   = {{gol|30}} [[Juan Quiroga|Quiroga]]<br />{{gol|78}} [[Carlos Ramón González (futbolista)|C. González]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 6.582
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+
+==== Fecha 23 ====
+{{Partido
+|fecha         = {{fecha|5|11|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 2:5''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Luis Bustos Valdés|Bustos]] {{gol|47}}<br />[[Rodrigo Córdova|Córdova]] {{gol|85}}
+|golesvisita   = {{gol|46||54}} [[Max Müller Sobarzo|Müller]]<br />{{gol|52|pen.|84}} [[Alberto Federico Acosta|Acosta]]<br />{{gol|75}} [[Sebastián Rozental|Rozental]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 17.153
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|11|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:3''' (1:1)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Rubén Espinoza|Espinoza]] {{gol|27|pen.}}<br />[[Carlos María Morales Maeso|Morales]] {{gol|62}}
+|golesvisita   = {{gol|8|a.g.}} [[Mario Lucca|Lucca]]<br />{{gol|46}} [[Alejandro Glaría|Glaría]]<br />{{gol|72}} [[Juan Manuel Silva (futbolista)|Silva]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = Néstor Mondría
+|refe          = 1.564
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|11|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 4:2''' (2:1)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Marcelo Jara|Jara]] {{gol|3}}<br />[[Raúl Aredes|Aredes]] {{gol|20}}<br />[[Esteban Valencia|Valencia]] {{gol|47}}<br />[[Juan Carlos Ibáñez|Ibáñez]] {{gol|76}}
+|golesvisita   = {{gol|44}} [[Carlos Soto Olivares|C. Soto]]<br />{{gol|83}} [[Mario Véner|Véner]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 19.603
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|11|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[José Ortega Retamal|Ortega]] {{gol|20}}
+|golesvisita   = {{gol|15}} [[Luis Fuentes (futbolista nacido en 1971)|Fuentes]]<br />{{gol|69}} [[Adolfo Esparza|Esparza]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.516
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|11|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = Hormazábal {{gol|65}}
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.408
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|11|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 1:2''' (1:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Luis Castillo Araya|Castillo]] {{gol|39}}
+|golesvisita   = {{gol|24}} [[Jorge Manuel Díaz|Díaz]]<br />{{gol|81|a.g.}} [[Wilson Contreras|Contreras]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 3.962
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|11|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Carlos Ramón González (futbolista)|C. González]] {{gol|26}}<br />[[Juan Quiroga|Quiroga]] {{gol|51}}
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 2.101
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|11|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 5:0''' (1:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Jaime Pizarro|Pizarro]] {{gol|36|pen.}}<br />[[Jaime Bahamondes|Bahamondes]] {{gol|69|a.g.}}<br />[[Héctor Tapia|Tapia]] {{gol|71||86}}<br />[[Toninho dos Santos|Toninho]] {{gol|85}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 6.909
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+
+==== Fecha 24 ====
+{{Partido
+|fecha         = {{fecha|12|11|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:2''' (0:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Luis Fuentes (futbolista nacido en 1971)|Fuentes]] {{gol|51}}
+|golesvisita   = {{gol|22||68}} [[Jaime Pizarro|Pizarro]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 6.316
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|11|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 4:1''' (2:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|26||35||77||90}}
+|golesvisita   = {{gol|73}} [[Carlos María Morales Maeso|Morales]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 20.143
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|11|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Hugo Brizuela|Brizuela]] {{gol|83}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.564
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|11|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 1:3''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = Jélvez {{gol|64|pen.}}
+|golesvisita   = {{gol|63}} [[Luis Bustos Valdés|Bustos]]<br />{{gol|86||89}} [[Rolando Santelices|Santelices]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 1.864
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|11|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 2:0''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Lexter Lacroix|Lacroix]] {{gol|32|a.g.}}<br />[[Franz Arancibia|Arancibia]] {{gol|60}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 3.665
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|11|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 4:2''' (1:1)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Juan Covarrubias|Covarrubias]] {{gol|20}}<br />[[Alejandro Glaría|Glaría]] {{gol|65}}<br />[[Fernando Cornejo|Cornejo]] {{gol|76}}<br />[[Marcelo Álvarez Rivera|Álvarez]] {{gol|90}}
+|golesvisita   = {{gol|21||76}} [[Luis Castillo Araya|Castillo]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 3.550
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|11|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:0
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 1.523
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|11|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:3''' (0:2)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Walter Pajón|Pajón]] {{gol|72|pen.}}
+|golesvisita   = {{gol|28}} [[Marcelo Salas|Salas]]<br />{{gol|37}} [[Juan Carlos Ibáñez|Ibáñez]]<br />{{gol|52}} [[Patricio Mardones|Mardones]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 22.356
+|refe          = Hernán Silva
+|reporte       = 
+}}
+
+==== Fecha 25 ====
+{{Partido
+|fecha         = {{fecha|19|11|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Diego Oyarbide|Oyarbide]] {{gol|32}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|51}}
+|golesvisita   = {{gol|84}} [[Mario Lepe|Lepe]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 7.035
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 3.112 
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:2''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Luis Bustos Valdés|Bustos]] {{gol|72}}
+|golesvisita   = {{gol|46||70}} [[Adolfo Esparza|Esparza]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 3.307
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:0''' (2:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Hugo Rubio|Rubio]] {{gol|13}}<br />[[Carlos María Morales Maeso|Morales]] {{gol|44}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.401
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 3:1''' (1:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Marcelo Salas|Salas]] {{gol|34||63|pen.}}<br />[[Raúl Aredes|Aredes]] {{gol|75}}
+|golesvisita   = {{gol|86}} [[Luis Casanova Sanhueza|Casanova]]
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 25.000
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|11|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Guillermo Álvaro Peña|Peña]] {{gol|77|pen.}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 3.933
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|11|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = Hormazábal {{gol|49}}
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.345
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|11|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Jaime Pizarro|Pizarro]] {{gol|23}}<br />[[Marco Etcheverry|Etcheverry]] {{gol|60}}
+|golesvisita   = {{gol|77}} Malbrán
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+
+==== Fecha 26 ====
+{{Partido
+|fecha         = {{fecha|26|11|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 2:4''' (2:2)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Camilo Pino Pedreros|Pino]] {{gol|21|pen.}}<br />[[Juan Manuel Silva (futbolista)|Silva]] {{gol|26}}
+|golesvisita   = {{gol|10||70||81}} [[Marcelo Salas|Salas]]<br />{{gol|17}} [[Cristián Castañeda|C. Castañeda]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 10.396
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|11|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[Hugo Balladares|Balladares]] {{gol|75}}
+|golesvisita   = {{gol|31}} [[Carlos María Morales Maeso|Morales]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 3.512
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|11|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 3:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|52||57||65|pen.}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 17.430
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|11|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 1:4''' (1:1)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Manuel Andrade|Andrade]] {{gol|34}}
+|golesvisita   = {{gol|28||50}} [[Carlos Gustavo De Luca|De Luca]]<br />{{gol|75}} [[Héctor Cabello|Cabello]]<br />{{gol|84}} Correa
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 1.319
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|11|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 3:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Iván Cañete (futbolista chileno)|Cañete]] {{gol|43}}<br />[[Nelson Pizarro Donoso|Pizarro]] {{gol|63}}<br />[[César Díaz Escobar|Díaz]] {{gol|73}}
+|golesvisita   = {{gol|85}} [[Leonel Herrera Silva|Herrera]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.598
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|11|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.283
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|11|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 0:2''' (0:2)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|golesvisita   = {{gol|22|pen.}} [[Marcos Rodríguez Toledo|Rodríguez]]<br />{{gol|34}} [[Rodrigo Córdova|Córdova]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 1.269
+|refe          = Luis Osorio
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|11|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 3:1''' (1:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Rolando Azas|Azas]] {{gol|5}}<br />[[José Ortega Retamal|Ortega]] {{gol|56|pen.}}<br />[[Jorge Muñoz Luna|Muñoz]] {{gol|90}}
+|golesvisita   = {{gol|42}} [[Héctor Tapia|Tapia]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 
+|refe          = Hernán Silva
+|reporte       = 
+}}
+
+==== Fecha 27 ====
+{{Partido
+|fecha         = {{fecha|4|12|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Luis Bustos Valdés|Bustos]] {{gol|28}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 1.795
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Juan Carlos González Izurieta|González]] {{gol|69}}<br />[[Mario Lucca|Lucca]] {{gol|73}}
+|golesvisita   = {{gol|86}} [[Erick Guerrero|Guerrero]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 1.332
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:3''' (0:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal = [[Walter Pajón|Pajón]] {{gol|72}}
+|golesvisita = {{gol|15||76||83}} [[Moisés Ávila|Ávila]]
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]], [[Santiago de Chile|Santiago]]
+|asistencia    = 2.729
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|11}}
+|golesvisita   = {{gol|5}} [[Manuel Andrade|Andrade]]
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 931
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 6:2''' (2:0)
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    = [[Sergio Vázquez (futbolista uruguayo)|Vásquez]] {{gol|10}}<br />[[Franz Arancibia|Arancibia]] {{gol|26||46}}<br />[[Guillermo Álvaro Peña|Peña]] {{gol|67}}<br />[[Nelson Enríquez|Enríquez]] {{gol|71}}<br />[[Gustavo Poirrier|Poirrier]] {{gol|76}}
+|golesvisita   = {{gol|60}} [[Pedro González Vera|P. González]]<br />{{gol|86|pen.}} [[Alejandro Glaría|Glaría]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.053
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Marcelo Salas|Salas]] {{gol|80}}
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 73.218
+|refe          = Carlos Robles
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Carlos Gustavo De Luca|De Luca]] {{gol|26}}
+|golesvisita   = {{gol|45}} [[Jaime Lo Presti|Lo Pestri]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 900
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|12|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 2:2''' (1:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Jorge Gómez|Gómez]] {{gol|6}}<br />[[Ian Mac Niven|Mac-Niven]] {{gol|90}}
+|golesvisita   = {{gol|2}} [[Marcelo Vega|Vega]]<br />{{gol|70}} [[Patricio Yáñez|Yáñez]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 10.000
+|refe          = Enrique Marín
+|reporte       = 
+}}
+
+==== Fecha 28 ====
+{{Partido
+|fecha         = {{fecha|10|12|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.188
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|12|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal    = [[Jorge Cerino|Cerino]] {{gol|53}}
+|golesvisita   = {{gol|90}} [[Juan Quiroga|Quiroga]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 4.549
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|12|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 3:0''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|9||67|pen.}}<br />[[Rodrigo Barrera|Barrera]] {{gol|89}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 11.292
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|12|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 4:0''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Toninho dos Santos|Toninho]] {{gol|45||57||70}}<br />[[Marcelo Vega|Vega]] {{gol|65}}
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 5.886
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|12|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 2:1''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Mauro Meléndez|Meléndez]] {{gol|15}}<br />[[Moisés Ávila|Ávila]] {{gol|75}}
+|golesvisita   = {{gol|65}} [[Fernando Vergara|Vergara]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.879
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|12|1994}}
+|local        = [[Archivo:Red Arrow Down.svg|15px]] [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 0:5''' (0:2)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|golesvisita   = {{gol|18||86}} [[Marcelo Jara|Jara]]<br />{{gol|40}} [[Patricio Mardones|Mardones]]<br />{{gol|69}} [[Esteban Valencia|Valencia]]<br />{{gol|76}} [[Rodrigo Goldberg|Goldberg]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 11.486
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|12|1994}}
+|local        = [[Archivo:Red Arrow Down.svg|15px]] [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:3''' (0:0)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Sergio Salgado|Salgado]] {{gol|59}}
+|golesvisita   = {{gol|52}} [[Carlos Gustavo De Luca|De Luca]]<br />{{gol|56}} [[Wilson Contreras|Contreras]]<br />{{gol|90}} [[Diego Oyarbide|Oyarbide]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 1.196
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|12|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 1:0''' (0:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|goleslocal    = [[José Ortega Retamal|Ortega]] {{gol|54}}
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 2.344
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+
+==== Fecha 29 ====
+{{Partido
+|fecha         = {{fecha|14|12|1994}}
+|local        = [[Regional Atacama]] [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] 
+|resultado     = 4:1''' (1:1)
+|visita        = [[Archivo:600px Blu e Bianco4.png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|goleslocal    = [[Hugo Monardes|Monardes]] {{gol|11}}<br />[[Carlos Gustavo De Luca|De Luca]] {{gol|56}}<br />[[Diego Oyarbide|Oyarbide]] {{gol|62}}<br />[[Marco Antonio Cornez|Cornez]] {{gol|90|pen.}}
+|golesvisita   = {{gol|2}} [[Jorge Muñoz Luna|Muñoz]]
+|estadio       = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad        = [[Copiapó]]
+|asistencia    = 3.024
+|refe          = Rafael Hormazábal
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|12|1994}}
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 4:1''' (2:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Leonel Herrera Silva|Herrera]] {{gol|29}}<br />[[Fernando Vergara|Vergara]] {{gol|45|pen.|54}}<br />[[Claudio Arturi|Arturi]] {{gol|66}}
+|golesvisita   = {{gol|48|pen.}} [[Marcos Rodríguez Toledo|Rodríguez]]
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 1.215
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|12|1994}}
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado     = 2:1''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal    = [[Gastón Cid|Cid]] {{gol|58}}<br />[[Francisco Pinto Cuevas|Pinto]] {{gol|89}}
+|golesvisita   = {{gol|40}} Farías
+|estadio       = [[Estadio La Portada|La Portada]]
+|ciudad        = [[La Serena]]
+|asistencia    = 1.261
+|refe          = Guillermo Jara
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|12|1994}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado     = 3:1''' (3:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal    = [[Juan Carlos Ibáñez|Ibáñez]] {{gol|5}}<br />[[Marcelo Salas|Salas]] {{gol|23||36}}
+|golesvisita   = {{gol|30}} Vega
+|estadio       = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad        = [[Ñuñoa]], [[Santiago de Chile|Santiago]]
+|asistencia    = 
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|12|1994}}
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado     = 1:5''' (0:2)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[José Horacio Lugo|Lugo]] {{gol|75}}
+|golesvisita   = {{gol|35}} [[Néstor Gorosito|Gorosito]]<br />{{gol|40}} [[Juvenal Olmos|Olmos]]<br />{{gol|73}} [[Andrés Romero Samaniego|Romero]]<br />{{gol|86}} [[Jorge Gabriel Vázquez|J. Vázquez]]<br />{{gol|89}} [[Alberto Federico Acosta|Acosta]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 
+|refe          = 
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|12|1994}}
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:Arancio_Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.080
+|refe          = Salvador Imperatore
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|12|1994}}
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px|border]]
+|resultado     = 2:3''' (1:3)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Carlos María Morales Maeso|Morales]] {{gol|29}}<br />[[Rubén Espinoza|Espinoza]] {{gol|53|pen.}}
+|golesvisita   = {{gol|6}} [[Marcelo Vega|Vega]]<br />{{gol|36}} [[Toninho dos Santos|Toninho]]<br />{{gol|40}} [[Javier Margas|Margas]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]], [[Santiago de Chile|Santiago]]
+|asistencia    = 
+|refe          = Néstor Mondría
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|12|1994}}
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado     = 1:1''' (1:0)
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal    = [[Gustavo Poirrier|Poirrier]] {{gol|32}}
+|golesvisita   = {{gol|89}} [[Jaime Bahamondes|Bahamondes]]
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 9.207
+|refe          = Luis Mariano Peña
+|reporte       = 
+}}
+
+==== Fecha 30 ====
+{{Partido
+|fecha         = {{fecha|17|12|1994}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado     = 0:0
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|estadio       = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|ciudad        = [[Coquimbo]]
+|asistencia    = 2.345
+|refe          = Jorge Cruz
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|12|1994}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:1''' (1:1)
+|visita       = [[Archivo:600px Bianco Con Striscia Rossa.png|20px]] [[Regional Atacama]]
+|goleslocal    = [[Rubén Vallejos|Vallejos]] {{gol|15}}
+|golesvisita   = {{gol|38}} [[Diego Oyarbide|Oyarbide]]
+|estadio       = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad        = [[Macul]], [[Santiago de Chile|Santiago]]
+|asistencia    = 4.619
+|refe          = Cristián Lemus
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|12|1994}}
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado     = 5:1''' (0:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Alberto Federico Acosta|Acosta]] {{gol|51||77}}<br />[[Luka Tudor|Tudor]] {{gol|54||57}}<br />[[Rodrigo Barrera|Barrera]] {{gol|71}}
+|golesvisita   = {{gol|64}} [[Hugo Brizuela|Brizuela]]
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad        = [[Las Condes]], [[Santiago de Chile|Santiago]]
+|asistencia    = 11.658
+|refe          = Mario Sánchez
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|12|1994}}
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado     = 1:7''' (1:3)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Ricardo Lee|Lee]] {{gol|39|pen.}}
+|golesvisita   = {{gol|9}} [[José Horacio Lugo|Lugo]]<br />{{gol|14|pen.|22}} [[Hugo Bravo|Bravo]]<br />{{gol|68||85}} [[Nelson Pizarro Donoso|Pizarro]]<br />{{gol|80||88}} [[Eric Lecaros|Lecaros]]
+|estadio       =  [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 556
+|refe          = Enrique Marín
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|12|1994}}
+|local        = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|18px]] 
+|resultado     = 0:0
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|estadio       = [[Estadio Municipal Rubén Marcos Peralta|Parque Schott]]
+|ciudad        = [[Osorno]]
+|asistencia    = 
+|refe          = Hernán Silva
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|12|1994}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado     = 0:2''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px|border]] [[Unión Española]]
+|golesvisita   = {{gol|23||56}} [[Hugo Rubio|Rubio]]
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 1.455
+|refe          = Iván Guerrero
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|12|1994}}
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18px]]
+|resultado     = 5:0''' (1:0)
+|visita       = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Juan Covarrubias|Covarrubias]] {{gol|8}}<br />[[Fernando Cornejo|Cornejo]] {{gol|75}}<br />Latorre {{gol|83}}<br />[[Norberto Retamar|Retamar]] {{gol|89}}<br />[[Daniel Fascioli|Fascioli]] {{gol|90|pen.}}
+|estadio       = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad        = [[Calama]]
+|asistencia    = 2.626
+|refe          = Eduardo Gamboa
+|reporte       = 
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|12|1994}}
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado     = 1:1''' (0:0)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Cscr-featured.png|15px]]
+|goleslocal    = [[Adolfo Ovalle Wood|Ovalle]] {{gol|52}}
+|golesvisita   = {{gol|80|pen.}} [[Patricio Mardones|Mardones]]
+|estadio       = [[Estadio El Cobre|El Cobre]]
+|ciudad        = [[El Salvador (Chile)|El Salvador]]
+|asistencia    = 11.563
+|refe          = Salvador Imperatore
+|reporte       =
+}}
+
+== Véase también ==
+* [[Anexo:Temporada 1994 del fútbol chileno|Temporada 1994 del fútbol chileno]]
+==Bibliografía==
+* [[Minuto 90]].
+
+{{sucesión
+|predecesor = [[Anexo:Primera División de Chile 1993 - Detalle de resultados|Detalle de resultados 1993]]<br />julio de 1993-enero de 1994
+|título = Primera División<br />Detalle de resultados 1994
+|período = mayo de 1994-diciembre de 1994
+|sucesor = [[Anexo:Primera División de Chile 1995 - Detalle de resultados|Detalle de resultados 1995]]<br />mayo de 1995-diciembre de 1995
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1994 de fútbol en Chile|Resultados]]
+[[Categoría:Detalle de resultados Primera División de Chile|1994]]

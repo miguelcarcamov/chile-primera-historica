@@ -1,0 +1,632 @@
+{{Infobox football league season
+|image=
+|name=[[Chilean Primera División|Campeonato Nacional]]
+|season=[[2015–16 in Chilean football|2015–16]] 
+|champions= 2015 Apertura: [[Colo-Colo]] (31st title)<br>
+2016 Clausura: [[Club Deportivo Universidad Católica|Universidad Católica]] (11th title)
+|relegated=
+|matches=
+|goals=
+|continental_cup1=[[2016 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Colo-Colo]]
+|continental_cup2=[[2016 Copa Sudamericana]]
+|continental_cup2_qualifiers=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|continental_cup3=[[2017 Copa Libertadores]]
+|continental_cup3_qualifiers=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|top_goalscorer=
+|biggest_home_win=
+|biggest_away_win=
+|highest_scoring=
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=
+|average_attendance=
+|prev_season=[[2014–15 Primera División of Chile|2014–15]]
+|next_season=[[2016–17 Chilean Primera División|2016–17]]
+}}
+The '''2015–16 [[Chilean Primera División|Campeonato Nacional]] season''' was the 85th season of top-flight football in [[Chile]]. [[Cobresal]] was the defending champion.
+
+==Format changes==
+Same as last season: [[Apertura and Clausura]] format, without playoffs.<ref name=Format_return>{{cite web |url=http://www.anfp.cl/detalle_noticia.php?noticia=8846 |title=Consejo de clubes aprobó torneos para el 2011 |language=es |trans-title=Council of clubs approved the tournaments for 2011 |publisher=[[Asociación Nacional de Fútbol Profesional|ANFP]] |date=December 9, 2011 |access-date=December 29, 2011 |archive-url=https://web.archive.org/web/20101212200559/http://anfp.cl/detalle_noticia.php?noticia=8846 |archive-date=2010-12-12 |url-status=dead }}</ref>
+
+==Teams==
+
+===Stadia and locations===
+
+{{location map+ |Chile |float=right |width=250 |caption=Locations of the 2015 Chile Primera División teams. |places=
+{{location map~ |Chile |lat=-33.540742 |long=-70.578285 |label=<div style="font-size:80%;position:relative;left:0px;top:10px">[[Audax Italiano|A.Italiano]]</div> |position=left |mark=Arrows 12x12 ne.svg}}
+{{location map~ |Chile |lat=-26.251854|long=-69.62859|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Cobresal]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-33.506575|long=-70.605944|label=<div style="font-size:80%;position:relative;left:0px;top:6px">[[Colo-Colo]]</div> |position=right |mark=Arrows 12x12 nw.svg}}
+{{location map~ |Chile |lat=-23.670124 |long=-70.404564 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Antofagasta]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-20.242368|long=-70.133168|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Iquique]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-36.755072|long=-73.107662|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Huachipato]]</div> |position=bottom |mark=Arrows 12x12 n.svg}}
+{{location map~ |Chile |lat=-34.177761|long=-70.737555|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[O'Higgins F.C.|O'Higgins]]</div> |position=bottom |mark=Arrows 12x12 n.svg}}
+{{location map~ |Chile |lat=-33.5207|long=-70.673085|label=<div style="font-size:80%;position:relative;left:0px;top:12px">[[Club Deportivo Palestino|Palestino]]</div> |position=right |mark=Arrows 12x12 nw.svg}}
+{{location map~ |Chile |lat=-32.887647|long=-71.251925|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[San Luis de Quillota]]</div> |position=left |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-18.487587|long=-70.299132|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[San Marcos de Arica]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.022392|long=-71.639829|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Santiago Wanderers|S. Wanderers]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.404504|long=-70.659031|label=<div style="font-size:80%;position:relative;left:0px;top:6px">[[Unión Española|U. Española]]</div> |position=left |mark=Arrows 12x12 ne.svg}}
+{{location map~ |Chile |lat=-32.784199|long=-71.19926|label=<div style="font-size:80%;position:relative;left:0px;top:3px">[[Unión La Calera|U. La Calera]]</div> |position=top |mark=Arrows 12x12 s.svg}}
+{{location map~ |Chile |lat=-33.395986|long=-70.500673|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Club Deportivo Universidad Católica|U. Católica]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-33.464483|long=-70.61059|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Club Universidad de Chile|U. de Chile]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-36.815349|long=-73.023698|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[C.D. Universidad de Concepción|U. de Concepción]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+}}
+
+{| class="wikitable sortable"
+! Team
+! City
+! Stadium
+|-
+|[[Audax Italiano]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Florida|Bicentenario de La Florida]]
+|-
+|[[Club Deportes Cobresal|Cobresal]] ||[[El Salvador, Chile|El Salvador]] || [[Estadio El Cobre|El Cobre]] 
+|-
+|[[Colo-Colo]] || Santiago || [[Estadio Monumental David Arellano|Monumental David Arellano]]
+|-
+|[[Deportes Antofagasta]] || [[Antofagasta]] ||[[Estadio Regional de Antofagasta|Calvo y Bascuñán]] 
+|-
+|[[Deportes Iquique]] || [[Iquique]] || [[Estadio Tierra de Campeones|Tierra de Campeones]] 
+|-
+|[[Club Deportivo Huachipato|Huachipato]] || [[Talcahuano]] || [[Estadio CAP|CAP]]
+|-
+|[[Club Deportivo O'Higgins|O'Higgins]] || [[Rancagua]] ||[[Estadio El Teniente|El Teniente]] 
+|-
+|[[Club Deportivo Palestino|Palestino]] || Santiago || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] 
+|-
+|[[San Luis de Quillota]] || [[Quillota]] || [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|-
+|[[San Marcos de Arica]] ||  [[Arica]] || [[Estadio Carlos Dittborn|Carlos Dittborn]] 
+|-
+|[[Santiago Wanderers]] || [[Valparaíso]] || [[Estadio Regional Chiledeportes|Elías Figueroa Brander]] 
+|-
+|[[Unión Española]] || Santiago || [[Estadio Santa Laura|Santa Laura Universidad-SEK]]
+|-
+|[[Unión La Calera]] || [[La Calera, Chile|La Calera]] ||[[Estadio Municipal Nicolás Chahuán|Municipal Nicolás Chahuán]] 
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || Santiago || [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || Santiago || [[Estadio Nacional Julio Martínez Prádanos|Nacional Julio Martínez Pradanos]] 
+|-
+|[[Club Deportivo Universidad de Concepción|Universidad de Concepción]] || [[Concepción, Chile|Concepción]] || [[Estadio Municipal de Concepción|Alcaldesa Ester Roa Rebolledo]] 
+|}
+{{clear}}
+
+===Personnel and kits===
+{| class="wikitable sortable"
+! Team
+! Head coach
+! Captain
+! Kit manufacturer
+! Sponsors
+|-
+| [[Audax Italiano]] 
+| {{flagicon|CHI}} [[Jorge Pellicer]]
+| {{flagicon|CHI}} [[Rafael Olarra]]
+| Dalponte
+| Ideal
+|-
+| [[Cobresal]] 
+| {{flagicon|ARG}} [[Dalcio Giovagnoli]]
+| {{flagicon|CHI}} [[Johan Fuentes]]
+| Lotto
+| PF
+|-
+| [[Colo-Colo]]
+| {{flagicon|CHI}} [[José Luis Sierra (footballer, born 1968)|José Luis Sierra]]
+| {{flagicon|CHI}} [[Gonzalo Fierro]]
+| [[Under Armour]]
+| [[DirecTV]]
+|-
+| [[Deportes Antofagasta]] 
+| {{flagicon|ESP}} [[Beñat San José]]
+| {{flagicon|CHI}} [[Cristián Rojas]]
+| Training
+| [[Minera Escondida]]
+|-
+| [[Deportes Iquique]]
+| {{flagicon|CHI}} [[Jaime Vera]]
+| {{flagicon|CHI}} [[Rodrigo Naranjo]]
+| Lotto
+| [[Zona Franca of Iquique|ZOFRI]]
+|-
+| [[Club Deportivo Huachipato|Huachipato]]
+| {{flagicon|CHI}} [[Miguel Ponce]]
+| {{flagicon|CHI}} [[Claudio Muñoz (footballer, born 1984)|Claudio Muñoz]]
+| Mitre
+|-
+| [[Club Deportivo O'Higgins|O'Higgins]] 
+| {{flagicon|ARG}} [[Cristián Arán]]
+| {{flagicon|CHI}} [[Braulio Leal]]
+| [[New Balance]]
+| [[VTR (telecom company)|VTR]]
+|-
+| [[Club Deportivo Palestino|Palestino]] 
+| {{flagicon|CHI}} [[Nicolás Córdova]]
+| {{flagicon|CHI}} [[Leonardo Valencia]]
+| Training
+| Bank of Palestine
+|-
+| [[San Luis de Quillota]]
+| {{flagicon|CHI}} [[Miguel Ramírez (footballer, born 1970)|Miguel Ramírez]]
+| {{flagicon|ARG}} [[Fernando de Paul]]
+| Delpotte 
+| PF
+|-
+| [[San Marcos de Arica]] 
+| {{flagicon|CHI}} [[Emiliano Astorga]]
+| {{flagicon|CHI}} [[Pedro Carrizo]]
+| Dalponte
+| Terminal Puerto Arica
+|-
+| [[Santiago Wanderers]] 
+| {{flagicon|URU}} [[Alfredo Arias]]
+| {{flagicon|CHI}} [[Jorge Ormeño]]
+| Mitre
+| Terminal Pacifico Sur Valparaiso
+|-
+| [[Unión Española]] 
+| {{flagicon|CHI}} [[Fernando Vergara]]
+| {{flagicon|CHI}} [[Jorge Ampuero]]
+| [[Joma]]
+| [[Universidad SEK]]
+|-
+| [[Unión La Calera]] 
+| {{flagicon|URU}} [[Leonardo Ramos (footballer, born 1969)|Leonardo Ramos]]
+| {{flagicon|ARG}} [[Lucas Giovini]]
+| Training
+| PF
+|-
+| [[Club Deportivo Universidad Católica|Universidad Católica]]  
+| {{flagicon|CHI}} [[Mario Salas Saieg|Mario Salas]]
+| {{flagicon|CHI}} [[Cristián Álvarez (footballer, born 1980)|Cristian Álvarez]]
+| [[Umbro]]
+| DirecTV
+|-
+| [[Club Universidad de Chile|Universidad de Chile]] 
+| {{flagicon|ARG}} [[Sebastián Becaccece]]
+| {{flagicon|CHI}} [[Johnny Herrera (goalkeeper)|Johnny Herrera]]
+| [[Adidas]]
+| [[Claro Americas#Chile|Claro]]
+|-
+| [[Club Deportivo Universidad de Concepción|Universidad de Concepción]] 
+| {{flagicon|CHI}} [[Ronald Fuentes]]
+| {{flagicon|CHI}} [[Gabriel Vargas (footballer, born 1983)|Gabriel Vargas]]
+| KS7
+| [[Universidad de Concepción]]
+|}
+
+==Torneo Apertura==
+
+===Standings===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Torneo Apertura
+|show_limit=5
+|res_col_header=Q
+
+|team1=CC |name_CC =[[Colo-Colo]]
+|team2=UC |name_UC =[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team3=UDC|name_UDC=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team4=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team5=AUD|name_AUD=[[Audax Italiano]]
+|team6=UE |name_UE =[[Unión Española]]
+|team7=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team8=SW |name_SW =[[Santiago Wanderers]]
+|team9=COB|name_COB=[[Cobresal]]
+|team10=SMA|name_SMA=[[San Marcos de Arica]]
+|team11=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team12=HUA|name_HUA=[[C.D. Huachipato|Huachipato]]
+|team13=DIQ|name_DIQ=[[Deportes Iquique]]
+|team14=ULC|name_ULC=[[Unión La Calera]]
+|team15=SL |name_SL =[[San Luis de Quillota]]
+|team16=ANT|name_ANT=[[Deportes Antofagasta]]
+|win_CC =11|draw_CC =0|loss_CC =4|gf_CC =24|ga_CC =14
+|win_UC =10|draw_UC =2|loss_UC =3|gf_UC =33|ga_UC =15
+|win_UDC=9|draw_UDC=1|loss_UDC=5|gf_UDC=29|ga_UDC=19
+|win_PAL=8|draw_PAL=4|loss_PAL=3|gf_PAL=23|ga_PAL=17
+|win_AUD=7|draw_AUD=5|loss_AUD=3|gf_AUD=22|ga_AUD=19
+|win_UE =7|draw_UE =3|loss_UE =5|gf_UE =30|ga_UE =20
+|win_OHI=7|draw_OHI=2|loss_OHI=6|gf_OHI=23|ga_OHI=23
+|win_SW =5|draw_SW =5|loss_SW =5|gf_SW =20|ga_SW =19
+|win_COB=6|draw_COB=0|loss_COB=9|gf_COB=23|ga_COB=28
+|win_SMA=5|draw_SMA=2|loss_SMA=8|gf_SMA=18|ga_SMA=20
+|win_UCH=4|draw_UCH=5|loss_UCH=6|gf_UCH=24|ga_UCH=30
+|win_HUA=4|draw_HUA=4|loss_HUA=7|gf_HUA=16|ga_HUA=21
+|win_DIQ=4|draw_DIQ=4|loss_DIQ=7|gf_DIQ=20|ga_DIQ=28
+|win_ULC=4|draw_ULC=3|loss_ULC=8|gf_ULC=13|ga_ULC=27
+|win_SL =4|draw_SL =1|loss_SL =10|gf_SL =18|ga_SL =24
+|win_ANT=2|draw_ANT=5|loss_ANT=8|gf_ANT=11|ga_ANT=22
+
+|col_CLGS=#D0F0C0|text_CLGS=[[2016 Copa Libertadores|2016 Copa Libertadores group stage]]
+|result1=CLGS
+|col_AL=#FFFFCC|text_AL=[[#Apertura Liguilla|Apertura Liguilla]]
+|result2=AL|result3=AL|result4=AL|result5=AL
+|update=complete|source=
+}}</onlyinclude>
+
+===Apertura Liguilla===
+Following the conclusion of the regular season, the teams placed 2nd to 5th advanced to the Liguilla in order to determine the "Chile 1" spot to the [[2016 Copa Sudamericana]].
+{{4TeamBracket-2legs
+|RD1=Semifinals
+|RD2=Final
+|RD1-seed1=
+|RD1-team1='''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|RD1-score1-1=1
+|RD1-score1-2=2
+|RD1-score1-A=3
+|RD1-seed2=
+|RD1-team2=[[Audax Italiano]]
+|RD1-score2-1=2
+|RD1-score2-2=0
+|RD1-score2-A=2
+|RD1-seed3=
+|RD1-team3=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|RD1-score3-1=1
+|RD1-score3-2=0
+|RD1-score3-A='''1'''
+|RD1-seed4=
+|RD1-team4='''[[C.D. Palestino|Palestino]]'''
+|RD1-score4-1=2
+|RD1-score4-2=1
+|RD1-score4-A='''3'''
+|RD2-seed1=
+|RD2-team1='''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|RD2-score1-1=1
+|RD2-score1-2=4
+|RD2-score1-A=5
+|RD2-seed2=
+|RD2-team2=[[C.D. Palestino|Palestino]]
+|RD2-score2-1=2
+|RD2-score2-2=1
+|RD2-score2-A=3
+}}
+====Semifinals====
+{{Football box collapsible
+|date         = {{Start date|2015|12|10|df=y}}
+|time         = 20:00
+|round        = 1st Leg
+|team1        = [[Audax Italiano]]
+|score        = 2–1
+|report       = [http://www.anfp.cl/noticia/25333/audax-italiano-vuelve-a-superar-a-la-uc-y-saca-ventaja-en-la-llave Report]
+|team2        = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1       = [[Felipe Mora|Mora]] {{goal|65}}<br>[[Diego Vallejos|Vallejos]] {{goal|76}}
+|goals2       = [[César Fuentes|Fuentes]] {{goal|51}}
+|stadium      = [[Estadio Bicentenario de La Florida]], [[Santiago]]
+|attendance   = 1,760
+|referee      = [[Julio Bascuñán]]
+}}
+
+{{Football box collapsible
+|date         = {{Start date|2015|12|13|df=y}}
+|time         = 19:30
+|round        = 2nd Leg
+|team1        = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score        = 2–0
+|report       = [http://www.anfp.cl/noticia/25354/universidad-catolica-dio-vuelta-la-llave-ante-audax-italiano-y-accedio-a-la-final Report]
+|team2        = [[Audax Italiano]]
+|goals1       = [[Jeisson Vargas|Vargas]] {{goal|70}}<br>[[Michael Ríos|Ríos]] {{sent off|0|73}}<br>[[Diego Rojas|Rojas]] {{goal|76}}
+|goals2       = 
+|stadium      = [[Estadio San Carlos de Apoquindo]], [[Santiago]]
+|attendance   = 4,105
+|referee      = Eduardo Gamboa
+}}
+''Universidad Católica won 3–2 on aggregate.''
+----
+{{Football box collapsible
+|date         = {{Start date|2015|12|10|df=y}}
+|time         = 17:30
+|round        = 1st Leg
+|team1        = [[Club Deportivo Palestino|Palestino]]
+|score        = 2–1
+|report       = [http://www.anfp.cl/noticia/25332/palestino-dio-el-primer-golpe-y-vence-con-lo-justo-a-universidad-de-concepcion Report]
+|team2        = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|goals1       = [[Enzo Gutiérrez|Gutiérrez]] {{goal|63||87}}
+|goals2       = [[Fernando Manríquez|Manríquez]] {{goal|50}}
+|stadium      = [[Estadio Municipal de La Cisterna]], [[Santiago]]
+|attendance   = 824
+|referee      = Claudio Puga
+}}
+
+{{Football box collapsible
+|date         = {{Start date|2015|12|13|df=y}}
+|time         = 17:00
+|round        = 2nd Leg
+|team1        = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|score        = 0–1
+|report       = [http://www.anfp.cl/noticia/25352/palestino-vencio-a-la-universidad-de-concepcion-y-es-el-primer-finalista Report]
+|team2        = [[Club Deportivo Palestino|Palestino]]
+|goals1       = 
+|goals2       = [[Jonathan Zacaría|Zacaría]] {{goal|45}}
+|stadium      = Estadio Municipal, [[Yumbel]]
+|attendance   = 853
+|referee      = Roberto Tobar
+}}
+''Palestino won 3–1 on aggregate.''
+
+====Finals====
+{{Football box collapsible
+|date         = {{Start date|2015|12|17|df=y}}
+|time         = 20:00
+|round        = 1st Leg
+|team1        = [[Club Deportivo Palestino|Palestino]]
+|score        = 2–1
+|report       = [http://www.anfp.cl/noticia/25367/palestino-toma-la-delantera-sobre-uc-tras-ganar-en-el-duelo-de-ida Report]
+|team2        = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1       = [[Francisco Alarcón (footballer)|Alarcón]] {{goal|31}}<br>[[Jonathan Zacaría|Zacaría]] {{goal|78}}
+|goals2       = [[Francisco Sierralta|Sierralta]] {{goal|13}}
+|stadium      = [[Estadio Santa Laura-Universidad SEK]], [[Santiago]]
+|attendance   = 3,334
+|referee      = [[Julio Bascuñán]]
+}}
+
+{{Football box collapsible
+|date         = {{Start date|2015|12|20|df=y}}
+|time         = 19:30
+|round        = 2nd Leg
+|team1        = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score        = 4–1
+|report       = [http://www.anfp.cl/noticia/25381/contundente-goleada-marca-clasificacion-de-la-uc-a-la-copa-sudamericana-2016 Report]
+|team2        = [[Club Deportivo Palestino|Palestino]]
+|goals1       = [[David Llanos|Llanos]] {{goal|31}}<br>[[Agustín Farías|Farías]] {{goal|71|o.g.}}<br>[[Jeisson Vargas|Vargas]] {{goal|75}}<br>[[Michael Ríos|Ríos]] {{goal|85}}
+|goals2       = [[Marcos Riquelme|Riquelme]] {{goal|68}}
+|stadium      = [[Estadio San Carlos de Apoquindo]], [[Santiago]]
+|attendance   = 7,237
+|referee      = Eduardo Gamboa
+}}
+''Universidad Católica won 5–3 on aggregate and qualified for the [[2016 Copa Sudamericana]].''
+
+==Torneo Clausura==
+
+===Standings===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Torneo Clausura
+|show_limit=5
+|res_col_header=Q
+
+|team1=UC |name_UC =[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=CC |name_CC =[[Colo-Colo]]
+|team3=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team4=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team5=UDC|name_UDC=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team6=SW |name_SW =[[Santiago Wanderers]]
+|team7=ANT|name_ANT=[[Deportes Antofagasta]]
+|team8=DIQ|pos_DIQ=9|name_DIQ=[[Deportes Iquique]]
+|team9=HUA|name_HUA=[[C.D. Huachipato|Huachipato]]
+|team10=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team11=AUD|name_AUD=[[Audax Italiano]]
+|team12=SL |name_SL =[[San Luis de Quillota]]
+|team13=UE |name_UE =[[Unión Española]]
+|team14=COB|name_COB=[[Cobresal]]
+|team15=SMA|name_SMA=[[San Marcos de Arica]]
+|team16=ULC|name_ULC=[[Unión La Calera]]
+|win_UC =9|draw_UC =2|loss_UC =4|gf_UC =33|ga_UC =25
+|win_CC =8|draw_CC =4|loss_CC =3|gf_CC =19|ga_CC =11
+|win_OHI=8|draw_OHI=4|loss_OHI=3|gf_OHI=28|ga_OHI=24
+|win_PAL=6|draw_PAL=7|loss_PAL=2|gf_PAL=24|ga_PAL=18
+|win_UDC=8|draw_UDC=1|loss_UDC=6|gf_UDC=22|ga_UDC=24
+|win_SW =6|draw_SW =5|loss_SW =4|gf_SW =31|ga_SW =26
+|win_ANT=6|draw_ANT=3|loss_ANT=6|gf_ANT=23|ga_ANT=18
+|win_DIQ=4|draw_DIQ=7|loss_DIQ=4|gf_DIQ=23|ga_DIQ=22
+|win_HUA=4|draw_HUA=7|loss_HUA=4|gf_HUA=26|ga_HUA=27
+|win_UCH=3|draw_UCH=7|loss_UCH=5|gf_UCH=29|ga_UCH=25
+|win_AUD=3|draw_AUD=7|loss_AUD=5|gf_AUD=16|ga_AUD=19
+|win_SL =3|draw_SL =7|loss_SL =5|gf_SL =22|ga_SL =25
+|win_UE =2|draw_UE =9|loss_UE =4|gf_UE =20|ga_UE =24
+|win_COB=3|draw_COB=5|loss_COB=7|gf_COB=14|ga_COB=21
+|win_SMA=2|draw_SMA=6|loss_SMA=7|gf_SMA=10|ga_SMA=17
+|win_ULC=2|draw_ULC=5|loss_ULC=8|gf_ULC=16|ga_ULC=30
+
+|col_CLGS=#D0F0C0|text_CLGS=[[2017 Copa Libertadores|2017 Copa Libertadores group stage]]
+|result1=CLGS
+|col_CL=#FFFFCC|text_CL=[[#Clausura Liguilla|Clausura Liguilla]]
+|result3=CL|result6=CL|result7=CL|result8=CL
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=26 April 2016 
+|source=[https://www.soccerway.com/chile/liga-de-primera-2015-2016/standings/ Standings]
+}}</onlyinclude>
+
+===Clausura Liguilla===
+Following the conclusion of the regular season, the teams placed 2nd to 5th qualify for the Liguilla in order to determine the "Chile 2" spot to the [[2016 Copa Sudamericana]]. However, teams that already played the [[2016 Copa Libertadores]] (from second stage onwards) and both finalists of [[2015 Copa Chile|Copa Chile]] are ineligible to compete in the Liguilla.<ref>{{cite web|title=Bases Campeonato Nacional - Primera División Temporada 2015-2016 - Apertura y Clausura|language=es|url=http://www.anfp.cl/documentos/1371251641-BASES%20PD%20Temporada%202015-2016.pdf|website=ANFP|access-date=24 June 2016}}</ref> These teams are the following:
+* [[Colo-Colo]] (2nd), played in Copa Libertadores. Despite having qualified for Copa Sudamericana as being runners-up of Copa Chile, their spot was removed and given to a team in the aggregate table, as a team cannot qualify for two international tournaments in a calendar year.
+* [[Club Deportivo Palestino|Palestino]] (4th), already qualified for the Copa Sudamericana through the aggregate table.
+* [[C.D. Universidad de Concepción|Universidad de Concepción]] (5th), already qualified for the Copa Sudamericana through the aggregate table.
+
+{{4TeamBracket-2legs
+|RD1=Semifinals
+|RD2=Final
+|RD1-seed1=
+|RD1-team1='''[[Club Deportivo O'Higgins|O'Higgins]]'''
+|RD1-score1-1=3
+|RD1-score1-2=0
+|RD1-score1-A=3
+|RD1-seed2=
+|RD1-team2=[[Deportes Iquique]]
+|RD1-score2-1=1
+|RD1-score2-2=1
+|RD1-score2-A=2
+|RD1-seed3=
+|RD1-team3='''[[Santiago Wanderers]]''' ([[Penalty shoot-out (association football)|p]])
+|RD1-score3-1=0
+|RD1-score3-2=0
+|RD1-score3-A=0 (4)
+|RD1-seed4=
+|RD1-team4=[[Deportes Antofagasta]]
+|RD1-score4-1=0
+|RD1-score4-2=0
+|RD1-score4-A=0 (3)
+|RD2-seed1=
+|RD2-team1='''[[Club Deportivo O'Higgins|O'Higgins]]'''
+|RD2-score1-1=0
+|RD2-score1-2=1
+|RD2-score1-A=1
+|RD2-seed2=
+|RD2-team2=[[Santiago Wanderers]]
+|RD2-score2-1=0
+|RD2-score2-2=0
+|RD2-score2-A=0
+}}
+====Semifinals====
+{{Football box collapsible
+|date         = {{Start date|2016|05|04|df=y}}
+|time         = 22:00
+|round        = 1st Leg
+|team1        = [[Deportes Iquique]]
+|score        = 1–3
+|report       = [http://www.anfp.cl/noticia/26248/ohiggins-se-recupero-y-toma-la-delantera-en-la-llave-frente-a-deportes-iquique Report]
+|team2        = [[O'Higgins F.C.|O'Higgins]]
+|goals1       = [[Mauricio Zenteno|Zenteno]] {{sent off|0|51}}<br>[[Manuel Villalobos|Villalobos]] {{goal|70}}
+|goals2       = [[Bastián San Juan|San Juan]] {{goal|17}}<br>[[Albert Acevedo|Acevedo]] {{goal|38}}<br>[[Cristian Insaurralde|Insaurralde]] {{goal|49}}
+|stadium      = [[Estadio Tierra de Campeones]], [[Iquique]]
+|attendance   = 3,180
+|referee      = Carlos Ulloa
+}}
+
+{{Football box collapsible
+|date         = {{Start date|2016|05|08|df=y}}
+|time         = 18:00
+|round        = 2nd Leg
+|team1        = [[O'Higgins F.C.|O'Higgins]]
+|score        = 0–1
+|report       = [http://www.anfp.cl/noticia/26272/ohiggins-avanza-a-la-final-pese-a-caer-como-local-frente-a-deportes-iquique Report]
+|team2        = [[Deportes Iquique]]
+|goals1       = 
+|goals2       = [[Michael Ríos|Ríos]] {{goal|82}}
+|stadium      = [[Estadio El Teniente]], [[Rancagua]]
+|attendance   = 6,320
+|referee      = Eduardo Gamboa
+}}
+''O'Higgins won 3–2 on aggregate.''
+----
+{{Football box collapsible
+|date         = {{Start date|2016|05|04|df=y}}
+|time         = 19:30
+|round        = 1st Leg
+|team1        = [[Deportes Antofagasta]]
+|score        = 0–0
+|report       = [http://www.anfp.cl/noticia/26247/deportes-antofagasta-y-santiago-wanderers-no-se-sacaron-diferencias Report]
+|team2        = [[Santiago Wanderers]]
+|goals1       = 
+|goals2       = 
+|stadium      = [[Estadio Regional de Antofagasta|Estadio Regional Calvo y Bascuñán]], [[Antofagasta]]
+|attendance   = 2,532
+|referee      = Cristián Andaur
+}}
+
+{{Football box collapsible
+|date         = {{Start date|2016|05|08|df=y}}
+|time         = 16:00
+|round        = 2nd Leg
+|team1        = [[Santiago Wanderers]]
+|score        = 0–0
+|report       = [http://www.anfp.cl/noticia/26271/santiago-wanderers-es-finalista-tras-vencer-a-deportes-antofagasta-por-penales Report]
+|team2        = [[Deportes Antofagasta]]
+|goals1       = 
+|goals2       = 
+|stadium      = [[Estadio Elías Figueroa Brander]], [[Valparaíso]]
+|attendance   = 4,482
+|referee      = Patricio Polic
+|penalties1   = [[Carlos Muñoz (Chilean footballer)|Muñoz]] {{penmiss}}<br>[[Ronnie Fernández|Fernández]] {{pengoal}}<br>[[Ezequiel Luna|Luna]] {{penmiss}}<br>[[Álvaro Ramos (footballer)|Ramos]] {{pengoal}}<br>[[Mauricio Viana|Viana]] {{pengoal}}<br>[[Roberto Saldías|Saldías]] {{penmiss}}<br>[[Paulo Rosales|Rosales]] {{penmiss}}<br>[[Adrián Cuadra|Cuadra]] {{pengoal}}
+|penaltyscore = 4–3
+|penalties2   = {{pengoal}} [[Flavio Ciampichetti|Ciampichetti]]<br>{{penmiss}} [[Gonzalo Villagra|Villagra]]<br>{{pengoal}} [[Sebastián Leyton|Leyton]]<br>{{penmiss}} [[Rodrigo Riquelme (footballer, born 1984)|Riquelme]]<br>{{pengoal}} [[Matías Dituro|Dituro]]<br>{{penmiss}} [[Alejandro Delfino|Delfino]]<br>{{penmiss}} [[Patricio Jerez (footballer, born 1985)|Jerez]]<br>{{penmiss}} [[Luis Cabrera Figueroa|Cabrera]]
+}}
+''0–0 on aggregate. Santiago Wanderers won 4–3 on penalties.''
+
+====Finals====
+{{Football box collapsible
+|date         = {{Start date|2016|05|11|df=y}}
+|time         = 20:00
+|round        = 1st Leg
+|team1        = [[Santiago Wanderers]]
+|score        = 0–0
+|report       = [http://www.anfp.cl/noticia/26290/santiago-wanderers-iguala-con-ohiggins-y-definen-el-paso-a-la-sudamericana-en-rancagua Report]
+|team2        = [[O'Higgins F.C.|O'Higgins]]
+|goals1       = 
+|goals2       = [[Cristian Insaurralde|Insaurralde]] {{sent off|0|49}}
+|stadium      = [[Estadio Elías Figueroa Brander]], [[Valparaíso]]
+|attendance   = 4,628
+|referee      = Claudio Puga
+}}
+
+{{Football box collapsible
+|date         = {{Start date|2016|05|15|df=y}}
+|time         = 16:00
+|round        = 2nd Leg
+|team1        = [[O'Higgins F.C.|O'Higgins]]
+|score        = 1–0
+|report       = [http://www.anfp.cl/noticia/26308/ohiggins-vence-a-wanderers-y-se-clasifica-a-la-copa-sudamericana Report]
+|team2        = [[Santiago Wanderers]]
+|goals1       = [[Albert Acevedo|Acevedo]] {{goal|10}}
+|goals2       = 
+|stadium      = [[Estadio El Teniente]], [[Rancagua]]
+|attendance   = 7,242
+|referee      = [[Julio Bascuñán]]
+}}
+''O'Higgins won 1–0 on aggregate and qualified for the [[2016 Copa Sudamericana]].''
+
+==Aggregate table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Aggregate table
+|res_col_header=QR
+
+|team1=UC |name_UC =[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=CC |name_CC =[[Colo-Colo]]
+|team3=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team4=UDC|name_UDC=[[Club Deportivo Universidad de Concepción|Universidad de Concepción]]
+|team5=OHI|name_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|team6=SW |name_SW =[[Santiago Wanderers]]
+|team7=AUD|name_AUD=[[Audax Italiano]]
+|team8=UE |name_UE =[[Unión Española]]
+|team9=HUA|name_HUA=[[Huachipato]]
+|team10=DIQ|name_DIQ=[[Deportes Iquique]]
+|team11=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team12=ANT|name_ANT=[[Deportes Antofagasta]]
+|team13=COB|name_COB=[[Cobresal]]
+|team14=SL |name_SL =[[San Luis de Quillota]]
+|team15=SMA|name_SMA=[[San Marcos de Arica]]
+|team16=ULC|name_ULC=[[Unión La Calera]]
+|win_UC =19|draw_UC =4|loss_UC =7|gf_UC =66|ga_UC =40
+|win_CC =19|draw_CC =4|loss_CC =7|gf_CC =42|ga_CC =24
+|win_PAL=14|draw_PAL=11|loss_PAL=5|gf_PAL=47|ga_PAL=35
+|win_UDC=17|draw_UDC=2|loss_UDC=11|gf_UDC=51|ga_UDC=43
+|win_OHI=15|draw_OHI=6|loss_OHI=9|gf_OHI=51|ga_OHI=47
+|win_SW =11|draw_SW =10|loss_SW =9|gf_SW =51|ga_SW =45
+|win_AUD=10|draw_AUD=12|loss_AUD=8|gf_AUD=38|ga_AUD=38
+|win_UE =9|draw_UE =12|loss_UE =9|gf_UE =50|ga_UE =44
+|win_HUA=8|draw_HUA=11|loss_HUA=11|gf_HUA=41|ga_HUA=47
+|win_DIQ=8|draw_DIQ=11|loss_DIQ=11|gf_DIQ=43|ga_DIQ=50
+|win_UCH=7|draw_UCH=12|loss_UCH=11|gf_UCH=53|ga_UCH=55
+|win_ANT=8|draw_ANT=8|loss_ANT=14|gf_ANT=34|ga_ANT=41
+|win_COB=9|draw_COB=5|loss_COB=16|gf_COB=37|ga_COB=49
+|win_SL =7|draw_SL =8|loss_SL =15|gf_SL =40|ga_SL =49
+|win_SMA=7|draw_SMA=8|loss_SMA=15|gf_SMA=28|ga_SMA=37
+|win_ULC=6|draw_ULC=8|loss_ULC=16|gf_ULC=29|ga_ULC=57
+
+|col_CS1SC=#66CDAA|text_CS1SC=[[2016 Copa Sudamericana#First stage|2016 Copa Sudamericana first stage]] and [[Supercopa de Chile|2016 Supercopa de Chile match]]
+|result1=CS1SC
+|col_CS1=#BBEBFF|text_CS1=[[2016 Copa Sudamericana#First stage|2016 Copa Sudamericana first stage]]
+|result3=CS1|result4=CS1
+|col_SC=#E7AE18|text_SC=[[Supercopa de Chile|2016 Supercopa de Chile match]]
+|result11=SC
+|col_R=#FFCCCC|text_R=Relegation to [[2016–17 Primera B de Chile]]
+|result15=R|result16=R
+|update=complete|source=
+}}</onlyinclude>
+
+==See also==
+* [[2015–16 Primera B de Chile]]
+* [[2015–16 Segunda División Profesional de Chile]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+
+{{Chilean Primera División}}
+{{2015 in South American football (CONMEBOL)}}
+{{2016 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2015-16 Campeonato Nacional season}}
+[[Category:2015–16 Campeonato Nacional season]]
+[[Category:2015–16 in Chilean football]]
+[[Category:2015 in South American football leagues]]
+[[Category:Primera División de Chile seasons]]

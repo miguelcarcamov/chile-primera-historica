@@ -1,0 +1,434 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1977
+|tipo = XLV Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1977
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 16 de abril de 1977<br>18 de diciembre de 1977
+|edición = 45.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1976]]
+|actual = Primera División de Chile 1977
+|siguiente = [[Primera División de Chile 1978]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|segundo = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|tercero = [[Archivo:600px Bianco e Verde e Rosso.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|cuarto = [[Archivo:Bianco e Nero.svg|20px]] [[Colo-Colo]]
+|mayor_anotador = {{Bandera|Argentina}} [[Oscar Fabbiani]] de [[Club Deportivo Palestino|Palestino]] (34 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes = 1.965.273{{harvnp|Marín Méndez|1995|p = 297}} (6.422 por partido)
+|participantes = 18
+|partidos = 306
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 857 (2,80 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] (Promoción)<br>[[Archivo:Verde e Bianco2.png|20px]] [[Club de Deportes Ovalle|Deportes Ovalle]]<br>[[Archivo:600px bisection vertical White HEX-0033CC.svg|20x20px]] [[Club de Deportes Antofagasta|Regional Antofagasta]]
+}}
+
+El '''Campeonato Nacional de [[Primera División de Chile|Primera División]] de 1977''' fue el torneo disputado en la 45ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]].
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 18 equipos, entre los que finalmente se consagró campeón [[Unión Española]], institución que obtuvo el quinto campeonato de su historia. 
+
+En la parte baja de la tabla de posiciones, descendieron a [[Primera B de Chile|Segunda División]] [[Club de Deportes Ovalle|Ovalle]], [[Club de Deportes Antofagasta|Antofagasta]] y [[Santiago Wanderers]], este último tras caer en la Liguilla de Promoción.
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 8
+|align=center| [[Audax Italiano La Florida|Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club de Deportes Aviación|Deportes Aviación]], [[Club Deportivo Palestino|Palestino]], [[Santiago Morning]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 4
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Huachipato|Huachipato]], [[Club de Deportes Lota Schwager|Lota Schwager]] y [[Ñublense]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[Santiago Wanderers]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Antofagasta|Regional Antofagasta]] 
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Club de Deportes Ovalle|Deportes Ovalle]]
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Archivo:Flag of La Araucanía Region.svg|25x25px|border|link=]] [[Región de la Araucanía|Araucanía]]
+|align=center| 1
+|align=center| [[Club de Deportes Temuco|Green Cross Temuco]]
+|-
+|}
+</center>
+
+== Tabla final ==
+
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ffd700;"
+||'''1'''|| align=left | '''[[Unión Española]]'''
+||34||21||9||4||72||28||44||'''51'''
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left |  '''[[Everton de Viña del Mar|Everton]]'''
+||34||20||9||5||64||38||26||'''49'''
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''3'''|| align=left |  '''[[Club Deportivo Palestino|Palestino]]'''
+||34||18||11||5||70||33||37||'''47'''
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''4'''|| align=left |  '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' 
+||34||15||12||7||56||43||13||'''42'''
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''5'''|| align=left |  '''[[Club Universidad de Chile|Universidad de Chile]]'''
+||34||13||13||8||50||35||15||'''39'''
+|- align=center
+||'''6'''|| align=left |  '''[[Club de Deportes Lota Schwager|Lota Schwager]]'''
+||34||11||14||9||46||45||1||'''36'''
+|- align=center
+||'''7'''|| align=left |  '''[[Club Social y de Deportes Concepción|Deportes Concepción]]'''
+||34||14||7||13||48||52||-4||'''35'''
+|- align=center
+||'''8'''|| align=left |  '''[[Club de Deportes Aviación|Deportes Aviación]]'''
+||34||12||10||12||46||51||-5||'''34'''
+|- align=center
+||'''9'''|| align=left |  '''[[Audax Italiano La Florida|Audax Italiano]]'''
+||34||12||9||13||48||53||-5||'''33'''
+|- align=center
+||'''10'''|| align=left |  '''[[Club Deportivo O'Higgins|O'Higgins]]'''
+||34||10||11||13||40||44||-4||'''31'''
+|- align=center
+||'''11'''|| align=left |  '''[[Club Deportivo Huachipato|Huachipato]]'''
+||34||9||12||13||39||46||-7||'''30'''
+|- align=center
+||'''12'''|| align=left |  '''[[Green Cross de Temuco|Green Cross-Temuco]]'''
+||34||10||10||14||46||62||-16||'''30'''
+|- align=center
+||'''13'''|| align=left |  '''[[Club Deportivo Ñublense|Ñublense]]'''
+||34||8||12||14||38||45||-7||'''28'''
+|- align=center 
+||'''14'''|| align=left |  '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+||34||8||12||14||36||48||-12||'''28'''
+|- align=center style="background:#FFCCCC;"
+||'''15'''|| align=left |  '''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]'''
+||34||9||10||15||50||66||-16||'''28'''
+|- align=center style="background:#F8A6A6;"
+||'''16'''|| align=left |  '''[[Club de Deportes Ovalle|Deportes Ovalle]]'''
+||34||6||15||13||42||52||-10||'''27'''
+|- align=center style="background:#F8A6A6;" 
+||'''17'''|| align=left |  '''[[Club de Deportes Santiago Morning|Santiago Morning]]'''
+||34||9||9||16||37||50||-13||'''27'''
+|- align=center style="background:#F08080;"
+||'''18'''|| align=left |  '''[[Club de Deportes Antofagasta|Regional Antofagasta]]'''
+||34||5||7||22||29||66||-37||'''17'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ffd700;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Campeón. Clasifica a la [[Copa Libertadores 1978]].
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la Liguilla Pre-Libertadores.
+|-
+| style="background: #FFCCCC;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Juega la Liguilla de Promoción.
+|-
+| style="background: #F8A6A6;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Definición por el descenso a [[Primera B de Chile|Segunda División]].
+|-
+| style="background: #F08080;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Desciende a [[Primera B de Chile|Segunda División]].
+|}
+
+== Campeón ==
+{| cellspacing=0 width=100%
+|-
+|align=center| 
+|-
+|align=center|'''Campeón<br />[[Unión Española]]'''
+|-
+|align=center|'''5.° título'''
+|-
+|align=center|[[Archivo:Star.svg|15x15px]][[Archivo:Star.svg|15x15px]][[Archivo:Star.svg|15x15px]][[Archivo:Star.svg|15x15px]][[Archivo:Star.svg|15x15px]]
+|-
+|}
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores (Chile) 1977}}
+
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left | '''[[Club Deportivo Palestino|Palestino]]'''
+||3||2||1||0||5||3||2||'''5'''
+|- align=center 
+||'''2'''|| align=left |  '''[[Everton de Viña del Mar|Everton]]'''
+||3||1||1||1||6||5||1||'''3'''
+|- align=center
+||'''3'''|| align=left |  '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+||3||1||1||1||4||4||0||'''3'''
+|- align=center
+||'''4'''|| align=left |  '''[[Club Universidad de Chile|Universidad de Chile]]''' 
+||3||0||1||2||4||7||-3||'''1'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la [[Copa Libertadores 1978]]
+|}
+
+== Definición por el descenso ==
+Debido a la igualdad de puntaje en el décimo sexto puesto, debió jugarse un partido de desempate entre [[Deportes Ovalle|Ovalle]] y [[Santiago Morning]] para definir a que equipo correspondía descender directamente y cual clasificaba a la Liguilla de Promoción. 
+
+{{Partidos|
+local = [[Santiago Morning]]|
+resultado = 2:1''' (1:1) |
+visita = [[Deportes Ovalle]]|
+fecha = 21 de diciembre de 1977 |
+estadio = [[Estadio Playa Ancha]] |
+ciudad = [[Valparaíso]] |
+refe = Mario Lira (Chile) |
+goleslocal = [[Raúl Toro Fuenzalida|Raúl Toro]] {{gol|16}}<br/>[[Miguel Ángel Pecoraro]] {{gol|90}}|
+golesvisita = {{gol|30}} Julio Ortiz|
+asistencia = 4.812 |
+suceso = '''Santiago Morning''' clasifica a la Liguilla de Promoción. '''Deportes Ovalle''' desciende a Segunda División.
+}}
+<br />
+
+== Liguilla de Promoción ==
+
+Clasificaron a la liguilla de promoción los equipos que se ubicaron en 3° y 4° lugar de la Segunda División ([[Club de Deportes Malleco Unido|Malleco Unido]] y [[Club de Deportes Cobreloa|Cobreloa]]), con los equipos que se ubicaron en 15° y 16° lugar de la Primera División ([[Club de Deportes Santiago Wanderers|Santiago Wanderers]] y [[Club de Deportes Santiago Morning|Santiago Morning]]). Se jugó una ronda con un [[sistema de todos contra todos]], clasificando a Primera División los dos primeros equipos ubicados en la tabla de posiciones.
+
+{| class="wikitable sortable"
+|- bgcolor=#00669U9 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center
+||'''1'''|| align=left |  '''[[Club de Deportes Santiago Morning|Santiago Morning]]'''
+||3||2||1||0||7||3||4||'''5'''
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left |  '''[[Club de Deportes Cobreloa|Cobreloa]]'''
+||3||1||2||0||5||2||3||'''4'''
+|- align=center style="background:#F08080;"
+||'''3'''|| align=left |  '''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]''' 
+||3||0||2||1||3||6||-3||'''2'''
+|- align=center 
+||'''4'''|| align=left |  '''[[Club de Deportes Malleco Unido|Malleco Unido]]'''
+||3||0||1||2||2||6||-4||'''1'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Asciende a [[Primera División de Chile|Primera División]]
+|-
+| style="background: #F08080;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Desciende a [[Primera B de Chile|Segunda División]]
+|}
+
+'''1º Fecha'''
+
+{{Partidos|
+local      = [[Club de Deportes Santiago Morning|Santiago Morning]] |
+resultado  = 2:1''' (1:0)|
+visita     = [[Club de Deportes Malleco Unido|Malleco Unido]] |
+fecha      = 25 de diciembre de 1977|
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 7.511|
+refe       = Ricardo Keller|
+goleslocal = José Villalobos {{gol|44}}<br/>Eduardo Lima {{gol|80}}|
+golesvisita = {{gol|68}} Moreno|
+}}
+
+{{Partidos|
+local      = [[Club de Deportes Cobreloa|Cobreloa]] |
+resultado  = 1:1''' (1:0)|
+visita     = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] |
+fecha      = 25 de diciembre de 1977|
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 7.511|
+refe       = Nestor Mondría|
+goleslocal = [[Juan Rogelio Núñez|Juan "Roly" Núñez]] {{gol|24}} |
+golesvisita = {{gol|77}} Andrés Pérsico|
+}}
+
+'''2º Fecha'''
+
+{{Partidos|
+local      = [[Club de Deportes Santiago Morning|Santiago Morning]] |
+resultado  = 4:1''' (1:0) |
+visita     = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] |
+fecha      = 28 de diciembre de 1977|
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 4.700|
+refe       = Miguel Ángel Luengo|
+goleslocal = Humberto Martínez {{gol|31}}<br/>Héctor Chávez {{gol|67}}<br/>Eduardo Lima {{gol|80}}<br/>[[Carlos Rivas Torres|Carlos Rivas]] {{gol|83}} |
+golesvisita = {{gol|85}} [[Fernando Espinoza Moreira|Fernando Espinoza]]|
+}}
+
+{{Partidos|
+local      = [[Club de Deportes Cobreloa|Cobreloa]] |
+resultado  = 3:0''' (0:0)|
+visita     = [[Club de Deportes Malleco Unido|Malleco Unido]] |
+fecha      = 28 de diciembre de 1977|
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 4.700 |
+refe       = Benjamín Barros |
+goleslocal = Julio Correa {{gol|64}}<br/>[[Juan Rogelio Núñez|Juan "Roly" Núñez]] {{gol|73}}<br/>[[Francisco Valdés Muñoz|Francisco Valdés]] {{gol|83}} |
+golesvisita = |
+}}
+
+'''3º Fecha'''
+
+{{Partidos|
+local      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] |
+resultado  = 1:1''' (0:0)|
+visita     = [[Club de Deportes Malleco Unido|Malleco Unido]] |
+fecha      = 30 de diciembre de 1977 |
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 10.710 |
+refe       = Enrique Marín |
+goleslocal = José Illescas {{gol|46|pen.}} |
+golesvisita =  {{gol|73}} Luis Vidal|
+}}
+
+{{Partidos|
+local      = [[Club de Deportes Santiago Morning|Santiago Morning]] |
+resultado  = 1:1''' (1:1) |
+visita     = [[Club de Deportes Cobreloa|Cobreloa]] |
+fecha      = 30 de diciembre de 1977 |
+estadio    = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad     = [[Santiago de Chile|Santiago]] |
+asistencia = 10.710 |
+refe       = [[Juan Silvagno Cavanna]]|
+goleslocal = Humberto Martínez {{gol|15}} |
+golesvisita = {{gol|9}} Luis Ahumada|
+}}
+
+== Goleadores ==
+
+<center>
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=33|Goles
+!width=200|Equipo
+|- style="background:#dfd;"
+| {{bandera|ARG}}  '''[[Oscar Fabbiani]]''' ||'''34'''|| Palestino
+|-
+| {{bandera|CHI}} [[Jorge Peredo]] || 22 || Unión Española
+|-
+| {{bandera|ARG}} [[Juan Domingo Loyola]] || 17 || Green Cross-Temuco
+|-
+| {{bandera|ARG}} [[José Luis Ceballos]] || 16 || Everton
+|-
+| {{bandera|CHI}} [[Julio Crisosto]] || 14 || Colo-Colo
+|-
+| {{bandera|CHI}} [[Víctor Estay]] || 14 || Deportes Concepción
+|-
+| {{bandera|ARG}} [[Jorge Américo Spedaletti]] || 13 || Everton
+|-
+| {{bandera|ARG}} [[Ricardo Fabbiani]] || 12 || Aviación
+|-
+| {{bandera|CHI}} [[Julio Ortíz (futbolista chileno)|Julio Ortiz]] || 12 || Deportes Ovalle
+|-
+| {{bandera|CHI}} [[Sergio Ahumada]] || 12 || Everton
+|-
+| {{bandera|CHI}} [[Patricio Romero (futbolista chileno)|Patricio Romero]] || 12 || Green Cross-Temuco
+|-
+| {{bandera|ARG}} [[Luis Alberto Roselli]] || 12 || Universidad Católica
+|-  
+| {{bandera|ARG}} [[Luis María Carregado]] || 11 || Huachipato
+|-
+| {{bandera|CHI}} [[José Illescas]] || 11 || Santiago Wanderers
+|}
+</center>
+
+== Véase también ==
+* [[Copa Chile 1977]]
+* [[Segunda División de Chile 1977]]
+
+== Bibliografía ==
+* {{cita libro | apellido = Marín Méndez | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile76.html RSSSF Chile 1977]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1976]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1977
+| sucesor = [[Primera División de Chile 1978]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1977 de fútbol en Chile|1ra. division]]
+[[Categoría:Temporadas de la Primera División de Chile|1977]]

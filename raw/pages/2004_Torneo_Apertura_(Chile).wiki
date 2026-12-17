@@ -1,0 +1,864 @@
+{{Infobox football league season
+| name               = [[Chilean Primera División|Campeonato Nacional Apertura]] Copa Banco del Estado
+| dates              = 6 February – 27 June 2004
+| image              = 
+| image_size         = 
+| season             = 2004
+| champions          = [[Club Universidad de Chile|Universidad de Chile]]<br />12th title
+| relegated          = 
+| continental_cup1   = [[2005 Copa Libertadores]]
+| continental_cup1_qualifiers = [[Club Universidad de Chile|Universidad de Chile]]
+| continental_cup2   = [[2004 Copa Sudamericana]]
+| continental_cup2_qualifiers = [[Santiago Wanderers]]  <small>(Pre-Sudamericana winners)</small><br />[[C.D. Universidad de Concepción|Universidad de Concepción]] <small>(Pre-Sudamericana winners)</small>
+| top_goalscorer     = [[Patricio Galaz]]<br /><small>(23 goals)</small>
+| biggest_home_win   = [[Club Universidad de Chile|Universidad de Chile]] 6–1 [[Deportes Puerto Montt|Puerto Montt]]<br /><small>(28 February)</small><br />[[Cobreloa]] 6–1 [[CD Palestino|Palestino]]<br /><small>(11 April)</small>
+| biggest_away_win   = [[Deportes Temuco]] 0–5 [[CDUdeC|Universidad de Conceción]]<br /><small>(7 February)</small>
+| highest_scoring    = 
+| highest_attendance = 
+| total_attendance   = 784,592
+| average_attendance = 4,334
+| matches            = 181
+| goals              = 606
+| prev_season = [[2003 Torneo Clausura (Chile)|2003–C]]
+| next_season = [[2004 Torneo Clausura (Chile)|2004–C]]
+}}
+
+The '''2004 Campeonato Nacional Apertura Copa Banco del Estado''' was the 75th [[Chilean Primera División|Chilean League top flight]], in which [[Club Universidad de Chile|Universidad de Chile]] won its twelfth league title after beating [[Cobreloa]] in the final, on penalties, with goalkeeper [[Johnny Herrera (goalkeeper)|Johnny Herrera]] scoring the winning penalty kick.<ref>{{cite web |title=El día que Johnny Herrera le dio un campeonato a la U |url=https://www.emol.com/noticias/deportes/2011/12/24/518608/el-dia-que-jhonny-herrera-le-dio-un-campeonato-a-la-u.html |publisher=Emol.com |date=24 December 2011 | access-date = 22 August 2015}}</ref>
+
+==Qualifying stage==
+
+===Results===
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Cobreloa|CLO]]</small>!!width="30"|<small>[[Cobresal|CSA]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Coquimbo Unido|COQ]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Huachipato|HUA]]</small>!!width="30"|<small>[[Deportes La Serena|DLS]]</small>!!width="30"|<small>[[C.D. Palestino|PAL]]</small>!!width="30"|<small>[[Deportes Puerto Montt|DPM]]</small>!!width="30"|<small>[[Rangers de Talca|RAN]]</small>!!width="30"|<small>[[Unión San Felipe|SFE]]</small>!!width="30"|<small>[[Deportes Temuco|DTE]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[C.D. Universidad de Concepción|UCO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|
+|4–0
+|
+|5–2
+|1–1
+|
+|3–3
+|
+|2–2
+|3–1
+|
+|
+|
+|
+|0–2
+|
+|1–1
+|-
+!<small>[[Cobreloa]]</small>
+|1–1
+|bgcolor="#CCCCCC"|
+|
+|3–0
+|
+|
+|
+|
+|6–1
+|
+|
+|3–1
+|3–0
+|2–1
+|3–0
+|
+|2–2
+|
+|-
+!<small>[[Cobresal]]</small>
+|
+|2–3
+|bgcolor="#CCCCCC"|
+|0–1
+|
+|
+|
+|
+|3–3
+|
+|
+|2–2
+|0–3
+|0–1
+|0–1
+|
+|3–4
+|
+|-
+!<small>[[Colo-Colo]]</small>
+|2–1
+|
+|
+|bgcolor="#CCCCCC"|
+|2–1
+|
+|2–4
+|
+|2–1
+|
+|
+|1–1
+|
+|
+|0–4
+|0–2
+|4–1
+|4–1
+|-
+!<small>[[Coquimbo Unido|Coquimbo]]</small>
+|
+|3–3
+|2–1
+|
+|bgcolor="#CCCCCC"|
+|2–0
+|3–2
+|4–3
+|
+|4–0
+|4–2
+|
+|4–3
+|3–2
+|
+|
+|
+|
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|
+|1–3
+|1–0
+|0–2
+|
+|bgcolor="#CCCCCC"|
+|
+|2–0
+|
+|
+|
+|0–1
+|5–0
+|2–0
+|
+|
+|0–0
+|
+|-
+!<small>[[Huachipato]]</small>
+|2–1
+|1–2
+|3–1
+|
+|
+|2–4
+|bgcolor="#CCCCCC"|
+|4–2
+|3–2
+|
+|
+|0–0
+|
+|
+|2–1
+|2–2
+|
+|
+|-
+!<small>[[Deportes La Serena|La Serena]]</small>
+|
+|1–2
+|4–3
+|1–1
+|
+|
+|
+|bgcolor="#CCCCCC"|
+|3–2
+|
+|
+|3–0
+|2–2
+|1–4
+|
+|
+|2–4
+|
+|-
+!<small>[[C.D. Palestino|Palestino]]</small>
+|3–5
+|
+|
+|
+|2–3
+|4–0
+|
+|
+|bgcolor="#CCCCCC"|
+|2–0
+|0–0
+|
+|
+|
+|2–3
+|0–1
+|
+|2–4
+|-
+!<small>[[Deportes Puerto Montt|Puerto Montt]]</small>
+|
+|1–1
+|4–0
+|3–3
+|
+|3–2
+|2–1
+|1–2
+|
+|bgcolor="#CCCCCC"|
+|
+|
+|0–1
+|1–1
+|
+|
+|4–1
+|
+|-
+!<small>[[Rangers de Talca|Rangers]]</small>
+|
+|0–2
+|2–4
+|1–2
+|
+|1–0
+|2–2
+|1–4
+|
+|3–2
+|bgcolor="#CCCCCC"|
+|
+|2–3
+|2–1
+|
+|
+|
+|
+|-
+!<small>[[Unión San Felipe|San Felipe]]</small>
+|1–1
+|
+|
+|
+|2–1
+|
+|
+|
+|2–3
+|1–2
+|0–2
+|bgcolor="#CCCCCC"|
+|
+|
+|1–0
+|1–0
+|
+|0–2
+|-
+!<small>[[Deportes Temuco|Temuco]]</small>
+|2–1
+|
+|
+|0–1
+|
+|
+|1–3
+|
+|2–1
+|
+|
+|1–0
+|bgcolor="#CCCCCC"|
+|1–0
+|3–3
+|0–5
+|2–2
+|
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|3–2
+|
+|
+|1–2
+|
+|
+|5–1
+|
+|2–1
+|
+|
+|4–0
+|
+|bgcolor="#CCCCCC"|
+|1–2
+|3–4
+|0–4
+|0–1
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|0–1
+|
+|
+|
+|1–0
+|0–0
+|
+|3–1
+|
+|6–1
+|2–0
+|
+|
+|
+|bgcolor="#CCCCCC"|
+|3–1
+|
+|2–2
+|-
+!<small>[[C.D. Universidad de Concepción|U. Concepción]]</small>
+|
+|3–0
+|0–0
+|
+|5–0
+|2–4
+|
+|5–0
+|
+|1–1
+|0–0
+|
+|
+|
+|
+|bgcolor="#CCCCCC"|
+|
+|2–1
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|2–0
+|
+|
+|
+|2–1
+|
+|2–1
+|
+|3–5
+|
+|1–2
+|2–2
+|
+|
+|3–1
+|2–2
+|bgcolor="#CCCCCC"|
+|0–1
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|
+|1–0
+|2–0
+|
+|2–2
+|4–0
+|0–2
+|5–0
+|
+|5–0
+|3–0
+|
+|2–0
+|
+|
+|
+|
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+===Group standings===
+
+====Group A====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group A
+|res_col_header=Q
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=SFE|name_SFE=[[Unión San Felipe]]
+|team4=CSL|name_CSL=[[Cobresal]]
+|win_COL=10|draw_COL=3|loss_COL=4|gf_COL=29|ga_COL=25
+|win_AUD=5|draw_AUD=6|loss_AUD=6|gf_AUD=31|ga_AUD=28
+|win_SFE=4|draw_SFE=5|loss_SFE=8|gf_SFE=15|ga_SFE=27
+|win_CSL=1|draw_CSL=3|loss_CSL=13|gf_CSL=19|ga_CSL=40
+
+|col_QP=#CCFFCC|text_QP=Qualify to the [[#Playoffs|playoffs]]
+|result1=QP|result2=QP
+|col_QPM=#FFFFCC|text_QPM=Qualify to the [[#Repechaje|repechaje]]
+|result3=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+====Group B====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group B
+|res_col_header=Q
+
+|team1=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team2=TEM|name_TEM=[[Deportes Temuco]]
+|team3=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team4=SER|name_SER=[[Deportes La Serena]]
+|team5=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|win_UCO=9|draw_UCO=5|loss_UCO=3|gf_UCO=37|ga_UCO=17
+|win_TEM=7|draw_TEM=3|loss_TEM=7|gf_TEM=24|ga_TEM=34
+|win_RAN=5|draw_RAN=3|loss_RAN=9|gf_RAN=21|ga_RAN=33
+|win_SER=5|draw_SER=3|loss_SER=9|gf_SER=32|ga_SER=46
+|win_PAL=4|draw_PAL=2|loss_PAL=11|gf_PAL=34|ga_PAL=42
+
+|col_QP=#CCFFCC|text_QP=Qualify to the [[#Playoffs|playoffs]]
+|result1=QP|result2=QP
+|col_QPM=#FFFFCC|text_QPM=Qualify to the [[#Repechaje|repechaje]]
+|result3=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+====Group C====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group C
+|res_col_header=Q
+
+|team1=CLA|name_CLA=[[Cobreloa]]
+|team2=COQ|name_COQ=[[Coquimbo Unido]]
+|team3=UES|name_UES=[[Unión Española]]
+|team4=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team5=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|win_CLA=11|draw_CLA=4|loss_CLA=2|gf_CLA=39|ga_CLA=19
+|win_COQ=9|draw_COQ=2|loss_COQ=6|gf_COQ=39|ga_COQ=37
+|win_UES=7|draw_UES=5|loss_UES=5|gf_UES=35|ga_UES=32
+|win_EVE=6|draw_EVE=3|loss_EVE=8|gf_EVE=22|ga_EVE=25
+|win_UCA=6|draw_UCA=1|loss_UCA=10|gf_UCA=29|ga_UCA=19
+
+|col_QP=#CCFFCC|text_QP=Qualify to the [[#Playoffs|playoffs]]
+|result1=QP|result2=QP|result3=QP
+|col_QPM=#FFFFCC|text_QPM=Qualify to the [[#Repechaje|repechaje]]
+|result4=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+====Group D====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group D
+|res_col_header=Q
+
+|team1=SAW|name_SAW=[[Santiago Wanderers]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=HUA|name_HUA=[[Huachipato]]
+|team4=PMO|name_PMO=[[Deportes Puerto Montt]]
+|win_SAW=11|draw_SAW=3|loss_SAW=3|gf_SAW=37|ga_SAW=15
+|win_UCH=9|draw_UCH=3|loss_UCH=5|gf_UCH=32|ga_UCH=21
+|win_HUA=8|draw_HUA=3|loss_HUA=6|gf_HUA=35|ga_HUA=31
+|win_PMO=5|draw_PMO=5|loss_PMO=7|gf_PMO=27|ga_PMO=36
+
+|col_QP=#CCFFCC|text_QP=Qualify to the [[#Playoffs|playoffs]]
+|result1=QP|result2=QP|result3=QP
+|col_QPM=#FFFFCC|text_QPM=Qualify to the [[#Repechaje|repechaje]]
+|result4=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+===Aggregate table===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Aggregate table
+|res_col_header=Q
+
+|team1=CLA|name_CLA=[[Cobreloa]]
+|team2=SAW|name_SAW=[[Santiago Wanderers]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team5=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team6=COQ|name_COQ=[[Coquimbo Unido]]
+|team7=HUA|name_HUA=[[Huachipato]]
+|team8=UES|name_UES=[[Unión Española]]
+|team9=TEM|name_TEM=[[Deportes Temuco]]
+|team10=AUD|name_AUD=[[Audax Italiano]]
+|team11=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team12=PMO|name_PMO=[[Deportes Puerto Montt]]
+|team13=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team14=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team15=SER|name_SER=[[Deportes La Serena]]
+|team16=SFE|name_SFE=[[Unión San Felipe]]
+|team17=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team18=CSL|name_CSL=[[Cobresal]]
+|win_CLA=11|draw_CLA=4|loss_CLA=2|gf_CLA=39|ga_CLA=19
+|win_SAW=11|draw_SAW=3|loss_SAW=3|gf_SAW=37|ga_SAW=15
+|win_COL=10|draw_COL=3|loss_COL=4|gf_COL=29|ga_COL=25
+|win_UCO=9|draw_UCO=5|loss_UCO=3|gf_UCO=37|ga_UCO=17
+|win_UCH=9|draw_UCH=3|loss_UCH=5|gf_UCH=32|ga_UCH=21
+|win_COQ=9|draw_COQ=2|loss_COQ=6|gf_COQ=39|ga_COQ=37
+|win_HUA=8|draw_HUA=3|loss_HUA=6|gf_HUA=35|ga_HUA=31
+|win_UES=7|draw_UES=5|loss_UES=5|gf_UES=35|ga_UES=32
+|win_TEM=7|draw_TEM=3|loss_TEM=7|gf_TEM=24|ga_TEM=34
+|win_AUD=5|draw_AUD=6|loss_AUD=6|gf_AUD=31|ga_AUD=28
+|win_EVE=6|draw_EVE=3|loss_EVE=8|gf_EVE=22|ga_EVE=25
+|win_PMO=5|draw_PMO=5|loss_PMO=7|gf_PMO=27|ga_PMO=36
+|win_UCA=6|draw_UCA=1|loss_UCA=10|gf_UCA=29|ga_UCA=19
+|win_RAN=5|draw_RAN=3|loss_RAN=9|gf_RAN=21|ga_RAN=33
+|win_SER=5|draw_SER=3|loss_SER=9|gf_SER=32|ga_SER=46
+|win_SFE=4|draw_SFE=5|loss_SFE=8|gf_SFE=15|ga_SFE=27
+|win_PAL=4|draw_PAL=2|loss_PAL=11|gf_PAL=34|ga_PAL=42
+|win_CSL=1|draw_CSL=3|loss_CSL=13|gf_CSL=19|ga_CSL=40
+
+|col_QP=#CCFFCC|text_QP=Playoffs
+|result1=QP|result2=QP|result3=QP|result4=QP|result5=QP|result6=QP|result7=QP|result8=QP|result9=QP|result10=QP
+|col_QPM=#FFFFCC|text_QPM=Repechaje
+|result11=QPM|result12=QPM|result14=QPM|result16=QPM
+|update=complete|source=
+}}</onlyinclude>
+
+====Repechaje====
+{| class="wikitable" width=65% 
+|- 
+!width=6%|Match 
+!width=30%|Home
+!width=30%|Visitor
+!width=12%|Result
+|-
+|1
+|'''[[Rangers de Talca|Rangers]]'''
+|[[Deportes Puerto Montt]]
+|3–1
+|-
+|2
+|'''[[Unión San Felipe]]'''
+|[[Everton de Viña del Mar|Everton]]
+|2–1
+|}
+
+==Playoffs==
+
+===First round===
+[[Deportes Temuco]] and [[Club Universidad de Chile|Universidad de Chile]] qualified as best losers.
+
+{| class="wikitable" width=65% 
+|- 
+!width=6%|Match 
+!width=30%|Home
+!width=30%|Visitor
+!width=12%|1st Leg
+!width=12%|2nd Leg
+!width=12%|Aggregate
+|-
+|1
+|[[Unión San Felipe]]
+|'''[[Cobreloa]]'''
+|0–2
+|1–2
+|1–4
+|-
+|2
+|[[Rangers de Talca|Rangers]]
+|'''[[Santiago Wanderers]]'''
+|1–1
+|0–3
+|1–4
+|-
+|3
+|'''[[Unión Española]]'''
+|'''[[Club Universidad de Chile|Universidad de Chile]]'''
+|3–1
+|1–1
+|4–2
+|-
+|4
+|'''[[Huachipato]]'''
+|[[Coquimbo Unido]]
+|3–2
+|3–0
+|6–2
+|-
+|5
+|'''[[Deportes Temuco]]'''
+|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|0–1
+|1–1
+|1–2
+|-
+|6
+|[[Audax Italiano]]
+|'''[[Colo-Colo]]'''
+|0–1
+|0–1
+|0–2
+|}
+
+===Knockout stage===
+{{8TeamBracket-2Leg
+|RD1=Quarterfinals
+|RD2=Semifinals
+|RD3=Finals
+|RD1-team1= '''[[Cobreloa]]'''
+|RD1-seed1= 1
+|RD1-score1-1= 1
+|RD1-score1-2= 3
+|RD1-score1-agg= '''4'''
+|RD1-team2= [[Deportes Temuco]]
+|RD1-seed2= 10
+|RD1-score2-1= 1
+|RD1-score2-2= 1
+|RD1-score2-agg= '''2'''
+|RD1-team3= [[Colo-Colo]]
+|RD1-seed3= 3
+|RD1-score3-1= 1
+|RD1-score3-2= 0
+|RD1-score3-agg= '''1'''
+|RD1-team4= '''[[Huachipato]]'''
+|RD1-seed4= 7
+|RD1-score4-1= 1
+|RD1-score4-2= 1
+|RD1-score4-agg= '''2'''
+|RD1-team5= '''[[Santiago Wanderers]]'''
+|RD1-seed5= 2
+|RD1-score5-1= 1
+|RD1-score5-2= 2
+|RD1-score5-agg= '''3'''
+|RD1-team6= [[Unión Española]]
+|RD1-seed6= 8
+|RD1-score6-1= 2
+|RD1-score6-2= 0
+|RD1-score6-agg= '''2'''
+|RD1-team7= [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|RD1-seed7= 4
+|RD1-score7-1= 0
+|RD1-score7-2= 2
+|RD1-score7-agg= '''2'''
+|RD1-team8= '''[[Club Universidad de Chile|Universidad de Chile]]''' {{aet}}
+|RD1-seed8= 5
+|RD1-score8-1= 1
+|RD1-score8-2= 1
+|RD1-score8-agg= '''2'''
+
+|RD2-team1= '''[[Cobreloa]]'''
+|RD2-seed1= 1
+|RD2-score1-1= 2
+|RD2-score1-2= 3
+|RD2-score1-agg= '''5'''
+|RD2-team2= [[Huachipato]]
+|RD2-seed2= 7
+|RD2-score2-1= 2
+|RD2-score2-2= 2
+|RD2-score2-agg= '''4'''
+|RD2-team3= [[Santiago Wanderers]]
+|RD2-seed3= 2
+|RD2-score3-1= 1
+|RD2-score3-2= 0
+|RD2-score3-agg= '''1'''
+|RD2-team4='''[[Club Universidad de Chile|Universidad de Chile]]'''
+|RD2-seed4= 5
+|RD2-score4-1= 1
+|RD2-score4-2= 2
+|RD2-score4-agg= '''3'''
+|RD3-team1= [[Cobreloa]]
+|RD3-seed1= 1
+|RD3-score1-1=0
+|RD3-score1-2=1
+|RD3-score1-agg='''1 (2)'''
+|RD3-team2= '''[[Club Universidad de Chile|Universidad de Chile]]''' {{pso}}
+|RD3-seed2= 5
+|RD3-score2-1=0
+|RD3-score2-2=1
+|RD3-score2-agg='''1 (4)'''
+}}
+
+===Finals===
+{{Football box
+|date       = {{Start date|2004|6|23|df=y}}
+|round      = 1st Leg
+|team1      = [[Club Universidad de Chile|Universidad de Chile]]
+|score1     = 0
+|team2      = [[C.D. Cobreloa|Cobreloa]]
+|score2     = 0
+|report     = http://www.rsssf.com/tablesc/chile04.html
+|stadium    = [[Estadio Nacional Julio Martínez Prádanos|Estadio Nacional]]
+|location   = [[Santiago]]
+|attendance = 30,515
+|referee    = [[Rubén Selman]]
+}}
+----
+{{Football box
+|date         = {{Start date|2004|6|27|df=y}}
+|round        = 2nd Leg
+|team1        = [[C.D. Cobreloa|Cobreloa]]
+|score1       = 1
+|team2        = [[Club Universidad de Chile|Universidad de Chile]]
+|score2       = 1
+|aet          = yes
+|report       = http://www.rsssf.com/tablesc/chile04.html
+|goals1       = [[Luis Fuentes (footballer, born 1971)|Fuentes]] {{goal|35}}
+|goals2       = [[Esteban González (Chilean footballer)|González]] {{goal|52|o.g.}}
+|stadium      = [[Estadio Municipal de Calama]]
+|location     = [[Calama, Chile|Calama]]
+|attendance   = 13,000
+|referee      = [[Carlos Chandía]]
+|penalties1   = [[Fernando Cornejo (footballer, born 1969)|Cornejo]] {{penmiss}}<br />[[Luis Fuentes (footballer, born 1971)|Fuentes]] {{penmiss}}<br />[[Darío Fernández|Fernández]] {{pengoal}}<br />[[Patricio Galaz|Galaz]] {{pengoal}}
+|penaltyscore = 2–4
+|penalties2   = {{penmiss}} [[Cristián Muñoz Corrales|Muñoz]]<br />{{pengoal}} [[Nelson Pinto|Pinto]]<br />{{pengoal}} Tampe<br />{{pengoal}} [[Sergio Gioino|Gioino]]<br />{{pengoal}} [[Johnny Herrera (footballer)|Herrera]]
+}}
+
+{{winners||2004 Apertura winners|[[Club Universidad de Chile|Universidad de Chile]]|12th}}
+
+==Top goalscorers==
+{| class="wikitable" style="text-align:center"
+|-
+! Rank 
+! Player 
+! Club 
+! Goals
+|-
+|1
+|align="left"| {{flagicon|CHI}} [[Patricio Galaz]]
+|align="left"| [[Cobreloa]]
+|23
+|-
+|2
+|align="left"| {{flagicon|CHI}} [[Jaime Riveros]]
+|align="left"| [[Santiago Wanderers]]
+|22
+|-
+|3
+|align="left"| {{flagicon|CHI}} [[Felipe Flores Quijada]]
+|align="left"| [[Deportes La Serena]]
+|17
+|-
+|4
+|align="left"| {{flagicon|CHI}} [[Héctor Mancilla]]
+|align="left"| [[Huachipato]]
+|16
+|-
+|rowspan="2"|5
+|align="left"| {{flagicon|CHI}} [[Marcelo Corrales]]
+|align="left"| [[Coquimbo Unido]]
+|rowspan="2"|14
+|-
+|align="left"| {{flagicon|CHI}} [[José Luis Sierra (footballer, born 1968)|José Luis Sierra]]
+|align="left"| [[Unión Española]]
+|-
+|}
+
+==Pre-Copa Sudamericana 2004 Tournament==
+
+===Preliminary round===
+Played on June 28 & July 4, 2004
+{{TwoLeg start}}
+{{TwoLegResult|[[C.D. Palestino|Palestino]]||3–7|'''[[Rangers de Talca|Rangers]]'''||2–2|1–5}}
+{{TwoLegResult|[[Unión San Felipe]]||0–5|'''[[Santiago Wanderers]]'''||0–3|0–2}}
+{{end}}
+
+===First round===
+Played on July 7 & 10, 2004
+{{TwoLeg start}}
+{{TwoLegResult|'''[[Cobresal]]'''||4–3|[[Cobreloa]]||2–2|2–1}}
+{{TwoLegResult|[[Deportes La Serena]]||3–3 *|'''[[Coquimbo Unido]]'''||2–0|1–3}}
+{{TwoLegResult|[[Everton de Viña del Mar|Everton]]||5–7|'''[[Santiago Wanderers]]'''||2–5|3–2}}
+{{TwoLegResult|[[Club Deportivo Universidad Católica|Universidad Católica]]||3–4|'''[[Colo-Colo]]'''||1–1|2–3}}
+{{TwoLegResult|'''[[Unión Española]]'''||1–0|[[Club Universidad de Chile|Universidad de Chile]]||1–0|0–0}}
+{{TwoLegResult|[[Rangers de Talca|Rangers]]||1–1 *|'''[[Audax Italiano]]'''||0–1|1–0}}
+{{TwoLegResult|[[Huachipato]]||2–4|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''||0–2|2–2}}
+{{TwoLegResult|[[Deportes Puerto Montt]]||2–3|'''[[Deportes Temuco]]'''||1–1|1–2}}
+{{end}}
+
+'''*'''<small>Qualified due to its better Apertura 2004 position</small>
+
+===Second round===
+Played on July 21 & 25, 2004
+{{TwoLeg start}}
+{{TwoLegResult|'''[[Cobresal]]'''||4–2|[[Deportes La Serena]]||2–1|2–1}}
+{{TwoLegResult|[[Colo-Colo]]||2–2 *|'''[[Santiago Wanderers]]'''||2–0|0–2}}
+{{TwoLegResult|[[Audax Italiano]]||0–5|'''[[Unión Española]]'''||0–2|0–3}}
+{{TwoLegResult|[[Deportes Temuco]]||5–5 *|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''||3–5|2–0}}
+{{end}}
+
+'''*'''<small>Qualified due to its better Apertura 2004 position</small>
+
+===Final round===
+{{football box collapsible
+|date =28 July 2004
+|team1 = [[Cobresal]]
+|score = 2 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Santiago Wanderers]]
+|goals1 = Cisternas {{goal|69|pen.}}, {{goal|71}}
+|goals2 = {{goal|57}} [[Pascual de Gregorio|De Gregorio]]<br />{{goal|70}} [[Rodrigo Núñez|Núñez]]
+|stadium =[[Estadio El Cobre de El Salvador|Estadio El Cobre]], [[El Salvador, Chile|El Salvador]]
+|attendance = 986
+|referee = C. Fuenzalida
+}}
+{{football box collapsible
+|date =28 July 2004
+|team1 = [[Unión Española]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|goals1 =
+|goals2 = 
+|stadium =[[Estadio Santa Laura]], [[Santiago]]
+|attendance = 1,248
+|referee = E. Osses
+}}
+<br />
+{{football box collapsible
+|date =5 August 2004
+|team1 = [[Santiago Wanderers]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobresal]]
+|goals1 = [[Jaime Riveros|Riveros]] {{goal|6}}, {{goal|71}}<br />[[Rodrigo Núñez|Núñez]] {{goal|34}}
+|goals2 = {{goal|23}} [[:es:Jorge Baeza|Baeza]]
+|stadium =[[Estadio Regional Chiledeportes]], [[Valparaíso]]
+|attendance = 2,252
+|referee =C. Chandía
+}}
+{{football box collapsible
+|date =5 August 2004
+|team1 = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 =[[Silvio Fernández Dos Santos|Fernández]] {{goal|50}}<br />[[Luis Pedro Figueroa|Figueroa]] {{goal|89}}
+|goals2 = 
+|stadium =[[Estadio Municipal de Concepción|Estadio Municipal]], [[Concepción, Chile|Concepción]]
+|attendance = 3,000
+|referee = R. Selman
+}}
+
+<small>[[Santiago Wanderers]] & [[C.D. Universidad de Concepción|Universidad de Concepción]] qualified to [[2004 Copa Sudamericana]]</small>
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesc/chile04.html RSSSF Chile 2004]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:2004 Apertura}}
+[[Category:Primera División de Chile seasons]]
+[[Category:2004 in South American football leagues|Chile]]
+[[Category:2004 in Chilean football]]

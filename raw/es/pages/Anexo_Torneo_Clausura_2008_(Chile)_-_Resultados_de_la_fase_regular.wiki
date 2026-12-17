@@ -1,0 +1,3919 @@
+En este anexo se detallan los partidos del '''[[Torneo Clausura 2008 (Chile)|Torneo de Clausura 2008]]''' de la [[Primera División de Chile]], detallados por cada una de las 19 fechas de la fase regular. Además se agrega un fixture.
+
+== Fixture ==
+
+<!-- Fecha 1 y 2 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 1 (21 y 22 de junio) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=2|Sab
+|16:00
+|'''U. Española'''
+|1 - 0 <sup>*</sup>
+|D. Melipilla
+|-align=center
+|18:00
+|D. La Serena
+|1 - 1 <sup>*</sup>
+|A. Italiano
+|-align=center
+|rowspan=5|Dom
+|rowspan=3|15:00
+|'''S. Morning'''
+|1 - 0 <sup>*</sup>
+|U. Católica
+|-align=center 
+|Huachipato
+|1 - 2
+|'''Cobreloa'''
+|-align=center
+|Ñublense
+|2 - 2<ref name="ÑUB">Jugado en el [[Estadio Monumental Arístides Bahamondes]].</ref><ref>Jugado sin público debido a los desordenes de la hinchada chillaneja en el torneo anterior.</ref>
+|Rangers
+|-align=center
+|15:30
+|O'Higgins
+|3 - 3<ref>Jugado sin público debido a los desordenes de la hinchada rancagüina en el torneo anterior.</ref>
+|U. de Concepción
+|-align=center
+|16:00
+|Antofagasta
+|0 - 3 
+|'''Palestino'''
+|-align=center
+|colspan=5|<small>''Fuera de fecha (9 y 16 de julio)''</small>
+|-align=center
+|Mié
+|20:00
+|'''Everton'''
+|2 - 0<ref>Aplazado para darle descanso a Everton.</ref>
+|Cobresal
+|-align=center
+|Mié
+|16:00
+|'''Colo-Colo'''
+|4 - 1 <sup>*</sup><ref>Aplazado para darle descanso a Colo-Colo.</ref>
+|P. Osorno
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Universidad de Chile''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 2 (28 y 29 de junio)
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=5|Sab
+|15:30
+|Palestino
+|2 - 3 
+|'''O'Higgins'''
+|-align=center
+|16:30
+|U. Católica
+|0 - 1 <sup>*</sup>
+|'''Everton'''
+|-align=center
+|18:00
+|'''U. de Concepción'''
+|3 - 1
+|Antofagasta
+|-align=center 
+|rowspan=2|19:00
+|'''P. Osorno'''
+|3 - 1
+|Huachipato
+|-align=center
+|A. Italiano
+|0 - 0 <sup>*</sup><ref name="MON">Se jugó en el [[Estadio Monumental (Chile)|Estadio Monumental]] de [[Club Social y Deportivo Colo-Colo|Colo-Colo]].</ref>
+|U. Española
+|-align=center
+|rowspan=4|Dom
+|rowspan=2|15:30
+|'''Rangers'''
+|2 - 1
+|D. La Serena
+|-align=center
+|D. Melipilla
+|0 - 2 <sup>*</sup>
+|'''Colo-Colo'''
+|-align=center
+|16:00
+|Cobreloa
+|1 - 1
+|Cobresal
+|-align=center
+|18:00
+|'''U. de Chile'''
+|2 - 1 <sup>*</sup>
+|Ñublense
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Santiago Morning''
+|}
+|}
+
+<!-- Fecha 3 y 4 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 3 (5 y 6 de julio) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=4|Sab
+|15:30
+|U. Española
+|1 - 4 <sup>*</sup>
+|'''U. Católica'''
+|-align=center
+|rowspan=2|16:00
+|'''Everton'''
+|2 - 1 
+|U. de Concepción
+|-align=center
+|'''O'Higgins'''
+|1 - 0 <sup>*</sup>
+|Cobreloa
+|-align=center
+|19:00 
+|'''D. La Serena'''
+|1 - 0
+|D. Melipilla
+|-align=center
+|rowspan=5|Dom
+|15:00
+|Huachipato
+|1 - 1
+|S. Morning
+|-align=center
+|15:30
+|'''P. Osorno'''
+|4 - 1
+|Ñublense
+|-align=center
+|rowspan=2|16:00
+|'''Antofagasta'''
+|2 - 1 
+|Rangers
+|-align=center
+|Cobresal
+|1 - 2 <sup>*</sup>
+|'''U. de Chile'''
+|-align=center
+|18:30
+|Colo-Colo
+|0 - 0 <sup>*</sup>
+|Palestino
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Audax Italiano''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 4 (12 y 13 de julio) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=4|Sab
+|15:30
+|Palestino
+|1 - 1 <sup>*</sup>
+|S. Morning
+|-align=center
+|16:00
+|Cobreloa
+|1 - 1
+|U. Española
+|-align=center
+|18:00
+|'''O'Higgins'''
+|3 - 0
+|Cobresal
+|-align=center
+|19:00 
+|U. de Chile
+|1 - 2 <sup>*</sup>
+|'''Everton'''
+|-align=center
+|rowspan=5|Dom
+|rowspan=2|15:30
+|U. de Concepción
+|1 - 2 <sup>*</sup>
+|'''Colo-Colo'''
+|-align=center
+|'''Rangers'''
+|1 - 0
+|P. Osorno
+|-align=center
+|rowspan=2|16:00
+|Antofagasta
+|0 - 2
+|'''Huachipato'''
+|-align=center
+|A. Italiano
+|2 - 2<ref name="MON"/>
+|D. Melipilla
+|-align=center
+|18:00
+|U. Católica
+|1 - 1 <sup>*</sup>
+|D. La Serena
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Ñublense''
+|}
+|}
+
+<!-- Fecha 5 y 6 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 5 (19 y 20 de julio) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=4|Sab
+|15:00
+|Huachipato
+|1 - 1 <sup>*</sup><ref>Último partido jugado en el [[Estadio Las Higueras]].</ref>
+|U. de Concepción
+|-align=center
+|rowspan=2|18:00
+|U. Española
+|1 - 4 <sup>*</sup><ref name="Nacional">Jugado en el [[Estadio Nacional Julio Martínez Prádanos|Estadio Nacional]].</ref>
+|'''U. de Chile'''
+|-align=center
+|Everton
+|0 - 1 
+|'''Palestino'''
+|-align=center
+|19:00 
+|'''D. La Serena'''
+|6 - 2
+|Cobreloa
+|-align=center
+|rowspan=5|Dom
+|rowspan=3|15:30
+|Colo-Colo
+|2 - 3 <sup>*</sup>
+|'''Rangers'''
+|-align=center
+|D. Melipilla
+|1 - 1
+|Ñublense
+|-align=center
+|'''S. Morning'''
+|2 - 1 
+|Antofagasta
+|-align=center
+|16:00
+|Cobresal
+|1 - 2
+|'''A. Italiano'''
+|-align=center
+|18:00
+|P. Osorno
+|2 - 4 <sup>*</sup>
+|'''U. Católica'''
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''O'Higgins''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 6 (26 y 27 de julio) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=5|Sab
+|rowspan=2|16:00
+|U. Española
+|1 - 1 <sup>*</sup>
+|Cobresal
+|-align=center 
+|Everton
+|5 - 5
+|D. La Serena
+|-align=center
+|17:00
+|'''U. de Concepción'''
+|4 - 1
+|P. Osorno
+|-align=center
+|18:00
+|'''O'Higgins'''
+|4 - 1
+|S. Morning
+|-align=center
+|19:30
+|'''U. de Chile'''
+|4 - 1 <sup>*</sup>
+|D. Melipilla
+|-align=center
+|rowspan=4|Dom
+|15:00
+|Ñublense
+|1 - 2 <sup>*</sup><ref name="collao">Jugado en el [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Estadio Municipal de Concepción]].</ref>
+|'''Colo-Colo'''
+|-align=center
+|15:30
+|Rangers
+|1 - 1
+|Palestino
+|-align=center
+|16:00
+|Cobreloa
+|1 - 2
+|'''Antofagasta'''
+|-align=center
+|17:30
+|A. Italiano
+|0 - 3 <sup>*</sup><ref name="MON"/>
+|'''Huachipato'''
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Universidad Católica''
+|}
+|}
+
+<!-- Fecha 7 y 8 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 7 (2 y 3 de agosto) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=4|Sab
+|15:30
+|'''Palestino'''
+|3 - 1 
+|U. de Concepción
+|-align=center
+|16:30
+|'''A. Italiano'''
+|2 - 1 <sup>*</sup><ref name="MON"/>
+|Everton
+|-align=center
+|rowspan=2|19:00
+|Huachipato
+|1 - 2<ref name="collao"/>
+|'''Rangers'''
+|-align=center
+|'''U. de Chile'''
+|3 - 1 <sup>*</sup>
+|Cobreloa
+|-align=center
+|rowspan=5|Dom
+|12:00
+|'''D. Melipilla'''
+|3 - 1 <sup>*</sup>
+|P. Osorno
+|-align=center
+|rowspan=2|15:30
+|'''U. Católica'''
+|1 - 0 <sup>*</sup><ref name="Nacional"/>
+|Colo-Colo
+|-align=center
+|S. Morning
+|1 - 2 
+|'''U. Española'''
+|-align=center
+|rowspan=2|16:00
+|'''Cobresal'''
+|1 - 0
+|Ñublense
+|-align=center
+|'''Antofagasta'''
+|2 - 1
+|O'Higgins
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Deportes La Serena''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 8 (9 y 10 de agosto) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=4|Sab
+|15:30
+|U. de Concepción
+|2 - 2<ref name="El Morro">Jugado en el [[Estadio El Morro]] de [[Talcahuano]].</ref>
+|S. Morning
+|-align=center
+|16:30
+|Colo-Colo
+|1 - 1 <sup>*</sup>
+|A. Italiano
+|-align=center
+|19:00
+|P. Osorno
+|0 - 1
+|'''Antofagasta'''
+|-align=center 
+|19:30
+|D. La Serena
+|2 - 2 <sup>*</sup>
+|U. de Chile
+|-align=center
+|rowspan=5|Dom
+|12:00
+|'''Everton'''
+| 2 - 1 <sup>*</sup>
+|D. Melipilla
+|-align=center
+|rowspan=2|15:30
+|'''Ñublense'''
+| 2 - 1<ref name="ÑUB"/>
+|Palestino
+|-align=center
+|O'Higgins
+| 1 - 1 <sup>*</sup>
+|U. Católica
+|-align=center
+|rowspan=2|16:00
+|Cobresal
+| 2 - 2
+|Huachipato
+|-align=center
+|'''Cobreloa'''
+| 3 - 0
+|Rangers
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Unión Española''
+|}
+|}
+
+<!-- Fecha 9 y 10 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 9 (14, 15, 16 y 17 de agosto) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|Jue
+|20:00
+|Palestino
+| 0 - 3 <sup>*</sup><ref name="Nacional"/>
+|'''U. de Chile'''
+|-align=center 
+|Vie
+|15:30
+|U. de Concepción
+| 1 - 1<ref name="El Morro"/>
+|A. Italiano
+|-align=center
+|Sab
+|19:00
+|P. Osorno
+| 0 - 3  
+|'''Cobresal'''
+|-align=center
+|rowspan=4|Dom
+|rowspan=2|15:30
+|'''Rangers'''
+| 2 - 0 <sup>*</sup>
+|Everton
+|-align=center
+|S. Morning
+| 2 - 2 
+|Ñublense
+|-align=center
+|16:00
+|'''D. La Serena'''
+| 2 - 0
+|Antofagasta
+|-align=center
+|18:00
+|U. Católica
+| 0 - 4 <sup>*</sup>
+|'''Huachipato'''
+|-align=center
+|colspan=5|<small>''Fuera de fecha (20 y 27 de agosto)''</small>
+|-align=center
+|Mie
+|20:00
+|'''D. Melipilla'''
+| 2 - 1<ref>El partido iba a jugarse el 15 de agosto, pero debió suspenderse por las fuertes precipitaciones caídas esa tarde en [[Melipilla]].</ref>
+|O'Higgins
+|-align=center
+|Mie
+|19:30
+|'''Colo-Colo'''
+|2 - 1 <sup>*</sup><ref>Se jugaron 18 minutos el 15 de agosto, pero el juez de la brega [[Rubén Selmán]] decidió suspenderlo por las fuertes precipitaciones caídas en la [[Región Metropolitana de Santiago|Región Metropolitana]] esa tarde, los restantes 72 minutos se jugaron el día señalado.</ref>
+|U. Española
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Cobreloa''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 10 (23 y 24 de agosto) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=3|Sab
+|16:30
+|Huachipato
+|1 - 2 <sup>*</sup><ref name="collao"/>
+|'''Palestino'''
+|-align=center
+|17:00
+|A. Italiano
+|1 - 2<ref name="MON"/>
+|'''P. Osorno'''
+|-align=center
+|19:00
+|U. de Chile
+|1 - 1 <sup>*</sup>
+|U. de Concepción
+|-align=center
+|rowspan=6|Dom
+|12:00
+|'''Everton'''
+|2 - 0 
+|U. Española
+|-align=center
+|rowspan=3|15:30
+|S. Morning
+|1 - 1
+|Rangers
+|-align=center
+|O'Higgins
+|0 - 3 <sup>*</sup>
+|'''Colo-Colo'''
+|-align=center
+|Ñublense
+|1 - 1<ref name="ÑUB"/>
+|Cobreloa
+|-align=center
+|16:00
+|Cobresal
+|1 - 1
+|D. La Serena
+|-align=center
+|18:00
+|Antofagasta
+|2 - 3 <sup>*</sup>
+|'''U. Católica'''
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Deportes Melipilla''
+|}
+|}
+
+<!-- Fecha 11 y 12 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 11 (30 y 31 de agosto) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=2|Sab
+|15:30
+|Palestino
+|3 - 4 <sup>*</sup>
+|'''Cobreloa'''
+|-align=center
+|18:00
+|'''Colo-Colo'''
+|2 - 1 <sup>*</sup>
+|S. Morning
+|-align=center
+|rowspan=7|Dom
+|12:00
+|U. Española
+|2 - 3
+|'''D. La Serena'''
+|-align=center
+|15:00
+|P. Osorno
+|1 - 2 <sup>*</sup>
+|'''U. de Chile'''
+|-align=center
+|rowspan=3|15:30
+|'''Huachipato'''
+|2 - 1<ref name="collao"/>
+|Everton
+|-align=center
+|'''Ñublense'''
+|2 - 0<ref name="ÑUB"/>
+|Antofagasta
+|-align=center 
+|'''Rangers'''
+|3 - 1 
+|O'Higgins
+|-align=center
+|16:00
+|D. Melipilla
+|1 - 2
+|'''Cobresal'''
+|-align=center
+|20:00
+|U. Católica
+|2 - 4 <sup>*</sup>
+|'''A. Italiano'''
+|-align=center bgcolor="#D0E7FF "
+|colspan=9 align=center|''Libre:'' ''Universidad de Concepción''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 12 (13 y 14 de septiembre) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=4|Sab
+|16:00
+|'''Cobresal'''
+|3 - 1 <sup>*</sup>
+|U. Católica
+|-align=center
+|18:00
+|'''A. Italiano'''
+|3 - 0<ref name="MON"/>
+|Rangers
+|-align=center
+|18:30
+|O'Higgins
+|2 - 2 <sup>*</sup>
+|Ñublense
+|-align=center
+|19:00
+|'''D. La Serena'''
+|2 - 1
+|U. de Concepción
+|-align=center
+|rowspan=5|Dom
+|rowspan=2|12:00
+|Everton 
+|0 - 1 
+|'''S. Morning''' 
+|-align=center 
+|U. Española 
+|1 - 3 
+|'''Palestino'''
+|-align=center
+|rowspan=2|16:00
+|'''Antofagasta'''
+|1 - 0 <sup>*</sup>
+|Colo-Colo
+|-align=center
+|'''Cobreloa'''
+|2 - 0
+|D. Melipilla
+|-align=center
+|18:30
+|U. de Chile
+|1 - 3 <sup>*</sup>
+|'''Huachipato'''
+|-align=center bgcolor="#D0E7FF "
+|colspan=9 align=center|''Libre:'' ''Provincial Osorno''
+|}
+|}
+
+<!-- Fecha 13 y 14 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 13 (20 y 21 de septiembre) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=6|Sab
+|rowspan=2|15:30
+|'''U. de Concepción'''
+|2 - 0 
+|Cobreloa
+|-align=center
+|'''Palestino'''
+|1 - 0 <sup>*</sup>
+|A. Italiano
+|-align=center
+|rowspan=3|16:00
+|'''Rangers'''
+|2 - 1 
+|Cobresal
+|-align=center
+|P. Osorno
+|1 - 1
+|O'Higgins
+|-align=center
+|Antofagasta
+|1 - 1
+|U. Española
+|-align=center
+|17:45
+|S. Morning
+|0 - 3 <sup>*</sup><ref name="MON"/>
+|'''U. de Chile'''
+|-align=center
+|rowspan=3|Dom
+|rowspan=2|15:30
+|D. Melipilla
+|3 - 5 <sup>*</sup>
+|'''U. Católica'''
+|-align=center 
+|'''Ñublense'''
+|1 - 0<ref name="ÑUB"/>
+|Everton
+|-align=center
+|18:00
+|'''Huachipato'''
+|4 - 1 <sup>*</sup><ref name="collao"/>
+|D. La Serena
+|-align=center bgcolor="#D0E7FF "
+|colspan=9 align=center|''Libre:'' ''Colo-Colo''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 14 (27 y 28 de septiembre) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=4|Sab
+|17:00
+|'''A. Italiano'''
+|1 - 0 <sup>*</sup><ref name="MON"/>
+|O'Higgins
+|-align=center
+|18:00
+|'''U. Española'''
+|3 - 1
+|U. de Concepción
+|-align=center
+|rowspan=2|20:00
+|D. La Serena 
+|3 - 3 
+|Ñublense
+|-align=center
+|D. Melipilla 
+|0 - 1 
+|'''Rangers'''
+|-align=center
+|rowspan=5|Dom
+|12:00
+|U. Católica 
+|1 - 2 <sup>*</sup>
+|'''Palestino'''
+|-align=center
+|15:30
+|'''Everton'''
+|3 - 1 <sup>*</sup>
+|Colo-Colo
+|-align=center 
+|rowspan=2|16:00
+|'''Cobreloa'''
+|4 - 0
+|P. Osorno
+|-align=center
+|'''Cobresal''' 
+|4 - 1
+|S. Morning
+|-align=center
+|18:00
+|'''U. de Chile''' 
+| 3 - 0 <sup>*</sup>
+|Antofagasta
+|-align=center bgcolor="#D0E7FF "
+|colspan=9 align=center|''Libre:'' ''Huachipato''
+|}
+|}
+
+<!-- Fecha 15 y 16 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 15 (4 y 5 de octubre) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=3|Sab
+|16:00
+|'''Palestino'''
+| 3 - 1 <sup>*</sup>
+|Cobresal
+|-align=center
+|17:00
+|'''Huachipato'''
+| 2 - 1<ref name="collao"/>
+|D. Melipilla
+|-align=center
+|18:00
+|'''O'Higgins'''
+| 4 - 3 <sup>*</sup>
+|Everton
+|-align=center
+|rowspan=6|Dom
+|12:00
+|'''S. Morning'''
+| 3 - 1 
+|Cobreloa
+|-align=center
+|rowspan=2|16:00
+|Ñublense
+| 0 - 3<ref name="ÑUB"/>
+|'''U. Española'''
+|-align=center
+|'''Antofagasta'''
+| 3 - 0
+|A. Italiano
+|-align=center
+|16:10
+|'''Colo-Colo'''
+| 2 - 0 <sup>*</sup>
+|U. de Chile
+|-align=center
+|rowspan=2|18:30
+|U. de Concepción
+| 3 - 5 <sup>*</sup>
+|'''U. Católica'''
+|-align=center 
+|P. Osorno
+| 1 - 2
+|'''D. La Serena'''
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Rangers''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 16 (18 y 19 de octubre)
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=4|Sab
+|18:00
+|'''U. Católica'''
+|2 - 0 <sup>*</sup>
+|Rangers
+|-align=center
+|19:00
+| U. de Concepción
+|1 - 1
+|Ñublense
+|-align=center 
+|rowspan=2|20:30
+|D. La Serena
+|1 - 3 
+|'''O'Higgins'''
+|-align=center
+|D. Melipilla
+|0 - 2 <sup>*</sup>
+|'''Palestino'''
+|-align=center
+|rowspan=5|Dom
+|rowspan=2|16:00
+|Cobresal
+|0 - 0 
+|Antofagasta
+|-align=center
+|'''Cobreloa'''
+|4 - 3 <sup>*</sup>
+|Colo-Colo
+|-align=center
+|17:00
+|P. Osorno
+|0 - 1 
+|'''S. Morning'''
+|-align=center 
+|rowspan=2|18:30
+|'''U. Española'''
+|3 - 2 
+|Huachipato
+|-align=center
+|A. Italiano
+|0 - 1 <sup>*</sup><ref name="Nacional"/>
+|'''U. de Chile'''
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Everton''
+|}
+|}
+
+<!-- Fecha 17 y 18 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 17 (24, 25 y 28 de octubre) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=2|Vie
+|18:00
+|'''O'Higgins'''
+|5 - 3 <sup>*</sup>
+|U. Española
+|-align=center
+|20:00
+|'''Colo-Colo'''
+|3 - 0 <sup>*</sup>
+|D. La Serena 
+|-align=center
+|rowspan=6|Sab
+|15:30
+|'''Cobreloa''' 
+|2 - 0
+|Everton
+|-align=center
+|rowspan=5|17:00
+|'''Palestino'''
+|1 - 0 <sup>*</sup>
+|P. Osorno
+|-align=center
+|Ñublense
+|0 - 1<ref name="ÑUB"/>
+|'''Huachipato'''
+|-align=center
+|Rangers
+|2 - 3
+|'''U. de Concepción'''
+|-align=center
+|'''Antofagasta''' 
+|4 - 2
+|D. Melipilla
+|-align=center
+|S. Morning
+|3 - 5  
+|'''A. Italiano'''
+|-align=center
+|Mar
+|19:30
+|'''U. de Chile'''
+|2 - 1 <sup>*</sup><ref>[[clásico universitario]] jugado un martes debido a que el domingo fueron las [[Elecciones municipales de Chile de 2008|elecciones municipales]].</ref>
+|U. Católica
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Cobresal''
+|}
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 18 (31 de octubre, 1 y 2 de noviembre)
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|Vie
+|20:30
+|D. Melipilla
+|1 - 5
+|'''S. Morning'''
+|-align=center
+|rowspan=4|Sab
+|17:00
+|A. Italiano
+|1 - 1<ref name="MON"/>
+|Ñublense
+|-align=center
+|18:30
+|'''U. Católica'''
+|4 - 3 <sup>*</sup>
+|Cobreloa
+|-align=center
+|19:30
+|'''Everton'''
+|3 - 1 
+|P. Osorno
+|-align=center
+|20:30
+|'''D. La Serena'''
+|3 - 0 <sup>*</sup>
+|Palestino
+|-align=center
+|rowspan=4|Dom
+|16:00
+|Cobresal
+|1 - 3
+|'''U. de Concepción'''
+|-align=center
+|17:00
+|'''U. de Chile'''
+|5 - 3 <sup>*</sup>
+|O'Higgins
+|-align=center
+|rowspan=2|19:00
+|Huachipato 
+|0 - 2 <sup>*</sup><ref name="collao"/>
+|'''Colo-Colo'''
+|-align=center
+|'''U. Española'''
+|2 - 1<ref>Transmitido por [[CDF (canal de televisión)|CDF Básico]].</ref>
+|Rangers
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Antofagasta''
+|}
+|}
+
+<!-- Fecha 19 -->
+{| width=100%
+| valign=top width=50% align=left |
+{|align=center bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!colspan=5 align=center|Fecha 19 (8 y 9 de noviembre) 
+|- align=center bgcolor=#D0E7FF style="color:black;"
+!width="10"|Día
+!width="20"|Hora
+!width="130"|Equipo Local
+!width="75"|Resultado
+!width="130"|Equipo Visitante
+|-align=center
+|rowspan=2|Sab
+|17:00
+|U. de Concepción
+|0 - 1 <sup>*</sup>
+|'''D. Melipilla'''
+|-align=center
+|19:30
+|Colo-Colo
+|1 - 1 <sup>*</sup>
+|Cobresal
+|-align=center
+|rowspan=7|Dom
+|rowspan=5|16:00
+|'''Cobreloa'''
+|2 - 1
+|A. Italiano
+|-align=center
+|P. Osorno
+|1 - 2 
+|'''U. Española'''
+|-align=center
+|Antofagasta 
+|0 - 1
+|'''Everton'''
+|-align=center
+|Ñublense
+|0 - 2 <sup>*</sup><ref name="collao"/>
+|'''U. Católica'''
+|-align=center
+|'''S. Morning'''
+| 3 - 2
+|D. La Serena
+|-align=center
+|rowspan=2|18:15
+|'''Rangers'''
+|1 - 0 <sup>*</sup>
+|U. de Chile
+|-align=center
+|'''O'Higgins'''
+|3 - 2
+|Huachipato
+|-align=center bgcolor="#D0E7FF "
+|colspan=5 align=center|''Libre:'' ''Palestino''
+|}
+|}
+
+<small>
+*'''Nota 1''': Los horarios corresponden a la hora de [[Chile]] ([[UTC|UTC -4]] hasta el 11 de octubre, [[UTC|UTC -3]] desde el 12 de octubre de 2008)
+*'''Nota 2''': Los partidos con <sup>*</sup>, se transmiten por [[Canal del Fútbol|CDF Premium]]
+</small>
+
+== Detalle de partidos ==
+
+=== Fecha 1 ===
+
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 21 de junio de 2008, 16:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 3.500
+|goleslocal  = [[Manuel Neira|Neira]] {{gol|41}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-espanola/union-espanola-batio-a-melipilla-en-el-inicio-del-torneo-de-clausura/2008-06-21/181019.html
+|suceso     =
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 21 de junio de 2008, 18:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 2.500
+|goleslocal  = [[Roberto Castillo Guerrero|Castillo]] {{gol|34}}
+|golesvisita = [[Renzo Yáñez|Yáñez]] {{gol|12}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/la-serena/la-serena-y-audax-italiano-animaron-un-friccionado-empate-en-la-portada/2008-06-21/202607.html
+|suceso     =
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with black V.svg|20px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 22 de junio de 2008, 15:00
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 1.809
+|goleslocal  = [[Diego Rivarola|Rivarola]] {{gol|63}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/santiago-morning/santiago-morning-golpeo-a-una-mermada-u-catolica-en-el-inicio-del/2008-06-22/170407.html
+|suceso     =
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 22 de junio de 2008, 15:00
+|estadio     = [[Estadio Las Higueras|Las Higueras]]
+|ciudad      = [[Talcahuano]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 1.501
+|goleslocal  = [[Miguel Aceval|Aceval]] {{gol|59}}
+|golesvisita = [[Claudio Delgado|Delgado]] {{gol|15}} <br> [[Fabián Benítez|Benítez]] {{gol|76}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/cobreloa-tuvo-un-esperanzador-comienzo-con-victoria-sobre-huachipato/2008-06-22/173510.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 2:2''' (2:0)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 22 de junio de 2008, 15:00
+|estadio     = [[Estadio Monumental Arístides Bahamondes|Arístides Bahamondes]]
+|ciudad      = [[Chillán Viejo]]
+|refe        = [[Rubén Selmán]]
+|asistencia  = 0
+|goleslocal  = [[Juan Francisco Viveros|Viveros]] {{gol|14}} <br> [[Luis Flores Abarca|Flores Abarca]] {{gol|35}}
+|golesvisita = [[Esteban González Herrera|González]] {{gol|52}} <br> [[Marcelo Lucero|Lucero]] {{gol|90+2}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/nublense/rangers-le-robo-un-agonico-empate-a-nublense-en-chillan-viejo/2008-06-22/170918.html
+|suceso     = Jugado sin público por los desórdenes de la hinchada chillaneja en el [[Torneo Apertura 2008 (Chile)|pasado torneo]].
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 3:3''' (2:2)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 22 de junio de 2008, 15:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = Álvaro García
+|asistencia  = 0
+|goleslocal  = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|4}} <br> [[Néstor Bareiro|Bareiro]] {{gol|42}} <br> [[Nicolás Diez|Diez]] {{gol|54}}
+|golesvisita = [[Gustavo Lorenzetti|Lorenzetti]] {{gol|28}} <br> [[Roberto Órdenes|Órdenes]] {{gol|38|pen.}} <br> [[Daniel Pereira|Pereira]] {{gol|87}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/solo-el-publico-falto-en-intenso-empate-entre-o-higgins-y-u-de/2008-06-22/175030.html
+|suceso     = Jugado sin público por desórdenes de la afición rancagüina en el [[Torneo Apertura 2008 (Chile)|pasado torneo]].
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 0:3''' (0:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 22 de junio de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = René de la Rosa
+|asistencia  = 2.000
+|goleslocal  = 
+|golesvisita = [[José Luis Zelaye|Zelaye]] {{gol|50}} <br> [[Víctor Aquino|Aquino]] {{gol|69}}, {{gol|88}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/palestino/palestino-goleo-a-antofagasta-en-una-solida-presentacion/2008-06-22/183125.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 9 de julio de 2008, 20:00
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 4.527
+|goleslocal  = [[Cristián Canío|Canío]] {{gol|32}} <br> [[Ezequiel Miralles|Miralles]] {{gol|72}}
+|golesvisita = 
+|reporte     = https://www.livefutbol.com/cronica/primera-division-2008-clausura-everton-cd-cobresal/
+|suceso     = Duelo aplazado para darle descanso a los evertonianos tras salir campeón del Apertura.
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = 4:1''' (3:1)
+|visita      = [[Archivo:Azurrimarine (colore).png|20px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 16 de julio de 2008, 16:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 20.000
+|goleslocal  = [[Daúd Gazale|Gazale]] {{gol|8}} <br> [[Gonzalo Fierro|Fierro]] {{gol|13}} <br> [[Macnelly Torres|Torres]] {{gol|30}}, {{gol|55}}
+|golesvisita = [[Samuel Teuber|S. Teuber]] {{gol|40}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/colo-colo-desato-todo-su-poderio-ofensivo-para-golear-a-provincial-osorno/2008-07-16/180010.html
+|suceso     = Duelo aplazado para darle descanso a los albos tras salir subcampeón del Apertura.
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:600px Blu.png|18px]] [[Club Universidad de Chile|Universidad de Chile]]<ref>Debieron debutar contra Deportes Concepción pero el cuadro lila fue suspendido por el Tribunal de Disciplina de la ANFP por sueldos impagos durante 2008 y además decreto su descenso a Primera B para 2009</ref>
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 2 ===
+
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 2:3''' (2:1)
+|visita      = [[Archivo:600px Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 28 de junio de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Cisterna]])
+|refe        = [[Pablo Pozo]]
+|asistencia  = 2.500
+|goleslocal  = [[Víctor Aquino|Aquino]] {{gol|24}}, {{gol|32}}
+|golesvisita = [[Néstor Bareiro|Bareiro]] {{gol|9}} <br> [[Jean Beausejour|Beausejour]] {{gol|66}} <br> [[Felipe Rojas|Rojas]] {{gol|84}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/o-higgins-vencio-a-palestino-en-vibrante-duelo-disputado-en-la-cisterna/2008-06-28/174155.html
+|suceso     =
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 28 de junio de 2008, 16:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Las Condes]])
+|refe        = [[Carlos Chandía]]
+|asistencia  = 6.519
+|goleslocal  = 
+|golesvisita = [[Cristián Canío|Canío]] {{gol|68}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/everton-se-impuso-a-una-deslucida-u-catolica-en-san-carlos-de-apoquindo/2008-06-28/183114.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 3:1''' (1:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 28 de junio de 2008, 18:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = Eduardo Ponce
+|asistencia  = 2.000
+|goleslocal  = [[Roberto Órdenes|Órdenes]] {{gol|30|pen.}} <br> [[Mauricio Aros|Aros]] {{gol|79}} <br> [[Julio César Laffatigue|Laffatigue]] {{gol|83}}
+|golesvisita = [[Héctor Suazo|Suazo]] {{gol|70}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-concepcion/universidad-de-concepcion-prolongo-el-mal-momento-de-deportes-antofagasta/2008-06-28/200144.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 3:1''' (2:1)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 28 de junio de 2008, 19:00
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = José Henríquez
+|asistencia  = 3.250
+|goleslocal  = [[Marcelo Teuber|M. Teuber]] {{gol|14}} <br> [[Mario Antonio Núñez|Núñez]] {{gol|21}}, {{gol|54}}
+|golesvisita = [[Gamadiel García|García]] {{gol|12}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/osorno/provincial-osorno-debuto-con-un-triunfo-de-la-mano-de-mario-nunez/2008-06-28/211858.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 0:0
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 28 de junio de 2008, 19:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 8.000
+|goleslocal  = 
+|golesvisita = 
+|reporte     = https://m.cooperativa.cl/p4_noticias/site/artic/20080628/pags/20080628210117.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]]
+|resultado   = 2:1''' (0:0)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 29 de junio de 2008, 15:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad      = [[Talca]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 2.634
+|goleslocal  = [[Gastón Cellerino|Cellerino]] {{gol|63}}, {{gol|83}}
+|golesvisita = [[Ángel Carreño|Carreño]] {{gol|48}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-reacciono-a-tiempo-para-vencer-a-la-serena-en-talca/2008-06-29/182817.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 0:2''' (0:1)
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 29 de junio de 2008, 15:30
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = [[Rubén Selmán]]
+|asistencia  = 5.211
+|goleslocal  = 
+|golesvisita = [[Daúd Gazale|Gazale]] {{gol|24}} <br> [[Cristóbal Jorquera|Jorquera]] {{gol|52}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/colo-colo-vencio-con-tranquilidad-a-melipilla-en-su-debut-en-el-torneo/2008-06-29/173055.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:600px Arancio.png|20px]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 29 de junio de 2008, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad      = [[Calama]]
+|refe        = Claudio Fuenzalida
+|asistencia  = 3.160
+|goleslocal  = [[Luis Alberto Fuentes Rodríguez|Fuentes]] {{gol|25}}
+|golesvisita = [[Marco Olea|Olea]] {{gol|35}}
+|reporte     = https://www.espn.cl/futbol/partido/_/juegoId/241592
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 2:1''' (1:1)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 29 de junio de 2008, 18:00
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 13.500
+|goleslocal  = [[Marcelo Salas|Salas]] {{gol|40|pen.}} <br> [[José Contreras Arrau|Contreras]] {{gol|70}}
+|golesvisita = [[Edgardo Abdala|Abdala]] {{gol|5}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-dio-vuelta-el-partido-para-batir-a-un-complicado-nublense/2008-06-29/200243.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Sports flag icons - White with black V.svg|18px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 3 ===
+
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 1:4''' (1:1)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 5 de julio de 2008, 15:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|refe        = [[Rubén Selmán]]
+|asistencia  = 3.500
+|goleslocal  = [[Nicolás Canales|Canales]] {{gol|43}}
+|golesvisita = [[Luis Núñez|Núñez]] {{gol|33|pen.}} <br> López {{gol|61|a.g.}} <br> [[Julio Gutiérrez González|J. Gutiérrez]] {{gol|72}} <br> [[Marcos González Salazar|M. González]] {{gol|87}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/u-catolica-espanto-los-fantasmas-con-holgado-triunfo-ante-union/2008-07-05/172551.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 2:1''' (1:1)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 5 de julio de 2008, 18:00
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 5.089
+|goleslocal  = [[Jaime Riveros|Riveros]] {{gol|18}} <br> [[Mauricio Arias|Arias]] {{gol|74}}
+|golesvisita = [[Fernando Solís Núñez|Solís]] {{gol|22}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/everton/everton-se-hizo-respetar-en-su-estreno-como-local/2008-07-05/200811.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 5 de julio de 2008, 18:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 7.000
+|goleslocal  = [[Jean Beausejour|Beausejour]] {{gol|75}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/o-higgins-derroto-a-cobreloa-para-continuar-como-lider/2008-07-05/195840.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 5 de julio de 2008, 19:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 2.500
+|goleslocal  = [[Martín Gianfelice|Gianfelice]] {{gol|25}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/la-serena/la-serena-consiguio-su-primer-triunfo-del-clausura-ante-melipilla/2008-07-05/210726.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 6 de julio de 2008, 15:00
+|estadio     = [[Estadio Las Higueras|Las Higueras]]
+|ciudad      = [[Talcahuano]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 998
+|goleslocal  = [[Gamadiel García|García]] {{gol|41|pen.}}
+|golesvisita = [[Felipe Díaz Henríquez|Díaz]] {{gol|36}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/huachipato/santiago-morning-complico-a-huachipato-y-le-saco-un-empate-en-las/2008-07-06/172648.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 4:1''' (1:0)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 6 de julio de 2008, 15:30
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = René de la Rosa
+|asistencia  = 5.000
+|goleslocal  = [[Samuel Teuber|S. Teuber]] {{gol|42}} <br> [[Mario Antonio Núñez|Núñez]] {{gol|66}}, {{gol|85}} <br> [[Carlos Verdugo|Verdugo]] {{gol|90}}
+|golesvisita = [[Ever Cantero|Cantero]] {{gol|80|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/osorno/osorno-goleo-a-un-nublense-que-aun-no-despierta-en-el-clausura/2008-07-06/175410.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 2:1''' (2:0)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 6 de julio de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 2.000
+|goleslocal  = [[Richard Olivares|Olivares]] {{gol|2}} <br> [[Rodrigo Barra|Barra]] {{gol|9|a.g.}}
+|golesvisita = [[Gastón Cellerino|Cellerino]] {{gol|82}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/antofagasta/antofagasta-por-fin-logro-celebrar-con-victoria-sobre-rangers/2008-07-06/181656.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 6 de julio de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Eduardo Ponce
+|asistencia  = 4.395
+|goleslocal  = [[Pedro Muñoz Zúñiga|Muñoz]] {{gol|83}}
+|golesvisita = [[Raúl Estévez|Estévez]] {{gol|43}} <br> [[Nicolás Larrondo|Larrondo]] {{gol|67}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobresal/u-de-chile-acallo-las-criticas-con-convincente-triunfo-en-el-salvador/2008-07-06/180502.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = 0:0
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 6 de julio de 2008, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = Álvaro García
+|asistencia  = 22.500
+|goleslocal  = 
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/el-reforzado-colo-colo-no-pudo-doblegar-el-orden-de-palestino/2008-07-06/204022.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Verde con franjas verticales roja y blanca.png|18px]] [[Audax Italiano La Florida|Audax Italiano]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 4 ===
+
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 12 de julio de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Cisterna]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 356
+|goleslocal  = [[Christian Vilches|Vilches]] {{gol|43}}
+|golesvisita = [[Felipe Díaz Henríquez|Díaz]] {{gol|56}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/palestino/palestino-y-santiago-morning-no-se-sacaron-ventajas-en-la-cisterna/2008-07-12/181112.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:600px Arancio.png|20px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 12 de julio de 2008, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad      = [[Calama]]
+|refe        = Eduardo Ponce
+|asistencia  = 2.559
+|goleslocal  = [[Rodrigo Mannara|Mannara]] {{gol|5}}
+|golesvisita = [[Manuel Neira|Neira]] {{gol|89}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/union-espanola-amargo-los-festejos-de-cobreloa-en-la-agonia/2008-07-12/182846.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 3:0''' (1:0)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 12 de julio de 2008, 18:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 3.675
+|goleslocal  = [[Néstor Bareiro|Bareiro]] {{gol|26}}, {{gol|90+2}} <br> [[Jean Beausejour|Beausejour]] {{gol|90}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/o-higgins-goleo-a-cobresal-y-extendio-su-racha-triunfal/2008-07-12/203447.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 1:2''' (0:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 12 de julio de 2008, 18:00
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Rubén Selmán]]
+|asistencia  = 10.961
+|goleslocal  = [[Raúl Estévez|Estévez]] {{gol|66}}
+|golesvisita = [[Cristián Canío|Canío]] {{gol|82}} <br> [[Mauricio Arias|Arias]] {{gol|85}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/everton-volvio-a-castigar-a-universidad-de-chile-con-dolorosas-estocadas/2008-07-12/214511.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 13 de julio de 2008, 15:30
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 14.000
+|goleslocal  = [[Fernando Meneses|Meneses]] {{gol|81|pen.}}
+|golesvisita = [[Gonzalo Fierro|Fierro]] {{gol|2}}, {{gol|62|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/colo-colo-sufrio-hasta-el-final-para-llevarse-un-gran-botin-desde-collao/2008-07-13/184858.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:Azurrimarine (colore).png|20px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 13 de julio de 2008, 15:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad      = [[Talca]]
+|refe        = Claudio Fuenzalida
+|asistencia  = 3.233
+|goleslocal  = [[Gastón Cellerino|Cellerino]] {{gol|66}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-festejo-nuevamente-de-local-a-costa-del-invicto-de-osorno/2008-07-13/185206.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 0:2''' (0:1)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 13 de julio de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 1.000
+|goleslocal  = 
+|golesvisita = [[Miguel Aceval|Aceval]] {{gol|45}} <br> [[Nelson Rebolledo|Rebolledo]] {{gol|65}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 13 de julio de 2008, 16:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = José Henríquez
+|asistencia  = 1.329
+|goleslocal  = [[Rubén Darío Gigena|Gigena]] {{gol|25}} <br> [[Fabián Orellana|Orellana]] {{gol|54}}
+|golesvisita = [[:en:Norberto Arrieta|Arrieta]] {{gol|16}} <br> [[Héctor Berríos|Berríos]] {{gol|52}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-fue-incapaz-de-vencer-al-colista-melipilla/2008-07-13/185045.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 13 de julio de 2008, 18:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Las Condes]])
+|refe        = [[Pablo Pozo]]
+|asistencia  = 5.880
+|goleslocal  = [[Julio Gutiérrez González|J. Gutiérrez]] {{gol|3}}
+|golesvisita = [[Ángel Carreño|Carreño]] {{gol|12}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/universidad-catolica-se-enredo-con-la-serena-y-resigno-un-empate-como/2008-07-13/210209.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Flag red HEX-FF0000.svg|18px]] [[Club Deportivo Ñublense|Ñublense]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 5 ===
+
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 19 de julio de 2008, 15:00
+|estadio     = [[Estadio Las Higueras|Las Higueras]]
+|ciudad      = [[Talcahuano]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 1.988
+|goleslocal  = [[Leonardo Monje|Monje]] {{gol|68}}
+|golesvisita = [[Roberto Órdenes|Órdenes]] {{gol|81|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/huachipato/empate-entre-huachipato-y-u-de-concepcion-jubilo-al-estadio-las/2008-07-19/170308.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 19 de julio de 2008, 18:00
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = Manuel Acosta
+|asistencia  = 6.508
+|goleslocal  = 
+|golesvisita = [[Rodolfo Madrid|Madrid]] {{gol|58}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/everton/palestino-sorprendio-a-everton-y-le-arrebato-el-invicto-en-el-clausura/2008-07-19/201732.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 1:4''' (0:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 19 de julio de 2008, 18:00
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 12.500
+|goleslocal  = [[Manuel Neira|Neira]] {{gol|54}}
+|golesvisita = [[Nelson Pinto|N. Pinto]] {{gol|38}} <br> [[Marcelo Salas|Salas]] {{gol|48}} <br> [[Rafael Olarra|Olarra]] {{gol|79|pen.}} <br> [[Manuel Villalobos|Villalobos]] {{gol|87}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-apabullo-a-union-espanola-en-contundente-presentacion/2008-07-19/195745.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 6:2''' (3:1)
+|visita      = [[Archivo:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 19 de julio de 2008, 19:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = René de la Rosa
+|asistencia  = 3.088
+|goleslocal  = [[Jorge Sotomayor|Sotomayor]] {{gol|2}} <br> [[Pablo Bolados|Bolados]] {{gol|25}}, {{gol|41}} <br> [[Roberto Castillo Guerrero|Castillo]] {{gol|73}} <br> [[Iván Guillauma|Guillauma]] {{gol|80|a.g.}} <br> [[Juan Quiroga|Quiroga]] {{gol|88}}
+|golesvisita = [[Gustavo Savoia|Savoia]] {{gol|26}} <br> [[Luis Alberto Fuentes Rodríguez|Fuentes]] {{gol|56}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/la-serena/la-serena-le-dio-una-paliza-al-angustiado-cobreloa/2008-07-19/205720.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = 2:3''' (1:1)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 20 de julio de 2008, 15:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 16.500
+|goleslocal  = [[Daúd Gazale|Gazale]] {{gol|24}} <br> [[Luis Pedro Figueroa|Figueroa]] {{gol|90+1}}
+|golesvisita = [[Rodrigo Barra|Barra]] {{gol|45}} <br> [[Gastón Cellerino|Cellerino]] {{gol|52}}, {{gol|82}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/un-corajudo-rangers-privo-a-colo-colo-de-alcanzar-la-punta-del-clausura/2008-07-20/173755.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with black V.svg|20px]]
+|resultado   = 2:1''' (0:1)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 20 de julio de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|refe        = José Henríquez
+|asistencia  = 486
+|goleslocal  = [[Felipe Díaz Henríquez|Díaz]] {{gol|52}} <br> [[Miguel Hernández Ortiz|Hernández]] {{gol|54}}
+|golesvisita = [[Richard Olivares|Olivares]] {{gol|40}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/santiago-morning/santiago-morning-reacciono-a-tiempo-para-doblegar-a-antofagasta/2008-07-20/174020.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 20 de julio de 2008, 15:30
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 1.058
+|goleslocal  = [[Carlos Espinosa|Espinosa]] {{gol|68}}
+|golesvisita = [[Fernando Martel|Martel]] {{gol|30}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/melipilla/melipilla-y-nublense-repartieron-puntos-en-el-roberto-bravo-santibanez/2008-07-20/174013.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 20 de julio de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Álvaro García
+|asistencia  = 793
+|goleslocal  = [[Rodrigo Núñez|Núñez]] {{gol|58}}
+|golesvisita = [[Cristián Reynero|Reynero]] {{gol|8}} <br> [[Braulio Leal|Leal]] {{gol|66}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobresal/carlos-villanueva-comenzo-su-adios-liderando-victoria-de-audax-sobre/2008-07-20/180104.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 2:4''' (2:2)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 20 de julio de 2008, 18:00
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = [[Rubén Selmán]]
+|asistencia  = 6.500
+|goleslocal  = [[Mario Antonio Núñez|M. Núñez]] {{gol|9}} <br> [[Samuel Teuber|S. Teuber]] {{gol|36}}
+|golesvisita = [[Marcos González Salazar|M. González]] {{gol|41}} <br> [[Luis Núñez|L. Núñez]] {{gol|45}} <br> [[Julio Gutiérrez González|J. González]] {{gol|55}} <br> [[Gary Medel|Medel]] {{gol|59}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/u-catolica-tuvo-un-espectacular-repunte-para-golear-a-osorno/2008-07-20/200747.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:600px Azzurro.png|18px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 6 ===
+
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 26 de julio de 2008, 16:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 3.000
+|goleslocal  = [[Ángel Vildozo|Vildozo]] {{gol|55}}
+|golesvisita = [[Diego Silva Fuentes|Silva]] {{gol|61|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-espanola/union-espanola-y-cobresal-sellaron-un-vibrante-empate-en-santa-laura/2008-07-26/180303.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 5:5''' (4:3)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 26 de julio de 2008, 16:00
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = [[Rubén Selmán]]
+|asistencia  = 5.275
+|goleslocal  = [[Sebastián Tagliabúe|Tagliabúe]] {{gol|3}}, {{gol|40}}, {{gol|76}} <br> [[Adrián Rojas]] {{gol|19}} <br> [[Cristián Canío|Canío]] {{gol|29}}
+|golesvisita = [[Gustavo Canales|Canales]] {{gol|20}}, {{gol|68}}, {{gol|84|pen.}} <br> [[Martín Gianfelice|Gianfelice]] {{gol|27|pen.}} <br> [[Luis Peña Sanhueza|Peña]] {{gol|34}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/everton/everton-y-la-serena-animaron-una-encendida-guerra-de-goles-en-sausalito/2008-07-26/182834.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 4:1''' (2:0)
+|visita      = [[Archivo:Azurrimarine (colore).png|20px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 26 de julio de 2008, 17:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 2.034
+|goleslocal  = [[Julio César Laffatigue|Laffatigue]] {{gol|26}} <br> [[José Pablo Burtovoy|Burtovoy]] {{gol|42|a.g.}} <br> [[Diego Díaz Ahumada|Díaz]] {{gol|64}} <br> [[Ricardo Viveros Kilman|Viveros]] {{gol|89}}
+|golesvisita = [[:en:Fernando Brandán (footballer, born 1980)|Brandán]] {{gol|52}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-concepcion/u-de-concepcion-vencio-comodamente-a-provincial-osorno/2008-07-26/190722.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 4:1''' (2:0)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 26 de julio de 2008, 18:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = Claudio Fuenzalida
+|asistencia  = 8.347
+|goleslocal  = [[Néstor Bareiro|Bareiro]] {{gol|22}}, {{gol|37}} <br> [[José Pedro Fuenzalida|Fuenzalida]] {{gol|47}}, {{gol|55}}
+|golesvisita = [[Diego Rivarola|Rivarola]] {{gol|88|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/o-higgins-trepo-al-primer-lugar-con-arrollador-triunfo-sobre-santiago/2008-07-26/201940.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 4:1''' (1:0)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 26 de julio de 2008, 19:30
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = Álvaro García
+|asistencia  = 18.000
+|goleslocal  = [[Raúl Estévez|Estévez]] {{gol|39}}, {{gol|50}} <br> [[Walter Montillo|Montillo]] {{gol|71}} <br> [[Manuel Villalobos|Villalobos]] {{gol|90+2}}
+|golesvisita = Lagunas {{gol|70}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-goleo-sin-complicaciones-a-un-debil-melipilla/2008-07-26/213421.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 27 de julio de 2008, 15:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = Eduardo Ponce
+|asistencia  = 6.094
+|goleslocal  = [[Ever Cantero|Cantero]] {{gol|69}}
+|golesvisita = [[Lucas Barrios|Barrios]] {{gol|1}}, {{gol|63}}
+|reporte     = https://www.emol.com/noticias/deportes/2008/07/27/314921/lucas-barrios-le-dio-el-triunfo-a-colo-colo-en-el-barro-de-collao.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 27 de julio de 2008, 15:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad      = [[Talca]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 5.333
+|goleslocal  = [[Gastón Cellerino|Cellerino]] {{gol|77}}
+|golesvisita = [[Víctor Aquino|Aquino]] {{gol|66}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-y-palestino-repartieron-puntos-en-entretenido-encuentro/2008-07-27/174515.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:600px Arancio.png|20px]]
+|resultado   = 1:2''' (1:1)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 27 de julio de 2008, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad      = [[Calama]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 3.070
+|goleslocal  = [[Iván Guillauma|Guillauma]] {{gol|30}}
+|golesvisita = [[Federico Martínez Colombo|Martínez]] {{gol|14}} <br> [[Kevin Harbottle|Harbottle]] {{gol|81}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/antofagasta-dio-el-golpe-de-gracia-a-gustavo-benitez/2008-07-27/181933.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 0:3''' (0:1)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 27 de julio de 2008, 17:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 1.000
+|goleslocal  = 
+|golesvisita = [[Víctor Hugo Sarabia|Sarabia]] {{gol|19}} <br> [[Gamadiel García|García]] {{gol|62}}, {{gol|89}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/huachipato/huachipato-sorprendio-a-audax-italiano-y-lo-vencio-con-claridad-en-el/2008-07-27/200232.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 7 ===
+
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 3:1''' (0:1)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 2 de agosto de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Cisterna]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 761
+|goleslocal  = [[Héctor Pericás|Pericás]] {{gol|49|pen.}} <br> [[Francisco Ibáñez Campos|Ibáñez]] {{gol|66}} <br> [[Fernando Solís Núñez|Solís]] {{gol|86|a.g.}}
+|golesvisita = [[Daniel Pereira|Pereira]] {{gol|41}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-concepcion/triunfo-de-palestino-genero-renuncia-de-marcelo-barticciotto-a-u-de/2008-08-02/175427.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 2 de agosto de 2008, 16:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 1.551
+|goleslocal  = [[Cristián Reynero|Reynero]] {{gol|37}} <br> [[Braulio Leal|Leal]] {{gol|90+2}}
+|golesvisita = [[Francisco Sánchez Silva|Sánchez]] {{gol|74}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-derroto-de-forma-dramatica-al-puntero-everton/2008-08-02/183906.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 1:2''' (1:2)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 2 de agosto de 2008, 19:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = René de la Rosa
+|asistencia  = 1.617
+|goleslocal  = [[Leonardo Monje|Monje]] {{gol|45}}
+|golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|14}} <br> [[Gastón Cellerino|Cellerino]] {{gol|16}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-vencio-a-huachipato-en-collao-y-es-lider-de-su-grupo/2008-08-02/211401.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 3:1''' (1:0)
+|visita      = [[Archivo:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 2 de agosto de 2008, 19:00
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = Eduardo Ponce
+|asistencia  = 20.000
+|goleslocal  = [[Nelson Pinto|N. Pinto]] {{gol|38}}, {{gol|79}} <br> [[Rafael Olarra|Olarra]] {{gol|48}}
+|golesvisita = [[:en:Oscar Roberto Cornejo|Cornejo]] {{gol|80}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-disfruta-de-un-provisorio-liderato-tras-vencer-a-un/2008-08-02/205936.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 3:1''' (2:1)
+|visita      = [[Archivo:Azurrimarine (colore).png|20px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 3 de agosto de 2008, 12:00
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = Manuel Acosta
+|asistencia  = 1.168
+|goleslocal  = [[:en:Ricardo Hernán Pagés|Pagés]] {{gol|25}} <br> [[César Díaz Escobar|C. Díaz]] {{gol|43}} <br> [[Iván Álvarez|Álvarez]] {{gol|74}}
+|golesvisita = [[:en:Fernando Brandán (footballer, born 1980)|Brandán]] {{gol|4}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/melipilla/melipilla-vencio-a-osorno-y-sumo-su-primer-triunfo-en-el-clausura/2008-08-03/140139.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with black V.svg|20px]]
+|resultado   = 1:2''' (1:2)
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 3 de agosto de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|refe        = [[Patricio Polic]]
+|asistencia  = 1.086
+|goleslocal  = [[Francisco Huaiquipán|Huaiquipán]] {{gol|3}}
+|golesvisita = [[Felipe Flores Chandía|Flores]] {{gol|9|pen.}} <br> [[Aníbal Domeneghini|Domeneghini]] {{gol|26}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-espanola/union-espanola-recupero-las-sonrisas-ante-santiago-morning/2008-08-03/175305.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]]
+|resultado   = [[Clásico Colo-Colo - Universidad Católica|1:0''' (1:0)]]
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 3 de agosto de 2008, 15:30
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Carlos Chandía]]
+|asistencia  = 22.754
+|goleslocal  = [[Jeremías Caggiano|Caggiano]] {{gol|37}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/universidad-catolica-se-rehizo-al-ganar-el-clasico-ante-un-diezmado-colo/2008-08-03/173042.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 3 de agosto de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = José Henríquez
+|asistencia  = 702
+|goleslocal  = [[Patricio Lira Navarrete|Lira]] {{gol|49}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/nublense/nublense-es-unico-colista-del-clausura-tras-caer-ante-cobresal/2008-08-03/184349.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 2:1''' (0:0)
+|visita      = [[Archivo:600px Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 3 de agosto de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = Guido Aros
+|asistencia  = 4.000
+|goleslocal  = [[Richard Olivares|Olivares]] {{gol|86}} <br> [[José Pedrozo|Pedrozo]] {{gol|90+2}}
+|golesvisita = [[Jean Beausejour|Beausejour]] {{gol|59}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/en-antofagasta-sucumbio-otro-de-los-lideres/2008-08-03/181253.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Flag maroon HEX-7B1C20.svg|18px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 8 ===
+
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 2:2''' (1:2)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 9 de agosto de 2008, 15:30
+|estadio     = [[Estadio El Morro|El Morro]]
+|ciudad      = [[Talcahuano]]
+|refe        = Álvaro García
+|asistencia  = 680
+|goleslocal  = [[Leonel Mena|Mena]] {{gol|5}} <br> [[Julio César Laffatigue|Laffatigue]] {{gol|85}}
+|golesvisita = [[Esteban Paredes|Paredes]] {{gol|1}} <br> [[Alejandro Kruchowski|Kruchowski]] {{gol|32}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-concepcion/u-de-concepcion-y-s-morning-repartieron-puntos-en-el-morro-de/2008-08-09/180808.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 9 de agosto de 2008, 16:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = Manuel Acosta
+|asistencia  = 10.000
+|goleslocal  = [[Luis Pedro Figueroa|Figueroa]] {{gol|35}}
+|golesvisita = [[Rubén Darío Gigena|Gigena]] {{gol|28}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/colo-colo-siguio-a-los-tumbos-en-el-clausura-con-un-deslavado-empate/2008-08-09/183917.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 9 de agosto de 2008, 19:00
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 2.500
+|goleslocal  = 
+|golesvisita = [[Julio Rodríguez Cristóbal|Rodríguez]] {{gol|77}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/osorno/antofagasta-agudizo-el-catastrofico-momento-de-osorno-en-el-sur/2008-08-09/213434.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 2:2''' (0:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 9 de agosto de 2008, 19:30
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 9.669
+|goleslocal  = [[Luis Peña Sanhueza|Peña]] {{gol|47}} <br> [[Cristián Verón|Verón]] {{gol|60}}
+|golesvisita = [[Sebastián Pardo|Pardo]] {{gol|24}} <br> [[Cristian Milla|Milla]] {{gol|75}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/en-un-emotivo-partido-la-serena-y-u-de-chile-repartieron-honores-en-la/2008-08-09/213805.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 2:1''' (0:0)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 10 de agosto de 2008, 12:00
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = Eduardo Ponce
+|asistencia  = 4.568
+|goleslocal  = [[Adrián Rojas]] {{gol|69}} <br> [[Sebastián Tagliabúe|Tagliabúe]] {{gol|83}}
+|golesvisita = [[Héctor Berríos|Berríos]] {{gol|87}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/everton/everton-vencio-con-lo-justo-a-melipilla-y-es-lider-provisorio-junto-a-u/2008-08-10/140807.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 2:1''' (1:1)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 10 de agosto de 2008, 15:30
+|estadio     = [[Estadio Monumental Arístides Bahamondes|Arístides Bahamondes]]
+|ciudad      = [[Chillán Viejo]]
+|refe        = [[Rubén Selmán]]
+|asistencia  = 4.000
+|goleslocal  = [[Fernando Martel|Martel]] {{gol|42}}, {{gol|60}}
+|golesvisita = [[Alejandro Carrasco|Carrasco]] {{gol|29}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/nublense/nublense-celebro-su-primera-victoria-a-costa-de-palestino/2008-08-10/182535.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 10 de agosto de 2008, 15:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 9.735
+|goleslocal  = [[Hans Gómez|Gómez]] {{gol|59}}
+|golesvisita = [[Facundo Imboden|Imboden]] {{gol|26}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/u-catolica-frustro-el-ascenso-de-o-higgins-a-la-punta-con-un-intenso/2008-08-10/173330.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 10 de agosto de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Guido Aros
+|asistencia  = 779
+|goleslocal  = [[Diego Silva Fuentes|Silva]] {{gol|5}} <br> [[Diego Guidi|Guidi]] {{gol|59}}
+|golesvisita = [[Víctor Hugo Sarabia|Sarabia]] {{gol|42}} <br> [[Leonardo Monje|Monje]] {{gol|86}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:600px Arancio.png|20px]]
+|resultado   = 3:0''' (2:0)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 10 de agosto de 2008, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad      = [[Calama]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 3.641
+|goleslocal  = [[Gustavo Savoia|Savoia]] {{gol|4}} <br> [[Daniel González Calvo|D. González]] {{gol|25}} <br> [[Rafael Celedón|Celedón]] {{gol|88}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/marco-antonio-figueroa-tuvo-un-debut-triunfal-al-mando-de-cobreloa/2008-08-10/182814.html
+|suceso     = Cobreloa vuelve a ganar de local después de [[Anexo:Torneo Apertura 2008 (Chile) - Resultados de la fase regular#Fecha 11|5 meses]]
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Rosso e Giallo.png|18px]] [[Unión Española]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 9 ===
+
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 0:3''' (0:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 14 de agosto de 2008, 20:00
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 7.500
+|goleslocal  = 
+|golesvisita = [[Nelson Pinto|N. Pinto]] {{gol|14}} <br> [[Marco Estrada|Estrada]] {{gol|60}} <br> [[Cristian Milla|Milla]] {{gol|68}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-vencio-con-claridad-a-palestino-y-sigue-como-lider-exclusivo/2008-08-14/220647.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 15 de agosto de 2008, 15:30
+|estadio     = [[Estadio El Morro|El Morro]]
+|ciudad      = [[Talcahuano]]
+|refe        = Claudio Fuenzalida
+|asistencia  = 941
+|goleslocal  = [[Daniel Pereira|Pereira]] {{gol|20}}
+|golesvisita = [[Rubén Darío Gigena|Gigena]] {{gol|12}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/audax-italiano/u-de-concepcion-y-a-italiano-repartieron-honores-en-el-unico-duelo-de/2008-08-15/174554.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 0:3''' (0:2)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 16 de agosto de 2008, 19:00
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = Manuel Acosta
+|asistencia  = 2.000
+|goleslocal  = 
+|golesvisita = [[Marco Olea|Olea]] {{gol|10}}, {{gol|45}} <br> [[Cristian Ríos|Ríos]] {{gol|90}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobresal/cobresal-le-propino-un-duro-reves-a-provincial-osorno-en-el-ruben/2008-08-16/193746.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 17 de agosto de 2008, 15:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad      = [[Talca]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 4.897
+|goleslocal  = [[Enzo Gutiérrez|Gutiérrez]] {{gol|35}} <br> [[Gastón Cellerino|Cellerino]] {{gol|69}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-vencio-a-everton-y-le-robo-el-segundo-lugar-de-la-tabla/2008-08-17/173907.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with black V.svg|20px]]
+|resultado   = 2:2''' (0:1)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 17 de agosto de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 694
+|goleslocal  = [[Diego Rivarola|Rivarola]] {{gol|79}} <br> [[Juan José Ribera|Ribera]] {{gol|90+2|a.g.}}
+|golesvisita = [[Juan José Ribera|Ribera]] {{gol|4}} <br> [[Bruno Martelotto|Martelotto]] {{gol|57}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/santiago-morning/s-morning-desperto-a-tiempo-para-lograr-un-agonico-empate-ante-nublense/2008-08-17/181145.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 2:0''' (0:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 17 de agosto de 2008, 16:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = Álvaro García
+|asistencia  = 1.000
+|goleslocal  = [[Pablo Bolados|Bolados]] {{gol|53}} <br> [[Martín Gianfelice|Gianfelice]] {{gol|76}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/la-serena/la-serena-mantuvo-su-inspiracion-y-se-deshizo-de-antofagasta/2008-08-17/185009.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]]
+|resultado   = 0:4''' (0:1)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 17 de agosto de 2008, 18:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Las Condes]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 3.000
+|goleslocal  = 
+|golesvisita = [[Nelson Rebolledo|Rebolledo]] {{gol|23}} <br> [[Gamadiel García|García]] {{gol|47}} <br> [[Leonardo Monje|Monje]] {{gol|55}} <br> [[César Cortés|Cortés]] {{gol|90}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/u-catolica-fue-victima-de-la-contundente-ingratitud-de-huachipato/2008-08-17/195659.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:600px Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 20 de agosto de 2008, 20:00
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = René de la Rosa
+|asistencia  = 1.544
+|goleslocal  = [[César Díaz Escobar|C. Díaz]] {{gol|26}} <br> Sáez {{gol|63}}
+|golesvisita = [[Néstor Bareiro|Bareiro]] {{gol|85}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/melipilla/melipilla-estreno-tecnico-y-derroto-a-ohiggins-en-duelo-aplazado/2008-08-20/220424.html
+|suceso     = Partido aplazado por las fuertes lluvias caídas en [[Melipilla]] el viernes 15 de agosto
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = 2:1''' (0:0)
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 27 de agosto de 2008, 19:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Rubén Selmán]]
+|asistencia  = 11.000
+|goleslocal  = [[Rodrigo Millar|Millar]] {{gol|74}} <br> [[Macnelly Torres|Torres]] {{gol|82}}
+|golesvisita = [[:en:Héctor Pérez (footballer, born 1983)|H. Pérez]] {{gol|55}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/colo-colo-alcanzo-la-cima-del-clausura-tras-ajustado-triunfo-sobre-u/2008-08-27/211526.html
+|suceso     = Se jugaron 18 minutos el viernes 15 de agosto, pero se suspendio el duelo debido a la fuerte lluvia
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:600px Arancio.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 10 ===
+
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 1:2''' (1:2)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 23 de agosto de 2008, 16:30
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 1.180
+|goleslocal  = [[Leonardo Monje|Monje]] {{gol|21}}
+|golesvisita = [[Héctor Pericás|Pericás]] {{gol|36}} <br> [[Francisco Ibáñez Campos|Ibáñez]] {{gol|44}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/palestino/palestino-vencio-a-huachipato-y-sigue-sumando-puntos-como-visita/2008-08-23/183307.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:Azurrimarine (colore).png|20px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 23 de agosto de 2008, 17:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = René de la Rosa
+|asistencia  = 1.500
+|goleslocal  = [[Renzo Yáñez|Yáñez]] {{gol|75}}
+|golesvisita = [[Ricardo Parada|Parada]] {{gol|30}} <br> [[Mario Antonio Núñez|Núñez]] {{gol|83}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/osorno/el-colista-osorno-sorprendio-a-audax-italiano-y-lo-batio-a-domicilio/2008-08-23/190658.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 23 de agosto de 2008, 19:00
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 17.500
+|goleslocal  = [[Emilio Hernández|Hernández]] {{gol|79}}
+|golesvisita = [[Fernando Giménez|Giménez]] {{gol|55}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-concepcion-freno-en-seco-el-tranco-arrollador-del-lider-u-de/2008-08-23/205958.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 2:0''' (0:0)
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 24 de agosto de 2008, 12:00
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = Guido Aros
+|asistencia  = 5.374
+|goleslocal  = [[Sebastián Tagliabúe|Tagliabúe]] {{gol|74}} <br> [[Ezequiel Miralles|Miralles]] {{gol|90+4}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/everton/everton-dio-cuenta-de-u-espanola-y-es-el-firme-sublider-del-clausura/2008-08-24/141741.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with black V.svg|20px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 24 de agosto de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|refe        = José Henríquez
+|asistencia  = 1.000
+|goleslocal  = [[Diego Rivarola|Rivarola]] {{gol|6|pen.}}
+|golesvisita = [[Rodrigo Barra|Barra]] {{gol|78|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-no-pudo-doblegar-a-s-morning-y-perdio-subliderato-del-clausura/2008-08-24/182544.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 0:3''' (0:2)
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 24 de agosto de 2008, 15:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 14.000
+|goleslocal  = 
+|golesvisita = [[Gonzalo Fierro|Fierro]] {{gol|9}} <br> [[Cristóbal Jorquera|Jorquera]] {{gol|14}} <br> [[Macnelly Torres|Torres]] {{gol|86}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/colo-colo-mostro-su-mejor-faceta-ante-o-higgins-en-el-penultimo-partido/2008-08-24/173117.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 24 de agosto de 2008, 15:30
+|estadio     = [[Estadio Monumental Arístides Bahamondes|Arístides Bahamondes]]
+|ciudad      = [[Chillán Viejo]]
+|refe        = Eduardo Ponce
+|asistencia  = 4.000
+|goleslocal  = [[Juan Francisco Viveros|Viveros]] {{gol|37}}
+|golesvisita = [[Gustavo Savoia|Savoia]] {{gol|85}}
+|reporte     = https://www.espn.co.cr/futbol/partido?juegoId=241678
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 24 de agosto de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Claudio Fuenzalida
+|asistencia  = 791
+|goleslocal  = [[Diego Silva Fuentes|Silva]] {{gol|48}}
+|golesvisita = [[Carlos Alzamora|Alzamora]] {{gol|75}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 2:3''' (0:1)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 24 de agosto de 2008, 18:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 4.000
+|goleslocal  = [[Eric Pino|Pino]] {{gol|66}} <br> [[José David Portillo|Portillo]] {{gol|69}}
+|golesvisita = [[Luis Núñez|Núñez]] {{gol|37}} <br> [[Julio Gutiérrez González|J. Gutiérrez]] {{gol|73}} <br> [[Rodrigo Valenzuela|Valenzuela]] {{gol|79}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/universidad-catolica-rescato-un-revitalizante-triunfo-ante-antofagasta/2008-08-24/200117.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:600px Bianco e Blu.svg|18px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 11 ===
+
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 3:4''' (2:3)
+|visita      = [[Archivo:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 30 de agosto de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Cisterna]])
+|refe        = Manuel Acosta
+|asistencia  = 1.457
+|goleslocal  = [[Víctor Aquino|Aquino]] {{gol|8}} <br> [[Francisco Ibáñez Campos|Ibáñez]] {{gol|37}}, {{gol|75}}
+|golesvisita = [[Daniel González Calvo|D. González]] {{gol|31}} <br> [[Eduardo Vargas|Vargas]] {{gol|32}}, {{gol|80}} <br> [[Charles Aránguiz|Aránguiz]] {{gol|34}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/cobreloa-se-impuso-a-palestino-en-lluvia-de-goles-en-la-cisterna/2008-08-30/173749.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 30 de agosto de 2008, 18:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 20.000
+|goleslocal  = [[Lucas Barrios|Barrios]] {{gol|42}}, {{gol|63}}
+|golesvisita = [[Esteban Paredes|Paredes]] {{gol|78}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/marcelo-barticciotto-tuvo-un-triunfal-debut-al-mando-de-colo-colo/2008-08-30/201118.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 2:3''' (2:2)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 31 de agosto de 2008, 12:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|refe        = [[Pablo Pozo]]
+|asistencia  = 2.000
+|goleslocal  = [[Manuel Neira|Neira]] {{gol|20}}, {{gol|32}}
+|golesvisita = [[Roberto Castillo Guerrero|Castillo]] {{gol|3}} <br> [[Gustavo Canales|Canales]] {{gol|42}} <br> [[Carlos Alzamora|Alzamora]] {{gol|87}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-espanola/la-serena-se-impuso-en-la-agonia-a-una-confundida-union-espanola-en/2008-08-31/141831.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 1:2''' (0:0)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 31 de agosto de 2008, 15:00
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 9.250
+|goleslocal  = [[Jaime Barrientos|Barrientos]] {{gol|62}}
+|golesvisita = [[Marcelo Salas|Salas]] {{gol|74|pen.}} <br> [[Marco Estrada|Estrada]] {{gol|89}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-cumplio-agonicamente-con-su-tarea-y-se-mantuvo-al-tope-del/2008-08-31/170102.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 31 de agosto de 2008, 15:30
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 1.474
+|goleslocal  = [[Patricio Ormazábal|Ormazábal]] {{gol|45+2}} <br> [[Dagoberto Currimilla|Currimilla]] {{gol|73}}
+|golesvisita = [[Jaime Riveros|Riveros]] {{gol|63}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/huachipato/huachipato-por-fin-sonrio-en-casa-a-costa-del-campeon-everton/2008-08-31/174210.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]]
+|resultado   = 3:1''' (2:0)
+|visita      = [[Archivo:600px Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 31 de agosto de 2008, 15:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad      = [[Talca]]
+|refe        = Álvaro García
+|asistencia  = 6.618
+|goleslocal  = [[Gastón Cellerino|Cellerino]] {{gol|18}} <br> [[Andrés Oroz|Oroz]] {{gol|44}} <br> [[Juan Manuel Cavallo|Cavallo]] {{gol|52}}
+|golesvisita = [[Jean Beausejour|Beausejour]] {{gol|90}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-vapuleo-a-o-higgins-y-sigue-a-la-caza-de-los-punteros/2008-08-31/182209.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 2:0''' (0:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 31 de agosto de 2008, 15:30
+|estadio     = [[Estadio Monumental Arístides Bahamondes|Arístides Bahamondes]]
+|ciudad      = [[Chillán Viejo]]
+|refe        = Guido Aros
+|asistencia  = 1.500
+|goleslocal  = [[Jonatan Cisternas|Cisternas]] {{gol|56}}, {{gol|70}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/melipilla/nublense-dejo-de-ser-colista-del-clausura-tras-vencer-a-antofagasta/2008-08-31/180751.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 1:2''' (0:2)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 31 de agosto de 2008, 16:00
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 1.179
+|goleslocal  = Lagunas {{gol|59}}
+|golesvisita = [[Patricio Lira Navarrete|Lira]] {{gol|24}} <br> [[Marco Olea|Olea]] {{gol|34}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/melipilla/melipilla-cayo-ante-cobresal-y-ve-cada-vez-mas-cerca-la-primera-b/2008-08-31/181933.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]]
+|resultado   = 2:4''' (1:1)
+|visita      = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 31 de agosto de 2008, 20:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Las Condes]])
+|refe        = Eduardo Ponce
+|asistencia  = 9.000
+|goleslocal  = [[Milovan Mirosevic|Mirosevic]] {{gol|13}} <br> [[Nicolás Gianni|Gianni]] {{gol|89}}
+|golesvisita = [[Fabián Orellana|Orellana]] {{gol|40}} <br> [[Cristián Reynero|Reynero]] {{gol|54}} <br> [[Renzo Yáñez|Yáñez]] {{gol|61}}, {{gol|90}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/u-catolica-continuo-su-irregular-produccion-a-nivel-local-cayendo-ante/2008-08-31/220302.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Giallo e Blu2.png|18px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 12 ===
+
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 3:1''' (1:0)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 13 de septiembre de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 1.586
+|goleslocal  = [[Cristian Ríos|Ríos]] {{gol|43}} <br> [[Pedro Muñoz Zúñiga|Muñoz]] {{gol|48}} <br> [[Rodrigo Núñez|Núñez]] {{gol|76}}
+|golesvisita = [[Julio Gutiérrez González|J. González]] {{gol|79}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobresal/cobresal-vencio-con-claridad-a-una-aproblemada-universidad-catolica/2008-09-13/175953.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 3:0''' (2:0)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 13 de septiembre de 2008, 18:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = Claudio Fuenzalida
+|asistencia  = 700
+|goleslocal  = [[Braulio Leal|Leal]] {{gol|6|pen.}}, {{gol|63|pen.}} <br> [[Braulio Leal|Leal]] {{gol|44}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-confirmo-su-alza-y-freno-al-empinado-rangers/2008-09-13/195432.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 13 de septiembre de 2008, 18:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 4.704
+|goleslocal  = [[Néstor Bareiro|Bareiro]] {{gol|37}}, {{gol|84}}
+|golesvisita = [[Patricio Galaz|Galaz]] {{gol|29|pen.}} <br> [[Cristóbal González|González]] {{gol|63|a.g.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/o-higgins-y-nublense-protagonizaron-vibrante-empate-en-rancagua/2008-09-13/203512.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 13 de septiembre de 2008, 19:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = René de la Rosa
+|asistencia  = 4.000
+|goleslocal  = [[Gustavo Canales|Canales]] {{gol|22}} <br> [[Carlos Alzamora|Alzamora]] {{gol|75}}
+|golesvisita = [[Juan Cabral (futbolista)|Cabral]] {{gol|78}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/la-serena/la-serena-continuo-su-sorprendente-transitar-con-sufrida-victoria-sobre/2008-09-13/213013.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 14 de septiembre de 2008, 12:00
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = Álvaro García
+|asistencia  = 4.184
+|goleslocal  = 
+|golesvisita = [[Esteban Paredes|Paredes]] {{gol|23}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/everton/s-morning-fue-una-visita-ingrata-al-vencer-a-everton-en-vina-del-mar/2008-09-14/143139.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 14 de septiembre de 2008, 12:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|refe        = [[Carlos Chandía]]
+|asistencia  = 1.500
+|goleslocal  = [[Miguel Orellana|Orellana]] {{gol|86}}
+|golesvisita = [[Héctor Pericás|Pericás]] {{gol|25}}, {{gol|60|pen.}} <br> [[Carlos Pérez (futbolista chileno)|Pérez]] {{gol|74}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/palestino/palestino-hundio-aun-mas-a-union-espanola-con-solida-victoria-en-santa/2008-09-14/141132.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 14 de septiembre de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = Manuel Acosta
+|asistencia  = 18.000
+|goleslocal  = [[José Pedrozo|Pedrozo]] {{gol|76}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/un-palido-colo-colo-no-pudo-con-antofagasta-y-cayo-merecidamente-en-el/2008-09-14/181323.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:600px Arancio.png|20px]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 14 de septiembre de 2008, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad      = [[Calama]]
+|refe        = José Henríquez
+|asistencia  = 3.247
+|goleslocal  = [[Gustavo Savoia|Savoia]] {{gol|20}} <br> [[Eduardo Vargas|Vargas]] {{gol|78}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/cobreloa-reafirmo-su-repunte-con-triunfo-ante-melipilla-en-calama/2008-09-14/180626.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 1:3''' (0:2)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 14 de septiembre de 2008, 18:30
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = Eduardo Ponce
+|asistencia  = 20.000
+|goleslocal  = [[Marcelo Salas|Salas]] {{gol|79}}
+|golesvisita = [[Víctor Hugo Sarabia|Sarabia]] {{gol|16}} <br> [[Nelson Rebolledo|Rebolledo]] {{gol|42}} <br> [[Leonardo Monje|Monje]] {{gol|64}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/huachipato-hizo-gala-de-su-impecable-produccion-como-forastero-venciendo/2008-09-14/203047.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Azurrimarine (colore).png|18px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 13 ===
+
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 20 de septiembre de 2008, 15:30
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 1.869
+|goleslocal  = [[Julio César Laffatigue|Laffatigue]] {{gol|44}} <br> [[Ricardo Viveros Kilman|Viveros]] {{gol|84}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-concepcion/u-de-concepcion-vencio-a-cobreloa-y-le-quito-el-invicto-a-marco/2008-09-20/173612.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 20 de septiembre de 2008, 15:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Cisterna]])
+|refe        = Guido Aros
+|asistencia  = 1.573
+|goleslocal  = [[Rodolfo Madrid|Madrid]] {{gol|73}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/palestino/palestino-tuvo-premio-a-su-perseverancia-y-se-llevo-el-clasico-de-colonia/2008-09-20/172908.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Archivo:600px Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 20 de septiembre de 2008, 16:00
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 2.500
+|goleslocal  = [[Mario Antonio Núñez|Núñez]] {{gol|84|pen.}}
+|golesvisita = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|9}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]]
+|resultado   = 2:1''' (2:0)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 20 de septiembre de 2008, 16:00
+|estadio     = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad      = [[Talca]]
+|refe        = Eduardo Ponce
+|asistencia  = 4.911
+|goleslocal  = [[Juan Manuel Cavallo|Cavallo]] {{gol|5}} <br> [[Gastón Cellerino|Cellerino]] {{gol|30}}
+|golesvisita = [[Marco Olea|Olea]] {{gol|51}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-se-afianzo-en-la-parte-alta-del-torneo-de-clausura/2008-09-20/184736.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 20 de septiembre de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 2.500
+|goleslocal  = [[José Pedrozo|Pedrozo]] {{gol|51}}
+|golesvisita = [[Gerardo Cortés|Cortés]] {{gol|41}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with black V.svg|20px]]
+|resultado   = 0:3''' (0:2)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 20 de septiembre de 2008, 17:45
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 10.000
+|goleslocal  = 
+|golesvisita = [[Nelson Pinto|N. Pinto]] {{gol|29}} <br> [[José Contreras Arrau|Contreras]] {{gol|41}} <br> [[Cristian Milla|Milla]] {{gol|90+2}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-golpeo-en-los-momentos-precisos-para-escalar-al-liderato/2008-09-20/194752.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 3:5''' (0:1)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 21 de septiembre de 2008, 15:30
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 2.224
+|goleslocal  = [[Iván Álvarez|Álvarez]] {{gol|48}}, {{gol|67}} <br> [[César Díaz Escobar|C. Díaz]] {{gol|61|pen.}}
+|golesvisita = [[Julio Gutiérrez González|J. Gutiérrez]] {{gol|25|pen.}} <br> [[Milovan Mirosevic|Mirosevic]] {{gol|52}} <br> [[Gary Medel|Medel]] {{gol|66}} <br> [[Rodrigo Toloza|Toloza]] {{gol|82}} <br> [[Iván Vásquez|Vásquez]] {{gol|88}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/universidad-catolica-recupero-el-tranco-ganador-con-una-goleada-sobre/2008-09-21/173630.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 21 de septiembre de 2008, 15:30
+|estadio     = [[Estadio Monumental Arístides Bahamondes|Arístides Bahamondes]]
+|ciudad      = [[Chillán Viejo]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 3.500
+|goleslocal  = [[Patricio Galaz|Galaz]] {{gol|39}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/nublense/nublense-tuvo-su-revancha-futbolistica-a-manos-de-un-palido-everton/2008-09-21/174826.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 4:1''' (2:0)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 21 de septiembre de 2008, 18:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = Claudio Fuenzalida
+|asistencia  = 1.576
+|goleslocal  = [[César Cortés|Cortés]] {{gol|20}} <br> [[Víctor Hugo Sarabia|Sarabia]] {{gol|26}} <br> [[Miguel Aceval|Aceval]] {{gol|62}} <br> [[Leonardo Monje|Monje]] {{gol|77}}
+|golesvisita = [[Carlos Labrín|Labrín]] {{gol|60|a.g.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/huachipato/huachipato-mostro-toda-su-eficacia-goleadora-frente-a-deportes-la-serena/2008-09-21/203009.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Bianco e Nero.svg|18px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 14 ===
+
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 27 de septiembre de 2008, 17:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = Manuel Acosta
+|asistencia  = 6.605
+|goleslocal  = [[Renzo Yáñez|Yáñez]] {{gol|16}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-ahondo-el-sufrimiento-de-o-higgins-con-deslucida-victoria/2008-09-27/185916.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 3:1''' (2:1)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 27 de septiembre de 2008, 18:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 2.000
+|goleslocal  = [[Manuel Neira|Neira]] {{gol|18}} <br> [[Jaime Rubilar|Rubilar]] {{gol|34}} <br> [[Rodrigo Pérez Albornoz|R. Pérez]] {{gol|76}}
+|golesvisita = [[Roberto Órdenes|Órdenes]] {{gol|40|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-espanola/union-espanola-tuvo-un-revitalizador-triunfo-a-manos-de-u-de-concepcion/2008-09-27/201909.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 3:3''' (2:1)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 27 de septiembre de 2008, 20:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = José Henríquez
+|asistencia  = 2.591
+|goleslocal  = [[Gustavo Canales|Canales]] {{gol|5}} <br> [[Luis Peña Sanhueza|Peña]] {{gol|12}} <br> [[Martín Gianfelice|Gianfelice]] {{gol|48}}
+|golesvisita = [[Fernando Martel|Martel]] {{gol|40}}, {{gol|55}} <br> [[Ever Cantero|Cantero]] {{gol|86}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/la-serena/deportes-la-serena-no-supo-abrochar-una-victoria-ante-un-corajudo-nublense/2008-09-27/220212.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 27 de septiembre de 2008, 20:00
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 1.147
+|goleslocal  = 
+|golesvisita = [[Gastón Cellerino|Cellerino]] {{gol|7}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/rangers/rangers-supero-con-angustia-a-melipilla-y-trepo-momentaneamente-a-la/2008-09-27/215838.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 28 de septiembre de 2008, 12:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Las Condes]])
+|refe        = [[Rubén Selmán]]
+|asistencia  = 5.251
+|goleslocal  = [[Julio Gutiérrez González|J. González]] {{gol|62}}
+|golesvisita = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|23}}, {{gol|51}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/universidad-catolica-acrecento-su-crisis-tras-caer-con-palestino-en-san/2008-09-28/140031.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 3:1''' (0:0)
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 28 de septiembre de 2008, 15:30
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 10.998
+|goleslocal  = [[Ezequiel Miralles|Miralles]] {{gol|76}}, {{gol|88}} <br> [[Fernando Saavedra|Saavedra]] {{gol|90+1}}
+|golesvisita = [[Luis Pedro Figueroa|Figueroa]] {{gol|54}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/everton/colo-colo-revivio-su-peor-pesadilla-ante-everton-y-quedo-relegado-en-la/2008-09-28/173747.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:600px Arancio.png|20px]]
+|resultado   = 4:0''' (0:0)
+|visita      = [[Archivo:Azurrimarine (colore).png|20px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 28 de septiembre de 2008, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad      = [[Calama]]
+|refe        = Álvaro García
+|asistencia  = 2.963
+|goleslocal  = [[Daniel González Calvo|D. González]] {{gol|49|pen.}}, {{gol|75}} <br> [[Claudio Delgado|Delgado]] {{gol|66}} <br> [[Charles Aránguiz|Aránguiz]] {{gol|90+1}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/cobreloa-y-cobresal-arrollaron-a-osorno-y-a-santiago-morning-en-el-norte/2008-09-28/181757.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 4:1''' (2:1)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 28 de septiembre de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = René de la Rosa
+|asistencia  = 691
+|goleslocal  = [[Pedro Muñoz Zúñiga|Muñoz]] {{gol|13}} <br> [[Rodrigo Núñez|Núñez]] {{gol|44}} <br> [[Marco Olea|Olea]] {{gol|62}} <br> [[Víctor Oyarzún|Oyarzún]] {{gol|81}}
+|golesvisita = [[Diego Rivarola|Rivarola]] {{gol|40|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/cobreloa-y-cobresal-arrollaron-a-osorno-y-a-santiago-morning-en-el-norte/2008-09-28/181757.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 3:0''' (2:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 28 de septiembre de 2008, 18:00
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Claudio Puga]]
+|asistencia  = 15.000
+|goleslocal  = [[Raúl Estévez|Estévez]] {{gol|19}}, {{gol|42}} <br> [[Cristian Milla|Milla]] {{gol|57}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-batio-sin-problemas-a-un-debil-antofagasta-y-se-consolido/2008-09-28/200603.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Nero e Blu (Strisce).png|18px]] [[Club Deportivo Huachipato|Huachipato]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 15 ===
+
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 3:1''' (1:0)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 4 de octubre de 2008, 16:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Cisterna]])
+|refe        = Manuel Acosta
+|asistencia  = 1.100
+|goleslocal  = [[Christian Vilches|Vilches]] {{gol|28}} <br> [[Víctor Aquino|Aquino]] {{gol|78}} <br> [[Francisco Ibáñez Campos|Ibáñez]] {{gol|86}}
+|golesvisita = [[Rodrigo Núñez|Núñez]] {{gol|57}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/palestino/palestino-alcanzo-el-subliderato-del-torneo-de-clausura-tras-vencer-a/2008-10-04/180252.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:Red_Arrow_Down.svg|12 px]]
+|fecha       = 4 de octubre de 2008, 17:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = [[Rubén Selmán]]
+|asistencia  = 2.000
+|goleslocal  = [[Leonardo Monje|Monje]] {{gol|43}}, {{gol|63}}
+|golesvisita = [[César Díaz Escobar|C. Díaz]] {{gol|50}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/melipilla/huachipato-sentencio-el-descenso-de-melipilla-a-primera-b/2008-10-04/192854.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 4:3''' (1:3)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 4 de octubre de 2008, 18:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Pablo Pozo]]
+|asistencia  = 5.234
+|goleslocal  = [[Rodrigo Ramírez|Ramírez]] {{gol|5}} <br> [[José Ailton Da Silva|Ailton]] {{gol|63}}, {{gol|70|pen.}} <br> [[Néstor Bareiro|Bareiro]] {{gol|74}}
+|golesvisita = [[Jaime Riveros|Riveros]] {{gol|8}}, {{gol|10}} <br> [[Ezequiel Miralles|Miralles]] {{gol|21}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/o-higgins-se-levanto-a-tiempo-y-batio-a-everton-en-espectacular-guerra/2008-10-04/200737.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with narrow black V.svg|20px]]
+|resultado   = 3:1''' (2:1)
+|visita      = [[Archivo:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 5 de octubre de 2008, 12:00
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|refe        = [[Patricio Polic]]
+|asistencia  = 1.250
+|goleslocal  = [[Luis Alberto Fuentes Rodríguez|Fuentes]] {{gol|13|a.g.}} <br> [[Esteban Paredes|Paredes]] {{gol|36}} <br> [[Francisco Huaiquipán|Huaiquipán]] {{gol|77}}
+|golesvisita = [[Claudio Delgado|Delgado]] {{gol|16}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/santiago-morning/un-eficaz-s-morning-no-tuvo-problemas-para-derrotar-a-un-cobreloa-lleno/2008-10-05/140739.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 0:3''' (0:1)
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 5 de octubre de 2008, 16:00
+|estadio     = [[Estadio Monumental Arístides Bahamondes|Arístides Bahamondes]]
+|ciudad      = [[Chillán Viejo]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 3.500
+|goleslocal  = 
+|golesvisita = [[Gerardo Cortés|Cortés]] {{gol|37}}, {{gol|78}} <br> [[Clarence Acuña|Acuña]] {{gol|82}}
+|reporte     = https://www.espn.com.uy/futbol/partido/_/juegoId/241727
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 3:0''' (0:0)
+|visita      = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 5 de octubre de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 2.000
+|goleslocal  = [[Federico Martínez Colombo|Martínez]] {{gol|69}} <br> [[Osmán Huerta|Huerta]] {{gol|74}} <br> [[Gerson Acevedo|Acevedo]] {{gol|85}}
+|golesvisita = 
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = [[Clásico del fútbol chileno|2:0''' (1:0)]]
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 5 de octubre de 2008, 16:10
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Jorge Osorio]]
+|asistencia  = 40.000
+|goleslocal  = [[Lucas Barrios|Barrios]] {{gol|35}}, {{gol|74}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/colo-colo-renacio-en-el-clasico-ante-u-de-chile-de-la-mano-de-lucas/2008-10-05/181554.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Archivo:Red_Arrow_Down.svg|12 px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 5 de octubre de 2008, 18:30
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 1.800
+|goleslocal  = [[Mario Antonio Núñez|Núñez]] {{gol|86|pen.}}
+|golesvisita = [[Gustavo Canales|Canales]] {{gol|43}} <br> [[Martín Gianfelice|Gianfelice]] {{gol|67}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/union-espanola/la-serena-sentencio-el-descenso-de-provincial-osorno/2008-10-05/182038.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 3:5''' (2:2)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 5 de octubre de 2008, 18:30
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = Eduardo Ponce
+|asistencia  = 4.890
+|goleslocal  = [[Fernando Meneses|Meneses]] {{gol|10}} <br> [[Gabriel Vargas (futbolista)|Vargas]] {{gol|14}}, {{gol|83|pen.}}
+|golesvisita = [[Hans Martínez|Martínez]] {{gol|8}} <br> [[Gary Medel|Medel]] {{gol|41}} <br> [[Sebastián Barrientos|Barrientos]] {{gol|47}}, {{gol|89}} <br> [[Milovan Mirosevic|Mirosevic]] {{gol|74}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/mario-lepe-tuvo-un-debut-triunfal-en-la-banca-de-la-uc-gracias-a-la/2008-10-05/203954.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 16 ===
+
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 18 de octubre de 2008, 18:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Las Condes]])
+|refe        = Manuel Acosta
+|asistencia  = 5.758
+|goleslocal  = [[Julio Gutiérrez González|J. Gutiérrez]] {{gol|24|pen.}} <br> [[Rodrigo Toloza|Toloza]] {{gol|90+1}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-catolica/universidad-catolica-obtuvo-una-laboriosa-victoria-sobre-rangers/2008-10-18/195856.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 18 de octubre de 2008, 19:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = René de la Rosa
+|asistencia  = 1.899
+|goleslocal  = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|76}}
+|golesvisita = [[Ever Cantero|Cantero]] {{gol|85}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-concepcion/u-de-concepcion-y-nublense-no-se-sacaron-ventaja-en-collao/2008-10-18/211859.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Archivo:600px Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 18 de octubre de 2008, 20:30
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 2.000
+|goleslocal  = [[Pablo Bolados|Bolados]] {{gol|85|pen.}}
+|golesvisita = [[Jean Beausejour|Beausejour]] {{gol|40}} <br> [[Néstor Bareiro|Bareiro]] {{gol|47}} <br> [[José Ailton Da Silva|Ailton]] {{gol|77|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/o-higgins-gano-de-forma-inapelable-a-la-serena/2008-10-18/225456.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 0:2''' (0:1)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 18 de octubre de 2008, 20:30
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 842
+|goleslocal  = 
+|golesvisita = [[Héctor Pericás|Pericás]] {{gol|33}} <br> [[Jean Paul Pineda|Pineda]] {{gol|79}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/palestino/palestino-alcanzo-la-cima-del-torneo-de-clausura-tras-batir-a-melipilla/2008-10-18/223256.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 0:0
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 19 de octubre de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Rubén Selmán]]
+|asistencia  = 799
+|goleslocal  = 
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobresal/cobresal-y-antofagasta-protagonizaron-magro-empate-en-el-salvador/2008-10-19/180855.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:600px Arancio.png|20px]]
+|resultado   = [[Clásico Colo-Colo - Cobreloa|4:3''' (4:1)]]
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 19 de octubre de 2008, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad      = [[Calama]]
+|refe        = [[Pablo Pozo]]
+|asistencia  = 10.212
+|goleslocal  = [[Gustavo Savoia|Savoia]] {{gol|17}}, {{gol|41}} <br> [[Daniel González Calvo|D. González]] {{gol|31|pen.}} <br> [[Rodrigo Mannara|Mannara]] {{gol|38}}
+|golesvisita = [[Macnelly Torres|Torres]] {{gol|43}} <br> [[Lucas Barrios|Barrios]] {{gol|60|pen.}}, {{gol|65}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/cobreloa-se-quedo-con-el-triunfo-en-vibrante-batalla-con-colo-colo/2008-10-19/180558.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 19 de octubre de 2008, 17:00
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = Eduardo Ponce
+|asistencia  = 1.000
+|goleslocal  = 
+|golesvisita = [[Jaime Grondona|Grondona]] {{gol|25}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 3:2''' (1:1)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 19 de octubre de 2008, 18:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 2.500
+|goleslocal  = [[Gerardo Cortés|Cortés]] {{gol|21}} <br> [[Aníbal Domeneghini|Domeneghini]] {{gol|69}} <br> [[José Luis Sierra Pando|Sierra]] {{gol|80|pen.}}
+|golesvisita = [[Dagoberto Currimilla|Currimilla]] {{gol|41}} <br> [[Gamadiel García|García]] {{gol|61}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/union-espanola/u-espanola-revirtio-un-mal-comienzo-y-amarro-su-tercera-victoria/2008-10-19/211130.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 19 de octubre de 2008, 18:30
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Carlos Chandía]]
+|asistencia  = 9.000
+|goleslocal  = 
+|golesvisita = [[Walter Montillo|Montillo]] {{gol|48}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-vencio-con-lo-justo-a-audax-italiano-y-es-lider-exclusivo/2008-10-19/204841.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:600px Blu con striscia Gialla.png|18px]] [[Everton de Viña del Mar|Everton]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 17 ===
+
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 5:3''' (2:0)
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 24 de octubre de 2008, 18:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Carlos Chandía]]
+|asistencia  = 6.610
+|goleslocal  = [[Jean Beausejour|Beausejour]] {{gol|7}}, {{gol|35}} <br> [[José Ailton Da Silva|Ailton]] {{gol|47}} <br> [[Néstor Bareiro|Bareiro]] {{gol|50|pen.}}, {{gol|60}}
+|golesvisita = [[Clarence Acuña|Acuña]] {{gol|55}} <br> [[Aníbal Domeneghini|Domeneghini]] {{gol|84}} <br> [[Mario Aravena|Aravena]] {{gol|90+1}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/la-inspiracion-de-beausejour-le-basto-a-o-higgins-para-pulverizar-la/2008-10-24/195505.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = 3:0''' (2:0)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 24 de octubre de 2008, 20:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = Eduardo Ponce
+|asistencia  = 15.000
+|goleslocal  = [[Lucas Barrios|Barrios]] {{gol|9}}, {{gol|16}}, {{gol|88}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/tripleta-de-lucas-barrios-le-dio-un-comodo-triunfo-a-colo-colo-sobre-la/2008-10-24/220421.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:600px Arancio.png|20px]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 25 de octubre de 2008, 15:30
+|estadio     = [[Estadio Zorros del Desierto|Municipal]]
+|ciudad      = [[Calama]]
+|refe        = Manuel Acosta
+|asistencia  = 3.742
+|goleslocal  = [[Rodrigo Mannara|Mannara]] {{gol|25}}, {{gol|47}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/cobreloa/cobreloa-vencio-a-everton-y-se-acerco-a-pasos-agigantados-a-los/2008-10-25/173115.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:Azurrimarine (colore).png|20px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 25 de octubre de 2008, 17:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Cisterna]])
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 1.500
+|goleslocal  = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|33}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/palestino/palestino-derroto-con-lo-justo-a-osorno-y-se-puso-en-la-cima-del-torneo/2008-10-25/190837.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 25 de octubre de 2008, 17:00
+|estadio     = [[Estadio Monumental Arístides Bahamondes|Arístides Bahamondes]]
+|ciudad      = [[Chillán Viejo]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 1.500
+|goleslocal  = 
+|golesvisita = [[Gamadiel García|García]] {{gol|64}}
+|reporte     = https://www.emol.com/noticias/deportes/2008/10/25/327743/huachipato-tiene-un-pie-en-playoffs-tras-ganar-a-nublense.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]]
+|resultado   = 2:3''' (1:1)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 25 de octubre de 2008, 17:00
+|estadio     = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad      = [[Talca]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 4.709
+|goleslocal  = [[Gastón Cellerino|Cellerino]] {{gol|19|pen.}}, {{gol|77|pen.}}
+|golesvisita = [[Ricardo Viveros Kilman|Viveros]] {{gol|32}} <br> [[Gabriel Vargas (futbolista)|Vargas]] {{gol|89|pen.}} <br> [[Roberto Órdenes|Órdenes]] {{gol|90}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/universidad-de-concepcion/u-de-concepcion-respira-con-gran-victoria-sobre-rangers/2008-10-25/193644.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 4:2''' (2:1)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 25 de octubre de 2008, 17:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = Álvaro García
+|asistencia  = 2.750
+|goleslocal  = [[Federico Martínez Colombo|Martínez]] {{gol|14}} <br> [[Cristián Rojas Sanhueza|Rojas]] {{gol|35}} <br> [[Richard Olivares|Olivares]] {{gol|61}} <br> [[Kevin Harbottle|Harbottle]] {{gol|69}}
+|golesvisita = [[Luis Raúl Jiménez Barrera|L. Jiménez]] {{gol|24}} <br> [[:en:Norberto Arrieta|Arrieta]] {{gol|57}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with black V.svg|20px]]
+|resultado   = 3:5''' (1:1)
+|visita      = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 25 de octubre de 2008, 17:00
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|refe        = [[Enrique Osses]]
+|asistencia  = 1.000
+|goleslocal  = [[Jaime Grondona|Grondona]] {{gol|22}}, {{gol|86}} <br> [[Esteban Paredes|Paredes]] {{gol|83|pen.}}
+|golesvisita = [[Braulio Leal|Leal]] {{gol|39|pen.}}, {{gol|69|pen.}} <br> [[Fabián Orellana|Orellana]] {{gol|57}} <br> [[Mauricio Salazar Durán|Salazar]] {{gol|74}} <br> [[Renzo Yáñez|Yáñez]] {{gol|81}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-se-dio-un-festin-con-s-morning-y-suena-con-los-play-offs/2008-10-25/185734.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = [[Clásico Universitario|2:1''' (1:0)]]
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 28 de octubre de 2008, 19:30
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = [[Pablo Pozo]]
+|asistencia  = 35.476
+|goleslocal  = [[Osvaldo González|O. González]] {{gol|36}} <br> [[Boris González|B. González]] {{gol|81|a.g.}}
+|golesvisita = [[Julio Gutiérrez González|J. Gutiérrez]] {{gol|66}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-aprobo-otro-exigente-examen-ante-la-uc-y-dio-un-salto/2008-10-28/214016.html
+|suceso     = Clásico jugado un martes dado que el domingo no se podía por las [[Elecciones municipales de Chile de 2008|Elecciones municipales]]
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Orange white.png|18px]] [[Club de Deportes Cobresal|Cobresal]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 18 ===
+
+{{partidos
+|local       = [[Club de Deportes Melipilla|Deportes Melipilla]] [[Archivo:600px Bianco e Blu.svg|20px]]
+|resultado   = 1:5''' (0:5)
+|visita      = [[Archivo:Sports flag icons - White with black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 31 de octubre de 2008, 20:30
+|estadio     = [[Estadio Municipal Roberto Bravo Santibáñez|Roberto Bravo Santibáñez]]
+|ciudad      = [[Melipilla]]
+|refe        = Claudio Fuenzalida
+|asistencia  = 258
+|goleslocal  = Lagunas {{gol|71}}
+|golesvisita = [[Esteban Paredes|Paredes]] {{gol|1}} <br> [[Diego Rivarola|Rivarola]] {{gol|8}}, {{gol|18}} <br> [[Jaime Grondona|Grondona]] {{gol|27}} <br> [[Felipe Díaz Henríquez|Díaz]] {{gol|42}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/melipilla/santiago-morning-se-aprovecho-de-las-penurias-de-deportes-melipilla/2008-10-31/224818.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 1 de noviembre de 2008, 17:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = Álvaro García
+|asistencia  = 4.057
+|goleslocal  = [[Fabián Orellana|Orellana]] {{gol|19}}
+|golesvisita = [[Patricio Galaz|Galaz]] {{gol|85}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/audax-italiano/audax-fue-incapaz-de-doblegar-a-un-mezquino-nublense-y-dio-un-paso-en/2008-11-01/192239.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]]
+|resultado   = 3:1''' (1:0)
+|visita      = [[Archivo:Azurrimarine (colore).png|20px]] [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 1 de noviembre de 2008, 19:30
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 5.610
+|goleslocal  = [[Jaime Riveros|Riveros]] {{gol|22}} <br> [[Cristián Canío|Canío]] {{gol|57|pen.}} <br> [[Santiago Gentiletti|Gentiletti]] {{gol|77|a.g.}}
+|golesvisita = [[Samuel Teuber|S. Teuber]] {{gol|48}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/everton/everton-consiguio-una-esteril-victoria-ante-osorno/2008-11-01/220202.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1C20.svg|20px]]
+|resultado   = 3:0''' (2:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 1 de noviembre de 2008, 20:30
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|refe        = [[Pablo Pozo]]
+|asistencia  = 3.000
+|goleslocal  = [[Carlos Alzamora|Alzamora]] {{gol|1}} <br> [[Gustavo Canales|Canales]] {{gol|30}}, {{gol|84}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/la-serena/palestino-se-despidio-del-chile-3-tras-desastrosa-caida-ante-la-serena/2008-11-01/224500.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Orange white.png|20px]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Archivo:Giallo e Blu2.png|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 2 de noviembre de 2008, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 539
+|goleslocal  = Aliste {{gol|87}}
+|golesvisita = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|12|pen.}} <br> [[Julio César Laffatigue|Laffatigue]] {{gol|86}} <br> [[Fernando Giménez|Giménez]] {{gol|90+3}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-concepcion/universidad-de-concepcion-derroto-a-cobresal-alejandose-del-descenso/2008-11-02/183552.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 5:3''' (2:2)
+|visita      = [[Archivo:600px Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 2 de noviembre de 2008, 17:00
+|estadio     = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|refe        = Eduardo Ponce
+|asistencia  = 30.000
+|goleslocal  = [[Federico Martorell|Martorell]] {{gol|18|a.g.}} <br> [[Cristóbal González|González]] {{gol|33|a.g.}} <br> [[Emilio Hernández|Hernández]] {{gol|65}}, {{gol|76}} <br> [[Cristian Milla|Milla]] {{gol|90+3|pen.}}
+|golesvisita = [[Néstor Bareiro|Bareiro]] {{gol|39}} <br> [[José Ailton Da Silva|Ailton]] {{gol|45+1}} <br> [[Jean Beausejour|Beausejour]] {{gol|79}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/u-de-chile-aseguro-el-cupo-de-chile-3-tras-vibrante-goleada-sobre/2008-11-02/190434.html
+|suceso     = U. de Chile regresa a un torneo internacional tras [[Copa Libertadores 2009|4 años]] de ausencia
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Blu (Strisce).png|20px]]
+|resultado   = 0:2''' (0:1)
+|visita      = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 2 de noviembre de 2008, 19:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 15.000
+|goleslocal  = 
+|golesvisita = [[Daúd Gazale|Gazale]] {{gol|39}}, {{gol|87}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/colo-colo-alcanzo-ante-huachipato-su-primera-victoria-como-visitante-en/2008-11-02/210507.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado   = 2:1''' (1:1)
+|visita      = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 2 de noviembre de 2008, 19:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|refe        = [[Rubén Selmán]]
+|asistencia  = 2.500
+|goleslocal  = [[Gerardo Cortés|Cortés]] {{gol|26}} <br> [[José Luis Sierra Pando|Sierra]] {{gol|90}}
+|golesvisita = [[Rodrigo Barra|Barra]] {{gol|29}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/union-espanola/jose-luis-sierra-salvo-a-u-espanola-del-descenso-directo-con-agonico/2008-11-02/211149.html
+|suceso     = 
+}}
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Red_Arrow_Down.svg|12 px]]
+|- style="background: #009B7D;"
+|}
+
+=== Fecha 19 ===
+
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:Giallo e Blu2.png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Bianco e Blu.svg|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 8 de noviembre de 2008, 17:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = Álvaro García
+|asistencia  = 1.685
+|goleslocal  = 
+|golesvisita = [[César Díaz Escobar|C. Díaz]] {{gol|49|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-concepcion/u-de-concepcion-cayo-con-lo-justo-ante-el-descendido-melipilla/2008-11-08/191729.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:Orange white.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 8 de noviembre de 2008, 19:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|refe        = [[Patricio Polic]]
+|asistencia  = 15.000
+|goleslocal  = [[Rodrigo Millar|Millar]] {{gol|21}}
+|golesvisita = [[Marco Olea|Olea]] {{gol|72}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/colo-colo/colo-colo-aseguro-el-subliderato-del-clausura-con-palido-empate-ante/2008-11-08/213555.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Provincial Osorno|Provincial Osorno]] [[Archivo:Azurrimarine (colore).png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 9 de noviembre de 2008, 16:00
+|estadio     = [[Estadio Municipal Rubén Marcos Peralta|Rubén Marcos Peralta]]
+|ciudad      = [[Osorno]]
+|refe        = René de la Rosa
+|asistencia  = 2.000
+|goleslocal  = [[Jorge Aguilar (futbolista)|Aguilar]] {{gol|75}}
+|golesvisita = [[José Luis Sierra Pando|Sierra]] {{gol|7|pen.}} <br> [[Mario Aravena|Aravena]] {{gol|77}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 9 de noviembre de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Rubén Selmán]]
+|asistencia  = 1.750
+|goleslocal  = 
+|golesvisita = [[Jaime Riveros|Riveros]] {{gol|57}}
+|reporte     = https://espndeportes.espn.com/futbol/partido/_/juegoId/241761
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|resultado   = 0:2''' (0:1)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 9 de noviembre de 2008, 16:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|refe        = Eduardo Ponce
+|asistencia  = 5.500
+|goleslocal  = 
+|golesvisita = [[Julio Gutiérrez González|J. Gutiérrez]] {{gol|20|pen.}} <br> [[Albert Acevedo|Acevedo]] {{gol|48}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/nublense/u-catolica-aseguro-su-paso-a-los-play-offs-del-clausura-tras-vencer-a/2008-11-09/180518.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Morning|Santiago Morning]] [[Archivo:Sports flag icons - White with black V.svg|20px]]
+|resultado   = 3:2''' (1:0)
+|visita      = [[Archivo:Flag maroon HEX-7B1C20.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 9 de noviembre de 2008, 16:00
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|refe        = [[Carlos Chandía]]
+|asistencia  = 816
+|goleslocal  = [[Néstor Contreras|Contreras]] {{gol|42}} <br> [[Felipe Díaz Henríquez|Díaz]] {{gol|87}} <br> [[Jorge Sotomayor|Sotomayor]] {{gol|90+3|a.g.}}
+|golesvisita = [[Roberto Castillo Guerrero|Castillo]] {{gol|90}} <br> [[Gustavo Canales|Canales]] {{gol|90+2}}
+|reporte     = 
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:600px Azzurro.png|20px]]
+|resultado   = 3:2''' (0:1)
+|visita      = [[Archivo:Nero e Blu (Strisce).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 9 de noviembre de 2008, 18:15
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = Manuel Acosta
+|asistencia  = 7.068
+|goleslocal  = [[Néstor Bareiro|Bareiro]] {{gol|65}} <br> [[Hans Gómez|Gómez]] {{gol|69}} <br> [[José Pedro Fuenzalida|Fuenzalida]] {{gol|81}}
+|golesvisita = [[Leonardo Monje|Monje]] {{gol|28}} <br> [[Nelson Rebolledo|Rebolledo]] {{gol|57}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/ohiggins/ohiggins-consiguio-una-gran-remontada-ante-huachipato-y-alcanzo/2008-11-09/204809.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 9 de noviembre de 2008, 18:15
+|estadio     = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad      = [[Talca]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 11.255
+|goleslocal  = [[Gastón Cellerino|Cellerino]] {{gol|23}}
+|golesvisita = 
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/u-de-chile/rangers-aseguro-su-paso-a-play-offs-con-meritorio-triunfo-sobre-u-de/2008-11-09/202253.html
+|suceso     = 
+}}
+<hr style="border:1px dotted" />
+
+{|
+|- style="vertical-align: top;"
+|}
+{| class="wikitable "
+!align="center"|'''Equipo Libre'''
+|[[Archivo:Paletino banderin.png|18px]] [[Club Deportivo Palestino|Palestino]]
+|- style="background: #009B7D;"
+|}
+
+== Referencias ==
+{{listaref|2}}
+
+==Véase también==
+*[[Torneo Clausura 2008 (Chile)]]
+
+== Fuentes ==
+* [http://www.anfp.cl ANFP]
+* [http://www.terra.cl/deportes Deportes Terra]
+* [http://www.prensafutbol.cl Prensafutbol]
+* [http://www.cooperativa.cl Radio Cooperativa]
+* [http://www.rsssf.com/tablesc/chile08.html Archivo Rsssf de la Primera División Fútbol chileno 2008]
+
+{{Control de autoridades}}
+[[Categoría:Detalle de resultados Primera División de Chile|2008-C]]
+[[Categoría:Temporada 2008 de fútbol en Chile]]

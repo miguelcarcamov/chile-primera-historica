@@ -1,0 +1,264 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1954
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Universidad Católica, Estadio, 1954-08-07 (586).jpg
+|imagen_pie = Universidad Católica, campeón de la Primera División 1954
+|fecha de inicio = 
+|fecha de cierre = 
+|edición = 22.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]''' (2)
+|subcampeón = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|participantes = 14 equipos
+|goleador = {{bandera|CHI|tamaño=15px}} [[Jorge Robledo Oliver|Jorge Robledo]] ([[Club Social y Deportivo Colo-Colo|Colo-Colo]]) (25 goles)
+|descendidos = [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|anterior = [[Primera División de Chile 1953|1953]]
+|actual = 1954
+|siguiente = [[Primera División de Chile 1955|1955]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1954''' fue la 22.º edición de la máxima categoría del [[fútbol]] de [[Chile]].
+
+Fue organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], y contó con la participación de catorce equipos, que disputaron el torneo en dos etapas, cada una de ellas jugadas con un [[sistema de todos contra todos]]. En la primera etapa, de dos rondas, los primeros ocho clubes clasificaron a la liguilla por el campeonato, mientras que el resto de los equipos jugaron la liguilla por el descenso. Los resultados de la segunda etapa, jugada en una ronda, fueron agregados a los de la primera, para definir la posición final.
+
+El campeón del torneo fue [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]], que logró su segundo título de la categoría.<ref>{{cita noticia|título=Calidad de ataque y temple, virtudes salientes de un campeón cabal|url=https://arpa.udp.cl/index.php/la-nacion-10-de-enero-de-1955|fechaacceso=24 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=10 de enero de 1955|página=2}}</ref>
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg}} [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Primera etapa ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile54.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=9|empates_AUD=11|perdidos_AUD=6|gf_AUD=53|gc_AUD=45
+|ganados_COL=16|empates_COL=2|perdidos_COL=8|gf_COL=58|gc_COL=37
+|ganados_EVE=8|empates_EVE=5|perdidos_EVE=13|gf_EVE=36|gc_EVE=46
+|ganados_FER=11|empates_FER=7|perdidos_FER=8|gf_FER=64|gc_FER=47
+|ganados_GRE=9|empates_GRE=7|perdidos_GRE=10|gf_GRE=42|gc_GRE=47
+|ganados_IBE=6|empates_IBE=5|perdidos_IBE=15|gf_IBE=48|gc_IBE=65
+|ganados_MAG=9|empates_MAG=9|perdidos_MAG=8|gf_MAG=41|gc_MAG=40
+|ganados_PAL=9|empates_PAL=9|perdidos_PAL=8|gf_PAL=55|gc_PAL=52
+|ganados_RAN=7|empates_RAN=9|perdidos_RAN=10|gf_RAN=42|gc_RAN=48
+|ganados_SMO=7|empates_SMO=7|perdidos_SMO=12|gf_SMO=50|gc_SMO=59
+|ganados_SWA=12|empates_SWA=6|perdidos_SWA=8|gf_SWA=57|gc_SWA=42
+|ganados_UCA=16|empates_UCA=3|perdidos_UCA=7|gf_UCA=54|gc_UCA=42
+|ganados_UCH=7|empates_UCH=7|perdidos_UCH=12|gf_UCH=36|gc_UCH=56
+|ganados_UNI=9|empates_UNI=7|perdidos_UNI=10|gf_UNI=41|gc_UNI=51
+
+|orden_equipo= UCA, COL, SWA, FER, AUD, PAL, MAG, GRE, UNI, RAN, SMO, EVE, UCH, IBE
+
+|encabezado_notas=Clasificación
+|color_C=verde3 |texto_C=[[#Liguilla por el campeonato|Liguilla por el campeonato]]
+|color_D=rojo2 |texto_D=[[#Liguilla por el descenso|Liguilla por el descenso]]
+
+|resultado1=C|resultado2=C|resultado3=C|resultado4=C|resultado5=C|resultado6=C|resultado7=C|resultado8=C
+|resultado9=D|resultado10=D|resultado11=D|resultado12=D|resultado13=D|resultado14=D
+}}
+
+== Liguilla por el campeonato ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile54.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+
+|ganados_AUD=4|empates_AUD=3|perdidos_AUD=0|gf_AUD=15|gc_AUD=8
+|ganados_COL=3|empates_COL=2|perdidos_COL=2|gf_COL=18|gc_COL=13
+|ganados_FER=2|empates_FER=5|perdidos_FER=0|gf_FER=16|gc_FER=13
+|ganados_GRE=2|empates_GRE=4|perdidos_GRE=1|gf_GRE=11|gc_GRE=8
+|ganados_MAG=1|empates_MAG=2|perdidos_MAG=4|gf_MAG=12|gc_MAG=19
+|ganados_PAL=0|empates_PAL=1|perdidos_PAL=6|gf_PAL=12|gc_PAL=23
+|ganados_SWA=2|empates_SWA=3|perdidos_SWA=2|gf_SWA=10|gc_SWA=10
+|ganados_UCA=2|empates_UCA=4|perdidos_UCA=1|gf_UCA=13|gc_UCA=13
+
+|orden_equipo= AUD, FER, COL, GRE, UCA, SWA, MAG, PAL
+}}
+
+=== Tabla agregada ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile54.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+
+|ganados_AUD=13|empates_AUD=14|perdidos_AUD=6|gf_AUD=68|gc_AUD=53
+|ganados_COL=19|empates_COL=4|perdidos_COL=10|gf_COL=76|gc_COL=50
+|ganados_FER=13|empates_FER=12|perdidos_FER=8|gf_FER=80|gc_FER=60
+|ganados_GRE=11|empates_GRE=11|perdidos_GRE=11|gf_GRE=53|gc_GRE=55
+|ganados_MAG=10|empates_MAG=11|perdidos_MAG=12|gf_MAG=53|gc_MAG=59
+|ganados_PAL=9|empates_PAL=10|perdidos_PAL=14|gf_PAL=67|gc_PAL=75
+|ganados_SWA=14|empates_SWA=9|perdidos_SWA=10|gf_SWA=67|gc_SWA=52
+|ganados_UCA=18|empates_UCA=7|perdidos_UCA=8|gf_UCA=67|gc_UCA=55
+
+|orden_equipo= UCA, COL, AUD, FER, SWA, GRE, MAG, PAL
+|estado_UCA=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Bianco con striscia Blu centrale.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|-
+|align=center|'''{{Ord|2.|do}} título'''
+|}
+
+== Liguilla por el descenso ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile54.html RSSSF]
+|puntos_ganado=2
+
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_EVE=1|empates_EVE=0|perdidos_EVE=4|gf_EVE=9|gc_EVE=13
+|ganados_IBE=1|empates_IBE=1|perdidos_IBE=3|gf_IBE=6|gc_IBE=16
+|ganados_RAN=2|empates_RAN=1|perdidos_RAN=2|gf_RAN=13|gc_RAN=10
+|ganados_SMO=5|empates_SMO=0|perdidos_SMO=0|gf_SMO=17|gc_SMO=5
+|ganados_UCH=3|empates_UCH=1|perdidos_UCH=1|gf_UCH=12|gc_UCH=8
+|ganados_UNI=1|empates_UNI=1|perdidos_UNI=3|gf_UNI=8|gc_UNI=13
+
+|orden_equipo= SMO, UCH, RAN, UNI, IBE, EVE
+}}
+
+
+=== Tabla agregada ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile54.html RSSSF]
+|puntos_ganado=2
+
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_EVE=9|empates_EVE=5|perdidos_EVE=17|gf_EVE=45|gc_EVE=59
+|ganados_IBE=7|empates_IBE=6|perdidos_IBE=18|gf_IBE=54|gc_IBE=81
+|ganados_RAN=9|empates_RAN=10|perdidos_RAN=12|gf_RAN=55|gc_RAN=58
+|ganados_SMO=12|empates_SMO=7|perdidos_SMO=12|gf_SMO=67|gc_SMO=64
+|ganados_UCH=10|empates_UCH=8|perdidos_UCH=13|gf_UCH=48|gc_UCH=64
+|ganados_UNI=10|empates_UNI=8|perdidos_UNI=13|gf_UNI=49|gc_UNI=64
+
+|orden_equipo= SMO, RAN, UCH, UNI, EVE, IBE
+
+|estado_IBE=D
+
+|encabezado_notas=Clasificación
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1955|Segunda División]]
+
+|resultado6=D
+}}
+
+== Véase también ==
+* [[Segunda División de Chile 1954|Segunda División 1954]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile54.html RSSSF Chile 1954]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1953|1953]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1954
+| sucesor = [[Primera División de Chile 1955|1955]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1954]]
+[[Categoría:Temporada 1954 de fútbol en Chile|1]]

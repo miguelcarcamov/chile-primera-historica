@@ -1,0 +1,436 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1979
+|tipo = XLVII Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1979
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 21 de abril de 1979<br>23 de diciembre de 1979
+|edición = 47.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1978]]
+|actual = Primera División de Chile 1979
+|siguiente = [[Primera División de Chile 1980]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:Bianco e Nero.svg|20px]] [[Colo-Colo]]
+|segundo = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|tercero = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|cuarto = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|mayor_anotador = {{Bandera|Chile}} [[Carlos Caszely]] de [[Colo-Colo]] (20 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes =
+|participantes = 18
+|partidos = 306
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 837 (2,74 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:Sports flag icons - White with narrow black V.svg|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]<br>[[Archivo:Flag red HEX-CE2931.svg|20px]] [[Deportivo Ñublense|Ñublense]]
+}}
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1979''' fue el torneo disputado en la 47.ª temporada de la máxima categoría del [[fútbol]] profesional [[Chile|chileno]], correspondiente al año 1979.
+
+El torneo se jugó en dos rondas con un [[sistema de todos-contra-todos]]. Participaron un total de 18 equipos, entre los que se consagró campeón [[Colo-Colo]], luego de siete años de espera, obteniendo de este modo el décimo segundo campeonato profesional en su historia. 
+
+Tras ubicarse en los últimos puestos de la tabla de posiciones, descendieron a [[Primera B (Chile)|Segunda División]] [[Santiago Morning]] y [[Ñublense]].
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 8
+|align=center| [[Audax Italiano La Florida|Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club de Deportes Aviación|Deportes Aviación]], [[Club Deportivo Palestino|Palestino]], [[Santiago Morning]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 4
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club de Deportes Lota Schwager|Lota Schwager]], [[Deportes Naval de Talcahuano|Naval]] y [[Ñublense]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Coquimbo Unido]]
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Archivo:Flag of La Araucanía Region.svg|25x25px|border|link=]] [[Región de la Araucanía|Araucanía]]
+|align=center| 1
+|align=center| [[Club de Deportes Temuco|Green Cross Temuco]]
+|-
+|}
+</center>
+
+
+== Tabla final ==
+
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ffd700;"
+||'''1'''|| align=left |  '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''<ref name = punt1>Se les sumó un punto por alcanzar las semifinales de la [[Copa Chile]].</ref>
+||34||23||8||3||72||24||48||'''55'''
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left | '''[[Club de Deportes Cobreloa|Cobreloa]]'''<ref name = punt1/>
+||34||18||8||8||61||36||25||'''45'''
+|- align=center style="background:#ACE1AF;"
+||'''3'''|| align=left |  '''[[Unión Española]]'''<ref name = punt1/>
+||34||18||7||9||45||31||14||'''44'''
+|- align=center style="background:#ACE1AF;"
+||'''4'''|| align=left |  '''[[Club Universidad de Chile|Universidad de Chile]]'''<ref>Se le sumaron dos puntos tras ganar la [[Copa Chile]].</ref>
+||34||17||8||9||37||25||12||'''44'''
+|- align=center style="background:#ACE1AF;"
+||'''5'''|| align=left |  '''[[Club Deportivo O'Higgins|O'Higgins]]'''
+||34||18||7||9||47||40||7||'''43'''
+|- align=center
+||'''6'''|| align=left |  '''[[Green Cross de Temuco|Green Cross Temuco]]'''
+||34||14||11||9||46||40||6||'''39'''
+|- align=center
+||'''7'''|| align=left |  '''[[Coquimbo Unido]]'''
+||34||14||8||12||60||57||3||'''36'''
+|- align=center
+||'''8'''|| align=left |  '''[[Club Deportivo Palestino|Palestino]]'''
+||34||10||14||10||52||50||2||'''34'''
+|- align=center
+||'''9'''|| align=left |  '''[[Deportes Concepción]]'''
+||34||12||10||12||49||49||0||'''34'''
+|- align=center
+||'''10'''|| align=left |  '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+||34||9||15||10||45||38||7||'''33'''
+|- align=center
+||'''11'''|| align=left |  '''[[Club de Deportes Aviación|Deportes Aviación]]'''
+||34||12||8||14||52||41||11||'''32'''
+|- align=center
+||'''12'''|| align=left |  '''[[Club de Deportes Lota Schwager|Lota Schwager]]'''
+||34||9||13||12||28||44||-16||'''31'''
+|- align=center
+||'''13'''|| align=left |  '''[[Deportes Naval de Talcahuano|Naval]]'''
+||34||8||14||12||45||55||-10||'''30'''
+|- align=center 
+||'''14'''|| align=left |  '''[[Everton de Viña del Mar|Everton]]'''
+||34||10||9||15||54||57||-3||'''29'''
+|- align=center style="background:#FFCCCC;"
+||'''15'''|| align=left |  '''[[Audax Italiano La Florida|Audax Italiano]]'''
+||34||10||7||17||46||56||-10||'''27'''
+|- align=center style="background:#F8A6A6;"
+||'''16'''|| align=left |  '''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]'''
+||34||6||9||19||37||65||-28||'''21'''
+|- align=center style="background:#F8A6A6;"
+||'''17'''|| align=left |  '''[[Club de Deportes Santiago Morning|Santiago Morning]]'''
+||34||7||7||20||33||72||-39||'''21'''
+|- align=center style="background:#F08080;"
+||'''18'''|| align=left |  '''[[Ñublense]]'''
+||34||6||7||21||28||57||-29||'''19'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ffd700;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Campeón. Clasifica a la [[Copa Libertadores 1980]]
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la [[Liguilla Pre-Libertadores (Chile)|Liguilla Pre-Libertadores]]
+|-
+| style="background: #FFCCCC;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Juega la Liguilla de promoción
+|-
+| style="background: #F8A6A6;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Definición por el descenso a [[Primera B de Chile|Segunda División]].
+|-
+| style="background: #F08080;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Desciende a [[Primera B (Chile)|Segunda División]]
+|}
+
+== Campeón ==
+{| cellspacing="0" width="100%"
+|-
+| align=center| 
+|-
+| align="center" |'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]<br> 12.º título
+|-
+| align=center width=500|[[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]]
+|}
+
+== Desempate por el Descenso ==
+
+{{Partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1 : 0|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 27 de diciembre de 1979|
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+asistencia = 27.037|
+refe = Juan Silvagno|
+goleslocal =  Bórquez {{gol|66}}|
+golesvisita = 
+}}
+
+'''Santiago Morning''' desciende a [[Primera B (Chile)|Segunda División]]. Santiago Wanderers debe jugar la Liguilla de Promoción.
+
+== Liguilla Pre-Libertadores ==
+{{ap|Liguilla Pre-Libertadores 1979 (Chile)}}
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left |  '''[[Club Deportivo O'Higgins|O'Higgins]]'''
+||3||2||1||0||6||3||3||'''5'''
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left |  '''[[Club Universidad de Chile|Universidad de Chile]]'''
+||3||2||1||0||5||3||2||'''5'''
+|- align=center
+||'''3'''|| align=left |  '''[[Unión Española]]''' 
+||3||1||0||2||5||7||-2||'''2'''
+|- align=center
+||'''4'''|| align=left |  '''[[Club de Deportes Cobreloa|Cobreloa]]'''
+||3||0||0||3||0||3||-3||'''0'''
+|}
+
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la final de desempate por la liguilla
+|}
+
+;Final por la liguilla 
+
+{{Partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 1:0''' (0:0) |
+visita = [[Club Universidad de Chile|Universidad de Chile]]|
+fecha = 4 de enero de 1980 |
+estadio = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad = [[Santiago de Chile|Santiago]] |
+refe = Mario Lira (Chile) |
+goleslocal = [[Waldo Quiroz]] {{gol|78}}|
+golesvisita = |
+asistencia = 47.072 |
+}}
+
+== Liguilla de Promoción ==
+
+Clasificaron a la liguilla de promoción, los equipos que se ubicaron en 15° y 16° lugar de la Primera División ([[Audax Italiano La Florida|Audax Italiano]] y [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]), con los equipos que se ubicaron en 3° y 4° lugar de la Segunda División ([[Club Deportivo San Marcos de Arica|Deportes Arica]] e [[Club Deportivo Independiente de Cauquenes|Independiente]]). Se jugó una ronda con un [[sistema de todos contra todos]], clasificando a la Primera División de 1980, los dos primeros equipos ubicados, en la tabla de posiciones.
+
+{| class="wikitable sortable"
+|- bgcolor=#00669U9
+! Pos
+! Equipo
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center
+||'''1'''|| align=left |  '''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]'''
+||3||1||2||0||4||3||1||'''4'''
+|- align=center
+||'''2'''|| align=left |  '''[[Audax Italiano La Florida|Audax Italiano]]'''
+||3||1||2||0||1||0||1||'''4'''
+|- align=center
+||'''3'''|| align=left |  '''[[Club Deportivo San Marcos de Arica|Deportes Arica]]'''
+||3||1||1||1||3||2||1||'''3'''
+|- align=center
+||'''4'''|| align=left |  '''[[Club Deportivo Independiente de Cauquenes|Independiente de Cauquenes]]'''
+||3||0||1||2||4||7||-3||'''1'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+'''1º Fecha'''
+{{Partidos|
+fecha       = 12 de enero de 1980 |
+local       = [[Audax Italiano La Florida|Audax Italiano]] |
+resultado   = 0 : 0 |
+visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] |
+estadio     = [[Estadio Carlos Dittborn]] |
+ciudad      = [[Arica]] |
+asistencia  = 18.032 |
+refe        = [[Gastón Castro]] |
+goleslocal  =  |
+golesvisita =  |
+}}
+{{Partidos|
+fecha       = 12 de enero de 1980 |
+local       = [[Deportes Arica]] |
+resultado   = 3 : 1 |
+visita      = [[Club Deportivo Independiente de Cauquenes|Independiente de Cauquenes]] |
+estadio     = [[Estadio Carlos Dittborn]] |
+ciudad      = [[Arica]] |
+asistencia  = 18.032 |
+refe        = Alberto Martínez |
+goleslocal  = Miguel Hernández {{gol|9}} <br> Jaime Fonseca {{gol|11}} <br> [[Jorge Cabrera Silva|Jorge Cabrera]] {{gol|18}} |
+golesvisita = Rodríguez {{gol|77}} |
+}}
+
+'''2º Fecha'''
+
+{{Partidos|
+fecha       = 16 de enero de 1980 |
+local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] |
+resultado   = 4 : 3 |
+visita      = [[Club Deportivo Independiente de Cauquenes|Independiente de Cauquenes]] |
+estadio     = [[Estadio Carlos Dittborn]] |
+ciudad      = [[Arica]] |
+asistencia  = 18.000 |
+refe        =  |
+goleslocal  = Víctor Borquez {{gol|}} <br> Claudio Mena {{gol|}} <br> [[Jorge García Ahumada|Jorge Garcia]] {{gol|}} <br> Luis Olivares {{gol|}} |
+golesvisita = [[Ribamar Batista]] {{gol|}} {{gol|}} <br> Andrade {{gol|}} |
+}}
+{{Partidos|
+fecha       = 16 de enero de 1980 |
+local       = [[Deportes Arica]] |
+resultado   = 0 : 1 |
+visita      = [[Audax Italiano La Florida|Audax Italiano]] |
+estadio     = [[Estadio Carlos Dittborn]] |
+ciudad      = [[Arica]] |
+asistencia  = 18.000 |
+refe        =  |
+goleslocal  =  |
+golesvisita = [[Mario Zurita]] {{gol|}} |
+}}
+
+'''3º Fecha'''
+
+{{Partidos|
+fecha       = 19 de enero de 1980 |
+local       = [[Audax Italiano La Florida|Audax Italiano]] |
+resultado   = 0 : 0 |
+visita      = [[Club Deportivo Independiente de Cauquenes|Independiente de Cauquenes]] |
+estadio     = [[Estadio Carlos Dittborn]] |
+ciudad      = [[Arica]] |
+asistencia  = 20.000 |
+refe        =  |
+goleslocal  =  |
+golesvisita =  |
+}}
+{{Partidos|
+fecha       = 19 de enero de 1980 |
+local       = [[Deportes Arica]] |
+resultado   = 1 : 1 |
+visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] |
+estadio     = [[Estadio Carlos Dittborn]] |
+ciudad      = [[Arica]] |
+asistencia  = 20.000 |
+refe        = [[Gastón Castro]] |
+goleslocal  = Benjamín Muñoz {{gol|52}} |
+golesvisita = Luis Olivares {{gol|61}} |
+}}
+- ''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]] y [[Audax Italiano La Florida|Audax Italiano]] se mantienen en Primera División.''
+
+== Goleadores ==
+
+<center>
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=33|Goles
+!width=200|Equipo
+|- style="background:#dfd;"
+|{{bandera|CHI}} '''[[Carlos Caszely]]''' ||'''20'''|| '''Colo-Colo'''
+|-
+|{{bandera|BRA}}  [[Liminha]] || 19 || Coquimbo Unido
+|-
+|{{bandera|ARG}} [[Ricardo Fabbiani]] || 18 || Deportes Aviación
+|-
+|{{bandera|ARG}} [[Luis Alberto Ramos]] || 18 || Universidad de Chile
+|-
+|{{bandera|CHI}} [[Mario Zurita]] || 16 || Audax Italiano
+|-
+|{{bandera|CHI}} [[Ricardo Flores (futbolista chileno)|Ricardo Flores]] || 15 || Naval
+|-
+|{{bandera|CHI}} [[Jaime Diaz]] || 14 || Audax Italiano
+|-
+|{{bandera|CHI}} [[Leonardo Zamora Balcázar|Leonardo Zamora]] || 14 || Everton
+|-
+|{{bandera|URU}} [[Américo Paredes]] || 14 || Green Cross-Temuco
+|-
+|{{bandera|CHI}} [[Rubén Gómez (futbolista chileno)|Rubén Gómez]] || 13 || Cobreloa
+|-
+|{{bandera|URU}} [[Nelson Pedetti]] || 13 || Cobreloa
+|-
+|{{bandera|CHI}} [[Nelson Vásquez]] || 13 || Green Cross-Temuco
+|-
+|{{bandera|CHI}} [[Miguel Ángel Neira]] || 13 || O'Higgins
+|-
+|{{bandera|CHI}} [[Sergio Messen]] || 13 || Palestino
+|-
+|{{bandera|BRA}} [[Severino Vasconcelos]] || 12 || Colo-Colo
+|-
+|{{bandera|CHI}} [[Leonidas Burgos]] || 12 || Deportes Concepción
+|-
+|{{bandera|CHI}} [[Sergio González Rivadeneira|Sergio González]] || 12 || Everton
+|-
+|{{bandera|CHI}} [[Óscar Herrera Hernández|Óscar Herrera]] ||12|| Naval
+|}
+</center>
+
+== Véase también ==
+* [[Copa Polla Gol 1979]]
+* [[Segunda División de Chile 1979]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+*[http://www.rsssf.com/tablesc/chile79.html RSSSF Chile 1979]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1978]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1979
+| sucesor = [[Primera División de Chile 1980]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1979]]
+[[Categoría:Temporada 1979 de fútbol en Chile|1ra. división]]

@@ -1,0 +1,1460 @@
+{{Use dmy dates|date=December 2014}}
+{{Infobox football league season
+|image=
+|name=[[Chilean Primera División|Campeonato Nacional]]
+|season=[[2014–15 in Chilean football|2014–15]]
+|champions= {{ubl
+ |2014 Apertura:<br>[[Club Universidad de Chile|Universidad de Chile]] (17th title)
+ |2015 Clausura:<br>[[Cobresal]] (1st title)
+ }}
+|relegated=
+|matches=
+|goals=
+|continental_cup1=[[2015 Copa Libertadores]]
+|continental_cup1_qualifiers = [[Club Universidad de Chile|Universidad de Chile]]<br>[[Club Deportivo Palestino|Palestino]]
+|continental_cup2=[[2015 Copa Sudamericana]]
+|continental_cup2_qualifiers = [[Santiago Wanderers]]<br>[[C.D. Universidad de Concepción|U. de Concepción]]<br />[[Huachipato]]<br />[[Club Deportivo Universidad Católica|Univ. Católica]]
+|continental_cup3=[[2016 Copa Libertadores]]
+|continental_cup3_qualifiers = [[Cobresal]]
+|top_goalscorer=
+|biggest_home_win=
+|biggest_away_win=
+|highest_scoring=
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=
+|average_attendance=
+|prev_season=[[2013–14 Primera División of Chile|2013–14]]
+|next_season=[[2015–16 Primera División of Chile|2015–16]]
+}}
+
+The '''2014–15 [[Chilean Primera División|Campeonato Nacional]] season''' was the 84th season of top-flight football in [[Chile]]. [[Colo-Colo]] was the defending champion.
+
+==Format changes==
+Same as last season: [[Apertura and Clausura]] format, without playoffs.<ref name=Format_return>{{cite web |url=http://www.anfp.cl/detalle_noticia.php?noticia=8846 |title=Consejo de clubes aprobó torneos para el 2011 |language=es |trans-title=Council of clubs approved the tournaments for 2011 |publisher=[[Asociación Nacional de Fútbol Profesional|ANFP]] |date=December 9, 2011 |access-date=December 29, 2011 |archive-url=https://web.archive.org/web/20101212200559/http://anfp.cl/detalle_noticia.php?noticia=8846 |archive-date=12 December 2010 |url-status=dead |df=dmy-all }}</ref>
+
+==Teams==
+
+===Stadia and locations===
+{{location map+ |Chile |float=right |width=250 |caption=Locations of the 2015 Chile Primera División teams. |places=
+{{location map~ |Chile |lat=-23.670124 |long=-70.404564 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Antofagasta|Antofagasta]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.540742 |long=-70.578285 |label=<div style="font-size:80%;position:relative;left:0px;top:10px">[[Audax Italiano|A.Italiano]]</div> |position=left |mark=Arrows 12x12 ne.svg}}
+{{location map~ |Chile |lat=-33.395951|long=-70.500705|label=<div style="font-size:80%;position:relative;left:10px;top:3px">[[A.C. Barnechea|Barnechea]]</div> |position=top |mark=Arrows 12x12 sw.svg}}
+{{location map~ |Chile |lat=-22.460305|long=-68.920541|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Cobreloa]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-26.251854|long=-69.62859|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Cobresal]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-33.506575|long=-70.605944|label=<div style="font-size:80%;position:relative;left:0px;top:6px">[[Colo-Colo]]</div> |position=right |mark=Arrows 12x12 nw.svg}}
+{{location map~ |Chile |lat=-36.755072|long=-73.107662|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Huachipato]]</div> |position=bottom |mark=Arrows 12x12 n.svg}}
+{{location map~ |Chile |lat=-20.242368|long=-70.133168|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Iquique|Iquique]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-36.618275|long=-72.107917|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Ñublense]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-34.177761|long=-70.737555|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[O'Higgins F.C.|O'Higgins]]</div> |position=bottom |mark=Arrows 12x12 n.svg}}
+{{location map~ |Chile |lat=-33.5207|long=-70.673085|label=<div style="font-size:80%;position:relative;left:0px;top:12px">[[Club Deportivo Palestino|Palestino]]</div> |position=right |mark=Arrows 12x12 nw.svg}}
+{{location map~ |Chile |lat=-18.487587|long=-70.299132|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[San Marcos de Arica|San Marcos]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.022392|long=-71.639829|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Santiago Wanderers|S. Wanderers]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.404504|long=-70.659031|label=<div style="font-size:80%;position:relative;left:0px;top:6px">[[Unión Española|U. Española]]</div> |position=left |mark=Arrows 12x12 ne.svg}}
+{{location map~ |Chile |lat=-32.784199|long=-71.19926|label=<div style="font-size:80%;position:relative;left:0px;top:3px">[[Unión La Calera|U. La Calera]]</div> |position=top |mark=Arrows 12x12 s.svg}}
+{{location map~ |Chile |lat=-33.395986|long=-70.500673|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Club Deportivo Universidad Católica|U. Católica]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-33.464483|long=-70.61059|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Club Universidad de Chile|U. de Chile]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-36.815349|long=-73.023698|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[C.D. Universidad de Concepción|U. de Concepción]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+}}
+
+{| class="wikitable sortable"
+! Team
+! City
+! Stadium
+|-
+|[[Deportes Antofagasta|Antofagasta]] || [[Antofagasta]] ||[[Estadio Regional de Antofagasta|Regional de Antofagasta]] 
+|-
+|[[Audax Italiano]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Florida|Municipal de La Florida]]
+|-
+|[[A.C. Barnechea|Barnechea]] || Santiago || [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|-
+|[[Cobreloa]] || [[Calama, Chile|Calama]] || [[Estadio Municipal de Calama|Municipal de Calama]] 
+|-
+|[[Club Deportes Cobresal|Cobresal]] ||[[El Salvador, Chile|El Salvador]] || [[Estadio El Cobre|El Cobre]] 
+|-
+|[[Colo-Colo]] || Santiago || [[Estadio Monumental David Arellano|Monumental David Arellano]] 
+|-
+|[[Club Deportivo Huachipato|Huachipato]] || [[Talcahuano]] || [[Estadio CAP|CAP]]
+|-
+|[[Deportes Iquique|Iquique]] || [[Iquique]] || [[Estadio Tierra de Campeones|Tierra de Campeones]] 
+|-
+|[[Ñublense]] || [[Chillán]] || [[Estadio Municipal Nelson Oyarzún Arenas|Nelson Oyarzún]]
+|-
+|[[Club Deportivo O'Higgins|O'Higgins]] || [[Rancagua]] ||[[Estadio El Teniente|El Teniente]] 
+|-
+|[[Club Deportivo Palestino|Palestino]] || Santiago || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] 
+|-
+|[[San Marcos de Arica|San Marcos]] ||  [[Arica]] || [[Estadio Carlos Dittborn|Carlos Dittborn]] 
+|-
+|[[Santiago Wanderers]] || [[Valparaíso]] || [[Estadio Regional Chiledeportes|Elías Figueroa Brander]] 
+|-
+|[[Unión Española]] || Santiago || [[Estadio Santa Laura|Santa Laura]]
+|-
+|[[Unión La Calera]] || [[La Calera, Chile|La Calera]] ||[[Estadio Municipal Nicolás Chahuán|Municipal Nicolás Chahuán]] 
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || Santiago || [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || Santiago || [[Estadio Nacional Julio Martínez Prádanos|Nacional Julio Martínez Pradanos]] 
+|-
+|[[Club Deportivo Universidad de Concepción|Universidad de Concepción]] || [[Concepción, Chile|Concepción]] || [[Estadio Municipal de Concepción]] 
+|}
+===Personnel and kits===
+{| class="wikitable sortable"
+! Team
+! Head coach
+! Captain
+! Kit manufacturer
+! Sponsors
+|-
+| [[Deportes Antofagasta|Antofagasta]] 
+| {{flagicon|CHI}} [[José Cantillana]]
+| {{flagicon|CHI}} [[Cristián Rojas]]
+| Training
+| [[Minera Escondida]]
+|-
+| [[Audax Italiano]] 
+| {{flagicon|CHI}} [[Jorge Pellicer]]
+| {{flagicon|CHI}} [[Rafael Olarra]]
+| Dalponte
+| Ideal
+|-
+| [[A.C. Barnechea|Barnechea]]  
+| {{flagicon|CHI}} Francisco Bozán
+| {{flagicon|ARG}} [[Jorge Manduca]]
+| [[Mitre Sports International|Mitre]]
+| MTS 
+|-
+| [[Cobreloa]]  
+| {{flagicon|CHI}} [[Marco Antonio Figueroa]]
+| {{flagicon|CHI}} [[Diego Alejandro Silva|Diego Silva]]
+| [[Lotto Sport Italia|Lotto]]
+| [[Finning]]
+|-
+| [[Club Deportes Cobresal|Cobresal]] 
+| {{flagicon|ARG}} [[Dalcio Giovagnoli]]
+| {{flagicon|CHI}} [[Johan Fuentes]]
+| Lotto
+| PF
+|-
+| [[Colo-Colo]]
+| {{flagicon|CHI}} [[Héctor Tapia]]
+| {{flagicon|CHI}} [[Gonzalo Fierro]]
+| [[Under Armour]]
+| [[DirecTV]]
+|-
+| [[Club Deportivo Huachipato|Huachipato]]
+| {{flagicon|CHI}} Hugo Vilches
+| {{flagicon|CHI}} [[Claudio Muñoz (footballer, born 1984)|Claudio Muñoz]]
+| Mitre
+| Campeón del Sur
+|-
+| [[Deportes Iquique|Iquique]]
+| {{flagicon|CHI}} [[Nelson Acosta]]
+| {{flagicon|CHI}} [[Rodrigo Naranjo]]
+| Lotto
+| [[Zona Franca of Iquique|ZOFRI]]
+|-
+| [[Ñublense]]
+| {{flagicon|CHI}} Fernando Díaz
+| {{flagicon|URU}} [[Mathías Riquero]]
+| Cafu 
+| PF
+|-
+| [[Club Deportivo O'Higgins|O'Higgins]] 
+| {{flagicon|ARG}} [[Vitamina Sánchez|Pablo Sánchez]]
+| {{flagicon|CHI}} [[Braulio Leal]]
+| [[New Balance]]
+| [[VTR (telecom company)|VTR]]
+|-
+| [[Club Deportivo Palestino|Palestino]] 
+| {{flagicon|ARG}} Pablo Guede
+| {{flagicon|CHI}} [[Leonardo Valencia]]
+| Training
+| Bank of Palestine
+|-
+| [[San Marcos de Arica|San Marcos]] 
+| {{flagicon|CHI}} [[Fernando Vergara]]
+| {{flagicon|CHI}} [[Pedro Carrizo]]
+| Dalponte
+| Terminal Puerto Arica
+|-
+| [[Santiago Wanderers]] 
+| {{flagicon|CHI}} Emiliano Astorga
+| {{flagicon|CHI}} [[Jorge Ormeño]]
+| Mitre
+| Terminal Pacifico Sur Valparaiso
+|-
+| [[Unión Española]] 
+| {{flagicon|CHI}} [[José Luis Sierra (footballer, born 1968)|José Luis Sierra]]
+| {{flagicon|CHI}} [[Gonzalo Villagra]]
+| [[Joma]]
+| [[Universidad SEK]]
+|-
+| [[Unión La Calera]] 
+| {{flagicon|ARG}} Ariel Pereyra
+| {{flagicon|CHI}} [[Mario Esteban Berríos|Mario Berríos]]
+| Training
+| PF
+|-
+| [[Club Deportivo Universidad Católica|Universidad Católica]]  
+| {{flagicon|CHI}} [[Mario Salas Saieg|Mario Salas]]
+| {{flagicon|CHI}} [[Cristián Álvarez (footballer, born 1980)|Cristian Álvarez]]
+| [[Umbro]]
+| DirecTV
+|-
+| [[Club Universidad de Chile|Universidad de Chile]] 
+| {{flagicon|URU}} [[Martín Lasarte]]
+| {{flagicon|CHI}} [[José Rojas (footballer, born 1983)|José Rojas]]
+| [[Adidas]]
+| [[Claro Americas#Chile|Claro]]
+|-
+| [[Club Deportivo Universidad de Concepción|Universidad de Concepción]] 
+| {{flagicon|CHI}} [[Ronald Fuentes]]
+| {{flagicon|CHI}} [[Gabriel Vargas (footballer, born 1983)|Gabriel Vargas]]
+| Dalponte
+| PF
+|}
+
+==Torneo Apertura==
+
+===Standings===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=SAN|name_SAN=[[Santiago Wanderers]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team5=HUA|name_HUA=[[C.D. Huachipato|Huachipato]]
+|team6=UES|name_UES=[[Unión Española]]
+|team7=AUD|name_AUD=[[Audax Italiano]]
+|team8=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team9=ULC|name_ULC=[[Unión La Calera]]
+|team10=BAR|name_BAR=[[A.C. Barnechea|Barnechea]]
+|team11=NUB|name_NUB=[[Ñublense]]
+|team12=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team13=SMA|name_SMA=[[San Marcos de Arica|San Marcos]]
+|team14=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team15=CSA|name_CSA=[[Cobresal]]
+|team16=IQU|name_IQU=[[Deportes Iquique|Iquique]]
+|team17=ANT|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|team18=CLO|name_CLO=[[Cobreloa]]
+|win_UCH=14|draw_UCH=2|loss_UCH=1|gf_UCH=37|ga_UCH=13
+|win_SAN=14|draw_SAN=1|loss_SAN=2|gf_SAN=31|ga_SAN=14
+|win_COL=13|draw_COL=2|loss_COL=2|gf_COL=34|ga_COL=11
+|win_PAL=10|draw_PAL=1|loss_PAL=6|gf_PAL=28|ga_PAL=21
+|win_HUA=8|draw_HUA=2|loss_HUA=7|gf_HUA=30|ga_HUA=25
+|win_UES=8|draw_UES=1|loss_UES=8|gf_UES=22|ga_UES=24
+|win_AUD=6|draw_AUD=5|loss_AUD=6|gf_AUD=26|ga_AUD=21
+|win_OHI=6|draw_OHI=5|loss_OHI=6|gf_OHI=27|ga_OHI=25
+|win_ULC=6|draw_ULC=4|loss_ULC=7|gf_ULC=25|ga_ULC=22
+|win_BAR=6|draw_BAR=2|loss_BAR=9|gf_BAR=16|ga_BAR=26
+|win_NUB=5|draw_NUB=4|loss_NUB=8|gf_NUB=21|ga_NUB=29
+|win_UCO=4|draw_UCO=6|loss_UCO=7|gf_UCO=18|ga_UCO=23
+|win_SMA=5|draw_SMA=3|loss_SMA=9|gf_SMA=12|ga_SMA=21
+|win_UCA=5|draw_UCA=2|loss_UCA=10|gf_UCA=20|ga_UCA=25
+|win_CSA=4|draw_CSA=5|loss_CSA=8|gf_CSA=24|ga_CSA=30
+|win_IQU=3|draw_IQU=7|loss_IQU=7|gf_IQU=22|ga_IQU=31
+|win_ANT=4|draw_ANT=4|loss_ANT=9|gf_ANT=13|ga_ANT=25
+|win_CLO=3|draw_CLO=2|loss_CLO=12|gf_CLO=19|ga_CLO=39
+
+|col_CLGS=#D0F0C0|text_CLGS=[[2015 Copa Libertadores|2015 Copa Libertadores group stage]]
+|result1=CLGS
+|col_AL=#FFFFCC|text_AL=[[#Apertura Liguilla|Apertura Liguilla]]
+|result2=AL|result4=AL|result5=AL|result6=AL
+|update=complete|source=
+}}
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANT|team2=AUD|team3=COB|team4=CSL|team5=CC
+|team6=BAR|team7=IQUI|team8=HUA|team9=ÑUB|team10=OHI
+|team11=PAL|team12=SMA|team13=SW|team14=UE|team15=ULC
+|team16=UC|team17=UCH|team18=UDC
+
+|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|match_ANT_AUD=0–0
+|match_ANT_COB=2–1
+|match_ANT_CSL=null
+|match_ANT_CC=null
+|match_ANT_BAR=1–1
+|match_ANT_IQUI=1–0
+|match_ANT_HUA=2–2
+|match_ANT_ÑUB=2–0
+|match_ANT_OHI=2–1
+|match_ANT_PAL=null
+|match_ANT_SMA=null
+|match_ANT_SW=0–2
+|match_ANT_UE=null
+|match_ANT_ULC=null
+|match_ANT_UC=null
+|match_ANT_UCH=0–3
+|match_ANT_UDC=null
+
+|name_AUD=[[Audax Italiano]]
+|match_AUD_ANT=null
+|match_AUD_COB=null
+|match_AUD_CSL=2–2
+|match_AUD_CC=null
+|match_AUD_BAR=3–1
+|match_AUD_IQUI=2–1
+|match_AUD_HUA=null
+|match_AUD_ÑUB=0–1
+|match_AUD_OHI=null
+|match_AUD_PAL=null
+|match_AUD_SMA=3–0
+|match_AUD_SW=null
+|match_AUD_UE=0–1
+|match_AUD_ULC=2–2
+|match_AUD_UC=null
+|match_AUD_UCH=2–3
+|match_AUD_UDC=4–1
+
+|name_COB=[[Cobreloa]]
+|match_COB_ANT=null
+|match_COB_AUD=0–1
+|match_COB_CSL=null
+|match_COB_CC=null
+|match_COB_BAR=1–2
+|match_COB_IQUI=3–3
+|match_COB_HUA=null
+|match_COB_ÑUB=4–2
+|match_COB_OHI=null
+|match_COB_PAL=null
+|match_COB_SMA=null
+|match_COB_SW=1–2
+|match_COB_UE=null
+|match_COB_ULC=1–1
+|match_COB_UC=null
+|match_COB_UCH=0–4
+|match_COB_UDC=0–2
+
+|name_CSL=[[Cobresal]]
+|match_CSL_ANT=1–1
+|match_CSL_AUD=null
+|match_CSL_COB=2–1
+|match_CSL_CC=0–1
+|match_CSL_BAR=null
+|match_CSL_IQUI=null
+|match_CSL_HUA=2–2
+|match_CSL_ÑUB=null
+|match_CSL_OHI=3–1
+|match_CSL_PAL=0–1
+|match_CSL_SMA=0–0
+|match_CSL_SW=null
+|match_CSL_UE=1–3
+|match_CSL_ULC=null
+|match_CSL_UC=0–1
+|match_CSL_UCH=null
+|match_CSL_UDC=null
+
+|name_CC=[[Colo-Colo]]
+|match_CC_ANT=4–0
+|match_CC_AUD=2–1
+|match_CC_COB=null
+|match_CC_CSL=null
+|match_CC_BAR=null
+|match_CC_IQUI=2–0
+|match_CC_HUA=null
+|match_CC_ÑUB=0–0
+|match_CC_OHI=2–3
+|match_CC_PAL=null
+|match_CC_SMA=null
+|match_CC_SW=null
+|match_CC_UE=2–0
+|match_CC_ULC=null
+|match_CC_UC=null
+|match_CC_UCH=2–0
+|match_CC_UDC=null
+
+|name_BAR=[[A.C. Barnechea|Barnechea]]
+|match_BAR_ANT=null
+|match_BAR_AUD=null
+|match_BAR_COB=null
+|match_BAR_CSL=null
+|match_BAR_CC=0–3
+|match_BAR_IQUI=null
+|match_BAR_HUA=3–0
+|match_BAR_ÑUB=null
+|match_BAR_OHI=1–2
+|match_BAR_PAL=null
+|match_BAR_SMA=1–0
+|match_BAR_SW=null
+|match_BAR_UE=1–0
+|match_BAR_ULC=0–3
+|match_BAR_UC=1–0
+|match_BAR_UCH=null
+|match_BAR_UDC=null
+
+|name_IQUI=[[Deportes Iquique|Iquique]]
+|match_IQUI_ANT=null
+|match_IQUI_AUD=null
+|match_IQUI_COB=null
+|match_IQUI_CSL=2–2
+|match_IQUI_CC=null
+|match_IQUI_BAR=1–0
+|match_IQUI_HUA=null
+|match_IQUI_ÑUB=1–1
+|match_IQUI_OHI=0–0
+|match_IQUI_PAL=2–4
+|match_IQUI_SMA=null
+|match_IQUI_SW=null
+|match_IQUI_UE=null
+|match_IQUI_ULC=null
+|match_IQUI_UC=null
+|match_IQUI_UCH=2–2
+|match_IQUI_UDC=1–1
+
+|name_HUA=[[C.D. Huachipato|Huachipato]]
+|match_HUA_ANT=null
+|match_HUA_AUD=1–2
+|match_HUA_COB=2–0
+|match_HUA_CSL=null
+|match_HUA_CC=1–3
+|match_HUA_BAR=null
+|match_HUA_IQUI=5–0
+|match_HUA_ÑUB=3–0
+|match_HUA_OHI=null
+|match_HUA_PAL=2–0
+|match_HUA_SMA=null
+|match_HUA_SW=4–0
+|match_HUA_UE=1–3
+|match_HUA_ULC=0–4
+|match_HUA_UC=null
+|match_HUA_UCH=null
+|match_HUA_UDC=null
+
+|name_ÑUB=[[Ñublense]]
+|match_ÑUB_ANT=null
+|match_ÑUB_AUD=null
+|match_ÑUB_COB=null
+|match_ÑUB_CSL=2–3
+|match_ÑUB_CC=null
+|match_ÑUB_BAR=0–1
+|match_ÑUB_IQUI=null
+|match_ÑUB_HUA=null
+|match_ÑUB_OHI=1–1
+|match_ÑUB_PAL=null
+|match_ÑUB_SMA=2–1
+|match_ÑUB_SW=null
+|match_ÑUB_UE=3–1
+|match_ÑUB_ULC=null
+|match_ÑUB_UC=2–1
+|match_ÑUB_UCH=null
+|match_ÑUB_UDC=2–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_ANT=null
+|match_OHI_AUD=1–1
+|match_OHI_COB=4–1
+|match_OHI_CSL=null
+|match_OHI_CC=null
+|match_OHI_BAR=null
+|match_OHI_IQUI=null
+|match_OHI_HUA=3–0
+|match_OHI_ÑUB=null
+|match_OHI_PAL=0–1
+|match_OHI_SMA=3–1
+|match_OHI_SW=null
+|match_OHI_UE=1–3
+|match_OHI_ULC=null
+|match_OHI_UC=null
+|match_OHI_UCH=1–3
+|match_OHI_UDC=2–2
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_ANT=3–1
+|match_PAL_AUD=1–0
+|match_PAL_COB=1–2
+|match_PAL_CSL=null
+|match_PAL_CC=1–3
+|match_PAL_BAR=2–0
+|match_PAL_IQUI=null
+|match_PAL_HUA=null
+|match_PAL_ÑUB=2–2
+|match_PAL_OHI=null
+|match_PAL_SMA=null
+|match_PAL_SW=0–1
+|match_PAL_UE=null
+|match_PAL_ULC=3–2
+|match_PAL_UC=2–1
+|match_PAL_UCH=null
+|match_PAL_UDC=null
+
+|name_SMA=[[San Marcos de Arica|San Marcos]]
+|match_SMA_ANT=1–0
+|match_SMA_AUD=null
+|match_SMA_COB=0–1
+|match_SMA_CSL=null
+|match_SMA_CC=1–1
+|match_SMA_BAR=null
+|match_SMA_IQUI=null
+|match_SMA_HUA=null
+|match_SMA_ÑUB=null
+|match_SMA_OHI=null
+|match_SMA_PAL=1–0
+|match_SMA_SW=null
+|match_SMA_UE=2–1
+|match_SMA_ULC=2–1
+|match_SMA_UC=null
+|match_SMA_UCH=null
+|match_SMA_UDC=0–0
+
+|name_SW=[[Santiago Wanderers]]
+|match_SW_ANT=null
+|match_SW_AUD=2–2
+|match_SW_COB=null
+|match_SW_CSL=4–1
+|match_SW_CC=2–0
+|match_SW_BAR=3–0
+|match_SW_IQUI=2–0
+|match_SW_HUA=null
+|match_SW_ÑUB=2–1
+|match_SW_OHI=1–0
+|match_SW_PAL=null
+|match_SW_SMA=2–1
+|match_SW_UE=1–0
+|match_SW_ULC=null
+|match_SW_UC=null
+|match_SW_UCH=null
+|match_SW_UDC=null
+
+|name_UE=[[Unión Española]]
+|match_UE_ANT=1–0
+|match_UE_AUD=null
+|match_UE_COB=2–1
+|match_UE_CSL=null
+|match_UE_CC=null
+|match_UE_BAR=null
+|match_UE_IQUI=2–5
+|match_UE_HUA=null
+|match_UE_ÑUB=null
+|match_UE_OHI=null
+|match_UE_PAL=2–5
+|match_UE_SMA=null
+|match_UE_SW=null
+|match_UE_ULC=2–0
+|match_UE_UC=1–0
+|match_UE_UCH=0–1
+|match_UE_UDC=0–0
+
+|name_ULC=[[Unión La Calera]]
+|match_ULC_ANT=3–1
+|match_ULC_AUD=null
+|match_ULC_COB=null
+|match_ULC_CSL=2–1
+|match_ULC_CC=0–2
+|match_ULC_BAR=null
+|match_ULC_IQUI=1–1
+|match_ULC_HUA=null
+|match_ULC_ÑUB=3–2
+|match_ULC_OHI=1–2
+|match_ULC_PAL=null
+|match_ULC_SMA=null
+|match_ULC_SW=null
+|match_ULC_UE=null
+|match_ULC_UC=1–0
+|match_ULC_UCH=null
+|match_ULC_UDC=null
+
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|match_UC_ANT=1–0
+|match_UC_AUD=2–1
+|match_UC_COB=5–1
+|match_UC_CSL=null
+|match_UC_CC=1–2
+|match_UC_BAR=null
+|match_UC_IQUI=null
+|match_UC_HUA=0–3
+|match_UC_ÑUB=null
+|match_UC_OHI=2–2
+|match_UC_PAL=null
+|match_UC_SMA=2–0
+|match_UC_SW=0–1
+|match_UC_UE=null
+|match_UC_ULC=null
+|match_UC_UCH=null
+|match_UC_UDC=2–2
+
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|match_UCH_ANT=null
+|match_UCH_AUD=null
+|match_UCH_COB=null
+|match_UCH_CSL=3–1
+|match_UCH_CC=null
+|match_UCH_BAR=1–1
+|match_UCH_IQUI=null
+|match_UCH_HUA=2–1
+|match_UCH_ÑUB=null
+|match_UCH_OHI=null
+|match_UCH_PAL=2–1
+|match_UCH_SMA=2–0
+|match_UCH_SW=3–2
+|match_UCH_UE=null
+|match_UCH_ULC=1–0
+|match_UCH_UC=3–0
+|match_UCH_UDC=1–0
+
+|name_UDC=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|match_UDC_ANT=1–0
+|match_UDC_AUD=null
+|match_UDC_COB=null
+|match_UDC_CSL=3–2
+|match_UDC_CC=0–1
+|match_UDC_BAR=3–2
+|match_UDC_IQUI=null
+|match_UDC_HUA=0–1
+|match_UDC_ÑUB=null
+|match_UDC_OHI=null
+|match_UDC_PAL=0–1
+|match_UDC_SMA=null
+|match_UDC_SW=1–3
+|match_UDC_UE=null
+|match_UDC_ULC=1–1
+|match_UDC_UC=null
+|match_UDC_UCH=null
+
+|source=[https://web.archive.org/web/20230627055342/https://int.soccerway.com/national/chile/primera-division/2012/regular-season/r16961/matches/ Soccerway.com]
+|update=November 2014
+}}
+
+===Apertura Liguilla===
+Following the conclusion of the regular season, the teams placed 2nd to 5th qualify for the Liguilla in order to determine qualifying spots for the following international tournaments:
+*Winner qualified for [[2015 Copa Libertadores#First stage|2015 Copa Libertadores first stage]] ''(Chile 3)''.
+*Runner-up qualified for [[2015 Copa Sudamericana#First stage|2015 Copa Sudamericana first stage]] ''(Chile 4)''.
+
+[[Colo-Colo]], placed 3rd, was ineligible to compete due to having already qualified for Copa Libertadores as [[2014 Torneo Clausura (Chile)|champions of the previous tournament]].
+
+{{4TeamBracket-2legs
+|RD1=Semifinals
+|RD2=Final
+|RD1-seed1=1
+|RD1-team1='''[[Santiago Wanderers]]'''
+|RD1-score1-1=4
+|RD1-score1-2=2
+|RD1-score1-A=6
+|RD1-seed2=4
+|RD1-team2=[[Unión Española]]
+|RD1-score2-1=2
+|RD1-score2-2=3
+|RD1-score2-A=5
+|RD1-seed3=2
+|RD1-team3='''[[C.D. Palestino|Palestino]]'''
+|RD1-score3-1=3
+|RD1-score3-2=3
+|RD1-score3-A=6
+|RD1-seed4=3
+|RD1-team4=[[C.D. Huachipato|Huachipato]]
+|RD1-score4-1=1
+|RD1-score4-2=0
+|RD1-score4-A=1
+|RD2-seed1=1
+|RD2-team1=[[Santiago Wanderers]]
+|RD2-score1-1=1
+|RD2-score1-2=1
+|RD2-score1-A=2
+|RD2-seed2=2
+|RD2-team2='''[[C.D. Palestino|Palestino]]'''
+|RD2-score2-1=3
+|RD2-score2-2=6
+|RD2-score2-A=9
+}}
+
+==== Semifinals ====
+{{Football box collapsible
+|date       = {{Start date|2014|12|10|df=y}}
+|time       = 19:00
+|round      = 1st Leg
+|team1      = [[Unión Española]]
+|score      = 2–4
+|report     = [http://www.anfp.cl/noticia/22706/santiago-wanderers-logra-importante-ventaja-ante-union-espanola Report]
+|team2      = [[Santiago Wanderers]]
+|goals1     = [[Carlos Salom|Salom]] {{goal|4||78}}<br>[[Matías Navarrete|Navarrete]] {{sent off|0|78}}
+|goals2     = [[Ronnie Fernández|Fernández]] {{goal|24}}<br>[[Roberto Gutiérrez|Gutiérrez]] {{goal|51}}<br>[[Marco Medel|Medel]] {{goal|60}}<br>[[Jorge Luna (Argentine footballer)|Luna]] {{goal|81}}
+|stadium    = [[Estadio Santa Laura-Universidad SEK]], [[Santiago]]
+|attendance = 3,304
+|referee    = Carlos Ulloa
+}}
+
+{{Football box collapsible
+|date       = {{Start date|2014|12|14|df=y}}
+|time       = 18:30
+|round      = 2nd Leg
+|team1      = [[Santiago Wanderers]]
+|score      = 2–3
+|report     = [http://www.anfp.cl/noticia/22732/santiago-wanderers-es-finalista-pese-a-caer-ante-union-espanola-en-valparaiso Report]
+|team2      = [[Unión Española]]
+|goals1     = [[Roberto Gutiérrez|Gutiérrez]] {{goal|45+2}}<br>[[Jorge Luna (Argentine footballer)|Luna]] {{goal|51|pen.}}
+|goals2     = [[Dagoberto Currimilla|Currimilla]] {{goal|16}}<br>[[Gonzalo Barriga|Barriga]] {{goal|82|o.g.}}<br>[[Carlos Salom|Salom]] {{goal|90+2}}
+|stadium    = [[Estadio Elías Figueroa Brander]], [[Valparaíso]]
+|attendance = 11,023
+|referee    = [[Julio Bascuñán]]
+}}
+''Santiago Wanderers won 6–5 on aggregate.''
+----
+{{Football box collapsible
+|date       = {{Start date|2014|12|10|df=y}}
+|time       = 21:15
+|round      = 1st Leg
+|team1      = [[Huachipato]]
+|score      = 1–3
+|report     = [http://www.anfp.cl/noticia/22708/palestino-vencio-a-huachipato-en-el-sur-y-se-acerca-a-la-clasificacion Report]
+|team2      = [[Club Deportivo Palestino|Palestino]]
+|goals1     = [[Andrés Vilches|Vilches]] {{goal|46}}
+|goals2     = [[Jason Silva (footballer)|Silva]] {{goal|16}}<br>[[Renato Ramos|Ramos]] {{goal|45+2|pen.}}<br>[[Leonardo Valencia|Valencia]] {{goal|90+2}}
+|stadium    = [[Estadio CAP]], [[Talcahuano]]
+|attendance = 3,728
+|referee    = Roberto Tobar
+}}
+
+{{Football box collapsible
+|date       = {{Start date|2014|12|14|df=y}}
+|time       = 16:00
+|round      = 2nd Leg
+|team1      = [[Club Deportivo Palestino|Palestino]]
+|score      = 3–0
+|report     = [http://www.anfp.cl/noticia/22730/palestino-goleo-a-huachipato-y-volvio-al-terreno-internacional Report]
+|team2      = [[Huachipato]]
+|goals1     = [[Alejandro Márquez|Márquez]] {{goal|20}}<br>[[Germán Lanaro|Lanaro]] {{goal|52||67}}
+|goals2     = 
+|stadium    = [[Estadio Municipal de La Cisterna]], [[Santiago]]
+|attendance = 2,343
+|referee    = Claudio Puga
+}}
+''Palestino won 6–1 on aggregate.''
+
+==== Finals ====
+{{Football box collapsible
+|date       = {{Start date|2014|12|17|df=y}}
+|time       = 16:30
+|round      = 1st Leg
+|team1      = [[Club Deportivo Palestino|Palestino]]
+|score      = 3–1
+|report     = [http://anfp.cl/noticia/22751/palestino-se-adelanta-en-la-final-ante-santiago-wanderers Report]
+|team2      = [[Santiago Wanderers]]
+|goals1     = [[Leonardo Valencia|Valencia]] {{goal|16||68}}<br>[[César Valenzuela|Valenzuela]] {{goal|33}}
+|goals2     = [[Mauricio Prieto|Prieto]] {{goal|87}}
+|stadium    = [[Estadio Municipal de La Cisterna]], [[Santiago]]
+|attendance = 1,575
+|referee    = [[Jorge Osorio]]
+}}
+
+{{Football box collapsible
+|date       = {{Start date|2014|12|21|df=y}}
+|time       = 18:30
+|round      = 2nd Leg
+|team1      = [[Santiago Wanderers]]
+|score      = 1–6
+|report     = [http://anfp.cl/noticia/22785/palestino-golea-a-santiago-wanderers-y-es-chile-3 Report]
+|team2      = [[Club Deportivo Palestino|Palestino]]
+|goals1     = [[Ronnie Fernández|Fernández]] {{goal|24}}<br>[[Jorge Luna (Argentine footballer)|Luna]] {{sent off|0|26}}
+|goals2     = [[Alejandro Contreras|Contreras]] {{goal|4}}<br>[[Marcos Riquelme|Riquelme]] {{goal|6}}<br>[[Jason Silva (footballer)|Silva]] {{sent off|0|29}}<br>[[Renato Ramos|Ramos]] {{goal|44}}<br>[[Germán Lanaro|Lanaro]] {{goal|48}}<br>[[Leonardo Valencia|Valencia]] {{goal|57||70}}
+|stadium    = [[Estadio Elías Figueroa Brander]], [[Valparaíso]]
+|attendance = 9,436
+|referee    = Carlos Ulloa
+}}
+''Palestino won 9–2 on aggregate and qualified for the [[2015 Copa Libertadores]]. Santiago Wanderers, as runners-up, qualified for the [[2015 Copa Sudamericana]].''
+
+==Torneo Clausura==
+
+===Standings===
+{{#invoke:Sports table|main|style=football
+
+|team1=CSA|team2=COL|team3=HUA |team4=UCA|team5=ULC  
+|team6=UCO |team7=UCH |team8=SMA|team9=OHI  |team10=UES   
+|team11=CLO |team12=AUD    |team13=IQU   |team14=ANT|team15=NUB 
+|team16=PAL  |team17=SAN     |team18=BAR
+
+|win_ANT =6    |draw_ANT =2    |loss_ANT =9    |gf_ANT =25     |ga_ANT =27
+|win_AUD =5    |draw_AUD =6    |loss_AUD =6    |gf_AUD =23     |ga_AUD =24
+|win_BAR =2    |draw_BAR =2    |loss_BAR =13   |gf_BAR =13     |ga_BAR =40
+|win_CSA =10   |draw_CSA =4    |loss_CSA =3    |gf_CSA =29     |ga_CSA =20
+|win_CLO =6    |draw_CLO =4    |loss_CLO =7    |gf_CLO =22     |ga_CLO =23
+|win_COL =10   |draw_COL =2    |loss_COL =5    |gf_COL =32     |ga_COL =21
+|win_HUA =9    |draw_HUA =4    |loss_HUA =4    |gf_HUA =29     |ga_HUA =28
+|win_IQU =6    |draw_IQU =3    |loss_IQU =8    |gf_IQU =27     |ga_IQU =30
+|win_NUB =5    |draw_NUB =4    |loss_NUB =8    |gf_NUB =19     |ga_NUB =21
+|win_OHI =6    |draw_OHI =6    |loss_OHI =5    |gf_OHI =21     |ga_OHI =23
+|win_PAL =5    |draw_PAL =4    |loss_PAL =8    |gf_PAL =26     |ga_PAL =34
+|win_SMA =6    |draw_SMA =6    |loss_SMA =5    |gf_SMA =26     |ga_SMA =19
+|win_SAN =4    |draw_SAN =5    |loss_SAN =8    |gf_SAN =21     |ga_SAN =26
+|win_UES =6    |draw_UES =5    |loss_UES =6    |gf_UES =20     |ga_UES =23
+|win_ULC =8    |draw_ULC =3    |loss_ULC =6    |gf_ULC =33     |ga_ULC =26
+|win_UCA =8    |draw_UCA =5    |loss_UCA =4    |gf_UCA =40     |ga_UCA =31
+|win_UCH=8     |draw_UCH =2    |loss_UCH =7    |gf_UCH =36     |ga_UCH =27
+|win_UCO =8    |draw_UCO =3    |loss_UCO =6    |gf_UCO =27     |ga_UCO =26
+|result1=CL |result4=LIG |result5=LIG |result8=LIG |result9=LIG
+
+|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|name_AUD=[[Audax Italiano]]
+|name_BAR=[[A.C. Barnechea|Barnechea]]
+|name_CSA=[[Cobresal]]
+|name_CLO =[[Cobreloa]]
+|name_COL =[[Colo-Colo]]
+|name_HUA =[[C.D. Huachipato|Huachipato]]
+|name_IQU=[[Deportes Iquique|Iquique]]
+|name_NUB =[[Ñublense]]
+|name_OHI =[[O'Higgins F.C.|O'Higgins]]
+|name_PAL =[[C.D. Palestino|Palestino]]
+|name_SMA =[[San Marcos de Arica|San Marcos]]
+|name_SAN =[[Santiago Wanderers]]
+|name_UES =[[Unión Española]]
+|name_ULC =[[Unión La Calera]]
+|name_UCA =[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH =[[Club Universidad de Chile|Universidad de Chile]]
+|name_UCO =[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|res_col_header=Qualification
+|col_CL=green1 |text_CL=[[2016 Copa Libertadores#Second stage|2016 Copa Libertadores second stage]]
+|col_LIG=blue1 |text_LIG=Advance to [[#Clausura Liguilla|Clausura Liguilla]]
+|update=2 March 2015|source=https://www.soccerway.com/chile/liga-de-primera-2014-2015/results/
+}}
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANT|team2=AUD|team3=BAR|team4=COB|team5=CSL
+|team6=CC|team7=IQUI|team8=HUA|team9=ÑUB|team10=OHI
+|team11=PAL|team12=SMA|team13=SW|team14=UE|team15=ULC
+|team16=UC|team17=UCH|team18=UDC
+
+|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|match_ANT_AUD=null
+|match_ANT_BAR=null
+|match_ANT_COB=null
+|match_ANT_CSL=2–0
+|match_ANT_CC=1–2
+|match_ANT_IQUI=null
+|match_ANT_HUA=null
+|match_ANT_ÑUB=null
+|match_ANT_OHI=null
+|match_ANT_PAL=1–2
+|match_ANT_SMA=0–2
+|match_ANT_SW=null
+|match_ANT_UE=1–2
+|match_ANT_ULC=3–4
+|match_ANT_UC=2–3
+|match_ANT_UCH=null
+|match_ANT_UDC=0–1
+
+|name_AUD=[[Audax Italiano]]
+|match_AUD_ANT=1–1
+|match_AUD_BAR=null
+|match_AUD_COB=1–0
+|match_AUD_CSL=null
+|match_AUD_CC=0–1
+|match_AUD_IQUI=null
+|match_AUD_HUA=0–0
+|match_AUD_ÑUB=null
+|match_AUD_OHI=3–0
+|match_AUD_PAL=1–2
+|match_AUD_SMA=null
+|match_AUD_SW=2–1
+|match_AUD_UE=null
+|match_AUD_ULC=null
+|match_AUD_UC=0–0
+|match_AUD_UCH=null
+|match_AUD_UDC=null
+
+|name_BAR=[[A.C. Barnechea|Barnechea]]
+|match_BAR_ANT=1–3
+|match_BAR_AUD=0–0
+|match_BAR_COB=0–1
+|match_BAR_CSL=null
+|match_BAR_CC=null
+|match_BAR_IQUI=1–0
+|match_BAR_HUA=null
+|match_BAR_ÑUB=1–3
+|match_BAR_OHI=null
+|match_BAR_PAL=2–1
+|match_BAR_SMA=null
+|match_BAR_SW=0–2
+|match_BAR_UE=null
+|match_BAR_ULC=null
+|match_BAR_UC=null
+|match_BAR_UCH=1–4
+|match_BAR_UDC=1–2
+
+|name_COB=[[Cobreloa]]
+|match_COB_ANT=3–1
+|match_COB_AUD=null
+|match_COB_BAR=null
+|match_COB_CSL=1–3
+|match_COB_CC=0–4
+|match_COB_IQUI=null
+|match_COB_HUA=6–0
+|match_COB_ÑUB=null
+|match_COB_OHI=0–0
+|match_COB_PAL=3–0
+|match_COB_SMA=1–0
+|match_COB_SW=null
+|match_COB_UE=1–1
+|match_COB_ULC=null
+|match_COB_UC=1–3
+|match_COB_UCH=null
+|match_COB_UDC=null
+
+|name_CSL=[[Cobresal]]
+|match_CSL_ANT=null
+|match_CSL_AUD=3–1
+|match_CSL_BAR=3–2
+|match_CSL_COB=null
+|match_CSL_CC=null
+|match_CSL_IQUI=4–2
+|match_CSL_HUA=null
+|match_CSL_ÑUB=1–0
+|match_CSL_OHI=null
+|match_CSL_PAL=null
+|match_CSL_SMA=null
+|match_CSL_SW=1–0
+|match_CSL_UE=null
+|match_CSL_ULC=1–1
+|match_CSL_UC=null
+|match_CSL_UCH=1–1
+|match_CSL_UDC=2–1
+
+|name_CC=[[Colo-Colo]]
+|match_CC_ANT=null
+|match_CC_AUD=null
+|match_CC_BAR=4–1
+|match_CC_COB=null
+|match_CC_CSL=1–2
+|match_CC_IQUI=null
+|match_CC_HUA=2–2
+|match_CC_ÑUB=null
+|match_CC_OHI=null
+|match_CC_PAL=1–1
+|match_CC_SMA=0–1
+|match_CC_SW=3–1
+|match_CC_UE=null
+|match_CC_ULC=1–4
+|match_CC_UC=0–3
+|match_CC_UCH=null
+|match_CC_UDC=3–0
+
+|name_IQUI=[[Deportes Iquique|Iquique]]
+|match_IQUI_ANT=1–2
+|match_IQUI_AUD=1–0
+|match_IQUI_BAR=null
+|match_IQUI_COB=0–0
+|match_IQUI_CSL=null
+|match_IQUI_CC=3–2
+|match_IQUI_HUA=1–2
+|match_IQUI_ÑUB=null
+|match_IQUI_OHI=null
+|match_IQUI_PAL=null
+|match_IQUI_SMA=4–1
+|match_IQUI_SW=2–1
+|match_IQUI_UE=0–1
+|match_IQUI_ULC=2–1
+|match_IQUI_UC=null
+|match_IQUI_UCH=null
+|match_IQUI_UDC=null
+
+|name_HUA=[[C.D. Huachipato|Huachipato]]
+|match_HUA_ANT=2–0
+|match_HUA_AUD=null
+|match_HUA_BAR=4–1
+|match_HUA_COB=null
+|match_HUA_CSL=2–1
+|match_HUA_CC=null
+|match_HUA_IQUI=null
+|match_HUA_ÑUB=null
+|match_HUA_OHI=3–2
+|match_HUA_PAL=null
+|match_HUA_SMA=1–0
+|match_HUA_SW=null
+|match_HUA_UE=null
+|match_HUA_ULC=null
+|match_HUA_UC=3–5
+|match_HUA_UCH=2–2
+|match_HUA_UDC=1–2
+
+|name_ÑUB=[[Ñublense]]
+|match_ÑUB_ANT=0–1
+|match_ÑUB_AUD=1–0
+|match_ÑUB_BAR=null
+|match_ÑUB_COB=3–2
+|match_ÑUB_CSL=null
+|match_ÑUB_CC=0–1
+|match_ÑUB_IQUI=2–0
+|match_ÑUB_HUA=3–1
+|match_ÑUB_OHI=null
+|match_ÑUB_PAL=0–3
+|match_ÑUB_SMA=null
+|match_ÑUB_SW=1–1
+|match_ÑUB_UE=null
+|match_ÑUB_ULC=1–2
+|match_ÑUB_UC=null
+|match_ÑUB_UCH=null
+|match_ÑUB_UDC=null
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_ANT=2–2
+|match_OHI_AUD=null
+|match_OHI_BAR=3–1
+|match_OHI_COB=null
+|match_OHI_CSL=2–0
+|match_OHI_CC=0–2
+|match_OHI_IQUI=1–0
+|match_OHI_HUA=null
+|match_OHI_ÑUB=1–0
+|match_OHI_PAL=null
+|match_OHI_SMA=null
+|match_OHI_SW=1–1
+|match_OHI_UE=null
+|match_OHI_ULC=2–1
+|match_OHI_UC=1–1
+|match_OHI_UCH=null
+|match_OHI_UDC=null
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_ANT=null
+|match_PAL_AUD=null
+|match_PAL_BAR=null
+|match_PAL_COB=null
+|match_PAL_CSL=0–1
+|match_PAL_CC=null
+|match_PAL_IQUI=2–2
+|match_PAL_HUA=null
+|match_PAL_ÑUB=null
+|match_PAL_OHI=3–3
+|match_PAL_SMA=0–4
+|match_PAL_SW=null
+|match_PAL_UE=2–3
+|match_PAL_ULC=null
+|match_PAL_UC=null
+|match_PAL_UCH=1–3
+|match_PAL_UDC=3–2
+
+|name_SMA=[[San Marcos de Arica|San Marcos]]
+|match_SMA_ANT=null
+|match_SMA_AUD=3–0
+|match_SMA_BAR=0–0
+|match_SMA_COB=null
+|match_SMA_CSL=1–1
+|match_SMA_CC=null
+|match_SMA_IQUI=null
+|match_SMA_HUA=null
+|match_SMA_ÑUB=0–0
+|match_SMA_OHI=0–0
+|match_SMA_PAL=null
+|match_SMA_SW=3–3
+|match_SMA_UE=null
+|match_SMA_ULC=null
+|match_SMA_UC=3–3
+|match_SMA_UCH=0–1
+|match_SMA_UDC=null
+
+|name_SW=[[Santiago Wanderers]]
+|match_SW_ANT=0–2
+|match_SW_AUD=null
+|match_SW_BAR=null
+|match_SW_COB=0–1
+|match_SW_CSL=null
+|match_SW_CC=null
+|match_SW_IQUI=null
+|match_SW_HUA=0–1
+|match_SW_ÑUB=null
+|match_SW_OHI=null
+|match_SW_PAL=0–3
+|match_SW_SMA=null
+|match_SW_UE=null
+|match_SW_ULC=4–2
+|match_SW_UC=2–0
+|match_SW_UCH=3–2
+|match_SW_UDC=0–0
+
+|name_UE=[[Unión Española]]
+|match_UE_ANT=null
+|match_UE_AUD=0–2
+|match_UE_BAR=2–1
+|match_UE_COB=null
+|match_UE_CSL=1–1
+|match_UE_CC=1–3
+|match_UE_IQUI=null
+|match_UE_HUA=0–1
+|match_UE_ÑUB=1–1
+|match_UE_OHI=1–2
+|match_UE_PAL=null
+|match_UE_SMA=1–2
+|match_UE_SW=2–2
+|match_UE_ULC=null
+|match_UE_UC=null
+|match_UE_UCH=null
+|match_UE_UDC=null
+
+|name_ULC=[[Unión La Calera]]
+|match_ULC_ANT=null
+|match_ULC_AUD=0–0
+|match_ULC_BAR=3–0
+|match_ULC_COB=0–0
+|match_ULC_CSL=1–1
+|match_ULC_CC=null
+|match_ULC_IQUI=null
+|match_ULC_HUA=0–1
+|match_ULC_ÑUB=null
+|match_ULC_OHI=null
+|match_ULC_PAL=4–0
+|match_ULC_SMA=1–4
+|match_ULC_SW=null
+|match_ULC_UE=2–0
+|match_ULC_UC=null
+|match_ULC_UCH=null
+|match_ULC_UDC=2–0
+
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|match_UC_ANT=null
+|match_UC_AUD=null
+|match_UC_BAR=5–0
+|match_UC_COB=null
+|match_UC_CSL=2–4
+|match_UC_CC=null
+|match_UC_IQUI=3–3
+|match_UC_HUA=null
+|match_UC_ÑUB=2–1
+|match_UC_OHI=null
+|match_UC_PAL=3–2
+|match_UC_SMA=null
+|match_UC_SW=null
+|match_UC_UE=0–0
+|match_UC_ULC=4–2
+|match_UC_UCH=2–4
+|match_UC_UDC=null
+
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|match_UCH_ANT=1–3
+|match_UCH_AUD=2–3
+|match_UCH_BAR=null
+|match_UCH_COB=4–0
+|match_UCH_CSL=null
+|match_UCH_CC=1–2
+|match_UCH_IQUI=2–3
+|match_UCH_HUA=null
+|match_UCH_ÑUB=2–1
+|match_UCH_OHI=3–0
+|match_UCH_PAL=null
+|match_UCH_SMA=null
+|match_UCH_SW=null
+|match_UCH_UE=1–2
+|match_UCH_ULC=null
+|match_UCH_UC=null
+|match_UCH_UDC=null
+
+|name_UDC=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|match_UDC_ANT=null
+|match_UDC_AUD=2–2
+|match_UDC_BAR=null
+|match_UDC_COB=3–2
+|match_UDC_CSL=null
+|match_UDC_CC=null
+|match_UDC_IQUI=3–1
+|match_UDC_HUA=null
+|match_UDC_ÑUB=2–2
+|match_UDC_OHI=2–1
+|match_UDC_PAL=null
+|match_UDC_SMA=3–2
+|match_UDC_SW=null
+|match_UDC_UE=1–2
+|match_UDC_ULC=null
+|match_UDC_UC=2–0
+|match_UDC_UCH=1–2
+
+|source=[https://web.archive.org/web/20230627055342/https://int.soccerway.com/national/chile/primera-division/2012/regular-season/r16961/matches/ Soccerway.com]
+|update=2 March 2015
+}}
+
+===Clausura Liguilla===
+Following the conclusion of the regular season, the teams placed 2nd to 5th qualified for the Liguilla in order to determine the "Chile 3" spot to the [[2015 Copa Sudamericana]]. However, teams that already played the [[2015 Copa Libertadores]] (from second stage onwards) and the winners of [[2014–15 Copa Chile|Copa Chile]] are ineligible to compete in the Liguilla.<ref>{{cite web|title=Bases Campeonato Nacional - Primera División Temporada 2014-2015 - Apertura y Clausura|language=es|url=http://www.anfp.cl/documentos/1371251641-BASES%20PD%20Temporada%202014-2015.pdf|website=ANFP|access-date=24 June 2016|archive-date=4 March 2016|archive-url=https://web.archive.org/web/20160304001719/http://www.anfp.cl/documentos/1371251641-BASES%20PD%20Temporada%202014-2015.pdf|url-status=dead}}</ref> These teams are the following:
+* [[Colo-Colo]] (2nd), played in Copa Libertadores.
+* [[Huachipato]] (3rd), already qualified for the Copa Sudamericana through the aggregate table.
+* [[C.D. Universidad de Concepción|Universidad de Concepción]] (6th), winners of Copa Chile.
+* [[Club Universidad de Chile|Universidad de Chile]] (7th), played in Copa Libertadores.
+
+{{4TeamBracket-2legs
+|RD1=Semifinals
+|RD2=Final
+|RD1-seed1=1
+|RD1-team1='''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|RD1-score1-1=2
+|RD1-score1-2=3
+|RD1-score1-A=5
+|RD1-seed2=4
+|RD1-team2=[[Club Deportivo O'Higgins|O'Higgins]]
+|RD1-score2-1=2
+|RD1-score2-2=1
+|RD1-score2-A=3
+|RD1-seed3=2
+|RD1-team3='''[[San Marcos de Arica|San Marcos]]'''
+|RD1-score3-1=1
+|RD1-score3-2=1
+|RD1-score3-A=2 (4)
+|RD1-seed4=3
+|RD1-team4=[[Unión La Calera]]
+|RD1-score4-1=1
+|RD1-score4-2=1
+|RD1-score4-A=2 (2)
+|RD2-seed1=1
+|RD2-team1='''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|RD2-score1-1=1
+|RD2-score1-2=3
+|RD2-score1-A=4 (6)
+|RD2-seed2=2
+|RD2-team2=[[San Marcos de Arica|San Marcos]]
+|RD2-score2-1=3
+|RD2-score2-2=1
+|RD2-score2-A=4 (5)
+}}
+
+====Semifinals====
+{{Football box collapsible
+|date       = {{Start date|2015|05|09|df=y}}
+|time       = 15:30
+|round      = 1st Leg
+|team1      = [[O'Higgins F.C.|O'Higgins]]
+|score      = 2–2
+|report     = [http://www.anfp.cl/noticia/23924/ohiggins-y-la-uc-igualan-en-rancagua-dejando-la-llave-abierta Report]
+|team2      = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1     = [[Pablo Calandria|Calandria]] {{goal|81||84|pen.}}
+|goals2     = [[José Luis Muñoz|Muñoz]] {{goal|10}}<br>[[David Llanos|Llanos]] {{goal|89}}
+|stadium    = [[Estadio El Teniente]], [[Rancagua]]
+|attendance = 6,615
+|referee    = Patricio Polic
+}}
+
+{{Football box collapsible
+|date       = {{Start date|2015|05|13|df=y}}
+|time       = 20:00
+|round      = 2nd Leg
+|team1      = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score      = 3–1
+|report     = [http://www.anfp.cl/noticia/23943/universidad-catolica-avanzo-a-la-final-de-la-post-temporada Report]
+|team2      = [[O'Higgins F.C.|O'Higgins]]
+|goals1     = [[Roberto Gutiérrez|Gutiérrez]] {{goal|35}}<br>[[Fernando Cordero (footballer)|Cordero]] {{goal|47}}<br>[[Michael Ríos|Ríos]] {{goal|68|pen.}}
+|goals2     = [[Sebastián Pinto|Pinto]] {{goal|11}}
+|stadium    = [[Estadio San Carlos de Apoquindo]], [[Santiago]]
+|attendance = 7,407
+|referee    = Roberto Tobar
+}}
+''Universidad Católica won 5–3 on aggregate.''
+----
+{{Football box collapsible
+|date       = {{Start date|2015|05|09|df=y}}
+|time       = 21:00
+|round      = 1st Leg
+|team1      = [[San Marcos de Arica|San Marcos]]
+|score      = 1–1
+|report     = [http://www.anfp.cl/noticia/23926/union-la-calera-rescato-una-igualdad-ante-san-marcos-en-los-descuentos Report]
+|team2      = [[Unión La Calera]]
+|goals1     = [[Kevin Harbottle|Harbottle]] {{goal|53}}
+|goals2     = [[Juan Manuel Tévez|Tévez]] {{goal|90+7}}
+|stadium    = [[Estadio Carlos Dittborn]], [[Arica]]
+|attendance = 5,000
+|referee    = Carlos Ulloa
+}}
+
+{{Football box collapsible
+|date         = {{Start date|2015|05|14|df=y}}
+|time         = 20:00
+|round        = 2nd Leg
+|team1        = [[Unión La Calera]]
+|score        = 1–1
+|report       = [http://www.anfp.cl/noticia/23947/san-marcos-clasifica-a-la-final-tras-derrotar-en-penales-a-union-la-calera Report]
+|team2        = [[San Marcos de Arica|San Marcos]]
+|goals1       = [[Patricio Vidal (Argentine footballer)|Vidal]] {{goal|58}}
+|goals2       = [[Leonardo Javier Ramos|Ramos]] {{goal|65}}
+|stadium      = [[Estadio Municipal Lucio Fariña Fernández|Estadio Lucio Fariña]], [[Quillota]]
+|attendance   = 4,000
+|referee      = Jorge Osorio
+|penalties1   = [[Agustín González Tapia|González]] {{pengoal}}<br>[[Paulo Rosales|Rosales]] {{pengoal}}<br>[[Ramiro Costa|Costa]] {{penmiss}}<br>[[Juan Manuel Tévez|Tévez]] {{penmiss}}
+|penaltyscore = 2–4
+|penalties2   = {{penmiss}} [[Kevin Harbottle|Harbottle]]<br>{{pengoal}} [[Leonardo Javier Ramos|Ramos]]<br>{{pengoal}} [[Sebastián Rivera|Rivera]]<br>{{pengoal}} [[Gabriel Sandoval|Sandoval]]<br>{{pengoal}} [[Eduardo Lobos|Lobos]]
+}}
+''2–2 on aggregate. San Marcos won 4–2 on penalties.''
+
+====Finals====
+{{Football box collapsible
+|date       = {{Start date|2015|05|17|df=y}}
+|time       = 16:00
+|round      = 1st Leg
+|team1      = [[San Marcos de Arica|San Marcos]]
+|score      = 3–1
+|report     = [http://www.anfp.cl/noticia/23956/san-marcos-derroto-a-la-uc-en-la-primera-final-y-suena-con-la-sudamericana Report]
+|team2      = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1     = [[Leonardo Javier Ramos|Ramos]] {{goal|14||49}}<br>[[Diego Oyarzún|Oyarzún]] {{goal|39}}
+|goals2     = [[David Llanos|Llanos]] {{goal|90+1}}
+|stadium    = [[Estadio Carlos Dittborn]], [[Arica]]
+|attendance = 7,004
+|referee    = Claudio Puga
+}}
+
+{{Football box collapsible
+|date         = {{Start date|2015|05|20|df=y}}
+|time         = 20:00
+|round        = 2nd Leg
+|team1        = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score        = 3–1
+|report       = [http://www.anfp.cl/noticia/23974/la-uc-dio-vuelta-la-llave-y-en-penales-clasifico-a-copa-sudamericana Report]
+|team2        = [[San Marcos de Arica|San Marcos]]
+|goals1       = [[David Llanos|Llanos]] {{goal|51}}<br>[[Diego Rojas|Rojas]] {{goal|59}}<br>[[Erick Pulgar|Pulgar]] {{goal|70}}
+|goals2       = [[Gustavo Oberman|Oberman]] {{goal|90+6}}
+|stadium      = [[Estadio San Carlos de Apoquindo]], [[Santiago]]
+|attendance   = 8,966
+|referee      = Roberto Tobar
+|penalties1   = [[Mark González|González]] {{pengoal}}<br>[[Fabián Manzano|Manzano]] {{penmiss}}<br>[[Diego Rojas|Rojas]] {{penmiss}}<br>[[Erick Pulgar|Pulgar]] {{pengoal}}<br>[[Fernando Cordero (footballer)|Cordero]] {{pengoal}}<br>[[Marko Biskupović|Biskupović]] {{pengoal}}<br>[[Stefano Magnasco|Magnasco]] {{pengoal}}<br>[[Guillermo Maripán|Maripán]] {{pengoal}}
+|penaltyscore = 6–5
+|penalties2   = {{penmiss}} [[Kevin Harbottle|Harbottle]]<br>{{pengoal}} [[Gabriel Sandoval|Sandoval]]<br>{{penmiss}} [[Gustavo Oberman|Oberman]]<br>{{pengoal}} [[Leonardo Javier Ramos|Ramos]]<br>{{pengoal}} [[Eduardo Lobos|Lobos]]<br>{{pengoal}} [[Nicolás Esteban Medina Ríos|Medina]]<br>{{pengoal}} [[Miguel Coronado|Coronado]]<br>{{penmiss}} [[Diego Oyarzún|Oyarzún]]
+}}
+''4–4 on aggregate. Universidad Católica won 6–5 on penalties and qualified for the [[2015 Copa Sudamericana]].''
+
+
+==Aggregate table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=SAN|name_SAN=[[Santiago Wanderers]]
+|team4=HUA|name_HUA=[[Huachipato]]
+|team5=CSL|name_CSL=[[Club Deportes Cobresal|Cobresal]]
+|team6=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team7=ULC|name_ULC=[[Unión La Calera]]
+|team8=UES|name_UES=[[Unión Española]]
+|team9=OHI|name_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|team10=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team11=UDC|name_UDC=[[Club Deportivo Universidad de Concepción|Universidad de Concepción]]
+|team12=AUD|name_AUD=[[Audax Italiano]]
+|team13=SMA|name_SMA=[[San Marcos de Arica|San Marcos]]
+|team14=NUB|name_NUB=[[Ñublense]]
+|team15=IQU|name_IQU=[[Deportes Iquique|Iquique]]
+|team16=ANT|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|team17=CLO|name_CLO=[[Cobreloa]]
+|team18=BAR|name_BAR=[[A.C. Barnechea|Barnechea]]
+|win_COL=23|draw_COL=4|loss_COL=7|gf_COL=66|ga_COL=32
+|win_UCH=22|draw_UCH=4|loss_UCH=8|gf_UCH=73|ga_UCH=40
+|win_SAN=18|draw_SAN=6|loss_SAN=10|gf_SAN=52|ga_SAN=40
+|win_HUA=17|draw_HUA=6|loss_HUA=11|gf_HUA=59|ga_HUA=53
+|win_CSL=14|draw_CSL=9|loss_CSL=11|gf_CSL=53|ga_CSL=50
+|win_PAL=15|draw_PAL=5|loss_PAL=14|gf_PAL=54|ga_PAL=55
+|win_ULC=14|draw_ULC=7|loss_ULC=13|gf_ULC=58|ga_ULC=48
+|win_UES=14|draw_UES=6|loss_UES=14|gf_UES=42|ga_UES=47
+|win_OHI=12|draw_OHI=11|loss_OHI=11|gf_OHI=48|ga_OHI=48
+|win_UCA=13|draw_UCA=7|loss_UCA=14|gf_UCA=60|ga_UCA=56
+|win_UDC=12|draw_UDC=9|loss_UDC=13|gf_UDC=45|ga_UDC=49
+|win_AUD=11|draw_AUD=11|loss_AUD=12|gf_AUD=49|ga_AUD=45
+|win_SMA=11|draw_SMA=9|loss_SMA=14|gf_SMA=38|ga_SMA=40
+|win_NUB=10|draw_NUB=8|loss_NUB=16|gf_NUB=40|ga_NUB=50
+|win_IQU=9|draw_IQU=10|loss_IQU=15|gf_IQU=49|ga_IQU=61
+|win_ANT=10|draw_ANT=6|loss_ANT=18|gf_ANT=38|ga_ANT=52
+|win_CLO=9|draw_CLO=6|loss_CLO=19|gf_CLO=41|ga_CLO=62
+|win_BAR=8|draw_BAR=4|loss_BAR=22|gf_BAR=29|ga_BAR=66
+
+|col_CS1=#BBEBFF|text_CS1=[[2015 Copa Sudamericana#First stage|2015 Copa Sudamericana first stage]]
+|result3=CS1|result4=CS1|result10=CS1|result11=CS1
+|update=complete|source=
+}}
+
+==Relegation==
+{|class="wikitable" style="text-align: center;"
+!width=28| {{Tooltip|Pos|Position}}<br>
+!width=185| Team
+!width=50| {{Tooltip|[[2013–14 Chilean Primera División season|2013–14]]<br>Pts|Total 2013–14 points}}
+!width=50| {{Tooltip|[[2014–15 Chilean Primera División season|2014–15]]<br>Pts|Total 2014–15 points}}
+!width=50| {{Tooltip|Total<br>Pts|Total points over the past two seasons}}
+!width=50| {{Tooltip|Total<br>Pld|Total games played over the past two seasons}}
+!width=50| {{Tooltip|Avg|Average}}<br>
+!Relegation
+|-
+| 1
+|align="left"|[[Colo-Colo]]
+| 66 || 73 || 139 || 68 || '''{{#expr:139/68 round 3}}'''
+|-
+| 2
+|align="left"|[[Club Deportivo Universidad Católica|Universidad Católica]]
+| 72 || 45 || 118 || 68 || '''{{#expr:118/68 round 3}}'''
+|-
+| 3
+|align="left"|[[Club Universidad de Chile|Universidad de Chile]]
+| 47 || 70 || 117 || 68 || '''{{#expr:117/68 round 3}}'''
+|-
+| 4
+|align="left"|[[Club Deportivo O'Higgins|O'Higgins]]
+| 69 || 47 || 116 || 68 || '''{{#expr:116/68 round 3}}'''
+|-
+| 5
+|align="left"|[[Club Deportivo Palestino|Palestino]]
+| 53 || 50 || 103 || 68 || '''{{#expr:103/68 round 3}}'''
+|-
+| 6
+|align="left"|[[Santiago Wanderers]]
+| 40 || 60 || 100 || 68 || '''{{#expr:100/68 round 3}}'''
+|-
+| 7
+|align="left"|[[Unión Española]]
+| 50 || 48 || 98 || 68 || '''{{#expr:98/68 round 3}}'''
+|-
+| 8
+|align="left"|[[Cobresal]]
+| 45 || 51 || 96 || 68 || '''{{#expr:96/68 round 3}}'''
+|-
+| 9
+|align="left"|[[Huachipato]]
+| 38 || 57 || 95 || 68 || '''{{#expr:95/68 round 3}}'''
+|-
+| 10
+|align="left"|[[Club Deportivo Universidad de Concepción|Universidad de Concepción]]
+| 49 || 45 || 94 || 68 || '''{{#expr:94/68 round 3}}'''
+|-
+| 11
+|align="left"|[[Deportes Iquique|Iquique]]
+| 51 || 37 || 88 || 68 || '''{{#expr:88/68 round 3}}'''
+|-
+| 12
+|align="left"|[[Unión La Calera]]
+| 35 || 49 || 84 || 68 || '''{{#expr:84/68 round 3}}'''
+|-
+| 13
+|align="left"|[[San Marcos de Arica|San Marcos]]
+| —  || 42 || 42 || 34 || '''{{#expr:42/34 round 3}}'''
+|-
+| 14
+|align="left"|[[Audax Italiano]]
+| 36  || 44 || 80 || 68 || '''{{#expr:80/68 round 3}}'''
+|-
+| 15
+|align="left"|[[Deportes Antofagasta|Antofagasta]]
+| 44  || 36 || 80 || 68 || '''{{#expr:80/68 round 3}}'''
+|-bgcolor=#FFCCCC
+| 16
+|align="left"|[[Ñublense]]
+|  41 || 38 || 79 || 68 || '''{{#expr:79/68 round 3}}'''||rowspan="3"|Relegation to [[Primera B de Chile|Primera B]]
+|-bgcolor=#FFCCCC
+| 17
+|align="left"|[[Cobreloa]]
+| 45 || 30 || 75 || 68 || '''{{#expr:75/68 round 3}}''' 
+|-bgcolor=#FFCCCC
+| 18
+|align="left"|[[A.C. Barnechea|Barnechea]] 
+|  — || 28 || 28 || 34 || '''{{#expr:28/34 round 3}}'''
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+**[http://www.anfp.cl/documentos/1371251641-BASES%20PD%20Temporada%202014-2015.pdf Season regulations] {{in lang|es}}
+*[https://web.archive.org/web/20141023130518/http://int.soccerway.com/national/chile/primera-division/20142015/apertura/r25467/ Chilean Primera División 2014/2015 Apertura at Soccerway]
+*[https://web.archive.org/web/20141107145851/http://int.soccerway.com/national/chile/primera-division/20142015/clausura/r25473/ Chilean Primera División 2014/2015 Clausura at Soccerway]
+*[https://web.archive.org/web/20140728051452/http://int.soccerway.com/national/chile/primera-division/20142015/s10003/final-stages/ Chilean Primera División 2014/2015 Liguilla at Soccerway]
+
+{{Chilean Primera División}}
+{{2014 in South American football (CONMEBOL)}}
+{{2015 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2014-15 Campeonato Nacional season}}
+[[Category:2014–15 Campeonato Nacional season| ]]
+[[Category:2014–15 in Chilean football|1]]
+[[Category:Primera División de Chile seasons]]
+[[Category:2015 in South American football leagues|Chile]]
+[[Category:2014 in South American football leagues|Chile]]

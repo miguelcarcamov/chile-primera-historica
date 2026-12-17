@@ -1,0 +1,510 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1968
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = 
+|imagen_pie = 
+|fecha de inicio = 
+|fecha de cierre = {{fecha|11|1|1969}}
+|edición = 36.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]''' (2)
+|subcampeón = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|participantes = 18 equipos
+|partidos = 327
+|goles = 1024 (3,13 goles por partido)
+|goleador = {{bandera|PAR|1954|tamaño=15px}} [[Eladio Zárate]] ([[Unión Española]]) (32 goles)
+|torneo1 = [[Copa Libertadores 1969|Copa Libertadores]]
+|clasificado1 = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]<br>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|descendidos = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|anterior = [[Primera División de Chile 1967|1967]]
+|actual = 1968
+|siguiente = [[Primera División de Chile 1969|1969]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Primera División de Chile|Primera División]] de 1968''' fue el torneo disputado en la 36.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]], con la participación de 18 equipos.
+
+El torneo se dividió en dos zonas basadas en un criterio geográfico: Metropolitano (8 equipos. Todos de Santiago) y Provincial (10 equipos. Del resto del país). Los 5 primeros de cada torneo clasifican al Nacional (Fase Final), mientras que los equipos restantes juegan el Torneo Promocional.
+
+Este formato de torneo se importó desde Argentina, que desde 1966 lo utilizaba, brindándole buenas remuneraciones y más emoción al campeonato.<ref>{{cita publicación | título = En víspera de los puntos | publicación = Revista Estadio | ubicación = Santiago de Chile | número = 1292 | página = 11}}</ref>  Si bien tuvo un buen efecto, ya que todos los equipos aumentaron sus recaudaciones, sin embargo debió ser reformado, toda vez que [[Colo-Colo]] no clasificó al Torneo Nacional, restándole atractivo al campeonato.<ref>{{cita libro|apellidos1=Marín Méndez|nombre1=Edgardo|título=La historia de los campeones|fecha=diciembre de 1988|página=219|url=http://www.bibliotecanacionaldigital.gob.cl/visor/BND:9851|fechaacceso=6 de febrero de 2020}}</ref>
+
+El campeón fue [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] que logró su segundo campeonato, luego de [[Primera División de Chile 1958|10 años]].
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1968|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''18.º'''
+|'''[[San Luis de Quillota|San Luis]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1967|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|[[Concepción (Chile)|Concepción]]
+|-
+|{{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+|[[La Serena]]
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Bianco e Verde.svg}} [[Club de Deportes Temuco|Green Cross-Temuco]]
+|[[Temuco]]
+|-
+|{{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]]
+|[[Talcahuano]]
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-FF0000 White.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]]
+|[[La Calera (Chile)|La Calera]]
+|-
+|{{flagbdr|Bisection vertical White HEX-FF0000.svg}} [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|[[San Felipe (Chile)|San Felipe]]
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Torneo Metropolitano ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile68.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_UNI=[[Unión Española]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=5|empates_AUD=7|perdidos_AUD=2|gf_AUD=26|gc_AUD=23
+|ganados_COL=4|empates_COL=5|perdidos_COL=5|gf_COL=30|gc_COL=25
+|ganados_MAG=2|empates_MAG=5|perdidos_MAG=7|gf_MAG=18|gc_MAG=34
+|ganados_PAL=4|empates_PAL=5|perdidos_PAL=5|gf_PAL=23|gc_PAL=23
+|ganados_SMO=5|empates_SMO=4|perdidos_SMO=5|gf_SMO=28|gc_SMO=38
+|ganados_UNI=5|empates_UNI=3|perdidos_UNI=6|gf_UNI=25|gc_UNI=24
+|ganados_UCA=5|empates_UCA=4|perdidos_UCA=5|gf_UCA=17|gc_UCA=16
+|ganados_UCH=9|empates_UCH=1|perdidos_UCH=4|gf_UCH=34|gc_UCH=18
+
+|orden_equipo= UCH, AUD, UCA, SMO, COL, UNI, PAL, MAG
+
+|encabezado_notas=Clasificación
+|color_N=verde3|texto_N=[[#Torneo Nacional|Torneo Nacional]]
+|color_D=azul2|texto_D=[[#Definición por el quinto lugar|Definición por el quinto lugar]]
+|color_P=rojo2|texto_P=[[#Torneo Promocional|Torneo Promocional]]
+
+|resultado1=N|resultado2=N|resultado3=N|resultado4=N|resultado5=D|resultado6=D|resultado7=D|resultado8=P
+}}
+
+=== Definición por el quinto lugar ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://historiadecolocolo.com/1968-nacional.html Historia de Colo-Colo]
+|puntos_ganado=2
+
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_COL=1|empates_COL=0|perdidos_COL=1|gf_COL=4|gc_COL=3
+|ganados_PAL=1|empates_PAL=1|perdidos_PAL=0|gf_PAL=3|gc_PAL=1
+|ganados_UNI=0|empates_UNI=1|perdidos_UNI=1|gf_UNI=0|gc_UNI=3
+
+|orden_equipo= PAL, COL, UNI
+
+|encabezado_notas=Clasificación
+|color_N=verde3|texto_N=[[#Torneo Nacional|Torneo Nacional]]
+|color_P=rojo2|texto_P=[[#Torneo Promocional|Torneo Promocional]]
+
+|resultado1=N|resultado2=P|resultado3=P
+}}
+
+== Torneo Provincial ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile68.html RSSSF]
+|puntos_ganado=2
+
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+
+|ganados_EVE=6|empates_EVE=5|perdidos_EVE=7|gf_EVE=24|gc_EVE=32
+|ganados_CON=8|empates_CON=7|perdidos_CON=3|gf_CON=23|gc_CON=12
+|ganados_SER=6|empates_SER=5|perdidos_SER=7|gf_SER=14|gc_SER=17
+|ganados_GRE=8|empates_GRE=4|perdidos_GRE=6|gf_GRE=21|gc_GRE=18
+|ganados_HUA=6|empates_HUA=8|perdidos_HUA=4|gf_HUA=28|gc_HUA=14
+|ganados_OHI=5|empates_OHI=3|perdidos_OHI=10|gf_OHI=22|gc_OHI=30
+|ganados_RAN=3|empates_RAN=11|perdidos_RAN=4|gf_RAN=14|gc_RAN=16
+|ganados_SWA=7|empates_SWA=7|perdidos_SWA=4|gf_SWA=23|gc_SWA=15
+|ganados_ULC=6|empates_ULC=5|perdidos_ULC=7|gf_ULC=18|gc_ULC=25
+|ganados_USF=5|empates_USF=5|perdidos_USF=8|gf_USF=24|gc_USF=32
+
+|orden_equipo= CON, SWA, HUA, GRE, RAN, SER, EVE, ULC, USF, OHI
+
+|encabezado_notas=Clasificación
+|color_N=verde3|texto_N=[[#Torneo Nacional|Torneo Nacional]]
+|color_D=azul2|texto_D=[[#Definición por el quinto lugar|Definición por el quinto lugar]]
+|color_P=rojo2|texto_P=[[#Torneo Promocional|Torneo Promocional]]
+
+|resultado1=N|resultado2=N|resultado3=N|resultado4=N|resultado5=D|resultado6=D|resultado7=D|resultado8=D|resultado9=P|resultado10=P
+}}
+
+=== Definición por el quinto lugar ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile68.html RSSSF]
+|puntos_ganado=2
+
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+
+|ganados_EVE=2|empates_EVE=0|perdidos_EVE=1|gf_EVE=8|gc_EVE=3
+|ganados_SER=2|empates_SER=0|perdidos_SER=1|gf_SER=5|gc_SER=3
+|ganados_RAN=2|empates_RAN=0|perdidos_RAN=1|gf_RAN=4|gc_RAN=5
+|ganados_ULC=0|empates_ULC=0|perdidos_ULC=3|gf_ULC=2|gc_ULC=8
+
+|orden_equipo= EVE, SER, RAN, ULC
+
+|encabezado_notas=Clasificación
+|color_N=verde3|texto_N=[[#Torneo Nacional|Torneo Nacional]]
+|color_P=rojo2|texto_P=[[#Torneo Promocional|Torneo Promocional]]
+
+|resultado1=N|resultado2=P|resultado3=P|resultado4=P
+}}
+
+== Torneo Nacional ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile68.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Temuco|Green Cross-Temuco]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+
+|ganados_AUD=5|empates_AUD=5|perdidos_AUD=8|gf_AUD=29|gc_AUD=36
+|ganados_CON=4|empates_CON=6|perdidos_CON=8|gf_CON=21|gc_CON=28
+|ganados_EVE=4|empates_EVE=4|perdidos_EVE=10|gf_EVE=20|gc_EVE=35
+|ganados_GRE=5|empates_GRE=5|perdidos_GRE=8|gf_GRE=20|gc_GRE=26
+|ganados_HUA=7|empates_HUA=3|perdidos_HUA=8|gf_HUA=18|gc_HUA=20
+|ganados_PAL=7|empates_PAL=6|perdidos_PAL=5|gf_PAL=37|gc_PAL=34
+|ganados_SMO=5|empates_SMO=4|perdidos_SMO=9|gf_SMO=32|gc_SMO=46
+|ganados_SWA=11|empates_SWA=3|perdidos_SWA=4|gf_SWA=37|gc_SWA=20
+|ganados_UCA=10|empates_UCA=4|perdidos_UCA=4|gf_UCA=42|gc_UCA=25
+|ganados_UCH=9|empates_UCH=6|perdidos_UCH=3|gf_UCH=31|gc_UCH=17
+
+|orden_equipo= SWA, UCA, UCH, PAL, HUA, AUD, GRE, CON, SMO, EVE
+
+|estado_SWA=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón y [[Copa Libertadores 1969|Copa Libertadores]]
+|color_L=verde3|texto_L=[[#Definición Pre-Libertadores|Definición Pre-Libertadores]]
+
+|resultado1=C|resultado2=L|resultado3=L
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px bisection vertical striped HEX-0B6238 White.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]'''
+|-
+|align=center|'''{{Ord|2.|do}} título'''
+|}
+
+== Torneo Promocional ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile68.html RSSSF]
+|puntos_ganado=2
+
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_UNI=[[Unión Española]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+
+|ganados_COL=9|empates_COL=5|perdidos_COL=0|gf_COL=37|gc_COL=17
+|ganados_SER=3|empates_SER=5|perdidos_SER=6|gf_SER=14|gc_SER=21
+|ganados_MAG=5|empates_MAG=6|perdidos_MAG=3|gf_MAG=29|gc_MAG=25
+|ganados_OHI=3|empates_OHI=3|perdidos_OHI=8|gf_OHI=19|gc_OHI=35
+|ganados_RAN=5|empates_RAN=5|perdidos_RAN=4|gf_RAN=16|gc_RAN=22
+|ganados_UNI=8|empates_UNI=2|perdidos_UNI=4|gf_UNI=32|gc_UNI=25
+|ganados_ULC=4|empates_ULC=4|perdidos_ULC=6|gf_ULC=27|gc_ULC=22
+|ganados_USF=2|empates_USF=4|perdidos_USF=8|gf_USF=18|gc_USF=25
+
+|orden_equipo= COL, UNI, MAG, RAN, ULC, SER, OHI, USF
+
+|encabezado_notas=Clasificación
+|color_A=verde3|texto_A=[[#Serie A|Serie A]]
+|color_B=rojo2|texto_B=[[#Serie B|Serie B]]
+
+|resultado1=A|resultado2=A|resultado3=A|resultado4=A|resultado5=B|resultado6=B|resultado7=B|resultado8=B
+}}
+
+=== Serie A ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile68.html RSSSF]
+|puntos_ganado=2
+
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_COL=5|empates_COL=0|perdidos_COL=1|gf_COL=24|gc_COL=11
+|ganados_MAG=1|empates_MAG=0|perdidos_MAG=5|gf_MAG=7|gc_MAG=22
+|ganados_RAN=1|empates_RAN=1|perdidos_RAN=4|gf_RAN=10|gc_RAN=15
+|ganados_UNI=4|empates_UNI=1|perdidos_UNI=1|gf_UNI=17|gc_UNI=10
+
+|orden_equipo= COL, UNI, RAN, MAG
+}}
+
+=== Serie B ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile68.html RSSSF]
+|puntos_ganado=2
+
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_ULC=[[Club de Deportes Unión La Calera|Unión La Calera]]
+|nombre_USF=[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+
+|ganados_SER=4|empates_SER=0|perdidos_SER=2|gf_SER=13|gc_SER=9
+|ganados_OHI=4|empates_OHI=0|perdidos_OHI=2|gf_OHI=10|gc_OHI=8
+|ganados_ULC=2|empates_ULC=1|perdidos_ULC=3|gf_ULC=13|gc_ULC=12
+|ganados_USF=1|empates_USF=1|perdidos_USF=4|gf_USF=7|gc_USF=14
+
+|orden_equipo= SER, OHI, ULC, USF
+
+|estado_USF=D
+
+|encabezado_notas=Clasificación
+|color_D=rojo1|texto_D=Descenso a [[Segunda División de Chile 1969|Segunda División]]
+
+|resultado4=D
+}}
+
+== Definición Pre-Libertadores ==
+{{AP|Definición Pre-Libertadores (Chile) 1968|l1=Definición Pre-Libertadores 1968}}
+
+{{Partido
+|local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado = 1-0
+|visita = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha = {{fecha|9|1|1969}}
+|estadio = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 33{{esd}}336
+|árbitro = Jorge Cruzat
+|goleslocal = 
+* Livingstone {{gol|40}}
+|golesvisita = 
+|reporte = https://arpa.udp.cl/index.php/la-nacion-10-de-enero-de-1969
+}}
+{{Partido
+|local = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado = 2-1
+|global = 2-2
+|visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha = {{fecha|11|1|1969}}
+|estadio = [[Estadio Nacional Julio Martínez Prádanos|Nacional]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 73{{esd}}720
+|árbitro = Jorge Cruzat
+|goleslocal = 
+* [[Rubén Marcos|Marcos]] {{gol|70}}
+* [[Roberto Hodge|Hodge]] {{gol|75}}
+|golesvisita = 
+* [[Juan Carlos Sarnari|Sarnari]] {{gol|48}}
+|reporte = https://arpa.udp.cl/index.php/la-nacion-12-de-enero-de-1969
+}}
+
+[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] clasificó a la [[Copa Libertadores 1969]] por tener mejor diferencia de goles en el torneo.<ref>{{cita noticia|título=Ganó la "U" 2 por 1, Pero Eso no fue Suficiente|url=https://arpa.udp.cl/index.php/la-nacion-12-de-enero-de-1969|fechaacceso=27 de noviembre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=12 de enero de 1969|página=19}}</ref>
+
+== Estadísticas ==
+=== Goleadores ===
+La tabla de goleadores fue la siguiente:<ref>{{cita web|título=Goleadores Campeonato Nacional 1968|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Goleadores/Goleadores%201968.htm|sitioweb=Solofutbol.cl|fechaacceso=2 de diciembre de 2026}}</ref>
+
+{| class="wikitable"  style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{Bandera|PAR|1954}} [[Eladio Zárate]]
+|[[Unión Española]]
+|align="center" |32
+|-
+|align="center" |2
+|{{Bandera|CHI}} [[Osvaldo Castro]]
+|[[Club de Deportes Unión La Calera|Unión La Calera]]
+|align="center" |31
+|-
+|align="center" |3
+|{{Bandera|ARG|alt}} [[Orlando Garro]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|align="center" |20
+|-
+|rowspan="3" align="center" |4
+|{{Bandera|CHI}} [[Carlos Reinoso]]
+|[[Audax Italiano]]
+|rowspan="3" align="center" |19
+|-
+|{{Bandera|CHI}} [[Carlos Caszely]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|-
+|{{Bandera|CHI}} [[Adolfo Olivares]]
+|[[Club de Deportes Santiago Morning|Santiago Morning]]
+|-
+|align="center" |5
+|{{Bandera|CHI}} [[David Henry]]
+|[[Everton de Viña del Mar|Everton]]
+|align="center" |18
+|-
+|rowspan="2" align="center" |6
+|{{Bandera|BRA|1960}} [[Elson Beyruth]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|rowspan="2" align="center" |17
+|-
+|{{Bandera|CHI}} [[Francisco Valdés Muñoz|Francisco Valdés]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|-
+|rowspan="3" align="center" |7
+|{{Bandera|ARG|alt}} [[Felipe Bracamonte]]
+|[[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|rowspan="3" align="center" |16
+|-
+|{{Bandera|ARG|alt}} [[Néstor Isella]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+|{{Bandera|CHI}} [[Rubén Marcos]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|rowspan="2" align="center" |8
+|{{Bandera|CHI}} [[Luis Aracena]]
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|rowspan="2" align="center" |15
+|-
+|{{Bandera|ARG|alt}} [[Mario Griguol]]
+|[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|-
+|rowspan="2" align="center" |9
+|{{Bandera|CHI}} [[Carlos Villagarcía]]
+|[[Club Deportivo Palestino|Palestino]]
+|rowspan="2" align="center" |14
+|-
+|{{Bandera|CHI}} [[Orlando Ramírez]]
+|[[Club Deportivo Palestino|Palestino]]
+|-
+|rowspan="5" align="center" |10
+|{{Bandera|ARG|alt}} [[Mario Rodríguez Varela|Mario Rodríguez]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|rowspan="5" align="center" |13
+|-
+|{{Bandera|CHI}} Raúl Pérez
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|{{Bandera|ARG|alt}} [[Gilberto Garcette]]
+|[[Club Deportivo Huachipato|Huachipato]]
+|-
+|{{Bandera|CHI}} [[Francisco Galdamez]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|-
+|{{Bandera|ECU|1900}} [[Félix Lasso]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1968|Segunda División 1968]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile68.html RSSSF Chile 1968]
+* [http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201968/Campeonato%201968.html Campeonato 1968]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1967|1967]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1968
+| sucesor = [[Primera División de Chile 1969|1969]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1968]]
+[[Categoría:Temporada 1968 de fútbol en Chile|1]]

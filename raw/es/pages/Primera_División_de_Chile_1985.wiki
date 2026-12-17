@@ -1,0 +1,413 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1985
+|tipo = LIII Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1985
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 11 de mayo de 1985<br>5 de enero de 1986
+|edición = 53.ª
+|inicio =
+|promoción =
+|marca =
+|premio = Copa [[LAN Chile]]
+|recaudación =
+|anterior = [[Primera División de Chile 1984]]
+|actual = Primera División de Chile 1985
+|siguiente = [[Primera División de Chile 1986]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|segundo = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|tercero = [[Archivo:Bianco e Nero.svg|20px]] [[Colo-Colo]]
+|cuarto = [[Archivo:Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|mayor_anotador = {{Bandera|Chile}} [[Ivo Basay]] de [[Deportes Magallanes|Magallanes]] (19 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes = 1.857.794{{harvnp|Marín Méndez|1995|p = 297}} (4.889 por partido)
+|participantes = 20
+|partidos = 380
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 955 (2,51 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:600px_Blu_e_Azzurro.png|20px]] [[Club Deportivo San Marcos de Arica|Deportes Arica]]<br> [[Club Deportivo O'Higgins|O'Higgins]]
+}}
+El '''Campeonato Nacional de [[Primera División de Chile|Primera División]] de 1985''' fue el torneo disputado en la 53.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]].
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 20 equipos, entre los que finalmente se consagró campeón [[Cobreloa]], institución que obtuvo el tercer campeonato de su historia. 
+
+En la parte baja de la tabla de posiciones, descendieron a [[Primera B de Chile|Segunda División]] [[Deportes Arica]] y [[Club Deportivo O'Higgins|O'Higgins]]. Posteriormente, por una reducción de equipos en Primera División, fue descendido [[Unión La Calera]] junto con [[Trasandino de Los Andes]] tras finalizar su participación en la [[Copa Chile 1986|Torneo de Apertura 1986]].
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 7
+|align=center| [[Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Magallanes|Magallanes]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 4
+|align=center| [[Everton de Viña del Mar|Everton]], [[San Luis de Quillota|San Luis]], [[Unión La Calera]],  y [[Unión San Felipe]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 3
+|align=center| [[Club Deportes Concepción|Deportes Concepción]],  [[Club Deportivo Huachipato|Huachipato]] y [[Deportes Naval de Talcahuano|Naval]]
+|-
+|[[Archivo:Flag of Tarapaca, Chile.svg|25x25px|border|link=]] [[Región de Tarapacá|Tarapacá]]
+|align=center| 2
+|align=center| [[San Marcos de Arica|Deportes Arica]] y [[Club de Deportes Iquique|Deportes Iquique]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Atacama, Chile.svg|25x25px|border|link=]] [[Región de Atacama|Atacama]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobresal|Cobresal]]
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Archivo:Flag of Maule, Chile.svg|25x25px|border|link=]] [[Región del Maule|Maule]]
+|align=center| 1
+|align=center| [[Club Social de Deportes Rangers|Rangers]] 
+|-
+|}
+</center>
+
+
+== Tabla de posiciones ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_CLO=[[Cobreloa]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_COL=[[Colo-Colo]]
+|nombre_UES=[[Unión Española]]
+|nombre_CSL=[[Cobresal]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_UCH=[[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_NAV=[[Deportes Naval de Talcahuano|Naval]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_ULC=[[Unión La Calera]]
+|nombre_AUD=[[Audax Italiano]]
+|nombre_IQU=[[Municipal Iquique|Deportes Iquique]]
+|nombre_CON=[[Deportes Concepción]]
+|nombre_USF=[[Unión San Felipe]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_ARI=[[San Marcos de Arica|Deportes Arica]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+
+<!-- Estadísticas -->
+|ganados_CLO=21|empates_CLO=10|perdidos_CLO=7 |gf_CLO=65|gc_CLO=24 <!-- Cobreloa -->
+|ganados_EVE=19|empates_EVE=12|perdidos_EVE=7 |gf_EVE=43|gc_EVE=33 <!-- Everton -->
+|ganados_COL=19|empates_COL=11|perdidos_COL=8 |gf_COL=58|gc_COL=35 <!-- Colo-Colo -->
+|ganados_UES=18|empates_UES=12|perdidos_UES=8 |gf_UES=56|gc_UES=39 <!-- Unión Española -->
+|ganados_CSL=18|empates_CSL=10|perdidos_CSL=10|gf_CSL=66|gc_CSL=40 <!-- Cobresal -->
+|ganados_UCA=17|empates_UCA=11|perdidos_UCA=10|gf_UCA=59|gc_UCA=49 <!-- Universidad Católica -->
+|ganados_PAL=14|empates_PAL=12|perdidos_PAL=12|gf_PAL=66|gc_PAL=56 <!-- Palestino -->
+|ganados_RAN=14|empates_RAN=12|perdidos_RAN=12|gf_RAN=45|gc_RAN=41 <!-- Rangers -->
+|ganados_UCH=15|empates_UCH=9 |perdidos_UCH=14|gf_UCH=55|gc_UCH=55 <!-- Universidad de Chile -->
+|ganados_MAG=15|empates_MAG=9 |perdidos_MAG=14|gf_MAG=53|gc_MAG=58 <!-- Magallanes -->
+|ganados_NAV=12|empates_NAV=14|perdidos_NAV=12|gf_NAV=51|gc_NAV=48 <!-- Naval -->
+|ganados_HUA=12|empates_HUA=12|perdidos_HUA=14|gf_HUA=33|gc_HUA=45 <!-- Huachipato -->
+|ganados_ULC=11|empates_ULC=13|perdidos_ULC=14|gf_ULC=55|gc_ULC=57 <!-- Unión La Calera -->
+|ganados_AUD=12|empates_AUD=10|perdidos_AUD=16|gf_AUD=37|gc_AUD=44 <!-- Audax Italiano -->
+|ganados_IQU=9 |empates_IQU=14|perdidos_IQU=15|gf_IQU=39|gc_IQU=50 <!-- Deportes Iquique -->
+|ganados_CON=10|empates_CON=11|perdidos_CON=17|gf_CON=34|gc_CON=59 <!-- Deportes Concepción -->
+|ganados_USF=8 |empates_USF=14|perdidos_USF=16|gf_USF=30|gc_USF=49 <!-- Unión San Felipe -->
+|ganados_SLU=8 |empates_SLU=12|perdidos_SLU=18|gf_SLU=30|gc_SLU=48 <!-- San Luis -->
+|ganados_ARI=7 |empates_ARI=13|perdidos_ARI=18|gf_ARI=40|gc_ARI=58 <!-- Deportes Arica -->
+|ganados_OHI=5 |empates_OHI=11|perdidos_OHI=22|gf_OHI=40|gc_OHI=67 <!-- O'Higgins -->
+
+<!-- Ubicaciones -->
+|orden_equipo= CLO, EVE, COL, UES, CSL, UCA, PAL, RAN, UCH, MAG, NAV, HUA, ULC, AUD, IQU, CON, USF, SLU, ARI, OHI
+
+<!-- Notas -->
+|estado_CLO=C
+
+<!-- Colores -->
+|color_CHA = #FFD700
+|color_PRE = #ACE1AF
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado2  = PRE
+|resultado4  = PRE
+|resultado6  = PRE
+|resultado8  = PRE
+|resultado19 = REL
+|resultado20 = REL
+
+|nota_RAN= {{small|Clasificado a la Liguilla Pre-Libertadores como ganador del primer tramo del Torneo 1985 (fechas 1 a 10).}}
+|nota_UES= {{small|Clasificado a la Liguilla Pre-Libertadores como ganador del segundo tramo del Torneo 1985 (fechas 11 a 19).}}
+|nota_EVE= {{small|Clasificado a la Liguilla Pre-Libertadores como ganador del tercer tramo del Torneo 1985 (fechas 20 a 29).}}
+|nota_UCA= {{small|Clasificado a la Liguilla Pre-Libertadores como ganador del cuarto tramo del Torneo 1985 (fechas 30 a 38).}}
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFD700|border=white|Campeón.}}
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Liguilla Pre-Libertadores (Chile)|Liguilla Pre-Libertadores]].}}
+{{Leyenda|#F08080|border=white|Desciende a la [[Primera B (Chile)|Segunda División]].}}
+
+== Campeón ==
+{| cellspacing=0 width=100%
+|align=center|<br />
+|-
+|align=center|[[Archivo:COBRELOALOGO2.png|100px]]<br />'''[[Club de Deportes Cobreloa|Cobreloa]]'''<br>'''3º Título'''
+|-
+|}
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores (Chile) 1985}}
+
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left |  '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+||3||2||1||0||5||3||2||'''5'''
+|- align=center
+||'''2'''|| align=left |  '''[[Club Social de Deportes Rangers|Rangers]]'''
+||3||2||0||1||5||3||2||'''4'''
+|- align=center
+||'''3'''|| align=left |  '''[[Everton de Viña del Mar|Everton]]''' 
+||3||1||1||1||5||4||1||'''3'''
+|- align=center
+||'''4'''|| align=left |  '''[[Unión Española]]'''
+||3||0||0||3||2||7||-5||'''0'''
+|}
+
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la [[Copa Libertadores 1986]]
+|}
+
+=== Clasificación a la Copa Libertadores 1986 ===
+Debido al desajuste provocado por la extensión del Campeonato de [[Primera División de Chile 1983|Primera División de 1983]] (finalizó en abril de 1984), se determinó que el campeón y subcampeón del Torneo Oficial de 1984 (que no tuvieron la posibilidad de asistir a la [[Copa Libertadores 1985]]) y el campeón del Torneo Oficial de 1985 se enfrentaran para definir los equipos clasificados a la [[Copa Libertadores 1986]]. Como Universidad Católica se adjudicó tanto el Torneo Oficial de 1984 como la Liguilla Pre-Libertadores 1985, se clasificó directamente, quedando excluido de esta definición. 
+
+;Resultados
+{{partidos|
+local = [[Cobreloa]]|
+resultado = 0:0''' (0:0)|
+visita = [[Cobresal]]|
+fecha = 18 de enero de 1986|
+estadio = [[Estadio Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Víctor Ojeda]] ([[Chile]])|
+asistencia = 7.279|
+goleslocal = |
+golesvisita = |
+reporte = 
+}}{{partidos|
+local = [[Cobresal]]|
+resultado = 2:0 ''' (2:0)|
+visita =  [[Cobreloa]]|
+fecha = 22 de enero de 1986|
+estadio = [[Estadio El Cobre]]|
+ciudad = [[El Salvador]]|
+refe = Mario Lira ([[Chile]])||
+asistencia = 7.844|
+goleslocal = [[Gilberto Reyes (futbolista)|Gilberto Reyes]] {{gol|20|pen.}}<br />[[Rubén Martínez Núñez|Rubén Martínez]] {{gol|39}}|
+golesvisita = |
+reporte = 
+}}
+
+== Goleadores ==
+
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left| {{bandera|CHI}} '''[[Ivo Basay]]''' || Magallanes  || align=center|'''19
+|- 
+|align=left| {{bandera|CHI}} [[Oscar Fabbiani]] ||	Palestino || align=center|18
+|- 
+|align=left| {{bandera|CHI}} [[Mariano Puyol]] || Universidad de Chile || align=center|17
+|- 
+|align=left| {{bandera|URU}} [[Nelson Pedetti]] ||	Cobresal || align=center|15
+|- 
+|align=left| {{bandera|CHI}} [[Pedro Pablo Díaz]] || Everton || align=center|15
+|- 
+|align=left| {{bandera|CHI}} [[Ricardo Flores (futbolista)|Ricardo Flores]] || Naval || align=center|15
+|- 
+|align=left| {{bandera|CHI}} [[Alfredo Núñez Mendoza|Alfredo Nuñez]] || Palestino || align=center|15
+|- 
+|align=left| {{bandera|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]] || Cobresal || align=center|14
+|- 
+|align=left| {{bandera|CHI}} [[Héctor Román]] || Unión La Calera || align=center|14
+|- 
+|align=left| {{bandera|CHI}} [[Juan Covarrubias]] || Cobreloa || align=center|13
+|- 
+|align=left| {{bandera|CHI}} [[Juvenal Vargas]] ||	Universidad Católica || align=center|13
+|- 
+|align=left| {{bandera|CHI}} [[Ramón Pérez Araya|Ramón Pérez]] || Unión Española || align=center|13
+|- 
+|align=left| {{bandera|CHI}} [[Juan Carlos Letelier]] || Cobreloa || align=center|12
+|- 
+|align=left| {{bandera|CHI}} [[Óscar Arriaza]] || Cobreloa || align=center|12
+|- 
+|align=left| {{bandera|CHI}} [[Aníbal González Espinoza|Aníbal González]] || O'Higgins || align=center|12
+|- 
+|align=left| {{bandera|BRA}} [[Ned Barbosa]] || Deportes Concepción || align=center|11
+|- 
+|align=left| {{bandera|CHI}} [[Luis Valenzuela Venegas|Luis Valenzuela]] || Unión La Calera || align=center|11
+|-
+|align=left| {{bandera|CHI}} [[Sergio Salgado]] || Cobresal || align=center|10
+|- 
+|align=left| {{bandera|CHI}} [[Leonidas Burgos]] || O'Higgins || align=center|10
+|- 
+|align=left| {{bandera|CHI}} [[Ángel Bustos]] || Unión La Calera || align=center|10
+|}
+
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=100|Goles
+!width=200|Partido
+|-
+|{{fecha|2|6|1985}}
+|{{bandera|tamaño=15px|BRA}} [[Severino Vasconcelos]]
+|3
+|align=left|'''Colo-Colo''' vs. Deportes Arica
+|-
+|{{fecha|26|6|1985}}
+|{{Bandera|tamaño=15px|CHI}} [[Ivo Basay]]
+|4
+|align=left|'''Magallanes''' vs. O'Higgins
+|-
+|{{fecha|26|6|1985}}
+|{{Bandera|tamaño=15px|CHI}} [[Mariano Puyol]]
+|3
+|align=left|Deportes Arica vs. '''Universidad de Chile'''
+|-
+|{{fecha|7|7|1985}}
+|{{bandera|tamaño=15px|CHI}} [[Jorge Muñoz Luna|Jorge Muñoz]]
+|3
+|align=left|'''Huachipato''' vs. Deportes Iquique
+|-
+|{{fecha|7|7|1985}}
+|{{bandera|tamaño=15px|CHI}} [[Jorge Muñoz Luna|Jorge Muñoz]]
+|3
+|align=left|'''Huachipato''' vs. Deportes Iquique
+|-
+|{{fecha|14|7|1985}}
+|{{bandera|tamaño=15px|CHI}} [[Pedro Pablo Díaz]]
+|3
+|align=left|'''Everton''' vs. Unión San Felipe
+|-
+|{{fecha|4|8|1985}}
+|{{bandera|tamaño=15px|CHI}} Héctor Román
+|4
+|align=left|Magallanes vs. '''Unión La Calera'''
+|-
+|{{fecha|15|8|1985}}
+|{{bandera|tamaño=15px|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]]
+|3
+|align=left|'''Cobresal''' vs. Universidad Católica
+|-
+|{{fecha|25|8|1985}}
+|{{bandera|tamaño=15px|URU}} [[Nelson Pedetti]]
+|3
+|align=left|'''Cobresal''' vs. Unión La Calera
+|-
+|{{fecha|6|10|1985}}
+|{{bandera|tamaño=15px|CHI}} [[Héctor Francino]]
+|3
+|align=left|'''Deportes Iquique''' vs. Unión La Calera
+|-
+|{{fecha|3|11|1985}}
+|{{bandera|tamaño=15px|CHI}} [[Juan Covarrubias]]
+|3
+|align=left|'''Cobreloa''' vs. Deportes Iquique
+|-
+|{{fecha|17|11|1985}}
+|{{bandera|tamaño=15px|CHI}} [[Óscar Fabbiani]]
+|3
+|align=left|'''Palestino''' vs. Audax Italiano
+|-
+|{{fecha|4|12|1985}}
+|{{Bandera|tamaño=15px|CHI}} [[Mariano Puyol]]
+|3
+|align=left|'''Universidad de Chile''' vs. Cobresal
+|-
+|{{fecha|15|12|1985}}
+|{{bandera|tamaño=15px|CHI}} [[Julio Osorio]]
+|3
+|align=left|'''Palestino''' vs. Deportes Arica
+|-
+|{{fecha|22|12|1985}}
+|{{Bandera|tamaño=15px|CHI}} [[Ivo Basay]]
+|4
+|align=left|'''Magallanes''' vs. Rangers
+|-
+|{{fecha|4|1|1986}}
+|{{Bandera|tamaño=15px|CHI}} [[Ivo Basay]]
+|3
+|align=left|'''Magallanes''' vs. Huachipato
+|}
+
+== Véase también ==
+* [[Copa Polla Gol 1985]]
+* [[Segunda División de Chile 1985]]
+* [[Tercera División de Chile 1985]]
+
+== Bibliografía ==
+* {{cita libro | apellido = Marín Méndez | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tablesc/chilehist.html Chile - Final Tables]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1984]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1985
+| sucesor = [[Primera División de Chile 1986]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1985]]
+[[Categoría:Temporada 1985 de fútbol en Chile|1ra. división]]

@@ -1,0 +1,1275 @@
+{{Infobox football league season
+|name = [[Primera División de Chile|Primera División]]
+|season = 2009
+|champions = Apertura: [[C.F. Universidad de Chile|Universidad de Chile]]<br>Clausura: [[Colo-Colo]]
+|relegated = [[Curicó Unido]]<br>[[Club Social de Deportes Rangers|Rangers]]<br>[[Municipal Iquique]]
+|matches = 334
+|goals = 971
+|continental_cup1 = [[2010 Copa Libertadores|Copa Libertadores]]
+|continental_cup1_qualifiers = [[C.F. Universidad de Chile|Universidad de Chile]]<br>[[Colo-Colo]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]]
+|continental_cup2 = [[2009 Copa Sudamericana|Copa Sudamericana]]
+|continental_cup2_qualifiers = [[Unión Española]]<br>[[C.F. Universidad de Chile|Universidad de Chile]]
+|top_goalscorer = Apertura: [[Esteban Paredes]] (17 goals)<br>Clausura: [[Diego Rivarola]] (13 goals)<br>Season: [[Esteban Paredes]] (25 goals)
+|biggest_home_win = <!-- complete at the end of the season. -->
+|biggest_away_win = <!-- complete at the end of the season. -->
+|highest_scoring = <!-- complete at the end of the season. -->
+|prev_season = [[2008 Primera División of Chile|2008]]
+|next_season = [[2010 Primera División of Chile|2010]]
+}}
+
+The '''2009 [[Primera División de Chile|Primera División del Fútbol Profesional Chileno]] season''' was the 78th season of top-flight football in [[Chile]]. The season was composed of two championships: the [[#Torneo Apertura|Torneo Apertura]] & [[#Torneo Clausura|Torneo Clasura]].
+
+==Format changes==
+The format for 2009 remains largely the same as [[Primera División Chilena 2008|2008]], except for the advancement to the Playoff Stages. Groups will no longer be used to determine who advance to the next stage. Instead, the top-eight teams in Classification Stage will advance.
+
+===International qualification changes===
+Qualification to the [[Copa Libertadores]] remains the same, as well as qualification to the Chile 1 spot in the [[Copa Sudamericana]]. The Chile 2 spot will be contested between the second-best team in the first stage and the 2008-09 Copa Chile winner. The winner of the single match will qualify to the [[2009 Copa Sudamericana]].
+
+==Team information==
+The number of teams were reduced starting with this season from 20 to 18. [[Club de Deportes Antofagasta|Antofagasta]], [[Provincial Osorno|Osorno]], [[Deportes Melipilla|Melipilla]], and [[Deportes Concepción (Chile)|Deportes Concepción]] were relegated last season to the Primera B. They were replaced by [[Municipal Iquique]] and [[Curicó Unido]].
+
+{{Location map+ |Chile |float=right |width=225 |caption=Locations of the '''2009 Primera División''' teams |places=
+{{Location map~ |Chile |lat=-22.460326 |long=-68.920642 |label=[[Cobreloa]] |position=right }}
+{{Location map~ |Chile |lat=-26.251908 |long=-69.628705 |label=[[Cobresal]] |position=right }}
+{{Location map~ |Chile |lat=-34.974335 |long=-71.230646 |label=[[Curicó Unido]] |position=right }}
+{{Location map~ |Chile |lat=-33.014354 |long=-71.535237 |label=[[Everton de Viña del Mar|Everton]] |position=left }}
+{{Location map~ |Chile |lat=-36.755156 |long=-73.107690 |label=[[Huachipato]] |position=left }}
+{{Location map~ |Chile |lat=-29.911322 |long=-71.251977 |label=[[Deportes La Serena|La Serena]] |position=left }}
+{{Location map~ |Chile |lat=-20.242378 |long=-70.133122 |label=[[Municipal&nbsp;Iquique]] |position=bottom }}
+{{Location map~ |Chile |lat=-36.618085 |long=-72.107474 |label=[[Ñublense]] |position=right }}
+{{Location map~ |Chile |lat=-34.177844 |long=-70.737497 |label=[[Club Deportivo O'Higgins|O'Higgins]] |position=left }}
+{{Location map~ |Chile |lat=-35.419797 |long=-71.674061 |label=[[Club Social de Deportes Rangers|Rangers]] |position=left }}
+{{Location map~ |Chile |lat=-36.815379 |long=-73.023438 |label=[[Club Deportivo Universidad de Concepción|Universidad&nbsp;de&nbsp;Concepción]] |position=bottom }}
+{{Location map~ |Chile |lat=-33.425356 |long=-70.566461 |label=Santiago |position=right }}
+<div style="position: absolute;left:1px;bottom:40px;font-size: smaller;">'''Santiago teams:'''<br>[[Audax Italiano]]<br>[[Colo-Colo]]<br>[[Club Deportivo Palestino|Palestino]]<br>[[Santiago Morning]]<br>[[Unión Española]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]]<br>[[C.F. Universidad de Chile|Universidad de Chile]]</div>
+}}
+{| class="wikitable sortable"
+! Team
+! Current manager
+! City
+! Stadium
+|-
+|[[Audax Italiano]] || {{flagicon|ARG}} [[Pablo Marini]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Florida|Municipal de La Florida]]
+|-
+|[[Cobreloa]] || {{flagicon|CHI}} [[:es:Raúl Toro Fuenzalida|Raúl Toro]] || [[Calama, Chile|Calama]] || [[Estadio Municipal de Calama|Municipal de Calama]]
+|-
+|[[Club Deportes Cobresal|Cobresal]] || {{flagicon|CHI}} [[José Cantillana]] || [[El Salvador, Chile|El Salvador]] || [[Estadio El Cobre|El Cobre]]
+|-
+|[[Colo-Colo]] || {{flagicon|ARG}} [[Hugo Tocalli]] || [[Santiago, Chile|Santiago]] || [[Estadio Monumental David Arellano|Monumental]]
+|-
+|[[Curicó Unido]] || {{flagicon|CHI}} [[Luis Marcoleta]] || [[Curicó]] || [[Estadio La Granja|La Granja]]
+|-
+|[[Everton de Viña del Mar|Everton]] || {{flagicon|URU}}/{{flagicon|CHI}} [[Nelson Acosta]] || [[Viña del Mar]] || [[Estadio Sausalito|Sausalito]]
+|-
+|[[Club Deportivo Huachipato|Huachipato]] || {{flagicon|CHI}} [[Pedro García Barros|Pedro García]] || [[Talcahuano]] || [[Estadio CAP|CAP]]
+|-
+|[[Deportes La Serena|La Serena]] || {{flagicon|CHI}} [[Víctor Hugo Castañeda]] || [[La Serena (Chile)|La Serena]] || [[Estadio La Portada|La Portada]]
+|-
+|[[Municipal Iquique]] || {{flagicon|CHI}} [[Gustavo Huerta]] || [[Iquique]] || [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|-
+|[[Ñublense]] || {{flagicon|CHI}} [[Ricardo Toro]] || [[Chillán]] || [[Estadio Municipal Nelson Oyarzún Arenas|Municipal Nelson Oyarzún Arenas]]
+|-
+|[[Club Deportivo O'Higgins|O'Higgins]] || {{flagicon|CHI}} [[Gerardo Silva (Chilean football manager)|Gerardo Silva]] || [[Rancagua]] || [[Estadio El Teniente|El Teniente]]
+|-
+|[[Club Deportivo Palestino|Palestino]] || {{flagicon|CHI}} [[Jorge Aravena]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]
+|- 
+|[[Club Social de Deportes Rangers|Rangers]] || {{flagicon|CHI}} [[Oscar del Solar]] || [[Talca]] || [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|-
+|[[Santiago Morning]] || {{flagicon|ARG}} [[Juan Antonio Pizzi]] || [[Santiago, Chile|Santiago]] || [[Estadio Municipal de La Pintana|Municipal de La Pintana]]
+|-
+|[[Unión Española]] || {{flagicon|URU}} [[Rubén Israel]] || [[Santiago, Chile|Santiago]] || [[Estadio Santa Laura|Santa Laura]]
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || {{flagicon|CHI}} [[Marco Antonio Figueroa]] || [[Santiago, Chile|Santiago]] || [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|-
+|[[C.F. Universidad de Chile|Universidad de Chile]] || {{flagicon|ARG}} [[José Basualdo]] || [[Santiago, Chile|Santiago]] || [[Estadio Nacional de Chile|Nacional]]
+|-
+|[[Club Deportivo Universidad de Concepción|Universidad de Concepción]] || {{flagicon|CHI}} [[Jorge Pellicer]] || [[Concepción, Chile|Concepción]] || [[Estadio Municipal de Concepción|Municipal de Concepción]]
+|}
+{{clear}}
+
+==Torneo Apertura==
+The Torneo Apertura, officially the Campeonato Nacional de Apertura de Primera División de Fútbol Profesional ({{langx|en|Apertura National Championship of the First Division of Professional Football}}), was the first tournament of the season. It began on January 31 and ended on June 28.
+===Classification stage===
+====Standings====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team4=SAM|name_SAM=[[Santiago Morning]]
+|team5=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team6=MIQ|name_MIQ=[[Municipal Iquique]]
+|team7=AUD|name_AUD=[[Audax Italiano]]
+|team8=O'HI|name_O'HI=[[O'Higgins F.C.|O'Higgins]]
+|team9=HUA|name_HUA=[[Huachipato]]
+|team10=CLA|name_CLA=[[Cobreloa]]
+|team11=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team12=ÑUB|name_ÑUB=[[Ñublense]]
+|team13=COL|name_COL=[[Colo-Colo]]
+|team14=CUR|name_CUR=[[Curicó Unido]]
+|team15=CSL|name_CSL=[[Cobresal]]
+|team16=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team17=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team18=SER|name_SER=[[Deportes La Serena]]
+|win_UES=12|draw_UES=2|loss_UES=3|gf_UES=38|ga_UES=17
+|win_UCH=9|draw_UCH=4|loss_UCH=4|gf_UCH=33|ga_UCH=21
+|win_EVE=7|draw_EVE=7|loss_EVE=3|gf_EVE=24|ga_EVE=17
+|win_SAM=8|draw_SAM=3|loss_SAM=6|gf_SAM=41|ga_SAM=29
+|win_UCA=8|draw_UCA=3|loss_UCA=6|gf_UCA=26|ga_UCA=18
+|win_MIQ=7|draw_MIQ=5|loss_MIQ=5|gf_MIQ=27|ga_MIQ=23
+|win_AUD=7|draw_AUD=4|loss_AUD=6|gf_AUD=25|ga_AUD=20
+|win_O'HI=7|draw_O'HI=4|loss_O'HI=6|gf_O'HI=25|ga_O'HI=26
+|win_HUA=7|draw_HUA=4|loss_HUA=6|gf_HUA=26|ga_HUA=29
+|win_CLA=7|draw_CLA=3|loss_CLA=7|gf_CLA=24|ga_CLA=25
+|win_UCO=6|draw_UCO=5|loss_UCO=6|gf_UCO=24|ga_UCO=25
+|win_ÑUB=5|draw_ÑUB=5|loss_ÑUB=7|gf_ÑUB=16|ga_ÑUB=23
+|win_COL=5|draw_COL=4|loss_COL=8|gf_COL=28|ga_COL=28
+|win_CUR=5|draw_CUR=4|loss_CUR=8|gf_CUR=24|ga_CUR=28
+|win_CSL=4|draw_CSL=7|loss_CSL=6|gf_CSL=23|ga_CSL=34
+|win_PAL=5|draw_PAL=2|loss_PAL=10|gf_PAL=18|ga_PAL=37
+|win_RAN=3|draw_RAN=5|loss_RAN=9|gf_RAN=20|ga_RAN=28
+|win_SER=3|draw_SER=5|loss_SER=9|gf_SER=19|ga_SER=32
+
+|col_CSFS=#D0F0C0|text_CSFS=[[2009 Copa Sudamericana First Stage]]
+|result1=CSFS
+|col_CSPR=#CCFFCC|text_CSPR=[[2009 Copa Sudamericana|2009 Copa Sudamericana playoffs]]
+|result2=CSPR
+|col_PS=#E8FFD8|text_PS=[[#Playoff Stage|Playoffs]]
+|result3=PS|result4=PS|result5=PS|result6=PS|result7=PS|result8=PS
+|class_rules=1st points; 2nd wins; 3rd goal difference; 4th goals scored; 5th away goals 
+|update=May 21, 2009 
+|source=[https://www.rsssf.org/tablesc/chile09.html RSSSF]
+}}</onlyinclude>
+
+====Results====
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=CLA|team3=CSL|team4=COL|team5=CUR
+|team6=EVE|team7=HUA|team8=SER|team9=MIQ|team10=ÑUB
+|team11=O'HI|team12=PAL|team13=RAN|team14=SAM|team15=UES
+|team16=UCA|team17=UCH|team18=UCO
+
+|name_AUD=[[Audax Italiano]]
+|match_AUD_CLA=0–0
+|match_AUD_CSL=null
+|match_AUD_COL=2–1
+|match_AUD_CUR=null
+|match_AUD_EVE=0–1
+|match_AUD_HUA=2–0
+|match_AUD_SER=1–2
+|match_AUD_MIQ=null
+|match_AUD_ÑUB=null
+|match_AUD_O'HI=null
+|match_AUD_PAL=null
+|match_AUD_RAN=null
+|match_AUD_SAM=1–1
+|match_AUD_UES=2–2
+|match_AUD_UCA=null
+|match_AUD_UCH=1–2
+|match_AUD_UCO=null
+
+|name_CLA=[[Cobreloa]]
+|match_CLA_AUD=null
+|match_CLA_CSL=null
+|match_CLA_COL=2–0
+|match_CLA_CUR=null
+|match_CLA_EVE=1–0
+|match_CLA_HUA=null
+|match_CLA_SER=1–1
+|match_CLA_MIQ=0–2
+|match_CLA_ÑUB=3–0
+|match_CLA_O'HI=null
+|match_CLA_PAL=4–0
+|match_CLA_RAN=null
+|match_CLA_SAM=null
+|match_CLA_UES=2–1
+|match_CLA_UCA=null
+|match_CLA_UCH=null
+|match_CLA_UCO=2–0
+
+|name_CSL=[[Cobresal]]
+|match_CSL_AUD=1–0
+|match_CSL_CLA=1–4
+|match_CSL_COL=null
+|match_CSL_CUR=1–0
+|match_CSL_EVE=null
+|match_CSL_HUA=0–0
+|match_CSL_SER=2–2
+|match_CSL_MIQ=2–5
+|match_CSL_ÑUB=null
+|match_CSL_O'HI=1–1
+|match_CSL_PAL=null
+|match_CSL_RAN=null
+|match_CSL_SAM=null
+|match_CSL_UES=1–3
+|match_CSL_UCA=null
+|match_CSL_UCH=3–2
+|match_CSL_UCO=null
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=null
+|match_COL_CLA=null
+|match_COL_CSL=5–2
+|match_COL_CUR=null
+|match_COL_EVE=1–1
+|match_COL_HUA=2–2
+|match_COL_SER=null
+|match_COL_MIQ=1–2
+|match_COL_ÑUB=null
+|match_COL_O'HI=1–1
+|match_COL_PAL=null
+|match_COL_RAN=null
+|match_COL_SAM=4–2
+|match_COL_UES=null
+|match_COL_UCA=0–1
+|match_COL_UCH=null
+|match_COL_UCO=2–0
+
+|name_CUR=[[Curicó Unido]]
+|match_CUR_AUD=1–4
+|match_CUR_CLA=2–0
+|match_CUR_CSL=null
+|match_CUR_COL=2–2
+|match_CUR_EVE=null
+|match_CUR_HUA=null
+|match_CUR_SER=1–1
+|match_CUR_MIQ=null
+|match_CUR_ÑUB=null
+|match_CUR_O'HI=null
+|match_CUR_PAL=null
+|match_CUR_RAN=2–1
+|match_CUR_SAM=null
+|match_CUR_UES=1–3
+|match_CUR_UCA=3–2
+|match_CUR_UCH=1–3
+|match_CUR_UCO=0–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=null
+|match_EVE_CLA=null
+|match_EVE_CSL=1–1
+|match_EVE_COL=null
+|match_EVE_CUR=3–2
+|match_EVE_HUA=5–1
+|match_EVE_SER=null
+|match_EVE_MIQ=1–0
+|match_EVE_ÑUB=null
+|match_EVE_O'HI=null
+|match_EVE_PAL=1–1
+|match_EVE_RAN=3–2
+|match_EVE_SAM=1–3
+|match_EVE_UES=0–1
+|match_EVE_UCA=null
+|match_EVE_UCH=1–1
+|match_EVE_UCO=null
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=null
+|match_HUA_CLA=3–2
+|match_HUA_CSL=null
+|match_HUA_COL=null
+|match_HUA_CUR=0–0
+|match_HUA_EVE=null
+|match_HUA_SER=null
+|match_HUA_MIQ=3–1
+|match_HUA_ÑUB=3–1
+|match_HUA_O'HI=3–0
+|match_HUA_PAL=4–1
+|match_HUA_RAN=null
+|match_HUA_SAM=null
+|match_HUA_UES=null
+|match_HUA_UCA=2–0
+|match_HUA_UCH=null
+|match_HUA_UCO=0–1
+
+|name_SER=[[Deportes La Serena|La Serena]]
+|match_SER_AUD=null
+|match_SER_CLA=null
+|match_SER_CSL=null
+|match_SER_COL=0–3
+|match_SER_CUR=null
+|match_SER_EVE=1–3
+|match_SER_HUA=3–1
+|match_SER_MIQ=null
+|match_SER_ÑUB=3–0
+|match_SER_O'HI=1–2
+|match_SER_PAL=0–3
+|match_SER_RAN=null
+|match_SER_SAM=1–4
+|match_SER_UES=0–3
+|match_SER_UCA=1–2
+|match_SER_UCH=null
+|match_SER_UCO=null
+
+|name_MIQ=[[Municipal Iquique]]
+|match_MIQ_AUD=3–3
+|match_MIQ_CLA=null
+|match_MIQ_CSL=null
+|match_MIQ_COL=null
+|match_MIQ_CUR=1–0
+|match_MIQ_EVE=null
+|match_MIQ_HUA=null
+|match_MIQ_SER=2–0
+|match_MIQ_ÑUB=null
+|match_MIQ_O'HI=3–1
+|match_MIQ_PAL=3–0
+|match_MIQ_RAN=1–1
+|match_MIQ_SAM=2–2
+|match_MIQ_UES=null
+|match_MIQ_UCA=0–4
+|match_MIQ_UCH=null
+|match_MIQ_UCO=1–1
+
+|name_ÑUB=[[Ñublense]]
+|match_ÑUB_AUD=2–1
+|match_ÑUB_CLA=null
+|match_ÑUB_CSL=1–1
+|match_ÑUB_COL=2–0
+|match_ÑUB_CUR=1–1
+|match_ÑUB_EVE=1–1
+|match_ÑUB_HUA=null
+|match_ÑUB_SER=null
+|match_ÑUB_MIQ=2–1
+|match_ÑUB_O'HI=null
+|match_ÑUB_PAL=null
+|match_ÑUB_RAN=1–1
+|match_ÑUB_SAM=2–1
+|match_ÑUB_UES=null
+|match_ÑUB_UCA=null
+|match_ÑUB_UCH=null
+|match_ÑUB_UCO=2–3
+
+|name_O'HI=[[O'Higgins F.C.|O'Higgins]]
+|match_O'HI_AUD=1–2
+|match_O'HI_CLA=1–1
+|match_O'HI_CSL=null
+|match_O'HI_COL=null
+|match_O'HI_CUR=5–3
+|match_O'HI_EVE=0–1
+|match_O'HI_HUA=null
+|match_O'HI_SER=null
+|match_O'HI_MIQ=null
+|match_O'HI_ÑUB=1–1
+|match_O'HI_PAL=null
+|match_O'HI_RAN=1–0
+|match_O'HI_SAM=3–2
+|match_O'HI_UES=null
+|match_O'HI_UCA=3–1
+|match_O'HI_UCH=null
+|match_O'HI_UCO=null
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=0–2
+|match_PAL_CLA=null
+|match_PAL_CSL=2–0
+|match_PAL_COL=1–0
+|match_PAL_CUR=0–4
+|match_PAL_EVE=null
+|match_PAL_HUA=null
+|match_PAL_SER=null
+|match_PAL_MIQ=null
+|match_PAL_ÑUB=1–1
+|match_PAL_O'HI=1–2
+|match_PAL_RAN=1–0
+|match_PAL_SAM=null
+|match_PAL_UES=null
+|match_PAL_UCA=null
+|match_PAL_UCH=null
+|match_PAL_UCO=4–2
+
+|name_RAN=[[C.S.D. Rangers|Rangers]]
+|match_RAN_AUD=0–1
+|match_RAN_CLA=4–1
+|match_RAN_CSL=1–2
+|match_RAN_COL=2–1
+|match_RAN_CUR=null
+|match_RAN_EVE=null
+|match_RAN_HUA=1–1
+|match_RAN_SER=1–1
+|match_RAN_MIQ=null
+|match_RAN_ÑUB=null
+|match_RAN_O'HI=null
+|match_RAN_PAL=null
+|match_RAN_SAM=null
+|match_RAN_UES=1–3
+|match_RAN_UCA=2–1
+|match_RAN_UCH=0–4
+|match_RAN_UCO=null
+
+|name_SAM=[[Santiago Morning]]
+|match_SAM_AUD=null
+|match_SAM_CLA=2–0
+|match_SAM_CSL=3–3
+|match_SAM_COL=null
+|match_SAM_CUR=0–1
+|match_SAM_EVE=null
+|match_SAM_HUA=5–0
+|match_SAM_SER=null
+|match_SAM_MIQ=null
+|match_SAM_ÑUB=null
+|match_SAM_O'HI=null
+|match_SAM_PAL=5–1
+|match_SAM_RAN=2–1
+|match_SAM_UES=1–3
+|match_SAM_UCA=0–1
+|match_SAM_UCH=null
+|match_SAM_UCO=5–4
+
+|name_UES=[[Unión Española]]
+|match_UES_AUD=null
+|match_UES_CLA=null
+|match_UES_CSL=null
+|match_UES_COL=5–2
+|match_UES_CUR=null
+|match_UES_EVE=null
+|match_UES_HUA=4–0
+|match_UES_SER=null
+|match_UES_MIQ=2–0
+|match_UES_ÑUB=1–2
+|match_UES_O'HI=2–1
+|match_UES_PAL=2–1
+|match_UES_RAN=null
+|match_UES_SAM=null
+|match_UES_UCA=null
+|match_UES_UCH=0–1
+|match_UES_UCO=2–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|match_UCA_AUD=0–2
+|match_UCA_CLA=4–0
+|match_UCA_CSL=1–1
+|match_UCA_COL=null
+|match_UCA_CUR=null
+|match_UCA_EVE=1–1
+|match_UCA_HUA=null
+|match_UCA_SER=null
+|match_UCA_MIQ=null
+|match_UCA_ÑUB=1–0
+|match_UCA_O'HI=null
+|match_UCA_PAL=4–1
+|match_UCA_RAN=null
+|match_UCA_SAM=null
+|match_UCA_UES=1–1
+|match_UCA_UCH=0–1
+|match_UCA_UCO=null
+
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|match_UCH_AUD=null
+|match_UCH_CLA=4–1
+|match_UCH_CSL=null
+|match_UCH_COL=[[Chilean football derby|1–3]]
+|match_UCH_CUR=null
+|match_UCH_EVE=null
+|match_UCH_HUA=1–3
+|match_UCH_SER=3–2
+|match_UCH_MIQ=0–0
+|match_UCH_ÑUB=3–0
+|match_UCH_O'HI=2–2
+|match_UCH_PAL=3–0
+|match_UCH_RAN=null
+|match_UCH_SAM=1–3
+|match_UCH_UES=null
+|match_UCH_UCA=null
+|match_UCH_UCO=null
+
+|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|match_UCO_AUD=3–1
+|match_UCO_CLA=null
+|match_UCO_CSL=3–1
+|match_UCO_COL=null
+|match_UCO_CUR=null
+|match_UCO_EVE=0–0
+|match_UCO_HUA=null
+|match_UCO_SER=0–0
+|match_UCO_MIQ=null
+|match_UCO_ÑUB=null
+|match_UCO_O'HI=2–0
+|match_UCO_PAL=null
+|match_UCO_RAN=2–2
+|match_UCO_SAM=null
+|match_UCO_UES=null
+|match_UCO_UCA=0–2
+|match_UCO_UCH=1–1
+
+|update=May 21, 2009 
+|source=[https://www.rsssf.org/tablesc/chile09.html RSSSF] 
+}}
+===Playoff stage===
+{{8TeamBracket-2Leg
+| RD1=Quarterfinals
+| RD2=Semifinals
+| RD3=Final
+| RD1-seed1=1
+| RD1-team1='''[[Unión Española]]'''
+| RD1-score1-1=1
+| RD1-score1-2=6
+| RD1-score1-agg='''7'''
+| RD1-seed2=8
+| RD1-team2=[[O'Higgins F.C.|O'Higgins]]
+| RD1-score2-1=1
+| RD1-score2-2=1
+| RD1-score2-agg='''2'''
+| RD1-seed3=4
+| RD1-team3=[[Santiago Morning]]
+| RD1-score3-1=0
+| RD1-score3-2=1
+| RD1-score3-agg='''1'''
+| RD1-seed4=5
+| RD1-team4='''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+| RD1-score4-1=4
+| RD1-score4-2=4
+| RD1-score4-agg='''8'''
+| RD1-seed5=3
+| RD1-team5='''[[Everton de Viña del Mar|Everton]]'''
+| RD1-score5-1=2
+| RD1-score5-2=2
+| RD1-score5-agg='''4'''
+| RD1-seed6=6
+| RD1-team6=[[Municipal Iquique]]
+| RD1-score6-1=2
+| RD1-score6-2=1
+| RD1-score6-agg='''3'''
+| RD1-seed7=2
+| RD1-team7='''[[Club Universidad de Chile|Universidad de Chile]]'''
+| RD1-score7-1=4
+| RD1-score7-2=2
+| RD1-score7-agg='''6'''
+| RD1-seed8=7
+| RD1-team8=[[Audax Italiano]]
+| RD1-score8-1=1
+| RD1-score8-2=4
+| RD1-score8-agg='''5'''
+| RD2-seed1=1
+| RD2-team1='''[[Unión Española]]'''
+| RD2-score1-1=0
+| RD2-score1-2=0
+| RD2-score1-agg=0 '''(4)'''
+| RD2-seed2=5
+| RD2-team2=[[Club Deportivo Universidad Católica|Universidad Católica]]
+| RD2-score2-1=0
+| RD2-score2-2=0
+| RD2-score2-agg=0 '''(2)'''
+| RD2-seed3=3
+| RD2-team3=[[Everton de Viña del Mar|Everton]]
+| RD2-score3-1=1
+| RD2-score3-2=1
+| RD2-score3-agg='''2'''
+| RD2-seed4=2
+| RD2-team4='''[[Club Universidad de Chile|Universidad de Chile]]'''
+| RD2-score4-1=0
+| RD2-score4-2=3
+| RD2-score4-agg='''3'''
+| RD3-seed1=1
+| RD3-team1=[[Unión Española]]
+| RD3-score1-1=1
+| RD3-score1-2=0
+| RD3-score1-agg='''1'''
+| RD3-seed2=2
+| RD3-team2='''[[Club Universidad de Chile|Universidad de Chile]]'''
+| RD3-score2-1=1
+| RD3-score2-2=1
+| RD3-score2-agg='''2'''
+}}
+<small>Updated as of games played on July 7, 2009.</small>
+
+{{winners||Primera Division<br />2009 Apertura champion|[[File:UdeChileLogo.png|70px|Universidad de Chile]]<br>[[C.F. Universidad de Chile|Universidad de Chile]]|13th}}
+
+Universidad de Chile qualified to the [[2010 Copa Libertadores#Second stage|2010 Copa Libertadores Second Stage]].
+===Top goalscorers===
+{| class="wikitable" border="1"
+|-
+! Pos
+! Player
+! Club
+! Goals
+|-
+|align="center"| 1
+| {{flagicon|CHI}} [[Esteban Paredes]]
+| [[Santiago Morning]]
+|align="center"| 17
+|-
+|rowspan="2" align="center"| 2
+| {{flagicon|ARG}} [[Gustavo Canales]]
+| [[Unión Española]]
+|align="center"| 13
+|-
+| {{flagicon|ARG}} [[Rubén Darío Gigena|Rubén Gigena]]
+| [[Audax Italiano]]
+|align="center"| 13
+|-
+|rowspan="2" align="center"| 4
+| {{flagicon|ARG}} [[Lucas Barrios]]
+| [[Colo-Colo]]
+|align="center"| 11
+|-
+| {{flagicon|URU}} [[Juan Manuel Olivera]]
+| [[Club Universidad de Chile|Universidad de Chile]]
+|align="center"| 11
+|-
+|align="center"| 6
+| {{flagicon|CHI}} [[Mario Aravena]]
+| [[Unión Española]]
+|align="center"| 10
+|-
+|rowspan="5" align="center"| 7
+| {{flagicon|CHI}} [[Milovan Mirosevic]]
+| [[Club Deportivo Universidad Católica|Universidad Católica]]
+|align="center"| 9
+|-
+| {{flagicon|CHI}} [[Leonardo Monje]]
+| [[Huachipato]]
+|align="center"| 9
+|-
+| {{flagicon|ARG}} [[Diego Rivarola]]
+| [[Santiago Morning]]
+|align="center"| 9
+|-
+| {{flagicon|CHI}} [[Samuel Teuber]]
+| [[O'Higgins  F.C.|O'Higgins]]
+|align="center"| 9
+|-
+| {{flagicon|CHI}} [[Gabriel Vargas (footballer, born 1983)|Gabriel Vargas]]
+| [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|align="center"| 9
+|}
+===Copa Sudamericana playoff===
+The second-best team of the Classification Stage ([[Club Universidad de Chile|Universidad de Chile]]) played a match at [[Estadio Municipal Francisco Sánchez Rumoroso]] in the city of [[Coquimbo]] against the [[2008 Copa Chile]] champions, ([[C.D. Universidad de Concepción|Universidad de Concepción]]) for the Chile 2 spot in the [[2009 Copa Sudamericana]].
+
+{{football box
+|date = July 16, 2009
+|time = {{UTZ|22:00|-4}}
+|team1 = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|score = 1–3
+|report = https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-corono-un-semestre-sonado-y-clasifico-a-la-copa/2009-07-17/001852.html
+|team2 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1 = [[Gabriel Vargas (footballer, born 1983)|Vargas]] {{goal|31}}
+|goals2 = [[Juan Manuel Olivera|Olivera]] {{goal|34||59}}<br>[[Ángel Rojas (footballer, born 1985)|Á. Rojas]] {{goal|90+1}}
+|stadium = [[Estadio Municipal Francisco Sánchez Rumoroso]]
+|location = [[Coquimbo]]
+|attendance = 10,000
+|referee = Claudio Puga 
+}}
+''[[Club Universidad de Chile|Universidad de Chile]] classified to the Chile 2 berth for the [[2009 Copa Sudamericana#First stage|2009 Copa Sudamericana First Stage]].''
+
+==Torneo Clausura==
+The Torneo Clasura, officially the Campeonato Nacional de Clausura de Primera División de Fútbol Profesional ({{langx|en|Clausura National Championship of the First Division of Professional Football}}), was the second tournament of the season. It began on July 12 and was ended on December 16.
+
+===Classification Stage===
+====Standings====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=SER|name_SER=[[Deportes La Serena]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team6=SAM|name_SAM=[[Santiago Morning]]
+|team7=UES|name_UES=[[Unión Española]]
+|team8=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team9=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team10=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team11=CSL|name_CSL=[[Cobresal]]
+|team12=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team13=CLA|name_CLA=[[Cobreloa]]
+|team14=ÑUB|name_ÑUB=[[Ñublense]]
+|team15=O'HI|name_O'HI=[[O'Higgins F.C.|O'Higgins]]
+|team16=HUA|name_HUA=[[Huachipato]]
+|team17=CUR|name_CUR=[[Curicó Unido]]
+|team18=MIQ|name_MIQ=[[Municipal Iquique]]
+|win_UCA=11|draw_UCA=5|loss_UCA=1|gf_UCA=43|ga_UCA=13
+|win_SER=11|draw_SER=0|loss_SER=6|gf_SER=31|ga_SER=19
+|win_AUD=9|draw_AUD=5|loss_AUD=3|gf_AUD=26|ga_AUD=22
+|win_COL=8|draw_COL=4|loss_COL=5|gf_COL=28|ga_COL=19
+|win_UCO=8|draw_UCO=3|loss_UCO=6|gf_UCO=23|ga_UCO=23
+|win_SAM=8|draw_SAM=2|loss_SAM=7|gf_SAM=22|ga_SAM=25
+|win_UES=7|draw_UES=4|loss_UES=6|gf_UES=30|ga_UES=30
+|win_EVE=7|draw_EVE=4|loss_EVE=6|gf_EVE=19|ga_EVE=20
+|win_RAN=7|draw_RAN=3|loss_RAN=7|gf_RAN=26|ga_RAN=27|adjust_points_RAN=-3
+|win_UCH=5|draw_UCH=6|loss_UCH=6|gf_UCH=23|ga_UCH=25
+|win_CSL=5|draw_CSL=5|loss_CSL=7|gf_CSL=18|ga_CSL=17
+|win_PAL=5|draw_PAL=5|loss_PAL=7|gf_PAL=16|ga_PAL=20
+|win_CLA=6|draw_CLA=1|loss_CLA=10|gf_CLA=21|ga_CLA=22
+|win_ÑUB=5|draw_ÑUB=4|loss_ÑUB=8|gf_ÑUB=15|ga_ÑUB=21
+|win_O'HI=4|draw_O'HI=7|loss_O'HI=6|gf_O'HI=17|ga_O'HI=23
+|win_HUA=5|draw_HUA=2|loss_HUA=10|gf_HUA=21|ga_HUA=29
+|win_CUR=4|draw_CUR=8|loss_CUR=5|gf_CUR=16|ga_CUR=25|adjust_points_CUR=-3
+|win_MIQ=1|draw_MIQ=6|loss_MIQ=10|gf_MIQ=21|ga_MIQ=36
+
+|hth_RAN=Rangers was docked three points for using six foreign players during a game against Cobreloa.
+|hth_CUR=Curicó Unido was docked three points because they had more foreign players than allowed by the rules in a game against Universidad de Concepción.<ref>http://diario.elmercurio.cl/2009/11/07/deportes/futbol/noticias/f5d0d2eb-a07c-4267-9af5-6f8cdf2b9331.htm {{Dead link|date=February 2022}}</ref>
+
+|col_PSCL1=#D0F0C0|text_PSCL1=[[#Playoff Stage 2|Playoffs]] and the [[2010 Copa Libertadores#First stage|2010 Copa Libertadores First Stage]]
+|result1=PSCL1
+|col_PS=#FFFFCC|text_PS=[[#Playoff Stage 2|Playoffs]]
+|result2=PS|result3=PS|result4=PS|result5=PS|result6=PS|result7=PS|result8=PS
+|class_rules=1st points; 2nd wins; 3rd goal difference; 4th goals scored; 5th away goals 
+|update=November 8, 2009 
+|source=[https://www.rsssf.org/tablesc/chile09.html RSSSF] 
+}}</onlyinclude>
+
+====Results====
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=CLA|team3=CSL|team4=COL|team5=CUR
+|team6=EVE|team7=HUA|team8=SER|team9=MIQ|team10=ÑUB
+|team11=O'HI|team12=PAL|team13=RAN|team14=SAM|team15=UES
+|team16=UCA|team17=UCH|team18=UCO
+
+|name_AUD=[[Audax Italiano]]
+|match_AUD_CLA=null
+|match_AUD_CSL=0–0
+|match_AUD_COL=null
+|match_AUD_CUR=1–1
+|match_AUD_EVE=null
+|match_AUD_HUA=null
+|match_AUD_SER=null
+|match_AUD_MIQ=2–0
+|match_AUD_ÑUB=2–1
+|match_AUD_O'HI=1–1
+|match_AUD_PAL=2–2
+|match_AUD_RAN=1–0
+|match_AUD_SAM=null
+|match_AUD_UES=null
+|match_AUD_UCA=0–4
+|match_AUD_UCH=null
+|match_AUD_UCO=2–1
+
+|name_CLA=[[Cobreloa]]
+|match_CLA_AUD=0–1
+|match_CLA_CSL=0–1
+|match_CLA_COL=null
+|match_CLA_CUR=0–0
+|match_CLA_EVE=null
+|match_CLA_HUA=2–0
+|match_CLA_SER=null
+|match_CLA_MIQ=null
+|match_CLA_ÑUB=null
+|match_CLA_O'HI=5–1
+|match_CLA_PAL=null
+|match_CLA_RAN=1–0
+|match_CLA_SAM=3–0
+|match_CLA_UES=null
+|match_CLA_UCA=0–2
+|match_CLA_UCH=0–3
+|match_CLA_UCO=null
+
+|name_CSL=[[Cobresal]]
+|match_CSL_AUD=null
+|match_CSL_CLA=null
+|match_CSL_COL=0–2
+|match_CSL_CUR=null
+|match_CSL_EVE=2–0
+|match_CSL_HUA=null
+|match_CSL_SER=null
+|match_CSL_MIQ=null
+|match_CSL_ÑUB=0–0
+|match_CSL_O'HI=null
+|match_CSL_PAL=0–1
+|match_CSL_RAN=2–0
+|match_CSL_SAM=3–1
+|match_CSL_UES=null
+|match_CSL_UCA=1–1
+|match_CSL_UCH=null
+|match_CSL_UCO=3–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=0–1
+|match_COL_CLA=2–1
+|match_COL_CSL=null
+|match_COL_CUR=1–1
+|match_COL_EVE=null
+|match_COL_HUA=null
+|match_COL_SER=2–1
+|match_COL_MIQ=null
+|match_COL_ÑUB=3–1
+|match_COL_O'HI=null
+|match_COL_PAL=1–2
+|match_COL_RAN=3–0
+|match_COL_SAM=null
+|match_COL_UES=1–1
+|match_COL_UCA=null
+|match_COL_UCH=[[Chilean football derby|1–0]]
+|match_COL_UCO=null
+
+|name_CUR=[[Curicó Unido]]
+|match_CUR_AUD=null
+|match_CUR_CLA=null
+|match_CUR_CSL=2–1
+|match_CUR_COL=null
+|match_CUR_EVE=2–2
+|match_CUR_HUA=1–0
+|match_CUR_SER=null
+|match_CUR_MIQ=1–1
+|match_CUR_ÑUB=3–0
+|match_CUR_O'HI=0–1
+|match_CUR_PAL=2–1
+|match_CUR_RAN=null
+|match_CUR_SAM=1–1
+|match_CUR_UES=null
+|match_CUR_UCA=null
+|match_CUR_UCH=null
+|match_CUR_UCO=null
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=1–2
+|match_EVE_CLA=0–3
+|match_EVE_CSL=null
+|match_EVE_COL=3–2
+|match_EVE_CUR=null
+|match_EVE_HUA=null
+|match_EVE_SER=0–1
+|match_EVE_MIQ=null
+|match_EVE_ÑUB=1–0
+|match_EVE_O'HI=1–1
+|match_EVE_PAL=null
+|match_EVE_RAN=null
+|match_EVE_SAM=null
+|match_EVE_UES=null
+|match_EVE_UCA=1–1
+|match_EVE_UCH=null
+|match_EVE_UCO=0–1
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=2–2
+|match_HUA_CLA=null
+|match_HUA_CSL=2–1
+|match_HUA_COL=0–2
+|match_HUA_CUR=null
+|match_HUA_EVE=1–2
+|match_HUA_SER=2–0
+|match_HUA_MIQ=null
+|match_HUA_ÑUB=null
+|match_HUA_O'HI=null
+|match_HUA_PAL=null
+|match_HUA_RAN=0–3
+|match_HUA_SAM=0–1
+|match_HUA_UES=1–2
+|match_HUA_UCA=null
+|match_HUA_UCH=2–0
+|match_HUA_UCO=null
+
+|name_SER=[[Deportes La Serena|D. La Serena]]
+|match_SER_AUD=4–2
+|match_SER_CLA=4–2
+|match_SER_CSL=3–2
+|match_SER_COL=null
+|match_SER_CUR=2–0
+|match_SER_EVE=null
+|match_SER_HUA=null
+|match_SER_MIQ=2–1
+|match_SER_ÑUB=null
+|match_SER_O'HI=null
+|match_SER_PAL=null
+|match_SER_RAN=2–0
+|match_SER_SAM=null
+|match_SER_UES=null
+|match_SER_UCA=null
+|match_SER_UCH=3–0
+|match_SER_UCO=0–1
+
+|name_MIQ=[[Municipal Iquique]]
+|match_MIQ_AUD=null
+|match_MIQ_CLA=2–1
+|match_MIQ_CSL=1–1
+|match_MIQ_COL=1–1
+|match_MIQ_CUR=null
+|match_MIQ_EVE=1–2
+|match_MIQ_HUA=2–2
+|match_MIQ_SER=null
+|match_MIQ_ÑUB=1–3
+|match_MIQ_O'HI=null
+|match_MIQ_PAL=null
+|match_MIQ_RAN=null
+|match_MIQ_SAM=null
+|match_MIQ_UES=3–4
+|match_MIQ_UCA=null
+|match_MIQ_UCH=0–2
+|match_MIQ_UCO=null
+
+|name_ÑUB=[[Ñublense]]
+|match_ÑUB_AUD=null
+|match_ÑUB_CLA=1–2
+|match_ÑUB_CSL=null
+|match_ÑUB_COL=null
+|match_ÑUB_CUR=null
+|match_ÑUB_EVE=null
+|match_ÑUB_HUA=3–0
+|match_ÑUB_SER=1–0
+|match_ÑUB_MIQ=null
+|match_ÑUB_O'HI=1–0
+|match_ÑUB_PAL=1–0
+|match_ÑUB_RAN=null
+|match_ÑUB_SAM=null
+|match_ÑUB_UES=1–1
+|match_ÑUB_UCA=0–0
+|match_ÑUB_UCH=0–2
+|match_ÑUB_UCO=null
+
+|name_O'HI=[[O'Higgins F.C.|O'Higgins]]
+|match_O'HI_AUD=null
+|match_O'HI_CLA=null
+|match_O'HI_CSL=2–0
+|match_O'HI_COL=2–2
+|match_O'HI_CUR=null
+|match_O'HI_EVE=null
+|match_O'HI_HUA=2–1
+|match_O'HI_SER=1–3
+|match_O'HI_MIQ=2–2
+|match_O'HI_ÑUB=null
+|match_O'HI_PAL=0–1
+|match_O'HI_RAN=null
+|match_O'HI_SAM=null
+|match_O'HI_UES=2–0
+|match_O'HI_UCA=null
+|match_O'HI_UCH=1–1
+|match_O'HI_UCO=0–2
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=null
+|match_PAL_CLA=2–1
+|match_PAL_CSL=null
+|match_PAL_COL=null
+|match_PAL_CUR=null
+|match_PAL_EVE=0–1
+|match_PAL_HUA=1–3
+|match_PAL_SER=1–0
+|match_PAL_MIQ=1–1
+|match_PAL_ÑUB=null
+|match_PAL_O'HI=null
+|match_PAL_RAN=null
+|match_PAL_SAM=0–1
+|match_PAL_UES=3–3
+|match_PAL_UCA=1–1
+|match_PAL_UCH=0–0
+|match_PAL_UCO=null
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=null
+|match_RAN_CLA=null
+|match_RAN_CSL=null
+|match_RAN_COL=null
+|match_RAN_CUR=0–0
+|match_RAN_EVE=0–2
+|match_RAN_HUA=null
+|match_RAN_SER=null
+|match_RAN_MIQ=5–3
+|match_RAN_ÑUB=2–0
+|match_RAN_O'HI=2–0
+|match_RAN_PAL=1–0
+|match_RAN_SAM=3–1
+|match_RAN_UES=null
+|match_RAN_UCA=null
+|match_RAN_UCH=null
+|match_RAN_UCO=1–1
+
+|name_SAM=[[Santiago Morning]]
+|match_SAM_AUD=0–1
+|match_SAM_CLA=null
+|match_SAM_CSL=null
+|match_SAM_COL=2–1
+|match_SAM_CUR=null
+|match_SAM_EVE=2–1
+|match_SAM_HUA=null
+|match_SAM_SER=1–2
+|match_SAM_MIQ=3–2
+|match_SAM_ÑUB=3–1
+|match_SAM_O'HI=1–1
+|match_SAM_PAL=null
+|match_SAM_RAN=null
+|match_SAM_UES=null
+|match_SAM_UCA=null
+|match_SAM_UCH=3–1
+|match_SAM_UCO=null
+
+|name_UES=[[Unión Española]]
+|match_UES_AUD=2–4
+|match_UES_CLA=2–0
+|match_UES_CSL=1–0
+|match_UES_COL=null
+|match_UES_CUR=3–1
+|match_UES_EVE=0–1
+|match_UES_HUA=null
+|match_UES_SER=1–4
+|match_UES_MIQ=null
+|match_UES_ÑUB=null
+|match_UES_O'HI=null
+|match_UES_PAL=null
+|match_UES_RAN=3–3
+|match_UES_SAM=0–1
+|match_UES_UCA=4–3
+|match_UES_UCH=null
+|match_UES_UCO=null
+
+|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|match_UCA_AUD=null
+|match_UCA_CLA=null
+|match_UCA_CSL=null
+|match_UCA_COL=2–1
+|match_UCA_CUR=7–0
+|match_UCA_EVE=null
+|match_UCA_HUA=3–1
+|match_UCA_SER=2–0
+|match_UCA_MIQ=2–0
+|match_UCA_ÑUB=null
+|match_UCA_O'HI=0–0
+|match_UCA_PAL=null
+|match_UCA_RAN=5–1
+|match_UCA_SAM=3–0
+|match_UCA_UES=null
+|match_UCA_UCH=null
+|match_UCA_UCO=4–1
+
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|match_UCH_AUD=3–2
+|match_UCH_CLA=null
+|match_UCH_CSL=1–1
+|match_UCH_COL=null
+|match_UCH_CUR=1–1
+|match_UCH_EVE=1–1
+|match_UCH_HUA=null
+|match_UCH_SER=null
+|match_UCH_MIQ=null
+|match_UCH_ÑUB=null
+|match_UCH_O'HI=null
+|match_UCH_PAL=null
+|match_UCH_RAN=3–5
+|match_UCH_SAM=null
+|match_UCH_UES=2–1
+|match_UCH_UCA=2–3
+|match_UCH_UCO=1–1
+
+|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|match_UCO_AUD=null
+|match_UCO_CLA=1–0
+|match_UCO_CSL=null
+|match_UCO_COL=1–3
+|match_UCO_CUR=3–1
+|match_UCO_EVE=null
+|match_UCO_HUA=2–4
+|match_UCO_SER=null
+|match_UCO_MIQ=2–0
+|match_UCO_ÑUB=1–1
+|match_UCO_O'HI=null
+|match_UCO_PAL=2–0
+|match_UCO_RAN=null
+|match_UCO_SAM=2–1
+|match_UCO_UES=1–2
+|match_UCO_UCA=null
+|match_UCO_UCH=null
+
+|update=November 8, 2009 
+|source=[https://www.rsssf.org/tablesc/chile09.html RSSSF] 
+}}
+===Playoff stage===
+{{8TeamBracket-2Leg
+| RD1=Quarterfinals
+| RD2=Semifinals
+| RD3=Finals
+
+| RD1-seed1=1
+| RD1-team1='''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+| RD1-score1-1='''2'''
+| RD1-score1-2='''0'''
+| RD1-score1-agg='''2'''
+| RD1-seed2=8
+| RD1-team2=[[Everton de Viña del Mar|Everton]]
+| RD1-score2-1=0
+| RD1-score2-2=0
+| RD1-score2-agg=0
+
+| RD1-seed3=3
+| RD1-team3=[[Audax Italiano]]
+| RD1-score3-1=2
+| RD1-score3-2=2
+| RD1-score3-agg=4
+| RD1-seed4=6
+| RD1-team4='''[[Santiago Morning]]'''
+| RD1-score4-1='''4'''
+| RD1-score4-2='''1'''
+| RD1-score4-agg='''5'''
+
+| RD1-seed5=4
+| RD1-team5='''[[Colo-Colo]]'''
+| RD1-score5-1='''2'''
+| RD1-score5-2='''4'''
+| RD1-score5-agg='''6'''
+| RD1-seed6=5
+| RD1-team6=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+| RD1-score6-1=1
+| RD1-score6-2=3
+| RD1-score6-agg=4
+
+| RD1-seed7=2
+| RD1-team7='''[[Deportes La Serena]]'''
+| RD1-score7-1='''1'''
+| RD1-score7-2='''2'''
+| RD1-score7-agg='''3'''
+| RD1-seed8=7
+| RD1-team8=[[Unión Española]]
+| RD1-score8-1=1
+| RD1-score8-2=1
+| RD1-score8-agg=2
+
+| RD2-seed1=1
+| RD2-team1='''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+| RD2-score1-1='''3'''
+| RD2-score1-2='''5'''
+| RD2-score1-agg='''8'''
+| RD2-seed2=6
+| RD2-team2=[[Santiago Morning]]
+| RD2-score2-1=0
+| RD2-score2-2=3
+| RD2-score2-agg=3
+
+| RD2-seed3=4
+| RD2-team3='''[[Colo-Colo]]'''
+| RD2-score3-1='''1'''
+| RD2-score3-2='''3'''
+| RD2-score3-agg='''4'''
+| RD2-seed4=2
+| RD2-team4=[[Deportes La Serena]]
+| RD2-score4-1=0
+| RD2-score4-2=0
+| RD2-score4-agg=0
+
+| RD3-seed1=1
+| RD3-team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+| RD3-score1-1=2
+| RD3-score1-2=2
+| RD3-score1-agg=4
+| RD3-seed2=4
+| RD3-team2='''[[Colo-Colo]]'''
+| RD3-score2-1='''2'''
+| RD3-score2-2='''4'''
+| RD3-score2-agg='''6'''
+}}
+{{Updated |1=December 2009 }}
+
+{{winners||Primera Division<br />2009 Clausura champion|{{flagicon|Chile|size=50px}}<br />[[Colo-Colo]]|29th}}
+
+Colo-Colo qualified to the [[2010 Copa Libertadores#Second stage|2010 Copa Libertadores Second Stage]].
+===Top goalscorers===
+<!-- Do not copy-and-paste from the Spanish page. Organize by goals, then by surname.-->
+{| class="wikitable" border="1"
+|-
+!width="23"| Pos
+! Name
+! Club
+! Goals
+|-
+|align="center" | 1
+| {{flagicon|ARG}} [[Diego Rivarola]]
+| [[Santiago Morning]]
+|align="center"| 13
+|-
+|align="center" | 2
+| {{flagicon|CHI}} [[Rodrigo Toloza]]
+| [[Club Deportivo Universidad Católica|Universidad Católica]]
+|align="center"| 12
+|-
+|align="center" | 3
+| {{flagicon|ARG}} [[Ezequiel Miralles]]
+| [[Colo-Colo]]
+|align="center"| 11
+|-
+|align="center" rowspan=3| 4
+| {{flagicon|CHI}} [[Cristian Canio]]
+| [[Audax Italiano]]
+|align="center"| 10
+|-
+| {{flagicon|ARG}} [[Javier Elizondo]]
+| [[Deportes La Serena]]
+|align="center"| 10
+|-
+| {{flagicon|CHI}} [[Roberto Gutiérrez]]
+| [[Club Deportivo Universidad Católica|Universidad Católica]]
+|align="center"| 10
+|}
+<small>Updated as of games played on December 9, 2009.<br />Source: </small>
+
+===Relegation===
+Relegation for this season will be determined by an aggregate table of the Classification Stages of both the Apertura and Clausura tournaments. The teams that finish 17th and 18th will be automatically relegated to the [[Primera B (Chile)|Primera B]] for the next season. The teams that finish 15th and 16th will play a relegation/promotion playoff against two teams from the 2009 Primera B season.
+
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=UES|name_UES=[[Unión Española]]
+|team3=AUD|name_AUD=[[Audax Italiano]]
+|team4=SAM|name_SAM=[[Santiago Morning]]
+|team5=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team6=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team7=UCO|name_UCO=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team8=SER|name_SER=[[Deportes La Serena]]
+|team9=COL|name_COL=[[Colo-Colo]]
+|team10=O'HI|name_O'HI=[[O'Higgins F.C.|O'Higgins]]
+|team11=CLA|name_CLA=[[Cobreloa]]
+|team12=HUA|name_HUA=[[Huachipato]]
+|team13=ÑUB|name_ÑUB=[[Ñublense]]
+|team14=CSL|name_CSL=[[Cobresal]]
+|team15=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team16=CUR|name_CUR=[[Curicó Unido]]
+|team17=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team18=MIQ|name_MIQ=[[Municipal Iquique]]
+|win_UCA=19|draw_UCA=8|loss_UCA=7|gf_UCA=69|ga_UCA=31
+|win_UES=19|draw_UES=5|loss_UES=10|gf_UES=68|ga_UES=47
+|win_AUD=16|draw_AUD=9|loss_AUD=9|gf_AUD=51|ga_AUD=42
+|win_SAM=16|draw_SAM=5|loss_SAM=13|gf_SAM=63|ga_SAM=54
+|win_EVE=14|draw_EVE=11|loss_EVE=9|gf_EVE=43|ga_EVE=37
+|win_UCH=14|draw_UCH=10|loss_UCH=10|gf_UCH=56|ga_UCH=46
+|win_UCO=14|draw_UCO=8|loss_UCO=12|gf_UCO=47|ga_UCO=48
+|win_SER=14|draw_SER=5|loss_SER=15|gf_SER=50|ga_SER=51
+|win_COL=13|draw_COL=8|loss_COL=13|gf_COL=56|ga_COL=47
+|win_O'HI=11|draw_O'HI=11|loss_O'HI=12|gf_O'HI=42|ga_O'HI=49
+|win_CLA=13|draw_CLA=4|loss_CLA=17|gf_CLA=45|ga_CLA=47
+|win_HUA=12|draw_HUA=6|loss_HUA=16|gf_HUA=47|ga_HUA=58
+|win_ÑUB=10|draw_ÑUB=9|loss_ÑUB=15|gf_ÑUB=31|ga_ÑUB=44
+|win_CSL=9|draw_CSL=12|loss_CSL=13|gf_CSL=41|ga_CSL=51
+|win_PAL=10|draw_PAL=7|loss_PAL=17|gf_PAL=34|ga_PAL=57
+|win_CUR=9|draw_CUR=12|loss_CUR=13|gf_CUR=39|ga_CUR=53|adjust_points_CUR=-3
+|win_RAN=10|draw_RAN=8|loss_RAN=16|gf_RAN=46|ga_RAN=55|adjust_points_RAN=-3
+|win_MIQ=8|draw_MIQ=11|loss_MIQ=15|gf_MIQ=48|ga_MIQ=59
+
+|hth_CUR=Curicó Unido was docked three points because they had more foreign players than allowed by the rules in a game against Universidad de Concepción.<ref>http://diario.elmercurio.cl/2009/11/07/deportes/futbol/noticias/f5d0d2eb-a07c-4267-9af5-6f8cdf2b9331.htm {{Dead link|date=February 2022}}</ref>
+|hth_RAN=Rangers was docked three points for using six foreign players in a game against Cobreloa.<ref>[https://web.archive.org/web/20110604121819/http://soccernet.espn.go.com/news/story?id=697935&sec=global&cc=5901] </ref> 
+
+|col_RP=#FFCCCC|text_RP=[[#Relegation/promotion playoff|Relegation/Promotion Playoff]]
+|result15=RP|result16=RP
+|col_R=#FF8888|text_R=Relegation to [[Primera B (Chile)|Primera B]]
+|result17=R|result18=R
+|class_rules=1st points; 2nd wins; 3rd goal difference; 4th goals scored; 5th away goals
+|update=November 8, 2009 
+|source=[https://www.rsssf.org/tablesc/chile09.html RSSSF]
+}}
+
+====Relegation/promotion playoff====
+By finishing 15th in the relegation table, [[Club Deportivo Palestino|Palestino]] was pitted against the [[San Marcos de Arica]], the 2nd best team in the 2009 Primera B General Table. [[Curicó Unido]], by finishing 16th in the relegation table, played against [[San Luis Quillota|San Luis]], the loser of the 2009 Primera B championship playoff. The team who obtains the most point after two legs will stay or be promoted to the Primera División. Should there be a tie on points, it will be settled as follows: 1) overall goal difference; 2) most [[away goals rule|away goal]]; 3) extra time of two 15-minute halves; 4) penalty shootout according to the [[Laws of the Game (association football)|Laws of the Game]]. The Primera División (Team #1) played the second leg at home.
+
+{{TwoLegStart CopaLib}}
+{{TwoLegResult|'''[[Club Deportivo Palestino|Palestino]]'''||3–3<br />(4–2 [[penalty shootout (association football)|p]])|[[San Marcos de Arica]]||2–0|0–2}}
+{{TwoLegResult|[[Curicó Unido]]||3–3 (2–4 [[goal difference|gd]])|'''[[San Luis de Quillota|San Luis]]'''||2–1|0–3}}
+{{end}}
+
+== See also ==
+*[[2009 in Chilean football]]
+*[[2009 Copa Chile]]
+*[[List of 2009 Primera División de Chile transfers]]
+
+==References==
+{{reflist}}
+
+== External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+**[https://web.archive.org/web/20090206034341/http://anfp.cl/descargas/5.pdf Season regulations] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile09.html 2009 season on RSSSF]
+
+{{Chilean Primera División}}
+{{2009 in South American Football (CONMEBOL)}}
+
+{{DEFAULTSORT:2009 Primera Division de Chile season}}
+[[Category:2009 Primera División de Chile season|  ]]
+[[Category:Primera División de Chile seasons]]
+[[Category:2009 in South American football leagues|Chile]]
+[[Category:2009 in Chilean football|1]]

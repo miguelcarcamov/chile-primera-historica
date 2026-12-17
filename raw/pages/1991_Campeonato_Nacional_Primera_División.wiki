@@ -1,0 +1,563 @@
+{{Short description|Football season in Chile}}
+{{more footnotes|date=February 2018}}
+
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1991
+|dates=27 April – 22 December 1991
+|champions=[[Colo-Colo]] (18th title)
+|relegated=[[Provincial Osorno]]<br>[[Santiago Wanderers]]
+|matches=240
+|goals=658
+|continental_cup1=[[1992 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Colo-Colo]]<br>[[Coquimbo Unido]]<br>[[Club Deportivo Universidad Católica|Universidad Católica]] (Liguilla winners)
+|continental_cup2=[[1992 Copa CONMEBOL]]
+|continental_cup2_qualifiers=[[O'Higgins F.C.|O'Higgins]] (Liguilla 2nd place)
+|top_goalscorer=[[Rubén Martínez (footballer, born 1964)|Rubén Martínez]]<br>(23 goals)
+|biggest_home_win= {{nowrap|[[Cobresal]] 8–1 [[Provincial Osorno]]<br />(1 December)}} 
+|biggest_away_win= 
+|highest_attendance= 59,610 {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]] 0–2 [[Colo-Colo]]<br />(20 October)}} 
+|lowest_attendance=
+|total_attendance=1,759,454
+|average_attendance=7,331
+|prev_season=[[1990 Primera División de Chile|1990]]
+|next_season=[[1992 Primera División de Chile|1992]]
+}}
+
+The 1991 Campeonato Nacional, was the 59th season of top-flight football in Chile. [[Colo-Colo]] won its eighteenth title following a 0–0 away draw against [[Coquimbo Unido]] on 18 December. [[Coquimbo Unido]], as runner-up, and [[Club Deportivo Universidad Católica|Universidad Católica]], as Liguilla winners, also qualified for the next [[1992 Copa Libertadores|Copa Libertadores]] .
+
+==Final table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=COQ|name_COQ=[[Coquimbo Unido]]
+|team3=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team4=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team5=FVI|name_FVI=[[Fernández Vial]]
+|team6=CLO|name_CLO=[[Cobreloa]]
+|team7=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team8=DAN|name_DAN=[[Deportes Antofagasta]]
+|team9=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team10=DLS|name_DLS=[[Deportes La Serena]]
+|team11=CSA|name_CSA=[[Cobresal]]
+|team12=UES|name_UES=[[Unión Española]]
+|team13=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team14=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team15=POS|name_POS=[[Provincial Osorno]]
+|team16=SWA|name_SWA=[[Santiago Wanderers]]
+|win_COL=18|draw_COL=8|loss_COL=4|gf_COL=57|ga_COL=25
+|win_COQ=15|draw_COQ=9|loss_COQ=6|gf_COQ=41|ga_COQ=31
+|win_UCA=16|draw_UCA=6|loss_UCA=8|gf_UCA=54|ga_UCA=38
+|win_OHI=15|draw_OHI=7|loss_OHI=8|gf_OHI=50|ga_OHI=33
+|win_FVI=13|draw_FVI=6|loss_FVI=11|gf_FVI=28|ga_FVI=33
+|win_CLO=13|draw_CLO=5|loss_CLO=12|gf_CLO=57|ga_CLO=40
+|win_DCO=11|draw_DCO=9|loss_DCO=10|gf_DCO=43|ga_DCO=49
+|win_DAN=8|draw_DAN=13|loss_DAN=11|gf_DAN=22|ga_DAN=24
+|win_PAL=7|draw_PAL=15|loss_PAL=8|gf_PAL=39|ga_PAL=43
+|win_DLS=11|draw_DLS=6|loss_DLS=13|gf_DLS=42|ga_DLS=56
+|win_CSA=8|draw_CSA=11|loss_CSA=11|gf_CSA=43|ga_CSA=35
+|win_UES=10|draw_UES=7|loss_UES=13|gf_UES=50|ga_UES=49
+|win_EVE=10|draw_EVE=7|loss_EVE=13|gf_EVE=35|ga_EVE=39
+|win_UCH=7|draw_UCH=9|loss_UCH=14|gf_UCH=36|ga_UCH=39
+|win_POS=5|draw_POS=9|loss_POS=16|gf_POS=35|ga_POS=66
+|win_SWA=3|draw_SWA=13|loss_SWA=14|gf_SWA=26|ga_SWA=58
+
+|col_C=#ffd700|text_C=Champions and qualified for the [[1992 Copa Libertadores]]
+|result1=C
+|col_CL=#ACE1AF|text_CL=Qualified for the [[1992 Copa Libertadores]]
+|result2=CL
+|col_LPCL=#D0F0C0|text_LPCL=Qualified for the Liguilla Pre-Copa Libertadores
+|result3=LPCL|result4=LPCL|result5=LPCL|result6=LPCL|result7=LPCL|result8=LPCL
+|col_RP=#FFCCCC|text_RP=Promotion/relegation Liguilla
+|result13=RP|result14=RP
+|col_R=#F08080|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R
+|update=complete|source= [https://web.archive.org/web/20190826161556/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201991/Campeonato%20Nacional%201991.htm Solofutbol.cl]
+}}
+
+==Results==
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DAN|team2=CLO|team3=CSA|team4=COL|team5=DCO
+|team6=COQ|team7=EVE|team8=FVI|team9=DLS|team10=OHI
+|team11=POS|team12=PAL|team13=UCA|team14=UCH|team15=UES
+|team16=SWA
+
+|name_DAN=[[Deportes Antofagasta|Antofagasta]]
+|match_DAN_CLO=1–0
+|match_DAN_CSA=0–0
+|match_DAN_COL=0–0
+|match_DAN_DCO=0–1
+|match_DAN_COQ=3–0
+|match_DAN_EVE=2–1
+|match_DAN_FVI=1–0
+|match_DAN_DLS=1–2
+|match_DAN_OHI=1–0
+|match_DAN_POS=1–1
+|match_DAN_PAL=0–0
+|match_DAN_UCA=0–0
+|match_DAN_UCH=0–0
+|match_DAN_UES=1–0
+|match_DAN_SWA=1–1
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_DAN=3–1
+|match_CLO_CSA=1–1
+|match_CLO_COL=2–0
+|match_CLO_DCO=3–0
+|match_CLO_COQ=4–0
+|match_CLO_EVE=3–1
+|match_CLO_FVI=0–1
+|match_CLO_DLS=6–2
+|match_CLO_OHI=2–3
+|match_CLO_POS=3–0
+|match_CLO_PAL=3–1
+|match_CLO_UCA=2–2
+|match_CLO_UCH=1–0
+|match_CLO_UES=3–1
+|match_CLO_SWA=3–0
+
+|name_CSA=[[Cobresal]]
+|match_CSA_DAN=0–2
+|match_CSA_CLO=0–2
+|match_CSA_COL=1–3
+|match_CSA_DCO=4–1
+|match_CSA_COQ=0–0
+|match_CSA_EVE=2–1
+|match_CSA_FVI=2–0
+|match_CSA_DLS=1–1
+|match_CSA_OHI=2–1
+|match_CSA_POS=8–1
+|match_CSA_PAL=0–0
+|match_CSA_UCA=1–1
+|match_CSA_UCH=0–1
+|match_CSA_UES=0–1
+|match_CSA_SWA=4–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_DAN=1–0
+|match_COL_CLO=4–2
+|match_COL_CSA=3–1
+|match_COL_DCO=1–2
+|match_COL_COQ=0–0
+|match_COL_EVE=2–1
+|match_COL_FVI=4–2
+|match_COL_DLS=3–1
+|match_COL_OHI=1–1
+|match_COL_POS=2–2
+|match_COL_PAL=1–1
+|match_COL_UCA=4–1
+|match_COL_UCH=2–0
+|match_COL_UES=4–1
+|match_COL_SWA=2–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_DAN=0–0
+|match_DCO_CLO=1–0
+|match_DCO_CSA=1–1
+|match_DCO_COL=1–1
+|match_DCO_COQ=0–1
+|match_DCO_EVE=4–2
+|match_DCO_FVI=1–2
+|match_DCO_DLS=4–2
+|match_DCO_OHI=1–0
+|match_DCO_POS=4–0
+|match_DCO_PAL=1–1
+|match_DCO_UCA=2–2
+|match_DCO_UCH=0–1
+|match_DCO_UES=4–2
+|match_DCO_SWA=0–0
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_DAN=2–1
+|match_COQ_CLO=3–0
+|match_COQ_CSA=2–0
+|match_COQ_COL=0–0
+|match_COQ_DCO=1–1
+|match_COQ_EVE=1–0
+|match_COQ_FVI=0–1
+|match_COQ_DLS=3–0
+|match_COQ_OHI=2–0
+|match_COQ_POS=4–0
+|match_COQ_PAL=0–0
+|match_COQ_UCA=1–0
+|match_COQ_UCH=1–0
+|match_COQ_UES=2–1
+|match_COQ_SWA=3–3
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_DAN=0–0
+|match_EVE_CLO=2–1
+|match_EVE_CSA=1–1
+|match_EVE_COL=1–0
+|match_EVE_DCO=4–0
+|match_EVE_COQ=2–0
+|match_EVE_FVI=0–1
+|match_EVE_DLS=1–0
+|match_EVE_OHI=0–4
+|match_EVE_POS=1–0
+|match_EVE_PAL=1–1
+|match_EVE_UCA=1–2
+|match_EVE_UCH=1–0
+|match_EVE_UES=1–1
+|match_EVE_SWA=4–0
+
+|name_FVI=[[Fernández Vial|F.Vial]]
+|match_FVI_DAN=1–0
+|match_FVI_CLO=2–2
+|match_FVI_CSA=1–0
+|match_FVI_COL=0–1
+|match_FVI_DCO=1–2
+|match_FVI_COQ=0–1
+|match_FVI_EVE=3–2
+|match_FVI_DLS=2–1
+|match_FVI_OHI=2–1
+|match_FVI_POS=1–0
+|match_FVI_PAL=0–0
+|match_FVI_UCA=1–2
+|match_FVI_UCH=2–1
+|match_FVI_UES=1–0
+|match_FVI_SWA=0–0
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_DAN=0–0
+|match_DLS_CLO=1–0
+|match_DLS_CSA=1–0
+|match_DLS_COL=1–5
+|match_DLS_DCO=2–2
+|match_DLS_COQ=0–1
+|match_DLS_EVE=2–2
+|match_DLS_FVI=2–0
+|match_DLS_OHI=1–0
+|match_DLS_POS=3–1
+|match_DLS_PAL=5–6
+|match_DLS_UCA=0–2
+|match_DLS_UCH=1–1
+|match_DLS_UES=2–0
+|match_DLS_SWA=3–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_DAN=3–1
+|match_OHI_CLO=1–1
+|match_OHI_CSA=1–1
+|match_OHI_COL=1–0
+|match_OHI_DCO=4–2
+|match_OHI_COQ=1–3
+|match_OHI_EVE=2–1
+|match_OHI_FVI=3–1
+|match_OHI_DLS=2–0
+|match_OHI_POS=2–1
+|match_OHI_PAL=3–1
+|match_OHI_UCA=2–2
+|match_OHI_UCH=1–1
+|match_OHI_UES=3–1
+|match_OHI_SWA=3–0
+
+|name_POS=[[Provincial Osorno|Osorno]]
+|match_POS_DAN=2–2
+|match_POS_CLO=1–4
+|match_POS_CSA=1–1
+|match_POS_COL=2–2
+|match_POS_DCO=2–1
+|match_POS_COQ=0–0
+|match_POS_EVE=1–2
+|match_POS_FVI=1–1
+|match_POS_DLS=3–1
+|match_POS_OHI=2–0
+|match_POS_PAL=0–0
+|match_POS_UCA=2–0
+|match_POS_UCH=3–2
+|match_POS_UES=2–4
+|match_POS_SWA=1–1
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_DAN=0–0
+|match_PAL_CLO=3–1
+|match_PAL_CSA=2–2
+|match_PAL_COL=0–1
+|match_PAL_DCO=1–2
+|match_PAL_COQ=2–1
+|match_PAL_EVE=0–0
+|match_PAL_FVI=4–0
+|match_PAL_DLS=0–2
+|match_PAL_OHI=2–2
+|match_PAL_POS=4–2
+|match_PAL_UCA=0–1
+|match_PAL_UCH=1–1
+|match_PAL_UES=0–0
+|match_PAL_SWA=3–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_DAN=3–0
+|match_UCA_CLO=1–0
+|match_UCA_CSA=3–2
+|match_UCA_COL=0–2
+|match_UCA_DCO=5–1
+|match_UCA_COQ=1–2
+|match_UCA_EVE=3–0
+|match_UCA_FVI=0–1
+|match_UCA_DLS=0–1
+|match_UCA_OHI=0–0
+|match_UCA_POS=2–1
+|match_UCA_PAL=3–1
+|match_UCA_UCH=5–2
+|match_UCA_UES=2–1
+|match_UCA_SWA=6–1
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_DAN=1–1
+|match_UCH_CLO=2–2
+|match_UCH_CSA=1–2
+|match_UCH_COL=0–2
+|match_UCH_DCO=0–1
+|match_UCH_COQ=4–1
+|match_UCH_EVE=0–2
+|match_UCH_FVI=1–0
+|match_UCH_DLS=0–0
+|match_UCH_OHI=0–1
+|match_UCH_POS=5–1
+|match_UCH_PAL=6–0
+|match_UCH_UCA=2–3
+|match_UCH_UES=1–0
+|match_UCH_SWA=2–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_DAN=0–1
+|match_UES_CLO=4–2
+|match_UES_CSA=2–1
+|match_UES_COL=1–5
+|match_UES_DCO=3–0
+|match_UES_COQ=2–2
+|match_UES_EVE=3–0
+|match_UES_FVI=1–1
+|match_UES_DLS=7–2
+|match_UES_OHI=0–2
+|match_UES_POS=3–2
+|match_UES_PAL=4–4
+|match_UES_UCA=4–0
+|match_UES_UCH=3–1
+|match_UES_SWA=0–0
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_DAN=2–1
+|match_SWA_CLO=1–0
+|match_SWA_CSA=0–5
+|match_SWA_COL=0–1
+|match_SWA_DCO=3–3
+|match_SWA_COQ=4–4
+|match_SWA_EVE=0–0
+|match_SWA_FVI=0–0
+|match_SWA_DLS=2–3
+|match_SWA_OHI=1–3
+|match_SWA_POS=2–0
+|match_SWA_PAL=0–1
+|match_SWA_UCA=1–2
+|match_SWA_UCH=0–0
+|match_SWA_UES=0–0
+
+|update=complete|source= [https://web.archive.org/web/20190826221537/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201991/Resultados.htm Solofutbol.cl]
+}}
+
+==Topscorers==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||1||{{flagicon|CHI}} '''[[Rubén Martínez (footballer, born 1964)|Rubén Martínez]]'''||'''[[Colo Colo]]'''||'''23'''
+|-bgcolor="#F0F0F0"
+||2||{{flagicon|CHI}} [[Aníbal González (footballer, born 1964)|Aníbal González]]||[[Unión Española]]||'''22'''
+|-
+||3||{{flagicon|ARG}} [[Gustavo De Luca]]||[[O'Higgins F.C.|O'Higgins]]||'''21'''
+|-bgcolor="#F0F0F0"
+|| ||{{flagicon|ARG}} [[Juan Carlos Almada]]||[[Deportes Concepción (Chile)|Deportes Concepción]]||'''21'''
+|-
+|| ||{{flagicon|CHI}} [[Marco Antonio Figueroa]]||[[Cobreloa]]||'''21'''
+|}
+
+==Title==
+{{winners||Campeonato Nacional de Chile <br />1991 champion|[[Colo-Colo]]|18th}}
+
+==Liguilla Pre-Copa Libertadores==
+
+===Preliminary round===
+{{TwoLegStart}}
+{{TwoLegResult|'''[[Deportes Concepción (Chile)|Deportes Concepción]]'''||3–2|[[Fernández Vial]]||1–0|2–2}}
+{{TwoLegResult|'''[[O'Higgins F.C.|O'Higgins]]'''||2–1 |'''[[Club Deportivo Universidad Católica|Universidad Católica]]*'''||1–0|1–1}}
+{{TwoLegResult|'''[[Deportes Antofagasta]]'''||3–1|[[Cobreloa]]||0–0|3–1}}
+{{end}}
+<small>* Qualified as "Best Loser"</small>
+
+{{football box collapsible
+|date =2 January 1992
+|team1 = [[O'Higgins F.C.|O'Higgins]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Antofagasta]]
+|goals1 =[[Gustavo De Luca|De Luca]] {{goal|69|pen.}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =18,022
+|referee =I. Guerrero
+}}
+{{football box collapsible
+|date =2 January 1992
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1 =[[Jorge Contreras|Contreras]] {{goal|40}}<br>[[Raimundo Tupper|Tupper]] {{goal|67}}<br>[[Gerardo Reinoso|Reinoso]] {{goal|76}}
+|goals2 ={{goal|86}} J. Pérez  
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =18,022
+|referee =H. Silva
+}}
+----
+{{football box collapsible
+|date =4 January 1992
+|team1 = [[O'Higgins F.C.|O'Higgins]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1 =[[Ronald Pablo Baroni|Baroni]] {{goal|60}}
+|goals2 = {{goal|76}} R. Castillo
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =18,841
+|referee =E. Marín
+}}
+{{football box collapsible
+|date =4 January 1992
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 3 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Antofagasta]]
+|goals1 =[[Jorge Contreras|Contreras]] {{goal|19}}<br>[[Gerardo Reinoso|Reinoso]] {{goal|70}}<br>[[Rodrigo Barrera|Barrera]] {{goal|87}}
+|goals2 ={{goal|34}} S. Olivera
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =18,841
+|referee =S. Imperatore
+}}
+----
+{{football box collapsible
+|date =6 January 1992
+|team1 = [[Deportes Antofagasta]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1 =[[Juan Carlos Letelier|Letelier]] {{goal|38}}<br>[[Sergio Salgado|Salgado]] {{goal|69}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =27,686
+|referee =V. Ojeda
+}}
+{{football box collapsible
+|date =6 January 1992
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[O'Higgins F.C.|O'Higgins]]
+|goals1 =[[Jorge Contreras|Contreras]] {{goal|22}}<br>[[Gerardo Reinoso|Reinoso]] {{goal|84}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =27,686
+|referee =S. Imperatore
+}}
+<small>[[Club Deportivo Universidad Católica|Universidad Católica]] also qualified for the [[1992 Copa Libertadores]]</small>
+
+==Promotion/relegation Liguilla==
+{{football box collapsible
+|date =26 December 1991
+|team1 = [[Everton de Viña del Mar|Everton]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Puerto Montt]]
+|goals1 = Baeza {{goal}}<br>Cofré {{goal}}
+|goals2 = Casas {{goal}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =
+|referee =
+}}
+{{football box collapsible
+|date =26 December 1991
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 3 – 0
+|report = <!--match report link goes here -->
+|team2 = [[:es:Soinca Bata|Soinca Bata]]
+|goals1 = Arancibia {{goal}}<br>Torres {{goal}}<br>Puyol {{goal}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =
+|referee =
+}}
+----
+{{football box collapsible
+|date =28 December 1991
+|team1 = [[:es:Soinca Bata|Soinca Bata]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Everton de Viña del Mar|Everton]]
+|goals1 =
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =
+|referee =
+}}
+{{football box collapsible
+|date =28 December 1991
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 4 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Puerto Montt]]
+|goals1 = Morales {{goal}}<br>Mora {{goal}}<br>Arancibia {{goal}}<br>Torres {{goal}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =
+|referee =
+}}
+----
+{{football box collapsible
+|date =30 December 1991
+|team1 = [[:es:Soinca Bata|Soinca Bata]]
+|score = 4 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Puerto Montt]]
+|goals1 = Fabbiani {{goal}} {{goal}}<br>Puga {{goal}}<br>Cueto {{goal}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =
+|referee =
+}}
+{{football box collapsible
+|date =30 December 1991
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 0 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Everton de Viña del Mar|Everton]]
+|goals1 =
+|goals2 = Cofré {{goal}}<br>Guarda {{goal}}
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =
+|referee =
+}}  
+<small>[[Everton de Viña del Mar|Everton]] and [[Club Universidad de Chile|Universidad de Chile]] will play in the [[1992 Primera División de Chile|1992 Primera División]]</small>
+
+==See also==
+*[[1991 Copa Chile]]
+
+==Notes==
+{{reflist}}
+
+==Sources==
+*[https://www.rsssf.org/tablesc/chile91.html RSSSF Page]
+*{{Cite web|archive-url=https://web.archive.org/web/20190503223844/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201991/Campeonato%201991.html|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201991/Campeonato%201991.html|title=CAMPEONATO NACIONAL 1991|website=solofutbol.cl|archive-date=May 3, 2019|access-date=August 18, 2020|language=es}}
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1991 Chilean Primera Division season}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1991 in South American football leagues|Chile]]
+[[Category:1991 in Chilean football]]

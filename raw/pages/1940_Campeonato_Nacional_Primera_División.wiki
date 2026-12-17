@@ -1,0 +1,209 @@
+{{Short description|Chilean football league season}}
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 12 May 1940 – 8 December 1940
+|champions=[[Club Universidad de Chile|Universidad de Chile]] (1st title)
+|relegated=
+|matches=90
+|goals=417
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= [[:es:Víctor Alonso|Víctor Alonso]]<br />Pedro Valenzuela<br />(20 goals)
+|biggest_home_win= 
+|biggest_away_win= 
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=297,874
+|average_attendance=3,310
+|prev_season=[[1939 Primera División de Chile|1939]]
+|next_season=[[1941 Primera División de Chile|1941]]
+}}
+The '''1940 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 8th season. [[Club Universidad de Chile|Universidad de Chile]] was the tournament’s champion, being this title its first ever professional honor.<ref>{{cite web |url =http://www.goal.com/es-cl/noticias/los-18-titulos-de-universidad-de-chile/1rtjpy8jyvrk11mx5cdm158ra |title = Los 18 títulos de Universidad de Chile | publisher = [[Goal.com]] | date = 20 May 2017 | access-date = 27 February 2018}}</ref>
+
+[[File:UCH1940.jpg|thumb|Universidad de Chile's 1940 champion team]]
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNJ]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|3–1
+|2–5
+|3–1
+|2–3
+|4–1
+|1–2
+|3–1
+|5–1
+|1–3
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|4–4
+|bgcolor="#CCCCCC"|
+|2–5
+|3–3
+|4–2
+|5–2
+|1–1
+|1–2
+|2–2
+|1–3
+|-
+!<small>[[Colo-Colo]]</small>
+|3–5
+|3–1
+|bgcolor="#CCCCCC"|
+|2–5
+|0–2
+|2–2
+|3–0
+|2–0
+|2–3
+|1–0
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|2–4
+|1–3
+|2–1
+|bgcolor="#CCCCCC"|
+|5–1
+|2–5
+|3–1
+|2–2
+|2–2
+|1–2
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|1–2
+|5–1
+|4–6
+|4–1
+|bgcolor="#CCCCCC"|
+|5–2
+|2–4
+|2–1
+|2–1
+|4–4
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|1–1
+|3–5
+|1–3
+|5–1
+|4–2
+|bgcolor="#CCCCCC"|
+|3–1
+|2–1
+|0–1
+|2–4
+|-
+!<small>[[Santiago National|S. National J.]]</small>
+|2–2
+|3–1
+|2–1
+|2–2
+|4–1
+|3–3
+|bgcolor="#CCCCCC"|
+|2–1
+|3–2
+|2–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|2–5
+|2–2
+|2–3
+|3–6
+|2–0
+|3–4
+|1–1
+|bgcolor="#CCCCCC"|
+|3–2
+|1–2
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|2–4
+|1–1
+|3–0
+|3–4
+|1–4
+|2–1
+|1–3
+|2–2
+|bgcolor="#CCCCCC"|
+|2–3
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|3–0
+|2–0
+|1–3
+|3–4
+|5–3
+|3–2
+|2–0
+|2–1
+|2–3
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Schedule==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=AUD|name_AUD=[[Audax Italiano]]
+|team3=SNA|name_SNA=[[Santiago National|Santiago National Juventus]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team6=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team7=SMO|name_SMO=[[Santiago Morning]]
+|team8=BAD|name_BAD=[[Bádminton F.C.|Badminton]]
+|team9=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team10=UES|name_UES=[[Unión Española]]
+|win_UCH=12|draw_UCH=2|loss_UCH=4|gf_UCH=46|ga_UCH=31|status_UCH=C
+|win_AUD=10|draw_AUD=3|loss_AUD=5|gf_AUD=51|ga_AUD=38
+|win_SNA=8|draw_SNA=6|loss_SNA=4|gf_SNA=36|ga_SNA=32
+|win_COL=10|draw_COL=1|loss_COL=7|gf_COL=45|ga_COL=37
+|win_GCR=7|draw_GCR=4|loss_GCR=7|gf_GCR=47|ga_GCR=49
+|win_MAG=8|draw_MAG=1|loss_MAG=9|gf_MAG=47|ga_MAG=49
+|win_SMO=6|draw_SMO=3|loss_SMO=9|gf_SMO=43|ga_SMO=48
+|win_BAD=4|draw_BAD=6|loss_BAD=8|gf_BAD=38|ga_BAD=47
+|win_UCA=5|draw_UCA=4|loss_UCA=9|gf_UCA=34|ga_UCA=43
+|win_UES=3|draw_UES=4|loss_UES=11|gf_UES=30|ga_UES=43
+
+|col_C=#ffd700|text_C=
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1940 champions|[[Club Universidad de Chile|Universidad de Chile]]|1st}}
+
+==Topscorers==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} Pedro Valenzuela ||[[Deportes Magallanes|Magallanes]]||'''20'''
+|-
+||{{flagicon|CHI}} [[:es:Víctor Alonso|Víctor Alonso]]||[[Club Universidad de Chile|Universidad de Chile]]||'''20'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile40.html RSSSF Chile 1940]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1940 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1940 in Chilean football|Primera]]
+[[Category:1940 in South American football leagues|Chile]]

@@ -1,0 +1,3424 @@
+En este anexo se detallan los partidos del torneo de la [[Primera División de Chile 2018]], detallados por cada una de las 30 fechas de la primera y segunda rueda.
+
+== Detalle de partidos ==
+=== Primera rueda ===
+==== Fecha 1 ====
+{{Partido
+|fecha         = {{fecha|2|2|2018}}, 20:00
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 2:1''' (1:0)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Guillermo Hauche|Hauche]] {{gol|3|a.g.}}<br />[[Luciano Aued|Aued]] {{gol|51|pen.}}  
+|golesvisita   = {{gol|56|a.g.}} [[Matías Dituro|Dituro]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 9.756
+|refe          = César Deischler
+|reporte       = http://www.anfp.cl/noticia/30163/universidad-catolica-abre-el-torneo-con-un-triunfo-ante-deportes-temuco-en-san-carlos
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|2|2018}}, 12:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado     = 1:2''' (0:1)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Flavio Ciampichetti|Ciampichetti]] {{gol|54|pen.}}
+|golesvisita   = {{gol|39||80}} [[Esteban Paredes|Paredes]] 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 9.216
+|refe          = Francisco Gilabert
+|reporte       = http://anfp.cl/noticia/30167/colo-colo-logra-ajustada-victoria-en-el-norte-ante-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|2|2018}}, 17:30
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 1:2''' (1:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Matías Campos López|Campos López]] {{gol|2}}
+|golesvisita   = {{gol|60||89}} [[Brian Fernández|Fernández]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna (Chile)|La Cisterna]]
+|asistencia    = 1.501
+|refe          = [[Cristián Garay]]
+|reporte       = http://anfp.cl/noticia/30169/union-la-calera-retorno-a-la-elite-con-triunfo-sobre-palestino
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|2|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 0:2''' (0:1)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = 
+|golesvisita   = {{gol|34||68}} [[Joel Acosta|Acosta]] 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 1.833
+|refe          = Héctor Jona
+|reporte       = http://anfp.cl/noticia/30172/ohiggins-sale-victorioso-en-su-visita-a-universidad-de-concepcion
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|2|2018}}, 12:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 2:3''' (1:1)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Óscar Salinas|Salinas]] {{gol|33}}<br />[[Diego Orellana|Orellana]] {{gol|73}}
+|golesvisita   = {{gol|35}} [[Raúl Becerra (futbolista)|Becerra]] <br /> {{gol|63}} [[Gonzalo Bustamante|Bustamante]] <br /> {{gol|67|pen.}}[[Diego Fabián Torres|Torres]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.532
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/30176/deportes-iquique-sorprende-a-everton-y-se-lleva-los-puntos-desde-vina-del-mar
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|2|2018}}, 18:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 1:2''' (1:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Mauricio Pinilla|Pinilla]] {{gol|15|pen.}}
+|golesvisita   = {{gol|4}} [[Misael Dávila|Dávila]] <br /> {{gol|76}} [[Tobías Figueroa|Figueroa]] 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa|Santiago (Ñuñoa)]]
+|asistencia    = 37.089
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/30179/union-espanola-vencio-a-la-u-en-un-intenso-compromiso-en-nunoa
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|2|2018}}, 20:30
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 2:4''' (0:1)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Ignacio Jeraldino|Jeraldino]] {{gol|67}}<br />[[Joe Abrigo|Abrigo]] {{gol|70}}	
+|golesvisita   = {{gol|44}} [[Sergio Bareiro|Bareiro]] <br /> {{gol|64}} [[Claudio Sepúlveda|Sepúlveda]] <br /> {{gol|65}} [[Jimmy Martínez|Martínez]] <br /> {{gol|76}} [[Gabriel Torres|Torres]] 
+|estadio       = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.557
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/30181/huachipato-se-impuso-a-domicilio-a-audax-italiano-en-un-emocionante-compromiso
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|2|2018}}, 20:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Lucio Compagnucci|Compagnucci]] {{gol|84}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.562
+|refe          = Cristián Andaur
+|reporte       = http://anfp.cl/noticia/30189/san-luis-vence-con-lo-justo-a-curico-unido-en-el-cierre-de-la-fecha
+}}
+
+==== Fecha 2 ====
+{{Partido
+|fecha         = {{fecha|9|2|2018}}, 19:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 1:3''' (0:2)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Brian Fernández|Fernández]] {{gol|71}}
+|golesvisita   = {{gol|10}} [[Bruno Romo|Romo]]<br />{{gol|37}} [[Renato González de la Hoz|González]]<br />{{gol|67}} [[Eduard Bello|Bello]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.319
+|refe          = Fabián Aracena
+|reporte       = http://anfp.cl/noticia/30221/deportes-antofagasta-recupero-terreno-tras-vencer-a-union-la-calera-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|9|2|2018}}, 21:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 2:2''' (0:1)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Misael Dávila|Dávila]] {{gol|55}}<br />[[Pablo Aránguiz|Aránguiz]] {{gol|72}}
+|golesvisita   = {{gol|1}} [[Roberto Gutiérrez|Gutiérrez]]<br />{{gol|83}} [[Matías Campos López|Campos López]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 3.093
+|refe          = Francisco Gilabert
+|reporte       = http://anfp.cl/noticia/30222/palestino-rescato-un-empate-en-vibrante-clasico-de-colonias
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|2|2018}}, 18:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 1:2''' (0:1)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Diego Fabián Torres|Torres]] {{gol|70}}
+|golesvisita   = {{gol|37}} [[Nicolás Guerra (futbolista)|Guerra]]<br />{{gol|60|pen.}} [[Mauricio Pinilla|Pinilla]] 
+|estadio       = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad        = [[Calama]]
+|asistencia    = 4.485
+|refe          = Cristián Andaur
+|reporte       = http://anfp.cl/noticia/30227/la-u-se-reivindica-con-un-triunfo-sobre-deportes-iquique-en-calama
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|2|2018}}, 20:30
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]]
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Matías Donoso|Donoso]] {{gol|67}}
+|golesvisita   = {{gol|76}} [[Guillermo Pacheco|Pacheco]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.441
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/30230/deportes-temuco-empato-con-la-universidad-de-concepcion-en-el-cierre-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|2|2018}}, 12:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 1:1''' (1:1)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Leonardo Povea|Povea]] {{gol|38}}
+|golesvisita   = {{gol|12}} [[Rodrigo González Catalán|González]] 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.629
+|refe          = José Cabero
+|reporte       = http://anfp.cl/noticia/30232/huachipato-y-san-luis-igualaron-en-un-intenso-compromiso-en-talcahuano
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|2|2018}}, 18:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 1:3''' (0:2)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Martín Miguel Cortés|Cortés]] {{gol|46}}
+|golesvisita   = {{gol|23|pen.}} [[Luciano Aued|Aued]]<br />{{gol|45}} [[David Llanos|Llanos]]<br />{{gol|67}} [[Germán Lanaro|Lanaro]] 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 4.329
+|refe          = Héctor Jona
+|reporte       = http://www.anfp.cl/noticia/30235/la-uc-consigue-un-contundente-triunfo-sobre-curico-unido-y-es-lider-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|2|2018}}, 20:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 3:2''' (2:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Esteban Paredes|Paredes]] {{gol|8||22||90+1}}
+|golesvisita   = {{gol|55}} [[Sergio Santos Gomes|Santos]]<br />{{gol|90}} [[Osvaldo Bosso|Bosso]] 
+|estadio       = [[Estadio Monumental de Chile|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 30.754
+|refe          = Felipe González
+|reporte       = http://www.anfp.cl/noticia/30241/colo-colo-supero-a-audax-italiano-en-otra-jornada-goleadora-de-esteban-paredes
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|2|2018}}, 20:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 1:2''' (0:1)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Nicolás Mazzola|Mazzola]] {{gol|73}}
+|golesvisita   = {{gol|26}} [[Óscar Salinas|Salinas]]<br />{{gol|60}} [[Álvaro Madrid|Madrid]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 7.667
+|refe          = [[Piero Maza]]
+|reporte       = http://www.anfp.cl/noticia/30247/everton-suma-su-primer-triunfo-en-el-torneo-tras-vencer-a-domicilio-a-ohiggins
+}}
+
+==== Fecha 3 ====
+{{Partido
+|fecha         = {{fecha|16|2|2018}}, 20:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 3:0''' (1:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Nicolás Guerra (futbolista)|Guerra]] {{gol|39}}<br />[[Mauricio Pinilla|Pinilla]] {{gol|54}}<br />[[David Pizarro|Pizarro]] {{gol|62}}
+|golesvisita   = 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 28.856
+|refe          = Francisco Gilabert
+|reporte       = http://www.anfp.cl/noticia/30280/universidad-de-chile-se-impuso-con-contundencia-ante-san-luis-en-el-nacional
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|2|2018}}, 12:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = 
+|golesvisita   = {{gol|19}} [[David Llanos|Llanos]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 6.524
+|refe          = Cristián Andaur
+|reporte       = http://www.anfp.cl/noticia/30283/la-uc-sigue-con-su-arranque-perfecto-tras-victoria-sobre-everton-en-sausalito
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|2|2018}}, 18:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado = 2:1''' (0:0)
+|visita = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal = [[Roberto Gutiérrez|Gutiérrez]] {{gol|57||90+1}}
+|golesvisita = {{gol|67}} [[Esteban Paredes|Paredes]] 
+|estadio = [[Estadio Nacional de Chile|Nacional]]
+|ciudad = [[Ñuñoa]]
+|asistencia = 7.624
+|refe = [[Julio Bascuñán]]
+|reporte       = http://www.anfp.cl/noticia/30285/palestino-sorprende-a-colo-colo-sumando-su-primer-triunfo-en-el-campeonato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|2|2018}}, 20:30
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 1.092
+|refe          = José Cabero
+|reporte       = http://www.anfp.cl/noticia/30288/universidad-de-concepcion-igualo-con-curico-unido-en-el-cierre-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|2|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = 
+|golesvisita   = {{gol|45+2}} [[Brian Fernández|Fernández]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.048
+|refe          = Christian Rojas
+|reporte       = http://www.anfp.cl/noticia/30292/union-la-calera-se-trae-los-puntos-desde-el-norte-luego-de-vencer-a-deportes-iquique
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|2|2018}}, 18:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 2:1''' (1:0)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Nicolás Oroz|Oroz]] {{gol|38||77}}
+|golesvisita   = {{gol|48}} [[Gabriel Torres|Torres]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.114
+|refe          = [[Cristián Garay]]
+|reporte       = http://www.anfp.cl/noticia/30294/ohiggins-se-impuso-ante-huachipato-y-obtiene-su-primer-triunfo-en-rancagua
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|2|2018}}, 20:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 1:1''' (1:1)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Misael Dávila|Dávila]] {{gol|2}}
+|golesvisita   = {{gol|45+2}} [[Eduard Bello|Bello]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 2.094
+|refe          = Héctor Jona
+|reporte       = http://www.anfp.cl/noticia/30297/union-espanola-y-deportes-antofagasta-no-se-sacan-diferencias-en-independencia
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|2|2018}}, 20:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]]
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Matías Donoso|Donoso]] {{gol|47|a.g.}}
+|golesvisita   = {{gol|16}} [[Mathías Riquero|Riquero]] 
+|estadio       = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad        = [[La Pintana]]
+|asistencia    = 973
+|refe          = [[Piero Maza]]
+|reporte       = http://www.anfp.cl/noticia/30302/audax-italiano-y-deportes-temuco-igualan-en-la-pintana-y-siguen-sin-ganar-en-el-torneo
+}}
+
+==== Fecha 4 ====
+{{Partido
+|fecha         = {{fecha|23|2|2018}}, 20:00
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Matías Zaldivia|Zaldivia]] {{gol|80}}
+|golesvisita   = {{gol|33}} [[Nicolás Mazzola|Mazzola]] 
+|estadio       = [[Estadio Monumental de Chile|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 24.427 
+|refe          = Cristián Andaur
+|reporte       = http://anfp.cl/noticia/30334/colo-colo-y-ohiggins-igualaron-en-intenso-compromiso-en-el-monumental
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|2|2018}}, 12:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 3:0''' (3:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Gabriel Torres|Torres]] {{gol|22||36||40}}
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.383
+|refe          = Fabián Aracena 
+|reporte       = http://anfp.cl/noticia/30338/huachipato-abre-la-jornada-sabatina-en-talcahuano-con-triunfo-ante-universidad-de-concepcion
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|2|2018}}, 18:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = 
+|golesvisita   = {{gol|16}} [[Roberto Gutiérrez|Gutiérrez]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.155
+|refe          = Christian Rojas  
+|reporte       = http://anfp.cl/noticia/30341/palestino-se-lleva-los-puntos-desde-quillota-tras-vencer-a-san-luis
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|2|2018}}, 20:30
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Diego Buonanotte|Buonanotte]] {{gol|71}}
+|golesvisita   = 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 9.406
+|refe          = [[Piero Maza]]  
+|reporte       = http://anfp.cl/noticia/30342/la-uc-se-afianza-en-el-liderato-con-ajustado-triunfo-frente-a-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|2|2018}}, 12:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 2:1''' (0:1)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Hernán Lopes|Lopes]] {{gol|88|a.g.}}<br />[[Luis Valenzuela Toledo|Valenzuela]] {{gol|90+1}}
+|golesvisita   = {{gol|12}} [[Nicolás Royón|Royón]] 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.119
+|refe          = José Cabero 
+|reporte       = http://anfp.cl/noticia/30346/deportes-antofagasta-logro-una-agonica-remontada-frente-a-deportes-iquique-y-se-mete-en-la-parte-alta-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|2|2018}}, 18:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]]
+|resultado     = 0:1''' (0:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = 
+|golesvisita   = {{gol|74}} [[Alejandro Contreras|Contreras]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 14.115
+|refe          = Felipe González 
+|reporte       = http://anfp.cl/noticia/30348/universidad-de-chile-derroto-a-deportes-temuco-en-el-german-becker-y-es-el-sublider-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|2|2018}}, 20:30
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Ignacio Jeraldino|Jeraldino]] {{gol|63}}
+|golesvisita   = 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 541
+|refe          = Héctor Jona 
+|reporte       = http://anfp.cl/noticia/30353/audax-italiano-derroto-a-everton-y-logro-su-primer-triunfo-en-el-campeonato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|2|2018}}, 20:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 4:4''' (1:2)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|37||89}}<br />[[Ricardo Darío Blanco|Blanco]] {{gol|86}}<br />[[Mauro Quiroga|Quiroga]] {{gol|90+2}}
+|golesvisita   = {{gol|1}} [[Pablo Aránguiz|Aránguiz]]<br />{{gol|9||68|pen.|75}} [[Tobías Figueroa|Figueroa]] 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 4.096
+|refe          = César Deischler 
+|reporte       = http://anfp.cl/noticia/30360/curico-unido-reacciono-en-el-final-y-logro-un-increible-empate-frente-a-union-espanola
+}}
+
+==== Fecha 5 ====
+{{Partido
+|fecha         = {{fecha|2|3|2018}}, 17:30
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]] 
+|goleslocal    = [[Matías Campos López|Campos López]] {{gol|54}}
+|golesvisita   = {{gol|41}} [[Ignacio Jeraldino|Jeraldino]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 1.413
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://anfp.cl/noticia/30393/palestino-igualo-con-audax-italiano-no-se-superaron-en-el-clasico-de-colonias
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|3|2018}}, 20:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 2:1''' (1:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Patricio Rubio|Rubio]] {{gol|1||86}}
+|golesvisita   = {{gol|54}} [[Gerson Martínez|Martínez]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.828
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/30394/everton-vencio-sobre-el-final-a-san-luis-y-retorno-al-triunfo-en-el-campeonato-scotiabank
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|3|2018}}, 18:00
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]]
+|resultado     = 2:1''' (1:1)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Octavio Rivero|Rivero]] {{gol|28||61}}
+|golesvisita   = {{gol|8}} [[Valber Huerta|Huerta]] 
+|estadio       = [[Estadio Monumental de Chile|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 22.322
+|refe          = César Deischler
+|reporte       = http://anfp.cl/noticia/30398/colo-colo-remonto-a-tiempo-y-derroto-a-huachipato-en-monumental
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|3|2018}}, 20:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 2:3''' (0:1)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Sebastián Jaime|Jaime]] {{gol|62}} <br> [[Tobías Figueroa|Figueroa]] {{gol|69}}
+|golesvisita   = {{gol|14|pen.}} [[Fernando Manríquez|Manríquez]]<br>{{gol|49}} [[Jean Meneses|Meneses]]<br>{{gol|76}} [[Sergio Vittor|Vittor]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 2.027
+|refe          = José Cabero
+|reporte       = http://anfp.cl/noticia/30401/universidad-de-concepcion-derroto-a-union-espanola-y-logra-primer-triunfo-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|3|2018}}, 18:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 0:1''' (0:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = 
+|golesvisita   = {{gol|84}} [[César Fuentes|Fuentes]] 
+|estadio       = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad        = [[Calama]]
+|asistencia    = 1.940
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/30410/la-uc-derroto-a-deportes-iquique-en-calama-y-se-mantiene-solido-en-el-liderato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|3|2018}}, 20:30
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Mauricio Pinilla|Pinilla]] {{gol|42}} <br> [[Ángelo Araos|Araos]] {{gol|89}}
+|golesvisita   = 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 36.450
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/30413/universidad-de-chile-cumple-la-tarea-y-vence-a-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|3|2018}}, 18:30
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 1.908
+|refe          = Francisco Gilabert
+|reporte       = http://anfp.cl/noticia/30422/union-la-calera-y-curico-unido-se-bloquearon-igualando-sin-goles-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|3|2018}}, 21:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Nicolás Oroz|Oroz]] {{gol|42}} <br> [[Roberto Cereceda|Cereceda]] {{gol|74}}
+|golesvisita   = 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 6.083
+|refe          = Fabián Aracena
+|reporte       = http://anfp.cl/noticia/30424/ohiggins-se-mete-puestos-de-avanzada-tras-vencer-a-deportes-temuco-en-el-teniente
+}}
+
+==== Fecha 6 ====
+{{Partido
+|fecha         = {{fecha|16|3|2018}}, 20:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 3:2''' (1:0)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Alfredo Ábalos|Ábalos]] {{gol|18}}<br>[[Kevin Harbottle|Harbottle]] {{gol|50}}<br>[[Mathías Riquero|Riquero]] {{gol|75}}
+|golesvisita   = {{gol|65|pen.}} [[Roberto Gutiérrez|Gutiérrez]]<br>{{gol|90+2}} [[José Luis Muñoz Muñoz|Muñoz]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.298
+|refe          = Cristián Andaur 
+|reporte       = http://anfp.cl/noticia/30481/deportes-temuco-logra-su-primera-victoria-en-el-campeonato-tras-derrotar-a-palestino-en-el-german-becker
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|3|2018}}, 12:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 0:1''' (0:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = 
+|golesvisita   = {{gol|90+1}} [[Lorenzo Reyes|Reyes]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 7.849
+|refe          = Felipe González  
+|reporte       = http://anfp.cl/noticia/30484/la-u-pone-presion-al-lider-tras-agonica-victoria-sobre-everton
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|17|3|2018}}, 20:30
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 3:0''' (1:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Ricardo Darío Blanco|Blanco]] {{gol|11||62}} <br> [[Nicolás Gauna|Gauna]] {{gol|69}}
+|golesvisita   = 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 1.897
+|refe          = [[Cristián Garay]] 
+|reporte       = http://anfp.cl/noticia/30487/curico-unido-logra-su-primera-victoria-del-torneo-tras-vencer-a-audax-italiano-en-la-granja
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|3|2018}}, 12:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 2:1''' (0:1)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Jean Paul Pineda|Pineda]] {{gol|79}}<br>[[Fernando Manríquez|Manríquez]] {{gol|86|pen.}}
+|golesvisita   = {{gol|43}} [[Octavio Rivero|Rivero]] 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 12.789
+|refe          = Héctor Jona  
+|reporte       = http://anfp.cl/noticia/30490/universidad-de-concepcion-reacciono-a-tiempo-y-logro-un-trabajado-triunfo-ante-colo-colo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|3|2018}}, 18:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 3:2''' (2:2)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Paulo Magalhães|Magalhães]] {{gol|2||78}} <br> [[Flavio Ciampichetti|Ciampichetti]] {{gol|45+3}}
+|golesvisita   = {{gol|20}} [[Joel Acosta|Acosta]]<br>{{gol|34|a.g.}} [[Bruno Romo|Romo]] 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.735
+|refe          = Francisco Gilabert
+|reporte       = http://anfp.cl/noticia/30496/deportes-antofagasta-escala-en-la-tabla-tras-vencer-a-ohiggins-en-el-calvo-y-bascunan
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|3|2018}}, 18:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 1.871
+|refe          = Fabián Aracena  
+|reporte       = http://anfp.cl/noticia/30498/san-luis-y-deportes-iquique-igualan-en-quillota-y-no-logran-despegar-en-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|3|2018}}, 20:30
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 3:1''' (1:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|7}} <br> [[David Henríquez Mandiola|Henríquez]] {{gol|53}} <br> [[David Llanos|Llanos]] {{gol|90+4}}
+|golesvisita   = {{gol|31}} [[Tobías Figueroa|Figueroa]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 11.314
+|refe          = César Deischler  
+|reporte       = http://anfp.cl/noticia/30503/universidad-catolica-mantiene-el-liderato-tras-imponer-sus-terminos-ante-union-espanola
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|3|2018}}, 20:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 2:0''' (0:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Gabriel Torres|Torres]] {{gol|63}} <br> [[Javier Altamirano|Urzúa]] {{gol|74}}
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.521
+|refe          = Nicolás Gamboa
+|reporte       = http://anfp.cl/noticia/30511/huachipato-se-mete-en-la-lucha-luego-de-imponer-su-localia-ante-union-la-calera
+}}
+
+==== Fecha 7 ====
+{{Partido
+|fecha         = {{fecha|30|3|2018}}, 18:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 2:3''' (1:1)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Bryan Carrasco|Carrasco]] {{gol|4|pen.}}, {{gol|66}} 
+|golesvisita   = {{gol|38}} [[Cristián Vilches|Vilches]]<br>{{gol|49}} [[Fabián Monzón|Monzón]]<br>{{gol|63}}  [[Isaac Díaz|Díaz]] 
+|estadio       = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 7.385
+|refe          = César Deischler 
+|reporte       = http://anfp.cl/noticia/30570/la-u-nuevamente-pone-presion-al-lider-tras-victoria-sobre-audax-italiano
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|3|2018}}, 12:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Jaime Valdés|Valdés]] {{gol|42|pen.}}
+|golesvisita   = 
+|estadio       = [[Estadio Monumental de Chile|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 29.004
+|refe          = [[Julio Bascuñán]]  
+|reporte       = http://anfp.cl/noticia/30573/colo-colo-se-queda-con-el-clasico-174-y-le-quita-el-invicto-a-la-uc
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|3|2018}}, 15:30
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    =  [[Jimmy Martínez|Martínez]] {{gol|39}} <br> [[Gabriel Torres|Torres]] {{gol|72}} 
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.997
+|refe          = Francisco Gilabert  
+|reporte       = http://anfp.cl/noticia/30575/huachipato-sigue-en-la-parte-alta-tras-ganar-a-everton
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|3|2018}}, 18:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]]
+|resultado     = 4:0''' (2:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Nicolás Mazzola|Mazzola]] {{gol|25}} <br> [[Nicolás Oroz|Oroz]] {{gol|32}} <br> [[Roberto Cereceda|Cereceda]] {{gol|50}} <br> [[Joel Acosta|Acosta]] {{gol|64}}
+|golesvisita   = 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.592
+|refe          = Christian Rojas  
+|reporte       = http://anfp.cl/noticia/30577/ohiggins-golea-a-san-luis-y-se-mete-en-la-parte-alta-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|31|3|2018}}, 20:30
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Ricardo Darío Blanco|Blanco]] {{gol|84}}
+|golesvisita   = {{gol|40}} [[Mathías Riquero|Riquero]]  
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 3.709
+|refe          = José Cabero  
+|reporte       = http://anfp.cl/noticia/30581/curico-unido-rescato-un-merecido-empate-ante-deportes-temuco
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|4|2018}}, 12:30
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]]
+|resultado     = 1:3''' (1:1)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Diego Fabián Torres|Torres]] {{gol|45+1}}
+|golesvisita   = {{gol|13}} [[Jonathan Benítez|Benítez]]<br>{{gol|48|a.g.}} [[Hernán Lopes|Lopes]]<br>{{gol|77}} [[Luis Riveros Valenzuela|Riveros]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 1.945
+|refe          = Carlos Ulloa  
+|reporte       = http://anfp.cl/noticia/30585/universidad-de-concepcion-sigue-firme-en-el-torneo-tras-derrotar-a-deportes-iquique-en-cavancha
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|4|2018}}, 15:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]]
+|resultado     = 1:1''' (1:0)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Matías Campos López|Campos López]] {{gol|4}}
+|golesvisita   = {{gol|65}} [[Michael Lepe|Lepe]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 1.639
+|refe          = [[Piero Maza]]  
+|reporte       = http://anfp.cl/noticia/30587/palestino-y-deportes-antofagasta-repartieron-puntos-en-la-cisterna
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|4|2018}}, 17:30
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Yonathan Andia|Andía]] {{gol|8}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.184
+|refe          = Cristián Andaur  
+|reporte       = http://anfp.cl/noticia/30589/union-la-calera-vence-por-la-minima-a-union-espanola-y-escala-en-la-tabla
+}}
+
+==== Fecha 8 ====
+{{Partido
+|fecha         = {{fecha|6|4|2018}}, 20:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 0:4''' (0:0)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = 
+|golesvisita   = {{gol|54}} [[Nicolás Royón|Royón]]<br>{{gol|67}} [[Diego Fernández Castro|Fernández]]<br>{{gol|76|pen.}} [[Raúl Becerra (futbolista)|Becerra]]  <br>{{gol|90+4}} [[Hans Salinas|H. Salinas]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.477
+|refe          = Christian Rojas  
+|reporte       = http://anfp.cl/noticia/30627/deportes-iquique-dejo-el-ultimo-lugar-de-la-tabla-tras-vencer-a-deportes-temuco
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|4|2018}}, 12:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 1:3''' (0:3)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Óscar Salinas|O. Salinas]] {{gol|83}}
+|golesvisita   = {{gol|21||38}} [[Mariano Barbieri|Barbieri]]<br>{{gol|44}} [[Fernando Saavedra|Saavedra]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.596
+|refe          = José Cabero 
+|reporte       = http://anfp.cl/noticia/30632/union-la-calera-sigue-en-alza-tras-vencer-a-everton-en-sausalito
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|4|2018}}, 15:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 1.870
+|refe          = Fabián Aracena  
+|reporte       = http://anfp.cl/noticia/30634/deportes-antofagasta-y-huachipato-repartieron-puntos-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|4|2018}}, 17:30
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 2:1''' (2:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Jorge Deschamps|Deschamps]] {{gol|28|a.g.}} <br> [[Yeferson Soteldo|Soteldo]] {{gol|42}}
+|golesvisita   = {{gol|47}} [[Sebastián Zúñiga|Zúñiga]] 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 28.712
+|refe          = Cristián Andaur 
+|reporte       = http://anfp.cl/noticia/30636/la-u-vencio-a-curico-unido-y-sigue-en-lo-mas-alto-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|4|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]]
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Jean Paul Pineda|Pineda]] {{gol|59}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 1.025
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/30639/universidad-de-concepcion-derroto-a-audax-italiano-en-el-cierre-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|4|2018}}, 15:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Boris Sagredo|Sagredo]] {{gol|90+1}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 4.577
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/30643/san-luis-de-quillota-vencio-en-los-descuentos-y-con-lo-justo-a-colo-colo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|4|2018}}, 17:30
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 2:1''' (2:1)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Diego Buonanotte|Buonanotte]] {{gol|9}}<br>[[Carlos Lobos|Lobos]] {{gol|45+3}}
+|golesvisita   = {{gol|40|pen.}} [[Roberto Gutiérrez|Gutiérrez]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 10.637
+|refe          = César Deischler  
+|reporte       = http://anfp.cl/noticia/30647/universidad-catolica-vence-a-palestino-y-comparte-el-liderato-con-universidad-de-chile
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|4|2018}}, 20:00
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 2:0''' (0:0)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Tobías Figueroa|Figueroa]] {{gol|62}}<br>[[Sebastián Jaime|Jaime]] {{gol|72}}
+|golesvisita   = 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 3.234
+|refe          = Ángelo Hermosilla  
+|reporte       = http://anfp.cl/noticia/30649/union-espanola-cierra-la-fecha-con-un-triunfo-sobre-ohiggins-en-santa-laura
+}}
+
+==== Fecha 9 ====
+{{Partido
+|fecha         = {{fecha|13|4|2018}}, 20:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 1:3''' (0:1)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Gonzalo Abán|Abán]] {{gol|68}}
+|golesvisita   = {{gol|43}} [[Jean Meneses|Meneses]]<br />{{gol|53}} [[Jean Paul Pineda|Pineda]]<br />{{gol|90+3}} [[Luis Riveros Valenzuela|Riveros]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.533
+|refe          = César Deischler
+|reporte       = http://anfp.cl/noticia/30671/universidad-de-concepcion-supera-a-union-la-calera-y-ratifica-su-alza
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|4|2018}}, 12:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]]
+|resultado     = 2:1''' (2:1)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Benjamín Vidal|Vidal]] {{gol|4}} <br> [[Santiago Lizana|Lizana]] {{gol|39}}
+|golesvisita   = {{gol|43}} [[Patricio Rubio|Rubio]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 1.421
+|refe          = Héctor Jona  
+|reporte       = http://anfp.cl/noticia/30678/palestino-hizo-valer-su-condicion-de-local-y-vencio-a-everton
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|4|2018}}, 15:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = 
+|golesvisita   = {{gol|10|pen.}} [[Luciano Aued|Aued]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 8.664
+|refe          = Francisco Gilabert 
+|reporte       = http://anfp.cl/noticia/30679/universidad-catolica-sigue-como-lider-tras-vencer-como-visitante-a-ohiggins
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|4|2018}}, 17:30
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.615
+|refe          = Felipe González  
+|reporte       = http://anfp.cl/noticia/30681/huachipato-y-deportes-temuco-repartieron-puntos-en-talcahuano
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|14|4|2018}}, 20:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 3:4''' (3:1)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Ricardo Darío Blanco|Blanco]] {{gol|8}} <br> [[Mauro Quiroga|Quiroga]] {{gol|11}} <br> [[Gabriel Vargas (futbolista)|Vargas]] {{gol|17}}
+|golesvisita   = {{gol|39}} [[Rodrigo Contreras|Contreras]] <br>{{gol|58||86}} [[Eduard Bello|Bello]]<br>{{gol|89}} [[Jason Flores|Flores]] 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 2.525
+|refe          = Ángelo Hermosilla 
+|reporte       = http://anfp.cl/noticia/30685/deportes-antofagasta-tuvo-una-gran-remontada-superando-a-curico-unido
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|4|2018}}, 12:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]]
+|resultado     = 1:3''' (1:1)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Mauricio Pinilla|Pinilla]] {{gol|6}}
+|golesvisita   = {{gol|34||49}} [[Esteban Paredes|Paredes]]<br>{{gol|85}} [[Claudio Baeza|Baeza]] 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 43.907
+|refe          = [[Roberto Tobar]] 
+|reporte       = http://anfp.cl/noticia/30689/colo-colo-impone-su-jerarquia-frente-a-la-u-al-vencer-en-el-superclasico-183
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|4|2018}}, 15:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = 
+|golesvisita   = {{gol|44}} [[Ramiro González Hernández|González]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.055
+|refe          = [[Piero Maza]]  
+|reporte       = http://anfp.cl/noticia/30692/union-espanola-vencio-con-lo-justo-a-deportes-iquique-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|15|4|2018}}, 20:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Fabián Torres Cuello|Torres]] {{gol|52}}
+|golesvisita   = {{gol|71}} [[Mauro Andrés Caballero|Caballero]] 
+|estadio       = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.097
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://anfp.cl/noticia/30699/audax-italiano-igualo-con-san-luis-en-la-florida
+}}
+
+==== Fecha 10 ====
+{{Partido
+|fecha         = {{fecha|20|4|2018}}, 20:00
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado     = 2:1''' (1:0)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Pablo Aránguiz|Aránguiz]] {{gol|31}}<br>[[Gary Tello|Tello]] {{gol|51}}
+|golesvisita   = {{gol|88}} [[Javier Parraguez|Parraguez]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 2.245
+|refe          = Héctor Jona
+|reporte       = http://anfp.cl/noticia/30727/union-espanola-sigue-en-racha-victoriosa-luego-de-superar-a-huachipato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|4|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 2:1''' (1:0)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Nicolás Royón|Royón]] {{gol|6}}<br>[[Juan Pablo Miño|Miño]] {{gol|50}}
+|golesvisita   = {{gol|82}} [[Diego Vallejos|Vallejos]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 1.666
+|refe          = Franco Arrué
+|reporte       = http://anfp.cl/noticia/30732/deportes-iquique-suma-triunfo-vital-frente-a-palestino
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|4|2018}}, 17:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Esteban Paredes|Paredes]] {{gol|41}}<br>[[José Luis Gamonal|Gamonal]] {{gol|90+5|a.g.}}
+|golesvisita   = 
+|estadio       = [[Estadio Monumental de Chile|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 20.436
+|refe          = Francisco Gilabert
+|reporte       = http://www.anfp.cl/noticia/30735/colo-colo-vence-a-deportes-temuco-y-continua-su-repunte-en-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|4|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 2:0''' (0:0)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Fernando Manríquez|Manríquez]] {{gol|63|pen.}}<br />[[Jean Meneses|Meneses]] {{gol|67}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 1.523
+|refe          = Cristián Andaur
+|reporte       = http://www.anfp.cl/noticia/30741/universidad-de-concepcion-no-para-de-ganar-y-ahora-lo-hizo-frente-a-everton
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|4|2018}}, 12:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 2:2''' (0:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Pablo Calandria|Calandria]] {{gol|80|pen.}}<br />[[Ramón Ignacio Fernández|Fernández]] {{gol|90+3}}
+|golesvisita   = {{gol|60}} [[Nicolás Gauna|Gauna]]<br />{{gol|86}} [[Mauro Quiroga|Quiroga]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 5.625
+|refe          = César Deischler
+|reporte       = http://www.anfp.cl/noticia/30744/ohiggins-rescato-un-empate-ante-curico-unido-en-los-minutos-finales
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|4|2018}}, 15:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 6:1''' (3:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Víctor Retamal|Retamal]] {{gol|13}}<br />[[Brian Fernández|Fernández]] {{gol|22||76}}<br />[[Fernando Saavedra|Saavedra]] {{gol|35}}<br />[[Álvaro Césped|Césped]] {{gol|47}}<br />[[Francisco Castro|Castro]] {{gol|83}}
+|golesvisita   = {{gol|54}} [[Mauricio Pinilla|Pinilla]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 5.255
+|refe          = Christian Rojas
+|reporte       = http://www.anfp.cl/noticia/30747/union-la-calera-golea-a-universidad-de-chile-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|4|2018}}, 17:30
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[David Llanos|Llanos]] {{gol|79}}
+|golesvisita   = 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 11.055
+|refe          = Felipe González
+|reporte       = http://www.anfp.cl/noticia/30748/universidad-catolica-vencio-por-la-minima-a-audax-italiano-y-se-escapa-en-la-cima
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|4|2018}}, 20:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Rodrigo Contreras|Contreras]] {{gol|22}}
+|golesvisita   = 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 1.579
+|refe          = José Cabero
+|reporte       = http://www.anfp.cl/noticia/30757/deportes-antofagasta-sigue-con-su-buena-campana-tras-vencer-a-san-luis
+}}
+
+==== Fecha 11 ====
+{{Partido
+|fecha         = {{fecha|28|4|2018}}, 12:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]]
+|resultado     = 0:0
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 7.453
+|refe          = [[Roberto Tobar]]  
+|reporte       = http://anfp.cl/noticia/30787/curico-unido-y-colo-colo-hicieron-tablas-en-la-granja
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|4|2018}}, 15:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]]
+|resultado     = 2:2''' (0:1)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[José Bizama|Bizama]] {{gol|50}}<br>[[Javier Parraguez|Parraguez]] {{gol|86}}
+|golesvisita   = {{gol|10}} [[Raúl Becerra (futbolista)|Becerra]]<br>{{gol|64}} [[Leonardo Espinoza Solís|Espinoza]] 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.014
+|refe          = [[Cristián Garay]]  
+|reporte       = http://anfp.cl/noticia/30789/huachipato-rescato-un-agonico-empate-ante-deportes-iquique-en-talcahuano
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|4|2018}}, 17:30
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Patricio Rubio|Rubio]] {{gol|74}}
+|golesvisita   = {{gol|32}} [[Ramiro González Hernández|González]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.473
+|refe          = Francisco Gilabert  
+|reporte       = http://anfp.cl/noticia/30791/everton-y-union-espanola-siguen-con-los-empates-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|4|2018}}, 20:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.454
+|refe          = César Deischler  
+|reporte       = http://anfp.cl/noticia/30794/audax-italiano-y-deportes-antofagasta-repartieron-puntos-en-el-cierre-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|4|2018}}, 12:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 2:3''' (1:0)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Julián Rodrigo Fernández|J. Fernández]] {{gol|26}} <br> [[Roberto Gutiérrez|Gutiérrez]] {{gol|72}}
+|golesvisita   = {{gol|52}} [[Nicolás Mazzola|Mazzola]]<br>{{gol|75}} [[Bastián San Juan|San Juan]]<br>{{gol|79}} [[Nicolás Oroz|Oroz]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 2.144
+|refe          = Fabián Aracena
+|reporte       = http://anfp.cl/noticia/30799/ohiggins-vuelve-al-triunfo-tras-vencer-a-palestino-en-el-inicio-de-la-jornada-dominical
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|4|2018}}, 15:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 0:2''' (0:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = 
+|golesvisita   = {{gol|63}} [[Brian Fernández|B. Fernández]]<br>{{gol|90+3}} [[Mariano Barbieri|Barbieri]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 4.263
+|refe          = Felipe González 
+|reporte       = http://anfp.cl/noticia/30801/union-la-calera-se-mete-en-la-parte-alta-de-tabla-tras-vencer-a-deportes-temuco
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|4|2018}}, 17:30
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 1:2''' (0:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Nicolás Guerra (futbolista)|Guerra]] {{gol|50}}
+|golesvisita   = {{gol|59}} [[Luis Riveros Valenzuela|Riveros]]<br>{{gol|62}} [[Jean Meneses|Meneses]] 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 31.001
+|refe          = [[Piero Maza]] 
+|reporte       = http://anfp.cl/noticia/30803/universidad-de-concepcion-es-el-nuevo-sublider-del-torneo-tras-imponerse-a-la-u
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|4|2018}}, 20:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]]
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Mauro Andrés Caballero|Caballero]] {{gol|51}}
+|golesvisita   = {{gol|59}} [[Carlos Lobos (futbolista)|Lobos]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 4.812
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/30805/la-uc-consiguio-un-trabajado-empate-en-su-visita-a-san-luis-de-quillota
+}}
+
+==== Fecha 12 ====
+{{Partido
+|fecha         = {{fecha|4|5|2018}}, 20:00
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 4:0''' (2:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Tobías Figueroa|Figueroa]] {{gol|3||63}}<br>[[Pablo Aránguiz|Aránguiz]] {{gol|33|pen.}}<br>[[Ramiro Carrera|Carrera]] {{gol|74}}
+|golesvisita   = 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 2.232
+|refe          = Ángelo Hermosilla
+|reporte       = http://www.anfp.cl/noticia/30827/union-espanola-tuvo-una-noche-contundente-tras-golear-a-san-luis
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|5|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 2:2''' (1:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Nicolás Peñailillo|Peñailillo]] {{gol|20}}<br />[[Hans Salinas|Salinas]] {{gol|58}}
+|golesvisita   = {{gol|57}} [[Francisco Rolando Silva|Silva]]<br />{{gol|78}} [[Mauro Quiroga|Quiroga]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.067
+|refe          = Héctor Jona
+|reporte       = http://www.anfp.cl/noticia/30830/deportes-iquique-y-curico-unido-reparten-puntos-en-un-entretenido-partido
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|5|2018}}, 15:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado     = 3:2''' (2:0)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Luis Marcelo Salas|Salas]] {{gol|34}}<br />[[Eduard Bello|Bello]] {{gol|36}}<br />[[Renato González de la Hoz|González]] {{gol|90+4}}
+|golesvisita   = {{gol|72}} [[Cristián Canío|Canío]]<br />{{gol|85}} [[Matías Donoso|Donoso]] 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.147
+|refe          = [[Cristián Garay]]
+|reporte       = http://www.anfp.cl/noticia/30835/deportes-antofagasta-vencio-agonicamente-a-deportes-temuco-y-escala-al-podio-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|5|2018}}, 17:30
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]]
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Mariano Barbieri|Barbieri]] {{gol|83}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.459
+|refe          = [[Roberto Tobar]]
+|reporte       = http://www.anfp.cl/noticia/30838/union-la-calera-logra-agonico-triunfo-ante-audax-italiano-y-se-mete-en-la-parte-alta-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|5|2018}}, 20:00
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]]
+|resultado     = 3:1''' (1:1)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|24}}<br />[[Diego Buonanotte|Buonanotte]] {{gol|69}}<br />[[David Llanos|Llanos]] {{gol|75}}
+|golesvisita   = {{gol|34}} [[Gabriel Torres|Torres]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 10.696
+|refe          = [[Piero Maza]]
+|reporte       = http://www.anfp.cl/noticia/30840/universidad-catolica-vence-a-huachipato-y-continua-al-mando-del-campeonato-scotiabank-2018
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|5|2018}}, 12:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]]
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = 
+|golesvisita   = {{gol|45+4}} [[Matías Nicolás Rodríguez|Rodríguez]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 9.684
+|refe          = Franco Arrué
+|reporte       = http://anfp.cl/noticia/30843/universidad-de-chile-regresa-a-los-triunfos-tras-victoria-sobre-ohiggins
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|5|2018}}, 15:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]]
+|resultado     = 1:2''' (0:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Enzo Guerrero|Guerrero]] {{gol|55}}
+|golesvisita   = {{gol|77}} [[Jean Meneses|Meneses]]<br>{{gol|90+1}} [[Santiago Silva Gerez|Silva]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 1.560
+|refe          = Carlos Ulloa
+|reporte       = http://anfp.cl/noticia/30844/universidad-de-concepcion-logro-agonico-triunfo-ante-palestino-y-sigue-como-sublider
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|5|2018}}, 17:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 3:1''' (1:1)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Jorge Valdivia|Valdivia]] {{gol|11}}<br>[[Esteban Paredes|Paredes]] {{gol|52||74}}
+|golesvisita   = {{gol|36}} [[Lucas Mugni|Mugni]] 
+|estadio       = [[Estadio Monumental de Chile|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 24.571
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/30847/colo-colo-vencio-a-everton-y-se-mantiene-en-la-lucha
+}}
+
+==== Fecha 13 ====
+{{Partido
+|fecha         = {{fecha|11|5|2018}}, 20:00
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Monumental de Chile|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 24.502
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/30878/colo-colo-y-deportes-iquique-no-se-sacaron-diferencias-en-el-monumental
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|5|2018}}, 12:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 1:2''' (1:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Boris Sagredo|Sagredo]] {{gol|29}}
+|golesvisita   = {{gol|61}} [[Pablo Alvarado|Alvarado]] <br>{{gol|89}} [[Gonzalo Abán|Abán]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 4.592
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://anfp.cl/noticia/30884/union-la-calera-se-quedo-con-un-clasico-que-vivio-una-fiesta-en-las-tribunas
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|5|2018}}, 15:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Claudio Sepúlveda|Sepúlveda]] {{gol|84}}
+|golesvisita   = {{gol|58}} [[Diego Torres (futbolista chileno)|Torres]] 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.414
+|refe          = Francisco Gilabert
+|reporte       = http://anfp.cl/noticia/30885/huachipato-y-palestino-fueron-fuerzas-parejas-en-talcahuano
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|5|2018}}, 20:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Patricio Rubio|Rubio]] {{gol|78}}
+|golesvisita   = {{gol|14}} [[Ricardo Darío Blanco|Blanco]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.780
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/30891/everton-y-curico-unido-reparten-puntos-pero-siguen-sin-conseguir-el-esperado-despegue
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|5|2018}}, 12:00
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 1:1''' (1:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Diego Buonanotte|Buonanotte]] {{gol|45}}
+|golesvisita   = {{gol|65}} [[Mauricio Pinilla|Pinilla]] 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 12.282
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/30895/el-clasico-universitario-186-termino-igualado-en-intenso-partido-jugado-en-san-carlos
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|5|2018}}, 15:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 2:0''' (2:0)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Alfredo Ábalos|Ábalos]] {{gol|18}} <br> [[Mathías Riquero|Riquero]] {{gol|23}}
+|golesvisita   = 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 3.930
+|refe          = Cristián Andaur 
+|reporte       = http://anfp.cl/noticia/30896/deportes-temuco-consiguio-un-vital-triunfo-ante-union-espanola-y-escapa-del-fondo-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|5|2018}}, 17:30
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 1:2''' (1:1)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Bryan Carrasco|Carrasco]] {{gol|5}}
+|golesvisita   = {{gol|20}} [[Pablo Calandria|Calandria]]<br>{{gol|54}} [[Joel Acosta|Acosta]] 
+|estadio       = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.557
+|refe          = Ángelo Hermosilla 
+|reporte       = http://anfp.cl/noticia/30899/ohiggins-vence-a-audax-italiano-y-escala-posiciones-en-el-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|13|5|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 3:2''' (1:2)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Jean Meneses|Meneses]] {{gol|23}} <br> [[Hugo Droguett|Droguett]] {{gol|46}} <br> [[Sergio Vittor|Vittor]] {{gol|76}}
+|golesvisita   = {{gol|4}} [[Michael Lepe|Lepe]]<br>{{gol|6}} [[Eduard Bello|Bello]] 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 1.229
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/30908/universidad-de-concepcion-da-vuelta-el-marcador-frente-a-deportes-antofagasta-y-queda-mas-cerca-del-lider
+}}
+
+==== Fecha 14 ====
+{{Partido
+|fecha         = {{fecha|18|5|2018}}, 20:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 1:2''' (1:2)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Nicolás Guerra (futbolista)|Guerra]] {{gol|10}}
+|golesvisita   = [[Matías Campos López|Campos López]] {{gol|27||30}}
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 23.812
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/30947/palestino-vuelve-a-los-abrazos-tras-derrotar-a-la-u-en-el-estadio-nacional
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|5|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Diego Fabián Torres|Torres]] {{gol|85|pen.}} 
+|golesvisita   = [[Ignacio Jeraldino|Jeraldino]] {{gol|90+2}}
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.302
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/30953/deportes-iquique-y-audax-italiano-reparten-puntos-en-un-vibrante-final
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|5|2018}}, 15:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 4:0''' (2:0)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Gonzalo Abán|Abán]] {{gol|33}} <br> [[Brian Fernández|Fernández]] {{gol|40||57}} <br> [[Matías Ignacio Contreras Hinojosa|Contreras]] {{gol|83}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.848
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/30955/union-la-calera-sigue-en-racha-tras-golear-a-ohiggins-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|5|2018}}, 17:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 3:2''' (0:1)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Tobías Figueroa|Figueroa]] {{gol|66||79}} <br> [[Israel Poblete|Poblete]] {{gol|88}}
+|golesvisita   = [[Octavio Rivero|Rivero]] {{gol|18}} <br> [[Esteban Paredes|Paredes]] {{gol|60}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 8.908
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/30957/union-espanola-reacciono-a-tiempo-y-se-quedo-con-el-triunfo-ante-colo-colo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|5|2018}}, 15:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 3:2''' (0:1)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Eduard Bello|Bello]] {{gol|55}} <br> [[Felipe Flores Chandía|Flores]] {{gol|72}} <br> [[Luis Valenzuela Toledo|Valenzuela]] {{gol|85}}
+|golesvisita   = [[Óscar Salinas|Salinas]] {{gol|31}} <br> [[Francisco Eduardo Venegas|Venegas]] {{gol|46}}
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.637
+|refe          = Ángelo Hermosilla  
+|reporte       = http://anfp.cl/noticia/30962/deportes-antofagasta-consiguio-un-trabajado-triunfo-ante-everton-y-se-mete-en-puestos-de-avanzada
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|5|2018}}, 17:30
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 17.715
+|refe          = Francisco Gilabert  
+|reporte       = http://anfp.cl/noticia/30965/la-uc-mantiene-la-ventaja-sobre-su-escolta-universidad-de-concepcion-tras-empate-en-collao
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|5|2018}}, 20:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 2:1''' (1:1)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Sebastián Zúñiga|Zúñiga]] {{gol|24}} <br> [[Gabriel Vargas (futbolista)|Vargas]] {{gol|62}}
+|golesvisita   = [[Gabriel Torres|Torres]] {{gol|40}}
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 3.200
+|refe          = Franco Arrué  
+|reporte       = http://anfp.cl/noticia/30971/curico-unido-volvio-a-los-triunfos-luego-de-vencer-como-local-a-huachipato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|5|2018}}, 15:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 2:2''' (1:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Cristián Canío|Canío]] {{gol|26}} <br> [[Lucas Campana|Campana]] {{gol|53}}
+|golesvisita   = [[Braulio Leal|Leal]] {{gol|57}} <br> [[Carlos Escobar Ortiz|Escobar]] {{gol|77}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.870
+|refe          = [[Cristián Garay]]  
+|reporte       = http://anfp.cl/noticia/30974/deportes-temuco-y-san-luis-repartieron-puntos-en-el-cierre-de-la-fecha
+}}
+
+==== Fecha 15 ====
+{{Partido
+|fecha         = {{fecha|26|5|2018}}, 12:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 0:3''' (0:3)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = 
+|golesvisita   = [[Walter Ponce|Ponce]] {{gol|11}} <br> [[Hugo Droguett|Droguett]] {{gol|22}} <br> [[Jean Meneses|Meneses]] {{gol|35}}
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.560
+|refe          = Fabián Aracena
+|reporte       = http://www.anfp.cl/noticia/31007/universidad-de-concepcion-supero-a-san-luis-y-alcanza-a-la-uc-en-la-cima-del-campeonato-scotiabank
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|5|2018}}, 15:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 0:1''' (0:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = 
+|golesvisita   = [[Felipe Seymour|Seymour]] {{gol|50}}
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 4.823
+|refe          = Cristián Andaur
+|reporte       = http://www.anfp.cl/noticia/31011/universidad-de-chile-vuelve-a-los-abrazos-con-ajustado-triunfo-ante-huachipato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|5|2018}}, 17:30
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]]
+|resultado     = 2:1''' (0:1)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Albert Acevedo|Acevedo]] {{gol|66}} <br />[[Nicolás Oroz|Oroz]] {{gol|72}}
+|golesvisita   = [[Leonardo Espinoza Solís|Espinoza]] {{gol|45+2}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.485
+|refe          = [[Cristián Garay]]
+|reporte       = http://anfp.cl/noticia/31012/ohiggins-mostro-capacidad-de-reaccion-derrotando-como-local-a-deportes-iquique
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|5|2018}}, 20:00
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 10.572
+|refe          = Felipe González  
+|reporte       = http://anfp.cl/noticia/31017/la-uc-no-pudo-frente-a-deportes-antofagasta-y-la-ventaja-en-la-cima-es-minima
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|5|2018}}, 12:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 2:1''' (2:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Oliver Benítez|Benítez]] {{gol|14}} <br> [[Daniel Franco|Franco]] {{gol|22|a.g.}}
+|golesvisita   = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|82}}
+|estadio       = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad        = [[La Pintana]]
+|asistencia    = 1.315
+|refe          = José Cabero 
+|reporte       = http://anfp.cl/noticia/31021/palestino-sigue-en-racha-ganadora-tras-superar-a-curico
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|5|2018}}, 15:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 2:2''' (0:1)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Marco Bueno|Bueno]] {{gol|52}} <br> [[Juan Cuevas|Cuevas]] {{gol|74}}
+|golesvisita   = [[Matías Donoso|Donoso]] {{gol|20}} <br> [[Alfredo Ábalos|Ábalos]] {{gol|81}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.199
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/31025/deportes-temuco-rescata-un-punto-ante-everton-en-su-visita-a-sausalito
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|5|2018}}, 17:30
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 1:1''' (1:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Iván Ledezma|Ledezma]] {{gol|14}}
+|golesvisita   = [[Pablo Aránguiz|Aránguiz]] {{gol|24}}
+|estadio       = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 3.453
+|refe          = Christian Rojas  
+|reporte       = http://anfp.cl/noticia/31032/audax-italiano-y-union-espanola-repartieron-unidades-en-nuevo-clasico-de-colonias
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|5|2018}}, 20:00
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 0:2''' (0:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = 
+|golesvisita   = [[Brian Fernández|Fernández]] {{gol|47||72}}
+|estadio       = [[Estadio Monumental de Chile|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 17.236
+|refe          = Francisco Gilabert  
+|reporte       = http://anfp.cl/noticia/31045/union-la-calera-sorprende-a-colo-colo-y-se-mete-en-el-podio-de-la-tabla
+}}
+
+=== Segunda rueda ===
+==== Fecha 16 ====
+{{Partido
+|fecha         = {{fecha|20|7|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]]
+|resultado     = 3:2''' (2:0)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Fernando Manríquez|Manríquez]] {{gol|33||37|pen.}} <br> [[Walter Benjamín Ponce Gallardo|Ponce]] {{gol|72}}
+|golesvisita   = [[Gustavo Mencia|Mencia]] {{gol|47|a.g.}} <br> [[Felipe Barrientos|Barrientos]] {{gol|84|pen.}}
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 1.026
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/31314/universidad-de-concepcion-derrota-a-palestino-y-queda-como-provisorio-lider
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|7|2018}}, 12:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 1:2''' (0:0) 
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Fernando Saavedra|Saavedra]] {{gol|90+1}}
+|golesvisita   = [[Lucas Barrios|Barrios]] {{gol|75}} <br> [[Esteban Paredes|Paredes]] {{gol|82}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 7.563
+|refe          = Cristhian Rojas
+|reporte       = http://anfp.cl/noticia/31320/colo-colo-vencio-a-union-la-calera-en-vina-del-mar-y-vuelve-al-triunfo-en-el-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|7|2018}}, 15:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Matías Donoso|Donoso]] {{gol|58}}
+|golesvisita   = [[Rodrigo Contreras|Contreras]] {{gol|74}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 2.975
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/31322/deportes-temuco-empato-en-intenso-compromiso-con-deportes-antofagasta-en-el-sur
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|7|2018}}, 17:30
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 2:2''' (2:2)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]] 
+|goleslocal    = [[Diego Buonanotte|Buonanotte]] {{gol|34}} <br> [[José Pedro Fuenzalida|Fuenzalida]] {{gol|39|pen.}}
+|golesvisita   = [[Hans Salinas|Salinas]] {{gol|28}} <br> [[Gonzalo Bustamante|Bustamante]] {{gol|44}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 8.133
+|refe          = [[Piero Maza]]  
+|reporte       = http://anfp.cl/noticia/31324/la-uc-no-pudo-como-local-frente-a-deportes-iquique-y-cedio-el-liderato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|7|2018}}, 20:00
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 2:4''' (1:1)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Tobías Figueroa|Figueroa]] {{gol|44||63}}
+|golesvisita   = [[Ignacio Jeraldino|Jeraldino]] {{gol|14}} <br> [[Sergio Santos Gomes|Santos]] {{gol|53||54}} <br> [[Iván Ledezma|Ledezma]] {{gol|83|pen.}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 2.205
+|refe          = Ángelo Hermosilla
+|reporte       = http://anfp.cl/noticia/31325/audax-italiano-se-quedo-con-un-clasico-en-que-la-fiesta-se-vivio-en-la-tribuna
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|7|2018}}, 12:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Mauro Quiroga|Quiroga]] {{gol|90+2}}
+|golesvisita   = 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 1.978
+|refe          = Carlos Ulloa  
+|reporte       = http://anfp.cl/noticia/31330/curico-unido-logro-agonico-triunfo-sobre-san-luis-y-se-aleja-del-fondo-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|7|2018}}, 17:30
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 2:2''' (1:0)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Leandro Benegas|Benegas]] {{gol|22}} <br> [[Isaac Díaz|Díaz]] {{gol|62}}
+|golesvisita   = [[Javier Parraguez|Parraguez]] {{gol|71}} <br> [[Federico Hernán Pereyra|Pereyra]] {{gol|89}}
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 26.096
+|refe          = [[Cristián Garay]]  
+|reporte       = http://anfp.cl/noticia/31337/huachipato-igualo-en-los-minutos-finales-ante-universidad-de-chile-en-vibrante-partido
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|7|2018}}, 20:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = 
+|golesvisita   = [[Albert Acevedo|Acevedo]] {{gol|4}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 4.930
+|refe          = César Deischler  
+|reporte       = http://anfp.cl/noticia/31339/ohiggins-cerro-la-jornada-dominical-de-futbol-con-ajustado-triunfo-ante-everton
+}}
+
+==== Fecha 17 ====
+{{Partido
+|fecha         = {{fecha|27|7|2018}}, 20:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Javier Parraguez|Parraguez]] {{gol|59}}
+|golesvisita   = [[Gary Tello|Tello]] {{gol|10}}
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.213
+|refe          = [[Roberto Tobar]]  
+|reporte       = http://anfp.cl/noticia/31373/huachipato-alcanzo-a-rescatar-un-punto-en-casa-frente-a-union-espanola
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|2018}}, 12:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 2:2''' (1:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|goleslocal    = [[Matías Campos López|Campos López]] {{gol|27||74}}
+|golesvisita   = [[Diego Buonanotte|Buonanotte]] {{gol|54}} <br> [[Sebastián Sáez|Sáez]] {{gol|82}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 3.478
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://anfp.cl/noticia/31378/palestino-y-la-uc-no-pudieron-sacarse-ventajas-en-el-retorno-a-la-cisterna
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|2018}}, 15:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 4:0''' (0:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Rodrigo Contreras|Contreras]] {{gol|46||50}} <br> [[Michael Lepe|Lepe]] {{gol|70}} <br> [[Eduard Bello|Bello]] {{gol|90+3}}
+|golesvisita   = 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 8.142
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/31379/deportes-antofagasta-tuvo-una-jornada-contundente-frente-a-universidad-de-chile
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|7|2018}}, 20:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 4:1''' (2:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Ignacio Jeraldino|Jeraldino]] {{gol|19}} <br> [[Sergio Santos Gomes|Santos]] {{gol|23||52}} <br> [[Guillermo Pacheco|Pacheco]] {{gol|72|a.g.}}
+|golesvisita   = [[Hugo Droguett|Droguett]] {{gol|60}}
+|estadio       = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.812
+|refe          = Franco Arrué
+|reporte       = http://anfp.cl/noticia/31384/audax-italiano-vencio-comodamente-a-la-universidad-de-concepcion-en-el-bicentenario-la-florida
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|7|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 1:1''' (1:1)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Edwuin Pernía|Pernía]] {{gol|31}}
+|golesvisita   = [[Álvaro Ramos (futbolista)|Ramos]] {{gol|13}}
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.156
+|refe          = Ángelo Hermosilla  
+|reporte       = http://anfp.cl/noticia/31388/deportes-iquique-y-everton-repartieron-puntos-en-cavancha
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|7|2018}}, 15:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 1:2''' (1:0)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]] 
+|goleslocal    = [[Christian Bravo|Bravo]] {{gol|16}}
+|golesvisita   = [[Mathías Riquero|Riquero]] {{gol|76}} <br> [[Cristián Canío|Canío]] {{gol|84|pen.}}
+|estadio       = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad        = [[Valparaíso]]
+|asistencia    = 676
+|refe          = Francisco Gilabert  
+|reporte       = http://anfp.cl/noticia/31391/deportes-temuco-logra-un-trabajado-triunfo-como-visita-ante-san-luis-y-sigue-en-racha
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|7|2018}}, 17:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 2:0''' (0:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Esteban Paredes|Paredes]] {{gol|68}} <br> [[Lucas Barrios|Barrios]] {{gol|90+4}}
+|golesvisita   = 
+|estadio       = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 34.071
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/31394/colo-colo-derroto-a-curico-unido-y-sigue-acortando-diferencias-con-los-lideres
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|7|2018}}, 20:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]]
+|resultado     = 2:3''' (1:2)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Ramón Ignacio Fernández|Fernández]] {{gol|34}} <br> [[Fabián Hormazábal|Hormazábal]] {{gol|90+2}}
+|golesvisita   = [[Josepablo Monreal|Monreal]] {{gol|21||40||56}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.439
+|refe          = Cristián Andaur  
+|reporte       = http://anfp.cl/noticia/31404/union-la-calera-sorprende-a-ohiggins-en-el-cierre-de-una-nueva-jornada-del-campeonato-scotiabank
+}}
+
+==== Fecha 18 ====
+{{Partido
+|fecha         = {{fecha|3|8|2018}}, 20:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]]
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Carlos Rodrigo Núñez|Núñez]] {{gol|72}}
+|golesvisita   = [[Oliver Benítez|Benítez]] {{gol|19}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 1.540
+|refe          = Franco Arrué
+|reporte       = http://anfp.cl/noticia/31428/union-la-calera-y-palestino-reparten-puntos-en-sausalito
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|8|2018}}, 15:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]]
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Matías Donoso|Donoso]] {{gol|81}}
+|golesvisita   = 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 14.893
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/31433/deportes-temuco-sigue-en-racha-de-triunfos-y-ahora-derroto-colo-colo-en-el-sur
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|8|2018}}, 17:30
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 2:1''' (0:1) 
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Sebastián Sáez|Sáez]] {{gol|50||69}}
+|golesvisita   = [[Cristián Suárez|Suárez]] {{gol|16|pen.}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 9.570
+|refe          = Felípe González
+|reporte       = http://anfp.cl/noticia/31436/la-uc-volvio-a-los-triunfos-y-se-mantiene-como-puntero-tras-vencer-a-everton
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|8|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Guillermo Pacheco|Pacheco]] {{gol|90+1}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 3.461
+|refe          = César Deischler
+|reporte       = http://anfp.cl/noticia/31440/universidad-de-concepcion-tambien-cumple-superando-agonicamente-a-huachipato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|8|2018}}, 12:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 2:0''' (2:0)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Mauro Andrés Caballero|Caballero]] {{gol|44||45+1}}
+|golesvisita   = 
+|estadio       = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad        = [[Valparaíso]]
+|asistencia    = 710
+|refe          = [[Piero Maza]]  
+|reporte       = http://anfp.cl/noticia/31446/san-luis-volvio-a-los-triunfos-tras-ganar-este-mediodia-a-ohiggins
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|8|2018}}, 15:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 2:0''' (2:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = Sepúlveda {{gol|7}} <br> [[Bruno Romo|Romo]] {{gol|33}}
+|golesvisita   = 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.836
+|refe          = José Cabero 
+|reporte       = http://anfp.cl/noticia/31447/deportes-antofagasta-vencio-a-curico-unido-y-sigue-a-la-caza-de-los-lideres-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|8|2018}}, 17:30
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 1:2''' (0:2)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Rafael Vaz|Vaz]] {{gol|90+3}}
+|golesvisita   = [[Ariel Martínez (futbolista)|Martínez]] {{gol|2}} <br> [[Matías Campos Toro|Campos]] {{gol|42}}
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 24.047
+|refe          = Ángelo Hermosilla  
+|reporte       = http://anfp.cl/noticia/31451/audax-italiano-ratifico-su-buen-momento-con-valioso-triunfo-ante-universidad-de-chile
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|5|8|2018}}, 20:00
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 1.605
+|refe          = Carlos Ulloa  
+|reporte       = http://anfp.cl/noticia/31454/union-espanola-y-deportes-iquique-igualan-sin-goles-en-el-cierre-de-la-fecha
+}}
+
+==== Fecha 19 ====
+{{Partido
+|fecha         = {{fecha|10|8|2018}}, 20:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Álvaro Madrid|Madrid]] {{gol|58}}
+|golesvisita   = 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 5.638
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/31486/everton-sorprendio-a-la-universidad-de-concepcion-y-obtiene-un-valioso-triunfo-en-vina-del-mar
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|8|2018}}, 12:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|51}}
+|golesvisita   = [[Alfredo Ábalos|Ábalos]] {{gol|31}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 1.476
+|refe          = José Cabero
+|reporte       = http://anfp.cl/noticia/31492/palestino-igualo-frente-a-deportes-temuco-en-la-cisterna-y-se-mantienen-en-la-mediania-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|8|2018}}, 15:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 2:2''' (1:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Carlos Rodrigo Núñez|Núñez]] {{gol|31|pen.}} <br> [[Gonzalo Abán|Abán]] {{gol|89}}
+|golesvisita   = [[Luciano Aued|Aued]] {{gol|62}} <br> [[Germán Lanaro|Lanaro]] {{gol|68}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 5.675
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/31494/la-uc-iguala-frente-a-union-la-calera-y-vuelve-a-quedar-como-exclusivo-lider
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|8|2018}}, 17:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 1:4''' (1:3)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Christian Vilches|Vilches]] {{gol|38|a.g.}}
+|golesvisita   = [[Ángelo Henríquez|Henríquez]] {{gol|19||29}} <br> [[Matías Nicolás Rodríguez|Rodríguez]] {{gol|45+7|pen.}} <br> [[Francisco Arancibia Silva|Arancibia]] {{gol|53}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 7.237
+|refe          = César Deischler  
+|reporte       = http://anfp.cl/noticia/31497/universidad-de-chile-golea-a-union-espanola-en-la-vuelta-de-angelo-henriquez
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|11|8|2018}}, 20:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 2.310
+|refe          = Cristián Andaur  
+|reporte       = http://anfp.cl/noticia/31500/curico-unido-y-deportes-iquique-cierran-la-jornada-sabatina-con-igualdad-sin-goles
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|8|2018}}, 15:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 0:3''' (0:2)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = 
+|golesvisita   = [[Bruno Romo|Romo]] {{gol|37}} <br> [[Michael Lepe|Lepe]] {{gol|45}} <br> [[Flavio Ciampichetti|Ciampichetti]] {{gol|60}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 3.716
+|refe          = [[Cristián Garay]] 
+|reporte       = http://anfp.cl/noticia/31505/deportes-antofagasta-goleo-a-ohiggins-a-domicilio-y-sigue-encaramado-en-los-puestos-de-avanzada
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|8|2018}}, 17:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 3:2''' (2:1)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Esteban Paredes|Paredes]] {{gol|7||15}} <br> [[Juan Manuel Insaurralde|Insaurralde]] {{gol|66}}
+|golesvisita   = [[Mauro Andrés Caballero|Caballero]] {{gol|10}} <br> [[Gerson Martínez|Martínez]] {{gol|90+1}}
+|estadio       = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 25.436
+|refe          = Ángelo Hermosilla
+|reporte       = http://anfp.cl/noticia/31510/colo-colo-derrota-a-san-luis-y-sigue-escalando-posiciones-en-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|12|8|2018}}, 20:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Gabriel Torres|Torres]] {{gol|25}}
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.120
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/31512/huachipato-volvio-a-los-abrazos-luego-de-vencer-a-audax-italiano
+}}
+
+==== Fecha 20 ====
+{{Partido
+|fecha         = {{fecha|17|8|2018}}, 20:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 3:1''' (1:1)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Sergio Santos Gomes|Santos]] {{gol|42}}<br />[[Iván Ledezma|Ledezma]] {{gol|46}}<br />[[Darío Bottinelli|Bottinelli]] {{gol|90|pen.}}
+|golesvisita   = [[Matías Campos López|Campos López]] {{gol|20}}
+|estadio       = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.959
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/31538/audax-italiano-se-aleja-de-los-ultimos-puestos-con-triunfo-sobre-palestino
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|8|2018}}, 12:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 0:2''' (0:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = 
+|golesvisita   = [[Misael Dávila|Dávila]] {{gol|21}}<br />[[Gary Tello|Tello]] {{gol|90+4}}
+|estadio       = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad        = [[Valparaíso]]
+|asistencia    = 896
+|refe          = [[Cristián Garay]]
+|reporte       = http://anfp.cl/noticia/31544/union-espanola-regresa-al-triunfo-tras-vencer-a-san-luis-en-valparaiso
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|8|2018}}, 15:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 0:2''' (0:1)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = 
+|golesvisita   = [[Gonzalo Abán|Abán]] {{gol|43}}<br />[[Thomas Rodríguez|Rodríguez]] {{gol|87}}
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 4.124
+|refe          = Ángelo Hermosilla
+|reporte       = http://anfp.cl/noticia/31546/union-la-calera-fue-mas-certero-en-su-visita-a-deportes-antofagasta-y-queda-como-sublider
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|8|2018}}, 17:30
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Yeferson Soteldo|Soteldo]] {{gol|82}}
+|golesvisita   = 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 28.859
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/31549/la-u-sigue-con-el-alza-tras-vencer-a-ohiggins-en-la-antesala-del-superclasico
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|18|8|2018}}, 20:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 7.421
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/31554/everton-y-huachipato-repartieron-puntos-en-vina-del-mar-en-el-cierre-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|8|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 2:1''' (0:0)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Raúl Becerra (futbolista)|Becerra]] {{gol|70}} <br> [[Diego Fernández|Fernández]] {{gol|90+5}}
+|golesvisita   = [[Juan Manuel Insaurralde|Insaurralde]] {{gol|90+1}}
+|estadio       = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad        = [[Calama]]
+|asistencia    = 6.217
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/31555/deportes-iquique-vencio-en-el-ultimo-suspiro-a-colo-colo-en-un-apretado-compromiso-en-calama
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|8|2018}}, 15:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]]
+|resultado     = 0:0
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.529
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://anfp.cl/noticia/31558/universidad-de-concepcion-y-deportes-temuco-fueron-fuerzas-parejas-en-el-ester-roa
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|19|8|2018}}, 17:30
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 2:1''' (1:1)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[César Munder|Munder]] {{gol|43}} <br> [[Sebastián Sáez|Sáez]] {{gol|78}}
+|golesvisita   = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|22}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 10.739
+|refe          = Francisco Gilabert
+|reporte       = http://anfp.cl/noticia/31564/universidad-catolica-saco-la-tarea-adelante-ante-curico-unido-y-se-mantiene-en-la-punta
+}}
+
+==== Fecha 21 ====
+{{Partido
+|fecha         = {{fecha|24|8|2018}}, 20:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Neri Bandiera|Bandiera]] {{gol|75}}
+|golesvisita   = 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 2.244
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/31595/curico-unido-logra-importante-triunfo-ante-universidad-de-concepcion-y-escala-en-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|8|2018}}, 12:00
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Juan Manuel Insaurralde|Insaurralde]] {{gol|65}}
+|golesvisita   = 
+|estadio       = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 35.788
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://anfp.cl/noticia/31599/colo-colo-sigue-siendo-fuerte-en-casa-para-imponerse-a-universidad-de-chile-en-el-superclasico-184
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|8|2018}}, 15:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 1:1''' (1:1)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Alfredo Ábalos|Ábalos]] {{gol|22}}
+|golesvisita   = [[Patricio Rubio|Rubio]] {{gol|41}}
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.841
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/31602/deportes-temuco-y-everton-igualaron-en-disputado-encuentro-en-el-estadio-german-becker
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|8|2018}}, 17:30
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 1.508
+|refe          = Cristián Andaur
+|reporte       = http://anfp.cl/noticia/31605/huachipato-y-deportes-antofagasta-repartieron-puntos-en-talcahuano
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|8|2018}}, 20:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 1:1''' (1:0)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Matías Vera|Vera]] {{gol|41|pen.}}
+|golesvisita   = [[Ramiro González Hernández|González]] {{gol|53}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.583
+|refe          = Francisco Gilabert
+|reporte       = http://anfp.cl/noticia/31606/ohiggins-y-union-espanola-repartieron-unidades-en-intenso-compromiso
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|8|2018}}, 12:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]] 
+|goleslocal    = 
+|golesvisita   = [[Mauro Andrés Caballero|Caballero]] {{gol|23}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 1.417
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/31611/san-luis-consigue-valioso-triunfo-de-visita-sobre-palestino-y-abandona-el-ultimo-puesto
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|8|2018}}, 17:30
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Mariano Barbieri|Barbieri]] {{gol|90}}
+|golesvisita   = 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 1.594
+|refe          = José Cabero
+|reporte       = http://anfp.cl/noticia/31614/union-la-calera-supero-a-deportes-iquique-y-escalo-al-segundo-lugar
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|26|8|2018}}, 20:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 7.642
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/31622/audax-italiano-y-el-lider-universidad-catolica-repartieron-puntos-en-el-cierre-de-la-fecha
+}}
+
+==== Fecha 22 ====
+{{Partido
+|fecha         = {{fecha|31|8|2018}}, 20:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 2:1''' (1:0) 
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Felipe Saavedra|Saavedra]] {{gol|36}} <br> [[Gonzalo Espinoza|Espinoza]] {{gol|50}} 
+|golesvisita   = [[Matías Donoso|Donoso]] {{gol|63}} 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 19.716
+|refe          = [[Cristián Garay]]  
+|reporte       = http://anfp.cl/noticia/31639/campana-vamos-al-estadio-invito-a-500-ninos-al-partido-universidad-de-chile-vs-deportes-temuco
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|9|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 3:1''' (3:0)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[Edwuin Pernía|Pernía]] {{gol|1||5||44}}
+|golesvisita   = [[Raúl Osorio|Osorio]] {{gol|57}}
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 1.992
+|refe          = Felipe González
+|reporte       = http://anfp.cl/noticia/31654/deportes-iquique-vence-sin-problemas-a-ohiggins-y-sigue-alejandose-de-la-parte-baja-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|9|2018}}, 15:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]] 
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.885
+|refe          = [[Julio Bascuñán]]  
+|reporte       = http://anfp.cl/noticia/31656/san-luis-y-audax-italiano-no-se-hicieron-dano-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|9|2018}}, 17:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Gary Tello|Tello]] {{gol|90+1}}
+|golesvisita   = [[Carlos Lobos (futbolista)|Lobos]] {{gol|31}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 8.058
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/31657/universidad-catolica-no-pudo-mantener-la-ventaja-ante-union-espanola-y-terminaron-igualando
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|1|9|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 2:1''' (0:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = Ponce {{gol|49}} <br> [[Hugo Droguett|Droguett]] {{gol|78}}
+|golesvisita   = [[Josepablo Monreal|Monreal]] {{gol|65}}
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.350 
+|refe          = Christian Rojas  
+|reporte       = http://anfp.cl/noticia/31660/universidad-de-concepcion-logro-valiosa-victoria-sobre-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|9|2018}}, 12:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 4:2''' (3:1)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Patricio Rubio|Rubio]] {{gol|15||23||37||75}}
+|golesvisita   = [[Esteban Paredes|Paredes]] {{gol|40||83}}
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 10.831
+|refe          = [[Roberto Tobar]] 
+|reporte       = http://anfp.cl/noticia/31666/everton-consigue-importante-triunfo-tras-vencer-a-colo-colo-en-un-intenso-compromiso
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|9|2018}}, 15:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]]
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Marco Collao|Collao]] {{gol|55}}
+|golesvisita   = 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.842
+|refe          = [[Eduardo Gamboa]]  
+|reporte       = http://anfp.cl/noticia/31668/deportes-antofagasta-supero-con-lo-justo-a-palestino-y-se-mete-en-la-pelea-por-el-titulo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|9|2018}}, 17:30
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Javier Parraguez|Parraguez]] {{gol|55}}
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 2.342
+|refe          = Ángelo Hermosilla  
+|reporte       = http://anfp.cl/noticia/31669/huachipato-logro-ajustado-triunfo-sobre-curico-unido-y-se-ilusiona-con-puestos-de-copas-internacionales
+}}
+
+==== Fecha 23 ====
+{{Partido
+|fecha         = {{fecha|21|9|2018}}, 20:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 0:4''' (0:1)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = 
+|golesvisita   = [[Javier Parraguez|Parraguez]] {{gol|43||74}} <br> [[Mathías Riquero|Riquero]] {{gol|48|a.g.}} <br> [[Federico Hernán Pereyra|Pereyra]] {{gol|77}} 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.364
+|refe          = Carlos Ulloa  
+|reporte       = http://anfp.cl/noticia/31782/huachipato-goleo-a-deportes-temuco-y-se-ilusiona-con-clasificar-a-copas-internacionales
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|9|2018}}, 12:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Matías Campos López|Campos López]] {{gol|79}}
+|golesvisita   = [[Sebastián Jaime|Jaime]] {{gol|34}}
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 1.000
+|refe          = Cristián Andaur  
+|reporte       = http://anfp.cl/noticia/31783/palestino-y-union-espanola-reparten-puntos-en-el-inicio-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|9|2018}}, 15:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 3:1''' (2:1)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Ignacio Jeraldino|Jeraldino]] {{gol|25||61}} <br> [[Iván Ledezma|Ledezma]] {{gol|41}}
+|golesvisita   = [[Edwuin Pernía|Pernía]] {{gol|43}}
+|estadio       = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.423
+|refe          = [[Cristián Garay]]  
+|reporte       = http://anfp.cl/noticia/31787/audax-italiano-escala-en-la-tabla-tras-vencer-a-deportes-iquique-en-la-florida
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|9|2018}}, 17:30
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]]
+|resultado     = 0:4''' (0:1)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = 
+|golesvisita   = [[Juan Cuevas|Cuevas]] {{gol|32|pen.}} <br> [[Patricio Rubio|Rubio]] {{gol|53}} <br> [[Diego Orellana|Orellana]] {{gol|67}} <br> [[Óscar Salinas|Salinas]] {{gol|74}}
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 4.849
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/31789/everton-sorprende-a-union-la-calera-con-una-goleada-y-se-acerca-a-la-permanencia
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|22|9|2018}}, 20:00
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 2:1''' (0:1)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|76}} <br> [[Diego Buonanotte|Buonanotte]] {{gol|83}} 
+|golesvisita   = [[Maximiliano Rodríguez Maeso|Rodríguez]] {{gol|37}}
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 9.877
+|refe          = Christian Rojas  
+|reporte       = http://anfp.cl/noticia/31792/universidad-catolica-se-mantiene-como-lider-tras-dar-vuelta-el-partido-frente-a-san-luis-de-quillota
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|9|2018}}, 12:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 3:1''' (2:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[José Huentelaf|Huentelaf]] {{gol|14}} <br> Ponce {{gol|19}} <br> [[Fernando Manríquez|Manríquez]] {{gol|57|pen.}}
+|golesvisita   = [[David Pizarro|Pizarro]] {{gol|67}}
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 16.105 
+|refe          = [[Piero Maza]]  
+|reporte       = http://anfp.cl/noticia/31795/universidad-de-concepcion-se-afianza-como-sublider-tras-vencer-a-la-universidad-de-chile
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|9|2018}}, 15:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado = 1:0''' (1:0)
+|visita = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal = [[Sebastián Zuñiga|Zúñiga]] {{gol|13|pen.}}
+|golesvisita = 
+|estadio = [[Estadio La Granja|La Granja]]
+|ciudad = [[Curicó]]
+|asistencia = 3.152
+|refe = [[Roberto Tobar]] 
+|reporte = http://anfp.cl/noticia/31797/curico-unido-vencio-a-o
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|23|9|2018}}, 17:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 3:4''' (3:1)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Iván Morales Bravo|Morales]] {{gol|16||29}} <br> [[Matías Zaldivia|Zaldivia]] {{gol|33}}
+|golesvisita   = [[Flavio Ciampichetti|Ciampichetti]] {{gol|32|pen.}}, {{gol|77}} <br> [[Eduard Bello|Bello]] {{gol|73||78}}
+|estadio       = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 13.721
+|refe          = Felipe González  
+|reporte       = http://anfp.cl/noticia/31800/deportes-antofagasta-reacciono-a-tiempo-y-se-llevo-la-victoria-ante-colo-colo
+}}
+
+==== Fecha 24 ====
+{{Partido
+|fecha         = {{fecha|28|9|2018}}, 20:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]]
+|resultado     = 2:4''' (1:2)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]] 
+|goleslocal    = [[Mauro Andrés Caballero|Caballero]] {{gol|9||71|pen.}}
+|golesvisita   = [[Javier Parraguez|Parraguez]] {{gol|21}} <br> [[Gabriel Torres|Torres]] {{gol|38||88||90+3}}
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.811
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/31836/huachipato-arremetio-sobre-el-final-para-vencer-a-san-luis-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|9|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 2:1''' (1:1)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[Carlos José Sierra|Sierra]] {{gol|9}} <br> [[Cristóbal Vergara|Vergara]] {{gol|49|a.g.}}
+|golesvisita   = [[Juan Pablo Miño|Miño]] {{gol|13|a.g.}}
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.080
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/31839/deportes-iquique-se-aleja-del-fondo-venciendo-a-deportes-temuco-que-sigue-complicado
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|9|2018}}, 15:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Rafael Vaz|Vaz]] {{gol|14}}
+|golesvisita   = 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 16.382
+|refe          = Cristián Andaur
+|reporte       = http://anfp.cl/noticia/31841/universidad-de-chile-no-se-da-por-vencida-y-vuelve-al-triunfo-luego-de-derrotar-a-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|9|2018}}, 17:30
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 2:2''' (1:2)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Agustín Gutiérrez|Gutiérrez]] {{gol|21}} <br> [[Maximiliano Salas (futbolista)|Salas]] {{gol|56}} 
+|golesvisita   = [[Matías Campos López|Campos López]] {{gol|14}} <br> [[Luis Antonio Jiménez|Jiménez]] {{gol|25}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 4.706 
+|refe          = Ángelo Hermosilla
+|reporte       = http://anfp.cl/noticia/31842/ohiggins-y-palestino-sellaron-un-entretenido-empate-en-rancagua
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|9|2018}}, 20:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Álvaro Madrid|Madrid]] {{gol|27}}
+|golesvisita   = 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 7.931 
+|refe          = Francisco Gilabert 
+|reporte       = http://anfp.cl/noticia/31846/everton-vence-a-audax-italiano-y-sale-de-la-zona-de-descenso
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|9|2018}}, 12:00
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Luciano Aued|Aued]] {{gol|56|pen.}}
+|golesvisita   = 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 12.196
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/31853/la-uc-sorteo-la-valla-de-colo-colo-y-se-mantiene-firme-en-el-liderato-del-campeonato-scotiabank-2018
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|9|2018}}, 17:30
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Eduard Bello|Bello]] {{gol|76|pen.}}
+|golesvisita   = 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 7.335
+|refe          = César Deischler
+|reporte       = http://anfp.cl/noticia/31860/deportes-antofagasta-vencio-a-universidad-de-concepcion-y-se-ilusiona-con-intentar-darle-caza-al-puntero
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|30|9|2018}}, 20:00
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] [
+|resultado     = 2:1''' (1:1)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Sebastián Jaime|Jaime]] {{gol|14}} <br> [[Tobías Figueroa|Figueroa]] {{gol|70}}
+|golesvisita   = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|28}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 2.696
+|refe          = José Cabero
+|reporte       = http://anfp.cl/noticia/31861/union-espanola-vence-a-curico-unido-en-el-cierre-de-la-fecha
+}}
+
+==== Fecha 25 ====
+{{Partido
+|fecha         = {{fecha|6|10|2018}}, 12:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = 
+|golesvisita   = {{gol|45+1}} [[Nicolás Mazzola|Mazzola]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 5.042
+|refe          = José Cabero
+|reporte       = http://www.anfp.cl/noticia/31898/deportes-temuco-sigue-complicado-en-la-zona-de-descenso-tras-perder-ante-ohiggins
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|10|2018}}, 15:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 1:3''' (0:2)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Matías Campos López|Campos]] {{gol|90+3|pen.}}
+|golesvisita   = {{gol|27}} [[Yeferson Soteldo|Soteldo]]<br />{{gol|41}} [[Yerko Leiva Lazo|Leiva]]<br />{{gol|76}} [[Sebastián Ubilla|Ubilla]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 3.241 
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://www.anfp.cl/noticia/31900/universidad-de-chile-sigue-en-proceso-de-recuperacion-tras-vencer-a-palestino
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|10|2018}}, 17:30
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 3:0''' (0:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Javier Parraguez|Parraguez]] {{gol|59||85}}<br />[[Gabriel Torres|Torres]] {{gol|90+4}}
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 6.460
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://www.anfp.cl/noticia/31903/huachipato-sorprendio-al-lider-universidad-catolica-y-se-mete-en-la-pelea-por-competencias-internacionales
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|6|10|2018}}, 20:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 4:0''' (1:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Sergio Santos Gomes|Santos]] {{gol|13||90+2}}<br />[[Matías Campos Toro|Campos]] {{gol|47}}<br />[[Jonathan Carlos Herrera|Herrera]] {{gol|86}}
+|golesvisita   = 
+|estadio       = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.646
+|refe          = César Deischler
+|reporte       = http://anfp.cl/noticia/31908/audax-italiano-goleo-a-union-la-calera-en-el-cierre-de-la-jornada-sabatina-del-torneo-y-alcanza-la-mediania-de-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|10|2018}}, 15:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 3:1''' (1:1)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|14}} <br> [[Neri Bandiera|Bandiera]] {{gol|72}} <br> [[Ricardo Darío Blanco|Blanco]] {{gol|84}}
+|golesvisita   = {{gol|9}} [[Juan Cuevas|Cuevas]] 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 4.364
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/31913/curico-unido-vence-a-everton-y-por-ahora-se-aleja-de-la-zona-de-riesgo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|10|2018}}, 17:30
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Paulo Garcés|Garcés]] {{gol|76|a.g.}}
+|golesvisita   = {{gol|33}} [[Gabriel Sandoval|Sandoval]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.804
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/31916/deportes-antofagasta-no-logra-acortar-distancias-con-el-lider-tras-igualar-ante-aguerrido-san-luis-en-quillota
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|7|10|2018}}, 20:00
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Lucas Barrios|Barrios]] {{gol|90+3}}
+|golesvisita   = {{gol|65}} [[Ramiro Carrera|Carrera]] 
+|estadio       = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 0{{refn|group=nota|name=Sanción|Debido a los incidentes ocurridos en el [[Superclásico del futbol chileno|Superclásico]], Colo-Colo fue sancionado a jugar sin público por dos partidos en el Estadio Monumental.<ref>{{cita web|url=http://anfp.cl/noticia/31730/fallo-de-la-primera-sala-sobre-el-estadio-monumental|título=Fallo de la Primera Sala sobre el Estadio Monumental|autor=[[ANFP]]|fechaacceso=8 de octubre de 2018}}</ref> Posteriormente el club apelaría la decisión del tribunal de disciplina, sin embargo el fallo impuesto al equipo se mantedría invariable.<ref>{{cita web|url=http://anfp.cl/noticia/31888/sentencia-por-apelacion-de-club-colo-colo|título=Sentencia por apelación de Club Colo Colo|autor=[[ANFP]]|fechaacceso=8 de octubre de 2018}}</ref>}}
+|refe          = Carlos Ulloa
+|reporte       = http://anfp.cl/noticia/31920/colo-colo-logro-agonico-empate-ante-union-espanola-en-el-monumental
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|8|10|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 3:0''' (1:0)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Jonathan Benítez|Benítez]] {{gol|14}} <br> [[Fernando Manríquez|Manríquez]] {{gol|65|pen.}} <br> Riveros {{gol|78}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.849
+|refe          = Ángelo Hermosilla
+|reporte       = http://anfp.cl/noticia/31929/universidad-de-concepcion-vence-a-deportes-iquique-y-acecha-a-universidad-catolica
+}}
+
+==== Fecha 26 ====
+{{Partido
+|fecha         = {{fecha|19|10|2018}}, 20:00
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado     = 2:1''' (0:0)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = [[José Luis Sierra Cabrera|Sierra]] {{gol|67||83}}
+|golesvisita   = [[Cristián Canío|Canío]] {{gol|79}}
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 2.308
+|refe          = [[Roberto Tobar]]
+|reporte       = http://anfp.cl/noticia/32003/union-espanola-vencio-a-deportes-temuco-en-santa-laura-y-se-instala-en-puestos-de-copas-internacionales
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|10|2018}}, 12:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 1:1''' (1:1)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Juan Fuentes|Fuentes]] {{gol|29}}
+|golesvisita   = [[Juan Manuel Insaurralde|Insaurralde]] {{gol|44}}
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 9.927
+|refe          = Felipe González 
+|reporte       = http://anfp.cl/noticia/32008/ohiggins-y-colo-colo-repartieron-puntos-en-la-apertura-de-la-jornada-sabatina
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|10|2018}}, 15:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 3.887
+|refe          = César Deischler
+|reporte       = http://anfp.cl/noticia/32010/curico-unido-y-palestino-empatan-en-un-duelo-clave-para-alejarse-en-el-fondo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|10|2018}}, 17:30
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 0:2''' (0:0)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = 
+|golesvisita   = [[Javier Altamirano|Urzúa]] {{gol|74}} <br> [[Javier Parraguez|Parraguez]] {{gol|80|pen.}}
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 1.628
+|refe          = Francisco Gilabert  
+|reporte       = http://anfp.cl/noticia/32013/huachipato-sigue-en-racha-ganadora-tras-vencer-como-visitante-a-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|20|10|2018}}, 20:00
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 1:0''' (0:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Andrés Vilches|Vilches]] {{gol|63}}
+|golesvisita   = 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 12.249
+|refe          = [[Eduardo Gamboa]]  
+|reporte       = http://anfp.cl/noticia/32014/universidad-catolica-derroto-a-la-universidad-de-concepcion-y-sigue-firme-en-el-liderato-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|10|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 2:2''' (0:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = [[Gonzalo Bustamante|Bustamante]] {{gol|71}} <br> [[Edwuin Pernía|Pernía]] {{gol|86|pen.}}
+|golesvisita   = [[Daniel Vicencio|Vicencio]] {{gol|47}} <br> [[Ignacio Lara|Lara]] {{gol|90+2}}
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.598
+|refe          = Cristián Andaur
+|reporte       = http://anfp.cl/noticia/32019/deportes-iquique-y-san-luis-repartieron-puntos-goles-y-emociones-en-cavancha
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|10|2018}}, 15:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 1:1''' (1:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Bruno Romo|Romo]] {{gol|10}}
+|golesvisita   = [[Osvaldo Bosso|Bosso]] {{gol|71}}
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 5.850
+|refe          = Carlos Ulloa  
+|reporte       = http://anfp.cl/noticia/32025/deportes-antofagasta-y-audax-italiano-repartieron-unidades-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|21|10|2018}}, 20:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]]
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Ángelo Henríquez|Henríquez]] {{gol|18||73}}
+|golesvisita   = 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 17.201
+|refe          = Ángelo Hermosilla  
+|reporte       = http://anfp.cl/noticia/32028/universidad-de-chile-no-baja-los-brazos-y-celebro-a-costa-de-everton
+}}
+
+==== Fecha 27 ====
+{{Partido
+|fecha         = {{fecha|26|10|2018}}, 20:00
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Jean Paul Pineda|Pineda]] {{gol|1}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 3.648
+|refe          = [[Cristián Garay]]
+|reporte       = http://anfp.cl/noticia/32055/universidad-de-concepcion-vence-a-union-espanola-y-continua-en-el-subliderato-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|10|2018}}, 12:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Rafael Vaz|Vaz]] {{gol|41}} <br> [[Yeferson Soteldo|Soteldo]] {{gol|78}}
+|golesvisita   = 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 44.102
+|refe          = [[Piero Maza]]  
+|reporte       = http://anfp.cl/noticia/32058/vamos-al-estadio-marco-la-fiesta-del-clasico-universitario-en-nunoa
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|10|2018}}, 15:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|goleslocal    = 
+|golesvisita   = {{gol|8}} [[Mauro Andrés Caballero|Caballero]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 2.806
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/32061/san-luis-derroto-a-union-la-calera-en-el-clasico-provincial-y-mantiene-su-ilusion-de-abandonar-la-zona-de-descenso
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|27|10|2018}}, 20:15
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = 
+|golesvisita   = {{gol|38}} [[Maximiliano Salas (futbolista)|Salas]]
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 2.432
+|refe          = Carlos Ulloa
+|reporte       = http://anfp.cl/noticia/32070/ohiggins-detuvo-la-racha-de-huachipato-y-suena-con-jugar-la-copa-sudamericana-2019
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|10|2018}}, 12:00
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 5:1''' (1:0)
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = [[Agustín Farías|Farías]] {{gol|39}} <br> [[Luis Antonio Jiménez|Jiménez]] {{gol|56||58}} <br> [[Matías Campos López|Campos López]] {{gol|68}} <br> [[Jorge Marcelo Rodríguez|Rodríguez]] {{gol|86}}
+|golesvisita   = {{gol|79|pen.}} [[Leonardo Rolón|Rolón]] 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 3.432
+|refe          = [[Roberto Tobar]] 
+|reporte       = http://anfp.cl/noticia/32073/palestino-goleo-a-deportes-iquique-y-tomo-respiro-al-subir-puestos-en-la-tabla
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|10|2018}}, 15:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 3:2''' (2:2)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Francisco Eduardo Venegas|Venegas]] {{gol|40}}<br />[[Marco Bueno|Bueno]] {{gol|44}}<br />[[Óscar Salinas|Salinas]] {{gol|82}}
+|golesvisita   = {{gol|2||45+1}} [[Eduard Bello|Bello]] 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 9.314
+|refe          = Francisco Gilabert
+|reporte       = http://anfp.cl/noticia/32077/everton-vence-a-deportes-antofagasta-en-frenetico-partido
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|10|2018}}, 17:30
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 1:1''' (0:0)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Manuel Fernández (futbolista uruguayo)|Fernández]] {{gol|90+4}}
+|golesvisita   = {{gol|49|pen.}} [[Esteban Paredes|Paredes]] 
+|estadio       = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 6.056
+|refe          = Ángelo Hermosilla  
+|reporte       = http://anfp.cl/noticia/32079/audax-italiano-rescato-un-empate-en-el-ultimo-suspiro-ante-colo-colo-en-un-apretado-compromiso-en-la-florida
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|28|10|2018}}, 20:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 1:2''' (0:1)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Matías Donoso|Donoso]] {{gol|53}}
+|golesvisita   = {{gol|31}} [[Kennet Lara|Lara]]<br />{{gol|66}} [[Mauro Quiroga|Quiroga]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 8.011
+|refe          = [[Julio Bascuñán]]  
+|reporte       = http://anfp.cl/noticia/32083/curico-unido-da-un-gran-paso-para-su-permanencia-en-la-division-con-triunfo-de-visita-sobre-deportes-temuco
+}}
+
+==== Fecha 28 ====
+{{Partido
+|fecha         = {{fecha|2|11|2018}}, 18:00
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 4:2''' (2:2)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = [[Nicolás Oroz|Oroz]] {{gol|25}} <br> [[Nicolás Mazzola|Mazzola]] {{gol|36||65}} <br> [[Maximiliano Salas|Salas]] {{gol|72}}
+|golesvisita   = {{gol|12}} [[Fernando Camargo|Camargo]] <br>{{gol|43}} [[Hugo Droguett|Droguett]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 7.420
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://www.anfp.cl/noticia/32103/ohiggins-freno-el-intento-de-la-universidad-de-concepcion-por-llegar-al-liderato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|11|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Leonardo Espinoza Solís|Espinoza]] {{gol|16}}<br>[[Hans Salinas|Salinas]] {{gol|62}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.990
+|refe          = César Deischler
+|reporte       = http://www.anfp.cl/noticia/32109/deportes-iquique-abre-la-jornada-sabatina-con-triunfo-sobre-huachipato
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|11|2018}}, 15:00
+|local         = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 2:1''' (0:1)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Miguel Aceval|Aceval]] {{gol|56||58}}
+|golesvisita   = {{gol|3}} [[Fernando Cornejo Miranda|Cornejo]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 6.114
+|refe          = Felipe González
+|reporte       = http://www.anfp.cl/noticia/32111/deportes-temuco-se-aferra-a-la-permanencia-tras-derrotar-a-audax-italiano
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|3|11|2018}}, 17:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]] 
+|resultado     = 2:2''' (0:2)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Misael Dávila|Dávila]] {{gol|61}} <br> [[Jorge Ampuero|Ampuero]] {{gol|88}}
+|golesvisita   = {{gol|9}} [[Marco Bueno|Bueno]]<br>{{gol|25}} [[Camilo Rodríguez|Rodríguez]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 3.877
+|refe          = José Cabero
+|reporte       = http://anfp.cl/noticia/32113/union-espanola-tuvo-poder-de-reaccion-igualando-frente-a-everton
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|11|2018}}, 15:30
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 1:1''' (1:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Pablo Becker|Becker]] {{gol|2}}
+|golesvisita   = {{gol|50}} [[Sebastián Sáez|Sáez]] 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 8.201
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/32117/universidad-catolica-rescato-un-empate-ante-deportes-antofagasta-y-suena-con-alzar-el-trofeo-en-san-carlos-de-apoquindo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|11|2018}}, 18:00
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]]
+|resultado     = 2:0''' (1:0)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Ricardo Darío Blanco|Blanco]] {{gol|40}} <br> [[Mauro Quiroga|Quiroga]] {{gol|68}}
+|golesvisita   = 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 4.753
+|refe          = Fabián Aracena
+|reporte       = http://anfp.cl/noticia/32118/curico-unido-logra-importante-victoria-sobre-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|4|11|2018}}, 20:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 0:0
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 0<ref group="nota" name=Sanción/>
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/32119/colo-colo-y-palestino-no-se-hicieron-dano-en-el-estadio-monumental
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|10|11|2018}}, 17:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 1:2''' (0:0)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Mauro Andrés Caballero|Caballero]] {{gol|87|pen.}}
+|golesvisita   = {{gol|51}} [[Matías Nicolás Rodríguez|Rodríguez]]<br>{{gol|90+4|pen.}} [[Gonzalo Espinoza|Espinoza]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 5.155
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/32155/universidad-de-chile-sigue-en-la-pelea-del-titulo-tras-vencer-en-intenso-final-a-san-luis
+}}
+
+==== Fecha 29 ====
+{{Partido
+|fecha         = {{fecha|23|11|2018}}, 20:00
+|local         = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] 
+|resultado     = 4:1''' (2:0)
+|visita        = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal    = [[Ignacio Jeraldino|Jeraldino]] {{gol|44|p.}} <br> [[Sergio Santos Gomes|Santos]] {{gol|45+1}} <br> [[Fabián Torres|Torres]] {{gol|73}} <br> [[Darío Bottinelli|Bottinelli]] {{gol|90|p.}} 
+|golesvisita   = {{gol|62|p.}} [[Sebastián Zúñiga|Zúñiga]]
+|estadio       = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad        = [[La Florida (Chile)|La Florida]]
+|asistencia    = 1.770
+|refe          = Carlos Ulloa
+|reporte       = http://anfp.cl/noticia/32216/audax-italiano-golea-a-curico-unido-en-el-inicio-de-la-penultima-fecha
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|11|2018}}, 12:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] 
+|resultado     = 1:2''' (1:0)
+|visita        = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal    = [[Gabriel Torres|Torres]] {{gol|36}}
+|golesvisita   = {{gol|60}} [[Óscar Opazo|Opazo]] <br>{{gol|78}} [[Iván Morales Bravo|Morales]] 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 5.293
+|refe          = Felipe González 
+|reporte       = http://anfp.cl/noticia/32218/colo-colo-volvio-al-triunfo-ante-huachipato-y-esta-a-un-paso-de-clasificar-a-la-copa-sudamericana
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|11|2018}}, 12:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] 
+|resultado     = 1:1''' (1:1)
+|visita        = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|goleslocal    = [[Rodrigo Contreras|Contreras]] {{gol|38}}
+|golesvisita   = {{gol|42}} [[Misael Dávila|Dávila]] 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 2.121
+|refe          = Christian Rojas
+|reporte       = http://anfp.cl/noticia/32219/deportes-antofagasta-empato-con-union-espanola-en-un-apretado-compromiso-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|11|2018}}, 20:00
+|local         = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|20px]] 
+|resultado     = 3:0''' (2:0)
+|visita        = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal    = [[Patricio Rubio|Rubio]] {{gol|7}} <br> [[Cristián Suárez|Suárez]] {{gol|45+1|pen.}} <br> [[Diego Orellana|Orellana]] {{gol|47}}
+|golesvisita   = 
+|estadio       = [[Estadio Sausalito|Sausalito]]
+|ciudad        = [[Viña del Mar]]
+|asistencia    = 12.144
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://anfp.cl/noticia/32221/everton-logra-victoria-sobre-palestino-y-da-un-paso-importante-por-mantener-la-categoria
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|24|11|2018}}, 20:00
+|local         = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo: 600px solid HEX-FF0000.svg|20px]] 
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal    = 
+|golesvisita   = {{gol|32|pen.}} [[Miguel Aceval|Aceval]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 1.930
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/32222/deportes-temuco-se-aferra-a-la-salvacion-tras-vencer-a-union-la-calera-como-visita
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|11|2018}}, 17:30
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Blu.png|20px]] 
+|resultado     = 0:0''
+|visita        = [[Archivo: Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Nacional de Chile|Nacional]]
+|ciudad        = [[Ñuñoa]]
+|asistencia    = 45.503
+|refe          = [[Piero Maza]]  
+|reporte       = http://anfp.cl/noticia/32230/universidad-de-chile-empato-con-deportes-iquique-y-dejo-escapar-su-opcion-al-titulo-en-nunoa
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|11|2018}}, 17:30
+|local         = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo: 600px Giallo e Blu.svg|20px]] 
+|resultado     = 2:0''' (2:0)
+|visita        = [[Archivo: Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]] [[Archivo:Red_Arrow_Down.svg|12 px]]
+|goleslocal    = [[Walter Ponce|Ponce]] {{gol|2}} <br> [[Francisco Portillo|Portillo]] {{gol|45}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de Concepción|Ester Roa]]
+|ciudad        = [[Concepción (Chile)|Concepción]]
+|asistencia    = 2.657
+|refe          = Ángelo Hermosilla 
+|reporte       = http://anfp.cl/noticia/32232/universidad-de-concepcion-derroto-al-descendido-san-luis-y-se-mantiene-con-opciones-a-la-ultima-fecha
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|25|11|2018}}, 17:30
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|20px]] 
+|resultado     = 1:0''' (1:0)
+|visita        = [[Archivo:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal    = [[José Pedro Fuenzalida|Fuenzalida]] {{gol|45+2}}
+|golesvisita   = 
+|estadio       = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad        = [[Las Condes]]
+|asistencia    = 12.687
+|refe          = [[Roberto Tobar]]   
+|reporte       = http://anfp.cl/noticia/32231/universidad-catolica-vencio-a-o
+}}
+
+==== Fecha 30 ====
+{{Partido
+|fecha         = {{fecha|28|11|2018}}, 20:00
+|local         = [[San Luis de Quillota|San Luis]] [[Archivo: Giallo e Nero.png|20px]] 
+|resultado     = 1:2''' (0:0)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]] 
+|goleslocal    = [[Mauro Andrés Caballero|Caballero]] {{gol|90|pen.}}
+|golesvisita   = {{gol|67}} [[Marco Bueno|Bueno]]<br>{{gol|77}} [[Matías Leiva|Leiva]] 
+|estadio       = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad        = [[Quillota]]
+|asistencia    = 1.722
+|refe          = José Cabero  
+|reporte       = http://anfp.cl/noticia/32248/everton-asegura-su-permanencia-en-la-categoria-tras-vencer-a-san-luis
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|2018}}, 20:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado     = 1:1''' (0:1)
+|visita        = [[Archivo: 600px solid HEX-FF0000.svg|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal    = [[Ramiro González Hernández|González]] {{gol|66}}
+|golesvisita   = {{gol|23}} [[Mariano Barbieri|Barbieri]] 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 3.393
+|refe          = [[Roberto Tobar]] 
+|reporte       = http://anfp.cl/noticia/32256/union-la-calera-igualo-con-union-espanola-y-consiguio-una-clasificacion-historica-a-la-conmebol-sudamericana
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|29|11|2018}}, 20:30
+|local         = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|20px]] 
+|resultado     = 4:0''' (0:0)
+|visita        = [[Archivo: Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal    = [[Nicolás Mazzola|Mazzola]] {{gol|63}} <br> [[Matías Vera|Vera]] {{gol|69}} <br> [[Maximiliano Salas (futbolista)|Salas]] {{gol|80}} <br> [[Pablo Calandria|Calandria]] {{gol|90|pen.}}
+|golesvisita   = 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 7.485
+|refe          = Francisco Gilabert  
+|reporte       = http://anfp.cl/noticia/32257/ohiggins-goleo-a-audax-italiano-en-la-despedida-de-su-goleador-pablo-calandria
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|12|2018}}, 12:00
+|local         = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo: Azzurro e Nero.svg|20px]] 
+|resultado     = 0:2''' (0:1)
+|visita        = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = 
+|golesvisita   = {{gol|15}} [[Marco Collao|Collao]]<br>{{gol|69}} [[Jason Flores|Flores]] 
+|estadio       = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad        = [[Iquique]]
+|asistencia    = 2.355
+|refe          = Ángelo Hermosilla 
+|reporte       = http://anfp.cl/noticia/32266/deportes-antofagasta-vence-a-deportes-iquique-y-asegura-el-cuarto-puesto-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|12|2018}}, 17:30
+|local         = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]] 
+|resultado     = 1:2''' (1:2)
+|visita        = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Ricardo Darío Blanco|Blanco]] {{gol|26}}
+|golesvisita   = {{gol|20}} [[Sebastián Ubilla|Ubilla]]<br>{{gol|29}} [[Yeferson Soteldo|Soteldo]] 
+|estadio       = [[Estadio La Granja|La Granja]]
+|ciudad        = [[Curicó]]
+|asistencia    = 5.040
+|refe          = [[Cristián Garay]]
+|reporte       = http://anfp.cl/noticia/32271/universidad-de-chile-derroto-a-curico-unido-y-es-el-chile-3-en-la-copa-conmebol-libertadores
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|12|2018}}, 17:30
+|local         = [[Archivo:Red_Arrow_Down.svg|12 px]] [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:Bianco e Verde (Strisce Orizzontali).png|20px]] 
+|resultado     = 1:2''' (1:0)
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:Cscr-featured.png|15px]]
+|goleslocal    = [[Miguel Aceval|Aceval]] {{gol|15|pen.}}
+|golesvisita   = {{gol|54}} [[Jaime Carreño Lee Chong|Carreño]]<br>{{gol|69}} [[Andrés Vilches|Vilches]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 14.874
+|refe          = [[Piero Maza]]
+|reporte       = http://anfp.cl/noticia/32270/universidad-catolica-vencio-a-deportes-temuco-y-es-el-nuevo-campeon-del-futbol-chileno
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|12|2018}}, 17:30
+|local         = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] 
+|resultado     = 3:0''' (2:0)
+|visita        = [[Archivo: 600px Nero e Blu Strisce-Flag.svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Roberto Gutiérrez|Gutiérrez]] {{gol|26}} <br> [[Julián Fernández (futbolista)|Fernández]] {{gol|36}} <br> [[Matías Campos López|Campos López]] {{gol|73}}
+|golesvisita   = 
+|estadio       = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad        = [[La Cisterna]]
+|asistencia    = 3.131
+|refe          = [[Eduardo Gamboa]]
+|reporte       = http://anfp.cl/noticia/32269/palestino-goleo-a-huachipato-y-cerro-de-gran-manera-la-temporada-en-el-municipal-de-la-cisterna
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|fecha         = {{fecha|2|12|2018}}, 17:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|20px]] 
+|resultado     = 0:2''' (0:0)
+|visita        = [[Archivo: 600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal    = 
+|golesvisita   = {{gol|68}} [[Luis Pedro Figueroa|Figueroa]]<br>{{gol|82}} [[Luis Riveros Valenzuela|Riveros]] 
+|estadio       = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad        = [[Macul]]
+|asistencia    = 18.020
+|refe          = Christian Rojas
+|reporte       = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=370&match=983572
+}}
+
+== Véase también ==
+*[[Temporada 2018 del fútbol chileno]]
+*[[Anexo:Estadísticas de la Primera División de Chile 2018|Estadísticas de la Primera División de Chile 2018]]
+*[[Anexo:Transferencias de la Primera División de Chile 2018|Transferencias de la Primera División de Chile 2018]]
+
+==Notas==
+{{Listaref|group="nota"}}
+
+==Referencias==
+{{listaref}}
+
+==Enlaces externos==
+
+* [http://www.anfp.cl ANFP]
+* [http://www.cooperativa.cl Radio Cooperativa]
+* [http://www.terra.cl/deportes Deportes Terra]
+* [http://www.prensafutbol.cl Prensafutbol]
+* [http://www.cdf.cl CDF]
+
+{{sucesión
+|predecesor = [[Anexo:Torneo de Transición 2017 (Chile) - Detalle de resultados|Detalle de resultados Transición 2017]]<br />julio - diciembre de 2017
+|título = Primera División de Chile<br />Detalle de resultados 2018
+|período = febrero - diciembre de 2018
+|sucesor = [[Anexo:Primera División de Chile 2019 - Detalle de resultados|Detalle de resultados 2019]]<br />febrero - octubre de 2019
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 2018 de fútbol en Chile]]
+[[Categoría:Detalle de resultados Primera División de Chile|2018]]

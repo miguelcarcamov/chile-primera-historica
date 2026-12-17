@@ -1,0 +1,2220 @@
+En este anexo, se detallan los partidos fecha a fecha del  [[Torneo Apertura 2011 (Chile)|Torneo Apertura 2011]]..
+
+== Detalle de partidos ==
+
+=== Fecha 1 ===
+
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 0:2''' (0:1)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 28 de enero de 2011, 22:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[Claudio Puga]]|
+asistencia = 8.692|
+goleslocal = |
+golesvisita = [[Fernando Meneses|Meneses]] {{gol|37}} <br/>[[José Luis Villanueva|Villanueva]] {{gol|90+3}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9363|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:3''' (1:1)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 29 de enero de 2011, 18:00 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 1.147|
+goleslocal = [[Matías Campos Toro|Campos Toro]] {{gol|41}}|
+golesvisita = [[Julio César Laffatigue|Laffatigue]] {{gol|31}} <br/>[[Junior Fernandes]] {{gol|86||90+1}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9368|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 29 de enero de 2011, 20:30 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 2.543|
+goleslocal = [[Manuel Villalobos|Villalobos]] {{gol|71}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9371|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 2:0''' (0:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 29 de enero de 2011, 20:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Manuel Acosta]]|
+asistencia = 4.690|
+goleslocal = [[Nicolás Núñez|Núñez]] {{gol|89}} <br/>[[Lucas Concistre|Concistre]] {{gol|90+1}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9370|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 29 de enero de 2011, 20:30 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 7.577|
+goleslocal = [[Diego Guidi|Guidi]] {{gol|84}}|
+golesvisita = [[Edson Puch|Puch]] {{gol|12}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9369|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 1:1''' (0:1)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 30 de enero de 2011, 17:30 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 1.243|
+goleslocal = [[Ever Cantero|Cantero]] {{gol|76}}|
+golesvisita = [[Washington Torres|Torres]] {{gol|3|a.g.}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9376|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 3:1''' (1:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 30 de enero de 2011, 17:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Francisco Caamaño Calderón|Francisco Caamaño]]|
+asistencia = 2.344|
+goleslocal = [[Felipe Salinas|Salinas]] {{gol|25}} <br/>[[Sergio Núñez|Núñez]] {{gol|46}} <br/>[[Gonzalo Espinoza|Espinoza]] {{gol|67}}|
+golesvisita = [[Yerson Opazo|Opazo]] {{gol|24}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9377|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 2:2''' (1:0){{refn|group="n."|name="Sanción"|En virtud de la sanción impuesta a Colo Colo, el marcador del partido entre este club frente a Cobresal quedó con el marcador de 3 a 0 a favor del equipo contrario para todos los efectos.<ref>{{cita web|url=http://anfp.cl/noticia.php?id_noticia=4488|título=Tribunal sancionó a Colo Colo con pérdida de punto|fechaacceso=25 de febrero de 2011|obra=ANFP.cl}}</ref>}}|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 30 de enero de 2011, 17:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])<ref>El encuentro se jugó sin público debido a la sanción impuesta a Colo-Colo tras los incidentes protagonizados por la "Garra Blanca" en el duelo frente a O'Higgins en Rancagua por la penúltima fecha del Campeonato Nacional Petrobras 2010 y en el partido contra U. de Concepción en el Estadio Monumental por la última fecha del mismo torneo.</ref>|
+refe = [[René De la Rosa]]|
+asistencia = Sin|
+goleslocal = [[Rodrigo Jara|Jara]] {{gol|45+3|a.g.}} <br/>[[Esteban Paredes|Paredes]] {{gol|86}}|
+golesvisita = [[Víctor Osorio Alfaro|Osorio]] {{gol|46}} <br/>[[Héctor Pericás|Pericás]] {{gol|52|pen.}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9378|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 0:2''' (0:1)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 30 de enero de 2011, 20:00 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Enrique Osses]]|
+asistencia = 2.846|
+goleslocal = |
+golesvisita = [[Fernando Méndez|Méndez]] {{gol|6}} <br/>[[Jean Paul Pineda|Pineda]] {{gol|52}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9375|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 2 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 3:1''' (1:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 4 de febrero de 2011, 20:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 6.000|
+goleslocal = [[Lucas Pratto|Pratto]] {{gol|7}} <br/>[[Felipe Gutiérrez|Gutiérrez]] {{gol|74}} <br/>[[Pablo Calandria|Calandria]] {{gol|79}}|
+golesvisita = [[Francisco Sánchez (futbolista)|Sánchez]] {{gol|45}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9436|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 3:2''' (2:2)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 5 de febrero de 2011, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Roberto Tobar]]|
+asistencia = 663|
+goleslocal = [[Héctor Pericás|Pericás]] {{gol|14|pen.|27||46}}|
+golesvisita = [[Paolo Frangipane|Frangipane]] {{gol|18|pen.}} <br/>[[Manuel Villalobos|Villalobos]] {{gol|33}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9443|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 2:1''' (2:0)|
+visita = [[Colo-Colo]]|
+fecha = 5 de febrero de 2011, 16:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Enrique Osses]]|
+asistencia = 10.230|
+goleslocal = [[Jerónimo Barrales|Barrales]] {{gol|20}} <br/>[[Sebastián Ubilla|Ubilla]] {{gol|42}}|
+golesvisita = [[Daúd Gazale|Gazale]] {{gol|62}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9442|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 0:0|
+visita = [[Club de Deportes La Serena|Deportes La Serena]]|
+fecha = 5 de febrero de 2011, 17:30 |
+estadio = [[Estadio Municipal de Yumbel|Municipal de Yumbel]]|
+ciudad = [[Yumbel]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 1.020|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9445|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 3:1''' (2:0)|
+visita = [[Deportivo Ñublense|Ñublense]]|
+fecha = 5 de febrero de 2011, 20:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Claudio Puga]]|
+asistencia = 9.453|
+goleslocal = [[Gustavo Canales|Canales]] {{gol|14}} <br/>[[Gabriel Vargas Venegas|Vargas]] {{gol|30}} <br/>[[Edson Puch|Puch]] {{gol|67}}|
+golesvisita = [[Rodrigo Rivera (futbolista)|Rivera]] {{gol|87}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9444|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 0:0|
+visita = [[Club Deportes Iquique|Deportes Iquique]]|
+fecha = 6 de febrero de 2011, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Patricio Polic]]|
+asistencia = 6.022|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9452|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 2:4''' (0:2)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 6 de febrero de 2011, 17:30 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Carlos Ulloa]]|
+asistencia = 1.063|
+goleslocal = [[Ever Cantero|Cantero]] {{gol|83}} <br/>[[Fernando Manríquez|Manríquez]] {{gol|87}}|
+golesvisita = [[Pablo González Reyes|González]] {{gol|18}} <br/>[[Juan Gonzalo Lorca|Lorca]] {{gol|19||85}} <br/>[[Gonzalo Ludueña|Ludueña]] {{gol|79}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9454|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:2''' (0:1)|
+visita = [[Unión Española]]|
+fecha = 6 de febrero de 2011, 17:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 1.314|
+goleslocal = [[Carlos Herrera Contreras|Herrera]] {{gol|90+1}}|
+golesvisita = [[Leonardo Monje|Monje]] {{gol|37}} <br/>[[Sebastián Jaime|Jaime]] {{gol|59}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9455|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes Unión La Calera|Unión La Calera]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+fecha = 6 de febrero de 2011, 20:00 |
+estadio = [[Estadio Municipal Nicolás Chahuán Nazar|Municipal Nicolás Chahuán Nazar]]|
+ciudad = [[La Calera (Chile)|La Calera]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 2.156|
+goleslocal = [[Brian Rodríguez|Rodríguez]] {{gol|62}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9456|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 3 ===
+
+{{partidos|
+local = [[Unión Española]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 11 de febrero de 2011, 20:00 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 2.410|
+goleslocal = [[Leandro Delgado|Delgado]] {{gol|23}} <br/>[[Braulio Leal|Leal]] {{gol|60|pen.}}|
+golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|65|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9511|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes Unión La Calera|Unión La Calera]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 12 de febrero de 2011, 18:30 |
+estadio = [[Estadio Municipal Nicolás Chahuán Nazar|Municipal Nicolás Chahuán Nazar]]|
+ciudad = [[La Calera (Chile)|La Calera]]|
+refe = [[Patricio Polic]]|
+asistencia = 5.332|
+goleslocal = [[Claudio Muñoz|Muñoz]] {{gol|39}} <br/>[[Diego Cuellar|Cuellar]] {{gol|75}}|
+golesvisita = [[Hans Martínez|Martínez]] {{gol|66}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9515|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 3:1''' (2:1)|
+visita = [[Deportivo Ñublense|Ñublense]]|
+fecha = 12 de febrero de 2011, 20:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[René De la Rosa]]|
+asistencia = 2.600|
+goleslocal = [[Jesús Vera (futbolista)|Vera]] {{gol|14}} <br/>[[Carlos Aguiar|Aguiar]] {{gol|38}} <br/>[[Fernando Lazcano|Lazcano]] {{gol|88}}|
+golesvisita = [[Lucas Concistre|Concistre]] {{gol|8}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9518|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 0:0'''|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 12 de febrero de 2011, 20:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Francisco Caamaño Calderón|Francisco Caamaño]]|
+asistencia = 1.825|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9519|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 1:5''' (1:1)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 12 de febrero de 2011, 21:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Claudio Puga]]|
+asistencia = 6.337|
+goleslocal = [[Esteban Paredes|Paredes]] {{gol|21}}|
+golesvisita = [[Renato Ramos|Ramos]] {{gol|34||49||83|pen.}} <br/>[[José Luis Jiménez|Jiménez]] {{gol|75||90+1}} |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9516|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+fecha = 12 de febrero de 2011, 22:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 6.280|
+goleslocal = [[Lucas Ojeda|Ojeda]] {{gol|38}}|
+golesvisita = [[Matías Urbano|Urbano]] {{gol|53}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9520|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 1:4''' (0:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 13 de febrero de 2011, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 8.811|
+goleslocal = [[Daniel González Calvo|González]] {{gol|62}}|
+golesvisita = [[Edson Puch|Puch]] {{gol|19||88}} <br/>[[Eugenio Mena|Mena]] {{gol|69}} <br/>[[Gustavo Canales|Canales]] {{gol|77|pen.}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9525|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 3:2''' (2:2)|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 13 de febrero de 2011, 18:30 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 707|
+goleslocal = [[Facundo Pereyra|Pereyra]] {{gol|10||59}} <br/>[[Matías Campos Toro|Campos Toro]] {{gol|14}}|
+golesvisita = [[Eduardo Farías|Farías]] {{gol|19}} <br/>[[José Galván|Galván]] {{gol|36}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9527|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 1:2''' (0:1)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 27 de marzo de 2011, 16:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Christian Rojas]]|
+asistencia = 3.907|
+goleslocal = [[Boris Sagredo|Sagredo]] {{gol|59|pen.}}|
+golesvisita = [[Junior Fernandes]] {{gol|30||87}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10039|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 4 ===
+
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 2:3''' (0:2)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 18 de febrero de 2011, 20:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Roberto Tobar]]|
+asistencia = 4.813|
+goleslocal = [[Lucas Concistre|Concistre]] {{gol|69||90}}|
+golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|12}} <br/>[[Guillermo Suárez (futbolista)|Suárez]] {{gol|36}} <br/>[[Boris Sagredo|Sagredo]] {{gol|86}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9586|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 2:3''' (0:2)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 18 de febrero de 2011, 20:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Christian Rojas]]|
+asistencia = 2.226 |
+goleslocal = [[Mauricio Salazar|Salazar]] {{gol|46||63}}|
+golesvisita = [[Cristián Canío|Canío]] {{gol|9||48}} <br/>[[Matías Campos Toro|Campos Toro]] {{gol|24}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9585|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 18 de febrero de 2011, 20:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 5.086 |
+goleslocal = [[Carlos Muñoz Rojas|Muñoz]] {{gol|65}}|
+golesvisita = [[Nicolás Canales|Canales]] {{gol|25}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9584|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 3:1''' (1:0)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 19 de febrero de 2011, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 751|
+goleslocal = [[Joel Soto|Soto]] {{gol|29||61||65}}|
+golesvisita = [[Alejandro Risso|Risso]] {{gol|76}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9591|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 3:1''' (0:1)|
+visita = [[Club Deportes Iquique|Deportes Iquique]]|
+fecha = 19 de febrero de 2011, 18:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Patricio Polic]]|
+asistencia = 793|
+goleslocal = [[Ever Cantero|Cantero]] {{gol|66||71||75}}|
+golesvisita = [[Lucas Ojeda|Ojeda]] {{gol|44}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9592|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 0:1''' (0:1)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 19 de febrero de 2011, 20:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal Alcaldesa Ester Roa]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Eduardo Ponce]]|
+asistencia = |
+goleslocal = |
+golesvisita = [[Jean Paul Pineda|Pineda]] {{gol|23}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9594|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:1''' (1:1)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 19 de febrero de 2011, 20:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Jorge Osorio]]|
+asistencia = 5.249|
+goleslocal = [[Pablo Calandria|Calandria]] {{gol|13}} <br/>[[Roberto Gutiérrez|Gutiérrez]] {{gol|68}}|
+golesvisita = [[Paolo Frangipane|Frangipane]] {{gol|45+1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9593|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 2:0''' (1:0)|
+visita = [[Colo-Colo]]|
+fecha = 20 de febrero de 2011, 18:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 6.000|
+goleslocal = [[Matías Urbano|Urbano]] {{gol|14|pen.}} <br/>[[Miguel Ángel González (futbolista)|González]] {{gol|49}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9598|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 2:1''' (1:0)|
+visita = [[Unión Española]]|
+fecha = 20 de febrero de 2011, 20:30 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Enrique Osses]]|
+asistencia = 25.000|
+goleslocal = [[Eduardo Vargas|Vargas]] {{gol|3}} <br/>[[Edson Puch|Puch]] {{gol|72}}|
+golesvisita = [[Braulio Leal|Leal]] {{gol|90+2|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9599|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 5 ===
+
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 2:3''' (1:2)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 22 de febrero de 2011, 18:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Enrique Osses]]|
+asistencia = 7.396|
+goleslocal = [[Luis Núñez|Núñez]] {{gol|45}} <br/>[[Juan Gonzalo Lorca|Lorca]] {{gol|64}}|
+golesvisita = [[Hans Martínez|Martínez]] {{gol|13}} <br/>[[Lucas Pratto|Pratto]] {{gol|36}} <br/>[[Francisco Silva Gajardo|Silva]] {{gol|90+2}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9623|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 2:1''' (2:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 22 de febrero de 2011, 20:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 4.659|
+goleslocal = [[Lucas Concistre|Concistre]] {{gol|8}} <br/>[[Yashir Pinto|Pinto]] {{gol|33}}|
+golesvisita = [[Daniel González Calvo|González]] {{gol|59}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9625|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes Unión La Calera|Unión La Calera]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club de Deportes La Serena|Deportes La Serena]]|
+fecha = 22 de febrero de 2011, 20:30 |
+estadio = [[Estadio Municipal Nicolás Chahuán Nazar|Municipal Nicolás Chahuán Nazar]]|
+ciudad = [[La Calera (Chile)|La Calera]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 2.321|
+goleslocal = [[Carlos Tapia Pavez|Tapia]] {{gol|32|a.g.}} <br/>[[Alejandro Risso|Risso]] {{gol|90}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9626|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+fecha = 23 de febrero de 2011, 20:00 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 874|
+goleslocal = [[Mauro Olivi|Olivi]] {{gol|87}} <br/>[[Mario Cáceres|Cáceres]] {{gol|89}}|
+golesvisita = [[Miguel Ángel González (futbolista)|González]] {{gol|75}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9638|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 3:1''' (0:1)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 23 de febrero de 2011, 20:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Christian Rojas]]|
+asistencia = 2.986|
+goleslocal = [[Dagoberto Currimilla|Currimilla]] {{gol|57}} <br/>[[Pablo Otárola|Otárola]] {{gol|64}} <br/>[[Paolo Frangipane|Frangipane]] {{gol|90+3}}|
+golesvisita = [[Sebastián Ubilla|Ubilla]] {{gol|38}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9640|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 0:3''' (0:3)|
+visita = [[Colo-Colo]]|
+fecha = 23 de febrero de 2011, 20:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Patricio Polic]]|
+asistencia = 3.580|
+goleslocal = |
+golesvisita = [[Ezequiel Miralles|Miralles]] {{gol|3}} <br/>[[Cristóbal Jorquera|Jorquera]] {{gol|27}} <br/>[[Andrés Scotti|Scotti]] {{gol|40}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9637|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 1:3''' (1:2)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 23 de febrero de 2011, 22:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[René De la Rosa]]|
+asistencia = 4.750|
+goleslocal = [[Arturo Sanhueza|Sanhueza]] {{gol|4}}|
+golesvisita = [[Gustavo Lorenzetti|Lorenzetti]] {{gol|12}} <br/>[[Pedro Muñoz Zúñiga|Muñoz]] {{gol|20}} <br/>[[Renato Ramos|Ramos]] {{gol|48}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9641|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 3:0''' (1:0)|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 24 de febrero de 2011, 19:00 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Roberto Tobar]]|
+asistencia = 1.477|
+goleslocal = [[Sebastián Jaime|Jaime]] {{gol|41}} <br/>[[Rafael Olarra|Olarra]] {{gol|59}} <br/>[[Leonardo Monje|Monje]] {{gol|64}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9651|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 1:2''' (1:1)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 24 de febrero de 2011, 21:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Claudio Puga]]|
+asistencia = 19.514|
+goleslocal = [[Juan Abarca|Abarca]] {{gol|9}}|
+golesvisita = [[Ever Cantero|Cantero]] {{gol|2}} <br/>[[Mauricio Gómez|Gómez]] {{gol|78}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9650|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 6 ===
+
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 1:2''' (0:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 25 de febrero de 2011, 20:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 1.475|
+goleslocal = [[Juan Sánchez Sotelo|Sánchez]] {{gol|49}}|
+golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|67}} <br/>[[Guillermo Suárez (futbolista)|Suárez]] {{gol|90+1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9662|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 26 de febrero de 2011, 18:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 8.776|
+goleslocal = [[Juan Eduardo Eluchans|Eluchans]] {{gol|66}}|
+golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|6}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9668|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 27 de febrero de 2011, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[René De la Rosa]]|
+asistencia = 885|
+goleslocal = [[Bruno Romo|Romo]] {{gol|53|a.g.}} <br/>[[José Galván| Galván]] {{gol|55}}|
+golesvisita = [[Alfredo Rojas (futbolista chileno)|Rojas]] {{gol|76}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9679|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 0:1''' (0:1)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 27 de febrero de 2011, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 4.456|
+goleslocal = |
+golesvisita = [[Ramón Ignacio Fernández|Fernández]] {{gol|17}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9678|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:5''' (0:2)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 27 de febrero de 2011, 17:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal Alcaldesa Ester Roa]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Eduardo Gamboa]]|
+asistencia =17.867|
+goleslocal = [[Eugenio Mena|Mena]] {{gol|47|a.g.}}|
+golesvisita = [[Juan Abarca|Abarca]] {{gol|41}} <br/>[[Guillermo Marino|Marino]] {{gol|45+1}} <br/>[[Gustavo Canales|Canales]] {{gol|57}} <br/>[[Eduardo Vargas| Vargas]] {{gol|61}} <br/>[[Luis Felipe Gallegos|Gallegos]] {{gol|86}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9677|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 2:1''' (1:1)|
+visita = [[Deportivo Ñublense|Ñublense]]|
+fecha = 27 de febrero de 2011, 17:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 4.256|
+goleslocal = [[Juan González Calderón|González]] {{gol|8}} <br/>[[Misael Dávila|Dávila]] {{gol|81}}|
+golesvisita = [[Yashir Pinto|Pinto]] {{gol|45}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9682|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 2:2''' (1:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 27 de febrero de 2011, 18:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Enrique Osses]]|
+asistencia = 1.183|
+goleslocal = [[Lucas Domínguez|Domínguez]] {{gol|17|a.g.}} <br/>[[Juan José Ribera (futbolista)|Ribera]] {{gol|84}}|
+golesvisita = [[Mario Cáceres|Cáceres]] {{gol|47}} <br/>[[Mauro Olivi|Olivi]] {{gol|71}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9682|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 1:1''' (1:1)|
+visita = [[Unión Española]]|
+fecha = 27 de febrero de 2011, 19:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Claudio Puga]]|
+asistencia = 2.500|
+goleslocal = [[Sergio Núñez|Núñez]] {{gol|24}}|
+golesvisita = [[Sebastián Jaime|Jaime]] {{gol|13}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9680|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 1:2''' (0:2)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 27 de marzo de 2011, 18:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 7.573|
+goleslocal = [[Ezequiel Miralles|Miralles]] {{gol|53}}|
+golesvisita = [[César Cortés|Cortés]] {{gol|29}} <br/>[[Manuel Villalobos|Villalobos]] {{gol|44}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10040|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 7 ===
+
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 4 de marzo de 2011, 20:00 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Jorge Osorio]]|
+asistencia = 1.489|
+goleslocal = [[Lucas Domínguez|Domínguez]] {{gol|25}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9756|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 3:0''' (0:0)|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 5 de marzo de 2011, 18:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Patricio Polic]]|
+asistencia = 4.294|
+goleslocal = [[Juan Gonzalo Lorca|Lorca]] {{gol|46||72}} <br/>[[Enzo Gutiérrez|Gutiérrez]] {{gol|65}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9764|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 3:1''' (1:1)|
+visita = [[Club Deportes Iquique|Deportes Iquique]]|
+fecha = 5 de marzo de 2011, 20:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Manuel Acosta]]|
+asistencia = 2.944|
+goleslocal = [[Paolo Frangipane|Frangipane]] {{gol|15||56}} <br/>[[Manuel Villalobos|Villalobos]] {{gol|90}}|
+golesvisita = [[Rubén Darío Gigena|Gigena]] {{gol|41}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9768|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 0:2''' (0:1)|
+visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+fecha = 5 de marzo de 2011, 20:30 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 15.970|
+goleslocal = |
+golesvisita = [[Matías Urbano|Urbano]] {{gol|26|pen.}} {{gol|52}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9765|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 2:3''' (0:2)|
+visita = [[Club de Deportes La Serena|Deportes La Serena]]|
+fecha = 5 de marzo de 2011, 20:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Claudio Puga]]|
+asistencia = 4.193|
+goleslocal = [[Esteban Herrera|Herrera]] {{gol|84}} <br/>[[Félix Cortés|Cortés]] {{gol|90+3}}|
+golesvisita = [[Mauricio Salazar|Salazar]] {{gol|28||41}} <br/>[[Mathias Vidangossy|Vidangossy]] {{gol|88}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9769|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 4:1''' (3:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 6 de marzo de 2011, 17:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Roberto Tobar]]|
+asistencia = 6.047|
+goleslocal = [[Miguel Riffo|Riffo]] {{gol|10|a.g.}} <br/>[[Pablo Darío López|López]] {{gol|18||39}} <br/>[[Carlos Muñoz Rojas|Muñoz]] {{gol|86|pen.}}|
+golesvisita = [[Ever Cantero|Cantero]] {{gol|88}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9777|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes Unión La Calera|Unión La Calera]]|
+resultado = 2:0''' (2:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 6 de marzo de 2011, 17:00 |
+estadio = [[Estadio Municipal Nicolás Chahuán Nazar|Municipal Nicolás Chahuán Nazar]]|
+ciudad = [[La Calera (Chile)|La Calera]]|
+refe = [[Christian Rojas]]|
+asistencia = 3.998|
+goleslocal = [[Brian Rodríguez|Rodríguez]] {{gol|18}} <br/>[[Jonathan Domínguez|Domínguez]] {{gol|26}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9776|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 1:2''' (0:2)|
+visita = [[Colo-Colo]]|
+fecha = 6 de marzo de 2011, 18:00 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Enrique Osses]]|
+asistencia = 9.696|
+goleslocal = [[Kevin Harbottle|Harbottle]] {{gol|48}}|
+golesvisita = [[Rodrigo Millar|Millar]] {{gol|12}} <br/>[[Cristóbal Jorquera|Jorquera]] {{gol|42}}| 
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9775|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:2''' (0:2)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 6 de marzo de 2011, 20:30 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 4.672|
+goleslocal = [[Julio César Laffatigue|Laffatigue]] {{gol|78}}|
+golesvisita = [[Francisco Pizarro (futbolista)|Pizarro]] {{gol|31}} <br/>[[Marcelo Cañete|Cañete]] {{gol|35}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9780|
+}}
+
+=== Fecha 8 ===
+
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 2:0''' (0:0)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 11 de marzo de 2011, 20:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Claudio Puga]]|
+asistencia = 10.298|
+goleslocal = [[Lucas Wilchez|Wilchez]] {{gol|52}} <br/>[[José Pedro Fuenzalida|Fuenzalida]] {{gol|65}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9843|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 12 de marzo de 2011, 18:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Jorge Osorio]]|
+asistencia = 2.000|
+goleslocal = [[Nicolás Trecco| Trecco]] {{gol|67}} <br/>[[Víctor Meza|Meza]] {{gol|82}}|
+golesvisita = [[Jesús Vera (futbolista)|Vera]] {{gol|65}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9847|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:0''' (1:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 12 de marzo de 2011, 18:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal Alcaldesa Ester Roa]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 972|
+goleslocal = [[Miguel Aceval|Aceval]] {{gol|37|pen.}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9850|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 2:3''' (2:2)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 13 de marzo de 2011, 16:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 1.401|
+goleslocal = [[Juan Sánchez Sotelo|Sánchez]] {{gol|20}} <br/>[[Mario Pardo Acuña|Pardo]] {{gol|24}}|
+golesvisita = [[Nicolás Canales|Canales]] {{gol|10||25}} <br/>[[César Henríquez|Henríquez]] {{gol|71}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9864|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 2:3''' (1:2)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 13 de marzo de 2011, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[René De la Rosa]]|
+asistencia = 3.500|
+goleslocal = [[Daniel González Calvo|González]] {{gol|1}} <br/>[[Felipe Rojas|Rojas]] {{gol|52}}|
+golesvisita = [[Juan Gonzalo Lorca|Lorca]] {{gol|2}} <br/>[[Luis Núñez|Núñez]] {{gol|14}} <br/>[[Boris Sagredo|Sagredo]] {{gol|71}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9863|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 4:1''' (2:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 13 de marzo de 2011, 17:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[Francisco Caamaño Calderón|Francisco Caamaño]]|
+asistencia = 5.363|
+goleslocal = [[Rubén Darío Gigena|Gigena]] {{gol|43}} <br/>[[Cristián Bogado|Bogado]] {{gol|45+3}} <br/>[[Misael Dávila|Dávila]] {{gol|79}} {{gol|85}}|
+golesvisita = [[Pablo Darío López|López]] {{gol|49}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9871|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 1:1''' (1:1)|
+visita = [[Unión Española]]|
+fecha = 13 de marzo de 2011, 17:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Carlos Ulloa]]|
+asistencia = 1.019|
+goleslocal = [[Francisco Arrué|Arrué]] {{gol|17}}|
+golesvisita = [[Sebastián Jaime|Jaime]] {{gol|44}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9862|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:0''' (0:0)|
+visita = [[Deportivo Ñublense|Ñublense]]|
+fecha = 13 de marzo de 2011, 19:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 7.269|
+goleslocal = [[Juan Eduardo Eluchans|Eluchans]] {{gol|56}} <br/>[[José Luis Villanueva|Villanueva]] {{gol|85}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9870|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 2:5''' (2:2)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 24 de marzo de 2011, 15:30 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Claudio Puga]]|
+asistencia = 4.004|
+goleslocal = [[Charles Aránguiz|Aránguiz]] {{gol|32|a.g.}} <br/>[[Carlos Soza|Soza]] {{gol|33}}|
+golesvisita = [[Eugenio Mena|Mena]] {{gol|5}} <br/>[[Gabriel Vargas Venegas|G. Vargas]] {{gol|36}} <br/>[[Eduardo Vargas|E. Vargas]] {{gol|56}} <br/>[[Edson Puch|Puch]] {{gol|62}} <br/>[[Matías Nicolás Rodríguez|Rodríguez]] {{gol|90+2}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10010|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 9 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 18 de marzo de 2011, 20:00 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Claudio Puga]]|
+asistencia = 5.747|
+goleslocal = [[Roberto Gutiérrez|Gutiérrez]] {{gol|36}} {{gol|55}}|
+golesvisita = [[Patricio Aguilera|Aguilera]] {{gol|73}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=9939|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 19 de marzo de 2011, 16:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Jorge Osorio]]|
+asistencia = 10.810|
+goleslocal = [[Guillermo Suárez (futbolista)|Suárez]] {{gol|7}}|
+golesvisita = [[Edson Puch|Puch]] {{gol|47}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9945|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 3:0''' (2:0)|
+visita = [[Club Deportes Iquique|Deportes Iquique]]|
+fecha = 19 de marzo de 2011, 18:30 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Roberto Tobar]]|
+asistencia = 2.254|
+goleslocal = [[Martín Ligüera|Ligüera]] {{gol|1}} {{gol|20}} <br/>[[Fernando Cordero Fonseca|Cordero]] {{gol|84}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9952|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+fecha = 19 de marzo de 2011, 18:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Manuel Acosta]]|
+asistencia = 3.154|
+goleslocal = [[Reinaldo Navia|Navia]] {{gol|17|pen.}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9950|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 0:4''' (0:2)|
+visita = [[Club de Deportes La Serena|Deportes La Serena]]|
+fecha = 19 de marzo de 2011, 20:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Christian Rojas]]|
+asistencia = 3.423|
+goleslocal = |
+golesvisita = [[Diego Guidi|Guidi]] {{gol|38}} <br/>[[Gamadiel García|García]] {{gol|42}} <br/>[[Juan Sánchez Sotelo|Sánchez]] {{gol|54}} <br/>[[Diego Rosende|Rosende]] {{gol|62}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9954|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 3:2''' (1:1)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 20 de marzo de 2011, 16:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Carlos Rumiano]]|
+asistencia = 1.163|
+goleslocal = [[Junior Fernandes|Fernandes]] {{gol|33}} <br/>[[Jaime Riveros|Riveros]] {{gol|74}} <br/>[[César Henríquez|Henríquez]] {{gol|82|pen.}}|
+golesvisita = [[José Luis Jiménez|Jiménez]] {{gol|2}} <br/>[[Miguel Aceval|Aceval]] {{gol|84|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9962|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 3:0''' (1:0)|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 20 de marzo de 2011, 16:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 5.023|
+goleslocal = [[Jerónimo Barrales|Barrales]] {{gol|26}} <br/>[[Michael Silva|Silva]] {{gol|54}} <br/>[[Pablo Darío López|López]] {{gol|57}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9963|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 20 de marzo de 2011, 16:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 13.653|
+goleslocal = [[Esteban Paredes|Paredes]] {{gol|65}}|
+golesvisita = [[Daud Gazale|Gazale]] {{gol|59|a.g.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9959|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes Unión La Calera|Unión La Calera]]|
+resultado = 3:1''' (2:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 20 de marzo de 2011, 18:30 |
+estadio = [[Estadio Municipal Nicolás Chahuán Nazar|Municipal Nicolás Chahuán Nazar]]|
+ciudad = [[La Calera (Chile)|La Calera]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 2.713|
+goleslocal = [[Brian Rodríguez|Rodríguez]] {{gol|30|pen.}} <br/>[[Octavio Pozo|Pozo]] {{gol|45+2}} <br/>[[Jorge Ampuero|Ampuero]] {{gol|56}}|
+golesvisita = [[Bryan Carrasco|Carrasco]] {{gol|20}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=9966|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 10 ===
+
+{{partidos|
+local = [[Unión Española]]|
+resultado = 3:1''' (1:1)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 31 de marzo de 2011, 20:00 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Jorge Osorio]]|
+asistencia = 1.701|
+goleslocal = [[Leonardo Monje|Monje]] {{gol|42}} <br/>[[Martín Ligüera|Ligüera]] {{gol|51}} <br/>[[Kevin Harbottle|Harbottle]] {{gol|90+1}}|
+golesvisita = [[Ángel Carreño|Carreño]] {{gol|45}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10090|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 1:2''' (1:2)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 2 de abril de 2011, 16:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 3.000|
+goleslocal = [[Matías Urbano|Urbano]] {{gol|16}}|
+golesvisita = [[Adán Vergara|Vergara]] {{gol|8}} <br/>[[Roberto Gutiérrez|Gutiérrez]] {{gol|35|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10106| 
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 0:1''' (0:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 2 de abril de 2011, 18:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal Alcaldesa Ester Roa]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Claudio Puga]]|
+asistencia = 1.557|
+goleslocal = |
+golesvisita = [[Mauricio Arias|Arias]] {{gol|40}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10108|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 0:0|
+visita = [[Club Deportes Iquique|Deportes Iquique]]|
+fecha = 2 de abril de 2011, 18:30 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[René De la Rosa]]|
+asistencia = 2.540|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10112|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 3 de abril de 2011, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 4.142|
+goleslocal = [[Jean Paul Pineda|Pineda]] {{gol|81}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10122|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 1:2''' (1:1)|
+visita = [[Deportivo Ñublense|Ñublense]]|
+fecha = 3 de abril de 2011, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Francisco Caamaño Calderón|Francisco Caamaño]]|
+asistencia = 724|
+goleslocal = [[Claudio Pérez|Pérez]] {{gol|37}}|
+golesvisita = [[Lucas Concistre|Concistre]] {{gol|17}} <br/>[[Reinaldo Navia|Navia]] {{gol|49}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10124|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 1:1''' (1:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 3 de abril de 2011, 16:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Roberto Tobar]]|
+asistencia = 441|
+goleslocal = [[Edgardo Abdala|Abdala]] {{gol|25}}|
+golesvisita = [[Jesús Vera (futbolista)|Vera]] {{gol|59}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10125|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 2:1''' (0:0)|
+visita = [[Colo-Colo]]|
+fecha = 3 de abril de 2011, 16:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Enrique Osses]]|
+asistencia = 6.500|
+goleslocal = [[Facundo Pereyra|Pereyra]] {{gol|70}} <br/>[[Omar Zalazar|Zalazar]] {{gol|73}}|
+golesvisita = [[Cristóbal Jorquera|Jorquera]] {{gol|47}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10119|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 4:1''' (2:1)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 3 de abril de 2011, 18:30 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 15.923|
+goleslocal = [[Marcos González|González]] {{gol|9}} <br/>[[Eric Godoy|Godoy]] {{gol|43|a.g.}} <br/>[[Eduardo Vargas|E. Vargas]] {{gol|64}} <br/>[[Gabriel Vargas Venegas|G. Vargas]] {{gol|73}}|
+golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|28}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10123|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 11 ===
+
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1:2''' (0:1)|
+visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+fecha = 8 de abril de 2011, 20:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Jorge Osorio]]|
+asistencia = 4.452|
+goleslocal = [[Carlos Muñoz Rojas|Muñoz]] {{gol|65}}|
+golesvisita = [[Miguel Ángel González (futbolista)|González]] {{gol|20}} <br/>[[Matías Urbano|Urbano]] {{gol|75}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10183|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:1''' (1:0)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 9 de abril de 2011, 15:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Christian Rojas]]|
+asistencia = 1.747|
+goleslocal = [[César Henríquez|Henríquez]] {{gol|30|pen.}}|
+golesvisita = [[Brian Rodríguez|Rodríguez]] {{gol|90+3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10189|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:1''' (0:1)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 9 de abril de 2011, 18:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 2.719|
+goleslocal = [[Jesús Vera (futbolista)|Vera]] {{gol|59}}|
+golesvisita = [[Matías Campos Toro|Campos Toro]] {{gol|1}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10194|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 4:1''' (2:1)|
+visita = [[Club de Deportes La Serena|Deportes La Serena]]|
+fecha = 9 de abril de 2011, 19:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Carlos Ulloa]]|
+asistencia = 6.807|
+goleslocal = [[Diego Rubio|Rubio]] {{gol|29||61}} <br/>[[Lucas Wilchez|Wilchez]] {{gol|34}} <br/>[[Cristóbal Jorquera|Jorquera]] {{gol|71}}|
+golesvisita = [[Diego Rosende|Rosende]] {{gol|23}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10193|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 2:2''' (0:0)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 9 de abril de 2011, 22:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 9.120|
+goleslocal = [[Álvaro Ramos (futbolista)|Ramos]] {{gol|74}} <br/>[[Rodrigo Núñez|Núñez]] {{gol|82}}|
+golesvisita = [[Gabriel Vargas Venegas|G. Vargas]] {{gol|60}} <br/>[[Eduardo Vargas|E. Vargas]] {{gol|72}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10195|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 1:1''' (1:1)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 10 de abril de 2011, 16:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 5.039|
+goleslocal = [[Reinaldo Navia|Navia]] {{gol|41|pen.}}|
+golesvisita = [[Francisco Arrué|Arrué]] {{gol|45+2}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10203|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 4:3''' (2:1)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 10 de abril de 2011, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Manuel Acosta]]|
+asistencia = 769|
+goleslocal = [[Héctor Pericás|Pericás]] {{gol|18|pen.|25}} <br/>[[Carlos Soza|Soza]] {{gol|82}} <br/>[[Sebastián Díaz|Díaz]] {{gol|87}}|
+golesvisita = [[Sebastián Díaz|Díaz]] {{gol|43|a.g.}} <br/>[[Gustavo Lorenzetti|Lorenzetti]] {{gol|66}} <br/>[[Miguel Aceval|Aceval]] {{gol|90+5|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10205|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 0:0|
+visita = [[Unión Española]]|
+fecha = 10 de abril de 2011, 16:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[René De la Rosa]]|
+asistencia = 4.457|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10202|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 2:0''' (1:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 10 de abril de 2011, 18:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Enrique Osses]]|
+asistencia = 5.322|
+goleslocal = [[José Luis Villanueva|Villanueva]] {{gol|41|pen.}} <br/>[[Francisco Pizarro (futbolista)|Pizarro]] {{gol|69}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10204|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 12 ===
+
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 3:1''' (3:1)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 15 de abril de 2011, 20:00 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 880|
+goleslocal = [[Matías Urbano|Urbano]] {{gol|30||36}} <br/>[[Diego Alvarado|Alvarado]] {{gol|32}}|
+golesvisita = [[Sergio Comba|Comba]] {{gol|19|pen.}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10273|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes Unión La Calera|Unión La Calera]]|
+resultado = 0:2''' (0:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 16 de abril de 2011, 15:30 |
+estadio = [[Estadio Sausalito|Sausalito]]|
+ciudad = [[Viña del Mar]]|
+refe = [[Jorge Osorio]]|
+asistencia = 6.954|
+goleslocal = |
+golesvisita = [[Guillermo Marino|Marino]] {{gol|33}} <br/>[[Edson Puch|Puch]] {{gol|64}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10276|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club Deportes Iquique|Deportes Iquique]]|
+fecha = 16 de abril de 2011, 16:00 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Francisco Caamaño Calderón|Francisco Caamaño]]|
+asistencia = 1.009|
+goleslocal = [[Juan Cabral (futbolista)|Cabral]] {{gol|45+2}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10281|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:0''' (0:0)|
+visita = [[Deportivo Ñublense|Ñublense]]|
+fecha = 16 de abril de 2011, 18:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal Alcaldesa Ester Roa]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Enrique Osses]]|
+asistencia = 1.504|
+goleslocal = [[Gustavo Lorenzetti|Lorenzetti]] {{gol|76}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10284|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:3''' (1:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 16 de abril de 2011, 20:30 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Roberto Tobar]]|
+asistencia = 3.470|
+goleslocal = [[Matías Campos Toro|Campos Toro]] {{gol|42}}|
+golesvisita = [[Boris Sagredo|Sagredo]] {{gol|32}} <br/>[[Mauricio Arias|Arias]] {{gol|80}} <br/>[[Juan Pablo Carrasco|Carrasco]] {{gol|85}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10283|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 3:1''' (1:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 17 de abril de 2011, 16:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 1.624|
+goleslocal = [[Gamadiel García|García]] {{gol|45+1||70}} <br/>[[Juan Sánchez Sotelo|Sánchez]] {{gol|90}}|
+golesvisita = [[Jerónimo Barrales|Barrales]] {{gol|57}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10293|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 1:0''' (1:0)|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 17 de abril de 2011, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 4.137|
+goleslocal = [[Patricio Schwob|Schwob]] {{gol|28}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10294|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 17 de abril de 2011, 16:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Patricio Polic]]|
+asistencia = 26.541|
+goleslocal = [[Ezequiel Miralles|Miralles]] {{gol|80}}|
+golesvisita = [[Juan Eduardo Eluchans|Eluchans]] {{gol|38}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10292|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 4:2''' (0:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 17 de abril de 2011, 18:30 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Claudio Puga]]|
+asistencia = 1.477|
+goleslocal = [[Martín Ligüera|Ligüera]] {{gol|70||75}} <br/>[[Sebastián Jaime|Jaime]] {{gol|83}} <br/>[[Leonardo Monje|Monje]] {{gol|89|pen.}}|
+golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|72}} <br/>[[Nicolás Larrondo|Larrondo]] {{gol|90+3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10298|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 13 ===
+
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 0:5''' (0:2)|
+visita = [[Unión Española]]|
+fecha = 21 de abril de 2011, 20:00 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Julio Bascuñán]]|
+asistencia = 2.779|
+goleslocal = |
+golesvisita = [[Rodrigo Rivera (futbolista)|Rivera]] {{gol|8|a.g.}} <br/>[[Sebastián Jaime|Jaime]] {{gol|39}} <br/>[[Martín Ligüera|Ligüera]] {{gol|79||89}} <br/>[[Fernando Cordero Fonseca|Cordero]] {{gol|85}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10351|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 2:0''' (1:0)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 23 de abril de 2011, 15:30 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Enrique Osses]]|
+asistencia = 4.243|
+goleslocal = [[Guillermo Suárez (futbolista)|Suárez]] {{gol|42}} <br/>[[Boris Sagredo|Sagredo]] {{gol|73}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10365|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 23 de abril de 2011, 16:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 4.893|
+goleslocal = [[Jerónimo Barrales|Barrales]] {{gol|56}} <br/>[[Carlos Muñoz Rojas|Muñoz]] {{gol|59}}|
+golesvisita = [[Miguel Aceval|Aceval]] {{gol|68}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10367|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 23 de abril de 2011, 18:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Manuel Acosta]]|
+asistencia = 3.612|
+goleslocal = [[Paolo Frangipane|Frangipane]] {{gol|72|pen.}}|
+golesvisita = [[Jean Paul Pineda|Pineda]] {{gol|57}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10371|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 0:0|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 23 de abril de 2011, 18:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])<ref>El encuentro se jugó sin público debido a la sanción impuesta a Universidad de Chile tras los incidentes protagonizados por la barra "Los de Abajo" en el duelo frente a Santiago Wanderers en el estadio Santa Laura por la décima fecha del Campeonato Nacional Petrobras de Apertura 2011.</ref>|
+refe = [[Claudio Fuenzalida]]|
+asistencia = Sin|
+goleslocal = |
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10366|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 5:2''' (2:2)|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 23 de abril de 2011, 20:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Claudio Puga]]|
+asistencia = 5.378|
+goleslocal = [[Lucas Pratto|Pratto]] {{gol|18}} <br/>[[Felipe Gutiérrez|F. Gutiérrez]] {{gol|28||69}} <br/>[[Tomás Costa|Costa]] {{gol|52}} <br/>[[Roberto Gutiérrez|R. Gutiérrez]] {{gol|90+3}}|
+golesvisita = [[Miguel Ángel Cuéllar|Cuéllar]] {{gol|9}} <br/>[[Cristián Olguín|Olguín]] {{gol|20}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10370|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 2:0''' (2:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 23 de abril de 2011, 22:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[Christian Rojas]]|
+asistencia = 4.843|
+goleslocal = [[Lucas Ojeda|Ojeda]] {{gol|2}} <br/>[[Álvaro Ramos (futbolista)|Ramos]] {{gol|39}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10375|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 0:1''' (0:0)|
+visita = [[Club de Deportes La Serena|Deportes La Serena]]|
+fecha = 24 de abril de 2011, 15:30 |
+estadio = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]|
+ciudad = [[San Felipe (Chile)|San Felipe]]|
+refe = [[Francisco Caamaño Calderón|Francisco Caamaño]]|
+asistencia = 2.500|
+goleslocal = |
+golesvisita = [[Rafael Caroca|Caroca]] {{gol|86}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10381|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 0:1''' (0:0)|
+visita = [[Colo-Colo]]|
+fecha = 24 de abril de 2011, 18:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 3.769|
+goleslocal = |
+golesvisita = [[Andrés Scotti|Scotti]] {{gol|64}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10382|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 14 ===
+
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 4:0''' (2:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 28 de abril de 2011, 20:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Claudio Puga]]|
+asistencia = 3.269|
+goleslocal = [[Cristián Canío|Canío]] {{gol|12||42}} <br/>[[Facundo Pereyra|Pereyra]] {{gol|85}} <br/>[[Matías Campos Toro|Campos Toro]] {{gol|87}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10430|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 0:1''' (0:1)|
+visita = [[Club Deportes Iquique|Deportes Iquique]]|
+fecha = 29 de abril de 2011, 18:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 4.020|
+goleslocal = |
+golesvisita = [[Michael Ríos|Ríos]] {{gol|27}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10440|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Unión Española]]|
+resultado = 4:3''' (1:1)|
+visita = [[Club de Deportes La Serena|Deportes La Serena]]|
+fecha = 29 de abril de 2011, 20:30 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 818|
+goleslocal = [[Sebastián Jaime|Jaime]] {{gol|28||54}} <br/>[[Kevin Harbottle|Harbottle]] {{gol|77||83}}|
+golesvisita = [[Gamadiel García|García]] {{gol|16}} <br/>[[Mathias Vidangossy|Vidangossy]] {{gol|61||76}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10441|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:0''' (0:0)|
+visita = [[Deportivo Ñublense|Ñublense]]|
+fecha = 30 de abril de 2011, 15:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[Carlos Ulloa]]|
+asistencia = 913|
+goleslocal = [[Nicolás Canales|Canales]] {{gol|49}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10446|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+fecha = 30 de abril de 2011, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Roberto Tobar]]|
+asistencia = 3.789|
+goleslocal = [[Jean Paul Pineda|Pineda]] {{gol|64}}|
+golesvisita = [[Matías Urbano|Urbano]] {{gol|55}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10451|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 1:4''' (1:2)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 30 de abril de 2011, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[René De la Rosa]]|
+asistencia = 608|
+goleslocal = [[Rodrigo Viligrón|Viligrón]] {{gol|22}}|
+golesvisita = [[Sergio Comba|Comba]] {{gol|30||32}} <br/>[[Miguel Riffo|Riffo]] {{gol|68}} <br/>[[Fabián Núñez|Núñez]] {{gol|83}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10448|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = [[Clásico del fútbol chileno|2:1''' (0:0)]]|
+visita = [[Colo-Colo]]|
+fecha = 30 de abril de 2011, 16:00 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Enrique Osses]]|
+asistencia = 32.323|
+goleslocal = [[Gustavo Canales|Canales]] {{gol|87|pen.}} <br/>[[Diego Rivarola|Rivarola]] {{gol|89}}|
+golesvisita = [[Ezequiel Miralles|Miralles]] {{gol|64}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10444|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 1:2''' (1:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 30 de abril de 2011, 18:30 |
+estadio = [[Estadio Municipal de Concepción|Municipal Alcaldesa Ester Roa]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Jorge Osorio]]|
+asistencia = 9.954|
+goleslocal = [[Otelo Ocampos|Ocampos]] {{gol|8}}|
+golesvisita = [[Pablo Calandria|Calandria]] {{gol|75}} <br/>[[José Luis Villanueva|Villanueva]] {{gol|88}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10449|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes Unión La Calera|Unión La Calera]]|
+resultado = 0:0|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 30 de abril de 2011, 21:00 |
+estadio = [[Estadio Municipal Nicolás Chahuán Nazar|Municipal Nicolás Chahuán Nazar]]|
+ciudad = [[La Calera (Chile)|La Calera]]|
+refe = [[Patricio Polic]]|
+asistencia = 2.553|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10456|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 15 ===
+
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 2:1''' (1:0)|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 6 de mayo de 2011, 20:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 1.413|
+goleslocal = [[Mathias Vidangossy|Vidangossy]] {{gol|7}} <br/>[[Diego Rosende|Rosende]] {{gol|82}}|
+golesvisita = [[Carlos Soza|Soza]] {{gol|48}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10516|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 1:3''' (0:1)|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 7 de mayo de 2011, 15:30 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Eduardo Gamboa]]|
+asistencia = 8.228|
+goleslocal = [[José Luis Zelaye|Zelaye]] {{gol|90+3}}|
+golesvisita = [[Eduardo Vargas|Vargas]] {{gol|18}} <br/>[[Gustavo Canales|Canales]] {{gol|70}} <br/>[[Diego Rivarola|Rivarola]] {{gol|82}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10518|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 2:0''' (0:0)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 7 de mayo de 2011, 18:00 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Patricio Polic]]|
+asistencia = 5.187|
+goleslocal = [[Michael Silva|Silva]] {{gol|57}} <br/>[[Carlos Muñoz Rojas|Muñoz]] {{gol|65}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10530|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 0:0|
+visita = [[Unión Española]]|
+fecha = 7 de mayo de 2011, 20:30 |
+estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])|
+refe = [[Julio Bascuñán]]|
+asistencia = 5.784|
+goleslocal = |
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10531|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 1:0''' (0:0)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 7 de mayo de 2011, 22:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[Claudio Puga]]|
+asistencia = 5.846|
+goleslocal = [[Juan González Calderón|González]] {{gol|65}}|
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10533|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 0:4''' (0:2)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 8 de mayo de 2011, 12:00 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Manuel Acosta]]|
+asistencia = 450|
+goleslocal = |
+golesvisita = [[Nicolás Canales|Canales]] {{gol|4||75|pen.}} <br/>[[Jaime Riveros|Riveros]] {{gol|28}} <br/>[[Junior Fernandes]] {{gol|66}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10537|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 1:3''' (1:2)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 8 de mayo de 2011, 15:30 |
+estadio = [[Estadio Regional de Los Andes|Regional de Los Andes]]|
+ciudad = [[Los Andes (Chile)|Los Andes]]|
+refe = [[Christian Rojas]]|
+asistencia = 1.200|
+goleslocal = [[Víctor Meza|Meza]] {{gol|42}}|
+golesvisita = [[Miguel Aceval|Aceval]] {{gol|22|pen.}} <br/>[[Richard Pellejero|Pellejero]] {{gol|30}} <br/>[[Otelo Ocampos|Ocampos]] {{gol|51}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10538|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 0:0|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 8 de mayo de 2011, 15:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 2.976|
+goleslocal = |
+golesvisita = |
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10540|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 5:1''' (3:1)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 8 de mayo de 2011, 18:00 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Jorge Osorio]]|
+asistencia = 9.862|
+goleslocal = [[Esteban Paredes|Paredes]] {{gol|9}} <br/>[[Andrés Scotti|Scotti]] {{gol|23||61}} <br/>[[Luis Pavez|Pavez]] {{gol|32}} <br/>[[Ezequiel Miralles|Miralles]] {{gol|88|pen.}}|
+golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|3}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10541|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 16 ===
+
+{{partidos|
+local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+resultado = 2:1''' (1:1)|
+visita = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+fecha = 13 de mayo de 2011, 20:00 |
+estadio = [[Estadio Municipal de Concepción|Municipal Alcaldesa Ester Roa]]|
+ciudad = [[Concepción (Chile)|Concepción]]|
+refe = [[Roberto Tobar]]|
+asistencia = 837|
+goleslocal = [[Otelo Ocampos|Ocampos]] {{gol|38}} <br/>[[Renato Ramos|Ramos]] {{gol|71|pen.}}|
+golesvisita = [[Francisco Arrué|Arrué]] {{gol|44}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10595|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Palestino|Palestino]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo Huachipato|Huachipato]]|
+fecha = 14 de mayo de 2011, 15:30 |
+estadio = [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna]])|
+refe = [[René De la Rosa]]|
+asistencia = 1.497|
+goleslocal = [[Nicolás Canales|Canales]] {{gol|52}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10598|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo O'Higgins|O'Higgins]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+fecha = 14 de mayo de 2011, 18:00 |
+estadio = [[Estadio El Teniente|El Teniente]]|
+ciudad = [[Rancagua]]|
+refe = [[Carlos Rumiano]]|
+asistencia = 4.740|
+goleslocal = [[Juan Pablo Carrasco|Carrasco]] {{gol|47}}|
+golesvisita = [[Sebastián Méndez|Méndez]] {{gol|80}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10601|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Colo-Colo]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportes Iquique|Deportes Iquique]]|
+fecha = 14 de mayo de 2011, 20:30 |
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 11.833|
+goleslocal = [[Marco Medel|Medel]] {{gol|82}}|
+golesvisita = [[Rubén Darío Gigena|Gigena]] {{gol|87}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10602|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportes Unión La Calera|Unión La Calera]]|
+resultado = 2:0''' (1:0)|
+visita = [[Deportivo Ñublense|Ñublense]]|
+fecha = 15 de mayo de 2011, 15:30 |
+estadio = [[Estadio Municipal Nicolás Chahuán Nazar|Municipal Nicolás Chahuán Nazar]]|
+ciudad = [[La Calera (Chile)|La Calera]]|
+refe = [[Christian Rojas]]|
+asistencia = 2.428|
+goleslocal = [[Brian Rodríguez|Rodríguez]] {{gol|25|pen.|56}}|
+golesvisita = |
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10611|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = [[Clásico Universitario|2:2''' (2:2)]]|
+visita = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+fecha = 15 de mayo de 2011, 15:30 |
+estadio = [[Estadio Nacional de Chile|Nacional Julio Martínez Prádanos]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = [[Jorge Osorio]]|
+asistencia = 18.468|
+goleslocal = [[Felipe Gutiérrez|Gutiérrez]] {{gol|11}} <br/>[[Milovan Mirosevic|Mirosevic]] {{gol|37}}|
+golesvisita = [[Eduardo Vargas|Vargas]] {{gol|2||15}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10608|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobreloa|Cobreloa]]|
+resultado = 3:3''' (1:2)|
+visita = [[Club de Deportes La Serena|Deportes La Serena]]|
+fecha = 15 de mayo de 2011, 16:00 |
+estadio = [[Estadio Municipal de Calama|Municipal de Calama]]|
+ciudad = [[Calama]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 3.815|
+goleslocal = [[Daniel González Calvo|D. González]] {{gol|10}} <br/>[[Rodolfo González Aránguiz|R. González]] {{gol|65}} <br/>[[Miguel Sanhueza|Sanhueza]] {{gol|85}}|
+golesvisita = [[Eduardo Rubio|Rubio]] {{gol|22||37}} <br/>[[Gamadiel García|García]] {{gol|90|pen.}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10614|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Cobresal|Cobresal]]|
+resultado = 1:2''' (1:0)|
+visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+fecha = 15 de mayo de 2011, 16:00 |
+estadio = [[Estadio El Cobre|El Cobre]]|
+ciudad = [[El Salvador (Chile)|El Salvador]]|
+refe = [[Eduardo Ponce]]|
+asistencia = 662|
+goleslocal = [[Felipe Araya|Araya]] {{gol|13}}|
+golesvisita = [[Matías Urbano|Urbano]] {{gol|83}} <br/>[[Jimmy Quiroz|Quiroz]] {{gol|65}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10613|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Audax Italiano La Florida|Audax Italiano]]|
+resultado = 1:2''' (0:0)|
+visita = [[Unión Española]]|
+fecha = 15 de mayo de 2011, 18:00 |
+estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario Municipal de La Florida]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])|
+refe = [[Enrique Osses]]|
+asistencia = 7.826|
+goleslocal = [[Cristián Canuhé|Canuhé]] {{gol|55}}|
+golesvisita = [[Leandro Delgado|Delgado]] {{gol|71}} <br/>[[Mario Aravena|Aravena]] {{gol|82}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10610|
+}}
+<hr style="border:1px dotted" />
+
+=== Fecha 17 ===
+
+{{partidos|
+local = [[Unión Española]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]|
+fecha = 20 de mayo de 2011, 20:00 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Claudio Puga]]|
+asistencia = 1.115|
+goleslocal = [[Braulio Leal|Leal]] {{gol|85}}|
+golesvisita = [[Renato Ramos|Ramos]] {{gol|57}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10668|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Fútbol Profesional de la Universidad de Chile|Universidad de Chile]]|
+resultado = 2:1''' (1:0)|
+visita = [[Audax Italiano La Florida|Audax Italiano]]|
+fecha = 21 de mayo de 2011, 12:00 |
+estadio = [[Estadio Santa Laura-Universidad SEK|Santa Laura-Universidad SEK]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (comuna)|Independencia]])|
+refe = [[Eduardo Gamboa]]|
+asistencia = 4.922|
+goleslocal = [[Matías Nicolás Rodríguez|Rodríguez]] {{gol|3}} <br/>[[Diego Rivarola|Rivarola]] {{gol|82}}|
+golesvisita = [[Cristián Canío|Canío]] {{gol|78}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10669|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]|
+resultado = 2:3''' (1:0)|
+visita = [[Club Deportivo Palestino|Palestino]]|
+fecha = 21 de mayo de 2011, 15:30 |
+estadio = [[Estadio Municipal Lucio Fariña Fernández|Municipal Lucio Fariña Fernández]]|
+ciudad = [[Quillota]]|
+refe = [[Enrique Osses]]|
+asistencia = 1.600|
+goleslocal = [[Miguel Ángel González (futbolista)|González]] {{gol|22}} <br/>[[Matías Urbano|Urbano]] {{gol|78}}|
+golesvisita = [[Nicolás Canales|Canales]] {{gol|51}} <br/>[[Roberto Ávalos|Ávalos]] {{gol|72}} <br/>[[Roberto Bishara|Bishara]] {{gol|84}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10678|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportivo Huachipato|Huachipato]]|
+resultado = 2:1''' (0:0)|
+visita = [[Club Deportivo O'Higgins|O'Higgins]]|
+fecha = 21 de mayo de 2011, 18:00 |
+estadio = [[Estadio CAP]]|
+ciudad = [[Talcahuano]]|
+refe = [[Carlos Ulloa]]|
+asistencia = 2.242|
+goleslocal = [[Manuel Villalobos|Villalobos]] {{gol|53||84}}|
+golesvisita = [[Enzo Gutiérrez|Gutiérrez]] {{gol|78}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10677|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club Deportes Iquique|Deportes Iquique]]|
+resultado = 1:1''' (0:0)|
+visita = [[Club de Deportes Cobresal|Cobresal]]|
+fecha = 21 de mayo de 2011, 22:00 |
+estadio = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]|
+ciudad = [[Iquique]]|
+refe = [[René De la Rosa]]|
+asistencia = 5.993|
+goleslocal = [[Juan González Calderón|González]] {{gol|38}}|
+golesvisita = [[Miguel Ángel Cuéllar|Cuéllar]] {{gol|3}}|
+reporte = http://www.anfp.cl/detalle_noticia.php?noticia=10682|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Morning|Santiago Morning]]|
+resultado = 1:1''' (0:1)|
+visita = [[Club de Deportes Cobreloa|Cobreloa]]|
+fecha = 22 de mayo de 2011, 15:30 |
+estadio = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana]])|
+refe = [[Eduardo Ponce]]|
+asistencia = 632|
+goleslocal = [[Víctor Loyola|Loyola]] {{gol|90}}|
+golesvisita = [[Daniel González Calvo|González]] {{gol|45}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10692|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]|
+resultado = 1:1''' (0:0)|
+visita = [[Deportes Unión La Calera|Unión La Calera]]|
+fecha = 22 de mayo de 2011, 15:30 |
+estadio = [[Estadio Regional Chiledeportes|Regional Chiledeportes]]|
+ciudad = [[Valparaíso]]|
+refe = [[Manuel Acosta]]|
+asistencia = 6.071|
+goleslocal = [[Héctor Núñez Segovia|Núñez]] {{gol|78}}|
+golesvisita = [[Jonathan Domínguez|Domínguez]] {{gol|56}}|
+reporte = |
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Deportivo Ñublense|Ñublense]]|
+resultado = 2:3''' (2:1)|
+visita = [[Colo-Colo]]|
+fecha = 22 de mayo de 2011, 15:30 |
+estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Municipal Nelson Oyarzún]]|
+ciudad = [[Chillán]]|
+refe = [[Jorge Osorio]]|
+asistencia = 10.000|
+goleslocal = [[Alejandro Vásquez|Vásquez]] {{gol|32}} <br/>[[Jonathan Cisternas|Cisternas]] {{gol|43}}|
+golesvisita = [[Nelson Cabrera|Cabrera]] {{gol|30}} <br/>[[Ezequiel Miralles|Miralles]] {{gol|61||74}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10687|
+}}
+<hr style="border:1px dotted" />
+{{partidos|
+local = [[Club de Deportes La Serena|Deportes La Serena]]|
+resultado = 2:2''' (1:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 22 de mayo de 2011, 18:00 |
+estadio = [[Estadio La Portada|La Portada]]|
+ciudad = [[La Serena (Chile)|La Serena]]|
+refe = [[Claudio Fuenzalida]]|
+asistencia = 5.000|
+goleslocal = [[Jaime Grondona|Grondona]] {{gol|43}} <br/>[[Juan Sánchez Sotelo|Sánchez]] {{gol|90+1}}|
+golesvisita = [[Felipe Gutiérrez|Gutiérrez]] {{gol|65}} <br/>[[Pablo Calandria|Calandria]] {{gol|74}}|
+reporte = http://web.archive.org/web/http://www.anfp.cl/detalle_noticia.php?noticia=10689|
+}}
+<hr style="border:1px dotted" />
+
+== Notas ==
+{{Listaref|group="n."}}
+
+== Notas ==
+
+<small>
+* '''Nota 1''': Los horarios corresponden a la hora de [[Chile]] ([[UTC|UTC -3]] hasta el 7 de mayo, [[UTC|UTC -4]] desde el 8 de mayo de 2011)
+* '''Nota 2''': Audax Italiano jugó sus partidos de local en el Estadio Bicentenario Lucio Fariña Fernández de Quillota hasta marzo, debido al cambio de carpeta del pasto que tuvo el Estadio Bicentenario Municipal de La Florida.
+</small>
+
+{{listaref|2}}
+
+== Véase también ==
+* [[Torneo Apertura 2011 (Chile)]]
+
+== Referencias ==
+* [http://www.anfp.cl ANFP]
+* [http://www.cooperativa.cl Radio Cooperativa]
+* [http://www.terra.cl/deportes Deportes Terra]
+* [http://www.prensafutbol.cl Prensafutbol]
+
+{{Control de autoridades}}
+[[Categoría:Temporada 2011 de fútbol en Chile]]
+[[Categoría:Detalle de resultados Primera División de Chile|2011]]

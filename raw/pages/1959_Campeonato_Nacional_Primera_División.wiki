@@ -1,0 +1,325 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates=18 April 1959 – 11 November 1959
+|champions=[[Club Universidad de Chile|Universidad de Chile]] (2nd title)
+|relegated=[[Deportes La Serena]]
+|matches=183
+|goals=620
+|continental_cup1=[[1960 Copa Libertadores|Copa de Campeones]]
+|continental_cup1_qualifiers=[[Club Universidad de Chile|Universidad de Chile]]
+|top_goalscorer=[[José Benito Ríos|José Ríos]]<br />(22 goals)
+|biggest_home_win= {{nowrap|[[Santiago Wanderers]] 7–1 [[C.D. Palestino|Palestino]]<br />(19 April)}} 
+|biggest_away_win= 
+|highest_attendance=46,495 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 4–3 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(24 October)}} 
+|lowest_attendance=
+|total_attendance=1,297,806
+|average_attendance=7,091
+|prev_season=[[1958 Primera División de Chile|1958]]
+|next_season=[[1960 Primera División de Chile|1960]]
+}}
+
+The '''1959 Campeonato Nacional de Fútbol Profesional''', was the 27th season of top-flight football in Chile. [[Club Universidad de Chile|Universidad de Chile]] won their second title following a 2–1 win against [[Colo-Colo]] in the championship play-off on 11 November 1959,<ref>{{cite web |url = https://chile.as.com/chile/2014/10/16/album/1413491943_000914.html |title = El partido donde nació la rivalidad entre Colo Colo y la U | publisher = Chile.as.com | access-date = 4 March 2018}}</ref> also qualifying to the [[1960 Copa Libertadores|1960 Copa de Campeones]].
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=QR
+|winpoints=2
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=SWA|name_SWA=[[Santiago Wanderers]]
+|team4=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team5=FEB|name_FEB=[[Ferrobádminton]]
+|team6=UES|name_UES=[[Unión Española]]
+|team7=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team8=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team9=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team10=SLU|name_SLU=[[San Luis de Quillota|San Luis]]
+|team11=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team12=AUD|name_AUD=[[Audax Italiano]]
+|team13=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team14=DLS|name_DLS=[[Deportes La Serena]]
+|win_UCH=16|draw_UCH=6|loss_UCH=4|gf_UCH=61|ga_UCH=34
+|win_COL=16|draw_COL=6|loss_COL=4|gf_COL=57|ga_COL=32
+|win_SWA=13|draw_SWA=8|loss_SWA=5|gf_SWA=46|ga_SWA=33
+|win_OHI=13|draw_OHI=8|loss_OHI=5|gf_OHI=51|ga_OHI=42
+|win_FEB=9|draw_FEB=9|loss_FEB=8|gf_FEB=42|ga_FEB=40
+|win_UES=9|draw_UES=8|loss_UES=9|gf_UES=32|ga_UES=38
+|win_MAG=11|draw_MAG=1|loss_MAG=14|gf_MAG=42|ga_MAG=49
+|win_UCA=9|draw_UCA=5|loss_UCA=12|gf_UCA=45|ga_UCA=53
+|win_EVE=8|draw_EVE=6|loss_EVE=12|gf_EVE=44|ga_EVE=42
+|win_SLU=8|draw_SLU=6|loss_SLU=12|gf_SLU=39|ga_SLU=50
+|win_RAN=6|draw_RAN=9|loss_RAN=11|gf_RAN=36|ga_RAN=47
+|win_AUD=7|draw_AUD=6|loss_AUD=13|gf_AUD=33|ga_AUD=41
+|win_PAL=9|draw_PAL=1|loss_PAL=16|gf_PAL=48|ga_PAL=55
+|win_DLS=6|draw_DLS=5|loss_DLS=15|gf_DLS=41|ga_DLS=61
+
+|col_CP=#ACE1AF|text_CP=Qualified to the [[#Championship play-off|Championship play-off]]
+|result1=CP|result2=CP
+|col_R=#F08080|text_R=Relegated to [[1960 Segunda División de Chile]]
+|result14=R
+|update=complete|source=
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=COL|team3=EVE|team4=FEB|team5=DLS
+|team6=MAG|team7=OHI|team8=PAL|team9=RAN|team10=SLU
+|team11=UES|team12=UCA|team13=UCH|team14=SWA
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_COL=0–0
+|match_AUD_EVE=1–1
+|match_AUD_FEB=2–1
+|match_AUD_DLS=0–1
+|match_AUD_MAG=1–3
+|match_AUD_OHI=3–4
+|match_AUD_PAL=2–3
+|match_AUD_RAN=1–2
+|match_AUD_SLU=0–1
+|match_AUD_UES=0–0
+|match_AUD_UCA=0–1
+|match_AUD_UCH=0–4
+|match_AUD_SWA=3–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=2–0
+|match_COL_EVE=2–1
+|match_COL_FEB=2–1
+|match_COL_DLS=3–3
+|match_COL_MAG=1–0
+|match_COL_OHI=4–1
+|match_COL_PAL=2–1
+|match_COL_RAN=2–0
+|match_COL_SLU=2–1
+|match_COL_UES=2–0
+|match_COL_UCA=1–0
+|match_COL_UCH=2–2
+|match_COL_SWA=3–0
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=1–3
+|match_EVE_COL=1–2
+|match_EVE_FEB=0–1
+|match_EVE_DLS=5–0
+|match_EVE_MAG=4–1
+|match_EVE_OHI=3–1
+|match_EVE_PAL=4–1
+|match_EVE_RAN=2–1
+|match_EVE_SLU=3–0
+|match_EVE_UES=1–2
+|match_EVE_UCA=1–2
+|match_EVE_UCH=1–1
+|match_EVE_SWA=0–0
+
+|name_FEB=[[Ferrobádminton]]
+|match_FEB_AUD=1–1
+|match_FEB_COL=1–4
+|match_FEB_EVE=3–1
+|match_FEB_DLS=3–1
+|match_FEB_MAG=1–2
+|match_FEB_OHI=1–1
+|match_FEB_PAL=2–3
+|match_FEB_RAN=2–0
+|match_FEB_SLU=2–2
+|match_FEB_UES=2–2
+|match_FEB_UCA=2–1
+|match_FEB_UCH=0–3
+|match_FEB_SWA=0–0
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_AUD=1–2
+|match_DLS_COL=1–4
+|match_DLS_EVE=1–1
+|match_DLS_FEB=1–4
+|match_DLS_MAG=4–0
+|match_DLS_OHI=2–2
+|match_DLS_PAL=0–4
+|match_DLS_RAN=1–2
+|match_DLS_SLU=3–2
+|match_DLS_UES=2–3
+|match_DLS_UCA=1–2
+|match_DLS_UCH=0–2
+|match_DLS_SWA=2–5
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_AUD=0–1
+|match_MAG_COL=3–1
+|match_MAG_EVE=3–4
+|match_MAG_FEB=1–3
+|match_MAG_DLS=1–4
+|match_MAG_OHI=3–4
+|match_MAG_PAL=1–0
+|match_MAG_RAN=1–1
+|match_MAG_SLU=1–0
+|match_MAG_UES=1–0
+|match_MAG_UCA=5–1
+|match_MAG_UCH=1–3
+|match_MAG_SWA=2–4
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_AUD=0–0
+|match_OHI_COL=4–4
+|match_OHI_EVE=1–0
+|match_OHI_FEB=2–2
+|match_OHI_DLS=2–2
+|match_OHI_MAG=4–1
+|match_OHI_PAL=3–1
+|match_OHI_RAN=4–2
+|match_OHI_SLU=2–0
+|match_OHI_UES=3–0
+|match_OHI_UCA=1–3
+|match_OHI_UCH=2–0
+|match_OHI_SWA=2–1
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=1–3
+|match_PAL_COL=0–1
+|match_PAL_EVE=4–0
+|match_PAL_FEB=1–3
+|match_PAL_DLS=2–3
+|match_PAL_MAG=0–2
+|match_PAL_OHI=0–2
+|match_PAL_RAN=3–2
+|match_PAL_SLU=4–1
+|match_PAL_UES=2–1
+|match_PAL_UCA=1–2
+|match_PAL_UCH=2–4
+|match_PAL_SWA=0–1
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=4–3
+|match_RAN_COL=2–2
+|match_RAN_EVE=2–2
+|match_RAN_FEB=2–0
+|match_RAN_DLS=1–1
+|match_RAN_MAG=2–0
+|match_RAN_OHI=1–1
+|match_RAN_PAL=1–6
+|match_RAN_SLU=1–2
+|match_RAN_UES=1–1
+|match_RAN_UCA=0–1
+|match_RAN_UCH=1–3
+|match_RAN_SWA=2–2
+
+|name_SLU=[[San Luis de Quillota|San Luis]]
+|match_SLU_AUD=2–0
+|match_SLU_COL=0–5
+|match_SLU_EVE=4–3
+|match_SLU_FEB=1–1
+|match_SLU_DLS=4–1
+|match_SLU_MAG=2–1
+|match_SLU_OHI=1–2
+|match_SLU_PAL=4–6
+|match_SLU_RAN=0–0
+|match_SLU_UES=1–1
+|match_SLU_UCA=1–1
+|match_SLU_UCH=1–0
+|match_SLU_SWA=1–2
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=1–2
+|match_UES_COL=1–1
+|match_UES_EVE=2–1
+|match_UES_FEB=4–2
+|match_UES_DLS=3–1
+|match_UES_MAG=0–3
+|match_UES_OHI=1–1
+|match_UES_PAL=1–0
+|match_UES_RAN=2–1
+|match_UES_SLU=0–1
+|match_UES_UCA=2–2
+|match_UES_UCH=1–0
+|match_UES_SWA=1–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=5–4
+|match_UCA_COL=4–2
+|match_UCA_EVE=1–2
+|match_UCA_FEB=1–2
+|match_UCA_DLS=1–4
+|match_UCA_MAG=1–3
+|match_UCA_OHI=0–1
+|match_UCA_PAL=1–1
+|match_UCA_RAN=1–2
+|match_UCA_SLU=3–2
+|match_UCA_UES=0–2
+|match_UCA_UCH=3–3
+|match_UCA_SWA=3–3
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_AUD=1–1
+|match_UCH_COL=3–2
+|match_UCH_EVE=2–2
+|match_UCH_FEB=1–1
+|match_UCH_DLS=2–1
+|match_UCH_MAG=0–1
+|match_UCH_OHI=4–1
+|match_UCH_PAL=2–1
+|match_UCH_RAN=3–2
+|match_UCH_SLU=5–4
+|match_UCH_UES=5–0
+|match_UCH_UCA=4–3
+|match_UCH_SWA=2–0
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_AUD=1–0
+|match_SWA_COL=2–1
+|match_SWA_EVE=1–0
+|match_SWA_FEB=1–1
+|match_SWA_DLS=1–0
+|match_SWA_MAG=3–2
+|match_SWA_OHI=3–0
+|match_SWA_PAL=7–1
+|match_SWA_RAN=1–1
+|match_SWA_SLU=1–1
+|match_SWA_UES=2–1
+|match_SWA_UCA=3–2
+|match_SWA_UCH=1–2
+
+|update=complete|source=
+}}
+==Championship play-off==
+{{football box
+|date =11 November 1959
+|team1 = [[Colo-Colo]]
+|score = 1 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1 =[[:es:Juan Soto Mura|Soto]] {{goal|70}}
+|goals2 ={{goal|39}} [[Ernesto Álvarez|Álvarez]]<br />{{goal|50}} [[Leonel Sánchez|Sánchez]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =40,744 
+|referee =J. Praddaude
+}}
+
+{{winners||[[Primera División de Chile]]<br />1959 champion|[[File:Emblema del Club Universidad de Chile.png|50px|Universidad de Chile]]<br />[[Club Universidad de Chile|Universidad de Chile]]|2nd}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[José Benito Ríos|José Ríos]]||[[O'Higgins F.C.|O'Higgins]]||'''22'''
+|}
+
+==See also==
+*[[1959 Copa Chile]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile59.html RSSSF Chile 1959]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1959 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1959 in South American football leagues|Chile]]
+[[Category:1959 in Chilean football|Primera]]

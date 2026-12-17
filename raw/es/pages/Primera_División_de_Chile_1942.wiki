@@ -1,0 +1,175 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1942
+|imagen = Santiago Morning 1942.jpg
+|imagen_tamaño = 250px
+|imagen_pie = Santiago Morning, campeón de la Primera División 1942
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|fecha de inicio = {{fecha|6|6|1942}}
+|fecha de cierre = {{fecha|8|9|1942}}
+|edición = 10.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club de Deportes Santiago Morning|Santiago Morning]]''' (1)
+|subcampeón = [[Club Deportivo Magallanes|Magallanes]]
+|participantes = 10 equipos
+|partidos = 90
+|goles = 349 {{small|(3,88 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[Domingo Romo]] ([[Club de Deportes Santiago Morning|Santiago Morning]]) (16 goles)
+|anterior = [[Primera División de Chile 1941|1941]]
+|actual = 1942
+|siguiente = [[Primera División de Chile 1943|1943]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Liga de Primera|Primera División]] de 1942''' fue la 10.º edición de la máxima categoría del [[fútbol]] profesional de [[Chile]].
+
+Tuvo la participación de diez equipos, todos de [[Santiago de Chile|Santiago]], que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]].<ref>{{cita web|título=Primera División 1942|url=https://web.archive.org/web/20230812064647/http://www.golessonamores.cl/edicion/?ed=CHI-1A-1942|sitioweb=Goles son amores|fechaacceso=15 de octubre de 2026}}</ref>
+
+El campeón fue [[Club de Deportes Santiago Morning|Santiago Morning]],<ref>{{cita noticia|título=Santiago Morning ganó el Campeonato Profesional|url=https://arpa.udp.cl/index.php/la-nacion-9-de-noviembre-de-1942|fechaacceso=15 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=9 de noviembre de 1942|página=1}}</ref> que logró su primer campeonato.
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px five horizontal Black White stripes.svg}} [[Santiago National Football Club|Santiago National Juventus]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco Con Striscia Blu.png}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|600px Blu.png}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile42.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National Juventus]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=7|empates_AUD=4|perdidos_AUD=7|gf_AUD=30|gc_AUD=30
+|ganados_BAD=4|empates_BAD=6|perdidos_BAD=8|gf_BAD=33|gc_BAD=39
+|ganados_COL=10|empates_COL=5|perdidos_COL=3|gf_COL=42|gc_COL=20
+|ganados_GRE=7|empates_GRE=5|perdidos_GRE=6|gf_GRE=39|gc_GRE=46
+|ganados_MAG=13|empates_MAG=2|perdidos_MAG=3|gf_MAG=48|gc_MAG=28
+|ganados_SMO=13|empates_SMO=3|perdidos_SMO=2|gf_SMO=51|gc_SMO=18
+|ganados_SNA=1|empates_SNA=2|perdidos_SNA=15|gf_SNA=23|gc_SNA=65
+|ganados_UCA=3|empates_UCA=4|perdidos_UCA=11|gf_UCA=19|gc_UCA=40
+|ganados_UCH=5|empates_UCH=8|perdidos_UCH=5|gf_UCH=28|gc_UCH=25
+|ganados_UNI=7|empates_UNI=1|perdidos_UNI=10|gf_UNI=36|gc_UNI=38
+
+|orden_equipo= SMO, MAG, COL, GRE, AUD, UCH, UNI, BAD, UCA, SNA
+
+|estado_SMO=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Sports flag icons - White with narrow black V.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club de Deportes Santiago Morning|Santiago Morning]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+[[Archivo:Domingo Romo, Estadio, 1942-10-23 (29).jpg|120px|miniaturadeimagen|[[Domingo Romo]], goleador del campeonato.]]
+Según ''[[La Nación (Chile)|La Nación]]'' la tabla de goleadores fue la siguiente:<ref>{{cita noticia|título=Romo es el único "scorer"|url=https://arpa.udp.cl/index.php/la-nacion-9-de-noviembre-de-1942|fechaacceso=15 de octubre de 2026|obra=La Nación|fecha=9 de noviembre de 1942|página=1}}</ref>
+
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{bandera|CHI}} [[Domingo Romo]]
+|[[Club de Deportes Santiago Morning|Santiago Morning]]
+|align="center" |16
+|-
+|align="center" |2
+|{{bandera|ARG|alt}} [[Pedro de Blasi]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|align="center" |15
+|-
+|align="center" |3
+|{{bandera|CHI}} [[Juan Morcillo]]
+|[[Club de Deportes Green Cross|Green Cross]]
+|align="center" |14
+|-
+|align="center" |4
+|{{bandera|CHI}} [[Óscar Riveros]]
+|[[Club de Deportes Santiago Morning|Santiago Morning]]
+|align="center" |12
+|-
+|rowspan="2" align="center" |5
+|{{bandera|PER|1884}} [[César Socarraz]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|rowspan="2" align="center" |11
+|-
+|{{bandera|CHI}} [[Benito Armingol]]
+|[[Unión Española]]
+|}
+
+== Véase también ==
+* [[Campeonato de Apertura de Chile 1942|Campeonato de Apertura 1942]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|enlaceautor=Edgardo Marín|título=La historia de los campeones 1933-1987|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037373.pdf|año=1988|editorial=[[Empresa Periodística La Nación|La Nación]]|ubicación=Santiago|fechaacceso=14 de octubre de 2026}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile42.html RSSSF Chile 1942]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1941|1941]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1942
+| sucesor = [[Primera División de Chile 1943|1943]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1942]]
+[[Categoría:Temporada 1942 de fútbol en Chile|1]]

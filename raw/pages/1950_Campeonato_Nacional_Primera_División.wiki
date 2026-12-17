@@ -1,0 +1,271 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 15 July 1950 – 14 January 1951
+|champions=[[Everton de Viña del Mar|Everton]] (1st title)
+|relegated=
+|matches=133
+|goals=551
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer=[[Félix Díaz (footballer)|Félix Díaz]]<br />(21 goals)
+|biggest_home_win= {{nowrap|[[Everton de Viña del Mar|Everton]] 7–0 [[Deportes Iberia|Iberia]]<br />(6 January)}}
+|biggest_away_win=
+|highest_attendance=53,169 {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]] 2–1 [[Club Universidad de Chile|Universidad de Chile]]<br />(3 September)}}
+|lowest_attendance=
+|total_attendance=1,000,530
+|average_attendance=7,522
+|prev_season=[[1949 Primera División de Chile|1949]]
+|next_season=[[1951 Primera División de Chile|1951]]
+}}
+The '''1950 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier's 18th season. [[Everton de Viña del Mar|Everton]] were the champions, being the first team from outside [[Santiago]] to win the national league.
+
+Previous to the start of the tournament [[Club Deportivo Ferroviarios|Ferroviarios]] and [[Badminton F.C.|Badminton]] merged to form ''Ferrobadminton''.
+
+The tournament was played in a [[Round-robin tournament]] system.
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[Everton de Viña del Mar|EVE]]</small>!!width="30"|<small>[[Ferrobádminton|FEB]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Iberia|IBE]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>!!width="30"|<small>[[Santiago Wanderers|SWA]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|1–1
+|2–2
+|2–3
+|3–0
+|5–4
+|3–0
+|7–5
+|1–1
+|3–3
+|4–2
+|1–1
+|-
+!<small>[[Colo-Colo]]</small>
+|4–1
+|bgcolor="#CCCCCC"|
+|2–2
+|2–1
+|2–0
+|3–1
+|5–1
+|0–3
+|0–4
+|2–0
+|1–1
+|3–1
+|-
+!<small>[[Everton de Viña del Mar|Everton]]</small>
+|4–2
+|0–0
+|bgcolor="#CCCCCC"|
+|4–2
+|1–2
+|7–0
+|4–2
+|2–4
+|3–0
+|4–3
+|5–2
+|1–3
+|-
+!<small>[[Ferrobádminton]]</small>
+|4–1
+|3–2
+|1–2
+|bgcolor="#CCCCCC"|
+|6–3
+|3–3
+|4–1
+|1–3
+|0–3
+|1–0
+|2–2
+|1–4
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|2–4
+|1–2
+|1–1
+|4–1
+|bgcolor="#CCCCCC"|
+|5–2
+|1–1
+|2–2
+|2–2
+|2–2
+|1–2
+|2–3
+|-
+!<small>[[Deportes Iberia|Iberia]]</small>
+|0–2
+|1–1
+|1–1
+|1–1
+|2–6
+|bgcolor="#CCCCCC"|
+|1–3
+|4–2
+|0–3
+|2–3
+|1–4
+|0–0
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|2–1
+|0–2
+|3–1
+|2–2
+|5–4
+|1–1
+|bgcolor="#CCCCCC"|
+|2–3
+|3–5
+|2–1
+|3–2
+|1–2
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|4–1
+|1–3
+|1–2
+|3–4
+|6–3
+|2–6
+|0–4
+|bgcolor="#CCCCCC"|
+|2–4
+|4–1
+|0–0
+|1–2
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|1–3
+|2–2
+|1–1
+|3–1
+|5–3
+|5–4
+|1–0
+|0–3
+|bgcolor="#CCCCCC"|
+|4–3
+|3–2
+|3–0
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|0–0
+|3–4
+|0–5
+|2–0
+|2–2
+|1–3
+|2–0
+|1–1
+|3–3
+|bgcolor="#CCCCCC"|
+|2–1
+|0–3
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|2–4
+|2–0
+|1–2
+|1–3
+|3–4
+|2–1
+|1–2
+|1–2
+|3–3
+|1–0
+|bgcolor="#CCCCCC"|
+|2–3
+|-
+!<small>[[Santiago Wanderers|S. Wanderers]]</small>
+|2–2
+|1–1
+|0–2
+|3–3
+|3–3
+|1–0
+|0–1
+|1–1
+|3–1
+|3–1
+|1–2
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team2=UES|name_UES=[[Unión Española]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=SWA|name_SWA=[[Santiago Wanderers]]
+|team5=AUD|name_AUD=[[Audax Italiano]]
+|team6=SMO|name_SMO=[[Santiago Morning]]
+|team7=FEB|name_FEB=[[Ferrobádminton]]
+|team8=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team9=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team10=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team11=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team12=IBE|name_IBE=[[Deportes Iberia|Iberia]]
+|win_EVE=12|draw_EVE=6|loss_EVE=4|gf_EVE=56|ga_EVE=33
+|win_UES=12|draw_UES=6|loss_UES=4|gf_UES=57|ga_UES=42
+|win_COL=11|draw_COL=7|loss_COL=4|gf_COL=42|ga_COL=30
+|win_SWA=10|draw_SWA=7|loss_SWA=5|gf_SWA=40|ga_SWA=32
+|win_AUD=9|draw_AUD=7|loss_AUD=6|gf_AUD=53|ga_AUD=47
+|win_SMO=9|draw_SMO=4|loss_SMO=9|gf_SMO=53|ga_SMO=51
+|win_FEB=8|draw_FEB=5|loss_FEB=9|gf_FEB=47|ga_FEB=51
+|win_MAG=9|draw_MAG=3|loss_MAG=10|gf_MAG=39|ga_MAG=46
+|win_GCR=5|draw_GCR=7|loss_GCR=10|gf_GCR=53|ga_GCR=60
+|win_UCH=6|draw_UCH=4|loss_UCH=12|gf_UCH=39|ga_UCH=47
+|win_UCA=4|draw_UCA=6|loss_UCA=12|gf_UCA=33|ga_UCA=50
+|win_IBE=3|draw_IBE=6|loss_IBE=13|gf_IBE=38|ga_IBE=61
+
+|col_QCP=#ACE1AF|text_QCP=Qualified to the championship playoff
+|result1=QCP|result2=QCP
+|update=complete|source=
+}}
+
+==Championship playoff==
+[[Everton de Viña del Mar|Everton]] and [[Unión Española]] ended up tied in points at the end of the 22 weeks of regular season. Tournament rules establish that, unlike any other position on the table, if two or more teams are equal in points at the end of play, goal difference does not count and a playoff game is required. Everton won that match and was crowned as champion.
+{{football box
+|date =14 January 1951
+|team1 = [[Unión Española]]
+|score = 0 – 1 {{aet}}|
+|report = <!--match report link goes here -->
+|team2 = [[Everton de Viña del Mar|Everton]]
+|goals1 =
+|goals2 ={{goal|104}} [[René Meléndez (footballer, born 1928)|Meléndez]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =42,551
+|referee = W. Crawford
+}}
+
+{{winners||Campeonato Profesional<br />1950 champions|<br>[[Everton de Viña del Mar|Everton]]|1st}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[Félix Díaz (footballer)|Félix Díaz]]||[[C.D. Green Cross|Green Cross]]||'''21'''
+|}
+
+==Sources==
+* [https://www.rsssf.org/tablesc/chile50.html Chile 1950 (RSSSF)]
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:Primera Division Chilena}}
+[[Category:Primera División de Chile seasons|1950]]
+[[Category:1950 in South American football leagues|Chile]]
+[[Category:1950 in Chilean football|Primera]]

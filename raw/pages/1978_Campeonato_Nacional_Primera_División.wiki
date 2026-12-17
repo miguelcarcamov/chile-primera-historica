@@ -1,0 +1,580 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1978
+|dates=4 March 1978 – 26 November 1978
+|champions=[[Club Deportivo Palestino|Palestino]] (2nd title)
+|relegated=[[Huachipato]]<br /> [[Rangers de Talca|Rangers]]
+|matches=306
+|goals=846
+|continental_cup1=[[1979 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Club Deportivo Palestino|Palestino]]<br />[[O'Higgins F.C.|O'Higgins]]
+|top_goalscorer=[[Oscar Fabbiani]]<br/>(35 goals)
+|biggest_home_win= {{nowrap|[[Club Deportivo Palestino|Palestino]] 7–0 [[Huachipato]]<br />(9 July)}}
+|biggest_away_win= 
+|highest_attendance= 57,153 {{nowrap|[[Colo-Colo]] 1–0 [[Unión Española]]<br />(21 May)}} 
+|lowest_attendance=
+|total_attendance=1,861,967
+|average_attendance=6,085
+|prev_season=[[1977 Primera División de Chile|1977]]
+|next_season=[[1979 Primera División de Chile|1979]]
+}}
+The '''1978 Campeonato Nacional''' was Chilean first tier's 46th season. [[C.D. Palestino|Palestino]] was the tournament's champion, winning its second title.<ref>{{cite web |url = https://www.cdf.cl/cdf/nacional/el-homenaje-de-palestino-al-plantel-campeon-de-1978/2018-02-03/181536.html |title = El homenaje de Palestino al plantel campeón de 1978 | publisher = [[Canal del Fútbol (Chile)|Canal del Fútbol]] | date = 3 February 2018 | access-date = 1 September 2018}}</ref><ref>{{cite web |url = http://www.anfp.cl/noticia/30186/el-homenaje-de-palestino-a-los-campeones-1978-en-su-nueva-camiseta |title = El homenaje de Palestino a los campeones 1978 en su nueva camiseta | publisher = [[Canal del Fútbol (Chile)|Canal del Fútbol]] | date = 5 February 2018 | access-date = 1 September 2018}}</ref>
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team2=CLO|name_CLO=[[Cobreloa]]
+|team3=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team4=UES|name_UES=[[Unión Española]]
+|team5=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team6=COL|name_COL=[[Colo-Colo]]
+|team7=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team8=AVI|name_AVI=[[Deportes Aviación|Aviación]]
+|team9=UCA|name_UCA=[[CDUC|Universidad Católica]]
+|team10=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team11=LOT|name_LOT=[[Lota Schwager]]
+|team12=AUD|name_AUD=[[Audax Italiano]]
+|team13=GCT|name_GCT=[[Deportes Temuco|Green Cross Temuco]]
+|team14=SMO|name_SMO=[[Santiago Morning]]
+|team15=ÑUB|name_ÑUB=[[Ñublense]]
+|team16=COQ|name_COQ=[[Coquimbo Unido]]
+|team17=HUA|name_HUA=[[Huachipato]]
+|team18=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|win_PAL=23|draw_PAL=7|loss_PAL=4|gf_PAL=73|ga_PAL=32
+|win_CLO=22|draw_CLO=5|loss_CLO=7|gf_CLO=69|ga_CLO=37
+|win_OHI=17|draw_OHI=8|loss_OHI=9|gf_OHI=64|ga_OHI=39
+|win_UES=17|draw_UES=7|loss_UES=10|gf_UES=52|ga_UES=41
+|win_EVE=14|draw_EVE=12|loss_EVE=8|gf_EVE=55|ga_EVE=40
+|win_COL=15|draw_COL=7|loss_COL=12|gf_COL=62|ga_COL=55
+|win_UCH=11|draw_UCH=14|loss_UCH=9|gf_UCH=41|ga_UCH=33
+|win_AVI=12|draw_AVI=10|loss_AVI=12|gf_AVI=51|ga_AVI=51
+|win_UCA=11|draw_UCA=11|loss_UCA=12|gf_UCA=43|ga_UCA=37
+|win_DCO=12|draw_DCO=9|loss_DCO=13|gf_DCO=44|ga_DCO=47
+|win_LOT=9|draw_LOT=15|loss_LOT=10|gf_LOT=33|ga_LOT=42
+|win_AUD=10|draw_AUD=12|loss_AUD=12|gf_AUD=36|ga_AUD=39
+|win_GCT=10|draw_GCT=12|loss_GCT=12|gf_GCT=52|ga_GCT=57
+|win_SMO=10|draw_SMO=12|loss_SMO=12|gf_SMO=43|ga_SMO=49
+|win_ÑUB=10|draw_ÑUB=10|loss_ÑUB=14|gf_ÑUB=34|ga_ÑUB=49
+|win_COQ=8|draw_COQ=8|loss_COQ=18|gf_COQ=38|ga_COQ=56
+|win_HUA=5|draw_HUA=7|loss_HUA=22|gf_HUA=26|ga_HUA=55
+|win_RAN=5|draw_RAN=4|loss_RAN=25|gf_RAN=27|ga_RAN=84
+
+|col_CQ=#ffd700|text_CQ=Champions & qualified to [[1979 Copa Libertadores]]
+|result1=CQ
+|col_Q=#D0F0C0|text_Q=Qualified to Liguilla Pre-Copa Libertadores
+|result2=Q|result3=Q|result4=Q|result5=Q
+|col_RP=#FFCCCC|text_RP=To promotion/relegation playoffs
+|result15=RP|result16=RP
+|col_R=#F8A6A6|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result17=R|result18=R
+|update=complete|source=
+}}
+
+{{winners||[[Chilean Primera División|Campeonato Nacional]]<br />1978 champions|[[C.D. Palestino|Palestino]]|2nd}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=AVI|team3=CLO|team4=COL|team5=DCO
+|team6=COQ|team7=EVE|team8=GCT|team9=HUA|team10=LOT
+|team11=ÑUB|team12=OHI|team13=PAL|team14=RAN|team15=SMO
+|team16=UCA|team17=UCH|team18=UES
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_AVI=0–1
+|match_AUD_CLO=0–1
+|match_AUD_COL=2–4
+|match_AUD_DCO=1–1
+|match_AUD_COQ=2–0
+|match_AUD_EVE=1–0
+|match_AUD_GCT=1–1
+|match_AUD_HUA=1–0
+|match_AUD_LOT=2–1
+|match_AUD_ÑUB=1–0
+|match_AUD_OHI=3–1
+|match_AUD_PAL=1–1
+|match_AUD_RAN=0–1
+|match_AUD_SMO=0–2
+|match_AUD_UCA=1–1
+|match_AUD_UCH=1–1
+|match_AUD_UES=0–0
+
+|name_AVI=[[Deportes Aviación|Aviación]]
+|match_AVI_AUD=1–0
+|match_AVI_CLO=1–2
+|match_AVI_COL=1–2
+|match_AVI_DCO=4–2
+|match_AVI_COQ=3–1
+|match_AVI_EVE=2–2
+|match_AVI_GCT=1–1
+|match_AVI_HUA=2–1
+|match_AVI_LOT=3–2
+|match_AVI_ÑUB=1–1
+|match_AVI_OHI=2–1
+|match_AVI_PAL=2–3
+|match_AVI_RAN=3–1
+|match_AVI_SMO=0–0
+|match_AVI_UCA=2–0
+|match_AVI_UCH=1–1
+|match_AVI_UES=1–2
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_AUD=2–1
+|match_CLO_AVI=3–0
+|match_CLO_COL=4–2
+|match_CLO_DCO=2–0
+|match_CLO_COQ=4–2
+|match_CLO_EVE=2–1
+|match_CLO_GCT=4–2
+|match_CLO_HUA=3–1
+|match_CLO_LOT=3–0
+|match_CLO_ÑUB=1–2
+|match_CLO_OHI=0–0
+|match_CLO_PAL=3–2
+|match_CLO_RAN=5–0
+|match_CLO_SMO=2–0
+|match_CLO_UCA=1–0
+|match_CLO_UCH=4–1
+|match_CLO_UES=2–3
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=0–2
+|match_COL_AVI=2–1
+|match_COL_CLO=2–2
+|match_COL_DCO=2–1
+|match_COL_COQ=1–3
+|match_COL_EVE=1–1
+|match_COL_GCT=3–1
+|match_COL_HUA=2–0
+|match_COL_LOT=3–1
+|match_COL_ÑUB=6–2
+|match_COL_OHI=3–4
+|match_COL_PAL=1–3
+|match_COL_RAN=3–0
+|match_COL_SMO=1–3
+|match_COL_UCA=0–0
+|match_COL_UCH=3–2
+|match_COL_UES=1–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_AUD=0–0
+|match_DCO_AVI=2–1
+|match_DCO_CLO=5–2
+|match_DCO_COL=1–0
+|match_DCO_COQ=1–1
+|match_DCO_EVE=1–1
+|match_DCO_GCT=2–1
+|match_DCO_HUA=2–1
+|match_DCO_LOT=2–0
+|match_DCO_ÑUB=1–0
+|match_DCO_OHI=1–0
+|match_DCO_PAL=0–0
+|match_DCO_RAN=2–3
+|match_DCO_SMO=5–1
+|match_DCO_UCA=0–2
+|match_DCO_UCH=1–1
+|match_DCO_UES=1–3
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_AUD=3–2
+|match_COQ_AVI=1–1
+|match_COQ_CLO=1–0
+|match_COQ_COL=3–1
+|match_COQ_DCO=2–2
+|match_COQ_EVE=1–2
+|match_COQ_GCT=4–2
+|match_COQ_HUA=1–1
+|match_COQ_LOT=1–2
+|match_COQ_ÑUB=1–0
+|match_COQ_OHI=2–1
+|match_COQ_PAL=1–2
+|match_COQ_RAN=0–0
+|match_COQ_SMO=1–4
+|match_COQ_UCA=0–1
+|match_COQ_UCH=0–0
+|match_COQ_UES=0–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=4–0
+|match_EVE_AVI=3–3
+|match_EVE_CLO=1–1
+|match_EVE_COL=2–2
+|match_EVE_DCO=1–2
+|match_EVE_COQ=1–0
+|match_EVE_GCT=1–1
+|match_EVE_HUA=1–0
+|match_EVE_LOT=3–1
+|match_EVE_ÑUB=2–0
+|match_EVE_OHI=1–0
+|match_EVE_PAL=1–3
+|match_EVE_RAN=3–1
+|match_EVE_SMO=5–0
+|match_EVE_UCA=1–1
+|match_EVE_UCH=0–0
+|match_EVE_UES=5–2
+
+|name_GCT=[[Deportes Temuco|Green Cross T.]]
+|match_GCT_AUD=2–2
+|match_GCT_AVI=3–1
+|match_GCT_CLO=0–1
+|match_GCT_COL=3–2
+|match_GCT_DCO=2–0
+|match_GCT_COQ=3–1
+|match_GCT_EVE=2–4
+|match_GCT_HUA=0–0
+|match_GCT_LOT=0–0
+|match_GCT_ÑUB=6–3
+|match_GCT_OHI=2–2
+|match_GCT_PAL=0–1
+|match_GCT_RAN=2–0
+|match_GCT_SMO=0–1
+|match_GCT_UCA=1–0
+|match_GCT_UCH=2–2
+|match_GCT_UES=1–1
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=1–0
+|match_HUA_AVI=1–0
+|match_HUA_CLO=0–1
+|match_HUA_COL=0–0
+|match_HUA_DCO=2–3
+|match_HUA_COQ=1–0
+|match_HUA_EVE=1–1
+|match_HUA_GCT=1–1
+|match_HUA_LOT=1–1
+|match_HUA_ÑUB=1–3
+|match_HUA_OHI=1–2
+|match_HUA_PAL=1–2
+|match_HUA_RAN=4–2
+|match_HUA_SMO=0–1
+|match_HUA_UCA=0–0
+|match_HUA_UCH=0–1
+|match_HUA_UES=0–3
+
+|name_LOT=[[Lota Schwager|Lota S.]]
+|match_LOT_AUD=1–1
+|match_LOT_AVI=0–0
+|match_LOT_CLO=1–2
+|match_LOT_COL=0–0
+|match_LOT_DCO=0–0
+|match_LOT_COQ=3–2
+|match_LOT_EVE=1–1
+|match_LOT_GCT=1–1
+|match_LOT_HUA=1–0
+|match_LOT_ÑUB=1–1
+|match_LOT_OHI=2–2
+|match_LOT_PAL=0–0
+|match_LOT_RAN=1–0
+|match_LOT_SMO=0–0
+|match_LOT_UCA=1–0
+|match_LOT_UCH=0–1
+|match_LOT_UES=1–1
+
+|name_ÑUB=[[Ñublense]]
+|match_ÑUB_AUD=1–2
+|match_ÑUB_AVI=1–0
+|match_ÑUB_CLO=0–0
+|match_ÑUB_COL=2–1
+|match_ÑUB_DCO=1–1
+|match_ÑUB_COQ=1–0
+|match_ÑUB_EVE=1–0
+|match_ÑUB_GCT=1–1
+|match_ÑUB_HUA=2–1
+|match_ÑUB_LOT=0–1
+|match_ÑUB_OHI=0–3
+|match_ÑUB_PAL=0–2
+|match_ÑUB_RAN=3–0
+|match_ÑUB_SMO=1–1
+|match_ÑUB_UCA=0–0
+|match_ÑUB_UCH=1–0
+|match_ÑUB_UES=0–2
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_AUD=0–1
+|match_OHI_AVI=2–4
+|match_OHI_CLO=2–1
+|match_OHI_COL=4–2
+|match_OHI_DCO=2–1
+|match_OHI_COQ=4–0
+|match_OHI_EVE=2–0
+|match_OHI_GCT=4–0
+|match_OHI_HUA=3–0
+|match_OHI_LOT=1–1
+|match_OHI_ÑUB=4–0
+|match_OHI_PAL=1–0
+|match_OHI_RAN=5–1
+|match_OHI_SMO=1–1
+|match_OHI_UCA=1–0
+|match_OHI_UCH=2–2
+|match_OHI_UES=3–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=2–0
+|match_PAL_AVI=3–1
+|match_PAL_CLO=3–2
+|match_PAL_COL=2–0
+|match_PAL_DCO=4–2
+|match_PAL_COQ=1–2
+|match_PAL_EVE=4–1
+|match_PAL_GCT=1–0
+|match_PAL_HUA=7–0
+|match_PAL_LOT=2–2
+|match_PAL_ÑUB=2–1
+|match_PAL_OHI=1–1
+|match_PAL_RAN=6–0
+|match_PAL_SMO=3–2
+|match_PAL_UCA=0–0
+|match_PAL_UCH=1–1
+|match_PAL_UES=1–0
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=1–5
+|match_RAN_AVI=0–0
+|match_RAN_CLO=3–1
+|match_RAN_COL=0–2
+|match_RAN_DCO=2–0
+|match_RAN_COQ=1–1
+|match_RAN_EVE=0–2
+|match_RAN_GCT=2–3
+|match_RAN_HUA=1–5
+|match_RAN_LOT=0–1
+|match_RAN_ÑUB=1–1
+|match_RAN_OHI=1–2
+|match_RAN_PAL=1–2
+|match_RAN_SMO=1–3
+|match_RAN_UCA=0–1
+|match_RAN_UCH=0–1
+|match_RAN_UES=2–5
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_AUD=2–2
+|match_SMO_AVI=1–2
+|match_SMO_CLO=0–0
+|match_SMO_COL=2–5
+|match_SMO_DCO=0–1
+|match_SMO_COQ=1–1
+|match_SMO_EVE=0–1
+|match_SMO_GCT=3–2
+|match_SMO_HUA=4–1
+|match_SMO_LOT=1–3
+|match_SMO_ÑUB=1–1
+|match_SMO_OHI=0–0
+|match_SMO_PAL=1–4
+|match_SMO_RAN=1–2
+|match_SMO_UCA=1–0
+|match_SMO_UCH=0–0
+|match_SMO_UES=1–3
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=2–0
+|match_UCA_AVI=4–2
+|match_UCA_CLO=0–5
+|match_UCA_COL=1–2
+|match_UCA_DCO=3–1
+|match_UCA_COQ=1–0
+|match_UCA_EVE=2–2
+|match_UCA_GCT=2–3
+|match_UCA_HUA=2–0
+|match_UCA_LOT=3–0
+|match_UCA_ÑUB=2–3
+|match_UCA_OHI=2–1
+|match_UCA_PAL=2–3
+|match_UCA_RAN=6–0
+|match_UCA_SMO=1–1
+|match_UCA_UCH=1–1
+|match_UCA_UES=2–3
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_AUD=0–0
+|match_UCH_AVI=2–3
+|match_UCH_CLO=1–2
+|match_UCH_COL=1–1
+|match_UCH_DCO=1–0
+|match_UCH_COQ=3–1
+|match_UCH_EVE=0–2
+|match_UCH_GCT=0–1
+|match_UCH_HUA=1–0
+|match_UCH_LOT=4–0
+|match_UCH_ÑUB=2–0
+|match_UCH_OHI=3–1
+|match_UCH_PAL=0–1
+|match_UCH_RAN=3–0
+|match_UCH_SMO=1–1
+|match_UCH_UCA=1–1
+|match_UCH_UES=3–1
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=1–1
+|match_UES_AVI=1–1
+|match_UES_CLO=0–1
+|match_UES_COL=0–2
+|match_UES_DCO=1–0
+|match_UES_COQ=3–1
+|match_UES_EVE=2–0
+|match_UES_GCT=5–2
+|match_UES_HUA=1–0
+|match_UES_LOT=1–3
+|match_UES_ÑUB=1–1
+|match_UES_OHI=1–2
+|match_UES_PAL=2–1
+|match_UES_RAN=2–0
+|match_UES_SMO=0–2
+|match_UES_UCA=1–0
+|match_UES_UCH=1–0
+
+|match_LOT_RAN_note=Game was awarded to Lota Schwager, but just a 1-0 win, as a result of Rangers fielding an amateur squad. The match originally ended 14-1.
+|match_OHI_PAL_note=Game was awarded to O'Higgins' 1-0 win as a result of Palestino fielding an ineligible player. The match originally ended 0-1.
+
+|update=complete|source=
+}}
+
+== Topscorer ==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|ARG}} [[Oscar Fabbiani]]||[[CD Palestino|Palestino]]||35
+|}
+
+==Liguilla Pre-Copa Libertadores==
+{{football box collapsible
+|date =3 December 1978
+|team1 =[[Everton de Viña del Mar|Everton]]
+|score = 1 – 0
+|report = 
+|team2 =[[O'Higgins F.C.|O'Higgins]]
+|goals1 = Benzi {{goal|10}}  
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =16,724
+|referee =J. Silvagno 
+}}
+{{football box collapsible
+|date =3 December 1978
+|team1 =[[Unión Española]]
+|score = 2 – 1
+|report = 
+|team2 =[[Cobreloa]]
+|goals1 = [[Leonardo Véliz|Véliz]] {{goal|20}}<br>[[Rafael González (Chilean footballer)|R. González]] {{goal|90}}
+|goals2 = {{goal|70}} Concha
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =16,724
+|referee =R. Hormazábal
+}}
+----
+{{football box collapsible
+|date =7 December 1978
+|team1 =[[O'Higgins F.C.|O'Higgins]]
+|score = 2 – 1
+|report = 
+|team2 =[[Cobreloa]]
+|goals1 = Guajardo {{goal|29}}<br>[[:es:Luis Droguett|Droguett]]  {{goal|46}}
+|goals2 ={{goal|35|pen.}} [[Guillermo Yávar|Yávar]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =12,402
+|referee =G. Castro 
+}}
+{{football box collapsible
+|date =7 December 1978
+|team1 =[[Unión Española]]
+|score = 2 – 0
+|report = 
+|team2 =[[Everton de Viña del Mar|Everton]]
+|goals1 = Palacios {{goal|26}}<br>[[Francisco Las Heras|Las Heras]] {{goal|90}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =12,402
+|referee =M. Lira
+}}
+----
+{{football box collapsible
+|date =10 December 1978
+|team1 =[[Everton de Viña del Mar|Everton]]
+|score = 1 – 1
+|report = 
+|team2 =[[Cobreloa]]
+|goals1 =[[Sergio Ahumada|Ahumada]] {{goal|56}}
+|goals2 = {{goal|46}} [[Own-goal]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =14,999
+|referee =A. Martínez 
+}}
+{{football box collapsible
+|date =10 December 1978
+|team1 =[[Unión Española]]
+|score = 0 – 1
+|report = 
+|team2 =[[O'Higgins F.C.|O'Higgins]]
+|goals1 = 
+|goals2 ={{goal|79}} [[:es:Juvenal Vargas|Vargas]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =14,999
+|referee =N. Mondría 
+}}
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team3=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team4=CLO|name_CLO=[[Cobreloa]]
+|win_UES=2|draw_UES=0|loss_UES=1|gf_UES=4|ga_UES=2
+|win_OHI=2|draw_OHI=0|loss_OHI=1|gf_OHI=3|ga_OHI=2
+|win_EVE=1|draw_EVE=1|loss_EVE=1|gf_EVE=2|ga_EVE=3
+|win_CLO=0|draw_CLO=1|loss_CLO=2|gf_CLO=3|ga_CLO=5
+
+|col_Q=#ACE1AF|text_Q=Qualified to Liguilla play-off match
+|result1=Q|result2=Q
+|update=complete|source=
+}}
+
+=== Liguilla play-off match ===
+{{football box collapsible 
+|date       = 12 December 1978
+|team1      = [[Unión Española]]
+|score      = 2 – 2 {{aet}}|
+|report     = <!--match report link goes here -->
+|team2      = [[O'Higgins F.C.|O'Higgins]]
+|goals1     = [[Enzo Escobar|Escobar]] {{goal|68}}<br/>[[:es:Luis Miranda (futbolista)|Miranda]] {{goal|98}}
+|goals2     = {{goal|24}} [[:es:René Serrano|Serrano]]<br/>{{goal|119}} [[:es:Juvenal Vargas|Vargas]] 
+|stadium    = [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 20,542
+|referee    = Mario Lira
+}}
+O'Higgins qualified to [[1979 Copa Libertadores]] due to its better League position
+
+==Promotion/relegation Liguilla==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=COQ|name_COQ=[[Coquimbo Unido]]
+|team2=ÑUB|name_ÑUB=[[Ñublense]]
+|team3=DOV|name_DOV=[[Deportes Ovalle]]
+|team4=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|win_COQ=2|draw_COQ=1|loss_COQ=0|gf_COQ=9|ga_COQ=6
+|win_ÑUB=2|draw_ÑUB=0|loss_ÑUB=1|gf_ÑUB=7|ga_ÑUB=5
+|win_DOV=0|draw_DOV=2|loss_DOV=1|gf_DOV=6|ga_DOV=8
+|win_MAG=0|draw_MAG=1|loss_MAG=2|gf_MAG=5|ga_MAG=8
+|update=complete|source=[https://www.rsssf.org/tablesc/chile78.html rsssf.com]
+}}
+'''*''' There was no promotion or relegation.
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.anfp.cl/ ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile78.html RSSSF Chile 1978]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1978 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1978 in South American football leagues|Chile]]
+[[Category:1978 in Chilean football|Prim]]

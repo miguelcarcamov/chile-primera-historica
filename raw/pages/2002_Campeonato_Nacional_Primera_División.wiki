@@ -1,0 +1,1324 @@
+{{Infobox football league season
+|name = [[Chilean Primera División|Primera División]]
+|season = 2002
+|champions = Apertura: [[Club Deportivo Universidad Católica|Universidad Católica]] (8th title)<br>Clausura: [[Colo-Colo]] (23rd title)
+|relegated = [[Deportes Concepción (Chile)|Concepción]]<br>[[Santiago Morning]]
+|continental_cup1 = [[2003 Copa Libertadores]]
+|continental_cup1_qualifiers = [[Club Deportivo Universidad Católica|Universidad Católica]]<br>[[Colo-Colo]]<br>[[Cobreloa]]
+|continental_cup2 = [[2002 Copa Sudamericana]]
+|continental_cup2_qualifiers = [[Cobreloa]]<br>[[Santiago Wanderers]]
+|top_goalscorer = Apertura: [[Sebastian González (footballer, born 1978)|Sebastián González]] (18 goals)<br>Clausura: [[Manuel Neira]] (14 goals)
+|prev_season = [[2001 Campeonato Nacional Primera División|2001]]
+|next_season = [[2003 Campeonato Nacional Primera División|2003]]
+}}
+The '''2002 [[Chilean Primera División|Primera División]] season''' was the 71st season of top-flight football in [[Chile]]. It was the second season in which the [[Apertura and Clausura]] format was used, and the first since [[1997 Chilean Primera División season|1997]].
+
+==Torneo Apertura==
+===Classification stage===
+====Group A====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group A
+|res_col_header=Q
+
+|team1=SWA|name_SWA=[[Santiago Wanderers]]
+|team2=HUA|name_HUA=[[Huachipato]]
+|team3=SMO|name_SMO=[[Santiago Morning]]
+|team4=CSA|name_CSA=[[Cobresal]]
+|win_SWA=7|draw_SWA=4|loss_SWA=4|gf_SWA=24|ga_SWA=20
+|win_HUA=4|draw_HUA=4|loss_HUA=7|gf_HUA=24|ga_HUA=31
+|win_SMO=4|draw_SMO=3|loss_SMO=8|gf_SMO=23|ga_SMO=25
+|win_CSA=3|draw_CSA=3|loss_CSA=9|gf_CSA=19|ga_CSA=36
+
+|col_A=#CCFFCC|text_A=Advanced to the [[#Playoff stage|Playoffs]]
+|result1=A|result2=A|result3=A
+|update=complete|source=
+}}</onlyinclude>
+
+====Group B====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group B
+|res_col_header=Q
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team3=DTE|name_DTE=[[Deportes Temuco]]
+|team4=AUD|name_AUD=[[Audax Italiano]]
+|win_UCA=8|draw_UCA=5|loss_UCA=2|gf_UCA=40|ga_UCA=22
+|win_PAL=6|draw_PAL=8|loss_PAL=1|gf_PAL=29|ga_PAL=21
+|win_DTE=6|draw_DTE=5|loss_DTE=4|gf_DTE=33|ga_DTE=27
+|win_AUD=6|draw_AUD=3|loss_AUD=6|gf_AUD=18|ga_AUD=21
+
+|col_A=#CCFFCC|text_A=Advanced to the [[#Playoff stage|Playoffs]]
+|result1=A|result2=A|result3=A
+|update=complete|source=
+}}</onlyinclude>
+
+====Group C====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group C
+|res_col_header=Q
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team3=CLO|name_CLO=[[Cobreloa]]
+|team4=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|win_UCH=7|draw_UCH=4|loss_UCH=4|gf_UCH=28|ga_UCH=23
+|win_RAN=6|draw_RAN=6|loss_RAN=3|gf_RAN=21|ga_RAN=15
+|win_CLO=5|draw_CLO=4|loss_CLO=6|gf_CLO=28|ga_CLO=27
+|win_DCO=4|draw_DCO=2|loss_DCO=9|gf_DCO=18|ga_DCO=28
+
+|col_A=#CCFFCC|text_A=Advanced to the [[#Playoff stage|Playoffs]]
+|result1=A|result2=A|result3=A
+|update=complete|source=
+}}</onlyinclude>
+
+====Group D====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group D
+|res_col_header=Q
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=USF|name_USF=[[Unión San Felipe]]
+|team3=COQ|name_COQ=[[Coquimbo Unido]]
+|team4=UES|name_UES=[[Unión Española]]
+|win_COL=9|draw_COL=3|loss_COL=3|gf_COL=29|ga_COL=16
+|win_USF=5|draw_USF=3|loss_USF=7|gf_USF=21|ga_USF=24
+|win_COQ=5|draw_COQ=3|loss_COQ=7|gf_COQ=17|ga_COQ=26
+|win_UES=4|draw_UES=2|loss_UES=9|gf_UES=17|ga_UES=27
+
+|col_A=#CCFFCC|text_A=Advanced to the [[#Playoff stage|Playoffs]]
+|result1=A|result2=A|result3=A
+|update=complete|source=
+}}</onlyinclude>
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=CLO|team3=CSA|team4=COL|team5=DCO
+|team6=COQ|team7=HUA|team8=PAL|team9=RAN|team10=SMO
+|team11=USF|team12=DTE|team13=UCA|team14=UCH|team15=UES
+|team16=SWA
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_CLO=
+|match_AUD_CSA=1–1
+|match_AUD_COL=
+|match_AUD_DCO=
+|match_AUD_COQ=2–1
+|match_AUD_HUA=2–1
+|match_AUD_PAL=2–3
+|match_AUD_RAN=
+|match_AUD_SMO=
+|match_AUD_USF=
+|match_AUD_DTE=2–1
+|match_AUD_UCA=1–2
+|match_AUD_UCH=2–1
+|match_AUD_UES=1–0
+|match_AUD_SWA=
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_AUD=2–1
+|match_CLO_CSA=2–0
+|match_CLO_COL=0–2
+|match_CLO_DCO=
+|match_CLO_COQ=4–0
+|match_CLO_HUA=2–0
+|match_CLO_PAL=1–3
+|match_CLO_RAN=3–3
+|match_CLO_SMO=1–1
+|match_CLO_USF=
+|match_CLO_DTE=
+|match_CLO_UCA=
+|match_CLO_UCH=
+|match_CLO_UES=
+|match_CLO_SWA=
+
+|name_CSA=[[Cobresal]]
+|match_CSA_AUD=
+|match_CSA_CLO=
+|match_CSA_COL=
+|match_CSA_DCO=1–2
+|match_CSA_COQ=1–1
+|match_CSA_HUA=
+|match_CSA_PAL=2–3
+|match_CSA_RAN=3–1
+|match_CSA_SMO=
+|match_CSA_USF=
+|match_CSA_DTE=2–4
+|match_CSA_UCA=
+|match_CSA_UCH=3–2
+|match_CSA_UES=
+|match_CSA_SWA=0–0
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=3–0
+|match_COL_CLO=
+|match_COL_CSA=2–0
+|match_COL_DCO=2–0
+|match_COL_COQ=4–1
+|match_COL_HUA=1–1
+|match_COL_PAL=1–1
+|match_COL_RAN=
+|match_COL_SMO=2–1
+|match_COL_USF=3–1
+|match_COL_DTE=
+|match_COL_UCA=
+|match_COL_UCH=
+|match_COL_UES=
+|match_COL_SWA=
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_AUD=0–1
+|match_DCO_CLO=1–1
+|match_DCO_CSA=
+|match_DCO_COL=
+|match_DCO_COQ=
+|match_DCO_HUA=
+|match_DCO_PAL=
+|match_DCO_RAN=1–0
+|match_DCO_SMO=
+|match_DCO_USF=
+|match_DCO_DTE=1–2
+|match_DCO_UCA=1–2
+|match_DCO_UCH=2–2
+|match_DCO_UES=1–0
+|match_DCO_SWA=0–3
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_AUD=
+|match_COQ_CLO=
+|match_COQ_CSA=
+|match_COQ_COL=
+|match_COQ_DCO=2–3
+|match_COQ_HUA=
+|match_COQ_PAL=0–0
+|match_COQ_RAN=2–2
+|match_COQ_SMO=
+|match_COQ_USF=
+|match_COQ_DTE=3–0
+|match_COQ_UCA=
+|match_COQ_UCH=0–2
+|match_COQ_UES=1–0
+|match_COQ_SWA=3–0
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=
+|match_HUA_CLO=
+|match_HUA_CSA=3–1
+|match_HUA_COL=
+|match_HUA_DCO=3–1
+|match_HUA_COQ=3–1
+|match_HUA_PAL=2–2
+|match_HUA_RAN=1–1
+|match_HUA_SMO=
+|match_HUA_USF=
+|match_HUA_DTE=2–3
+|match_HUA_UCA=
+|match_HUA_UCH=
+|match_HUA_UES=
+|match_HUA_SWA=0–3
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=
+|match_PAL_CLO=
+|match_PAL_CSA=
+|match_PAL_COL=
+|match_PAL_DCO=4–3
+|match_PAL_COQ=
+|match_PAL_HUA=
+|match_PAL_RAN=0–0
+|match_PAL_SMO=
+|match_PAL_USF=
+|match_PAL_DTE=2–2
+|match_PAL_UCA=2–4
+|match_PAL_UCH=1–1
+|match_PAL_UES=4–0
+|match_PAL_SWA=1–0
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=0–0
+|match_RAN_CLO=3–1
+|match_RAN_CSA=
+|match_RAN_COL=2–0
+|match_RAN_DCO=
+|match_RAN_COQ=
+|match_RAN_HUA=
+|match_RAN_PAL=
+|match_RAN_SMO=2–1
+|match_RAN_USF=
+|match_RAN_DTE=2–2
+|match_RAN_UCA=3–1
+|match_RAN_UCH=2–0
+|match_RAN_UES=2–0
+|match_RAN_SWA=
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_AUD=2–0
+|match_SMO_CLO=
+|match_SMO_CSA=1–2
+|match_SMO_COL=
+|match_SMO_DCO=2–1
+|match_SMO_COQ=0–1
+|match_SMO_HUA=5–2
+|match_SMO_PAL=1–1
+|match_SMO_RAN=
+|match_SMO_USF=0–1
+|match_SMO_DTE=
+|match_SMO_UCA=
+|match_SMO_UCH=
+|match_SMO_UES=
+|match_SMO_SWA=0–1
+
+|name_USF=[[Unión San Felipe|San Felipe]]
+|match_USF_AUD=2–2
+|match_USF_CLO=
+|match_USF_CSA=4–1
+|match_USF_COL=
+|match_USF_DCO=3–1
+|match_USF_COQ=0–1
+|match_USF_HUA=0–1
+|match_USF_PAL=2–2
+|match_USF_RAN=2–0
+|match_USF_SMO=
+|match_USF_DTE=
+|match_USF_UCA=
+|match_USF_UCH=
+|match_USF_UES=
+|match_USF_SWA=3–0
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_AUD=
+|match_DTE_CLO=3–1
+|match_DTE_CSA=
+|match_DTE_COL=1–1
+|match_DTE_DCO=
+|match_DTE_COQ=
+|match_DTE_HUA=
+|match_DTE_PAL=
+|match_DTE_RAN=
+|match_DTE_SMO=4–2
+|match_DTE_USF=5–0
+|match_DTE_UCA=3–3
+|match_DTE_UCH=1–3
+|match_DTE_UES=0–0
+|match_DTE_SWA=
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=
+|match_UCA_CLO=3–3
+|match_UCA_CSA=7–0
+|match_UCA_COL=3–1
+|match_UCA_DCO=
+|match_UCA_COQ=5–0
+|match_UCA_HUA=2–2
+|match_UCA_PAL=
+|match_UCA_RAN=
+|match_UCA_SMO=2–3
+|match_UCA_USF=2–1
+|match_UCA_DTE=
+|match_UCA_UCH=
+|match_UCA_UES=
+|match_UCA_SWA=
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_AUD=
+|match_UCH_CLO=4–2
+|match_UCH_CSA=
+|match_UCH_COL=0–3
+|match_UCH_DCO=
+|match_UCH_COQ=
+|match_UCH_HUA=3–2
+|match_UCH_PAL=
+|match_UCH_RAN=
+|match_UCH_SMO=2–1
+|match_UCH_USF=2–0
+|match_UCH_DTE=
+|match_UCH_UCA=1–1
+|match_UCH_UES=2–0
+|match_UCH_SWA=
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=
+|match_UES_CLO=3–2
+|match_UES_CSA=3–2
+|match_UES_COL=2–3
+|match_UES_DCO=
+|match_UES_COQ=
+|match_UES_HUA=4–1
+|match_UES_PAL=
+|match_UES_RAN=
+|match_UES_SMO=1–1
+|match_UES_USF=3–1
+|match_UES_DTE=
+|match_UES_UCA=0–2
+|match_UES_UCH=
+|match_UES_SWA=
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_AUD=2–1
+|match_SWA_CLO=0–3
+|match_SWA_CSA=
+|match_SWA_COL=3–1
+|match_SWA_DCO=
+|match_SWA_COQ=
+|match_SWA_HUA=
+|match_SWA_PAL=
+|match_SWA_RAN=1–1
+|match_SWA_SMO=
+|match_SWA_USF=
+|match_SWA_DTE=3–2
+|match_SWA_UCA=1–1
+|match_SWA_UCH=3–3
+|match_SWA_UES=4–1
+
+|update=complete|source=
+}}
+
+===Playoff stage===
+In the first round, if teams were level on points at the end of the regulation time in the second leg, the game was continued into extra time with [[Golden goal|golden goal]] in effect. If no team scored at the end of extra time, a penalty shootout determined the winner. In the subsequent playoff rounds, [[Away goals rule|away goals]] was implemented if teams were level after the second leg. [[Deportes Temuco]] and [[Santiago Wanderers]] advanced as the best losers to the quarterfinals.
+
+{{16TeamBracket-Info
+| legs = 2
+| aggregate=y
+| RD1-byes = y
+| hideomittedscores=1
+| RD1 = First round{{Cref2|Note GG}}
+| RD1-seed1   =
+| RD1-team1   = '''[[Club Deportivo Universidad Católica|U. Católica]]''' ([[Overtime (sports)#Association football|a.e.t]]/[[Golden goal|g.g.]])
+| RD1-score1-1=0
+| RD1-score1-2=2 '''(1)'''
+| RD1-score1-agg='''3'''
+| RD1-seed2=
+| RD1-team2=[[Huachipato]]
+| RD1-score2-1=1
+| RD1-score2-2=0 '''(0)'''
+| RD1-score2-agg='''1'''
+
+| RD1-seed5=
+| RD1-team5='''[[Club Universidad de Chile|U. de Chile]]''' ([[Overtime (sports)#Association football|a.e.t]]/[[Golden goal|g.g.]])
+| RD1-score5-1=1
+| RD1-score5-2=5 '''(1)'''
+| RD1-score5-agg='''6'''
+| RD1-seed6=
+| RD1-team6=[[Unión San Felipe]]
+| RD1-score6-1=2
+| RD1-score6-2=1 '''(0)'''
+| RD1-score6-agg='''1'''
+
+| RD1-seed9=
+| RD1-team9='''[[Rangers de Talca|Rangers]]''' ([[Overtime (sports)#Association football|a.e.t]]/[[Golden goal|g.g.]])
+| RD1-score9-1=2
+| RD1-score9-2=1 '''(1)'''
+| RD1-score9-agg='''4'''
+| RD1-seed10=
+| RD1-team10=[[Deportes Temuco]]
+| RD1-score10-1=1
+| RD1-score10-2=2 '''(0)'''
+| RD1-score10-agg='''3'''
+
+| RD1-seed11=
+| RD1-team11='''[[C.D. Palestino|Palestino]]'''
+| RD1-score11-1=2
+| RD1-score11-2=0
+| RD1-score11-agg='''2'''
+| RD1-seed12=
+| RD1-team12=[[Coquimbo Unido]]
+| RD1-score12-1=0
+| RD1-score12-2=0
+| RD1-score12-agg='''0'''
+
+| RD1-seed13=
+| RD1-team13='''[[Colo-Colo]]'''
+| RD1-score13-1=4
+| RD1-score13-2=6
+| RD1-score13-agg='''10'''
+| RD1-seed14=
+| RD1-team14=[[Santiago Morning]]
+| RD1-score14-1=0
+| RD1-score14-2=2
+| RD1-score14-agg='''2'''
+
+| RD1-seed15=
+| RD1-team15='''[[Cobreloa]]''' ([[Overtime (sports)#Association football|a.e.t]])
+| RD1-score15-1=2
+| RD1-score15-2=1 '''(0)'''
+| RD1-score15-agg='''3 (4)'''
+| RD1-seed16=
+| RD1-team16=[[Santiago Wanderers]]
+| RD1-score16-1=1
+| RD1-score16-2=3 '''(0)'''
+| RD1-score16-agg='''4 (3)'''
+
+| RD2-seed1=
+| RD2-team1= '''[[Club Deportivo Universidad Católica|U. Católica]]'''
+| RD2-score1-1=1
+| RD2-score1-2=2
+| RD2-score1-agg='''3'''
+| RD2-seed2=
+| RD2-team2= [[Deportes Temuco]]
+| RD2-score2-1=0
+| RD2-score2-2=2
+| RD2-score2-agg='''2'''
+
+| RD2-seed3= 
+| RD2-team3= '''[[Club Universidad de Chile|U. de Chile]]'''
+| RD2-score3-1=3
+| RD2-score3-2=2
+| RD2-score3-agg='''5'''
+| RD2-seed4=
+| RD2-team4=[[Santiago Wanderers]]
+| RD2-score4-1=3
+| RD2-score4-2=1
+| RD2-score4-agg='''4'''
+
+| RD2-seed5=
+| RD2-team5='''[[Rangers de Talca|Rangers]]''' ([[Away goals rule|a]])
+| RD2-score5-1=0
+| RD2-score5-2=1
+| RD2-score5-agg='''1'''
+| RD2-seed6=
+| RD2-team6=[[C.D. Palestino|Palestino]]
+| RD2-score6-1=0
+| RD2-score6-2=1
+| RD2-score6-agg='''1'''
+
+| RD2-seed7=
+| RD2-team7='''[[Colo-Colo]]'''
+| RD2-score7-1=5
+| RD2-score7-2=2
+| RD2-score7-agg='''7'''
+| RD2-seed8=
+| RD2-team8=[[Cobreloa]]
+| RD2-score8-1=2
+| RD2-score8-2=2
+| RD2-score8-agg='''4'''
+
+| RD3-seed1=
+| RD3-team1= '''[[Club Deportivo Universidad Católica|U. Católica]]'''
+| RD3-score1-1=3
+| RD3-score1-2=2
+| RD3-score1-agg='''5'''
+| RD3-seed2=
+| RD3-team2= [[Club Universidad de Chile|U. de Chile]]
+| RD3-score2-1=3
+| RD3-score2-2=1
+| RD3-score2-agg='''4'''
+
+| RD3-seed3=
+| RD3-team3='''[[Rangers de Talca|Rangers]]'''
+| RD3-score3-1=2
+| RD3-score3-2=2
+| RD3-score3-agg='''4'''
+| RD3-seed4=
+| RD3-team4=[[Colo-Colo]]
+| RD3-score4-1=1
+| RD3-score4-2=2
+| RD3-score4-agg='''3'''
+
+| RD4-team1   = '''[[Club Deportivo Universidad Católica|U. Católica]]'''
+| RD4-score1-1=1
+| RD4-score1-2=4
+| RD4-score1-agg='''5'''
+| RD4-team2   = [[Rangers de Talca|Rangers]]
+| RD4-score2-1=1
+| RD4-score2-2=0
+| RD4-score2-agg='''1'''
+}}
+
+{{Cnote2|Note|n=0|'''Note GG:''' Results in parentheses in the 2nd leg indicate the team that scored in extra time. Penalty shootout results are indicated in parentheses next to the aggregate score.}}
+
+====Finals====
+{{Football box
+|date= June 26
+|team1= [[Rangers de Talca|Rangers]]
+|score= 1–1
+|team2= [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1= Risso {{goal|90}}
+|goals2= Pérez {{goal|57}}
+|stadium= [[Estadio Fiscal de Talca|Estadio Fiscal]], [[Talca]]
+|attendance= 13,000
+|referee= Guido Aros }}
+----
+{{Football box
+|date= June 30
+|team1= [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 4–0
+|team2= [[Rangers de Talca|Rangers]]
+|goals1= [[Arturo Norambuena|Norambuena]] {{goal|45||46}}<br>Pérez {{goal|62}}<br>[[Milovan Mirosevic|Mirosevic]] {{goal|73}}
+|goals2=
+|stadium= [[Estadio San Carlos de Apoquindo]], [[Santiago, Chile|Santiago]]
+|attendance= 18,000
+|referee= [[Carlos Chandía]] }}
+
+{{winners||Campeonato Nacional<br />2002 Apertura champions|[[Club Deportivo Universidad Católica|Universidad Católica]]|8th}}
+
+===Top goalscorers===
+{| class="wikitable"
+|-
+!Pos
+!Player
+!Team
+!Goals
+|-
+|align=center|1
+|{{flagicon|CHI}} [[Sebastian González (footballer, born 1978)|Sebastián González]]
+|[[Colo-Colo]]
+|align=center|18
+|-
+|align=center rowspan=2|2
+|{{flagicon|CHI}} [[Arturo Norambuena]]
+|[[Club Deportivo Universidad Católica|Universidad Católica]]
+|align=center|14
+|-
+|{{flagicon|CHI}} [[Luis Ignacio Quinteros]]
+|[[Colo-Colo]]
+|align=center|14
+|-
+|align=center rowspan=2|4
+|{{flagicon|ARG}} [[Luis Rueda]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align=center|12
+|-
+|{{flagicon|CHI}} [[Juan Quiroga (footballer, born 1973)|Juan Quiroga]]
+|[[Deportes Temuco]]
+|align=center|12
+|}
+
+==Liguilla Pre-Copa Sudamericana==
+===Path A===
+{{8TeamBracket
+| seeds = no
+| team-width=200
+| score-width=45
+| RD3 = Final
+| RD1-team1 = [[Colo-Colo]]
+| RD1-score1 =1
+| RD1-team2 = '''[[Coquimbo Unido]]'''
+| RD1-score2=2
+| RD1-team3 = [[Audax Italiano]]
+| RD1-score3 =0
+| RD1-team4 = '''[[Santiago Morning]]'''
+| RD1-score4 =1
+| RD1-team5= '''[[Deportes Concepción (Chile)|Deportes Concepción]]'''
+| RD1-score5 =2 '''(5)'''
+| RD1-team6 = [[Club Universidad de Chile|U. de Chile]]
+| RD1-score6 =2 '''(4)'''
+| RD1-team7= '''[[Santiago Wanderers]]'''
+| RD1-score7 =2
+| RD1-team8 = [[Club Deportivo Palestino|Palestino]]
+| RD1-score8 =1
+| RD2-team1 ='''[[Coquimbo Unido]]'''
+| RD2-score1 =2
+| RD2-team2 =[[Santiago Morning]]
+| RD2-score2 =0
+| RD2-team3 =[[Deportes Concepción (Chile)|Deportes Concepción]]
+| RD2-score3 =0
+| RD2-team4 = '''[[Santiago Wanderers]]'''
+| RD2-score4 =1
+| RD3-team2 ='''[[Santiago Wanderers]]''' ([[Overtime (sports)|a.e.t.]])
+| RD3-score2 =4
+| RD3-team1 =[[Coquimbo Unido]]
+| RD3-score1=1
+}}
+===Path B===
+{{8TeamBracket
+| seeds = no
+| team-width=200
+| score-width=45
+| RD3 = Final
+| RD1-team1 ='''[[Club Deportivo Universidad Católica|Universidad Católica]]''' ([[Overtime (sports)|a.e.t.]])
+| RD1-score1 =4
+| RD1-team2 =[[Unión Española]]
+| RD1-score2 =2
+| RD1-team3 ='''[[Unión San Felipe]]'''
+| RD1-score3 =5
+| RD1-team4 =[[Deportes Temuco]]
+| RD1-score4 =0
+| RD1-team5 ='''[[Cobreloa]]'''
+| RD1-score5 =3
+| RD1-team6 =[[Cobresal]]
+| RD1-score6 =0
+| RD1-team7 ='''[[Rangers de Talca|Rangers]]'''
+| RD1-score7 =3
+| RD1-team8 =[[Huachipato]]
+| RD1-score8 =2
+| RD2-team1 = '''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+| RD2-score1 =1
+| RD2-team2 = [[Unión San Felipe]]
+| RD2-score2 =0
+| RD2-team3 = '''[[Cobreloa]]''' ([[Overtime (sports)|a.e.t.]])
+| RD2-score3 =3
+| RD2-team4 = [[Rangers de Talca|Rangers]]
+| RD2-score4 =0
+| RD3-team1 =[[Club Deportivo Universidad Católica|Universidad Católica]]
+| RD3-score1 =2
+| RD3-team2 ='''[[Cobreloa]]'''
+| RD3-score2 =3
+}}
+===Final round===
+{{football box collapsible
+|date =28 August 2002
+|team1 = [[Coquimbo Unido]]
+|score = 1 – 4 {{aet}}|
+|report = <!--match report link goes here -->
+|team2 = [[Santiago Wanderers]]
+|goals1 = Olivares {{goal|2}}
+|goals2 = {{goal|80}} [[Arturo Sanhueza|Sanhueza]] <br>{{goal|103}}, {{goal|116}} [[Silvio Fernández Dos Santos|Fernández]]<br>{{goal|110}} [[Jaime Riveros|Riveros]]
+|stadium =[[Estadio Francisco Sánchez Rumoroso|Estadio Francisco Sánchez]], [[Coquimbo]]
+|attendance = 2,336
+|referee = B. Arenas
+}}
+{{football box collapsible
+|date =28 August 2002
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 2 – 3
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Iván Gabrich|Gabrich]] {{goal|9}}, {{goal|89}}
+|goals2 = {{goal|48}} [[Luis Fuentes (footballer, born 1971)|Fuentes]] <br>{{goal|71}} [[:es:Juan Carlos Madrid|Madrid]] <br>{{goal|88}} [[:es:Mauricio Dinamarca|Dinamarca]]
+|stadium =[[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]], [[Santiago]]
+|attendance = 5,893
+|referee = G. Aros
+}}
+
+==Torneo Clausura==
+===Classification stage===
+====Group A====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group A
+|res_col_header=Q
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=HUA|name_HUA=[[Huachipato]]
+|team3=CON|name_CON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team4=TEM|name_TEM=[[Deportes Temuco]]
+|win_COL=6|draw_COL=5|loss_COL=4|gf_COL=21|ga_COL=15
+|win_HUA=5|draw_HUA=5|loss_HUA=5|gf_HUA=22|ga_HUA=18
+|win_CON=3|draw_CON=5|loss_CON=7|gf_CON=20|ga_CON=26
+|win_TEM=1|draw_TEM=5|loss_TEM=9|gf_TEM=13|ga_TEM=32
+
+|col_A=#CCFFCC|text_A=Advanced to the [[#Playoff stage 2|Playoffs]]
+|result1=A|result2=A|result3=A
+|update=complete|source=
+}}</onlyinclude>
+
+====Group B====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group B
+|res_col_header=Q
+
+|team1=CLO|name_CLO=[[Cobreloa]]
+|team2=CSA|name_CSA=[[Cobresal]]
+|team3=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team4=AUD|name_AUD=[[Audax Italiano]]
+|win_CLO=10|draw_CLO=4|loss_CLO=1|gf_CLO=33|ga_CLO=10
+|win_CSA=7|draw_CSA=6|loss_CSA=2|gf_CSA=23|ga_CSA=20
+|win_UCA=7|draw_UCA=5|loss_UCA=3|gf_UCA=28|ga_UCA=20
+|win_AUD=4|draw_AUD=6|loss_AUD=5|gf_AUD=19|ga_AUD=22
+
+|col_A=#CCFFCC|text_A=Advanced to the [[#Playoff stage 2|Playoffs]]
+|result1=A|result2=A|result3=A
+|update=complete|source=
+}}</onlyinclude>
+
+====Group C====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group C
+|res_col_header=Q
+
+|team1=COQ|name_COQ=[[Coquimbo Unido]]
+|team2=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team3=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team4=SMO|name_SMO=[[Santiago Morning]]
+|win_COQ=3|draw_COQ=8|loss_COQ=4|gf_COQ=10|ga_COQ=12
+|win_PAL=2|draw_PAL=6|loss_PAL=7|gf_PAL=14|ga_PAL=23
+|win_RAN=2|draw_RAN=5|loss_RAN=8|gf_RAN=13|ga_RAN=28
+|win_SMO=2|draw_SMO=4|loss_SMO=9|gf_SMO=11|ga_SMO=26
+
+|col_A=#CCFFCC|text_A=Advanced to the [[#Playoff stage 2|Playoffs]]
+|result1=A|result2=A|result3=A
+|update=complete|source=
+}}</onlyinclude>
+
+====Group D====
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group D
+|res_col_header=Q
+
+|team1=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team2=SWA|name_SWA=[[Santiago Wanderers]]
+|team3=UES|name_UES=[[Unión Española]]
+|team4=USF|name_USF=[[Unión San Felipe]]
+|win_UCH=8|draw_UCH=6|loss_UCH=1|gf_UCH=24|ga_UCH=12
+|win_SWA=7|draw_SWA=4|loss_SWA=4|gf_SWA=23|ga_SWA=18
+|win_UES=7|draw_UES=3|loss_UES=5|gf_UES=24|ga_UES=17
+|win_USF=6|draw_USF=3|loss_USF=6|gf_USF=21|ga_USF=20
+
+|col_A=#CCFFCC|text_A=Advanced to the [[#Playoff stage 2|Playoffs]]
+|result1=A|result2=A|result3=A
+|update=complete|source=
+}}</onlyinclude>
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=CLO|team3=CSA|team4=COL|team5=DCO
+|team6=COQ|team7=HUA|team8=PAL|team9=RAN|team10=SMO
+|team11=USF|team12=DTE|team13=UCA|team14=UCH|team15=UES
+|team16=SWA
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_CLO=1–2
+|match_AUD_CSA=
+|match_AUD_COL=1–2
+|match_AUD_DCO=2–2
+|match_AUD_COQ=
+|match_AUD_HUA=
+|match_AUD_PAL=
+|match_AUD_RAN=1–1
+|match_AUD_SMO=2–1
+|match_AUD_USF=2–1
+|match_AUD_DTE=
+|match_AUD_UCA=
+|match_AUD_UCH=
+|match_AUD_UES=
+|match_AUD_SWA=1–1
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_AUD=
+|match_CLO_CSA=
+|match_CLO_COL=
+|match_CLO_DCO=1–0
+|match_CLO_COQ=
+|match_CLO_HUA=
+|match_CLO_PAL=
+|match_CLO_RAN=4–0
+|match_CLO_SMO=
+|match_CLO_USF=
+|match_CLO_DTE=7–1
+|match_CLO_UCA=3–0
+|match_CLO_UCH=1–1
+|match_CLO_UES=1–0
+|match_CLO_SWA=2–0
+
+|name_CSA=[[Cobresal]]
+|match_CSA_AUD=1–0
+|match_CSA_CLO=1–1
+|match_CSA_COL=2–1
+|match_CSA_DCO=
+|match_CSA_COQ=
+|match_CSA_HUA=2–2
+|match_CSA_PAL=
+|match_CSA_RAN=
+|match_CSA_SMO=1–1
+|match_CSA_USF=3–2
+|match_CSA_DTE=
+|match_CSA_UCA=1–3
+|match_CSA_UCH=
+|match_CSA_UES=3–2
+|match_CSA_SWA=
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=
+|match_COL_CLO=1–2
+|match_COL_CSA=
+|match_COL_DCO=
+|match_COL_COQ=
+|match_COL_HUA=
+|match_COL_PAL=
+|match_COL_RAN=3–1
+|match_COL_SMO=
+|match_COL_USF=
+|match_COL_DTE=1–1
+|match_COL_UCA=1–1
+|match_COL_UCH=0–0
+|match_COL_UES=2–0
+|match_COL_SWA=0–2
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_AUD=
+|match_DCO_CLO=
+|match_DCO_CSA=1–1
+|match_DCO_COL=2–4
+|match_DCO_COQ=1–1
+|match_DCO_HUA=1–2
+|match_DCO_PAL=1–1
+|match_DCO_RAN=
+|match_DCO_SMO=1–0
+|match_DCO_USF=0–2
+|match_DCO_DTE=
+|match_DCO_UCA=
+|match_DCO_UCH=
+|match_DCO_UES=
+|match_DCO_SWA=
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_AUD=0–0
+|match_COQ_CLO=0–0
+|match_COQ_CSA=0–0
+|match_COQ_COL=0–1
+|match_COQ_DCO=
+|match_COQ_HUA=1–0
+|match_COQ_PAL=
+|match_COQ_RAN=
+|match_COQ_SMO=2–1
+|match_COQ_USF=2–0
+|match_COQ_DTE=
+|match_COQ_UCA=1–1
+|match_COQ_UCH=
+|match_COQ_UES=
+|match_COQ_SWA=
+
+|name_HUA=[[Huachipato]]
+|match_HUA_AUD=1–1
+|match_HUA_CLO=1–1
+|match_HUA_CSA=
+|match_HUA_COL=0–0
+|match_HUA_DCO=
+|match_HUA_COQ=
+|match_HUA_PAL=
+|match_HUA_RAN=
+|match_HUA_SMO=3–0
+|match_HUA_USF=3–0
+|match_HUA_DTE=
+|match_HUA_UCA=3–1
+|match_HUA_UCH=1–2
+|match_HUA_UES=1–3
+|match_HUA_SWA=
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=3–1
+|match_PAL_CLO=1–3
+|match_PAL_CSA=2–0
+|match_PAL_COL=0–0
+|match_PAL_DCO=
+|match_PAL_COQ=0–0
+|match_PAL_HUA=1–1
+|match_PAL_RAN=
+|match_PAL_SMO=0–2
+|match_PAL_USF=0–2
+|match_PAL_DTE=
+|match_PAL_UCA=
+|match_PAL_UCH=
+|match_PAL_UES=
+|match_PAL_SWA=
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=
+|match_RAN_CLO=
+|match_RAN_CSA=1–2
+|match_RAN_COL=
+|match_RAN_DCO=1–2
+|match_RAN_COQ=1–1
+|match_RAN_HUA=3–0
+|match_RAN_PAL=3–2
+|match_RAN_SMO=
+|match_RAN_USF=1–1
+|match_RAN_DTE=
+|match_RAN_UCA=
+|match_RAN_UCH=
+|match_RAN_UES=
+|match_RAN_SWA=1–1
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_AUD=
+|match_SMO_CLO=0–4
+|match_SMO_CSA=
+|match_SMO_COL=1–5
+|match_SMO_DCO=
+|match_SMO_COQ=
+|match_SMO_HUA=
+|match_SMO_PAL=
+|match_SMO_RAN=2–0
+|match_SMO_USF=
+|match_SMO_DTE=0–0
+|match_SMO_UCA=1–2
+|match_SMO_UCH=0–2
+|match_SMO_UES=1–1
+|match_SMO_SWA=
+
+|name_USF=[[Unión San Felipe|San Felipe]]
+|match_USF_AUD=
+|match_USF_CLO=3–1
+|match_USF_CSA=
+|match_USF_COL=2–0
+|match_USF_DCO=
+|match_USF_COQ=
+|match_USF_HUA=
+|match_USF_PAL=
+|match_USF_RAN=
+|match_USF_SMO=1–1
+|match_USF_DTE=3–2
+|match_USF_UCA=1–2
+|match_USF_UCH=1–1
+|match_USF_UES=2–1
+|match_USF_SWA=
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_AUD=1–2
+|match_DTE_CLO=
+|match_DTE_CSA=1–2
+|match_DTE_COL=
+|match_DTE_DCO=1–2
+|match_DTE_COQ=1–1
+|match_DTE_HUA=0–3
+|match_DTE_PAL=1–1
+|match_DTE_RAN=0–0
+|match_DTE_SMO=
+|match_DTE_USF=
+|match_DTE_UCA=
+|match_DTE_UCH=
+|match_DTE_UES=
+|match_DTE_SWA=0–2
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=2–3
+|match_UCA_CLO=
+|match_UCA_CSA=
+|match_UCA_COL=
+|match_UCA_DCO=2–1
+|match_UCA_COQ=
+|match_UCA_HUA=
+|match_UCA_PAL=2–0
+|match_UCA_RAN=3–0
+|match_UCA_SMO=
+|match_UCA_USF=
+|match_UCA_DTE=5–1
+|match_UCA_UCH=1–1
+|match_UCA_UES=1–1
+|match_UCA_SWA=2–2
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_AUD=2–2
+|match_UCH_CLO=
+|match_UCH_CSA=1–1
+|match_UCH_COL=
+|match_UCH_DCO=2–1
+|match_UCH_COQ=1–0
+|match_UCH_HUA=
+|match_UCH_PAL=3–1
+|match_UCH_RAN=4–0
+|match_UCH_SMO=
+|match_UCH_USF=
+|match_UCH_DTE=1–2
+|match_UCH_UCA=
+|match_UCH_UES=
+|match_UCH_SWA=2–1
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=2–0
+|match_UES_CLO=
+|match_UES_CSA=
+|match_UES_COL=
+|match_UES_DCO=4–3
+|match_UES_COQ=3–0
+|match_UES_HUA=
+|match_UES_PAL=1–1
+|match_UES_RAN=2–0
+|match_UES_SMO=
+|match_UES_USF=
+|match_UES_DTE=2–1
+|match_UES_UCA=
+|match_UES_UCH=0–1
+|match_UES_SWA=2–0
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_AUD=
+|match_SWA_CLO=
+|match_SWA_CSA=2–3
+|match_SWA_COL=
+|match_SWA_DCO=2–2
+|match_SWA_COQ=2–1
+|match_SWA_HUA=2–1
+|match_SWA_PAL=3–1
+|match_SWA_RAN=
+|match_SWA_SMO=2–0
+|match_SWA_USF=1–0
+|match_SWA_DTE=
+|match_SWA_UCA=
+|match_SWA_UCH=
+|match_SWA_UES=
+
+|update=complete|source=
+}}
+
+===Playoff stage===
+{| class="wikitable" style="text-align: center;"
+|-
+|+First Round
+|-
+!colspan=3|Teams
+!colspan=2|Scores
+!colspan=2|Tie-breakers
+|-
+!width="185"|Team #1
+!width="50"|{{Tooltip|[[Points (association football)|Points]]|Points}}
+!width="185"|Team #2
+!width="55"|1st leg
+!width="55"|2nd leg
+!width="50"|{{Tooltip|[[Golden goal|GG]]|Golden goal}}
+!width="50"|{{Tooltip|[[Penalty shootout (association football)|Pen.]]|Penalty shootout}}
+|-
+|align=right|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|4:1
+|align=left|[[Coquimbo Unido]]
+|0–0
+|2–0
+|
+|
+|-
+|align=right|'''[[Santiago Wanderers]]'''
+|3:3
+|align=left|''[[Huachipato]]''
+|0–4
+|5–0 ([[overtime (sports)|aet]])
+|1–0
+|
+|-
+|align=right|[[Unión Española]]
+|1:4
+|align=left|'''[[Colo-Colo]]'''
+|2–3
+|0–0
+|
+|
+|-
+|align=right|'''[[Cobreloa]]'''
+|6:0
+|align=left|[[Rangers de Talca|Rangers]]
+|2–1
+|3–2
+|
+|
+|-
+|align=right|'''[[Cobresal]]'''
+|3:3
+|align=left|''[[Deportes Concepción (Chile)|Deportes Concepción]]''
+|1–5
+|4–1 ([[overtime (sports)|aet]])
+|1–0
+|
+|-
+|align=right|'''[[Club Universidad de Chile|Universidad de Chile]]'''
+|6:0
+|align=left|[[C.D. Palestino|Palestino]]
+|4–3
+|4–2
+|
+|
+|}
+
+{| class="wikitable" style="text-align: center;"
+|-
+|+Quarterfinals
+|-
+!colspan=3|Teams
+!colspan=2|Scores
+!colspan=2|Tie-breakers
+|-
+!width="185"|Team #1
+!width="50"|{{Tooltip|[[Points (association football)|Points]]|Points}}
+!width="185"|Team #2
+!width="55"|1st leg
+!width="55"|2nd leg
+!width="50"|{{Tooltip|[[Away goals rule|AG]]|Away goals}}
+!width="50"|{{Tooltip|[[Penalty shootout (association football)|Pen.]]|Penalty shootout}}
+|-
+|align=right|[[Santiago Wanderers]]
+|0:6
+|align=left|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|0–4
+|1–2
+|&mdash;
+|&mdash;
+|-
+|align=right|'''[[Colo-Colo]]'''
+|6:0
+|align=left|[[Cobresal]]
+|4–1
+|3–1
+|&mdash;
+|&mdash;
+|-
+|align=right|[[Deportes Concepción (Chile)|Deportes Concepción]]
+|0:6
+|align=left|'''[[Cobreloa]]'''
+|0–2
+|1–2
+|&mdash;
+|&mdash;
+|-
+|align=right|[[Huachipato]]
+|2:2
+|align=left|'''[[Club Universidad de Chile|Universidad de Chile]]'''
+|2–2
+|1–1
+|1:2
+|&mdash;
+|}
+
+{| class="wikitable" style="text-align: center;"
+|-
+|+Semifinals
+|-
+!colspan=3|Teams
+!colspan=2|Scores
+!colspan=2|Tie-breakers
+|-
+!width="185"|Team #1
+!width="50"|{{Tooltip|[[Points (association football)|Points]]|Points}}
+!width="185"|Team #2
+!width="55"|1st leg
+!width="55"|2nd leg
+!width="50"|{{Tooltip|[[Away goals rule|AG]]|Away goals}}
+!width="50"|{{Tooltip|[[Penalty shootout (association football)|Pen.]]|Penalty shootout}}
+|-
+|align=right|[[Club Universidad de Chile|Universidad de Chile]]
+|1:4
+|align=left|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|0–0
+|0–1
+|&mdash;
+|&mdash;
+|-
+|align=right|[[Cobreloa]]
+|0:6
+|align=left|'''[[Colo-Colo]]'''
+|0–2
+|1–2
+|&mdash;
+|&mdash;
+|}
+====Finals====
+{{Football box
+|date= December 18
+|team1= [[Colo-Colo]]
+|score= 2–0
+|team2= [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1= [[Marcelo Espina|Espina]] {{goal|47}}<br />[[Ignacio Quinteros|Quinteros]] {{goal|86}}
+|goals2= 
+|stadium= [[Estadio Monumental David Arellano|Estadio Monumental]], [[Santiago, Chile|Santiago]]
+|attendance= 40,000
+|referee= [[Guido Aros]] }}
+----
+{{Football box
+|date= December 22
+|team1= [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 2–3
+|team2= [[Colo-Colo]]
+|goals1= [[Pablo Lenci|Lenci]] {{goal|10}}<br />[[Albert Acevedo|Acevedo]] {{goal|86}}
+|goals2= [[Marcelo Espina|Espina]] {{goal|15|pen.}}<br />[[Manuel Neira|Neira]] {{goal|67||73}}
+|stadium= [[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance= 45,540
+|referee= [[Carlos Chandía]] }}
+
+{{winners||Primera Division<br />2002 Clausura champion|[[Colo-Colo]]|23rd}}
+
+===Top goalscorers===
+{| class="wikitable"
+|-
+!Pos
+!Player
+!Team
+!Goals
+|-
+|align=center|1
+|{{flagicon|CHI}} [[Manuel Neira]]
+|[[Colo-Colo]]
+|align=center|14
+|-
+|align=center|2
+|{{flagicon|ARG}} [[Sergio Gioino]]
+|[[Huachipato]]
+|align=center|13
+|-
+|align=center|3
+|{{flagicon|URU}} [[Silvio Fernández Dos Santos|Silvio Fernández]]
+|[[Santiago Wanderers]]
+|align=center|12
+|}
+
+==Pre-Copa Libertadores play-off==
+{{football box collapsible
+|date =21 December 2002
+|team1 = [[C.D. Palestino|Palestino]]
+|score = 1 – 2
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[:es:Jaime Rubilar|Rubilar]] {{goal|39}}
+|goals2 ={{goal|10}}, {{goal|17}} [[:es:Juan Carlos Madrid|Madrid]]
+|stadium =[[Estadio Municipal de La Cisterna]], [[Santiago]]
+|attendance = 2,865
+|referee =E. Ponce
+}}
+{{football box collapsible
+|date =28 December 2002
+|team1 = [[Cobreloa]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[C.D. Palestino|Palestino]]
+|goals1 =
+|goals2 =
+|stadium =[[Estadio Municipal de Calama|Estadio Municipal]], [[Calama, Chile|Calama]]
+|attendance = 3,277
+|referee =R. Selman
+}}
+[[Cobreloa]] also qualified for the [[2003 Copa Libertadores]]
+
+==Relegation==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=R
+
+|team1=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=CLO|name_CLO=[[Cobreloa]]
+|team4=COL|name_COL=[[Colo-Colo]]
+|team5=SWA|name_SWA=[[Santiago Wanderers]]
+|team6=USF|name_USF=[[Unión San Felipe]]
+|team7=AUD|name_AUD=[[Audax Italiano]]
+|team8=CSA|name_CSA=[[Cobresal]]
+|team9=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team10=UES|name_UES=[[Unión Española]]
+|team11=HUA|name_HUA=[[C.D. Huachipato|Huachipato]]
+|team12=RAN|name_RAN=[[C.S.D. Rangers|Rangers]]
+|team13=COQ|name_COQ=[[Coquimbo Unido]]
+|team14=TEM|name_TEM=[[Club de Deportes Temuco|Temuco]]
+|team15=CON|name_CON=[[Deportes Concepción (Chile)|Concepción]]
+|team16=SMO|name_SMO=[[Santiago Morning]]
+|win_UCA=15|draw_UCA=10|loss_UCA=5|gf_UCA=68|ga_UCA=42
+|win_UCH=15|draw_UCH=10|loss_UCH=5|gf_UCH=52|ga_UCH=35
+|win_CLO=15|draw_CLO=8|loss_CLO=7|gf_CLO=61|ga_CLO=37
+|win_COL=15|draw_COL=8|loss_COL=7|gf_COL=50|ga_COL=31
+|win_SWA=14|draw_SWA=8|loss_SWA=8|gf_SWA=47|ga_SWA=38
+|win_USF=11|draw_USF=6|loss_USF=13|gf_USF=42|ga_USF=44
+|win_AUD=10|draw_AUD=9|loss_AUD=11|gf_AUD=37|ga_AUD=43
+|win_CSA=10|draw_CSA=9|loss_CSA=11|gf_CSA=42|ga_CSA=56
+|win_PAL=8|draw_PAL=14|loss_PAL=8|gf_PAL=43|ga_PAL=44
+|win_UES=11|draw_UES=5|loss_UES=14|gf_UES=41|ga_UES=44
+|win_HUA=9|draw_HUA=9|loss_HUA=12|gf_HUA=46|ga_HUA=49
+|win_RAN=8|draw_RAN=11|loss_RAN=11|gf_RAN=34|ga_RAN=43
+|win_COQ=8|draw_COQ=11|loss_COQ=11|gf_COQ=27|ga_COQ=38
+|win_TEM=7|draw_TEM=10|loss_TEM=13|gf_TEM=46|ga_TEM=59
+|win_CON=7|draw_CON=7|loss_CON=16|gf_CON=38|ga_CON=54
+|win_SMO=6|draw_SMO=7|loss_SMO=17|gf_SMO=34|ga_SMO=51
+
+|col_R=#FFCCCC|text_R=Relegated to the [[Chilean Primera División B|Primera División B]]
+|result15=R|result16=R
+|update=complete|source=
+}}
+
+==See also==
+*[[2002 in Chilean football]]
+
+==References==
+'''General'''
+#{{cite web |url=https://www.rsssf.org/tablesc/chile02.html |title=Chile 2002 |access-date=September 11, 2010 |date=January 27, 2003 |first=Juan Pablo |last=Andrés |publisher=[[Rec.Sport.Soccer Statistics Foundation|RSSSF]] }}
+
+==External links==
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:2002 Primera Division de Chile season}}
+[[Category:2002 Primera División de Chile season|  ]]
+[[Category:Primera División de Chile seasons]]
+[[Category:2002 in South American football leagues|Chile]]
+[[Category:2002 in Chilean football|1]]

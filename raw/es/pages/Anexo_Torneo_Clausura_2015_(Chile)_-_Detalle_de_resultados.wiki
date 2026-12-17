@@ -1,0 +1,2196 @@
+En este anexo se detallan los partidos del '''[[Torneo_Clausura_2015_(Chile)|Torneo Clausura 2015]]''' de la Primera División de Chile, detallados por cada una de las 17 fechas de la fase regular.
+
+== Detalle de partidos ==
+=== Fecha 1 ===
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 2 de enero de 2015, 20:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = Cristián Andaur
+|asistencia  = Sin 
+|goleslocal  = [[Gastón Lezcano|Lezcano]] {{gol|35}} <br> [[Damián Lizio|Lizio]] {{gol|60}}
+|golesvisita = {{gol|73}} [[Jean Paul Pineda|Pineda]]
+|reporte     = http://www.cdf.cl/widget/?partido=789659&torneo=558-2014-1&height=4500
+|suceso      = Partido jugado sin público debido a una sanción impuesta a O'Higgins por el tribunal de la ANFP.<ref>{{cita web|url=http://www.emol.com/noticias/deportes/2014/11/27/692023/anfp-castiga-a-ohiggins-con-un-partido-a-puertas-cerradas-por-insusltos-racistas-a-renteria.html|título=ANFP castiga a O'Higgins con un partido a puertas cerradas|fechaacceso=27 de noviembre de 2014|obra=emol.com}}</ref>
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Arancione e Bianco.svg|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 3 de enero de 2015, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Angelo Hermosilla
+|asistencia  = 3.017
+|goleslocal  = [[Ever Cantero|Cantero]] {{gol|50}}
+|golesvisita = {{gol|90+1}} [[Cristián Suárez|Suárez]]
+|reporte     = http://www.cdf.cl/widgets/?partido=789660&torneo=558-2014-1&height=4500
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 3:1''' (1:1)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 3 de enero de 2015, 18:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Claudio Aranda
+|asistencia  = 3.304
+|goleslocal  = [[Sebastián Varas|Varas]] {{gol|1||62}} <br> [[Emanuel Croce|Croce]] {{gol|58}}
+|golesvisita = {{gol|16}} [[Andrés Vilches|Vilches]]
+|reporte     = http://www.cdf.cl/widget/?partido=789661&torneo=558-2014-1&height=4500
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta (fútbol)|Deportes Antofagasta]] 
+|resultado   = 2:3''' (0:2)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 4 de enero de 2015, 16:00
+|estadio     = [[Estadio Bicentenario Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad      = [[Coquimbo]]
+|refe        = Rafael Troncoso
+|asistencia  = 3.242
+|goleslocal  = [[Diego Ferreira|Ferreira]] {{gol|51}} <br> [[Rodrigo Riquelme|Riquelme]] {{gol|90+1}}
+|golesvisita = {{gol|16}} [[Erick Pulgar|Pulgar]] <br> {{gol|41||54}} [[Mark González|M. González]]
+|reporte     = http://www.cdf.cl/widgets/?partido=789662&torneo=558-2014-1&height=4500
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 3:1''' (3:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 4 de enero de 2015, 17:00
+|estadio     = [[Estadio Municipal de Yumbel|Municipal]]
+|ciudad      = [[Yumbel]]
+|refe        = Carlos Ulloa
+|asistencia  = 581
+|goleslocal  = [[Hans Salinas|Salinas]] {{gol|2}} <br> [[Marcelo Aguirre|Aguirre]] {{gol|5}} <br> [[Pedro Muñoz Zúñiga|Zúñiga]] {{gol|34}}
+|golesvisita = {{gol|67}} [[Manuel Villalobos|Villalobos]]
+|reporte     = http://www.cdf.cl/widgets/?partido=789666&torneo=558-2014-1&height=4500
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:600px Bianco e Nero.svg|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 4 de enero de 2015, 18:30
+|estadio     = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 24.100
+|goleslocal  = 
+|golesvisita = {{gol|73}} [[Leonardo Javier Ramos|Ramos]]
+|reporte     = http://www.cdf.cl/widget/?partido=789663&torneo=558-2014-1&height=4500
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]]
+|resultado   = [[Clásico de colonias|0:2]]''' (0:1)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 5 de enero de 2015, 20:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = [[Roberto Tobar]]
+|asistencia  = 2.936
+|goleslocal  = 
+|golesvisita = {{gol|22}} [[Javier Elizondo|Elizondo]] <br> {{gol|61}} [[Bryan Carrasco|Carrasco]]
+|reporte     = http://www.cdf.cl/widget/?partido=789664&torneo=558-2014-1&height=4500
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = 3:0''' (1:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 7 de enero de 2015, 16:00
+|estadio     = [[Estadio La Madriguera|Luis Becerra]]
+|ciudad      = [[Calama]]
+|refe        = Carlos Rumiano
+|asistencia  = 3.875
+|goleslocal  = [[Ignacio Herrera|Herrera]] {{gol|9}} <br> [[Álvaro López Ojeda|López]] {{gol|73}} <br> [[Jair Reinoso|Reinoso]] {{gol|84}}
+|golesvisita = 
+|reporte     = http://www.cdf.cl/widgets/?partido=789667&torneo=558-2014-1&height=4500
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20x20px]]
+|resultado   = 0:2''' (0:0)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 7 de enero de 2015, 20:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 1.524
+|goleslocal  = 
+|golesvisita = {{gol|82}} [[Franz Schultz|Schultz]] <br> {{gol|90}} [[Gastón Cellerino|Cellerino]]
+|reporte     = http://www.cdf.cl/widget/?partido=789665&torneo=558-2014-1&height=4500
+}}
+
+=== Fecha 2 ===
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]]
+|resultado   = 1:2''' (0:2)
+|visita      = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 9 de enero de 2015, 18:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = Rafael Troncoso
+|asistencia  = 2.003
+|goleslocal  = [[Nicolás Núñez|Núñez]] {{gol|57}}
+|golesvisita = {{gol|21}} [[Hans Salinas|Salinas]] <br> {{gol|44|pen.}} [[Gabriel Vargas (futbolista)|Vargas]]
+|reporte     = http://anfp.cl/noticia/22885/universidad-de-concepcion-se-impone-a-domicilio-frente-a-huachipato
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:600px Verde Rosso Bianco Verde.png|20px]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 9 de enero de 2015, 21:00
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|refe        = [[Piero Maza]]
+|asistencia  = 1.594
+|goleslocal  = [[Alejandro Delfino|Delfino]] {{gol|86|a.g.}} 
+|golesvisita = {{gol|31}} [[Rubén Farfán|Farfán]]
+|reporte     = http://anfp.cl/noticia/22888/audax-italiano-rescato-un-punto-como-local-ante-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 3:0''' (1:0)
+|visita      = [[Archivo:Flag blue HEX-99CBFF.svg|18px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 10 de enero de 2015, 18:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 18.569
+|goleslocal  = [[Leandro Benegas|Benegas]] {{gol|14}} <br> [[Enzo Gutiérrez|Gutiérrez]] {{gol|64||83}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/22892/la-u-vence-con-claridad-a-ohiggins-en-su-debut-como-local
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 3:0''' (1:0)
+|visita      = [[Archivo:Bfc2013.png|20x20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 10 de enero de 2015, 20:30
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = Angelo Hermosilla
+|asistencia  = 947
+|goleslocal  = [[Jean Paul Pineda|Pineda]] {{gol|45+1}} <br> [[Paulo Rosales|Rosales]] {{gol|69}} <br> [[Ramiro Costa|Costa]] {{gol|88}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/22898/union-la-calera-se-ilusiona-con-la-permanencia-al-golear-a-barnechea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px Blu e Azzurro.svg|20px]]
+|resultado   = 0:0''
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 10 de enero de 2015, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Carlos Rumiano
+|asistencia  = 4.534
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/22902/san-marcos-de-arica-y-nublense-no-se-hicieron-dano-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = 3:2''' (0:0)
+|visita      = [[Archivo:600px Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 11 de enero de 2015, 16:30
+|estadio     = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela]]
+|ciudad      = [[Copiapó]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 4.580
+|goleslocal  = [[Francisco Castro|Castro]] {{gol|46}} <br> [[Martín Gómez (futbolista)|Gómez]] {{gol|57}} <br> [[Manuel Villalobos|Villalobos]] {{gol|90+2}}
+|golesvisita = {{gol|55}} [[Humberto Suazo|Suazo]] <br> {{gol|65}} [[Esteban Paredes|Paredes]]
+|reporte     = http://anfp.cl/noticia/22904/deportes-iquique-vence-agonicamente-a-colo-colo-en-copiapo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 11 de enero de 2015, 17:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna]]
+|refe        = Patricio Blanca
+|asistencia  = 1.061 
+|goleslocal  = 
+|golesvisita = {{gol|81}} [[Sebastián Zúñiga|Zúñiga]]
+|reporte     = http://anfp.cl/noticia/22905/cobresal-se-impone-por-la-minima-diferencia-a-palestino
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado   = 0:0''
+|visita      = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 11 de enero de 2015, 18:45
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 12.141
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/22908/la-uc-no-pudo-ante-union-espanola-en-san-carlos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco.png|20px]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 11 de enero de 2015, 21:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad      = [[Valparaíso]]
+|refe        = Cristián Andaur
+|asistencia  = 7.621
+|goleslocal  = 
+|golesvisita = {{gol|44}}  [[Cristian Gaitán|Gaitán]]
+|reporte     = http://anfp.cl/noticia/22911/cobreloa-es-el-lider-del-campeonato-tras-derrotar-a-santiago-wanderers
+}}
+
+=== Fecha 3 ===
+{{partidos 
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 16 de enero de 2015, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Roberto Tobar]]
+|asistencia  = 602
+|goleslocal  = [[Santiago Barboza|Barboza]] {{gol|49}}
+|golesvisita = {{gol|12||70}} [[Mark González|M. González]] <br> {{gol|63}} [[Erick Pulgar|Pulgar]]
+|reporte     = http://anfp.cl/noticia/22946/universidad-catolica-supera-al-lider-cobreloa-en-el-salvador
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 2:1''' (0:1)
+|visita      = [[Archivo:Flag blue HEX-99CBFF.svg|18px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 17 de enero de 2015, 16:00
+|estadio     = [[Estadio Municipal de Yumbel|Municipal]]
+|ciudad      = [[Yumbel]]
+|refe        = Carlos Rumiano
+|asistencia  = 1.116
+|goleslocal  = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|65|pen.}} <br> [[Diego Guastavino|Guastavino]] {{gol|81|pen.}}
+|golesvisita = {{gol|1}} [[Gastón Lezcano|Lezcano]]
+|reporte     = http://anfp.cl/noticia/22954/universidad-de-concepcion-es-el-unico-lider-tras-victoria-sobre-ohiggins
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco.png|20px]]
+|resultado   = 3:2''' (1:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 17 de enero de 2015, 18:30
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad      = [[Valparaíso]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 14.129 
+|goleslocal  = [[Gastón Cellerino|Cellerino]] {{gol|8}} <br> [[Pablo Tamburrini|Tamburrini]] {{gol|55}} <br> [[Ronnie Fernández|Fernández]] {{gol|76}}
+|golesvisita = {{gol|38}} [[Gonzalo Espinoza|Espinoza]] <br> {{gol|88}} [[Leandro Benegas|Benegas]]
+|reporte     = http://anfp.cl/noticia/22955/santiago-wanderers-impuso-sus-terminos-ante-el-campeon-universidad-de-chile
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]]
+|resultado   = 1:2''' (0:2)
+|visita      = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 17 de enero de 2015, 21:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = Rafael Troncoso
+|asistencia  = 1.778
+|goleslocal  = [[Juan Carlos Ferreyra|Ferreyra]] {{gol|75}}
+|golesvisita = {{gol|14||33}} [[Leonardo Javier Ramos|Ramos]]
+|reporte     = http://www.anfp.cl/noticia/22963/union-espanola-sigue-sin-ganar-en-santa-laura-tras-caer-ante-san-marcos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 0:3''' (0:2)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 18 de enero de 2015, 16:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Angelo Hermosilla
+|asistencia  = 2.662
+|goleslocal  = 
+|golesvisita = {{gol|13||36||90+3}} [[Diego Chaves (futbolista)|Chaves]]
+|reporte     = http://anfp.cl/noticia/22969/palestino-se-hace-fuerte-de-visita-y-derrota-a-nublense
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Arancione e Bianco.svg|20px]]
+|resultado   = 4:2''' (4:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 18 de enero de 2015, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Piero Maza]]
+|asistencia  = 346
+|goleslocal  = [[Matías Donoso|Donoso]] {{gol|5}} <br> [[Johan Fuentes|Fuentes]] {{gol|14}} <br> [[Francisco Sánchez (futbolista)|Sánchez]] {{gol|30}} <br> [[Ever Cantero|Cantero]] {{gol|35|pen.}}
+|golesvisita = {{gol|53}} [[Manuel Villalobos|Villalobos]] <br> {{gol|63}} [[Cristian Bogado|Bogado]]
+|reporte     = http://anfp.cl/noticia/22970/cobresal-accede-a-la-parte-alta-de-la-tabla-tras-golear-a-iquique-en-el-salvador
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 3:4''' (2:2)
+|visita      = [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 18 de enero de 2015, 18:00
+|estadio     = [[Estadio Municipal de Mejillones|Municipal]]
+|ciudad      = [[Mejillones]]
+|refe        = Cristián Andaur
+|asistencia  = 1.300
+|goleslocal  = [[Gonzalo Malán|Malán]] {{gol|9}} <br> [[Diego Ferreira|Ferreira]] {{gol|32}} <br> [[Alejandro Delfino|Delfino]] {{gol|90+2}}
+|golesvisita = {{gol|39||44||66}} [[Jean Paul Pineda|Pineda]] <br> {{gol|70|pen.}} [[Patricio Vidal|Vidal]] 
+|reporte     = http://anfp.cl/noticia/22973/union-la-calera-logro-vencer-a-antofagasta-de-la-mano-de-jean-paul-pineda
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|20px]]
+|resultado   = 2:2''' (1:2)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 18 de enero de 2015, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 18.142
+|goleslocal  = [[Emiliano Vecchio|Vecchio]] {{gol|19}} <br> [[Esteban Paredes|Paredes]] {{gol|81}}
+|golesvisita = {{gol|23}} [[Juan Ignacio Duma|Duma]] <br> {{gol|24}} [[Ángelo Sagal|Sagal]]
+|reporte     = http://anfp.cl/noticia/22974/colo-colo-y-huachipato-aun-no-saben-de-victorias-en-el-clausura
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20x20px]]
+|resultado   = 0:0''
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 19 de enero de 2015, 21:15
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 1.108
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/22989/barnechea-y-audax-italiano-no-se-hicieron-dano-en-la-precordillera
+}}
+
+=== Fecha 4 ===
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 30 de enero de 2015, 18:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = Patricio Blanca
+|asistencia  = 1.438
+|goleslocal  = [[Juan Ignacio Duma|Duma]] {{gol|44}} <br> [[Andrés Vilches|Vilches]] {{gol|53}}
+|golesvisita = {{gol|81|pen.}} [[Ever Cantero|Cantero]]
+|reporte     = http://anfp.cl/noticia/23064/huachipato-logro-su-primer-triunfo-en-el-torneo-tras-vencer-a-cobresal
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = 2:1''' (1:1)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 30 de enero de 2015, 21:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Angelo Hermosilla
+|asistencia  = Sin 
+|goleslocal  = [[Cristián Bogado|Bogado]] {{gol|41||74}}
+|golesvisita = {{gol|39}} [[Marco Medel|Medel]]
+|reporte     = http://anfp.cl/noticia/23065/deportes-iquique-se-hace-fuerte-de-local-con-victoria-ante-santiago-wanderers
+|suceso      = Partido jugado sin público debido a una sanción impuesta a Deportes Iquique por el tribunal de la ANFP.<ref>{{cita web|url=http://www.cooperativa.cl/noticias/deportes/futbol/anfp/anfp-ratifico-la-sancion-contra-deportes-iquique-por-insultos-racistas/2015-01-16/202533.html|título=ANFP ratificó sanción contra Deportes Iquique por insultos racistas|fechaacceso=16 de enero de 2015|obra=cooperativa.cl}}</ref>
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 2:0''' (0:0)
+|visita      = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 31 de enero de 2015, 16:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 1.363 
+|goleslocal  = [[Patricio Vidal|Vidal]] {{gol|67}} <br> [[Ramiro Costa|Costa]] {{gol|90+3}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23070/union-la-calera-se-mete-en-la-pelea-por-el-campeonato-tras-vencer-a-union-espanola
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 3:2''' (2:2)
+|visita      = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 31 de enero de 2015, 17:00
+|estadio     = [[Estadio Municipal de Yumbel|Municipal]]
+|ciudad      = [[Yumbel]]
+|refe        = Claudio Aranda
+|asistencia  = 1.309
+|goleslocal  = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|1||35}} <br> [[Felipe Reynero|Reynero]] {{gol|80}}
+|golesvisita = {{gol|18}} [[Gustavo Cristaldo|Cristaldo]] <br> {{gol|45+2}} [[Ignacio Herrera|Herrera]]
+|reporte     = http://anfp.cl/noticia/23071/universidad-de-concepcion-derroto-a-cobreloa-y-se-mantiene-como-lider
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 31 de enero de 2015, 18:30
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]]
+|refe        = Rafael Troncoso
+|asistencia  = 14.402
+|goleslocal  = [[Mathías Corujo|Corujo]] {{gol|71}}
+|golesvisita = {{gol|43}} [[Marcos Bolados|Bolados]] <br> {{gol|77}} [[Ronald González Tabilo|González]] <br> {{gol|85}} [[Luis Cabrera|Cabrera]]
+|reporte     = http://www.anfp.cl/noticia/23073/deportes-antofagasta-sorprende-a-la-u-en-nunoa
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:600px Verde Rosso Bianco Verde.png|20px]]
+|resultado   = [[Clásico de colonias|1:2]]''' (1:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 31 de enero de 2015, 21:00
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 2.020
+|goleslocal  = [[Diego Valdés Contreras|Valdés]] {{gol|19}}
+|golesvisita = {{gol|73||85}} [[Marcos Riquelme|Riquelme]]
+|reporte     = http://www.anfp.cl/noticia/23077/palestino-dio-vuelta-el-marcador-y-vencio-a-audax-italiano
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px_Blu_e_Azzurro.png|20px]]
+|resultado   = 0:0''
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 31 de enero de 2015, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Cristián Andaur
+|asistencia  = 4.646
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23079/san-marcos-y-barnechea-no-se-hicieron-dano-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 0:2''' (0:0)
+|visita      = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 1 de febrero de 2015, 16:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 8.739
+|goleslocal  = 
+|golesvisita = {{gol|57}} [[Esteban Pavez|E. Pavez]] <br> {{gol|65}} [[Jean Beausejour|Beausejour]]
+|reporte     = http://anfp.cl/noticia/23084/colo-colo-vuelve-al-triunfo-a-costa-de-ohiggins
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado   = 2:1''' (0:1)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 1 de febrero de 2015, 18:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = Carlos Ulloa
+|asistencia  = 12.672
+|goleslocal  = [[Luis Pavez|L. Pavez]] {{gol|74|a.g.}} <br> [[Gonzalo Godoy|Godoy]] {{gol|82|a.g.}}
+|golesvisita = {{gol|31}} [[Gabriel Rodríguez|Rodríguez]]
+|reporte     = http://anfp.cl/noticia/23088/universidad-catolica-es-sublider-tras-vencer-a-nublense
+}}
+
+=== Fecha 5 ===
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 2:3''' (0:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 3 de febrero de 2015, 19:30
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 12.814
+|goleslocal  = [[Gustavo Canales|Canales]] {{gol|51|pen.}} <br> [[Leandro Benegas|Benegas]] {{gol|64}}
+|golesvisita = {{gol|63}} [[Martin Gómez|Gómez]] <br> {{gol|76}} [[Cristian Bogado|Bogado]] <br> {{gol|90+2}} [[Francisco Castro|Castro]]
+|reporte     = http://www.anfp.cl/noticia/23102/deportes-iquique-sigue-en-racha-y-vence-a-la-u-en-el-nacional
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20px]]
+|resultado   = 1:2''' (1:2)
+|visita      = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 3 de febrero de 2015, 22:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = Carlos Ulloa
+|asistencia  = 652
+|goleslocal  = [[Moises Vásquez|Vásquez]] {{gol|30|pen.}}
+|golesvisita = {{gol|17}} [[Sebastián Roco|Roco]] <br> {{gol|22}} [[Pedro Muñoz Zúñiga|Muñoz]]
+|reporte     = http://www.anfp.cl/noticia/23103/universidad-de-concepcion-se-afianza-en-la-punta-tras-victoria-sobre-barnechea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Arancione e Bianco.svg|20px]]
+|resultado   = 3:1''' (0:0)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 4 de febrero de 2015, 16:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Carlos Rumiano
+|asistencia  = 226
+|goleslocal  = [[Ever Cantero|Cantero]] {{gol|67||86}} <br> [[Sebastian Zúñiga|Zúñiga]] {{gol|82|pen.}}
+|golesvisita = {{gol|47}} [[Mauro Olivi|Olivi]]
+|reporte     = http://anfp.cl/noticia/23111/cobresal-se-impone-a-audax-italiano-y-lo-complica-con-el-descenso
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 0:2''' (0:2)
+|visita      = [[Archivo:600px_Blu_e_Azzurro.png|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 4 de febrero de 2015, 17:00
+|estadio     = [[Estadio Municipal de Mejillones|Municipal]]
+|ciudad      = [[Mejillones]]
+|refe        = [[Piero Maza]]
+|asistencia  = 915
+|goleslocal  = 
+|golesvisita = {{gol|19}} [[Pablo González (futbolista chileno)|González]] <br> {{gol|28}} [[Sebastián Rivera|Rivera]]
+|reporte     = http://anfp.cl/noticia/23112/san-marcos-vencio-como-forastero-a-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 4 de febrero de 2015, 18:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 7.531
+|goleslocal  = [[Milovan Mirosevic|Mirosevic]] {{gol|51|pen.}}
+|golesvisita = {{gol|44}} [[Juan Delgado Baeza|Delgado]] <br> {{gol|60}} [[Claudio Baeza|Baeza]] <br> {{gol|73}} [[Esteban Pavez|E. Pavez]]
+|reporte     = http://anfp.cl/noticia/23113/colo-colo-sigue-en-racha-ahora-derroto-como-visita-a-union-espanola
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco.png|20px]]
+|resultado   = 2:0''' (1:0) 
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 4 de febrero de 2015, 20:30
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad      = [[Valparaíso]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 12.117
+|goleslocal  = [[Jorge Luna|J. Luna]] {{gol|31}} <br> [[Marco Medel|Medel]] {{gol|62}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23114/santiago-wanderers-puso-fin-al-invicto-de-la-uc-en-el-puerto
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = 0:0''
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 5 de febrero de 2015, 16:00
+|estadio     = [[Estadio Luis Becerra Constanzo|Luis Becerra]]
+|ciudad      = [[Calama]]
+|refe        = Rafael Troncoso
+|asistencia  = 1.284
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23118/cobreloa-y-ohiggins-reparten-puntos-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 5 de febrero de 2015, 20:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Cristián Andaur
+|asistencia  = 2.545
+|goleslocal  = [[Gabriel Rodríguez|Rodríguez]] {{gol|75}}
+|golesvisita = {{gol|18}} [[Paulo Rosales|Rosales]] <br> {{gol|57|pen.}} [[Jean Paul Pineda|Pineda]]
+|reporte     = http://anfp.cl/noticia/23120/union-la-calera-es-el-nuevo-escolta-y-complica-aun-mas-a-nublense
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 25 de marzo de 2015, 17:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna]]
+|refe        = Claudio Aranda
+|asistencia  = 478
+|goleslocal  = [[Jorge Guajardo|Guajardo]] {{gol|72}} 
+|golesvisita = {{gol|8}} [[Carlos Espinosa|Espinosa]]
+|reporte     = http://anfp.cl/noticia/23569/palestino-y-huachipato-repartieron-unidades-en-la-cisterna
+}}
+
+=== Fecha 6 ===
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 7 de febrero de 2015, 15:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = Carlos Rumiano
+|asistencia  = 5.294
+|goleslocal  = [[Andrés Vilches|Vilches]] {{gol|37}} <br> [[Nicolás Crovetto|Crovetto]] {{gol|54}} 
+|golesvisita = {{gol|45+1}} [[Leandro Benegas|Benegas]] <br> {{gol|61}}  [[Gustavo Canales|Canales]]
+|reporte     = http://anfp.cl/noticia/23134/huachipato-y-la-u-igualaron-en-un-vibrante-compromiso
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|20px]]
+|resultado   = 4:1''' (3:1)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 7 de febrero de 2015, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = [[Piero Maza]]
+|asistencia  = 12.557
+|goleslocal  = [[Esteban Paredes|Paredes]] {{gol|6}} <br> [[Humberto Suazo|Suazo]] {{gol|32}} <br> [[Juan Delgado Baeza|Delgado]] {{gol|38}} <br> [[Felipe Flores Chandía|Flores]] {{gol|80}}
+|golesvisita = {{gol|44}} [[John Santander|Santander]]
+|reporte     = http://anfp.cl/noticia/23137/colo-colo-logro-su-tercer-triunfo-seguido-a-costa-de-barnechea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:600px Verde Rosso Bianco Verde.png|20px]]
+|resultado   = 2:1''' (0:1)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 7 de febrero de 2015, 21:00
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|refe        = Carlos Ulloa
+|asistencia  = 2.093
+|goleslocal  = [[Mauro Olivi|Olivi]] {{gol|46}} <br> [[Sebastián Pol|Pol]] {{gol|60|pen.}}
+|golesvisita = {{gol|45+1}} [[Gastón Cellerino|Cellerino]]
+|reporte     = http://anfp.cl/noticia/23143/audax-italiano-consigue-importante-victoria-frente-a-santiago-wanderers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px_Blu_e_Azzurro.png|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 7 de febrero de 2015, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Claudio Aranda
+|asistencia  = 4.984
+|goleslocal  = [[Gustavo Oberman|Oberman]] {{gol|75}}
+|golesvisita = {{gol|90+7}} [[Matías Donoso|Donoso]]
+|reporte     = http://anfp.cl/noticia/23144/cobresal-rescata-empate-en-la-agonia-frente-a-san-marcos-de-arica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 8 de febrero de 2015, 16:00
+|estadio     = [[Estadio Municipal de Yumbel|Municipal]]
+|ciudad      = [[Yumbel]]
+|refe        = Patricio Blanca
+|asistencia  = 1.755
+|goleslocal  = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|89}}
+|golesvisita = {{gol|22}} [[Nicolás Berardo|Berardo]] <br> {{gol|80}} [[Carlos Salom|Salom]]
+|reporte     = http://anfp.cl/noticia/23148/union-espanola-acabo-con-el-invicto-de-universidad-de-concepcion-a-domicilio
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 8 de febrero de 2015, 17:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = [[Claudio Puga]]
+|asistencia  = Sin
+|goleslocal  = [[Cristian Bogado|Bogado]] {{gol|77}}
+|golesvisita = {{gol|23}} [[Marcos Bolados|Bolados]] <br> {{gol|72}} [[Rodrigo Riquelme|Riquelme]]
+|reporte     = http://anfp.cl/noticia/23149/deportes-antofgasta-consigue-un-vital-triunfo-a-frente-a-deportes-iquique
+|suceso      = Partido jugado sin público debido a una sanción impuesta a Deportes Iquique por el tribunal de la ANFP.<ref>{{cita web|url=http://www.cooperativa.cl/noticias/deportes/futbol/anfp/anfp-ratifico-la-sancion-contra-deportes-iquique-por-insultos-racistas/2015-01-16/202533.html|título=ANFP ratificó sanción contra Deportes Iquique por insultos racistas|fechaacceso=16 de enero de 2015|obra=cooperativa.cl}}</ref>
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 0:0''
+|visita      = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 8 de febrero de 2015, 18:15
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 1.935
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23152/union-la-calera-no-pudo-acceder-a-la-cima-e-igualo-con-cobreloa
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado   = 3:2''' (1:1)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 8 de febrero de 2015, 20:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = Angelo Hermosilla
+|asistencia  = 9.295
+|goleslocal  = [[Álvaro Ramos|Ramos]] {{gol|40}} <br> [[José Luis Muñoz Muñoz|Muñoz]] {{gol|46}} <br> [[Darío Botinelli|Botinelli]] {{gol|76|pen.}}
+|golesvisita = {{gol|19}} [[Leonardo Valencia (futbolista)|Valencia]] <br> {{gol|82}} [[Marcelo Morales|Morales]]
+|reporte     = http://www.anfp.cl/noticia/23154/la-uc-dio-vuelta-el-marcador-y-vencio-a-palestino
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 9 de febrero de 2015, 20:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 6.256
+|goleslocal  = [[Albert Acevedo|Acevedo]] {{gol|86}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23161/ohiggins-recupero-la-senda-ganadora-tras-agonica-victoria-a-nublense
+}}
+
+=== Fecha 7 ===
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]] 
+|fecha       = 13 de febrero de 2015, 18:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = Angelo Hermosilla
+|asistencia  = 479
+|goleslocal  = [[Francisco Levipán|Levipán]] {{gol|35}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23190/barnechea-sumo-su-primer-triunfo-en-el-clausura-tras-vencer-a-deportes-iquique
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 1:2''' (1:1)
+|visita      = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 13 de febrero de 2015, 21:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]]
+|refe        = Carlos Ulloa
+|asistencia  = 12.984 
+|goleslocal  = [[Fabián Carmona|Carmona]] {{gol|14}}
+|golesvisita = {{gol|31}} [[Gonzalo Abán|Abán]] <br> {{gol|84}} [[Juan Carlos Ferreyra|Ferreyra]]
+|reporte     = http://anfp.cl/noticia/23191/la-u-no-levanta-cabeza-y-ahora-cae-como-local-frente-a-union-espanola
+|
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 14 de febrero de 2015, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 10.253
+|goleslocal  = [[Francisco Alarcón (futbolista)|Alarcón]] {{gol|50}}
+|golesvisita = {{gol|24}} [[Jaime Valdés|Valdés]] <br> {{gol|85}} [[Felipe Flores Chandía|Flores]]
+|reporte     = http://anfp.cl/noticia/23199/colo-colo-suma-nuevo-triunfo-tras-vencer-como-visita-a-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 2:0''' (0:0)
+|visita      = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 14 de febrero de 2015, 18:30
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = Carlos Rumiano
+|asistencia  = 2.083
+|goleslocal  = [[Michael Silva|Silva]] {{gol|62||90+8}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23200/union-la-calera-derrota-a-u-de-concepcion-y-es-el-nuevo-lider-del-clausura
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = [[Clásicos de fútbol de Chile#Otros clásicos interrumpidos|1:3]]''' (1:2)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 15 de febrero de 2015, 16:00
+|estadio     = [[Estadio Luis Becerra Constanzo|Luis Becerra]]
+|ciudad      = [[Calama]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 1.285
+|goleslocal  = [[Santiago Barboza|Barboza]] {{gol|37}}
+|golesvisita = {{gol|6||80}} [[Ever Cantero|Cantero]] <br> {{gol|38}} [[Johan Fuentes|Fuentes]]
+|reporte     = http://anfp.cl/noticia/23211/cobresal-escala-en-la-tabla-tras-vencer-a-cobreloa-en-el-clasico-minero
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 15 de febrero de 2015, 18:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = [[Piero Maza]]
+|asistencia  = 2.752 
+|goleslocal  = [[Damián Salvatierra|Salvatierra]] {{gol|75}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23214/nublense-consigue-un-vital-triunfo-ante-audax-italiano-en-chillan
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 15 de febrero de 2015, 18:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 8.187
+|goleslocal  = [[Pablo Calandria|Calandria]] {{gol|45+1}}
+|golesvisita = {{gol|62|pen.}} [[Darío Bottinelli|Bottinelli]]
+|reporte     = http://anfp.cl/noticia/23216/la-uc-solo-igualo-ante-ohiggins-y-pierde-opcion-de-alcanzar-a-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 0:4''' (0:2)
+|visita      = [[Archivo:600px_Blu_e_Azzurro.png|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 15 de febrero de 2015, 18:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna]]
+|refe        = Patricio Blanca
+|asistencia  = 1.205
+|goleslocal  = 
+|golesvisita = {{gol|7}} [[Leonardo Ramos|Ramos]] <br> {{gol|29}} [[Augusto Barrios|Barrios]] <br> {{gol|65||76}} [[Renato González de la Hoz|González]]
+|reporte     = http://anfp.cl/noticia/23215/san-marcos-golea-a-palestino-y-acecha-al-lider
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco.png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 15 de febrero de 2015, 21:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad      = [[Valparaíso]]
+|refe        = Rafael Troncoso
+|asistencia  = 5.961
+|goleslocal  = 
+|golesvisita = {{gol|76}} [[Héctor Mancilla|Mancilla]]
+|reporte     = http://anfp.cl/noticia/23218/huachipato-sorprende-de-visita-a-santiago-wanderers-en-el-cierre-de-la-fecha
+}}
+
+=== Fecha 8 ===
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20px]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 20 de febrero de 2015, 21:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 767
+|goleslocal  = [[Daniel González|D. González]] {{gol|90}}
+|golesvisita = {{gol|21}} [[Sebastian Varas|Varas]] <br> {{gol|76}} [[Tomas Lanzini|Lanzini]] <br> {{gol|90+5}} [[Gabriel Rodríguez|Rodríguez]]
+|reporte     = http://anfp.cl/noticia/23263/nublense-se-impuso-a-barnechea-en-duelo-de-necesitados
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px_Blu_e_Azzurro.png|20px]]
+|resultado   = 3:3''' (2:1)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 21 de febrero de 2015, 16:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 7.851
+|goleslocal  = [[Pablo González (futbolista chileno)|P. González]] {{gol|1}} <br> [[Kevin Harbottle|Harbottle]] {{gol|13}} <br> [[Nicolás Medina Ríos|Medina]] {{gol|78}}
+|golesvisita = {{gol|36}} [[José Luis Muñoz Muñoz|Muñoz]] <br> {{gol|83}} [[David Llanos|Llanos]] <br> {{gol|90+4}} [[Roberto Gutiérrez|Gutiérrez]]
+|reporte     = http://anfp.cl/noticia/23266/la-uc-igualo-en-el-cierre-impidiendo-el-festejo-de-san-marcos-de-arica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]]
+|resultado   = 2:0''' (0:0)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 21 de febrero de 2015, 18:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 1.037
+|goleslocal  = [[Leandro Delgado|Delgado]] {{gol|50}} <br> [[Leandro Ezquerra|Ezquerra]] {{gol|88}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23269/huachipato-obtuvo-un-importante-triunfo-ante-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]] 
+|resultado   = 1:2''' (1:0)
+|visita      = [[Archivo:Flag blue HEX-99CBFF.svg|18px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 21 de febrero de 2015, 21:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = Cristián Andaur
+|asistencia  = 2.552
+|goleslocal  = [[Gonzalo Abán|Abán]] {{gol|11}}
+|golesvisita = {{gol|50||54|pen.}} [[Pablo Calandria|Calandria]]
+|reporte     = http://anfp.cl/noticia/23274/ohiggins-reacciono-a-tiempo-y-derroto-a-union-espanola
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 22 de febrero de 2015, 16:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = Claudio Aranda
+|asistencia  = 4.848
+|goleslocal  = [[Marcelo Aguirre|Aguirre]] {{gol|81}}
+|golesvisita = {{gol|38}} [[Fabián Carmona|Carmona]] <br> {{gol|72}} [[Guzmán Pereira|Pereira]]
+|reporte     = http://anfp.cl/noticia/23282/la-u-regreso-al-triunfo-venciendo-a-universidad-de-concepcion
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Arancione e Bianco.svg|20px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 22 de febrero de 2015, 17:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Patricio Blanca
+|asistencia  = 432
+|goleslocal  = [[Víctor Sarabia|Sarabia]] {{gol|78|pen.}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23283/cobresal-no-da-tregua-por-la-cima-con-triunfo-ante-santiago-wanderers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 22 de febrero de 2015, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = [[Roberto Tobar]]
+|asistencia  = 13.052
+|goleslocal  = [[Jaime Valdés|Valdés]] {{gol|75}}
+|golesvisita = {{gol|78}} [[Renato Ramos|Ramos]]
+|reporte     = http://anfp.cl/noticia/23284/colo-colo-rescato-una-igualdad-ante-palestino-con-9-hombres
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = 2:1''' (0:0)
+|visita      = [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 22 de febrero de 2015, 21:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Rafael Troncoso
+|asistencia  = 2.494
+|goleslocal  = [[Cesar Pinares|Pinares]] {{gol|51}} <br> [[Cristian Bogado|Bogado]] {{gol|82}}
+|golesvisita = {{gol|73|pen.}} [[Paulo Rosales|Rosales]]
+|reporte     = http://anfp.cl/noticia/23288/deportes-iquique-vencio-a-union-la-calera-y-lo-bajo-del-liderato
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] 
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 22 de febrero de 2015, 21:00
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 2.717
+|goleslocal  = [[Nelson Saavedra|Saavedra]] {{gol|58}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23287/audax-italiano-consigue-un-vital-triunfo-ante-cobreloa
+}}
+
+=== Fecha 9 ===
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco.png|20px]]
+|resultado   = 0:0''
+|visita      = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 27 de febrero de 2015, 18:30
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 1.892
+|goleslocal  =
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23319/santiago-wanderers-y-universidad-de-concepcion-igualaron-sin-goles
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 3:1''' (0:0)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 27 de febrero de 2015, 21:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = Claudio Aranda
+|asistencia  = 5.978
+|goleslocal  = [[Albert Acevedo|Acevedo]] {{gol|50}} <br> [[Pablo Calandria|Calandria]] {{gol|59||63}}
+|golesvisita = {{gol|84|pen.}} [[David Escalante|Escalante]]
+|reporte     = http://anfp.cl/noticia/23321/ohiggins-sigue-con-el-repunte-tras-vencer-a-barnechea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado   = 2:4''' (1:1)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 28 de febrero de 2015, 19:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = Carlos Ulloa
+|asistencia  = 12.616
+|goleslocal  = [[Cristián Álvarez Valenzuela|Álvarez]] {{gol|45+3}} <br> [[Roberto Gutiérrez|Gutiérrez]] {{gol|89}}
+|golesvisita = {{gol|33||87||90+1}} [[Matías Donoso|Donoso]] <br> {{gol|66}} [[Iván Sepúlveda|Sepúlveda]]
+|reporte     = http://anfp.cl/noticia/23327/cobresal-da-el-golpe-y-mantiene-la-punta-venciendo-a-universidad-catolica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 2:2''' (2:0)
+|visita      = [[Archivo:600px_Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 1 de marzo de 2015, 15:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 1.255
+|goleslocal  = [[Mathías Vidangossy|Vidangossy]] {{gol|10}} <br> [[Paulo Díaz|Díaz]] {{gol|36}}
+|golesvisita = {{gol|52}} [[Manuel Villalobos|Villalobos]] <br> {{gol|85}} [[Martín Gómez (futbolista)|Gómez]]
+|reporte     = http://anfp.cl/noticia/23336/deportes-iquique-rescato-un-empate-sobre-la-hora-ante-palestino
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px_Blu_e_Azzurro.png|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 1 de marzo de 2015, 16:00
+|estadio     = [[Estadio Luis Becerra Constanzo|Luis Becerra]]
+|ciudad      = [[Calama]] 
+|refe        = [[Enrique Osses]]
+|asistencia  = 2.385
+|goleslocal  = [[Gustavo Cristaldo|Cristaldo]] {{gol|90+2}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23337/cobreloa-le-quita-el-invicto-a-san-marcos-y-suena-con-el-despegue
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 1 de marzo de 2015, 17:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 7.536
+|goleslocal  = 
+|golesvisita = {{gol|82}} [[Esteban Paredes|Paredes]]
+|reporte     = http://anfp.cl/noticia/23338/colo-colo-vencio-en-la-agonia-a-nublense-y-acecha-al-puntero
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 1:2''' (1:2)
+|visita      = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 1 de marzo de 2015, 18:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Piero Maza]]
+|asistencia  = 1.920
+|goleslocal  = [[Marcos Aguirre|Aguirre]] {{gol|44}}
+|golesvisita = {{gol|9||22}} [[Juan Carlos Ferreyra|Ferreyra]]
+|reporte     = http://anfp.cl/noticia/23341/union-espanola-consiguio-un-valioso-triunfo-ante-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 1 de marzo de 2015, 20:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 1.983
+|goleslocal  = 
+|golesvisita = {{gol|12}} [[Andrés Vilches|Vilches]]
+|reporte     = http://anfp.cl/noticia/23342/huachipato-sigue-en-alza-tras-victoria-sobre-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 2:3''' (0:1)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 2 de marzo de 2015, 20:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 9.150
+|goleslocal  = [[Leandro Benegas|Benegas]] {{gol|76}} <br> [[Sebastián Ubilla|Ubilla]] {{gol|90+2}}
+|golesvisita = {{gol|8}} [[Juan Cornejo|Cornejo]] <br> {{gol|54|pen.}} [[Bryan Carrasco|Carrasco]] <br> {{gol|71}} [[Diego Valdés Contreras|Valdés]]
+|reporte     = http://anfp.cl/noticia/23349/audax-italiano-consigue-importante-victoria-ante-la-u
+}}
+
+=== Fecha 10 ===
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]]
+|resultado   = 2:2''' (0:1)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 6 de marzo de 2015, 18:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = Claudio Aranda
+|asistencia  = 2.301
+|goleslocal  = [[Pablo Galdames Millán|Galdames]] {{gol|65}} <br> [[Diego Scotti|Scotti]] {{gol|84}}
+|golesvisita = {{gol|10|pen.}} [[Jorge Luna|Luna]] <br> {{gol|49}} [[Gaston Cellerino|Cellerino]]
+|reporte     = http://anfp.cl/noticia/23380/union-espanola-repunto-y-rescato-un-empate-ante-santiago-wanderers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20px]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 6 de marzo de 2015, 21:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 1.488
+|goleslocal  = 
+|golesvisita = {{gol|36}} [[Ignacio Herrera|Herrera]]
+|reporte     = http://anfp.cl/noticia/23383/cobreloa-se-aferra-a-la-permanencia-y-complica-a-barnechea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 3:3''' (1:1)
+|visita      = [[Archivo:Flag blue HEX-99CBFF.svg|18px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 7 de marzo de 2015, 17:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna]]
+|refe        = Cristián Andaur
+|asistencia  = 1.898
+|goleslocal  = [[César Fuentes|Fuentes]] {{gol|39|a.g.}} <br> [[Diego Chaves (futbolista)|Chaves]] {{gol|51}} <br> [[Renato Ramos|Ramos]] {{gol|90+3}}
+|golesvisita = {{gol|17}} [[Pablo Calandria|Calandria]] <br> {{gol|63}} [[Braulio Leal|Leal]] <br> {{gol|88}} [[Nicolás Vargas Romero|Vargas]]
+|reporte     = http://anfp.cl/noticia/23386/palestino-y-ohiggins-protagonizan-vibrante-empate-en-la-cisterna
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]]
+|resultado   = 3:5''' (2:2)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 7 de marzo de 2015, 19:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = Angelo Hermosilla
+|asistencia  = 5.278
+|goleslocal  = [[Andrés Vilches|Vilches]] {{gol|8||66}} <br> [[Carlos Espinosa|Espinosa]] {{gol|41}}
+|golesvisita = {{gol|1}} [[Roberto Gutiérrez|Gutiérrez]] <br> {{gol|3||62||67}} [[Michael Ríos|Ríos]] <br> {{gol|78|pen.}} [[Darío Botinelli|Botinelli]]
+|reporte     = http://anfp.cl/noticia/23392/universidad-catolica-goleo-a-huachipato-en-intenso-compromiso
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = 3:2''' (3:2)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 7 de marzo de 2015, 22:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Patricio Blanca
+|asistencia  = 2.682
+|goleslocal  = [[Cristian Oviedo|Oviedo]] {{gol|8}} <br> [[Francisco Castro|Castro]] {{gol|11}} <br> [[Cristian Bogado|Bogado]] {{gol|32}}
+|golesvisita = {{gol|45+18||45+19}} [[Bryan Carrasco|Carrasco]]
+|reporte     = http://anfp.cl/noticia/23397/deportes-iquique-escala-posiciones-con-ajustado-triunfo-ante-audax-italiano
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px_Blu_e_Azzurro.png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 8 de marzo de 2015, 16:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 8.520
+|goleslocal  = 
+|golesvisita = {{gol|47}} [[Maximiliano Rodríguez Maeso|Rodríguez]]
+|reporte     = http://anfp.cl/noticia/23404/universidad-vuelve-al-triunfo-ante-san-marcos-de-arica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Arancione e Bianco.svg|20px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]] 
+|fecha       = 8 de marzo de 2015, 17:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 739
+|goleslocal  = [[Matías Donoso|Donoso]] {{gol|1}}
+|golesvisita = {{gol|86}} [[Juan Manuel Tevez|Tévez]]
+|reporte     = http://anfp.cl/noticia/23405/cobresal-igualo-con-union-la-calera-pero-se-mantiente-como-puntero
+}}
+<hr style="border:1px dotted" />
+{{partidos 
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|20px]]
+|resultado   = 3:0''' (1:0)
+|visita      = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] 
+|fecha       = 8 de marzo de 2015, 18:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = Rafael Troncoso
+|asistencia  = 13.018
+|goleslocal  = [[Esteban Paredes|Paredes]] {{gol|16|pen.}} <br> [[Claudio Baeza|Baeza]] {{gol|49}} <br> [[Juan Delgado Baeza|Delgado]] {{gol|88}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23406/colo-colo-vence-a-universidad-de-concepcion-y-se-acerca-al-lider-cobresal
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 8 de marzo de 2015, 18:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 2.604
+|goleslocal  = 
+|golesvisita = {{gol|53}} [[Luis Cabrera|Cabrera]]
+|reporte     = http://anfp.cl/noticia/23407/deportes-antogagasta-celebro-un-valioso-triunfo-ante-nublense
+}}
+
+=== Fecha 11 ===
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 2:2''' (2:1)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]] 
+|fecha       = 13 de marzo de 2015, 17:30
+|estadio     = [[Estadio Municipal de Yumbel|Municipal]]
+|ciudad      = [[Yumbel]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 957
+|goleslocal  = [[José Huentelaf|Huentelaf]] {{gol|42}} <br> [[Gabriel Vargas (futbolista)|Vargas]] {{gol|45+1|pen.}}
+|golesvisita = {{gol|33||68}} [[Juan Gonzalo Lorca|Lorca]]
+|reporte     = http://anfp.cl/noticia/23451/universidad-de-concepcion-y-nublense-repartieron-puntos-en-yumbel
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]] 
+|fecha       = 13 de marzo de 2015, 20:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 5.941
+|goleslocal  = [[Pablo Calandria|Calandria]] {{gol|47}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23453/ohiggins-logra-meterse-en-la-parte-alta-tras-vencer-a-deportes-iquique
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]] 
+|resultado   = [[Clásico del fútbol chileno|1:2]]''' (1:0)
+|visita      = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]] 
+|fecha       = 14 de marzo de 2015, 16:00 
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 25.832
+|goleslocal  = [[Sebastian Ubilla|Ubilla]] {{gol|17}}
+|golesvisita = {{gol|54||90+3|pen.}} [[Esteban Paredes|Paredes]]
+|reporte     = http://anfp.cl/noticia/23458/colo-colo-se-llevo-el-superclasico-ante-la-u-de-forma-agonica
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]] 
+|fecha       = 15 de marzo de 2015, 17:00
+|estadio     = [[Estadio Luis Becerra Constanzo|Luis Becerra]]
+|ciudad      = [[Calama]]
+|refe        = Cristian Andaur
+|asistencia  = 3.956
+|goleslocal  = [[Santiago Barboza|Barboza]] {{gol|90+3|pen.}}
+|golesvisita = {{gol|27}} [[Milovan Mirosevic|Mirosevic]]
+|reporte     = http://anfp.cl/noticia/23474/cobreloa-y-union-espanola-reparten-puntos-en-calama
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 2:0''' (2:0)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]] 
+|fecha       = 15 de marzo de 2015, 17:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|refe        = Carlos Ulloa
+|asistencia  = 2.000
+|goleslocal  = [[Rodrigo Riquelme|Riquelme]] {{gol|5}} <br> [[Gerson Martínez|Martínez]] {{gol|13}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23475/cobresal-cayo-en-antofagasta-y-no-pudo-recuperar-el-liderato-del-torneo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado   = 5:0''' (3:0)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]] 
+|fecha       = 15 de marzo de 2015, 18:15
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 12.330
+|goleslocal  = [[Michael Ríos|Ríos]] {{gol|18}} <br> [[Erick Pulgar|Pulgar]] {{gol|40||45+1}} <br> [[Mark González|M. González]] {{gol|64}} <br> [[David Llanos|Llanos]] {{gol|86}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23477/la-uc-no-renuncia-a-la-lucha-por-el-titulo-goleando-a-barnechea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:600px Verde Rosso Bianco Verde.png|20px]]
+|resultado   = 2:2''' (1:0)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]] 
+|fecha       = 15 de marzo de 2015, 20:30
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 1.662
+|goleslocal  = [[Sebastián Pol|Pol]] {{gol|34}} <br> [[Bryan Carrasco|Carrasco]] {{gol|65}}
+|golesvisita = {{gol|85}} [[Esteban Eduardo González|E. González]] <br> {{gol|90+3}} [[Héctor Mancilla|Mancilla]]
+|reporte     = http://anfp.cl/noticia/23478/audax-italiano-dejo-escapar-una-victoria-frente-a-huachipato
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 1:4''' (1:2)
+|visita      = [[Archivo:600px_Blu_e_Azzurro.png|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] 
+|fecha       = 28 de marzo de 2015, 15:30
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = Rafael Troncoso
+|asistencia  = 2.197
+|goleslocal  = [[Jean Paul Pineda|Pineda]] {{gol|29}}
+|golesvisita = {{gol|19}} [[Nicolás Medina Ríos|Medina]] <br> {{gol|45||60}} [[Kevin Harbottle|Harbottle]] <br> {{gol|81}} [[Sebastián Rivera|Rivera]]
+|reporte     = http://anfp.cl/noticia/23585/san-marcos-se-impuso-a-union-la-calera-y-se-mete-en-la-pelea-por-el-titulo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco.png|20px]] 
+|resultado   = 0:3''' (0:1)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]] 
+|fecha       = 1 de abril de 2015, 19:30
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad      = [[Valparaíso]]
+|refe        = [[Piero Maza]] 
+|asistencia  = 4.795
+|goleslocal  = 
+|golesvisita = {{gol|1}} [[Jonathan Cantillana|Cantillana]] <br> {{gol|64}} [[Cesar Valenzuela|Valenzuela]] <br> {{gol|73}} [[Diego Chaves|Chaves]]
+|reporte     = http://anfp.cl/noticia/23620/palestino-vuelve-al-triunfo-con-goleada-ante-santiago-wanderers
+}}
+
+=== Fecha 12 ===
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:600px Verde Rosso Bianco Verde.png|20px]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 19 de marzo de 2015, 20:00
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|refe        = Cristián Andaur
+|asistencia  = 7.748
+|goleslocal  = [[Sebastian Pol|Pol]] {{gol|27}}
+|golesvisita = {{gol|38}} [[Roberto Gutiérrez|Gutiérrez]]
+|reporte     = http://anfp.cl/noticia/23521/la-uc-igualo-con-audax-italiano-y-no-pudo-alcanzar-la-cima
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20px]]
+|resultado   = 1:3''' (1:1)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 20 de marzo de 2015, 12:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = Rafael Troncoso
+|asistencia  = 472
+|goleslocal  = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|17}}
+|golesvisita = {{gol|20|pen.}} [[Marcos Aguirre|Aguirre]] <br> {{gol|66}} [[Marcos Bolados|Bolados]] <br>{{gol|81}} [[Gerson Martínez|Martínez]] 
+|reporte     = http://anfp.cl/noticia/23528/deportes-antofagasta-se-sigue-alejando-del-descenso-tras-superar-a-barnechea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]] 
+|fecha       = 21 de marzo de 2015, 15:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 1.687
+|goleslocal  = [[Milovan Mirosevic|Mirosevic]] {{gol|84|pen.}}
+|golesvisita = {{gol|55}} [[Octavio Pozo|Pozo]]
+|reporte     = http://anfp.cl/noticia/23529/union-espanola-logra-empatar-ante-nublense-pero-sigue-sin-ganar-como-local
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] 
+|resultado   = 3:2''' (1:0)
+|visita      = [[Archivo:Flag blue HEX-99CBFF.svg|18px]] [[Club Deportivo O'Higgins|O'Higgins]] 
+|fecha       = 21 de marzo de 2015, 15:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = [[Piero Maza]]
+|asistencia  = 2.334
+|goleslocal  = [[Leonardo Povea|Povea]] {{gol|45+1}} <br> [[Claudio Muñoz|Muñoz]] {{gol|49}} <br> [[Héctor Mancilla|Mancilla]] {{gol|85}}
+|golesvisita =  {{gol|60}} [[Luis Valenzuela Toledo|Valenzuela]] <br> {{gol|83}} [[Pablo Calandria|Calandria]]
+|reporte     = http://anfp.cl/noticia/23530/huachipato-volvio-a-las-alegrias-con-ajustado-triunfo-frente-a-ohiggins
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|20px]]
+|resultado   = 1:4''' (0:2)
+|visita      = [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]] 
+|fecha       = 21 de marzo de 2015, 18:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = Carlos Ulloa
+|asistencia  = 13.881
+|goleslocal  = [[Esteban Paredes|Paredes]] {{gol|53}}
+|golesvisita = {{gol|5||77}} [[Juan Manuel Tévez|Tévez]] <br> {{gol|27}} [[Jean Paul Pineda|Pineda]] <br> {{gol|86|a.g.}} [[Julio Barroso|Barroso]]
+|reporte     = http://anfp.cl/noticia/23532/union-la-calera-sorprende-a-colo-colo-y-entra-en-la-pelea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = 0:0''
+|visita      = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]] 
+|fecha       = 21 de marzo de 2015, 21:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 3.326
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23537/cobreloa-iguala-en-iquique-pero-se-mantiene-en-zona-de-descenso
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px_Blu_e_Azzurro.png|20px]]
+|resultado   = 3:3''' (0:0)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] 
+|fecha       = 21 de marzo de 2015, 21:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = Patricio Blanca
+|asistencia  = 3.815
+|goleslocal  = [[Diego Oyarzún|Oyarzún]] {{gol|47}} <br> [[Pablo González (futbolista chileno)|González]] {{gol|62|pen.}} <br> [[Leonardo Ramos|Ramos]] {{gol|73}}
+|golesvisita = {{gol|49}} [[Mario López|López]] <br> {{gol|71}} [[Gaston Cellerino|Cellerino]] <br> {{gol|90+1}} [[Gonzalo Barriga|Barriga]]
+|reporte     = http://anfp.cl/noticia/23536/san-marcos-de-arica-sigue-sin-ganar-en-casa-tras-empate-ante-wanderers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = 1:3''' (0:2)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 22 de marzo de 2015, 12:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 3.872
+|goleslocal  = [[Jonathan Cantillana|Cantillana]] {{gol|72}}
+|golesvisita = {{gol|12}} [[Guzmán Pereira|Pereira]] <br> {{gol|45+5||65}} [[Gustavo Canales|Canales]]
+|reporte     = http://anfp.cl/noticia/23542/universidad-de-chile-vuelve-al-triunfo-en-el-retorno-de-waldo-ponce
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Arancione e Bianco.svg|20px]]
+|resultado   = 2:1''' (0:1)
+|visita      = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] 
+|fecha       = 22 de marzo de 2015, 15:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 630
+|goleslocal  = [[Rodrigo Ureña|Ureña]] {{gol|87}} <br> [[Victor Hugo Sarabia|Sarabia]] {{gol|90+3|pen.}}
+|golesvisita = {{gol|27}} [[Marcelo Aguirre|Aguirre]]
+|reporte     = http://anfp.cl/noticia/23544/cobresal-vence-a-universidad-de-concepcion-y-retoma-el-liderato
+}}
+
+=== Fecha 13 ===
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|20px]]
+|resultado   = 1:2''' (1:1)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 3 de abril de 2015, 18:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 24.578
+|goleslocal  = [[Emiliano Vecchio|Vecchio]] {{gol|2}}
+|golesvisita = {{gol|38}} [[Federico Martorell|Martorell]] <br> {{gol|49}} [[Matías Donoso|Donoso]]
+|reporte     = http://anfp.cl/noticia/23629/cobresal-vence-a-colo-colo-y-sigue-firme-en-la-punta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 3 de abril de 2015, 20:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = Carlos Ulloa
+|asistencia  = 7.850
+|goleslocal  = [[Juan Gonzalo Lorca|Lorca]] {{gol|45+3||80}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23630/nublense-se-aferra-a-la-permanencia-luego-de-vencer-a-deportes-iquique
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 1:2''' (0:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 4 de abril de 2015, 15:30
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 2.522
+|goleslocal  = [[Rubén Farfán|Farfán]] {{gol|78}}
+|golesvisita = {{gol|59}} [[Marcelo Morales|Morales]] <br> {{gol|74}} [[Paulo Díaz|Díaz]]
+|reporte     = http://anfp.cl/noticia/23635/palestino-consiguio-un-valioso-triunfo-ante-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 4 de abril de 2015, 15:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = Carlos Rumiano
+|asistencia  = 7.893
+|goleslocal  = [[Sebastián Pinto|Pinto]] {{gol|28}}
+|golesvisita = {{gol|46}} [[Mauricio Prieto|Prieto]]
+|reporte     = http://anfp.cl/noticia/23634/ohiggins-y-santiago-wanderers-fueron-fuerzas-parejas-en-rancagua
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 2:2''' (1:0)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]] 
+|fecha       = 4 de abril de 2015, 18:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 1.973
+|goleslocal  = [[Tomás Charles|Charles]] {{gol|17}} <br> [[Jean Paul Pineda|Pineda]] {{gol|90+1}}
+|golesvisita = {{gol|55}} [[Sebastian Pol|Pol]] <br> {{gol|90+5}} [[Juan Cornejo|Cornejo]]
+|reporte     = http://anfp.cl/noticia/23636/audax-italiano-logra-agonico-empate-en-su-visita-a-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]]
+|resultado   = 2:1''' (0:1)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]] [[Archivo:Red_Arrow_Down.svg|12 px]]
+|fecha       = 4 de abril de 2015, 20:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = Angelo Hermosilla
+|asistencia  = 1.731
+|goleslocal  = [[Jorge Ampuero|Ampuero]] {{gol|48}} <br> [[Sergio López (futbolista)|López]] {{gol|64}}
+|golesvisita = {{gol|35}} [[Mauricio Yévenes|Yévenes]]
+|reporte     = http://anfp.cl/noticia/23637/union-espanola-vuelve-al-triunfo-y-barnechea-desciende-a
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado   = [[Clásico Universitario|2:4]]''' (0:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 5 de abril de 2015, 12:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Roberto Tobar]]
+|asistencia  = 11.046
+|goleslocal  = [[Michael Ríos|Ríos]] {{gol|54||83}}
+|golesvisita = {{gol|33||58||77}} [[Gustavo Canales|Canales]] <br>{{gol|63}} [[Sebastián Ubilla|Ubilla]]
+|reporte     = http://anfp.cl/noticia/23646/la-u-se-lleva-el-clasico-universitario-con-goleada-ante-la-uc
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 3:2''' (1:0)
+|visita      = [[Archivo:600px_Blu_e_Azzurro.png|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 5 de abril de 2015, 16:00
+|estadio     = [[Estadio Municipal de Yumbel|Municipal]]
+|ciudad      = [[Yumbel]]
+|refe        = Claudio Aranda
+|asistencia  = 746
+|goleslocal  = [[José Huentelaf|Huentelaf]] {{gol|41}} <br> [[Diego Churín|Churín]] {{gol|78}} <br> [[Michael Lepe|Lepe]] {{gol|90+3}}
+|golesvisita = {{gol|83}} [[Leonardo Javier Ramos|Ramos]] <br> {{gol|90+2}} [[Kevin Harbottle|Harbottle]]
+|reporte     = http://anfp.cl/noticia/23648/universidad-de-concepcion-vencio-a-san-marcos-de-arica-en-un-emocionante-final
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = 6:0''' (1:0)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 5 de abril de 2015, 16:00
+|estadio     = [[Estadio Luis Becerra Constanzo|Luis Becerra]]
+|ciudad      = [[Calama]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 2.382
+|goleslocal  = [[Rodolfo González Aránguiz|González]] {{gol|29}} <br> [[Ignacio Herrera|Herrera]] {{gol|68}} <br> [[Diego Silva|Silva]] {{gol|72|pen.}} <br> [[Santiago Barboza|Barboza]] {{gol|78}} <br> [[Álvaro López|López]] {{gol|80}} <br> [[Gustavo Cristaldo|Cristaldo]] {{gol|88}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23647/cobreloa-no-se-rinde-en-su-lucha-por-la-permanencia-y-golea-a-huachipato
+}}
+
+=== Fecha 14 ===
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado   = 4:2''' (3:2)
+|visita      = [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 10 de abril de 2015, 20:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 7.635
+|goleslocal  = [[Roberto Gutiérrez|Gutiérrez]] {{gol|1}} <br> [[José Luis Muñoz Muñoz|J. L. Muñoz]] {{gol|20}} <br> [[Diego Rojas Orellana|Rojas]] {{gol|24}} <br> [[Tomás Charles|Charles]] {{gol|90|a.g.}}
+|golesvisita = {{gol|15}} [[Tomás Charles|Charles]] <br> {{gol|27|pen.}} [[Paulo Rosales|Rosales]]
+|reporte     = http://anfp.cl/noticia/23683/la-uc-mostro-su-contundencia-goleadora-frente-a-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]] 
+|resultado   = 3:2''' (0:2)
+|visita      = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 11 de abril de 2015, 12:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna]]
+|refe        = [[Piero Maza]]
+|asistencia  = 1.087
+|goleslocal  = [[Leonardo Valencia (futbolista)|Valencia]] {{gol|56|pen.}} <br> [[Marcos Riquelme|Riquelme]] {{gol|60}} <br> [[Jorge Guajardo|Guajardo]] {{gol|71}}
+|golesvisita = {{gol|9}} [[Francisco Portillo|Portillo]] <br> {{gol|31|pen.}} [[Pedro Muñoz Zúñiga|P. Muñoz]]
+|reporte     = http://anfp.cl/noticia/23689/palestino-se-cobra-revancha-y-vence-a-universidad-de-concepcion
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco.png|20px]]
+|resultado   = 0:2''' (0:0)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 11 de abril de 2015, 16:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad      = [[Valparaíso]]
+|refe        = Carlos Ulloa
+|asistencia  = 4.373
+|goleslocal  = 
+|golesvisita = {{gol|75}} [[Gerson Martínez|Martínez]] <br> {{gol|82}} [[Matías Jadue|Jadue]]
+|reporte     = http://anfp.cl/noticia/23690/antofagasta-sorprende-santiago-wanderers-y-sigue-firme-en-la-lucha-por-escapar-del-descenso
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 4:0''' (2:0)
+|visita      = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 11 de abril de 2015, 18:30
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 11.919
+|goleslocal  = [[Gustavo Canales|Canales]] {{gol|27}} <br> [[Paulo Magalhaes|Magalhaes]] {{gol|38}} <br> [[Maximiliano Rodríguez Maeso|Rodríguez]] {{gol|50}} <br> [[Gustavo Lorenzetti|Lorenzetti]] {{gol|86}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23694/universidad-de-chile-goleo-y-complico-aun-mas-a-cobreloa
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Arancione e Bianco.svg|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 11 de abril de 2015, 21:00
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[La Pintana]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 1.952
+|goleslocal  = [[Matías Donoso|Donoso]] {{gol|5}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23697/cobresal-vencio-con-lo-justo-a-nublense-y-dio-un-paso-mas-hacia-el-titulo
+|suceso      = Cobresal jugó de local en La Pintana debido al [[temporal del norte de Chile de 2015|temporal en el norte]] ocurrido semanas antes al partido.<ref>{{cita web|url=http://www.24horas.cl/regiones/atacama/atacamacobresal-y-d-copiapo-seran-locales-en-la-pintana-1632307|título=Atacama: Cobresal y D. Copiapó serán locales en La Pintana|fechaacceso=18 de abril de 2015|obra=24horas.cl}}</ref>
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px_Blu_e_Azzurro.png|20px]]
+|resultado   = 0:0''
+|visita      = [[Archivo:Flag blue HEX-99CBFF.svg|18px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 11 de abril de 2015, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 4.690
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23698/san-marcos-de-arica-iguala-ante-ohiggins-y-no-puede-ganar-como-local
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 12 de abril de 2015, 15:30
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Cristián Andaur
+|asistencia  = 1.971
+|goleslocal  = 
+|golesvisita = {{gol|22}} [[Carlos Salom|Salom]]
+|reporte     = http://anfp.cl/noticia/23706/union-espanola-sorprendio-a-deportes-iquique-y-lo-derroto-en-el-norte
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:600px Verde Rosso Bianco Verde.png|20px]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]] 
+|fecha       = 12 de abril de 2015, 15:30
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 8.058
+|goleslocal  = 
+|golesvisita = {{gol|12|pen.}} [[Emiliano Vecchio|Vecchio]]
+|reporte     = http://anfp.cl/noticia/23703/colo-colo-fue-efectivo-y-supero-por-la-minima-diferencia-a-audax-italiano
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]]
+|resultado   = 4:1''' (3:0)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 12 de abril de 2015, 18:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = Carlos Rumiano
+|asistencia  = 1.295
+|goleslocal  = [[Carlos Espinosa|Espinosa]] {{gol|18}} <br> [[Héctor Mancilla|Mancilla]] {{gol|23||50}} <br> [[Andrés Vilches|Vilches]] {{gol|36|pen.}}
+|golesvisita = {{gol|70}} [[Francisco Ibáñez Campos|Ibáñez]]
+|reporte     = http://anfp.cl/noticia/23709/huachipato-se-acerca-a-la-copa-sudamericana-tras-golear-a-barnechea
+}}
+
+=== Fecha 15 ===
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 17 de abril de 2015, 20:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 7.477
+|goleslocal  = [[Gastón Lezcano|Lezcano]] {{gol|20||70}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23743/ohiggins-bajo-a-cobresal-y-deja-abierto-el-campeonato
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|20px]]
+|resultado   = [[Clásico Albo-Cruzado|0:3]]''' (0:3)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 18 de abril de 2015, 12:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = [[Roberto Tobar]]
+|asistencia  = 19.775
+|goleslocal  = 
+|golesvisita = {{gol|4}} [[José Luis Muñoz Muñoz|Muñoz]] <br> {{gol|20}} [[Walter Ibañez|Ibáñez]] <br> {{gol|44}} [[Erick Pulgar|Pulgar]]
+|reporte     = http://anfp.cl/noticia/23746/universidad-catolica-sigue-en-carrera-con-inapelable-goleada-sobre-colo-colo
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = [[Clásicos de fútbol de Chile#Otros clásicos interrumpidos|3:1]]''' (2:0)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 18 de abril de 2015, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad      = [[Calama]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 10.200
+|goleslocal  = [[Diego Silva|Silva]] {{gol|6|pen.}} <br> [[Rodolfo González Aránguiz|González]] {{gol|20}} <br> [[José Luis Jiménez|Jiménez]] {{gol|57}}
+|golesvisita = {{gol|73}} [[Alejandro Delfino|Delfino]]
+|reporte     = http://anfp.cl/noticia/23751/cobreloa-se-aferra-a-la-permanencia-luego-de-ganar-a-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 18 de abril de 2015, 18:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = Patricio Blanca
+|asistencia  = 2.531
+|goleslocal  = 
+|golesvisita = {{gol|89}} [[Brayan Véjar|Véjar]]
+|reporte     = http://anfp.cl/noticia/23756/huachipato-se-impuso-a-union-espanola-y-quedo-a-un-paso-del-chile-2
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 18 de abril de 2015, 20:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 9.054
+|goleslocal  = [[Sebastián Varas|Varas]] {{gol|31}}
+|golesvisita = {{gol|47}} [[Gastón Cellerino|Cellerino]]
+|reporte     = http://anfp.cl/noticia/23760/nublense-iguala-con-santiago-wanderers-y-sigue-en-zona-de-descenso
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 2:2''' (2:0)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 19 de abril de 2015, 12:00
+|estadio     = [[Estadio Municipal de Yumbel|Municipal]]
+|ciudad      = [[Yumbel]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 421
+|goleslocal  = [[José Huentelaf|Huentelaf]] {{gol|5||41}}
+|golesvisita = {{gol|57|pen.}} [[Bryan Carrasco|Carrasco]] <br> {{gol|78}} [[Osvaldo Bosso|Bosso]]
+|reporte     = http://anfp.cl/noticia/23762/u-de-concepcion-deja-escapar-un-triunfo-frente-a-audax-italiano
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = [[Clásicos de fútbol de Chile#Otros clásicos interrumpidos|4:1]]''' (2:1)
+|visita      = [[Archivo:600px_Blu_e_Azzurro.png|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 19 de abril de 2015, 15:30
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Angelo Hermosilla
+|asistencia  = 3.319
+|goleslocal  = [[Francisco Castro|Castro]] {{gol|3}} <br> [[Manuel Villalobos|Villalobos]] {{gol|41}} <br> [[César Pinares|Pinares]] {{gol|54}} <br> [[Rafael Caroca|Caroca]] {{gol|77}}
+|golesvisita = {{gol|18}} [[Renato González de la Hoz|González]]
+|reporte     = http://anfp.cl/noticia/23764/deportes-iquique-goleo-a-san-marcos-en-el-clasico-del-norte
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20px]] 
+|resultado   = 1:4''' (1:3)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 19 de abril de 2015, 18:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = Claudio Aranda
+|asistencia  = 3.286
+|goleslocal  = [[Cristian Ivanobski|Ivanobski]] {{gol|38}}
+|golesvisita = {{gol|13}} [[Gustavo Canales|Canales]] <br> {{gol|40}} [[Fabián Carmona|Carmona]] <br> {{gol|44||50}} [[Sebastián Ubilla|Ubilla]]
+|reporte     = http://anfp.cl/noticia/23767/universidad-de-chile-sumo-su-cuarto-festejo-en-linea-frente-a-barnechea
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 4:0''' (2:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 19 de abril de 2015, 20:30
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|refe        = [[Enrique Osses]]
+|asistencia  = 1.847
+|goleslocal  = [[Jean Paul Pineda|Pineda]] {{gol|39}} <br> [[Juan Tévez|Tévez]] {{gol|45||77}} <br> [[Patricio Vidal|Vidal]] {{gol|72}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23770/union-la-calera-dio-un-paso-hacia-la-salvacion-tras-golear-a-palestino
+}}
+
+=== Fecha 16 ===
+{{partidos
+|local       = [[Club Deportivo Palestino|Palestino]] [[Archivo:Paletino banderin.png|20px]]
+|resultado   = [[Clásico de colonias|2:3]]''' (1:2)
+|visita      = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 25 de abril de 2015, 16:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna]]
+|refe        = [[Piero Maza]]
+|asistencia  = 1.262
+|goleslocal  = [[Paulo Díaz|Díaz]] {{gol|16}} <br> [[Fabián Ahumada|Ahumada]] {{gol|77}}
+|golesvisita = {{gol|32|pen.}} [[Milovan Mirosevic|Mirosevic]] <br> {{gol|40}} [[Juan Carlos Ferreyra|Ferreyra]] <br> {{gol|54}} [[Dagoberto Currimilla|Currimilla]]
+|reporte     = http://anfp.cl/noticia/23808/union-espanola-se-ilusiona-con-la-sudamericana-tras-vencer-a-palestino
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco.png|20px]]
+|resultado   = 4:2''' (2:1)
+|visita      = [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 25 de abril de 2015, 17:30
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad      = [[Valparaíso]]
+|refe        = Angelo Hermosilla
+|asistencia  = 6.014
+|goleslocal  = [[Jorge Luna|Luna]] {{gol|6|pen.|58}} <br> [[Gastón Cellerino|Cellerino]] {{gol|18}} <br> [[Mauricio Prieto|Prieto]] {{gol|66}}
+|golesvisita = {{gol|45+3|pen.}} [[Paulo Rosales|Rosales]] <br> {{gol|74}} [[Patricio Vidal|Vidal]]
+|reporte     = http://anfp.cl/noticia/23811/santiago-wanderers-vuelve-al-triunfo-a-costa-de-union-la-calera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 25 de abril de 2015, 17:30
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|refe        = [[Roberto Tobar]]
+|asistencia  = 3.000
+|goleslocal  = 
+|golesvisita = {{gol|45+1}} [[Felipe Reynero|Reynero]]
+|reporte     = http://anfp.cl/noticia/23810/universidad-de-concepcion-fue-mas-certero-y-complica-a-deportes-antofagasta
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px_Blu_e_Azzurro.png|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 25 de abril de 2015, 20:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 2.896
+|goleslocal  = [[Héctor Mancilla|Mancilla]] {{gol|2}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23814/huachipato-timbra-su-pasaje-a-la-copa-sudamericana-con-triunfo-ante-san-marcos
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:600px Verde Rosso Bianco Verde.png|20px]]
+|resultado   = 3:0''' (0:0)
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 26 de abril de 2015, 12:00
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|refe        = Cristián Andaur
+|asistencia  = 4.950
+|goleslocal  = [[Bryan Carrasco|Carrasco]] {{gol|54|pen.}} <br> [[Diego Vallejos Hernández|Vallejos]] {{gol|71}} <br> [[Juan Cornejo|Cornejo]] {{gol|74}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23820/audax-italiano-suma-puntos-vitales-en-su-lucha-por-seguir-en-primera
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado   = [[Clásico Albo-Loíno|0:4]]''' (0:0)
+|visita      = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 26 de abril de 2015, 12:00
+|estadio     = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad      = [[Calama]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 9.867
+|goleslocal  = 
+|golesvisita = {{gol|54||64||90+5}} [[Felipe Flores Chandía|Flores]] <br> {{gol|90+1}} [[Esteban Paredes|Paredes]]
+|reporte     = http://anfp.cl/noticia/23819/colo-colo-vence-por-goleada-en-la-altura-y-complica-a-cobreloa
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado   = 2:1''' (1:1)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 26 de abril de 2015, 12:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa]]
+|refe        = [[Claudio Puga]]
+|asistencia  = 5.000
+|goleslocal  = [[Leandro Benegas|Benegas]] {{gol|19||57}}
+|golesvisita = {{gol|22}} [[Sebastián Varas|Varas]]
+|reporte     = http://anfp.cl/noticia/23818/nublense-no-pudo-frente-a-la-u-y-no-puede-salir-de-la-zona-de-descenso
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Archivo:Cscr-featured.png|15px]] [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Arancione e Bianco.svg|20px]]
+|resultado   = 3:2''' (1:2)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 26 de abril de 2015, 16:30
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|refe        = Carlos Ulloa
+|asistencia  = 5.000
+|goleslocal  = [[Ever Cantero|Cantero]] {{gol|29}} <br> [[Francisco Sánchez|Sánchez]] {{gol|62}} <br> [[Matías Donoso|Donoso]] {{gol|82|pen.}}
+|golesvisita = {{gol|21}} [[John Santander|Santander]] <br> {{gol|33}} [[Joaquín Moya Fuentes|Moya]] 
+|reporte     = http://anfp.cl/noticia/23822/cobresal-entra-a-la-historia-del-futbol-chileno-bajando-su-primera-estrella
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado   = 3:3''' (3:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 26 de abril de 2015, 16:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 12.358
+|goleslocal  = [[David Llanos|Llanos]] {{gol|5||10}} <br> [[José Luis Muñoz Muñoz|Muñoz]] {{gol|33}}
+|golesvisita = {{gol|47}} [[Misael Dávila|Dávila]] <br> {{gol|61}} [[Michael Contreras|Contreras]] <br> {{gol|66}} [[César Pinares|Pinares]]
+|reporte     = http://anfp.cl/noticia/23824/la-uc-batallo-pero-solo-logro-dejar-un-punto-en-casa-tras-igualar-con-deportes-iquique
+}}
+
+=== Fecha 17 ===
+{{partidos
+|local       = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Bfc2013.png|20px]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 30 de abril de 2015, 15:30
+|estadio     = [[Estadio Santiago Bueras|Santiago Bueras]]
+|ciudad      = [[Maipú (Chile)|Maipú]]
+|refe        = Carlos Rumiano
+|asistencia  = 324
+|goleslocal  = [[José Arancibia|Arancibia]] {{gol|11}} <br> [[Cristian Ivanobski|Ivanobski]] {{gol|61}}
+|golesvisita = {{gol|72}} [[Diego Torres (futbolista chileno)|Torres]]
+|reporte     = http://anfp.cl/noticia/23860/barnechea-se-despide-con-una-victoria-frente-a-palestino-en-maipu
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu.svg|20px]]
+|resultado   = 2:0''' (2:0)
+|visita      = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 2 de mayo de 2015, 12:30
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|refe        = Patricio Blanca
+|asistencia  = 3.445
+|goleslocal  = [[Héctor Berrios|Berrios]] {{gol|28}} <br> [[Michael Lepe|Lepe]] {{gol|43}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23869/universidad-de-concepcion-se-hace-fuerte-en-casa-y-vence-a-la-uc
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|20px]]
+|resultado   = 3:1''' (1:1)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 2 de mayo de 2015, 15:30
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Macul]]
+|refe        = [[Patricio Polic]]
+|asistencia  = 6.550 
+|goleslocal  = [[Gonzalo Fierro|Fierro]] {{gol|11|pen.}} <br> [[Esteban Paredes|Paredes]] {{gol|80||90+4}}
+|golesvisita = {{gol|26}} [[Gastón Cellerino|Cellerino]]
+|reporte     = http://anfp.cl/noticia/23872/colo-colo-cierra-el-semestre-con-triunfo-sobre-santiago-wanderers
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:600px Celeste e Nero.png|20px]]
+|resultado   = 1:2''' (1:1)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 2 de mayo de 2015, 15:30
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|refe        = Rafael Troncoso
+|asistencia  = 1.337
+|goleslocal  = [[Cristian Bogado|Bogado]] {{gol|30}}
+|golesvisita = {{gol|41}} [[Martín Rodríguez (futbolista chileno)|Rodríguez]] <br> {{gol|48}} [[Andrés Vilches|Vilches]]
+|reporte     = http://anfp.cl/noticia/23871/huachipato-vencio-a-deportes-iquique-y-se-ubica-en-el-podio-del-clausura
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Unión Española|Unión Española]] [[Archivo:600px Rosso e Giallo.png|20px]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 2 de mayo de 2015, 21:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Independencia]]
+|refe        = [[Julio Bascuñán]]
+|asistencia  = 1.936
+|goleslocal  = [[Fabián Saavedra|Saavedra]] {{gol|62}}
+|golesvisita = {{gol|66}} [[Ever Cantero|Cantero]]
+|reporte     = http://anfp.cl/noticia/23878/el-campeon-cobresal-se-despidio-del-torneo-con-un-empate-ante-union-espanola
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]]
+|resultado   = 2:1''' (2:0)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 3 de mayo de 2015, 12:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|refe        = [[Eduardo Gamboa]]
+|asistencia  = 5.382
+|goleslocal  = [[Jean Paul Pineda|Pineda]] {{gol|11}} <br> [[Tomás Charles|Charles]] {{gol|27}}
+|golesvisita = {{gol|49}} [[Leandro Benegas|Benegas]]
+|reporte     = http://anfp.cl/noticia/23879/union-la-calera-derrota-a-la-u-y-se-mentaliza-en-la-post-temporada
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px_Blu_e_Azzurro.png|20px]]
+|resultado   = 3:0''' (1:0)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 3 de mayo de 2015, 15:30
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|refe        = [[Jorge Osorio]]
+|asistencia  = 4.582
+|goleslocal  = [[Emilio Rentería|Rentería]] {{gol|45+2||49}} <br> [[Kevin Harbottle|Harbottle]] {{gol|89}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/23880/san-marcos-se-hace-fuerte-en-casa-y-se-mete-en-la-post-temporada
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 3 de mayo de 2015, 15:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|refe        = Carlos Ulloa
+|asistencia  = 5.097
+|goleslocal  = [[Sebastián Pinto|Pinto]] {{gol|11}} <br> [[Braulio Leal|Leal]] {{gol|60}}
+|golesvisita = {{gol|28}} [[Gerson Martínez|Martínez]] <br> {{gol|57}} [[Rodrigo Riquelme|Riquelme]]
+|reporte     = http://anfp.cl/noticia/23881/deportes-antofagasta-igualo-ante-ohiggins-y-evita-el-descenso
+}}
+<hr style="border:1px dotted" />
+{{partidos
+|local       = [[Archivo:Red_Arrow_Down.svg|12 px]] [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-CE2931.svg|20px]]
+|resultado   = 3:2''' (1:1)
+|visita      = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Red_Arrow_Down.svg|12 px]]
+|fecha       = 3 de mayo de 2015, 15:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|refe        = [[Roberto Tobar]]
+|asistencia  = 9.823
+|goleslocal  = [[Jonathan Cisternas|Cisternas]] {{gol|31}} <br> [[Mathías Riquero|Riquero]] {{gol|64}} <br> [[Boris Sagredo|Sagredo]] {{gol|67}}
+|golesvisita = {{gol|7}} [[Gustavo Cristaldo|Cristaldo]] <br> {{gol|61}} [[Santiago Barboza|Barboza]]
+|reporte     = http://anfp.cl/noticia/23882/nublense-vencio-a-cobreloa-pero-no-fue-suficiente-para-la-permanencia
+}}
+
+== Véase también ==
+* [[Torneo Clausura 2015 (Chile)]]
+
+== Notas ==
+<small>
+* Los horarios corresponden a la hora de [[Chile]] ([[UTC|UTC -3]]).
+</small>
+{{listaref|group="nota"|1}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.anfp.cl ANFP]
+* [http://www.cooperativa.cl Radio Cooperativa]
+* [http://www.terra.cl/deportes Deportes Terra]
+* [http://www.prensafutbol.cl Prensafutbol]
+* [http://www.cdf.cl CDF]
+
+{{sucesión
+|predecesor = [[Anexo:Torneo Apertura 2014 (Chile) - Detalle de Resultados|Detalle de resultados Apertura 2015]]<br />julio de 2015 - diciembre de 2015
+|título = Primera División de Chile<br />Detalle de resultados Clausura 2015
+|período = enero de 2015 - mayo de 2015
+|sucesor = [[Anexo:Torneo Apertura 2015 (Chile) - Detalle de Resultados|Detalle de resultados Apertura 2015]]<br />julio de 2015 - enero de 2016
+}}
+
+{{Control de autoridades}}
+[[Categoría:Detalle de resultados Primera División de Chile|2015-1]]
+[[Categoría:Temporada 2014-15 de fútbol en Chile]]

@@ -1,0 +1,360 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1933
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Magallanes, Don Severo, 1933-11-11 (31).jpg
+|imagen_pie = Magallanes, campeón de la Primera División 1933
+|fecha de inicio = {{fecha|22|7|1933}}
+|fecha de cierre = {{fecha|5|11|1933}}
+|edición = 1.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Liga Profesional de Football de Santiago]]
+|premio = Copa La Bahía{{harvnp|Marín|1988|p=13}}
+|campeón = '''[[Club Deportivo Magallanes|Magallanes]]''' (1)
+|subcampeón = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|participantes = 8 equipos
+|goles = 131 {{small|({{#expr:131/29 round2}} por partido)}}
+|goleador = {{bandera|tamaño=15px|CHI}} [[Luis Carvallo]] ([[Club Social y Deportivo Colo-Colo|Colo-Colo]]) (9 goles)  
+|actual = 1933
+|siguiente = [[Primera División de Chile 1934|1934]]
+}}
+
+El '''Campeonato de la División de Honor de la Liga Profesional de Football de Santiago 1933''' fue la primera edición de la recién creada [[Liga de Primera|máxima categoría]] del [[fútbol]] profesional de [[Chile]]. Organizada por la [[Asociación Nacional de Fútbol Profesional|Liga Profesional de Football de Santiago]] (LPF), comenzó el 22 de julio y terminó el 5 de noviembre de 1933.
+
+Contó con la participación de ocho equipos, todos de [[Santiago de Chile|Santiago]], que disputaron el torneo bajo el [[sistema de todos contra todos]], en una sola rueda.
+
+El campeón fue [[Club Deportivo Magallanes|Magallanes]], que, con una victoria por 2-1 ante [[Club Social y Deportivo Colo-Colo|Colo-Colo]] en la definición por el campeonato, consiguió su primer título de Primera División.<ref>{{cita noticia|título=Magallanes campeón profesional de Santiago|obra=[[La Nación (Chile)|La Nación]]|fecha=6 de noviembre de 1933|página=12}}</ref><ref>{{cita noticia|título=El hecho de haber ganado a los albos sólo por un goal, no resta méritos al título de campeón que ostenta el Magallanes|publicación=[[Don Severo]]|fecha=11 de noviembre de 1933|número=31|páginas=5-6}}</ref>
+
+== Antecedentes ==
+La llegada de la década de 1930 trajo consigo el profesionalismo encubierto, llamado también «profesionalismo marrón», al [[Fútbol en Chile|fútbol chileno]]. Diversos equipos pagaban [[Salario|sueldos]] a sus jugadores, y aunque la práctica no era legal, el fenómeno se masificó a nivel internacional. Esta irregularidad encubierta se acrecentó debido a diversas giras de clubes por países en donde ya existía el profesionalismo, sumado esto a la presencia en Chile de jugadores extranjeros profesionales. En resumen, el profesionalismo encubierto obligaba a los clubes a pagar, pero el jugador no tenía obligación alguna de responder, lo que llevó a que en 1932 la situación financiera de algunos clubes fuera casi insostenible, sumado a la [[Gran Depresión en Chile|crisis económica]] de la [[Gran Depresión]].
+
+En 1933, debido a los gastos elevados para la mantención de los equipos, los ocho clubes pertenecientes a la División de Honor de la [[Asociación de Football de Santiago]] (AFS) —[[Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club de Deportes Green Cross|Green Cross]], [[Club Deportivo Magallanes|Magallanes]], [[Morning Star Sport Club|Morning Star]], [[Club de Deportes Badminton|Badminton]], [[Santiago National Football Club|Santiago National]] y [[Unión Española|Unión Deportiva Española]]— solicitaron rebajar del 30{{esd}}% a un 20{{esd}}% el porcentaje que se cobraba por permanecer en la categoría. No obstante, los dirigentes de la asociación rechazaron la petición. Ante esto, los dirigentes de los clubes se reunieron el 27 de mayo y acordaron una serie de objetivos a través de un primer pacto de honor: mantener la unidad de acción para corregir los porcentajes de pago a la AFS; organizar un Campeonato de Apertura con un porcentaje exigido de 20{{esd}}%; designar una comisión para el manejo económico, conformada por [[Waldo Sanhueza]], Óscar Sarmiento y Luis Noziglia; y la designación de Sanhueza y de Jorge Bate (Badminton) como representantes ante la AFS. Sin embargo, el acuerdo no se concretó y esto motivó la salida de los ocho clubes de la asociación,{{harvnp|Herrera Celis|1986|p=149}} cuyo [[División de Honor de la Asociación de Football de Santiago 1933|torneo de la División de Honor]] ya había iniciado.
+
+Finalmente, con fecha 31 de mayo de 1933, en reunión celebrada en la secretaría de Badminton, los ocho clubes disidentes fundaron la Liga Profesional de Football de Santiago (LPF).{{harvnp|Herrera Celis|1986|pp=149-150}} Al efecto, los dirigentes Waldo Sanhueza de Colo-Colo, Óscar Sarmiento de Magallanes y Luis Noziglia de Audax Italiano se hicieron responsables de organizar un torneo especial entre los clubes profesionales,{{harvnp|Marín|Salviat|1975|p=19}} más un [[Campeonato de Apertura de Chile 1933|Campeonato de Apertura]] como preludio. Nació así, la actual Primera División de Chile.
+
+Finalmente, en su sesión del 29 de julio de 1933, el consejo de la [[Federación de Fútbol de Chile|Federación de Football de Chile]] acordó reconocer en su seno a la Liga Profesional de Football de Santiago.{{harvnp|Herrera Celis|1986|p=150}}
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical HEX-0083D2 Black.svg}} [[Morning Star Sport Club|Morning Star]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco e Blu a Strisce-Flag.svg}} [[Santiago National Football Club|Santiago National]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española|Unión Deportiva Española]]
+|Santiago
+|}
+
+== Desarrollo ==
+{{AP|Anexo:Primera División de Chile 1933 - Resultados|l1=Primera División de Chile 1933 - Resultados}}
+
+=== Clasificación ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[http://rsssf.com/tablesc/chile33.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_MOR=[[Morning Star Sport Club|Morning Star]]
+|nombre_SBA=[[Club de Deportes Badminton|Badminton]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_UES=[[Unión Española|Unión Deportiva Española]]
+
+|ganados_AUD=3|empates_AUD=0|perdidos_AUD=4|gf_AUD=14|gc_AUD=23 
+|ganados_COL=6|empates_COL=0|perdidos_COL=1|gf_COL=23|gc_COL=9 
+|ganados_GRE=1|empates_GRE=1|perdidos_GRE=5|gf_GRE=13|gc_GRE=21 
+|ganados_MAG=6|empates_MAG=0|perdidos_MAG=1|gf_MAG=23|gc_MAG=8 
+|ganados_MOR=2|empates_MOR=1|perdidos_MOR=4|gf_MOR=12|gc_MOR=18 
+|ganados_SBA=4|empates_SBA=1|perdidos_SBA=2|gf_SBA=23|gc_SBA=12 
+|ganados_SNA=1|empates_SNA=1|perdidos_SNA=5|gf_SNA=10|gc_SNA=24 
+|ganados_UES=2|empates_UES=2|perdidos_UES=3|gf_UES=10|gc_UES=13 
+
+|orden_equipo= MAG, COL, SBA, UES, AUD, MOR, GRE, SNA
+|pos_COL=1
+
+|encabezado_notas=Clasificación
+|color_FIN=#FFFFBB|texto_FIN=[[#Final por el campeonato|Final por el campeonato]]
+
+|resultado1=FIN |resultado2=FIN 
+}}
+
+=== Final por el campeonato ===
+Debido al empate en el primer lugar, debió jugarse un partido de desempate entre Magallanes y Colo-Colo. Ambos equipos, antes del encuentro, se concentraron «en pueblos cercanos a Santiago». Los jugadores de Magallanes entrenaron en [[Peñaflor (Chile)|Peñaflor]], mientras que los de Colo-Colo lo hicieron en [[Apoquindo]]. La Dirección General de Sanidad concedió autorización para que se expendieran no más de 7000 galerías y 2500 tribunas.
+
+{{Ficha partido de fútbol
+<!-- Datos generales -->
+| NOMBRE LOCAL = {{tc negro|Club Deportivo Magallanes|Magallanes}}
+| NOMBRE VISITA = {{tc negro|Club Social y Deportivo Colo-Colo|Colo-Colo}}
+| RESULTADO LOCAL = 2
+| RESULTADO VISITA = 1
+| BANDERA LOCAL = 600px H Stripes Blue HEX-83D2F3 White.svg
+| BANDERA VISITA = Bianco e Nero.svg
+| JORNADA = 
+| LUGAR = {{tc negro|Campos de Sports de Ñuñoa}}, {{tc negro|Santiago de Chile|Santiago}}
+| FECHA = 5 de noviembre de 1933, 17:00
+| ASISTENTES = 
+| ARBITRO CENTRAL = [[Carlos Fanta]]
+| ARBITRO ASISTENTE 1 = 
+| ARBITRO ASISTENTE 2 = 
+| REPORTE = 
+ <!-- Alineación Equipo Local -->
+| TACTICA LOCAL= 2-3-5
+
+| NUM LOCAL 1 = &nbsp;
+| POS LOCAL 1 = POR
+| JUGADOR LOCAL 1= {{bandera|CHI|tamaño=15px}} [[Juan Ibacache]]
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = &nbsp;
+| POS LOCAL 2 = DEF
+| JUGADOR LOCAL 2= {{bandera|CHI|tamaño=15px}} Jorge Córdova
+| MIN CAMBIO LOCAL 2 = 
+
+| NUM LOCAL 3 = &nbsp;
+| POS LOCAL 3 = DEF
+| JUGADOR LOCAL 3= {{bandera|CHI|tamaño=15px}} Quintín Vargas
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = &nbsp;
+| POS LOCAL 4 = MED
+| JUGADOR LOCAL 4 = {{bandera|CHI|tamaño=15px}} Luis Ponce
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = &nbsp;
+| POS LOCAL 5 = MED
+| JUGADOR LOCAL 5= {{bandera|CHI|tamaño=15px}} Maximino Osorio
+| MIN CAMBIO LOCAL 5 = 
+
+| NUM LOCAL 6 = &nbsp;
+| POS LOCAL 6 = MED
+| JUGADOR LOCAL 6= {{bandera|CHI|tamaño=15px}} [[Arturo Torres Carrasco|Arturo Torres]]
+| MIN CAMBIO LOCAL 6 =
+
+| NUM LOCAL 7 = &nbsp;
+| POS LOCAL 7 = DEL
+| JUGADOR LOCAL 7= {{bandera|CHI|tamaño=15px}} [[Arturo Carmona (futbolista)|Arturo Carmona]]
+| MIN CAMBIO LOCAL 7 = 
+
+| NUM LOCAL 8 = &nbsp;
+| POS LOCAL 8 = DEL
+| JUGADOR LOCAL 8= {{bandera|CHI|tamaño=15px}} [[José Avendaño]]
+| MIN CAMBIO LOCAL 8 =
+
+| NUM LOCAL 9 = &nbsp;
+| POS LOCAL 9 = DEL
+| JUGADOR LOCAL 9= {{bandera|CHI|tamaño=15px}} [[Guillermo Ogaz]]
+| MIN CAMBIO LOCAL 9 =
+
+| NUM LOCAL 10 = &nbsp;
+| POS LOCAL 10 = DEL
+| JUGADOR LOCAL 10= {{bandera|CHI|tamaño=15px}} Juan Pacheco
+| MIN CAMBIO LOCAL 10 =
+
+| NUM LOCAL 11 = &nbsp;
+| POS LOCAL 11 = DEL
+| JUGADOR LOCAL 11= {{bandera|CHI|tamaño=15px}} Guillermo Torres
+| MIN CAMBIO LOCAL 11 =
+
+| D.T. LOCAL = {{bandera|CHI|tamaño=15px}} Arturo Torres
+
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 2-3-5
+
+| NUM VISITA 1 = &nbsp;
+| POS VISITA 1 = POR
+| JUGADOR VISITA 1 = {{bandera|CHI|tamaño=15px}} [[Roberto Cortés]]
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = &nbsp;
+| POS VISITA 2 = DEF
+| JUGADOR VISITA 2 = {{bandera|CHI|tamaño=15px}} [[Ernesto Chaparro]]
+| MIN CAMBIO VISITA 2 =
+
+| NUM VISITA 3 = &nbsp;
+| POS VISITA 3 = DEF
+| JUGADOR VISITA 3 = {{bandera|CHI|tamaño=15px}} Clodomiro Lorca
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = &nbsp;
+| POS VISITA 4 = MED
+| JUGADOR VISITA 4 = {{bandera|CHI|tamaño=15px}} Lizardo Piña
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = &nbsp;
+| POS VISITA 5 = MED
+| JUGADOR VISITA 5 = {{bandera|CHI|tamaño=15px}} Elías Zapata
+| MIN CAMBIO VISITA 5 = 
+
+| NUM VISITA 6 = &nbsp;
+| POS VISITA 6 = MED
+| JUGADOR VISITA 6 = {{bandera|CHI|tamaño=15px}} [[Guillermo Saavedra]]
+| MIN CAMBIO VISITA 6 =
+
+| NUM VISITA 7 = &nbsp;
+| POS VISITA 7 = DEL
+| JUGADOR VISITA 7 = {{bandera|CHI|tamaño=15px}} [[Luis Carvallo]]
+| MIN CAMBIO VISITA 7 = 
+
+| NUM VISITA 8 = &nbsp;
+| POS VISITA 8 = DEL
+| JUGADOR VISITA 8 = {{bandera|CHI|tamaño=15px}} Guillermo Valdivia
+| MIN CAMBIO VISITA 8 = 
+
+| NUM VISITA 9 = &nbsp;
+| POS VISITA 9 = DEL
+| JUGADOR VISITA 9 = {{bandera|CHI|tamaño=15px}} Alberto Bravo
+| MIN CAMBIO VISITA 9 =
+
+| NUM VISITA 10 = &nbsp;
+| POS VISITA 10 = DEL
+| JUGADOR VISITA 10 = {{bandera|CHI|tamaño=15px}} José Miranda
+| MIN CAMBIO VISITA 10 =
+
+| NUM VISITA 11 = &nbsp;
+| POS VISITA 11 = DEL
+| JUGADOR VISITA 11 = {{bandera|CHI|tamaño=15px}} Armando Echeverría
+| MIN CAMBIO VISITA 11 =
+
+| D.T. VISITA = {{bandera|CHI|tamaño=15px}} [[Waldo Sanhueza]]
+
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|10}}<br>{{autogol|71}}
+| GOLES LOCAL = Arturo Carmona<br>Clodomiro Lorca
+| RESULTADO GOLES LOCAL = 1-1<br>2-1
+
+| MIN GOLES VISITA = {{gol|6}}
+| GOLES VISITA = Alberto Bravo
+| RESULTADO GOLES VISITA = 0-1
+
+<!-- Uniforme Equipo Local -->  
+|LOCAL patrón_izq=_magallanes1941h
+|LOCAL patrón_cuerpo=_magallanes1941h
+|LOCAL patrón_der=_magallanes1941h
+|LOCAL patrón_pan=
+|LOCAL patrón_med=
+|LOCAL izquierdo=63B7D4
+|LOCAL cuerpo=63B7D4
+|LOCAL derecho=63B7D4
+|LOCAL shorts=FFFFFF
+|LOCAL medias=000000
+|LOCAL tipo izq=svg
+|LOCAL tipo cuerpo=svg
+|LOCAL tipo der=svg
+
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq=
+| VISITA patrón_cuerpo=
+| VISITA patrón_der=
+| VISITA patrón_pan=
+| VISITA patrón_med=
+| VISITA izquierdo=FFFFFF
+| VISITA cuerpo=FFFFFF
+| VISITA derecho=FFFFFF
+| VISITA shorts=000000
+| VISITA medias=000000
+}}
+
+El campeón, [[Club Deportivo Magallanes|Magallanes]], se adjudicó la «Copa La Bahía».{{harvnp|Marín|1988|p=13}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px H Stripes Blue HEX-83D2F3 White.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br />[[Club Deportivo Magallanes|Magallanes]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+[[Archivo:Luis Carvallo, Don Severo, 1933-09-28 (25).jpg|miniaturadeimagen|120px|[[Luis Carvallo]], de [[Club Social y Deportivo Colo-Colo|Colo-Colo]], goleador del campeonato con 9 goles.]]
+{| class="wikitable"  style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|align="center" |1
+|{{Bandera|CHI}} [[Luis Carvallo]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|align="center" |9
+|-
+|align="center" |2
+|{{Bandera|CHI}} [[Humberto Roa]]
+|[[Morning Star Sport Club|Morning Star]]
+|align="center" |7
+|-
+| rowspan="5" align="center" |3
+|{{Bandera|CHI}} [[José Avendaño]]
+|[[Club Deportivo Magallanes|Magallanes]]
+| rowspan="5" align="center" |6
+|-
+|{{Bandera|CHI}} [[Alberto Bravo]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|-
+|{{Bandera|CHI}} [[Aurelio González Latorre|Aurelio González]]
+|[[Club de Deportes Badminton|Badminton]]
+|-
+|{{Bandera|CHI}} [[Juan Pacheco (futbolista chileno)|Juan Pacheco]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|-
+|{{Bandera|CHI}} [[Eduardo Rodríguez (futbolista chileno)|Eduardo Rodríguez]]
+|[[Club de Deportes Green Cross|Green Cross]]
+|}
+
+== Información adicional ==
+Un hecho que tuvo lugar a nivel dirigencial, en pleno desarrollo del campeonato, fue la solicitud de [[Club Social de Deportes Rangers|Rangers]] de [[Talca]] de integrarse al profesionalismo, lo cual fue estudiado por la Liga Profesional de Football de Santiago (LPF).<ref>{{cita noticia|obra=El Mercurio|fecha=30 de agosto de 1933|página=7}}</ref> Esta petición, hecha a fines de agosto de 1933, fue apoyada por la revista ''[[Don Severo]]'', medio informativo que agregó la necesidad de un consejo profesional dentro de la Federación de Football de Chile, puesto que la regulación de los intereses de los profesionales se hallaba entregada a un consejo ''amateur''.<ref>{{cita publicación|título=La petición del Rangers, de Talca, da toda la razón a "Don Severo"|publicación=Don Severo|fecha=31 de agosto de 1933|número=21|página=17}}</ref>
+
+Al poco tiempo después, Rangers se autodeclaró como equipo profesional,<ref>{{cita noticia|obra=El Mercurio|fecha=2 de septiembre de 1933|página=9}}</ref> sin embargo, no fue integrado a la Liga Profesional de Football, ni a sus competiciones en juego.
+
+=== Cobertura mediática ===
+El partido de definición por el título fue el primer encuentro de fútbol en Chile en ser transmitido en directo por [[Radio (medio de comunicación)|radio]], tarea que fue desempeñada por Julio Moreno Toledano de Radio El Mercurio de Santiago.<ref>{{cita noticia|nombre=Harold|apellidos=Mayne-Nicholls|título=Se vive en el estadio, se juega con el corazón|url=http://diario.elmercurio.com/detalle/index.asp?id={56f31ccc-d027-4db2-9591-62ce003ef749}|fecha=31 de enero de 2009|fechaacceso=14 de julio de 2013|enlaceautor=Harold Mayne-Nicholls|obra=El Mercurio}}</ref>
+
+== Véase también ==
+* [[Campeonato de Apertura de Chile 1933|Campeonato de Apertura 1933]]
+* [[Torneo de Consuelo del Campeonato de Apertura de Chile 1933|Torneo de Consuelo del Campeonato de Apertura 1933]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro |apellido={{Versalita|Herrera Celis}}|nombre=Eduardo|título=Historia y efemérides del Internado F. C. y de la «U»: fundación del Club Deportivo de la Universidad de Chile 20 de mayo de 1902|año=1986|editorial=[[Editorial Universitaria|Universitaria]]|ubicación=Santiago}}
+* {{Cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|enlaceautor=Edgardo Marín|título=La historia de los campeones: 1933-1987|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037373.pdf|año=1988|editorial=[[Empresa Periodística La Nación|La Nación]]|ubicación=Santiago|fechaacceso=24 de septiembre de 2025}}
+* {{Cita libro|apellidos1={{Versalita|Marín}}|nombre1=Edgardo|apellidos2={{Versalita|Salviat}}|nombre2=Julio|título=De David a "Chamaco": medio siglo de goles|url=http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037377.pdf|año=1975|editorial=[[Editora Nacional Gabriela Mistral|Gabriela Mistral]]|ubicación=Santiago|fechaacceso=24 de septiembre de 2025}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tablesc/chile33.html RSSSF Chile 1933]
+
+{{Sucesión
+| predecesor = 
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1933
+| sucesor = [[Primera División de Chile 1934|1934]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1933]]
+[[Categoría:Temporada 1933 de fútbol en Chile|1]]

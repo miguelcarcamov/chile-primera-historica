@@ -1,0 +1,45 @@
+match_id,en_score,kind,es_home_club_id,es_away_club_id,es_score,es_date,table_supports,published,es_source_id
+1934-0021,4-2,score,union-espanola,badminton-f-c,3-4,1934-07-01,en,en,es-anexo-primera-division-de-chile-1934-resultados
+1934-0065,2-3,score,union-espanola,santiago-morning,4-2,1934-07-15,en,en,es-anexo-primera-division-de-chile-1934-resultados
+1934-0064,2-0,score,santiago-morning,santiago-national-f-c,5-0,1934-10-28,en,en,es-anexo-primera-division-de-chile-1934-resultados
+1992-0165,1-0,score,o-higgins-f-c,union-espanola,0-1,1992-06-07,es,es,es-anexo-primera-division-de-chile-1992-detalle-de-resultados
+1995-0032,5-2,score,cobreloa,c-d-regional-atacama,5-3,21 de octubre,es,es,es-primera-division-de-chile-1995
+1995-0122,4-3,score,deportes-la-serena,c-d-regional-atacama,5-4,26 de noviembre,es,es,es-primera-division-de-chile-1995
+1995-0208,0-0,venue,club-universidad-de-chile,club-deportivo-universidad-catolica,0-0,11 de noviembre,,en,es-primera-division-de-chile-1995
+1997-0112,1-1,opponent,union-espanola,deportes-puerto-montt,1-1,1997-03-22,neither,en,es-anexo-torneo-apertura-1997-resultados-de-la-fase-regular
+1997-0086,2-0,opponent,deportes-temuco,club-deportivo-palestino,2-0,1997-04-19,neither,en,es-anexo-torneo-apertura-1997-resultados-de-la-fase-regular
+1997-0005,1-0,opponent,deportes-antofagasta,deportes-puerto-montt,1-0,1997-04-20,neither,en,es-anexo-torneo-apertura-1997-resultados-de-la-fase-regular
+1997-0033,1-0,opponent,deportes-concepcion,deportes-puerto-montt,1-0,1997-05-11,neither,en,es-anexo-torneo-apertura-1997-resultados-de-la-fase-regular
+1997-0044,1-1,opponent,huachipato-fc,audax-italiano,1-1,1997-06-01,es,es,es-anexo-torneo-apertura-1997-resultados-de-la-fase-regular
+1997-0234,0-2,score,union-espanola,club-universidad-de-chile,1-2,1997-09-27,es,es,es-anexo-torneo-clausura-1997-resultados-de-la-fase-regular
+2002-0014,1-3,score,cobreloa,club-deportivo-palestino,3-1,2002-02-16,en,en,es-anexo-torneo-apertura-2002-detalle-de-resultados
+2002-0016,1-1,score,cobreloa,santiago-morning,3-3,2002-03-24,neither,en,es-anexo-torneo-apertura-2002-detalle-de-resultados
+2003-0216,0-3,score,deportes-puerto-montt,audax-italiano,2-2,,neither,en,es-torneo-clausura-2003
+2005-0052,1-0,score,coquimbo-unido,rangers-de-talca,0-0,2005-04-08,es,es,es-anexo-torneo-apertura-2005-resultados-de-la-fase-regular
+2005-0059,1-0,score,everton-de-vina-del-mar,deportes-concepcion,1-1,2005-04-29,neither,en,es-anexo-torneo-apertura-2005-resultados-de-la-fase-regular
+2005-0296,4-0,opponent,club-deportivo-palestino,santiago-wanderers,4-0,2005-07-15,es,es,es-anexo-torneo-clausura-2005-resultados-de-la-fase-regular
+2006-0045,0-1,score,coquimbo-unido,audax-italiano,1-0,2006-04-08,es,es,es-anexo-torneo-apertura-2006-resultados-de-la-fase-regular
+2006-0122,1-3,score,santiago-morning,everton-de-vina-del-mar,1-2,2006-04-23,es,es,es-anexo-torneo-apertura-2006-resultados-de-la-fase-regular
+2006-0267,2-4,opponent,club-deportivo-palestino,huachipato-fc,2-4,2006-11-18,es,es,es-anexo-torneo-clausura-2006-resultados-de-la-fase-regular
+2008-0177,3-1,score,c-d-universidad-de-concepcion,everton-de-vina-del-mar,1-3,2008-02-09,neither,en,es-anexo-torneo-apertura-2008-resultados-de-la-fase-regular
+2008-0062,2-0,score,everton-de-vina-del-mar,deportes-antofagasta,3-1,2008-05-04,es,es,es-anexo-torneo-apertura-2008-resultados-de-la-fase-regular
+2008-0089,2-4,opponent,deportes-la-serena,deportes-concepcion,2-4,2008-03-01,neither,en,es-anexo-torneo-apertura-2008-resultados-de-la-fase-regular
+2008-0202,1-2,score,deportes-antofagasta,o-higgins-f-c,2-1,2008-08-03,es,es,es-anexo-torneo-clausura-2008-resultados-de-la-fase-regular
+2009-0091,1-1,score,o-higgins-f-c,nublense,1-0,2009-04-08,es,es,es-anexo-torneo-apertura-2009-resultados-de-la-fase-regular
+2009-0276,3-1,score,union-espanola,curico-unido,3-0,2009-11-01,es,es,es-anexo-torneo-clausura-2009-resultados-de-la-fase-regular
+2009-0214,2-0,score,huachipato-fc,club-universidad-de-chile,1-0,2009-11-08,en,en,es-anexo-torneo-clausura-2009-resultados-de-la-fase-regular
+2010-0035,2-1,score,cobresal,audax-italiano,3-1,2010-04-11,es,es,es-anexo-primera-division-de-chile-2010-detalle-de-resultados
+2011-0025,0-3,score,colo-colo,cobresal,2-2,2011-01-30,en,en,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
+2011-0067,3-3,score,o-higgins-f-c,cobresal,3-0,2011-03-05,es,es,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
+2011-0022,2-2,score,cobresal,union-san-felipe,1-2,2011-05-15,es,es,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
+2011-0129,0-0,en_duplicate,union-espanola,club-deportivo-universidad-catolica,,,,en,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
+2013-14-0105,0-3,score,santiago-wanderers,o-higgins-f-c,2-2,2013-08-24,en,en,es-anexo-torneo-apertura-2013-detalle-de-resultados
+2013-14-0091,2-1,en_duplicate,cobresal,rangers-de-talca,,,,en,es-anexo-torneo-apertura-2013-detalle-de-resultados
+2014-15-0205,1-0,score,deportes-iquique,audax-italiano,3-2,2015-03-07,es,es,es-anexo-torneo-clausura-2015-detalle-de-resultados
+2014-15-0164,0-0,score,audax-italiano,huachipato-fc,2-2,2015-03-15,es,es,es-anexo-torneo-clausura-2015-detalle-de-resultados
+2014-15-0168,0-0,score,audax-italiano,club-deportivo-universidad-catolica,1-1,2015-03-19,es,es,es-anexo-torneo-clausura-2015-detalle-de-resultados
+2014-15-0271,0-0,score,union-la-calera,audax-italiano,2-2,2015-04-04,es,es,es-anexo-torneo-clausura-2015-detalle-de-resultados
+2014-15-0192,1-1,en_duplicate,union-la-calera,cobresal,,,,en,es-anexo-torneo-clausura-2015-detalle-de-resultados
+2020-0305,2-1,score,c-d-universidad-de-concepcion,club-deportivo-universidad-catolica,1-2,2021-02-14,es,es,es-anexo-primera-division-de-chile-2020-detalle-de-resultados
+2026-0117,3-0,score,everton-de-vina-del-mar,union-la-calera,0-1,2026-02-02,en,en,es-anexo-liga-de-primera-2026-detalle-de-resultados
+2026-0182,0-3,score,union-la-calera,cobresal,3-1,2026-02-09,en,en,es-anexo-liga-de-primera-2026-detalle-de-resultados

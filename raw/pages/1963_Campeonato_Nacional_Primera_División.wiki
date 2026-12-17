@@ -1,0 +1,448 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]]
+|dates=11 May 1963 – 5 January 1964
+|champions=[[Colo-Colo]] (9th title)
+|relegated=[[O'Higgins F.C.|O'Higgins]]
+|matches=306
+|goals=1039
+|continental_cup1=[[1964 Copa Libertadores|Copa de Campeones]]
+|continental_cup1_qualifiers = [[Colo-Colo]]
+|top_goalscorer=[[Luis Hernán Álvarez|Luis Álvarez]]<br>(37 goals)
+|biggest_home_win= {{nowrap|[[Colo-Colo]] 7–0 [[Unión San Felipe]]<br />(2 June)}}
+|biggest_away_win= 
+|highest_attendance=73,440 {{nowrap|[[Club Universidad de Chile|Universidad de Chile]] 3–3 [[Club Deportivo Universidad Católica|Universidad Católica]]<br />(15 August)}}
+|lowest_attendance=
+|total_attendance=3,793,748
+|average_attendance=12,438
+|prev_season=[[1962 Primera División de Chile|1962]]
+|next_season=[[1964 Primera División de Chile|1964]]
+}}
+
+The '''1963 Campeonato Nacional de Fútbol Profesional''', was the 31st season of top-flight football in Chile. [[Colo-Colo]] won their ninth title following a 2–1 win against [[Club Deportivo Universidad Católica|Universidad Católica]] in the championship last match day on 4 January 1964, also qualifying to the [[1964 Copa Libertadores|1964 Copa de Campeones de America]].
+
+==Final table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team3=DLS|name_DLS=[[Deportes La Serena]]
+|team4=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team5=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team6=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team7=SWA|name_SWA=[[Santiago Wanderers]]
+|team8=USF|name_USF=[[Unión San Felipe]]
+|team9=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team10=FEB|name_FEB=[[Ferrobádminton]]
+|team11=UES|name_UES=[[Unión Española]]
+|team12=SLU|name_SLU=[[San Luis de Quillota|San Luis]]
+|team13=CQU|name_CQU=[[Coquimbo Unido]]
+|team14=ULC|name_ULC=[[Unión La Calera]]
+|team15=AUD|name_AUD=[[Audax Italiano]]
+|team16=SMO|name_SMO=[[Santiago Morning]]
+|team17=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team18=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|win_COL=24|draw_COL=5|loss_COL=5|gf_COL=103|ga_COL=46
+|win_UCH=23|draw_UCH=6|loss_UCH=5|gf_UCH=78|ga_UCH=42
+|win_DLS=18|draw_DLS=7|loss_DLS=9|gf_DLS=64|ga_DLS=54
+|win_RAN=16|draw_RAN=9|loss_RAN=9|gf_RAN=69|ga_RAN=39
+|win_UCA=15|draw_UCA=11|loss_UCA=8|gf_UCA=66|ga_UCA=52
+|win_EVE=17|draw_EVE=4|loss_EVE=13|gf_EVE=57|ga_EVE=59
+|win_SWA=11|draw_SWA=12|loss_SWA=11|gf_SWA=54|ga_SWA=46
+|win_USF=11|draw_USF=12|loss_USF=11|gf_USF=68|ga_USF=72
+|win_MAG=12|draw_MAG=8|loss_MAG=14|gf_MAG=53|ga_MAG=58
+|win_FEB=11|draw_FEB=9|loss_FEB=14|gf_FEB=45|ga_FEB=53
+|win_UES=12|draw_UES=5|loss_UES=17|gf_UES=68|ga_UES=68
+|win_SLU=11|draw_SLU=7|loss_SLU=16|gf_SLU=40|ga_SLU=62
+|win_CQU=9|draw_CQU=10|loss_CQU=15|gf_CQU=47|ga_CQU=60
+|win_ULC=10|draw_ULC=7|loss_ULC=17|gf_ULC=50|ga_ULC=75
+|win_AUD=8|draw_AUD=10|loss_AUD=16|gf_AUD=44|ga_AUD=62
+|win_SMO=9|draw_SMO=7|loss_SMO=18|gf_SMO=44|ga_SMO=62
+|win_PAL=9|draw_PAL=7|loss_PAL=18|gf_PAL=48|ga_PAL=71
+|win_OHI=10|draw_OHI=4|loss_OHI=20|gf_OHI=41|ga_OHI=58
+
+|col_C=#ffd700|text_C=Champions and qualified for the [[1964 Copa Libertadores|Copa de Campeones]]
+|result1=C
+|col_R=#F08080|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result18=R
+|update=complete|source=
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AUD|team2=COL|team3=CQU|team4=EVE|team5=FEB
+|team6=DLS|team7=MAG|team8=OHI|team9=PAL|team10=RAN
+|team11=USF|team12=SLU|team13=SMO|team14=ULC|team15=UES
+|team16=UCA|team17=UCH|team18=SWA
+
+|name_AUD=[[Audax Italiano|Audax]]
+|match_AUD_COL=2–2
+|match_AUD_CQU=3–0
+|match_AUD_EVE=2–3
+|match_AUD_FEB=1–0
+|match_AUD_DLS=1–3
+|match_AUD_MAG=1–3
+|match_AUD_OHI=0–0
+|match_AUD_PAL=3–1
+|match_AUD_RAN=2–2
+|match_AUD_USF=2–2
+|match_AUD_SLU=2–0
+|match_AUD_SMO=2–2
+|match_AUD_ULC=3–2
+|match_AUD_UES=1–1
+|match_AUD_UCA=1–5
+|match_AUD_UCH=0–4
+|match_AUD_SWA=1–1
+
+|name_COL=[[Colo-Colo]]
+|match_COL_AUD=3–1
+|match_COL_CQU=4–2
+|match_COL_EVE=2–0
+|match_COL_FEB=5–1
+|match_COL_DLS=7–1
+|match_COL_MAG=2–2
+|match_COL_OHI=3–2
+|match_COL_PAL=4–1
+|match_COL_RAN=4–1
+|match_COL_USF=7–0
+|match_COL_SLU=3–0
+|match_COL_SMO=4–2
+|match_COL_ULC=3–0
+|match_COL_UES=2–1
+|match_COL_UCA=3–3
+|match_COL_UCH=2–0
+|match_COL_SWA=0–2
+
+|name_CQU=[[Coquimbo Unido|Coquimbo]]
+|match_CQU_AUD=3–0
+|match_CQU_COL=2–4
+|match_CQU_EVE=0–1
+|match_CQU_FEB=1–1
+|match_CQU_DLS=1–0
+|match_CQU_MAG=2–1
+|match_CQU_OHI=1–0
+|match_CQU_PAL=4–2
+|match_CQU_RAN=0–0
+|match_CQU_USF=3–1
+|match_CQU_SLU=3–3
+|match_CQU_SMO=1–1
+|match_CQU_ULC=2–2
+|match_CQU_UES=3–1
+|match_CQU_UCA=2–0
+|match_CQU_UCH=2–3
+|match_CQU_SWA=1–1
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_AUD=3–2
+|match_EVE_COL=0–2
+|match_EVE_CQU=5–2
+|match_EVE_FEB=2–0
+|match_EVE_DLS=3–0
+|match_EVE_MAG=0–0
+|match_EVE_OHI=1–0
+|match_EVE_PAL=3–1
+|match_EVE_RAN=1–1
+|match_EVE_USF=5–2
+|match_EVE_SLU=2–1
+|match_EVE_SMO=3–3
+|match_EVE_ULC=2–1
+|match_EVE_UES=3–2
+|match_EVE_UCA=2–2
+|match_EVE_UCH=2–7
+|match_EVE_SWA=1–0
+
+|name_FEB=[[Ferrobádminton]]
+|match_FEB_AUD=1–1
+|match_FEB_COL=0–0
+|match_FEB_CQU=2–0
+|match_FEB_EVE=0–2
+|match_FEB_DLS=2–3
+|match_FEB_MAG=3–1
+|match_FEB_OHI=2–0
+|match_FEB_PAL=2–1
+|match_FEB_RAN=1–1
+|match_FEB_USF=1–0
+|match_FEB_SLU=0–2
+|match_FEB_SMO=2–2
+|match_FEB_ULC=5–4
+|match_FEB_UES=4–2
+|match_FEB_UCA=1–0
+|match_FEB_UCH=1–2
+|match_FEB_SWA=1–1
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_AUD=2–0
+|match_DLS_COL=2–1
+|match_DLS_CQU=1–1
+|match_DLS_EVE=4–1
+|match_DLS_FEB=1–0
+|match_DLS_MAG=3–2
+|match_DLS_OHI=6–3
+|match_DLS_PAL=2–0
+|match_DLS_RAN=0–0
+|match_DLS_USF=4–0
+|match_DLS_SLU=3–0
+|match_DLS_SMO=1–0
+|match_DLS_ULC=2–1
+|match_DLS_UES=2–0
+|match_DLS_UCA=2–2
+|match_DLS_UCH=3–2
+|match_DLS_SWA=2–1
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_AUD=2–2
+|match_MAG_COL=4–0
+|match_MAG_CQU=2–0
+|match_MAG_EVE=1–0
+|match_MAG_FEB=1–1
+|match_MAG_DLS=1–3
+|match_MAG_OHI=1–2
+|match_MAG_PAL=1–0
+|match_MAG_RAN=0–6
+|match_MAG_USF=2–2
+|match_MAG_SLU=3–0
+|match_MAG_SMO=3–0
+|match_MAG_ULC=2–0
+|match_MAG_UES=1–0
+|match_MAG_UCA=3–3
+|match_MAG_UCH=1–3
+|match_MAG_SWA=1–0
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_AUD=3–1
+|match_OHI_COL=1–3
+|match_OHI_CQU=1–0
+|match_OHI_EVE=0–1
+|match_OHI_FEB=0–3
+|match_OHI_DLS=1–0
+|match_OHI_MAG=2–0
+|match_OHI_PAL=1–2
+|match_OHI_RAN=3–1
+|match_OHI_USF=1–1
+|match_OHI_SLU=4–2
+|match_OHI_SMO=2–1
+|match_OHI_ULC=1–1
+|match_OHI_UES=2–2
+|match_OHI_UCA=0–1
+|match_OHI_UCH=1–3
+|match_OHI_SWA=4–3
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_AUD=1–4
+|match_PAL_COL=2–5
+|match_PAL_CQU=2–1
+|match_PAL_EVE=2–1
+|match_PAL_FEB=2–4
+|match_PAL_DLS=2–2
+|match_PAL_MAG=1–2
+|match_PAL_OHI=1–0
+|match_PAL_RAN=0–2
+|match_PAL_USF=4–4
+|match_PAL_SLU=3–1
+|match_PAL_SMO=1–0
+|match_PAL_ULC=3–2
+|match_PAL_UES=3–4
+|match_PAL_UCA=4–1
+|match_PAL_UCH=0–0
+|match_PAL_SWA=1–1
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_AUD=0–0
+|match_RAN_COL=1–0
+|match_RAN_CQU=4–0
+|match_RAN_EVE=4–0
+|match_RAN_FEB=4–0
+|match_RAN_DLS=2–0
+|match_RAN_MAG=5–2
+|match_RAN_OHI=1–0
+|match_RAN_PAL=1–0
+|match_RAN_USF=3–3
+|match_RAN_SLU=2–0
+|match_RAN_SMO=5–1
+|match_RAN_ULC=5–1
+|match_RAN_UES=1–1
+|match_RAN_UCA=2–3
+|match_RAN_UCH=0–2
+|match_RAN_SWA=1–1
+
+|name_USF=[[Unión San Felipe|San Felipe]]
+|match_USF_AUD=2–1
+|match_USF_COL=1–1
+|match_USF_CQU=1–1
+|match_USF_EVE=6–1
+|match_USF_FEB=2–1
+|match_USF_DLS=2–2
+|match_USF_MAG=5–4
+|match_USF_OHI=4–1
+|match_USF_PAL=2–2
+|match_USF_RAN=3–4
+|match_USF_SLU=4–0
+|match_USF_SMO=2–1
+|match_USF_ULC=3–0
+|match_USF_UES=2–1
+|match_USF_UCA=1–2
+|match_USF_UCH=2–3
+|match_USF_SWA=1–1
+
+|name_SLU=[[San Luis de Quillota|San Luis]]
+|match_SLU_AUD=1–0
+|match_SLU_COL=2–6
+|match_SLU_CQU=0–0
+|match_SLU_EVE=2–0
+|match_SLU_FEB=2–0
+|match_SLU_DLS=1–1
+|match_SLU_MAG=2–1
+|match_SLU_OHI=2–0
+|match_SLU_PAL=1–1
+|match_SLU_RAN=1–0
+|match_SLU_USF=1–2
+|match_SLU_SMO=2–0
+|match_SLU_ULC=1–0
+|match_SLU_UES=2–1
+|match_SLU_UCA=2–2
+|match_SLU_UCH=1–2
+|match_SLU_SWA=1–1
+
+|name_SMO=[[Santiago Morning|S. Morning]]
+|match_SMO_AUD=1–2
+|match_SMO_COL=0–4
+|match_SMO_CQU=2–1
+|match_SMO_EVE=3–1
+|match_SMO_FEB=2–0
+|match_SMO_DLS=1–4
+|match_SMO_MAG=2–2
+|match_SMO_OHI=3–1
+|match_SMO_PAL=0–0
+|match_SMO_RAN=0–2
+|match_SMO_USF=1–2
+|match_SMO_SLU=2–0
+|match_SMO_ULC=3–0
+|match_SMO_UES=2–1
+|match_SMO_UCA=0–0
+|match_SMO_UCH=1–2
+|match_SMO_SWA=2–1
+
+|name_ULC=[[Unión La Calera|La Calera]]
+|match_ULC_AUD=3–1
+|match_ULC_COL=2–8
+|match_ULC_CQU=1–1
+|match_ULC_EVE=2–1
+|match_ULC_FEB=3–2
+|match_ULC_DLS=2–1
+|match_ULC_MAG=1–3
+|match_ULC_OHI=1–0
+|match_ULC_PAL=2–0
+|match_ULC_RAN=1–0
+|match_ULC_USF=2–2
+|match_ULC_SLU=1–1
+|match_ULC_SMO=1–3
+|match_ULC_UES=3–1
+|match_ULC_UCA=0–3
+|match_ULC_UCH=1–0
+|match_ULC_SWA=2–0
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_AUD=2–0
+|match_UES_COL=2–3
+|match_UES_CQU=4–2
+|match_UES_EVE=3–4
+|match_UES_FEB=1–2
+|match_UES_DLS=3–1
+|match_UES_MAG=4–1
+|match_UES_OHI=1–3
+|match_UES_PAL=4–1
+|match_UES_RAN=3–0
+|match_UES_USF=3–2
+|match_UES_SLU=1–3
+|match_UES_SMO=5–2
+|match_UES_ULC=2–2
+|match_UES_UCA=3–2
+|match_UES_UCH=0–3
+|match_UES_SWA=1–1
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_AUD=0–1
+|match_UCA_COL=1–2
+|match_UCA_CQU=2–1
+|match_UCA_EVE=0–3
+|match_UCA_FEB=3–1
+|match_UCA_DLS=3–0
+|match_UCA_MAG=1–0
+|match_UCA_OHI=2–0
+|match_UCA_PAL=3–1
+|match_UCA_RAN=3–1
+|match_UCA_USF=1–1
+|match_UCA_SLU=3–2
+|match_UCA_SMO=2–1
+|match_UCA_ULC=3–3
+|match_UCA_UES=1–3
+|match_UCA_UCH=1–1
+|match_UCA_SWA=3–0
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_AUD=2–0
+|match_UCH_COL=3–1
+|match_UCH_CQU=2–3
+|match_UCH_EVE=1–0
+|match_UCH_FEB=1–1
+|match_UCH_DLS=1–1
+|match_UCH_MAG=2–0
+|match_UCH_OHI=2–1
+|match_UCH_PAL=2–0
+|match_UCH_RAN=0–5
+|match_UCH_USF=3–1
+|match_UCH_SLU=5–0
+|match_UCH_SMO=2–0
+|match_UCH_ULC=4–2
+|match_UCH_UES=3–2
+|match_UCH_UCA=3–3
+|match_UCH_SWA=3–2
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_AUD=2–1
+|match_SWA_COL=2–3
+|match_SWA_CQU=3–1
+|match_SWA_EVE=1–0
+|match_SWA_FEB=0–0
+|match_SWA_DLS=6–1
+|match_SWA_MAG=0–0
+|match_SWA_OHI=1–0
+|match_SWA_PAL=2–3
+|match_SWA_RAN=3–2
+|match_SWA_USF=3–0
+|match_SWA_SLU=4–1
+|match_SWA_SMO=1–0
+|match_SWA_ULC=4–1
+|match_SWA_UES=1–3
+|match_SWA_UCA=2–2
+|match_SWA_UCH=2–2
+
+|update=complete|source=
+}}
+==Title==
+{{winners||Campeonato Profesional<br />1963 champion|[[Colo-Colo]]|9th}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Luis Hernán Álvarez|Luis Álvarez]]||[[Colo-Colo]]||'''37'''
+|}
+
+==Notes==
+{{reflist}}
+
+==References==
+*[https://www.rsssf.org/tablesc/chile63.html RSSSF Page]
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1963 Chilean Primera Division season}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1963 in South American football leagues|Chile]]
+[[Category:1963 in Chilean football]]

@@ -1,0 +1,144 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1945
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Green Cross, Estadio, 1945-12-01 (133).jpg
+|imagen_pie = Green Cross, campeón de la Primera División 1945
+|fecha de inicio = {{fecha|19|5|1945}}
+|fecha de cierre = {{fecha|2|12|1945}}
+|edición = 13.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club de Deportes Green Cross|Green Cross]]''' (1)
+|subcampeón = [[Unión Española]]
+|participantes = 12 equipos
+|goles = 534 {{small|(4,05 por partido)}}
+|goleador = {{bandera|ARG|alt|tamaño=15px}} [[Hugo Giorgi]] ([[Audax Italiano]]), {{bandera|ARG|alt|tamaño=15px}} [[Juan Zárate]] ([[Club de Deportes Green Cross|Green Cross]]) y {{bandera|URU|tamaño=15px}} [[Ubaldo Cruche]] ([[Club Universidad de Chile|Universidad de Chile]]) (17 goles)
+|anterior = [[Primera División de Chile 1944|1944]]
+|actual = 1945
+|siguiente = [[Primera División de Chile 1946|1946]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1945''' fue la 13.º edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 19 de mayo y terminó el 2 de diciembre.
+
+Contó con la participación de doce equipos, que disputaron el torneo de dos rondas con un [[sistema de todos contra todos]].
+
+El campeón fue [[Club de Deportes Green Cross|Green Cross]],<ref>{{cita noticia|título=El mejor equipo y el campeón: Green Cross|url=https://arpa.udp.cl/index.php/la-nacion-26-de-noviembre-de-1945|fechaacceso=19 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=26 de noviembre de 1945|página=5}}</ref> que logró su único campeonato de la primera categoría.
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px 3 stripes Black Yellow HEX-FFFF00.svg}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px pentasection HEX-E42B2E White.svg}} [[Santiago National Football Club|Santiago National]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile45.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=10|empates_AUD=4|perdidos_AUD=8|gf_AUD=52|gc_AUD=47
+|ganados_BAD=3|empates_BAD=5|perdidos_BAD=14|gf_BAD=29|gc_BAD=55
+|ganados_COL=8|empates_COL=3|perdidos_COL=11|gf_COL=39|gc_COL=38
+|ganados_EVE=7|empates_EVE=6|perdidos_EVE=9|gf_EVE=40|gc_EVE=44
+|ganados_GRE=12|empates_GRE=6|perdidos_GRE=4|gf_GRE=58|gc_GRE=36
+|ganados_MAG=10|empates_MAG=2|perdidos_MAG=10|gf_MAG=35|gc_MAG=42
+|ganados_SMO=9|empates_SMO=3|perdidos_SMO=10|gf_SMO=50|gc_SMO=55
+|ganados_SNA=7|empates_SNA=6|perdidos_SNA=9|gf_SNA=42|gc_SNA=53
+|ganados_SWA=7|empates_SWA=9|perdidos_SWA=6|gf_SWA=44|gc_SWA=40
+|ganados_UCA=7|empates_UCA=7|perdidos_UCA=8|gf_UCA=45|gc_UCA=50
+|ganados_UCH=11|empates_UCH=4|perdidos_UCH=7|gf_UCH=54|gc_UCH=38
+|ganados_UNI=11|empates_UNI=5|perdidos_UNI=6|gf_UNI=46|gc_UNI=36
+
+|orden_equipo= GRE, UNI, UCH, AUD, SWA, MAG, SMO, UCA, EVE, SNA, COL, BAD
+
+|estado_GRE=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+|color_D=amarillo3|texto_D={{nowrap|[[#Descenso|Descenso suspendido]]}}
+
+|resultado1=C|resultado12=D
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Bianco con diagonale Verde2.png|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club de Deportes Green Cross|Green Cross]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Descenso ==
+El último de la tabla de posiciones, [[Club de Deportes Badminton|Badminton]], debía descender a la [[División de Ascenso de Chile|División de Ascenso]] para la temporada 1946. Sin embargo, conservó su puesto en Primera, luego de que el consejo de la división decidiera aumentar el número de participantes a trece clubes al aceptar a [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]], campeón de la División de Ascenso 1945.<ref>{{cita noticia|título=Iberia quedó en la División de Honor|url=https://arpa.udp.cl/index.php/la-nacion-2-de-abril-1946|fechaacceso=19 de octubre de 2026|obra=La Nación|fecha=2 de abril de 1946|página=12}}</ref><ref>{{cita noticia|apellidos1=Alegría T.|nombre1=Alejandro|título=Colo Colo 1945: La triste realidad que los albos no quieren repetir|url=https://www.latercera.com/noticia/colo-colo-1945-la-triste-realidad-que-los-albos-no-quieren-repetir/|fechaacceso=20 de octubre de 2026|obra=[[La Tercera]]|fecha=11 de octubre de 2013}}</ref><ref>{{cita noticia|apellidos1=Pumarino|nombre1=Felipe|título=¿De verdad Colo Colo debió descender en 1945?|url=https://www.futuro.cl/2017/01/verdad-colo-colo-debio-descender-1945/|fechaacceso=20 de octubre de 2026|obra=[[Radio Futuro]]|fecha=19 de enero de 2017}}</ref>
+
+== Véase también ==
+* [[Campeonato de Campeones de Chile 1945|Campeonato de Campeones 1945]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile45.html RSSSF Chile 1945]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1944|1944]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1945
+| sucesor = [[Primera División de Chile 1946|1946]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1945]]
+[[Categoría:Temporada 1945 de fútbol en Chile|1]]

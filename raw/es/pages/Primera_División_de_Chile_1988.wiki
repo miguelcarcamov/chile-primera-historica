@@ -1,0 +1,726 @@
+{{Ficha de campeonato
+| nombre = Primera División de Chile 1988
+| tipo = LVI Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1988
+| imagen = 
+| imagen_tamaño = 
+| imagen_pie = 
+| ubicación = 
+| país = {{CHL}}
+| categoría = [[Primera División de Chile|Primera División]]
+| fecha = 9 de julio de 1988<br>15 de enero de 1989
+| edición = 56.ª
+| inicio = 
+| promoción = 
+| marca = 
+| premio = 
+| recaudación = 
+| anterior = [[Primera División de Chile 1987]]
+| actual = Primera División de Chile 1988
+| siguiente = [[Primera División de Chile 1989]]
+| página web = http://www.anfp.cl
+| primero = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+| segundo = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+| tercero = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+| cuarto = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+| mayor_anotador = {{Bandera|PER}} [[Juan José Oré]] de [[Club de Deportes Iquique|Deportes Iquique]]<br>{{Bandera|ARG}} [[Carlos Gustavo de Luca]] de [[Club de Deportes La Serena|Deportes La Serena]] (18 goles)
+| mejor_jugador = 
+| podio1 = 
+| nom_podio1 = 
+| asistentes = 1.632.209{{harvnp|Marín Méndez|1995|p = 297}} (6.801 por partido)
+| participantes = 16
+| partidos = 240
+| victorias = 
+| derrotas = 
+| est_nombreX = 
+| estX = 
+| anotaciones = 
+| goles = 601 (2,50 por partido)
+| Ascendidos = 
+| Descendidos = [[Club Universidad de Chile |Universidad de Chile]]<br>[[Archivo:Paletino banderin.png|20px]] [[Club Deportivo Palestino|Palestino]]
+}}
+El '''Campeonato Nacional de [[Primera División de Chile|Primera División]] de 1988''' fue la 56.ª temporada de la máxima categoría del [[fútbol]] profesional [[chile]]no.
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 16 equipos, entre los que finalmente se consagró campeón [[Cobreloa]], institución que obtuvo el cuarto campeonato de su historia. 
+
+En la parte baja de la tabla de posiciones, descendieron a [[Primera B de Chile|Segunda División]] [[Club Deportivo Palestino|Palestino]] y [[Club Universidad de Chile|Universidad de Chile]], este último por primera vez en su historia, tras permanecer en la máxima categoría del fútbol chileno desde 1938.
+== Bases ==
+
+=== Fechas y participantes ===
+El campeonato se disputó entre el 9 de julio de 1988 y el 15 de enero de 1989. Participaron dieciséis clubes.
+
+Las principales disposiciones reglamentarias fueron las siguientes:
+
+* '''Plantel:''' cada club podía inscribir hasta 18 jugadores profesionales, y debía mantener en cancha un mínimo de siete.
+* '''Extranjeros:''' cada equipo podía inscribir a dos jugadores extranjeros, además de otros dos que tuvieran esposa o hijos nacidos en Chile.
+* '''Plazo de inscripción:''' hasta las 21:00 horas del viernes 8 de julio de 1988, pudiendo completarse el plantel hasta el día hábil anterior al inicio de la segunda rueda.
+* '''Entrenadores:''' ningún técnico podía dirigir a más de dos equipos durante el torneo.
+
+=== Sistema de puntuación y definición ===
+Se mantuvo el sistema tradicional de puntuación: dos puntos por victoria, uno por empate y ninguno por derrota.
+
+Si dos equipos igualaban en el primer lugar al término de las dos ruedas, el título se resolvía en un partido único o en partidos de ida y vuelta, según acordaran los clubes involucrados. En ambos casos, de persistir el empate se jugaban 30 minutos de tiempo suplementario, divididos en dos tiempos de 15 minutos. Si aun así la igualdad se mantenía, se aplicaban sucesivamente los siguientes criterios:
+
+# Mejor diferencia de goles.
+# Mejor diferencia de goles considerando solo los partidos disputados entre los clubes involucrados en las dos ruedas.
+# Mayor cantidad de goles marcados en el torneo.
+# Mayor cantidad de goles marcados como visitante.
+# Definición a penales.
+
+Si la igualdad en el primer lugar involucraba a más de dos equipos, se determinaban los dos clubes que disputarían el título mediante el mismo procedimiento, con la salvedad de que, de persistir el empate hasta el final, se resolvería por sorteo y no por penales. Este mecanismo se aplicaba también a otras situaciones de empate en la tabla de posiciones al completarse las 30 fechas del campeonato.
+
+Al finalizar el torneo, los dos últimos clasificados descendían a [[Liga de Ascenso de Chile|Segunda División]], mientras que el equipo ubicado en el decimocuarto lugar disputaba su permanencia frente a los dos segundos lugares de la categoría de ascenso.
+
+=== Modalidad ===
+El Torneo Oficial de 1988 se jugó en dos ruedas de 15 fechas cada una, para un total de 30 fechas. Además, la competencia contempló tres tramos clasificatorios para la liguilla del subcampeonato:
+
+* Primera fase: fechas 1 a 10.
+* Segunda fase: fechas 11 a 20.
+* Tercera fase: fechas 21 a 30.
+
+El campeón obtenía el derecho a representar a Chile en la [[Copa Libertadores 1989|Copa Libertadores]].
+
+== Relevos ==
+
+{{columnas}}
+{|
+|- style="vertical-align: top;"
+|
+{| class="wikitable sortable" border="1" style="font-size: 85%;"
+! align="center"|Pos
+! width=320     |{{creciente}} a Primera División 1988
+|- style="background: #CCFFCC;"
+|align=center|'''{{ord|1.|er}}'''
+|[[Club de Deportes La Serena|Deportes La Serena]]
+|- style="background: #CCFFCC;"
+|align=center|'''{{ord|2.|er}}'''
+|[[Deportes Valdivia]]
+|- style="background: #CCFFCC;"
+|align=center|'''[[Primera División de Chile 1987#Liguilla de Promoción|Prom.]]'''
+|[[Club Deportivo O'Higgins|O'Higgins]]
+|}
+
+</td><td valign=top>
+
+{| class="wikitable sortable" border="1" style="font-size: 85%;"
+! align="center"|Pos
+! width=320     |{{decreciente}} a Segunda División 1988
+|- style="background: #FFCCCC;"
+|align=center|'''{{ord|15.º|}}'''
+|[[Rangers de Talca|Rangers]]
+|- style="background: #FFCCCC;"
+|align=center|'''{{ord|16.º|}}'''
+|[[Club Deportivo San Luis de Quillota|San Luis]]
+|- style="background: #FFCCCC;"
+|align=center|'''[[Primera División de Chile 1987#Liguilla de Promoción|Prom.]]'''
+|[[Lota Schwager]]
+|}
+|}
+{{final columnas}}
+{{clear}}
+== Equipos participantes ==
+{| class="wikitable sortable" style="font-size:90%;"
+! width=180|Equipo
+! width=180|Entrenador
+! width=110|Ciudad
+! width=230|Patrocinador
+|-
+| {{flagbdr|600px solid HEX-FF8000.svg}} [[Club de Deportes Cobreloa|Cobreloa]]
+| {{bandera|CHI}} [[Miguel Hermosilla]]
+| [[Calama]]
+| {{Bandera|BRA}} [[Penalty (marca)|Penalty]]
+|-
+| {{flagbdr|600px Bianco Arancio e Bianco.svg}} [[Club de Deportes Cobresal|Cobresal]]
+| {{bandera|CHI}} [[Manuel Rodríguez Araneda]]
+| [[El Salvador (Chile)|El Salvador]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|Bianco e Nero.svg}}  [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| {{bandera|CHI}} [[Arturo Salah]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]]
+| {{bandera|CHI}} [[Eduardo de la Barra]]
+| [[Concepción (Chile)|Concepción]]
+| {{Bandera|CHI}} Ñandú
+|-
+| {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club de Deportes Iquique|Deportes Iquique]]
+| {{bandera|CHI}} [[Ramón Estay]]
+| [[Iquique]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]]
+| {{bandera|CHI}} [[Alberto Quintano]]
+| [[La Serena (Chile)|La Serena]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+|{{flagbdr|600px Bianco e Rosso.png}} [[Club de Deportes Valdivia|Deportes Valdivia]]
+| {{bandera|CHI}} [[Leonel Herrera Rojas|Leonel Herrera]]
+| [[Valdivia]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+| {{bandera|CHI}} [[Gustavo Cortés]]
+| [[Viña del Mar]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|600px Nero e Giallo (Strisce).svg}} [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+| {{bandera|CHI}} [[Manuel Rodríguez Vega]]
+| [[Concepción (Chile)|Concepción]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]]
+| {{bandera|CHI}} [[Manfredo González]]
+| [[Talcahuano]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|600px Bianco e Blu3.svg}} [[Deportes Naval de Talcahuano|Naval]]
+| {{bandera|CHI}} [[Andrés Prieto]]
+| [[Talcahuano]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+| {{Bandera|URU}} [[Nelson Acosta]]
+| [[Rancagua]]
+| {{Bandera|GER}} [[Adidas]]
+|-
+| {{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+| {{bandera|CHI}} [[Eugenio Jara]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|CHI}} [[Deportes Player]]
+|-
+| {{flagbdr|Rosso e Giallo 2.svg}} [[Unión Española]]
+| {{bandera|CHI}} [[Luis Santibáñez]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|FRA}} [[Le Coq Sportif]]
+|-
+| {{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+| {{bandera|CHI}} [[Ignacio Prieto]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|GER}} [[Puma (marca)|Puma]]
+|-
+| {{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+| {{bandera|CHI}} [[Manuel Pellegrini]]
+| [[Santiago de Chile|Santiago]]
+| {{Bandera|GER}} [[Adidas]]
+|}
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 5
+|align=center| [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 4
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Arturo Fernández Vial|Fernández Vial]], [[Club Deportivo Huachipato|Huachipato]] y [[Deportes Naval de Talcahuano|Naval]]
+|-
+|[[Archivo:Flag of Tarapaca, Chile.svg|25x25px|border|link=]] [[Región de Tarapacá|Tarapacá]]
+|align=center| 1
+|align=center| [[Club de Deportes Iquique|Deportes Iquique]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Atacama, Chile.svg|25x25px|border|link=]] [[Región de Atacama|Atacama]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobresal|Cobresal]]
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 1
+|align=center| [[Everton de Viña del Mar|Everton]] 
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|[[Archivo:Flag of Los Lagos Region, Chile.svg|25x25px|border|link=]] [[Región de Los Lagos|Los Lagos]]
+|align=center| 1
+|align=center| [[Club de Deportes Valdivia|Deportes Valdivia]]
+|-
+|}
+</center>
+
+== Tabla de posiciones ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_CSL=[[Club de Deportes Cobresal|Cobresal]]
+|nombre_IQU=[[Club de Deportes Iquique|Deportes Iquique]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_SER=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_FVI=[[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_CON=[[Club Deportes Concepción|Deportes Concepción]]
+|nombre_VAL=[[Deportes Valdivia]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_NAV=[[Deportes Naval de Talcahuano|Naval]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_UES=[[Unión Española]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+
+<!-- Estadísticas -->
+|ganados_CLO=17|empates_CLO=6 |perdidos_CLO=7 |gf_CLO=47|gc_CLO=27 <!-- Cobreloa -->
+|ganados_CSL=14|empates_CSL=9 |perdidos_CSL=7 |gf_CSL=51|gc_CSL=30 <!-- Cobresal -->
+|ganados_IQU=13|empates_IQU=8 |perdidos_IQU=9 |gf_IQU=46|gc_IQU=35 <!-- Deportes Iquique -->
+|ganados_UCA=14|empates_UCA=5 |perdidos_UCA=11|gf_UCA=41|gc_UCA=35 <!-- Universidad Católica -->
+|ganados_SER=10|empates_SER=12|perdidos_SER=8 |gf_SER=37|gc_SER=41 <!-- Deportes La Serena -->
+|ganados_COL=11|empates_COL=9 |perdidos_COL=10|gf_COL=31|gc_COL=30 <!-- Colo-Colo -->
+|ganados_FVI=10|empates_FVI=10|perdidos_FVI=10|gf_FVI=38|gc_FVI=42 <!-- Fernández Vial -->
+|ganados_HUA=8 |empates_HUA=13|perdidos_HUA=9 |gf_HUA=37|gc_HUA=32 <!-- Huachipato -->
+|ganados_CON=11|empates_CON=7 |perdidos_CON=12|gf_CON=30|gc_CON=32 <!-- Deportes Concepción -->
+|ganados_VAL=10|empates_VAL=8 |perdidos_VAL=12|gf_VAL=40|gc_VAL=46 <!-- Deportes Valdivia -->
+|ganados_EVE=10|empates_EVE=8 |perdidos_EVE=12|gf_EVE=32|gc_EVE=39 <!-- Everton -->
+|ganados_NAV=9 |empates_NAV=9 |perdidos_NAV=12|gf_NAV=39|gc_NAV=45 <!-- Naval -->
+|ganados_OHI=10|empates_OHI=6 |perdidos_OHI=14|gf_OHI=36|gc_OHI=43 <!-- O'Higgins -->
+|ganados_UES=9 |empates_UES=8 |perdidos_UES=13|gf_UES=34|gc_UES=41 <!-- Unión Española -->
+|ganados_UCH=7 |empates_UCH=12|perdidos_UCH=11|gf_UCH=26|gc_UCH=34 <!-- Universidad de Chile -->
+|ganados_PAL=8 |empates_PAL=8 |perdidos_PAL=14|gf_PAL=36|gc_PAL=49 <!-- Palestino -->
+
+<!-- Ubicaciones -->
+|orden_equipo= CLO, CSL, IQU, UCA, SER, COL, FVI, HUA, CON, VAL, EVE, NAV, UES, OHI, UCH, PAL
+
+<!-- Notas -->
+|estado_CLO=C
+
+<!-- Colores -->
+|color_CHA = #FFD700
+|color_PRE = #ACE1AF
+|color_PRO = #FFCCCC
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado3  = PRE
+|resultado4  = PRE
+|resultado5  = PRE
+|resultado6  = PRE
+|resultado14 = PRO
+|resultado15 = REL
+|resultado16 = REL
+
+|nota_UCA= {{small|Clasificado a la Liguilla Pre-Libertadores como semifinalista de la Copa DIGEDER 1988.}}
+|nota_SER= {{small|Clasificado a la Liguilla Pre-Libertadores como tercer lugar del primer tramo de la Primera División de Chile 1988.}}
+|nota_COL= {{small|Clasificado a la Liguilla Pre-Libertadores como primer lugar del segundo tramo de la Primera División de Chile 1988.}}
+|nota_IQU= {{small|Clasificado a la Liguilla Pre-Libertadores como primer lugar del tercer tramo de la Primera División de Chile 1988.}}
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFD700|border=white|Campeón. Clasifica a la [[Copa Libertadores 1989]].}}
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Liguilla Pre-Libertadores (Chile)|Liguilla Pre-Libertadores]].}}
+{{Leyenda|#FFCCCC|border=white|Juega la Liguilla de promoción.}}
+{{Leyenda|#F08080|border=white|Desciende a la [[Segunda División de Chile 1989|Segunda División]].}}
+
+== Campeón ==
+{| cellspacing=0 width=100%
+|align=center|<br />
+|-
+|align=center|[[Archivo:COBRELOALOGO2.png|100px]]<br />'''[[Club de Deportes Cobreloa|Cobreloa]]'''<br>'''4º Título'''
+|-
+|}
+
+== Liguilla Pre-Libertadores ==
+{{ap|Liguilla Pre-Libertadores 1988 (Chile)}}
+Clasifican a la Liguilla Pre-Libertadores, los ganadores de cada uno de los tres tramos del campeonato nacional, siempre y cuando finalizaran dentro de los ocho mejores clasificados, al término del mismo campeonato: 
+*Fechas 1 a 10 Deportes Concepción, que al finalizar 9° cede su lugar a Cobreloa, que a su vez cede su puesto a '''Deportes La Serena''', tras resultar campeón del torneo. 
+*Fechas 11 a 20 '''Colo-Colo'''; 
+*Fechas 21 a 30 '''Deportes Iquique'''. 
+* El 4° participante es '''Universidad Católica''', al finalizar en el tercer lugar del [[Copa Chile 1988|Copa DIGEDER 1988]], luego de que Unión Española, subcampeón de este torneo, no finalizara dentro de los ocho mejores en el campeonato nacional.
+
+{{copa
+  | seeds = no <!-- "no" si no se quieren mostrar los "seeds" -->
+  | RD1= Semifinales
+  | RD1-date= 18 y 21 de enero
+  | RD1-team1= [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]| RD1-score1-1=1| RD1-score1-2=1
+  | RD1-team2= '''[[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]<ref group="Nota" name="Colo-Colo"> Colo-Colo clasifica a la final por tener mejor diferencia de goles en el Campeonato Nacional, +1 contra -4 de Deportes La Serena.</ref>| RD1-score2-1=2| RD1-score2-2=0
+  | RD1-team3='''[[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]<ref group="Nota" name="Iquique">Deportes Iquique clasifica a la final por tener mejor diferencia de goles en el Campeonato Nacional, +11 contra +6 de Universidad Católica</ref> | RD1-score3-1=1| RD1-score3-2=1
+  | RD1-team4=[[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] | RD1-score4-1=0| RD1-score4-2=3
+  | RD2= Final
+  | RD2-date= 25 de enero
+  | RD2-team1='''[[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]] | RD2-score1-1=2
+  | RD2-team2=[[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]] | RD2-score2-1=1
+}}
+
+;Final Liguilla 
+{{Partidos|
+local = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]|
+resultado = 2:1''' (2:0) |
+visita = [[Club de Deportes Iquique|Deportes Iquique]]|
+fecha = 25 de enero de 1989 |
+estadio = [[Estadio Nacional de Chile|Estadio Nacional]] |
+ciudad = [[Santiago de Chile|Santiago]] |
+refe = Enrique Marín |
+goleslocal = [[Jaime Pizarro]] {{gol|16}}<br/>[[Arturo Jáuregui Peña|Arturo Jáuregui]] {{gol|35}}|
+golesvisita = {{gol|51}} [[José Luis Russo]]|
+asistencia = 20.287 |
+estado = no plegable|
+}}
+
+== Liguilla de Promoción ==
+
+Los 3 equipos que participaron en esa liguilla, tenían que jugar en una sola sede, en este caso en [[Valparaíso]] y lo disputaron en un formato de todos contra todos en 3 partidos. El ganador jugará en [[Primera División de Chile 1989|Primera División]] para el año 1989, mientras que los 2 perdedores jugarán en [[Segunda División de Chile 1989|Segunda División]] para el mismo año mencionado.
+
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=2
+
+<!-- Actualizar -->
+|fuente=<!-- agregar fuente, por ejemplo RSSSF -->
+
+<!-- Enlaces -->
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_ARI=[[San Marcos de Arica|Deportes Arica]]
+|nombre_TEM=[[Club Deportes Temuco|Deportes Temuco]]
+
+<!-- Estadísticas -->
+|ganados_OHI=2|empates_OHI=0|perdidos_OHI=0|gf_OHI=4|gc_OHI=1 <!-- O'Higgins -->
+|ganados_ARI=0|empates_ARI=1|perdidos_ARI=1|gf_ARI=1|gc_ARI=2 <!-- Deportes Arica -->
+|ganados_TEM=0|empates_TEM=1|perdidos_TEM=1|gf_TEM=0|gc_TEM=2 <!-- Deportes Temuco -->
+
+<!-- Ubicaciones -->
+|orden_equipo= OHI, ARI, TEM
+
+<!-- Colores -->
+|color_PER = #ACE1AF
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1 = PER
+|resultado2 = REL
+|resultado3 = REL
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Jugará en la [[Primera División de Chile 1989]].}}
+{{Leyenda|#F08080|border=white|Jugarán en la [[Segunda División de Chile 1989]].}}
+
+'''1º Fecha'''
+
+{{Partidos|
+fecha       = 18 de enero de 1989 |
+local       = [[San Marcos de Arica|Deportes Arica]] |
+resultado   = 0:0 |
+visita      = [[Club Deportes Temuco|Deportes Temuco]] |
+estadio     = [[Estadio Playa Ancha]] |
+ciudad      = [[Valparaíso]] |
+asistencia  = 1.085|
+refe        = [[Salvador Imperatore]] |
+}}
+
+'''2º Fecha'''
+
+{{Partidos|
+fecha       = 21 de enero de 1989 |
+local       = [[Club Deportivo O'Higgins|O'Higgins]] |
+resultado   = 2:0''' (0:0) |
+visita      = [[Club Deportes Temuco|Deportes Temuco]] |
+estadio     = [[Estadio Playa Ancha]] |
+ciudad      = [[Valparaíso]] |
+asistencia  = 3.871 |
+refe        = Jorge Massardo |
+goleslocal  = [[Sergio Bufarini]] {{gol|47}} <br> [[Juvenal Vargas]] {{gol|51}} |
+golesvisita =  |
+}}
+
+'''3º Fecha'''
+
+{{Partidos|
+fecha       = 25 de enero de 1989 |
+local       = [[Club Deportivo O'Higgins|O'Higgins]] |
+resultado   = 2:1''' (1:1) |
+visita      = [[San Marcos de Arica|Deportes Arica]] |
+estadio     = [[Estadio Playa Ancha]] |
+ciudad      = [[Valparaíso]] |
+asistencia  =  4.708|
+refe        = [[Salvador Imperatore]] |
+goleslocal  = [[Sergio Bufarini]] {{gol|26}} <br>[[Jorge Gómez|Jorge Gómez]] {{gol|90}} |
+golesvisita = {{gol|21}} Francisco Campos|
+}}
+
+* [[Club Deportivo O'Higgins|O'Higgins]] se mantiene en la [[Primera División de Chile 1989|Primera División]] para el año 1989. En tanto, [[San Marcos de Arica|Deportes Arica]] y [[Club Deportes Temuco|Deportes Temuco]] se mantienen en la Segunda División, para la temporada mencionada.
+
+== Goleadores ==
+
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left|{{bandera|PER}} '''[[Juan Jose Oré]] || '''Deportes Iquique || align=center|'''18
+|- style="background:#dfd;"
+|align=left|{{bandera|ARG}} '''[[Carlos Gustavo de Luca]] || '''Deportes La Serena || align=center|'''18
+|- 
+|align=left|{{bandera|CHI}} [[Sergio Salgado]] || Cobresal || align=center|16
+|- 
+|align=left|{{bandera|CHI}} Carlos Sosa || Naval || align=center|14
+|- 
+|align=left|{{bandera|CHI}} [[Juan González Aliaga|Juan González]] || Cobreloa || align=center|13
+|- 
+|align=left|{{bandera|CHI}} [[Rubén Martínez Núñez|Rubén Martínez]] || Cobresal || align=center|13
+|- 
+|align=left|{{bandera|ARG}} [[Edgardo Geoffroy]] || Everton || align=center|12
+|- 
+|align=left|{{bandera|PAR}} [[Javier Araujo Ríos|Javier Araujo]] || Huachipato || align=center|12
+|- 
+|align=left|{{bandera|CHI}} [[Luis Marcoleta]] || Deportes Valdivia || align=center|12
+|- 
+|align=left|{{bandera|CHI}} [[Jaime Baeza]] || Huachipato || align=center|11
+|- 
+|align=left|{{bandera|CHI}} [[Ramón Pérez Araya|Ramón Pérez]] || Palestino || align=center|11
+|- 
+|align=left|{{bandera|CHI}} [[Eduardo Cofré]] || Cobresal || align=center|9
+|- 
+|align=left|{{bandera|CHI}} [[Alfredo Núñez Mendoza|Alfredo Nuñez]] || Palestino || align=center|9 
+|}
+
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=15%|Goles
+!width=200|Partido
+|-
+|{{fecha|18|9|1988}}
+|{{Bandera|tamaño=15px|PER}} [[Juan Jose Oré]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Cobreloa vs. '''Deportes Iquique'''
+|-
+|{{fecha|18|9|1988}}
+|{{Bandera|tamaño=15px|ARG}} [[Carlos Gustavo de Luca]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes La Serena''' vs. Deportes Valdivia
+|-
+|{{fecha|2|10|1988}}
+|{{bandera|tamaño=15px|CHI}} [[Eduardo Cofré]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Cobresal''' vs. Palestino
+|-
+|{{fecha|12|10|1988}}
+|{{Bandera|tamaño=15px|CHI}} Carlos Sosa
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Naval''' vs. Deportes Valdivia
+|-
+|{{fecha|27|11|1988}}
+|{{Bandera|tamaño=15px|CHI}} [[Óscar Arriaza]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Huachipato''' vs. Deportes Valdivia
+|-
+|{{fecha|3|12|1988}}
+|{{Bandera|tamaño=15px|ARG}} [[Edgardo Geoffroy]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Everton''' vs. Deportes Concepción
+|-
+|{{fecha|8|12|1988}}
+|{{Bandera|tamaño=15px|CHI}} [[Juvenal Olmos]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad Católica''' vs. Cobreloa
+|-
+|{{fecha|8|1|1989}}
+|{{bandera|tamaño=15px|CHI}} [[Ramón Pérez Araya|Ramón Pérez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Palestino''' vs. Deportes Iquique  
+|-
+|{{fecha|15|1|1989}}
+|{{Bandera|tamaño=15px|PER}} [[Juan Jose Oré]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Deportes Iquique''' vs. Everton
+|}
+
+== Entrenadores ==
+{| class="wikitable collapsible collapsed" style="margin: auto; margin-top: 2%; font-size: 90%; text-align: left;" width="750"
+|-
+! colspan="4"  style="with:100%; text-align:center;"|<center>Listado de Entrenadores
+|-
+!width="300"|<center>Equipo
+!width="300"|<center>Entrenador
+!width="300"|<center>Jornadas
+|-
+|rowspan=6|Palestino
+|{{bandera|CHI}} [[Luis Ibarra Araya|Luis Ibarra]]
+|align=center | 1.º - 5.º
+|-
+|{{bandera|CHI}} ''Víctor Castañeda''
+|align=center | 6.º - 7.º
+|-
+|{{bandera|CHI}} Jaime Campos
+|align=center | 8.º
+|-
+|{{bandera|CHI}} ''Víctor Castañeda''
+|align=center | 9.º - 10.º
+|-
+|{{bandera|CHI}} [[Luis Ibarra Araya|Luis Ibarra]]
+|align=center | 11.º - 19.º
+|-
+|{{bandera|CHI}} [[Eugenio Jara]]
+|align=center | 20.º en adelante.
+|-
+|rowspan=3|Unión Española
+|{{bandera|CHI}} [[Héctor Pinto]]
+|align=center | 1.º - 7.º
+|-
+|{{bandera|CHI}} ''[[Juan Machuca]]''
+|align=center | 8.º - 21.º
+|-
+|{{bandera|CHI}} [[Luis Santibáñez]]
+|align=center | 22.º en adelante.
+|-
+|rowspan=3|O'Higgins
+|{{bandera|CHI}} [[Juan Carlos Gangas]]
+|align=center | 1.º - 10.º
+|-
+|{{bandera|CHI}} ''Waldo Quiroz''
+|align=center | 11.º - 17.º
+|-
+|{{bandera|URU}} [[Nelson Acosta]]
+|align=center | 18.º en adelante.
+|-
+|rowspan=3|Fernández Vial
+|{{bandera|URU}} [[Nelson Acosta]]
+|align=center | 1.º - 16.º
+|-
+|{{bandera|CHI}} ''Justo Farrán''
+|align=center | 17.º
+|-
+|{{bandera|CHI}} [[Manuel Rodríguez Vega]]
+|align=center | 18.º en adelante.
+|-
+|rowspan=2|Deportes Valdivia
+|{{bandera|CHI}} [[Rolando García Jiménez|Rolando García]]
+|align=center | 1.º - 17.º
+|-
+|{{bandera|CHI}} [[Leonel Herrera Rojas|Leonel Herrera]]
+|align=center | 18.º en adelante.
+|-
+|rowspan=3|Deportes La Serena
+|{{bandera|CHI}} [[Germán Cornejo]]
+|align=center | 1.º - 21.º
+|-
+|{{bandera|CHI}} ''Dagoberto Olivares''
+|align=center | 22.º
+|-
+|{{bandera|CHI}} [[Alberto Quintano]]
+|align=center | 23.º en adelante.
+|}
+
+== Árbitros ==
+{| align="center" cellpadding="2" cellspacing="0" style="background:#F9F9F9; border:1px #aaa solid; border-collapse:collapse; text-align: center; font-size:90%" width="500"
+|- style="background:#B6BDC9; color:#000;"
+! width=300 align=center| Árbitros
+! width=100 align=center| Edad
+! width=100 align=center| Categoría
+|-
+| align=left | Javier Campos  
+| <small>35</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- style="background:#EFF0F3;"
+| align=left | [[Gastón Castro]]
+| <small>39</small>
+| [[Archivo:FIFA logo without slogan.svg|40px]]
+|-
+| align=left | Jorge Cruz  
+| <small>38</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- style="background:#EFF0F3;"
+| align=left | Ulises Espinoza  
+| <small>43</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-
+| align=left | [[Iván Guerrero (árbitro)|Iván Guerrero]]
+| <small>39</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- style="background:#EFF0F3;"
+| align=left | [[Salvador Imperatore]]
+| <small>37</small>
+| [[Archivo:FIFA logo without slogan.svg|40px]]
+|-
+| align=left | Enrique Marín  
+| <small>39</small>
+| [[Archivo:FIFA logo without slogan.svg|40px]]
+|- style="background:#EFF0F3;"
+| align=left | Jorge Massardo
+| <small>40</small>
+| [[Archivo:FIFA logo without slogan.svg|40px]]
+|-
+| align=left | José Muñoz  
+| <small>46</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- style="background:#EFF0F3;"
+| align=left | [[Víctor Ojeda]]
+| <small>43</small>
+| [[Archivo:FIFA logo without slogan.svg|40px]]
+|-
+| align=left | Pedro Roa  
+| <small>33</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- style="background:#EFF0F3;"
+| align=left | Carlos Robles Mella
+| <small>35</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-
+| align=left | [[Hernán Silva Arce|Hernán Silva]]
+| <small>39</small>
+| [[Archivo:FIFA logo without slogan.svg|40px]]
+|- style="background:#EFF0F3;"
+| align=left | Segundo Toledo Vergara
+| <small>41</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|-
+| align=left | Juan Pablo Torrens  
+| <small>40</small>
+| [[Archivo:Logo de la Federación de Fútbol de Chile.png|20px]]
+|- style="background:#EFF0F3;"
+| align=left | Sergio Vásquez  
+| <small>48</small>
+| [[Archivo:FIFA logo without slogan.svg|40px]]
+|}
+
+== Notas ==
+{{listaref|grupo=Nota}}
+== Véase también ==
+* [[Copa DIGEDER 1988]]
+* [[Segunda División de Chile 1988]]
+* [[Tercera División de Chile 1988]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://rsssf.com/tablesc/chilehist.html Chile - Final Tables]
+
+== Bibliografía ==
+* {{cita libro | apellido = Marín Méndez | nombre = Edgardo | enlaceautor = Edgardo Marín Méndez | año = 1995 | título = Centenario historia total del fútbol chileno: 1895-1995 | ubicación = Santiago de Chile | editorial = Editores y Consultores REI}}
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1987]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1988
+| sucesor = [[Primera División de Chile 1989]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1988]]
+[[Categoría:Temporada 1988 de fútbol en Chile|1ra. división]]
+[[Categoría:Fútbol en 1988]]

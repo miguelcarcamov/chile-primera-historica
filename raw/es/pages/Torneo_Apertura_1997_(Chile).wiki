@@ -1,0 +1,615 @@
+{{Ficha de campeonato
+|nombre = Torneo de Apertura de la Primera División de Chile 1997
+|tipo = LXV Campeonato Nacional de Fútbol Profesional «Banco del Estado de Chile» de la Primera División de Chile 1997
+|imagen = Stadium_Chinquihue_World_Cup_U17.jpg
+|imagen_tamaño = 300px
+|imagen_pie = El [[Estadio Regional de Chinquihue]] de [[Puerto Montt]] debuta en la categoría tras el ascenso de [[Deportes Puerto Montt]].
+|ubicación =
+|país = {{CHI}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = {{fecha|15|2|1997}}<br />{{fecha|10|7|1997}}
+|edición = LXV
+|inicio =
+|promoción =
+|marca =
+|premio = Copa [[Banco del Estado de Chile]]
+|recaudación =
+|anterior = [[Primera División de Chile 1996]]
+|actual = Torneo de Apertura 1997
+|siguiente = [[Torneo Clausura 1997 (Chile)|Torneo de Clausura 1997]]
+|página web = https://www.anfp.cl
+|primero = [[Archivo:600px Bianco Con Striscia Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|segundo = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|tercero = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|cuarto = [[Archivo:600px Bianco e Verde (Strisce orizzontale).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|mayor_anotador = {{Bandera|Argentina}} [[David Bisconti]] de [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] (16 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes =
+|participantes = 16
+|partidos = 122
+|victorias =
+|derrotas =
+|est_nombre1 = Socio de TV
+|est1 = [[Metrópolis Intercom]]<br />[[Televisión Nacional de Chile|TVN]]<br />[[VTR (empresa)|VTR Cablexpress]]
+|anotaciones =
+|goles = 362 (2,97 por partido)
+|Ascendidos =
+|Descendidos =
+}}
+
+El '''Torneo Apertura de la [[Primera División de Chile|Primera División]] de 1997''' fue el primero de los dos torneos disputados en la primera categoría del [[fútbol]] profesional [[chile]]no en el año 1997.
+
+El campeón del torneo fue [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]], que logró su estrella número 7. 
+
+Fue el debut y antecedente directo de los actuales torneos cortos. Este formato que es igual al formato argentino, solo duró por este año, pero se retomaría en 2002, con la adopción de la modalidad [[Primera División de México|mexicana]] y el estreno de los ''play-offs'' hasta 2012.
+
+[[Club Social y Deportivo Colo-Colo|Colo-Colo]] y [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] que precisamente definieron este torneo en una final en partidos de ida y vuelta, también aprovecharon de representar a [[Chile]] en la [[Copa Libertadores 1997]], donde se enfrentaron 4 veces (2 en la fase de grupos y otros 2 en cuartos de final y el saldo fue con 2 triunfos albos, 1 triunfo cruzado y un empate). Colo Colo llegó hasta las semifinales, mientras que Universidad Católica llegó hasta los cuartos de final, donde fue eliminado por sus compatriotas del equipo albo.
+
+En este torneo participaron 16 equipos, que jugaron en una ronda en un [[sistema de todos-contra-todos]].
+
+El campeón de cada torneo (Apertura y Clausura) consigue un cupo directo para la [[Copa Libertadores 1998]].
+
+Los descensos a [[Primera B (Chile)|Primera B]] se definen al final de la temporada con una tabla acumulada, que reúne los puntajes de ambos torneos.
+== Ascensos y descensos ==
+<center>
+{|
+|- style="vertical-align: top"
+|
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{creciente}} Ascendidos de la [[Primera B de Chile 1996]]
+|- style="background: #ACE1AF" 
+|align=center|'''1°
+|'''[[Deportes La Serena]]
+|- style="background: #ACE1AF" 
+|align=center|'''2°
+|'''[[Deportes Puerto Montt]]
+|}
+
+</td><td valign=top>
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{decreciente}} Descendidos en la [[Primera División de Chile 1996|temporada 1996]]
+|- style="background: #FF8888" 
+|align=center|'''15º
+|'''[[Regional Atacama]]
+|- style="background: #FF8888" 
+|align=center|'''16º
+|'''[[O'Higgins de Rancagua|O'Higgins]]
+|}
+|}
+</center>
+
+== Equipos por región ==
+{{cuadro imagen|
+{{Etiqueta imagen inicio|imagen=Chile loc map.svg|ancho=300|posición=center}}
+{{Etiqueta imagen pequeña|x=-135.0|y=-101.0|escala=-1|texto='''[[Club de Deportes Cobreloa|Cobreloa]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-56.0|y=-121.0|escala=-1|texto='''[[Club de Deportes Antofagasta|Deportes Antofagasta]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-145.70|y=-228.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club de Deportes La Serena|Deportes La Serena]]'''}}
+{{Etiqueta imagen pequeña|x=-64.0|y=-233.0|escala=-1|texto='''[[Coquimbo Unido]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-50.0|y=-269.0|escala=-1|texto='''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-152.0|y=-278.0|escala=-1|texto=[[Archivo:Red pog.svg|10px]]}}
+{{Etiqueta imagen pequeña|x=-70.0|y=-330.0|escala=-1|texto='''[[Club Deportivo Huachipato|Huachipato]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-125.0|y=-333.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Social y de Deportes Concepción|Deportes Concepción]]''' }}
+{{Etiqueta imagen pequeña|x=-50.0|y=-358.0|escala=-1|texto='''[[Club de Deportes Temuco|Deportes Temuco]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-42.0|y=-393.0|escala=-1|texto='''[[Club de Deportes Osorno|Provincial Osorno]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-55.0|y=-405.0|escala=-1|texto='''[[Club de Deportes Puerto Montt|D. Puerto Montt]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-150.01|y=-500|escala=-1|texto=}}
+{{Etiqueta imagen fin}}}}
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" | Región
+!align=center style="color:#FFFFFF; background-color:#000000;" | N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" | Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 6
+|align=center| [[Audax Italiano La Florida|Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 2
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] y [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 2
+|align=center| [[Coquimbo Unido]] y [[Club de Deportes La Serena|Deportes La Serena]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 2
+|align=center| [[Club Deportes Concepción|Deportes Concepción]] y [[Club Deportivo Huachipato|Huachipato]]
+|-
+|[[Archivo:Flag of Los Lagos Region, Chile.svg|25x25px|border|link=]] [[Región de Los Lagos|Los Lagos]]
+|align=center| 2
+|align=center| [[Club Deportivo Provincial Osorno|Provincial Osorno]] y [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 1
+|align=center| [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] 
+|-
+|[[Archivo:Flag of La Araucanía Region.svg|25x25px|border|link=]] [[Región de la Araucanía|Araucanía]]
+|align=center| 1
+|align=center| [[Club de Deportes Temuco|Deportes Temuco]]
+|-
+|}
+</center>
+
+{{nueva columna}}
+<center>
+{| border=0
+| <div style="position:relative;">
+[[Archivo:Comunas de Santiago (plain).svg|thumb|310px|Ubicación de los clubes del [[Gran Santiago]].]]
+{{Etiqueta imagen|x=0.87 |y=0.81 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Audax Italiano La Florida|Audax Italiano]]</small>}}
+{{Etiqueta imagen|x=0.76 |y=0.57 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Universidad de Chile|Universidad de Chile]]</small>}}
+{{Etiqueta imagen|x=0.78 |y=0.70 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]</small>}}
+{{Etiqueta imagen|x=0.66 |y=0.32 |escala=250|texto=<small>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.30 |y=0.39 |escala=250|texto=<small> [[Unión Española]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.61 |y=0.77 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]][[Club Deportivo Palestino|Palestino]]</small>}}
+</center>
+{{fin columnas}}
+{{espacio}}
+
+== Resultados ==
+
+{{AP|Anexo:Torneo Apertura 1997 (Chile) - Resultados de la fase regular}}
+
+== Tabla final ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|puntos_ganado=3
+
+<!-- Actualizar -->
+|fuente=
+
+<!-- Enlaces -->
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_TEM=[[Club de Deportes Temuco|Deportes Temuco]]
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_DCO=[[Deportes Concepción]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_CQU=[[Coquimbo Unido]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_DLS=[[Club de Deportes La Serena|Deportes La Serena]]
+|nombre_OSO=[[Provincial Osorno]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_AUD=[[Audax Italiano La Florida|Audax Italiano]]
+|nombre_UNE=[[Unión Española]]
+|nombre_PMO=[[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|nombre_ANT=[[Club de Deportes Antofagasta|Deportes Antofagasta]]
+
+<!-- Estadísticas -->
+|ganados_UCA=11|empates_UCA=4|perdidos_UCA=0|gf_UCA=36|gc_UCA=13
+|ganados_COL=11|empates_COL=4|perdidos_COL=0|gf_COL=27|gc_COL=12
+|ganados_UCH=8|empates_UCH=6|perdidos_UCH=1|gf_UCH=31|gc_UCH=14
+|ganados_TEM=7|empates_TEM=1|perdidos_TEM=7|gf_TEM=26|gc_TEM=18
+|ganados_CLO=6|empates_CLO=4|perdidos_CLO=5|gf_CLO=26|gc_CLO=22
+|ganados_DCO=6|empates_DCO=4|perdidos_DCO=5|gf_DCO=21|gc_DCO=26
+|ganados_HUA=5|empates_HUA=5|perdidos_HUA=5|gf_HUA=20|gc_HUA=17
+|ganados_CQU=6|empates_CQU=2|perdidos_CQU=7|gf_CQU=28|gc_CQU=26
+|ganados_SWA=4|empates_SWA=8|perdidos_SWA=3|gf_SWA=24|gc_SWA=24
+|ganados_DLS=5|empates_DLS=3|perdidos_DLS=7|gf_DLS=23|gc_DLS=25
+|ganados_OSO=3|empates_OSO=8|perdidos_OSO=4|gf_OSO=16|gc_OSO=18
+|ganados_PAL=4|empates_PAL=4|perdidos_PAL=7|gf_PAL=12|gc_PAL=24
+|ganados_AUD=3|empates_AUD=3|perdidos_AUD=9|gf_AUD=21|gc_AUD=24
+|ganados_UNE=4|empates_UNE=1|perdidos_UNE=10|gf_UNE=15|gc_UNE=35
+|ganados_PMO=2|empates_PMO=4|perdidos_PMO=9|gf_PMO=18|gc_PMO=29
+|ganados_ANT=2|empates_ANT=2|perdidos_ANT=11|gf_ANT=14|gc_ANT=31
+
+<!-- Ubicaciones -->
+|orden_equipo= UCA, COL, UCH, TEM, CLO, DCO, HUA, CQU, SWA, DLS, OSO, PAL, AUD, UNE, PMO, ANT
+
+<!-- Colores -->
+|color_LIB = #ACE1AF
+|color_CON = #D0F0C0
+
+<!-- Claves -->
+|resultado1 = LIB
+|resultado2 = LIB
+|resultado3 = CON
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#ACE1AF|border=white|Juega final por el campeonato.}}
+{{Leyenda|#D0F0C0|border=white|Clasifica a la [[Copa Conmebol 1997]].}}
+
+== Final por el Campeonato ==
+
+Como [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Social y Deportivo Colo-Colo|Colo-Colo]] finalizaron la fase regular del torneo con el mismo puntaje, se tuvo que jugar una serie de partidos de definición. El ganador se corona campeón y clasifica a la [[Copa Libertadores 1998]].
+
+{{Partidos|
+local = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]|
+resultado = 1:0''' (0:0)|
+visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+fecha = 8 de julio de 1997|
+estadio = [[Estadio Monumental (Chile)|Estadio Monumental David Arellano]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])|
+refe = [[Mario Sánchez Yantén|Mario Sánchez]]|
+asistencia = 30.000|
+goleslocal = [[Ivo Basay|Basay]] {{gol|90}}
+}}
+
+=== Partido de ida ===
+
+<br />
+{| align=center cellpadding=0 cellspacing=0 width=100%
+| width=60% |
+{| align=center border=1 cellspacing=0 cellpadding=0 style="border: 1px #EBF5FF solid; border-collapse: collapse"
+|- align=center
+! bgcolor=#006699 width=50% | <br /><span style="color:white">COLO-COLO<br />1</span>
+! bgcolor=#006699 width=50% | <br /><span style="color:white">UNIVERSIDAD CATÓLICA<br />0</span>
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Marcelo Ramírez]]
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Nelson Tapia]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Mario Salas]]
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Brasil}} [[Caté]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Pedro Reyes González|Pedro Reyes]]
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Dante Poli]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Juan Carlos González Izurieta|Juan Carlos González]]
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Javier Margas]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Francisco Rojas Rojas|Francisco Rojas]]
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Nelson Garrido Muñoz|Nelson Garrido]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Brasil}} [[Emerson Pereira]]
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Nelson Parraguez]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Argentina}} [[Marcelo Espina]]
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Jaime Pizarro]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Argentina}} [[Marcelo Barticciotto]] {{salió|87}}
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Alejandro Osorio]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[José Luis Sierra Pando|José Luis Sierra]]
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Argentina}} [[Ricardo Lunari]] {{salió|77}}
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Richard Zambrano]] {{salió|70}}
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Argentina}} [[David Bisconti]]
+|-
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Chile}} [[Ivo Basay]] {{gol|90}}
+|bgcolor=#EBF5FF style=font-size:95%|&nbsp;&nbsp; {{bandera|Argentina}} [[Alberto Federico Acosta|Alberto Acosta]]
+|-
+|bgcolor=#f9f9f9 style=font-size:95%|'''DT: {{bandera|Paraguay}} [[Gustavo Benítez]]'''
+|bgcolor=#f9f9f9 style=font-size:95%|'''DT: {{bandera|Chile}} [[Fernando Carvallo]]'''
+|-
+|style="vertical-align:top; font-size:85%"|'''Cambios:'''<br /> {{bandera|Chile}} [[Luka Tudor]] {{entró|70}} &nbsp;<br /> {{bandera|Chile}} [[Juan Carlos Alegría]] {{entró|87}}
+|style="vertical-align:top; font-size:85%"|'''Cambios:'''<br /> {{bandera|Chile}} [[Mario Lepe]] {{entró|77}}
+|-
+|style="vertical-align:top; font-size:85%"|'''Amonestados:<br />'''[[Archivo:Yellow card.svg|9px]] [[Pedro Reyes (futbolista)|Reyes]]<br />[[Archivo:Yellow card.svg|9px]] [[Juan Carlos González|González]]<br />[[Archivo:Yellow card.svg|9px]] [[Mario Salas|Salas]]
+|style="vertical-align:top; font-size:85%"|'''Amonestados:<br />'''[[Archivo:Yellow card.svg|9px]] [[Mario Lepe|Lepe]]
+|}
+|}
+<br />
+
+{{Partidos|
+local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]|
+resultado = 3:0''' (2:0)|
+global = ''3:1''|
+visita = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]|
+fecha = 10 de julio de 1997|
+estadio = [[Estadio Nacional de Chile|Estadio Nacional]]|
+ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])|
+refe = M. Peña|
+asistencia = 45.000|
+goleslocal = [[Alberto Federico Acosta|Acosta]] {{gol|2}} <br />[[David Bisconti|Bisconti]] {{gol|24}} <br />[[Ricardo Lunari|Lunari]] {{gol|82}}
+}}
+
+=== Partido de vuelta ===
+
+{| width=100%
+|width=17%|{{Camisetas
+ |pattern_la     = _ucatólica1997a
+ |pattern_b      = _ucatólica1997a
+ |pattern_ra     = _ucatólica1997a
+ |pattern_sh     = 
+ |pattern_so     = _católica1997a
+ |leftarm        = FF0000
+ |body           = FF0000
+ |rightarm       = FF0000
+ |shorts         = FFFFFF
+ |socks          = FF0000
+}}
+|width=66% rowspan=2|
+{|  cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50%|[[Archivo:600px Bianco Con Striscia Blu.png|50px]]<br />{{tc|Club Deportivo Universidad Católica (fútbol)|Universidad Católica}} <br /> 3
+!width=50%|[[Archivo:Bianco e Nero.svg|50px]]<br />{{tc|Club Social y Deportivo Colo-Colo|Colo-Colo}}<br /> 0
+|- bgcolor=#006699 style="color:white;"
+|colspan=2|10 de julio de 1997 20:00 (UTC-4)<br />{{tc|Estadio Nacional de Chile|Estadio Nacional}}, {{tc|Santiago de Chile|Santiago}} {{tc|Ñuñoa|(Ñuñoa)}}, {{tc|Chile}} — 45.000 espectadores.
+|-style="border-bottom:1px solid #aaa;"
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;1||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|CHI}} [[Nelson Tapia]]||
+|-
+|&nbsp;&nbsp;17||[[Defensa (fútbol)|DEF]]||{{Bandera|Brasil}} [[Catê|Caté]]||
+|-
+|&nbsp;&nbsp;7||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Nelson Parraguez]]||
+|-
+|&nbsp;&nbsp;15||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Javier Margas]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;16||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Nelson Garrido Muñoz|Nelson Garrido]]||
+|-
+|&nbsp;&nbsp;6||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Mario Lepe]] {{cap}}||
+|-
+|&nbsp;&nbsp;5||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Jaime Pizarro]]||
+|-
+|&nbsp;&nbsp;23||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Alejandro Osorio]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;8||[[Centrocampista|MED]]||{{Bandera|Argentina}} [[Ricardo Lunari]]||
+|-
+|&nbsp;&nbsp;11||[[Delantero|DEL]]||{{Bandera|Argentina}} [[David Bisconti]]||{{salió|66}}
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;9||[[Delantero|DEL]]||{{Bandera|Argentina}} [[Alberto Federico Acosta|Alberto Acosta]]||
+|-
+!colspan=2|Entrenador
+|{{Bandera|CHI}} [[Fernando Carvallo]]
+|}
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;1||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|Chile}} [[Marcelo Ramírez]]||
+|-
+|&nbsp;&nbsp;2||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Francisco Fernández Torrejón|Francisco Fernández]]||
+|-
+|&nbsp;&nbsp;3||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Pedro Reyes (futbolista)|Pedro Reyes]]||
+|-
+|&nbsp;&nbsp;18||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Marco Villaseca]]||{{salió|34}}
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;17||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Francisco Rojas Rojas|Francisco Rojas]]||
+|-
+|&nbsp;&nbsp;5||[[Centrocampista|MED]]||{{Bandera|Brasil}} [[Emerson Pereira]]||
+|-
+|&nbsp;&nbsp;8||[[Centrocampista|MED]]||{{Bandera|Argentina}} [[Marcelo Espina]]||
+|-
+|&nbsp;&nbsp;7||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Marcelo Barticciotto]]||{{salió|68}}
+|-style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;10||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Jose Luis Sierra (futbolista)|Jose Luis Sierra]]||
+|-
+|&nbsp;&nbsp;9||[[Delantero|DEL]]||{{Bandera|Chile}} [[Richard Zambrano]]||{{salió|68}}
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;11||[[Delantero|DEL]]||{{Bandera|Chile}} [[Ivo Basay]] {{cap}}||
+|-
+!colspan=2|Entrenador
+|{{Bandera|PAR}} [[Gustavo Benítez]]
+|}
+|-
+!colspan=2|Sustituciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|10||[[Delantero|DEL]]||width=65%|{{bandera|CHI}} [[Luis Pérez Ramírez|Luis Pérez]]||width=15%|{{entró|66}}
+
+|}
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|25||[[Guardameta (fútbol)|POR]]||width=65%|{{bandera|URU}} [[Claudio Arbiza]]||width=15%|{{entró|34}}
+|-
+|width=10%|24||[[Delantero|DEL]]||width=65%|{{bandera|CHI}} [[Luka Tudor]]||width=15%|{{entró|68}}
+|-
+|width=10%|13||[[Delantero|DEL]]||width=65%|{{bandera|CHI}} [[Manuel Neira]]||width=15%|{{entró|68}}
+|}
+|-
+!colspan=2|Goles
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{gol}}||width=10%|2'||Alberto Acosta||width=10%|1–0
+|-
+|width=10% align=center|{{gol}}||width=10%|24'||David Bisconti||width=10%|2–0
+|-
+|width=10% align=center|{{gol}}||width=10%|82'||Ricardo Lunari||width=10%|3–0
+|}
+|width=50%|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|}
+|-
+!colspan=2|Amonestaciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50% colspan=1|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{ama}}||width=10%|8'||Ricardo Lunari
+|-
+|width=10% align=center|{{roj}}||width=10%|82'||Ricardo Lunari
+|}
+|width=50% colspan=2|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{roj}}||width=10%|31'||Marcelo Ramírez
+|-
+| width="10%" align="center" |{{ama}}|| width="10%" |36'||Marcelo Espina
+|-
+| width="10%" align="center" |{{ama}}|| width="10%" |64'||Marcelo Barticciotto
+|-
+|}
+|-
+
+|colspan=3 align=center|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=60%
+|-
+!Árbitro
+|align=left|{{Bandera|CHI}} Luis Mariano Peña
+|- valign=top
+!rowspan=2|Árbitros asistentes
+|align=left|{{Bandera|CHI}} Jorge Díaz
+|-
+|align=left|{{Bandera|CHI}} Juan Riquelme
+|-
+!Cuarto Árbitro
+|align=left|{{Bandera|CHI}} Christian Lemus
+|}
+
+|}
+|width=100%|
+{{Uniforme|color completo=FFFFFF|color pantalón=000000|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_med=svg|trama camiseta=_colocolo2013h|trama brazos=_o'higgins09h|trama medias=_3 stripes white-grey|}}
+|}
+<br />
+
+== Campeón ==
+<br />
+{| cellspacing=0 width=100%
+|-
+|align=center|{{bandera|Chile|tamaño=50px}}
+|-
+|align=center|'''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|-
+|align=center|'''7° título'''
+|}
+
+== Goleadores ==
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left|'''{{Bandera|tamaño=15px|ARG}} [[David Bisconti]]'''
+|'''Universidad Católica'''
+|'''15'''
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Walter Otta]]
+|Deportes Puerto Montt
+|11
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Alberto Acosta]]
+|Universidad Católica
+|10
+|-
+|align=left|{{Bandera|tamaño=15px|ARG}} [[Sergio Gioino]]
+|Provincial Osorno
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Rodrigo Barrera]]
+|Universidad de Chile
+|9
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Pedro González Vera|Pedro González]]
+|Cobreloa
+|8
+|-
+|align=left|{{Bandera|tamaño=15px|PAR}} [[Richart Báez]]
+|Universidad de Chile
+|7
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Carlos Madrid]]
+|Coquimbo Unido
+|7
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Ivo Basay]]
+|Colo-Colo
+|6
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Fernando Vergara]]
+|Colo-Colo
+|6
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Jorge Contreras Lira|Jorge Contreras]]
+|Santiago Wanderers
+|6
+|-
+|align=left|{{Bandera|tamaño=15px|CHI}} [[Juan Castillo Balcázar|Juan Castillo]]
+|Deportes Temuco
+|6
+|}
+
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=15%|Goles
+!width=200|Partido
+|-
+|{{fecha|16|2|1997}}
+|{{Bandera|tamaño=15px|URU}} [[Marcelo Fracchia]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Deportes Antofagasta vs. '''Deportes Temuco'''
+|-
+|{{fecha|24|3|1997}}
+|{{Bandera|tamaño=15px|ARG}} [[David Bisconti]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad Católica''' vs Unión Española  
+|-
+|{{fecha|9|3|1997}}
+|{{Bandera|tamaño=15px|ARG}} [[Walter Otta]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Palestino vs '''Deportes Puerto Montt'''
+|-
+|{{fecha|16|3|1997}}
+|{{Bandera|tamaño=15px|PAR}} [[Hugo Brizuela]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Audax Italiano''' vs Deportes Antofagasta
+|-
+|{{fecha|29|3|1997}}
+|{{Bandera|tamaño=15px|PAR}} [[Richart Báez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad de Chile''' vs Unión Española
+|-
+|{{fecha|5|4|1997}}
+|{{Bandera|tamaño=15px|CHI}} [[Juan Carlos Madrid]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Coquimbo Unido''' vs Deportes Puerto Montt
+|-
+|{{fecha|12|4|1997}}
+|{{Bandera|tamaño=15px|ARG}} [[Alberto Federico Acosta|Alberto Acosta]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad Católica''' vs Deportes Concepción
+|-
+|{{fecha|31|5|1997}}
+|{{Bandera|tamaño=15px|CHI}} [[Rodrigo Barrera]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad de Chile''' vs Santiago Wanderers
+|}
+
+== Estadísticas ==
+
+* '''El equipo con mayor cantidad de partidos ganados:''' [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Colo-Colo]] 11 triunfos.
+* '''El equipo con menor cantidad de partidos perdidos:''' [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Colo-Colo]] 0 derrotas.
+* '''El equipo con menor cantidad de partidos ganados:''' [[Deportes Puerto Montt]] y [[Deportes Antofagasta]] 2 triunfos.
+* '''El equipo con mayor cantidad de partidos perdidos:''' [[Deportes Antofagasta]] 11 derrotas.
+* '''El equipo con mayor cantidad de empates:''' [[Provincial Osorno]] y [[Santiago Wanderers]] 8 empates.
+* '''El equipo con menor cantidad de empates:''' [[Deportes Temuco]] y [[Unión Española]] 1 empate.
+* '''El equipo más goleador del torneo:''' [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 36 goles a favor.
+* '''El equipo más goleado del torneo:''' [[Unión Española]] 35 goles en contra.
+* '''El equipo menos goleado del torneo:''' [[Colo-Colo]] 12 goles en contra.
+* '''El equipo menos goleador del torneo:''' [[Club Deportivo Palestino|Palestino]] 12 goles a favor.
+* '''Mejor diferencia de gol del torneo:''' [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] convirtió 23 goles más de los que recibió.
+* '''Peor diferencia de gol del torneo:''' [[Unión Española]] recibió 20 goles más de los que convirtió.
+* '''Mayor goleada del torneo:''' [[Deportes Temuco]] 6-1 [[Deportes La Serena]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 7-2 [[Deportes Concepción]], [[Club Universidad de Chile|Universidad de Chile]] 5-0 [[Deportes Concepción]] .
+
+== Véase también ==
+
+* [[Torneo Clausura 1997 (Chile)]]
+* [[Torneo Apertura 1997 de Primera B (Chile)]]
+* [[Torneo Clausura 1997 de Primera B (Chile)]]
+* [[Tercera División de Chile 1997]]
+* [[Cuarta División de Chile 1997]]
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile97.html RSSSF Chile 1997]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1996]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Apertura
+| período = 1997
+| sucesor = [[Torneo Clausura 1997 (Chile)|Clausura 1997]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1997]]
+[[Categoría:Temporada 1997 de fútbol en Chile|1ra. división]]

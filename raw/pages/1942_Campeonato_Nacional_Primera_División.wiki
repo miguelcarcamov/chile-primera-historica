@@ -1,0 +1,206 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional de Fútbol Profesional]] 
+|dates= 6 June 1942 – 8 November 1942
+|champions=[[Santiago Morning]] (1st title)
+|relegated=
+|matches=90
+|goals=349
+|continental_cup1=
+|continental_cup1_qualifiers=
+|top_goalscorer= [[Domingo Romo]]<br />(16 goals)
+|biggest_home_win= {{nowrap|[[Unión Española]] 7–1 [[Santiago National]]<br />(5 July)}}
+|biggest_away_win= 
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=297,874
+|average_attendance=3,309
+|prev_season=[[1941 Primera División de Chile|1941]]
+|next_season=[[1943 Primera División de Chile|1943]]
+}}
+The '''1942 Campeonato Nacional de Fútbol Profesional''' was Chilean first tier’s 10th season. [[Santiago Morning]] was the tournament’s champion, winning its first title.<ref>{{cite web |url =http://www.anfp.cl/noticia/19121/santiago-morning-cumple-110-anos-de-historia-en-el-futbol-chileno |title =Santiago Morning cumple 110 años de historia en el fútbol chileno |publisher =[[ANFP]] |accessdate =28 February 2018 |archive-date =26 April 2019 |archive-url =https://web.archive.org/web/20190426213117/http://www.anfp.cl/noticia/19121/santiago-morning-cumple-110-anos-de-historia-en-el-futbol-chileno |url-status =dead }}</ref>
+
+[[File:Santiago Morning, Estadio, 1942-11-06 (30).jpg|thumb|Santiago Morning's 1942 champion team]]
+
+==Scores==
+{| class="wikitable" style="text-align:center"
+|-
+!width="90"|&nbsp;!!width="30"|<small>[[Audax Italiano|AUD]]</small>!!width="30"|<small>[[Badminton F.C.|BAD]]</small>!!width="30"|<small>[[Colo-Colo|COL]]</small>!!width="30"|<small>[[C.D. Green Cross|GCR]]</small>!!width="30"|<small>[[Deportes Magallanes|MAG]]</small>!!width="30"|<small>[[Santiago Morning|SMO]]</small>!!width="30"|<small>[[Santiago National|SNA]]</small>!!width="30"|<small>[[Unión Española|UES]]</small>!!width="30"|<small>[[Club Deportivo Universidad Católica|UCA]]</small>!!width="30"|<small>[[Club Universidad de Chile|UCH]]</small>
+|-
+!<small>[[Audax Italiano|Audax]]</small>
+|bgcolor="#CCCCCC"|
+|2–2
+|0–2
+|4–1
+|2–3
+|2–0
+|3–1
+|3–0
+|1–0
+|1–1
+|-
+!<small>[[Badminton F.C.|Bádminton]]</small>
+|4–2
+|bgcolor="#CCCCCC"|
+|2–4
+|2–3
+|2–2
+|0–1
+|4–2
+|2–2
+|1–3
+|2–2
+|-
+!<small>[[Colo-Colo]]</small>
+|1–1
+|0–1
+|bgcolor="#CCCCCC"|
+|6–1
+|0–2
+|0–2
+|4–2
+|4–1
+|3–1
+|0–0
+|-
+!<small>[[C.D. Green Cross|Green Cross]]</small>
+|3–2
+|2–2
+|3–3
+|bgcolor="#CCCCCC"|
+|0–5
+|1–2
+|6–1
+|0–3
+|2–1
+|2–2
+|-
+!<small>[[Deportes Magallanes|Magallanes]]</small>
+|2–3
+|4–1
+|1–1
+|0–2
+|bgcolor="#CCCCCC"|
+|1–5
+|4–1
+|2–1
+|3–2
+|1–0
+|-
+!<small>[[Santiago Morning|S. Morning]]</small>
+|5–1
+|4–0
+|1–2
+|2–2
+|4–2
+|bgcolor="#CCCCCC"|
+|2–0
+|3–0
+|3–0
+|3–1
+|-
+!<small>[[Santiago National|S. National]]</small>
+|0–0
+|1–6
+|0–1
+|3–6
+|1–3
+|3–7
+|bgcolor="#CCCCCC"|
+|0–1
+|2–2
+|1–5
+|-
+!<small>[[Unión Española|U. Española]]</small>
+|3–1
+|2–1
+|0–3
+|1–2
+|2–3
+|1–5
+|7–1
+|bgcolor="#CCCCCC"|
+|2–4
+|1–2
+|-
+!<small>[[Club Deportivo Universidad Católica|U. Católica]]</small>
+|1–0
+|0–0
+|0–6
+|0–2
+|0–2
+|1–1
+|2–3
+|1–6
+|bgcolor="#CCCCCC"|
+|0–2
+|-
+!<small>[[Club Universidad de Chile|U. de Chile]]</small>
+|1–2
+|3–1
+|2–2
+|1–1
+|1–2
+|1–1
+|2–1
+|1–3
+|1–1
+|bgcolor="#CCCCCC"|
+|-
+|}
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|winpoints=2
+
+|team1=SMO|name_SMO=[[Santiago Morning]]
+|team2=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team3=COL|name_COL=[[Colo-Colo]]
+|team4=GCR|name_GCR=[[C.D. Green Cross|Green Cross]]
+|team5=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team6=AUD|name_AUD=[[Audax Italiano]]
+|team7=UES|name_UES=[[Unión Española]]
+|team8=BAD|name_BAD=[[Bádminton F.C.|Badminton]]
+|team9=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team10=SNA|name_SNA=[[Santiago National]]
+|win_SMO=13|draw_SMO=3|loss_SMO=2|gf_SMO=51|ga_SMO=18
+|win_MAG=13|draw_MAG=2|loss_MAG=3|gf_MAG=48|ga_MAG=28
+|win_COL=10|draw_COL=5|loss_COL=3|gf_COL=42|ga_COL=20
+|win_GCR=7|draw_GCR=5|loss_GCR=6|gf_GCR=39|ga_GCR=46
+|win_UCH=5|draw_UCH=8|loss_UCH=5|gf_UCH=28|ga_UCH=25
+|win_AUD=7|draw_AUD=4|loss_AUD=7|gf_AUD=30|ga_AUD=30
+|win_UES=7|draw_UES=1|loss_UES=10|gf_UES=36|ga_UES=38
+|win_BAD=4|draw_BAD=6|loss_BAD=8|gf_BAD=33|ga_BAD=39
+|win_UCA=3|draw_UCA=4|loss_UCA=11|gf_UCA=19|ga_UCA=40
+|win_SNA=1|draw_SNA=2|loss_SNA=15|gf_SNA=23|ga_SNA=65
+
+|col_C=#ffd700|text_C=Champions
+|result1=C
+|update=complete|source=
+}}
+
+{{winners||[[Primera División de Chile|Campeonato Profesional]]<br />1942 champions|[[File:SMdeLP.png|30px|Santiago Morning]]<br>[[Santiago Morning]]|1st}}
+
+==Topscorer==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||{{flagicon|CHI}} [[Domingo Romo]]||[[Santiago Morning]]||'''16'''
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+*[https://www.rsssf.org/tablesc/chile42.html RSSSF Chile 1942]
+
+{{Primera División de Chile}}
+
+{{DEFAULTSORT:1942 Primera División de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1942 in Chilean football|Primera]]
+[[Category:1942 in South American football leagues|Chile]]

@@ -1,0 +1,177 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1943
+|imagen = Unión Española, Estadio, 1943-07-30 (49).jpg
+|imagen_pie = Unión Española, campeón de la Primera División 1943
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|fecha de inicio = {{fecha|21|5|1942}}
+|fecha de cierre = {{fecha|20|11|1942}}
+|edición = 11.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Unión Española]]''' (1)
+|subcampeón = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|participantes = 10 equipos
+|partidos = 90
+|goles = 387 {{small|(4,30 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[Luis Machuca]] ([[Unión Española]]) y {{bandera|CHI|tamaño=15px}} [[Víctor Mancilla]] ([[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]) (17 goles)
+|anterior = [[Primera División de Chile 1942|1942]]
+|actual = 1943
+|siguiente = [[Primera División de Chile 1944|1944]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Liga de Primera|Primera División]] de 1943''' fue la 11.º edición de la máxima categoría del [[fútbol]] profesional de [[Chile]].
+
+Tuvo la participación de diez equipos, todos de [[Santiago de Chile|Santiago]], que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]].<ref>{{cita web|título=Primera División 1943|url=https://web.archive.org/web/20230812061655/http://www.golessonamores.cl/edicion/?ed=CHI-1A-1943|sitioweb=Goles son amores|fechaacceso=15 de octubre de 2026}}</ref>
+
+El campeón fue [[Unión Española]], que logró su primer campeonato.<ref>{{cita noticia|título=U. Española obtuvo ayer, por primera vez, el título de campeón profesional de football|url=https://arpa.udp.cl/index.php/la-nacion-15-de-noviembre-de-1943|fechaacceso=15 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=15 de noviembre de 1943|página=1}}</ref>
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px pentasection HEX-E42B2E White.svg}} [[Santiago National Football Club|Santiago National]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco Con Striscia Blu.png}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|600px Blu.png}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile43.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=4|empates_AUD=6|perdidos_AUD=8|gf_AUD=29|gc_AUD=35
+|ganados_BAD=6|empates_BAD=4|perdidos_BAD=8|gf_BAD=36|gc_BAD=39
+|ganados_COL=10|empates_COL=4|perdidos_COL=4|gf_COL=51|gc_COL=26
+|ganados_GRE=9|empates_GRE=1|perdidos_GRE=8|gf_GRE=51|gc_GRE=51
+|ganados_MAG=10|empates_MAG=4|perdidos_MAG=4|gf_MAG=47|gc_MAG=29
+|ganados_SMO=7|empates_SMO=3|perdidos_SMO=8|gf_SMO=45|gc_SMO=51
+|ganados_SNA=2|empates_SNA=2|perdidos_SNA=14|gf_SNA=28|gc_SNA=55
+|ganados_UCA=7|empates_UCA=5|perdidos_UCA=6|gf_UCA=37|gc_UCA=41
+|ganados_UCH=4|empates_UCH=7|perdidos_UCH=7|gf_UCH=24|gc_UCH=34
+|ganados_UNI=9|empates_UNI=8|perdidos_UNI=1|gf_UNI=39|gc_UNI=26
+
+|orden_equipo= UNI, COL, MAG, GRE, UCA, SMO, BAD, UCH, AUD, SNA
+
+|estado_UNI=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px solid HEX-FF0000.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Unión Española]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Estadísticas ==
+=== Goleadores ===
+Según ''[[La Nación (Chile)|La Nación]]'' la tabla de goleadores fue la siguiente:<ref>{{cita noticia|título=En empate Machuca y Manchilla|url=https://arpa.udp.cl/index.php/la-nacion-15-de-noviembre-de-1943|fechaacceso=15 de octubre de 2026|obra=La Nación|fecha=15 de noviembre de 1943|página=1}}</ref>
+
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|rowspan="2" align="center" |1
+|{{bandera|CHI}} [[Luis Machuca]]
+|[[Unión Española]]
+|rowspan="2" align="center" |17
+|-
+|{{bandera|CHI}} [[Víctor Mancilla]]
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+|align="center" |2
+|{{bandera|CHI}} [[Carlos Arancibia]]
+|[[Club de Deportes Green Cross|Green Cross]]
+|align="center" |16
+|-
+|align="center" |3
+|{{bandera|CHI}} [[Domingo Romo]]
+|[[Club de Deportes Santiago Morning|Santiago Morning]]
+|align="center" |15
+|-
+|rowspan="3" align="center" |4
+|{{bandera|CHI}} [[Alfonso Domínguez]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|rowspan="3" align="center" |12
+|-
+|{{bandera|ARG|alt}} [[Carlos Orlandelli]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|-
+|{{bandera|CHI}} [[Armando Contreras]]
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|}
+
+== Véase también ==
+* [[Campeonato de Campeones de Chile 1943|Campeonato de Campeones 1943]]
+* [[Campeonato de los Aspirantes de Chile|Campeonato de los Aspirantes]]
+* [[Campeonato Absoluto de Chile 1943|Campeonato Absoluto 1943]]
+* [[División de Ascenso de Chile 1943|División de Ascenso 1943]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|título=La historia de los campeones 1933-1987|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037373.pdf|año=1988|editorial=[[Empresa Periodística La Nación|La Nación]]|ubicación=Santiago|fechaacceso=14 de octubre de 2026}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile43.html RSSSF Chile 1943]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1942|1942]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1943
+| sucesor = [[Primera División de Chile 1944|1944]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1943]]
+[[Categoría:Temporada 1943 de fútbol en Chile|1]]

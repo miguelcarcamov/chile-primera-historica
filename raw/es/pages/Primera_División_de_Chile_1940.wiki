@@ -1,0 +1,380 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1940
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = UCH1940.jpg
+|imagen_pie = Universidad de Chile, campeón de la Primera División 1940
+|fecha de inicio = {{fecha|12|5|1940}}
+|fecha de cierre = {{fecha|8|12|1940}}
+|edición = 8.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Universidad de Chile|Universidad de Chile]]''' (1)
+|subcampeón = [[Audax Italiano]]
+|participantes = 10 equipos
+|goles = 417 {{small|(4,63 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[Víctor Alonso]] ([[Club Universidad de Chile|Universidad de Chile]]) y {{bandera|CHI|tamaño=15px}} [[Pedro Valenzuela (futbolista)|Pedro Valenzuela]] ([[Club Deportivo Magallanes|Magallanes]]) (20 goles)
+|anterior = [[Primera División de Chile 1939|1939]]
+|actual = 1940
+|siguiente = [[Primera División de Chile 1941|1941]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la [[Liga de Primera|Primera División de Chile]] de 1940''' fue la octava edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 12 de mayo y terminó el 8 de diciembre de 1940.
+
+Contó con la participación de diez equipos, todos de la ciudad de [[Santiago de Chile|Santiago]], que disputaron el torneo bajo el [[sistema de todos contra todos]], en dos ruedas.
+
+El campeón fue [[Club Universidad de Chile|Universidad de Chile]], que consiguió su primer título de la categoría.{{harvnp|Marín|1988|p=45}}
+
+== Equipos participantes ==
+=== Relevos ===
+Previo al inicio del certamen, [[Santiago National Football Club|Santiago National]], que había descendido, y [[Club Deportivo Juventus|Juventus]] se fusionaron formando al club «Santiago National Juventus», participante inscrito en Primera División.
+
+Por su parte, tras un año de receso a causa de la [[guerra civil española]], [[Unión Española]] volvió a participar en la categoría.
+
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;"
+! align="center"|Pos.
+! width=320|{{decreciente}} Descensos
+|- style="background: #FFCCCC;"
+|align="center"|'''10.º'''
+|'''[[Club Deportivo Metropolitano|Metropolitano]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ingresos
+|- style="background: #ACE1AF;"
+|align="center"| -
+|'''[[Unión Española]]'''
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px Nero e Giallo (Strisce Orizzontali).png}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px five horizontal Black White stripes.svg}} [[Santiago National Football Club|Santiago National Juventus]]
+|Santiago
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco Con Striscia Blu.png}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|600px Blu.png}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Desarrollo ==
+=== Clasificación ===
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile40.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National Juventus]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=10|empates_AUD=3|perdidos_AUD=5|gf_AUD=51|gc_AUD=38
+|ganados_BAD=4|empates_BAD=6|perdidos_BAD=8|gf_BAD=38|gc_BAD=47
+|ganados_COL=10|empates_COL=1|perdidos_COL=7|gf_COL=45|gc_COL=37
+|ganados_GRE=7|empates_GRE=4|perdidos_GRE=7|gf_GRE=47|gc_GRE=49
+|ganados_MAG=8|empates_MAG=1|perdidos_MAG=9|gf_MAG=47|gc_MAG=49
+|ganados_SMO=6|empates_SMO=3|perdidos_SMO=9|gf_SMO=43|gc_SMO=48
+|ganados_SNA=8|empates_SNA=6|perdidos_SNA=4|gf_SNA=36|gc_SNA=32
+|ganados_UCA=5|empates_UCA=4|perdidos_UCA=9|gf_UCA=34|gc_UCA=43
+|ganados_UCH=12|empates_UCH=2|perdidos_UCH=4|gf_UCH=46|gc_UCH=31
+|ganados_UNI=3|empates_UNI=4|perdidos_UNI=11|gf_UNI=30|gc_UNI=43
+
+|orden_equipo= UCH, AUD, SNA, COL, GRE, MAG, SMO, BAD, UCA, UNI
+
+|estado_UCH=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Blu.png|borde|50px]]
+|-
+|align=center|'''Campeón<br />[[Club Universidad de Chile|Universidad de Chile]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+=== Evolución de la clasificación ===
+<center>
+{| class="wikitable sortable" style="text-align:center;font-size:85%"
+!width="150"|<center>Equipo/Fecha</center>
+!<span title="Fecha 1" style="cursor:help">1</span>
+!<span title="Fecha 2" style="cursor:help">2</span>
+!<span title="Fecha 3" style="cursor:help">3</span>
+!<span title="Fecha 4" style="cursor:help">4</span>
+!<span title="Fecha 5" style="cursor:help">5</span>
+!<span title="Fecha 6" style="cursor:help">6</span>
+!<span title="Fecha 7" style="cursor:help">7</span>
+!<span title="Fecha 8" style="cursor:help">8</span>
+!<span title="Fecha 9" style="cursor:help">9</span>
+!<span title="Fecha 10" style="cursor:help">10</span>
+!<span title="Fecha 11" style="cursor:help">11</span>
+!<span title="Fecha 12" style="cursor:help">12</span>
+!<span title="Fecha 13" style="cursor:help">13</span>
+!<span title="Fecha 14" style="cursor:help">14</span>
+!<span title="Fecha 15" style="cursor:help">15</span>
+!<span title="Fecha 16" style="cursor:help">16</span>
+!<span title="Fecha 17" style="cursor:help">17</span>
+!<span title="Fecha 18" style="cursor:help">18</span>
+|-
+|[[Club Universidad de Chile|Universidad de Chile]]
+|| 7 || 4 || 3 || 3 || 2 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1
+|-
+|[[Audax Italiano]]
+|| 3 || 3 || 2 
+|bgcolor="#FFD700"| 1 || 3 || 2 || 3 || 6 || 4 || 4 || 3 || 4 || 2 || 5 || 4 || 3 || 2 || 2
+|-
+|[[Santiago National Football Club|Santiago National Juventus]]
+|| 2 || 7 || 5 || 4 || 4 || 6 || 4 || 3 || 5 || 3 || 2 || 2 || 3 || 2 || 3 || 2 || 3 ||3
+|-
+|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|| 5 || 2 
+|bgcolor="#FFD700"| 1 || 2 
+|bgcolor="#FFD700"| 1 || 4 || 6 || 5 || 2 || 2 || 4 || 3 || 4 || 3 || 2 || 4 || 4 ||4
+|-
+|[[Club de Deportes Green Cross|Green Cross]]
+|| 10 || 9 || 8 || 7 || 7 || 5 || 5 || 4 || 6 || 6 || 5 || 5 || 5 || 4 || 5 || 5 || 5 ||5
+|-
+|[[Club Deportivo Magallanes|Magallanes]]
+|| 8 || 6 || 5 || 6 || 5 || 3 || 2 || 2 || 3 || 5 || 7 || 7 || 6 || 6 || 6 || 6 || 6 || 6 
+|-
+|[[Club de Deportes Santiago Morning|Santiago Morning]]
+|bgcolor="#FFD700"| 1 
+|bgcolor="#FFD700"| 1 || 4 || 5 || 6 || 7 || 8 || 10 || 8 || 7 || 6 || 6 || 7 || 7 || 7 || 7 || 7 || 7
+|-
+|[[Club de Deportes Badminton|Badminton]]
+|| 9 || 10 || 10 || 10 || 10 || 9 || 10 || 7 || 7 || 8 || 8 || 9 || 10 || 10 || 9 || 9 || 8 ||8
+|-
+|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|| 6 || 8 || 8 || 8 || 8 || 10 || 9 || 8 || 9 || 9 || 9 || 10 || 8 || 8 || 10 || 8 || 9 || 9 
+|-
+|[[Unión Española]]
+|| 4 || 5 || 7 || 9 || 9 || 8 || 7 || 9 || 10 || 10 || 10 || 8 || 9 || 9 || 8 || 10 || 10 || 10
+|}
+</center>
+
+=== Resultados ===
+<center>
+{{#invoke:football results|main
+| fuente= [https://www.rsssf.org/tablesc/chile40.html RSSSF]
+| actualizado=completo
+| estilo_partidos= FBR
+| nota_a= si
+
+|equipo1=AUD |simplificado_AUD=[[Audax Italiano|AI]]
+|equipo2=BAD 
+|equipo3=COL |simplificado_COL=[[Club Social y Deportivo Colo-Colo|CC]]
+|equipo4=GRE |simplificado_GRE=[[Club de Deportes Green Cross|GC]]
+|equipo5=MAG 
+|equipo6=SMO |simplificado_SMO=[[Club de Deportes Santiago Morning|SM]]
+|equipo7=SNA |simplificado_SNA=[[Santiago National Football Club|SNJ]]
+|equipo8=UNI |simplificado_UNI=[[Unión Española|UE]]
+|equipo9=UCH 
+|equipo10=UCA |simplificado_UCA=[[Club Deportivo Universidad Católica (fútbol)|UC]]
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SNA=[[Santiago National Football Club|Santiago National Juventus]]
+|nombre_UNI=[[Unión Española]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+
+| partido_AUD_BAD=3-1
+| partido_AUD_COL=2-5
+| partido_AUD_GRE=3-1
+| partido_AUD_MAG=2-1
+| partido_AUD_SMO=4-1
+| partido_AUD_SNA=2-2
+| partido_AUD_UNI=5-2
+| partido_AUD_UCH=1-3
+| partido_AUD_UCA=5-1
+
+| partido_BAD_AUD=4-4
+| partido_BAD_COL=1-3
+| partido_BAD_GRE=3-3
+| partido_BAD_MAG=4-2
+| partido_BAD_SMO=5-2
+| partido_BAD_SNA=1-3
+| partido_BAD_UNI=2-2
+| partido_BAD_UCH=1-3
+| partido_BAD_UCA=2-2
+
+| partido_COL_AUD=3-5
+| partido_COL_BAD=5-2
+| partido_COL_GRE=2-5
+| partido_COL_MAG=0-2
+| partido_COL_SMO=2-2
+| partido_COL_SNA=3-0
+| partido_COL_UNI=3-2
+| partido_COL_UCH=3-1
+| partido_COL_UCA=2-3
+
+| partido_GRE_AUD=2-4
+| partido_GRE_BAD=1-3
+| partido_GRE_COL=2-1
+| partido_GRE_MAG=5-1
+| partido_GRE_SMO=2-5
+| partido_GRE_SNA=3-1
+| partido_GRE_UNI=2-2
+| partido_GRE_UCH=4-3
+| partido_GRE_UCA=4-3
+
+| partido_MAG_AUD=3-2
+| partido_MAG_BAD=5-1
+| partido_MAG_COL=4-6
+| partido_MAG_GRE=4-1
+| partido_MAG_SMO=2-4
+| partido_MAG_SNA=2-4
+| partido_MAG_UNI=2-1
+| partido_MAG_UCH=4-4
+| partido_MAG_UCA=4-1
+
+| partido_SMO_AUD=1-1
+| partido_SMO_BAD=3-5
+| partido_SMO_COL=1-3
+| partido_SMO_GRE=5-1
+| partido_SMO_MAG=2-5
+| partido_SMO_SNA=3-3
+| partido_SMO_UNI=2-1
+| partido_SMO_UCH=2-3
+| partido_SMO_UCA=1-2
+
+| partido_SNA_AUD=2-1
+| partido_SNA_BAD=1-1
+| partido_SNA_COL=2-1
+| partido_SNA_GRE=2-2
+| partido_SNA_MAG=4-1
+| partido_SNA_SMO=1-3
+| partido_SNA_UNI=2-1
+| partido_SNA_UCH=0-2
+| partido_SNA_UCA=3-1
+
+| partido_UNI_AUD=1-3
+| partido_UNI_BAD=2-1
+| partido_UNI_COL=0-2
+| partido_UNI_GRE=3-6
+| partido_UNI_MAG=2-0
+| partido_UNI_SMO=3-4
+| partido_UNI_SNA=1-1
+| partido_UNI_UCH=1-2
+| partido_UNI_UCA=3-2
+
+| partido_UCH_AUD=3-0
+| partido_UCH_BAD=2-0
+| partido_UCH_COL=0-1
+| partido_UCH_GRE=2-1
+| partido_UCH_MAG=5-3
+| partido_UCH_SMO=4-2
+| partido_UCH_SNA=2-2
+| partido_UCH_UNI=2-1
+| partido_UCH_UCA=2-3
+
+| partido_UCA_AUD=2-4
+| partido_UCA_BAD=1-1
+| partido_UCA_COL=3-0
+| partido_UCA_GRE=2-2
+| partido_UCA_MAG=1-2
+| partido_UCA_SMO=1-0
+| partido_UCA_SNA=2-3
+| partido_UCA_UNI=2-2
+| partido_UCA_UCH=2-3
+}}
+</center>
+
+== Estadísticas ==
+=== Goleadores ===
+[[Archivo:Víctor Alonso, Estadio, 1946-10-19 (179) 01.jpg|120px|miniaturadeimagen|[[Víctor Alonso]], uno de los goleadores del campeonato.]]
+{| class="wikitable" style="font-size: 90%;"
+!{{Abreviatura|Pos.|Posición}}
+!Nombre
+!Equipo
+!Goles
+|-
+|rowspan="2" align="center" |1
+|{{bandera|CHI}} [[Víctor Alonso]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|rowspan="2" align="center" |20
+|-
+|{{bandera|CHI}} [[Pedro Valenzuela (futbolista)|Pedro Valenzuela]]
+|[[Club Deportivo Magallanes|Magallanes]]
+|}
+
+== Véase también ==
+* [[Campeonato de Apertura de Chile 1940|Campeonato de Apertura 1940]]
+* [[Serie B Profesional de Chile 1940|Serie B Profesional 1940]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro|apellidos={{Versalita|Marín}}|nombre=Edgardo|enlaceautor=Edgardo Marín|título=La historia de los campeones: 1933-1987|url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037373.pdf|año=1988|editorial=[[Empresa Periodística La Nación|La Nación]]|ubicación=Santiago|fechaacceso=24 de septiembre de 2025}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile40.html RSSSF Chile 1940]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1939|1939]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1940
+| sucesor = [[Primera División de Chile 1941|1941]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1940]]
+[[Categoría:Temporada 1940 de fútbol en Chile|1]]

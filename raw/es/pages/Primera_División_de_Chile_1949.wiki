@@ -1,0 +1,142 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1949
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = UC campeones 1949.jpg
+|imagen_pie = Universidad Católica, campeón de la Primera División 1949
+|fecha de inicio = {{fecha|28|5|1949}}
+|fecha de cierre = {{fecha|4|12|1949}}
+|edición = 17.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]''' (1)
+|subcampeón = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|participantes = 12 equipos
+|goles = 510 {{small|(3,86 por partido)}}
+|goleador = {{bandera|CHI|tamaño=15px}} [[Mario Lorca Castro|Mario Lorca]] ([[Unión Española]]) (20 goles)
+|anterior = [[Primera División de Chile 1948|1948]]
+|actual = 1949
+|siguiente = [[Primera División de Chile 1950|1950]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1949''' fue la 17.º edición de la máxima categoría del [[fútbol]] profesional de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 28 de mayo y terminó el 4 de diciembre.
+
+Contó con la participación de doce equipos, que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]].
+
+El campeón del torneo fue [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]], que logró su primer campeonato.<ref>{{cita noticia|título=El campeón es uno solo ¡La Católica!|url=https://arpa.udp.cl/index.php/la-nacion-28-de-noviembre-de-1949|fechaacceso=20 de octubre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=28 de noviembre de 1949|página=1}}</ref>
+
+== Equipos participantes ==
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|600px 3 stripes Black Yellow HEX-FFFF00.svg}} [[Club de Deportes Badminton|Badminton]]
+|Santiago
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|600px Bianco con diagonale Verde2.png}} [[Club de Deportes Green Cross|Green Cross]]
+|Santiago
+|-
+|{{flagbdr|Blu Con Striscia Bianca.svg}} [[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile49.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_BAD=[[Club de Deportes Badminton|Badminton]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_GRE=[[Club de Deportes Green Cross|Green Cross]]
+|nombre_IBE=[[Club Deportivo Social y Cultural Iberia Los Ángeles|Iberia]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=11|empates_AUD=5|perdidos_AUD=6|gf_AUD=45|gc_AUD=33
+|ganados_BAD=1|empates_BAD=5|perdidos_BAD=16|gf_BAD=27|gc_BAD=71
+|ganados_COL=6|empates_COL=7|perdidos_COL=9|gf_COL=46|gc_COL=38
+|ganados_EVE=10|empates_EVE=3|perdidos_EVE=9|gf_EVE=40|gc_EVE=43
+|ganados_GRE=8|empates_GRE=3|perdidos_GRE=11|gf_GRE=52|gc_GRE=53
+|ganados_IBE=3|empates_IBE=7|perdidos_IBE=12|gf_IBE=30|gc_IBE=53
+|ganados_MAG=7|empates_MAG=8|perdidos_MAG=7|gf_MAG=39|gc_MAG=41
+|ganados_SMO=8|empates_SMO=8|perdidos_SMO=6|gf_SMO=39|gc_SMO=36
+|ganados_SWA=13|empates_SWA=4|perdidos_SWA=5|gf_SWA=48|gc_SWA=23
+|ganados_UCA=16|empates_UCA=2|perdidos_UCA=4|gf_UCA=43|gc_UCA=25
+|ganados_UCH=9|empates_UCH=5|perdidos_UCH=8|gf_UCH=52|gc_UCH=51
+|ganados_UNI=9|empates_UNI=5|perdidos_UNI=8|gf_UNI=49|gc_UNI=43
+
+|orden_equipo= UCA, SWA, AUD, SMO, UNI, UCH, EVE, MAG, COL, GRE, IBE, BAD
+
+|estado_UCA=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:600px Bianco con striscia Blu centrale.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|-
+|align=center|'''{{Ord|1.|er}} título'''
+|}
+
+== Véase también ==
+* [[Campeonato de Apertura de Chile 1949|Campeonato de Apertura 1949]]
+* [[Torneo de Consuelo del Campeonato de Apertura de Chile 1949|Torneo de Consuelo del Campeonato de Apertura 1949]]
+* [[División de Honor Amateur 1949]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile49.html RSSSF Chile 1949]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1948|1948]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1949
+| sucesor = [[Primera División de Chile 1950|1950]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1949]]
+[[Categoría:Temporada 1949 de fútbol en Chile|1]]

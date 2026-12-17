@@ -1,0 +1,38 @@
+name: Actualizar datos desde Wikipedia
+
+on:
+  workflow_dispatch:
+    inputs:
+      pin:
+        description: "Reconstruir con las revisiones fijadas en raw/manifest.json (no baja revisiones nuevas)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 6 3 * *"   # día 3 de cada mes
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Descargar wikitext
+        run: python -m scraper.fetch ${{ inputs.pin && '--pin' || '' }}
+      - name: Normalizar a CSV
+        run: python -m scraper.build
+      - name: Tests
+        run: python -m pytest -q tests
+      - name: Commit si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add raw data
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Datos: actualización desde Wikipedia $(date -u +%F)"
+          git push

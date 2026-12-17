@@ -1,0 +1,496 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 2000
+|tipo = LXIX Campeonato Nacional de Fútbol Profesional «Banco del Estado de Chile» de la Primera División de Chile 2000
+|imagen = 
+|imagen_tamaño = 
+|imagen_pie = 
+|ubicación =
+|país = {{CHI}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 15 de abril de 2000<br>17 de diciembre de 2000
+|edición = 69.ª
+|inicio =
+|promoción =
+|marca =
+|premio = Copa [[Banco del Estado de Chile]]
+|recaudación =
+|anterior = [[Primera División de Chile 1999]]
+|actual = Primera División de Chile 2000
+|siguiente = [[Primera División de Chile 2001]]
+|página web = http://www.anfp.cl
+|primero = [[Archivo:600px Blu.png|18px]] [[Club Universidad de Chile|Universidad de Chile]]
+|segundo = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|tercero = [[Archivo:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|cuarto = [[Archivo:600px Rosso e Giallo.png|20px]] [[Unión Española]]
+|mayor_anotador =
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes =
+|participantes = 16
+|partidos = 240
+|victorias =
+|derrotas =
+|est_nombre1 = Goleador
+|est1 = {{Bandera|Chile}} [[Pedro González Vera|Pedro González]] de [[Club Universidad de Chile|Universidad de Chile]] (26 goles)
+|est_nombre2 = Socio de TV
+|est2 = [[Fox Sports (Latinoamérica)|Fox Sports]]<br>[[SKY (sistemas de televisión)|SKY]]<br>[[Televisión Nacional de Chile|TVN]]
+|anotaciones =
+|goles = 697 (2,9 por partido)
+|Ascendidos = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]<br>[[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]]
+|Descendidos = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]<br>[[Archivo:600px Blu.png|20px]] [[Club Deportivo y de Desarrollo Provincial Osorno|Provincial Osorno]]
+}}
+
+El '''Campeonato Nacional de Fútbol de la Primera División de Chile de 2000''' fue el torneo disputado de la [[Primera División de Chile|primera categoría del fútbol profesional chileno]] en el año 2000.
+
+El campeón del torneo fue [[Club Universidad de Chile|Universidad de Chile]], que logró su estrella número 11 y su tercer bicampeonato.
+
+En el torneo participaron 16 equipos, que jugaron en dos rondas en un sistema de todos-contra-todos.
+
+== Ascensos y descensos ==
+<center>
+{|
+|- style="vertical-align: top"
+|
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{creciente}} Ascendidos de la [[Primera B de Chile 1999|Primera B 1999]]
+|- style="background: #ACE1AF" 
+|align=center|[[Primera B de Chile 1999#Segunda Fase|'''1º]]
+|'''[[Club Unión Española|Unión Española]]
+|- style="background: #ACE1AF" 
+|align=center|[[Primera B de Chile 1999#Segunda Fase|'''2º]]
+|'''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|- style="background: #CCFFCC" 
+|align=center|[[Primera División de Chile 1999#Liguilla de Promoción|'''Lig.]]
+|'''[[Everton de Viña del Mar|Everton]] 
+|- style="background: #CCFFCC" 
+|align=center|[[Primera División de Chile 1999#Liguilla de Promoción|'''Lig.]]
+|'''[[Provincial Osorno]] 
+|}
+
+</td><td valign=top>
+
+{| class="wikitable sortable"
+! width=60|Pos
+! width=300|{{decreciente}} Descendidos en la [[Primera División de Chile 1999|temporada 1999]]
+|- style="background: #FFCCCC" 
+|align=center|[[Primera División de Chile 1999#Liguilla de Promoción|'''Lig.]]
+|'''[[Club de Deportes Cobresal|Cobresal]] 
+|- style="background: #FFCCCC" 
+|align=center|[[Primera División de Chile 1999#Liguilla de Promoción|'''Lig.]]
+|'''[[Deportes Iquique]] 
+|- style="background: #FF8888" 
+|align=center|[[Primera División de Chile 1999#Tabla Descenso|'''15º]]
+|'''[[Club Social de Deportes Rangers|Rangers]]
+|- style="background: #FF8888" 
+|align=center|[[Primera División de Chile 1999#Tabla Descenso|'''16º]]
+|'''[[Deportes La Serena]]
+|}
+|}
+</center>
+
+== Equipos por región ==
+{{cuadro imagen|
+{{Etiqueta imagen inicio|imagen=Chile loc map.svg|ancho=300|posición=center}}
+{{Etiqueta imagen pequeña|x=-135.0|y=-101.0|escala=-1|texto='''[[Club de Deportes Cobreloa|Cobreloa]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-64.0|y=-233.0|escala=-1|texto='''[[Coquimbo Unido]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-48.5|y=-271.0|escala=-1|texto='''[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-151.0|y=-269.0|escala=-1|texto='''[[Everton de Viña del Mar|Everton]]'''}}
+{{Etiqueta imagen pequeña|x=-152.0|y=-278.0|escala=-1|texto=[[Archivo:Red pog.svg|10px]]}}
+{{Etiqueta imagen pequeña|x=-152.0|y=-288.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Deportivo O'Higgins|O'Higgins]]'''}}
+{{Etiqueta imagen pequeña|x=-70.0|y=-330.0|escala=-1|texto='''[[Club Deportivo Huachipato|Huachipato]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-125.0|y=-333.0|escala=-1|texto=[[Archivo:Red pog.svg|6px]] '''[[Club Social y de Deportes Concepción|Deportes Concepción]]''' }}
+{{Etiqueta imagen pequeña|x=-42.0|y=-393.0|escala=-1|texto='''[[Club de Deportes Osorno|Provincial Osorno]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-55.0|y=-405.0|escala=-1|texto='''[[Club de Deportes Puerto Montt|D. Puerto Montt]]''' [[Archivo:Red pog.svg|6px]]}}
+{{Etiqueta imagen pequeña|x=-150.01|y=-500|escala=-1|texto=}}
+{{Etiqueta imagen fin}}}}
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 7
+|align=center| [[Audax Italiano La Florida|Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportivo Palestino|Palestino]], [[Club de Deportes Santiago Morning|Santiago Morning]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:Scudetto chile.jpg|10px|Actual Campeón]]
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 2
+|align=center| [[Club Social y de Deportes Concepción|Deportes Concepción]] y [[Club Deportivo Huachipato|Huachipato]]
+|-
+|[[Archivo:Flag of Los Lagos Region, Chile.svg|25x25px|border|link=]] [[Región de Los Lagos|Los Lagos]]
+|align=center| 2
+|align=center| [[Club Deportivo Provincial Osorno|Provincial Osorno]] y [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Coquimbo Unido]] 
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|}
+</center>
+
+{{nueva columna}}
+<center>
+{| border=0
+| <div style="position:relative;">
+[[Archivo:Comunas de Santiago (plain).svg|thumb|310px|Ubicación de los clubes del [[Gran Santiago]].]]
+{{Etiqueta imagen|x=0.87 |y=0.81 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Audax Italiano La Florida|Audax Italiano]]</small>}}
+{{Etiqueta imagen|x=0.76 |y=0.57 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Universidad de Chile|Universidad de Chile]]</small>}}
+{{Etiqueta imagen|x=0.78 |y=0.70 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]</small>}}
+{{Etiqueta imagen|x=0.66 |y=0.32 |escala=250|texto=<small>[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.30 |y=0.39 |escala=250|texto=<small> [[Unión Española]] [[Archivo:ButtonRed.svg|4px]]</small>}}
+{{Etiqueta imagen|x=0.61 |y=0.77 |escala=250|texto=<small>[[Archivo:ButtonRed.svg|4px]][[Club Deportivo Palestino|Palestino]]</small>}}
+{{Etiqueta imagen|x=0.60 |y=0.79 |escala=300|texto=<small>[[Archivo:ButtonRed.svg|5px]][[Club de Deportes Santiago Morning|Santiago Morning]]</small>}}
+</center>
+{{fin columnas}}
+{{fin columnas}}
+{{espacio}}
+
+== Desarrollo ==
+===La lucha por el título===
+[[Club Universidad de Chile|Universidad de Chile]] retuvo su corona, de la mano de su exitoso entrenador [[César Vaccia]] y con el mismo plantel del año anterior, aunque con la incorporación del delantero argentino [[Diego Rivarola]], que había hecho una gran campaña el año anterior en [[Club de Deportes Santiago Morning|Santiago Morning]]. Rivarola sería decisivo en el bicampeonato azul, sobre todo por los 2 goles que le hizo al archirrival [[Club Social y Deportivo Colo-Colo|Colo-Colo]] en la victoria azul por 3-1 en el [[Estadio Monumental (Chile)|Estadio Monumental]] (ya había vencido por el mismo marcador, en la primera rueda del torneo, en el [[Estadio Nacional de Chile|Estadio Nacional]]). Eso si, los azules tendrían como máximo goleador a su exitoso delantero [[Pedro González Vera|Pedro González]], que marcó 26 goles en el torneo. Los azules venían golpeados en el ámbito internacional, ya que en el primer semestre, fueron eliminados de la [[Copa Libertadores 2000|Copa Libertadores de América]], en la fase de grupos y en el segundo semestre, de la [[Copa Mercosur 2000|Copa Mercosur]] en esa misma ronda.
+
+[[Club de Deportes Cobreloa|Cobreloa]] obtuvo el subcampeonato a 9 puntos de los azules, pero dieron el golpe del mercado de fichajes, al incorporar al ex seleccionado chileno [[Eduardo Vilches]], quien regresaba al país de su paso por [[México]] y al seleccionado hondureño [[Eduardo Bennett]], de exitoso paso por [[Argentina]] y que fue el delantero que más goles anotó por los loínos en la temporada. Los de Calama también estuvieron golpeados en el primer semestre, ya que también fueron eliminados de la [[Copa Libertadores 2000|Copa Libertadores de América]], en la fase de grupos.
+
+[[Club Social y Deportivo Colo-Colo|Colo-Colo]] y [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] fueron las grandes decepciones de ese año, pero protagonizaron un partidazo de antología en el [[Estadio Monumental (Chile)|Estadio Monumental]], luego de que albos y cruzados empataron a 3 goles, sobre todo por la increíble remontada del Cacique, en los minutos finales del partido, cuando anotó 2 goles (uno de ellos de penal) en la parte final del partido, cuando el equipo colocolino perdía por 3-1, aunque empezó ganando con un gol de [[Marcelo Barticciotto]]. El equipo albo que era dirigido por el uruguayo [[Fernando Morena]], repatrió desde [[México]] al argentino [[Héctor Adomaitis]] e incorporó al uruguayo [[Pablo Gaglianone]] y a su compatriota [[Hernán Rodrigo López]] y todavía contaba con jugadores destacados como [[Marcelo Ramírez]], [[Francisco Rojas Rojas|Francisco Rojas]], [[Juan Carlos González Izurieta|Juan Carlos González]], [[José Luis Sierra (futbolista chileno)|José Luis Sierra]], [[Fernando Vergara]], [[Sebastián González]] y el propio [[Marcelo Barticciotto]] entre otros, pero lamentablemente quedaron a 12 puntos de su archirrival. Por su parte, el equipo cruzado que era dirigido por el mundialista holandés en 1974 y 1978 y subcampeón mundial en esos años señalados [[Wim Rijsbergen]], contaba con jugadores como [[Nelson Tapia]], [[Miguel Ramírez]], [[Néstor Gorosito]] y [[Hugo Brizuela]] entre otros, pero terminaron quedando en el sexto lugar y para su peor desgracia, perdieron la chance de clasificar a la [[Copa Libertadores 2001|Copa Libertadores de América 2001]], tras perder en la final de la Liguilla en Talca, ante el sorprendente [[Club Social y de Deportes Concepción|Deportes Concepción]], que remató en el quinto lugar de la tabla, por un punto más que los cruzados y con el gol agónico de [[Luis Chavarría]] en el alargue.
+
+===La lucha por el descenso===
+En cuanto a la lucha por el descenso, la lucha fue más reñida y que duró hasta la última fecha. Finalmente, [[Everton de Viña del Mar|Everton]] y [[Club de Deportes Provincial Osorno|Provincial Osorno]] (que habían ascendido el año anterior a la máxima categoría, tras ganar la Liguilla de Promoción), no les duró más de un año, en la serie de honor y lamentablemente, volvieron a descender a la [[Primera B de Chile|Primera B]]. El equipo osornino descendió por adelantado a pocas fechas del final, aunque se dieron el gusto de empatarle a [[Club Social y Deportivo Colo-Colo|Colo-Colo]] en el [[Estadio Monumental (Chile)|Estadio Monumental]], en la primera fecha del torneo, cuando empataron a 2 goles. Por su parte, el equipo viñamarino tuvo una reñida lucha con [[Coquimbo Unido]], [[Club Deportivo O'Higgins|O'Higgins]], [[Club Deportivo Huachipato|Huachipato]] y [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] (estos 2 últimos conservaron la categoría, en la última fecha del torneo, por un punto de ventaja sobre los evertonianos), pero sufrió el descenso de categoría, tras empatar en la última fecha, ante su archirrival [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] como visitante.
+
+== Tabla final ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+
+<!-- Actualizar -->
+|fuente=[https://www.rsssf.org/tablesc/chile2000.html#primera RSSSF]
+
+<!-- Enlaces -->
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_CLO=[[Club de Deportes Cobreloa|Cobreloa]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_UES=[[Unión Española]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_CON=[[Club Social y de Deportes Concepción|Deportes Concepción]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_AUD=[[Audax Italiano La Florida|Audax Italiano]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_COQ=[[Coquimbo Unido]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_HUA=[[Club Deportivo Huachipato|Huachipato]]
+|nombre_PMO=[[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_OSO=[[Club de Deportes Provincial Osorno|Provincial Osorno]]
+
+<!-- Estadísticas -->
+|ganados_UCH=18|empates_UCH=7 |perdidos_UCH=5 |gf_UCH=62|gc_UCH=27 <!-- Universidad de Chile -->
+|ganados_CLO=15|empates_CLO=7 |perdidos_CLO=8 |gf_CLO=53|gc_CLO=36 <!-- Cobreloa -->
+|ganados_COL=13|empates_COL=10|perdidos_COL=7 |gf_COL=58|gc_COL=46 <!-- Colo-Colo -->
+|ganados_UES=13|empates_UES=9 |perdidos_UES=8 |gf_UES=43|gc_UES=38 <!-- Unión Española -->
+|ganados_UCA=11|empates_UCA=11|perdidos_UCA=8 |gf_UCA=51|gc_UCA=42 <!-- Universidad Católica -->
+|ganados_CON=11|empates_CON=10|perdidos_CON=9 |gf_CON=28|gc_CON=30 <!-- Deportes Concepción -->
+|ganados_SWA=10|empates_SWA=11|perdidos_SWA=9 |gf_SWA=47|gc_SWA=46 <!-- Santiago Wanderers -->
+|ganados_AUD=11|empates_AUD=7 |perdidos_AUD=12|gf_AUD=38|gc_AUD=34 <!-- Audax Italiano -->
+|ganados_PAL=11|empates_PAL=7 |perdidos_PAL=12|gf_PAL=45|gc_PAL=44 <!-- Palestino -->
+|ganados_SMO=10|empates_SMO=8 |perdidos_SMO=12|gf_SMO=47|gc_SMO=54 <!-- Santiago Morning -->
+|ganados_COQ=9 |empates_COQ=10|perdidos_COQ=11|gf_COQ=36|gc_COQ=47 <!-- Coquimbo Unido -->
+|ganados_OHI=10|empates_OHI=6 |perdidos_OHI=14|gf_OHI=43|gc_OHI=52 <!-- O'Higgins -->
+|ganados_HUA=9 |empates_HUA=7 |perdidos_HUA=14|gf_HUA=44|gc_HUA=48 <!-- Huachipato -->
+|ganados_PMO=9 |empates_PMO=7 |perdidos_PMO=14|gf_PMO=42|gc_PMO=54 <!-- Deportes Puerto Montt -->
+|ganados_EVE=8 |empates_EVE=9 |perdidos_EVE=13|gf_EVE=41|gc_EVE=53 <!-- Everton -->
+|ganados_OSO=5 |empates_OSO=8 |perdidos_OSO=17|gf_OSO=37|gc_OSO=64 <!-- Provincial Osorno -->
+
+<!-- Ubicaciones -->
+|orden_equipo= UCH, CLO, COL, UES, UCA, CON, SWA, AUD, PAL, SMO, COQ, OHI, HUA, PMO, EVE, OSO
+
+<!-- Notas -->
+|estado_UCH=C
+
+<!-- Colores -->
+|color_CHA = #FFD700
+|color_LIB = #ACE1AF
+|color_PRE = #D0F0C0
+|color_REL = #F08080
+
+<!-- Claves -->
+|resultado1  = CHA
+|resultado2  = LIB
+|resultado5  = PRE
+|resultado6  = PRE
+|resultado8  = PRE
+|resultado10 = PRE
+|resultado15 = REL
+|resultado16 = REL
+
+|nota_SMO= {{small|Clasificado a la Liguilla Pre-Libertadores como subcampeón de la [[Copa Apertura 2000]].}}
+|nota_UCA= {{small|Clasificado a la Liguilla Pre-Libertadores como ganador del primer tramo.}}
+|nota_AUD= {{small|Clasificado a la Liguilla Pre-Libertadores como segundo del segundo tramo.}}
+|nota_CON= {{small|Clasificado a la Liguilla Pre-Libertadores como ganador del tercer tramo.}}
+}}
+
+<!-- Leyendas -->
+{{Leyenda|#FFD700|border=white|Campeón. Clasifica a la [[Copa Libertadores 2001]].}}
+{{Leyenda|#ACE1AF|border=white|Clasifica a la [[Copa Libertadores 2001]].}}
+{{Leyenda|#D0F0C0|border=white|Clasifica a la [[Liguilla Pre-Libertadores (Chile)|Liguilla Pre-Libertadores]].}}
+{{Leyenda|#F08080|border=white|Desciende a la [[Primera B de Chile|Primera B]].}}
+
+== Campeón ==
+{| cellspacing=0 width=100%
+|-
+|align=center|<br/>[[Archivo:UdeChileLogo.png|100px|Universidad de Chile]]
+|-
+|align=center|'''[[Club Universidad de Chile|Universidad de Chile]]'''<br>'''11º Título'''
+|-
+|}
+
+== Liguilla Pre-Libertadores ==
+{{AP|Liguilla Pre-Libertadores 2000 (Chile)}}
+Fue un minitorneo que se jugó por [[eliminación directa]], a partido único, entre los cuatro equipos previamente clasificados. El ganador fue el tercer representante [[Asociación Nacional de Fútbol Profesional|chileno]] en la [[Copa Libertadores 2001]].
+
+Los equipos se clasificaron de la siguiente forma, que difiere del clásico sistema utilizado anteriormente (tabla de posiciones):
+
+- El primer clasificado fue el campeón del [[Copa Chile|Campeonato Apertura del año 2000]], que fue [[Universidad de Chile]]. Al ya estar clasificado a la [[Copa Libertadores 2001]] por ser el campeón del Torneo Nacional, le cedió su lugar al finalista de dicho torneo, [[Santiago Morning]].
+
+- Los demás clasificados fueron los ganadores de cada tramo de 10 fechas del torneo, estos fueron: [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] (fechas 1 a 10), [[Universidad de Chile]], quien cedió su puesto al segundo de dicho tramo, [[Audax Italiano]] (fechas 11 a 20) y [[Deportes Concepción]] (fechas 21 a 30).
+
+{{Semis
+<!--Fecha-Lugar|Equipo 1|Resultado 1|Equipo 2-->
+<!--Semi-Finals -->
+|| [[Club de Deportes Santiago Morning|Santiago Morning]] | 1 | '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]''' | 2
+|| [[Audax Italiano La Florida|Audax Italiano]] | 0 | '''[[Club Deportes Concepción|Deportes Concepción]]''' | 1
+<!--Final -->
+|| [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] | 2  | '''[[Club Deportes Concepción|Deportes Concepción]]''' | 3 |
+}}
+'''[[Club Deportes Concepción|Deportes Concepción]]''' clasifica a la [[Copa Libertadores 2001]].
+
+== Goleadores ==
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+|align=left|'''{{bandera|tamaño=15px|CHI}} [[Pedro González Vera|Pedro González]]'''
+|'''Universidad de Chile'''
+|'''26'''
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Jaime Riveros]]
+|Cobreloa
+|20
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Jorge Manuel Díaz|Jorge Díaz]]
+|Coquimbo Unido
+|16
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Reinaldo Navia]]
+|Santiago Wanderers
+|16
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Juan Quiroga]]
+|Deportes Puerto Montt
+|15
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Sebastián González]]
+|Colo-Colo
+|14
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Fernando Martel]]
+|Santiago Morning
+|14
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Fernando Vergara]]
+|Colo-Colo
+|12
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Luis Avelino Ceballos|Luis Ceballos]]
+|Huachipato
+|12
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Nicolás Tagliani]]
+|Palestino
+|12
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[José Luis Díaz (futbolista)|José Luis Díaz]]
+|Unión Española
+|12
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Mauricio Dinamarca]]
+|Cobreloa
+|11
+|-
+|align=left|{{bandera|tamaño=15px|PAR}} [[Hugo Brizuela]]
+|Universidad Católica
+|11
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Diego Rivarola]]
+|Universidad de Chile
+|11
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Marco Olea]]
+|Audax Italiano
+|10
+|-
+|align=left|{{bandera|tamaño=15px|URU}} [[Silvio Fernández Dos Santos|Silvio Fernández]]
+|Provincial Osorno
+|10
+|-
+|align=left|{{bandera|tamaño=15px|PAR}} [[Domingo Arévalos]]
+|Santiago Wanderers
+|10
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Ricardo Queraltó]]
+|Unión Española
+|10
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Richard Zambrano]]
+|Audax Italiano
+|9
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Mauricio Pozo]]
+|Deportes Concepción
+|9
+|-
+|align=left|{{bandera|tamaño=15px|URU}} [[Marcelo Suárez]]
+|Huachipato
+|9
+|-
+|align=left|{{bandera|tamaño=15px|ARG}} [[Sergio Gioino]]
+|Huachipato
+|9
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Ricardo Viveros]]
+|O'Higgins
+|9
+|-
+|align=left|{{bandera|tamaño=15px|HON}} [[Eduardo Bennett]]
+|Cobreloa
+|8
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Eric Lecaros]]
+|Deportes Puerto Montt
+|8
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Mario Cáceres]]
+|Everton
+|8
+|-
+|align=left|{{bandera|tamaño=15px|CHI}} [[Moisés Ávila]]
+|Everton
+|8
+|}
+
+=== Hat-Tricks & Pókers ===
+Aquí se encuentra la lista de ''hat-tricks'' y ''póker de goles'' (en general, tres o más goles marcados por un jugador en un mismo encuentro) conseguidos en la temporada.
+{|style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|-style="background:#cdc;""
+!width=100|Fecha
+!width=200|Jugador
+!width=15%|Goles
+!width=200|Partido
+|-
+|{{fecha|14|5|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Mario Antonio Núñez|Mario Núñez]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad Católica''' vs. Deportes Puerto Montt
+|-
+|{{fecha|10|6|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Ricardo Queraltó]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Unión Española''' vs Provincial Osorno
+|-
+|{{fecha|29|7|2000}}
+|{{Bandera|tamaño=15px|ARG}} [[Diego Rivarola]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Universidad de Chile''' vs Coquimbo Unido
+|-
+|{{fecha|30|7|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Fernando Martel]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|O'Higgins vs '''Santiago Morning'''
+|-
+|{{fecha|19|8|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Jaime Riveros]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Cobreloa''' vs Santiago Wanderers
+|-
+|{{fecha|1|10|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Jaime Riveros]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Cobreloa''' vs Deportes Puerto Montt
+|-
+|{{fecha|21|10|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Pedro González Vera|Pedro González]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|Santiago Morning vs '''Universidad de Chile'''
+|-
+|{{fecha|1|11|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Marco Olea]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Audax Italiano''' vs Coquimbo Unido
+|-
+|{{fecha|11|11|2000}}
+|{{Bandera|tamaño=15px|BRA}} [[Clóvis Bento da Cruz|Clóvis Bento]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Palestino''' vs Provincial Osorno
+|-
+|{{fecha|19|11|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Reinaldo Navia]]
+|{{gol}} {{gol}} {{gol}}
+|align=left|'''Santiago Wanderers''' vs Unión Española
+|-
+|{{fecha|17|12|2000}}
+|{{Bandera|tamaño=15px|CHI}} [[Sebastián González]]
+|{{gol}} {{gol}} {{gol}} {{gol}}
+|align=left|'''Colo-Colo''' vs Santiago Morning
+|}
+
+== Estadísticas ==
+
+*'''El equipo con mayor cantidad de partidos ganados:''' [[Club Universidad de Chile|Universidad de Chile]] 18 triunfos.
+*'''El equipo con menor cantidad de partidos perdidos:''' [[Club Universidad de Chile|Universidad de Chile]] 5 derrotas.
+*'''El equipo con menor cantidad de partidos ganados:''' [[Provincial Osorno]] 5 triunfos.
+*'''El equipo con mayor cantidad de partidos perdidos:''' [[Provincial Osorno]] 17 derrotas.
+*'''El equipo con mayor cantidad de empates:''' [[Deportes Concepción]] y [[Santiago Wanderers]] 11 empates.
+*'''El equipo con menor cantidad de empates:''' [[Deportes Puerto Montt]] y [[Club Deportivo O'Higgins|O'Higgins]] 6 empates.
+*'''El equipo más goleador del torneo:''' [[Club Universidad de Chile|Universidad de Chile]] 62 goles a favor.
+*'''El equipo más goleado del torneo:''' [[Provincial Osorno]] 64 goles en contra.
+*'''El equipo menos goleado del torneo:''' [[Cobreloa]] 18 goles en contra.
+*'''El equipo menos goleador del torneo:''' [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 28 goles a favor.
+*'''Mejor diferencia de gol del torneo:''' [[Club Universidad de Chile|Universidad de Chile]] convirtió 35 goles más de los que recibió.
+*'''Peor diferencia de gol del torneo:''' [[Provincial Osorno]] recibió 27 goles más de los convirtió.
+*'''Mayor goleada del torneo:'''  [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 5-0 [[Deportes Puerto Montt]] (fecha 4), [[Club Universidad de Chile|Universidad de Chile]] 6-1 [[Coquimbo Unido]] (fecha 11), [[Colo-Colo]] 5-0 [[Everton de Viña del Mar|Everton]] (fecha 12), [[Cobreloa]] 6-1 [[Deportes Puerto Montt]] (fecha 18).
+
+== Véase también ==
+* [[Copa Apertura 2000]]
+* [[Primera B de Chile 2000]]
+* [[Tercera División de Chile 2000]]
+* [[Cuarta División de Chile 2000]]
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile00.html Chile 2000]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1999]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 2000
+| sucesor = [[Primera División de Chile 2001]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|2000]]
+[[Categoría:Temporada 2000 de fútbol en Chile|1]]

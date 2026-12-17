@@ -1,0 +1,405 @@
+{{Ficha de campeonato
+|nombre = Primera División de Chile 1981
+|tipo = XLIX Campeonato Nacional de Fútbol Profesional de la Primera División de Chile 1981
+|imagen =
+|imagen_tamaño =
+|imagen_pie =
+|ubicación =
+|país = {{CHL}}
+|categoría = [[Primera División de Chile|Primera División]]
+|fecha = 11 de julio de 1981<br>24 de enero de 1982
+|edición = 49.ª
+|inicio =
+|promoción =
+|marca =
+|premio =
+|recaudación =
+|anterior = [[Primera División de Chile 1980]]
+|actual = Primera División de Chile 1981
+|siguiente = [[Primera División de Chile 1982]]
+|página web = https://www.anfp.cl
+|primero = [[Archivo:Bianco e Nero.svg|20px]] [[Colo-Colo]]
+|segundo = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|tercero = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|cuarto = [[Archivo:600px Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|mayor_anotador = {{Bandera|Chile}} [[Carlos Caszely]] de [[Club Social y Deportivo Colo-Colo|Colo-Colo]] (20 goles)
+|mejor_jugador =
+|podio1 =
+|nom_podio1 =
+|asistentes =
+|participantes = 16
+|partidos = 240
+|victorias =
+|derrotas =
+|est_nombreX =
+|estX =
+|anotaciones =
+|goles = 663 (2,76 por partido)
+|Ascendidos =
+|Descendidos = [[Archivo:3330 Yellow.png|20px]] [[San Luis de Quillota|San Luis]]<br>[[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]<br>[[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]<br>[[Archivo:Flag red HEX-CE2931.svg|20px]] [[Deportivo Ñublense|Ñublense]]
+}}
+El '''Campeonato Nacional de [[Primera División de Chile|Primera División]] de 1981''' fue el torneo disputado en la 49.ª temporada de la máxima categoría del [[fútbol]] profesional [[chileno]].
+
+El torneo consistió en un campeonato a dos ruedas con un [[sistema de todos contra todos]]. Contó con la participación de 16 equipos, entre los que finalmente se consagró campeón [[Colo-Colo]], institución que obtuvo el decimotercer campeonato de su historia. 
+
+En la parte baja de la tabla de posiciones, descendieron a [[Primera B de Chile|Segunda División]] [[Everton de Viña del Mar|Everton]], [[Ñublense]], [[Deportes Concepción]] y [[San Luis de Quillota]].
+
+== Equipos por región ==
+<center>
+{| class="wikitable sortable"
+|-
+!align=center style="color:#FFFFFF; background-color:#000000;" |Región
+!align=center style="color:#FFFFFF; background-color:#000000;" |N.º
+!align=center style="color:#FFFFFF; background-color:#000000;" |Equipos
+|-
+|[[Archivo:Flag of the Metropolitan Region, Chile.svg|25x25px|border|link=]] [[Región Metropolitana de Santiago|Región Metropolitana]]
+|align=center| 7
+|align=center| [[Audax Italiano La Florida|Audax Italiano]], [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Deportes Magallanes|Magallanes]], [[Club Deportivo Palestino|Palestino]], [[Unión Española]], [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] y [[Club Universidad de Chile|Universidad de Chile]]
+|-
+|[[Archivo:Flag of Biobío Region, Chile.svg|25x25px|border|link=]] [[Región del Biobío|Biobío]]
+|align=center| 3
+|align=center| [[Club Deportes Concepción|Deportes Concepción]], [[Deportes Naval de Talcahuano|Naval]] y [[Club Deportivo Ñublense|Ñublense]] 
+|-
+|[[Archivo:Flag of Valparaiso Region, Chile.svg|25x25px|border|link=]] [[Región de Valparaíso|Valparaíso]]
+|align=center| 2
+|align=center| [[Everton de Viña del Mar|Everton]] y [[San Luis de Quillota|San Luis]]
+|-
+|[[Archivo:Flag of Tarapaca, Chile.svg|25x25px|border|link=]] [[Región de Tarapacá|Tarapacá]]
+|align=center| 1
+|align=center| [[Club de Deportes Iquique|Deportes Iquique]]
+|-
+|[[Archivo:Flag of Antofagasta Region, Chile.svg|25x25px|border|link=]] [[Región de Antofagasta|Antofagasta]]
+|align=center| 1
+|align=center| [[Club de Deportes Cobreloa|Cobreloa]] 
+|-
+|[[Archivo:Flag of Coquimbo Region, Chile.svg|25x25px|border|link=]] [[Región de Coquimbo|Coquimbo]]
+|align=center| 1
+|align=center| [[Deportes La Serena]]
+|-
+|[[Archivo:Flag of O'Higgins Region, Chile.svg|25x25px|border|link=]] [[Región de O'Higgins|O'Higgins]]
+|align=center| 1
+|align=center| [[Club Deportivo O'Higgins|O'Higgins]]
+|-
+|}
+</center>
+
+== Tabla final ==
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ffd700;"
+||'''1'''|| align=left |  '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''<ref>Se le sumaron dos puntos tras ganar la [[Copa Chile]].</ref>
+||30||19||8||3||63||22||41||'''48'''
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left | '''[[Club de Deportes Cobreloa|Cobreloa]]'''
+||30||20||6||4||53||21||32||'''46'''
+|- align=center style="background:#ACE1AF;"
+||'''3'''|| align=left |  '''[[Club Universidad de Chile|Universidad de Chile]]'''
+||30||16||8||6||50||34||16||'''40'''
+|- align=center style="background:#ACE1AF;"
+||'''4'''|| align=left |  '''[[Unión Española]]'''<ref name = punt1>Se les sumó un punto por alcanzar las semifinales de [[Copa Chile]].</ref>
+||30||12||10||8||44||32||12||'''35'''
+|- align=center style="background:#ACE1AF;"
+||'''5'''|| align=left |  '''[[Club de Deportes Naval de Talcahuano|Naval]]'''
+||30||11||11||8||46||34||12||'''33'''
+|- align=center 
+||'''6'''|| align=left |  '''[[Club Deportivo Magallanes|Magallanes]]'''
+||30||12||8||10||45||39||6||'''32'''
+|- align=center 
+||'''7'''|| align=left |  '''[[Audax Italiano La Florida|Audax Italiano]]'''<ref name = punt1/>
+||30||10||10||10||42||40||2||'''31'''
+|- align=center
+||'''8'''|| align=left |  '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+||30||11||8||11||41||33||8||'''30'''
+|- align=center
+||'''9'''|| align=left |  '''[[Club de Deportes La Serena|Deportes La Serena]]'''
+||30||10||9||11||40||49||-9||'''29'''
+|- align=center
+||'''10'''|| align=left |  '''[[Club Deportivo O'Higgins|O'Higgins]]'''
+||30||9||9||12||40||44||-4||'''27'''
+|- align=center style="background:#FFCCCC;"
+||'''11'''|| align=left |  '''[[Club Deportivo Palestino|Palestino]]'''
+||30||7||12||11||32||36||-4||'''26'''
+|- align=center style="background:#FFCCCC;"
+||'''12'''|| align=left |  '''[[Club de Deportes Iquique|Deportes Iquique]]'''
+||30||9||8||13||43||53||-10||'''26'''
+|- align=center style="background:#F08080;"
+||'''13'''|| align=left |  '''[[San Luis de Quillota|San Luis]]'''
+||30||8||9||13||38||50||-12||'''25'''
+|- align=center style="background:#F08080;"
+||'''14'''|| align=left |  '''[[Club Social y de Deportes Concepción|Deportes Concepción]]'''
+||30||7||10||13||33||46||-13||'''24'''
+|- align=center style="background:#F08080;"
+||'''15'''|| align=left |  '''[[Everton de Viña del Mar|Everton]]'''<ref name = punt1/>
+||30||5||12||13||36||60||-24||'''23'''
+|- align=center style="background:#F08080;"
+||'''16'''|| align=left |  '''[[Club Deportivo Ñublense|Ñublense]]'''
+||30||2||6||22||17||70||-53||'''10'''
+|}
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ffd700;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Campeón. Clasifica a la [[Copa Libertadores 1982]]
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la [[Liguilla Pre-Libertadores (Chile)|Liguilla Pre-Libertadores]]
+|-
+| style="background: #FFCCCC;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Juega la Liguilla de Promoción
+|-
+| style="background: #F08080;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Desciende a [[Primera B de Chile|Segunda División]]
+|}
+
+== Campeón ==
+{| cellspacing="0" width="100%"
+|-
+| align=center| 
+|-
+| align="center" |'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]<br> 13.º título
+|-
+| align=center width=500|[[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]] [[Archivo:Star.svg|15px]]
+|}
+
+== Liguilla Pre-Libertadores ==
+{{ap|Liguilla Pre-Libertadores 1981 (Chile)}}
+{| class="wikitable sortable"
+|- bgcolor=#006699 
+! Pos
+! Equipo 
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left |  '''[[Club de Deportes Cobreloa|Cobreloa]]'''
+||3||2||1||0||7||5||2||'''5'''
+|- align=center
+||'''2'''|| align=left |  '''[[Club Universidad de Chile|Universidad de Chile]]'''
+||3||2||0||1||4||3||1||'''4'''
+|- align=center
+||'''3'''|| align=left |  '''[[Club de Deportes Naval de Talcahuano|Naval]]''' 
+||3||1||0||2||2||3||-1||'''2'''
+|- align=center
+||'''4'''|| align=left |  '''[[Unión Española]]'''
+||3||0||1||2||4||6||-2||'''1'''
+|}
+
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" | 
+| bgcolor="#ffffff" align="left" | Clasifica a la [[Copa Libertadores 1982]]
+|}
+
+== Liguilla de Promoción ==
+
+Los cuatro equipos disputaron la liguilla en una sede única, en este caso [[Antofagasta]] y lo disputaron en un formato de todos contra todos en 3 partidos. Los 2 ganadores jugarán en [[Primera División de Chile 1982|Primera División]] para el año 1982, mientras que los 2 perdedores jugarán en [[Segunda División de Chile 1982|Segunda División]] para el mismo año mencionado.
+
+{| class="wikitable sortable"
+|- bgcolor=#006699
+! Pos
+! Equipo
+! PJ
+! PG
+! PE
+! PP
+! GF
+! GC
+! Dif
+! Pts
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left |  '''[[Club Deportivo Palestino|Palestino]]'''
+||3||2||1||0||4||2||2||'''5'''
+|- align=center style="background:#ACE1AF;"
+||'''2'''|| align=left |  '''[[Club de Deportes Iquique|Deportes Iquique]]'''
+||3||1||2||0||7||6||1||'''4'''
+|- align=center style="background:#F08080;"
+||'''3'''|| align=left |  '''[[Club de Deportes Antofagasta|Deportes Antofagasta]]'''
+||3||0||2||1||4||5||-1||'''2'''
+|- align=center style="background:#F08080;"
+||'''4'''|| align=left |  '''[[Coquimbo Unido]]'''
+||3||0||1||2||4||6||-2||'''1'''
+|}
+
+<small>PJ=Partidos jugados; PG=Partidos ganados; PE=Partidos empatados; PP=Partidos perdidos; GF=Goles a favor; GC=Goles en contra; Dif=Diferencia de gol; Pts=Puntos</small>
+
+{| bgcolor="#f7f8ff" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #ACE1AF;"  width="20" |
+| bgcolor="#ffffff" align="left" | Jugarán en [[Primera División de Chile 1982]]
+|-
+| style="background: #F08080;"  width="20" |
+| bgcolor="#ffffff" align="left" | Jugarán en [[Segunda División de Chile 1982]]
+|}
+
+'''1º Fecha'''
+
+{{Partidos|
+fecha       = 30 de enero de 1982 |
+local       = [[Club Deportivo Palestino|Palestino]] |
+resultado   = 1:1''' (1:1) |
+visita      = [[Deportes Iquique]] |
+estadio     = [[Estadio Regional de Antofagasta|Estadio Regional]] |
+ciudad      = [[Antofagasta]] |
+asistencia  = 23.457 |
+refe        = Enrique Marín |
+goleslocal  = [[Arturo Salah]] {{gol|18}} |
+golesvisita = {{gol|82}} [[Nelson Pedetti]] |
+}}
+{{Partidos|
+fecha       = 30 de enero de 1982 |
+local       = [[Deportes Antofagasta]] |
+resultado   = 1:1''' (0:0) |
+visita      = [[Coquimbo Unido]] |
+estadio     = [[Estadio Regional de Antofagasta|Estadio Regional]] |
+ciudad      = [[Antofagasta]] |
+asistencia  = 23.457 |
+refe        = Néstor Mondría |
+goleslocal  = Eduardo Lobos {{gol|60|pen.}} |
+golesvisita = {{gol|53}} Julio Dinamarca|
+}}
+
+'''2º Fecha'''
+
+{{Partidos|
+fecha       = 3 de febrero de 1982 |
+local       = [[Club Deportivo Palestino|Palestino]] |
+resultado   = 1:0''' (1:0) |
+visita      = [[Coquimbo Unido]] |
+estadio     = [[Estadio Regional de Antofagasta|Estadio Regional]] |
+ciudad      = [[Antofagasta]] |
+asistencia  = 18.540 |
+refe        = Hernán Silva Arce |
+goleslocal  = [[Edgardo Fuentes]] {{gol|69}} |
+golesvisita =  |
+}}
+{{Partidos|
+fecha       = 3 de febrero de 1982 |
+local       = [[Deportes Antofagasta]] |
+resultado   = 2:2''' (1:1) |
+visita      = [[Deportes Iquique]] |
+estadio     = [[Estadio Regional de Antofagasta|Estadio Regional]] |
+ciudad      = [[Antofagasta]] |
+asistencia  = 18.540 |
+refe        = Carlos Robles Mella |
+goleslocal  = Eduardo Lobos {{gol|8}} <br> [[Ángel Bustos]] {{gol|60}} |
+golesvisita = {{gol|18}} [[Hugo Solís]]<br>{{gol|64}} Víctor Hugo Saravia|
+}}
+
+'''3º Fecha'''
+
+{{Partidos|
+fecha       = 6 de febrero de 1982 |
+local       = [[Deportes Iquique]] |
+resultado   = 4:3''' (1:1) |
+visita      = [[Coquimbo Unido]] |
+estadio     = [[Estadio Regional de Antofagasta|Estadio Regional]] |
+ciudad      = [[Antofagasta]] |
+asistencia  = 25.553 |
+refe        = Enrique Marín |
+goleslocal  = [[Arturo Jáuregui Peña|Arturo Jáuregui]] {{gol|17}} <br> Wilfredo Arriaza {{gol|37}} <br> [[Fidel Dávila (futbolista)|Fidel Dávila]] {{gol|43}} <br> [[Nelson Pedetti]] {{gol|77}} |
+golesvisita = {{gol|40}} [[Rogelio Farías]]<br>{{gol|69}} [[Augusto Vergara]] <br>{{gol|86|p.}} [[Camilo Benzi]] |
+}}
+{{Partidos|
+fecha       = 6 de febrero de 1982 |
+local       = [[Club Deportivo Palestino|Palestino]] |
+resultado   = 2:1''' (0:1) |
+visita      = [[Deportes Antofagasta]] |
+estadio     = [[Estadio Regional de Antofagasta|Estadio Regional]] |
+ciudad      = [[Antofagasta]] |
+asistencia  = 25.553 |
+refe        = Hernán Silva Arce |
+goleslocal  = [[Alfredo Arias (entrenador)|Alfredo Arias]] {{gol|83}} <br> Rodney Anley {{gol|85}} |
+golesvisita = {{gol|5}} Navid Contreras |
+}}
+* [[Club Deportivo Palestino|Palestino]] y [[Club de Deportes Iquique|Deportes Iquique]] se mantienen en la [[Primera División de Chile 1982|Primera División]] para el año 1982. En tanto, [[Club de Deportes Antofagasta|Deportes Antofagasta]] y [[Coquimbo Unido]] se mantienen en la [[Segunda División de Chile 1982|Segunda División]], para la misma temporada mencionada.
+
+== Goleadores ==
+
+<center>
+{| style="background:whitesmoke; border:1px #aaa solid; border-collapse:collapse; text-align:center; font-size:90%; white-space:nowrap; width:600px; margin:auto;"
+|- style="background:#cdc;"
+!width=200|Jugador
+!width=200|Equipo
+!width=33|Goles
+|- style="background:#dfd;"
+| {{bandera|CHI}} '''[[Carlos Caszely]]''' || Colo-Colo||'''20'''
+|-
+| {{bandera|CHI}}  [[Luis Marcoleta]] || Magallanes|| 16
+|-
+| {{bandera|CHI}}  [[Víctor Cabrera]] || San Luis|| 16
+|-
+| {{bandera|BRA}} [[Severino Vasconcelos]] || Colo-Colo || 15
+|-
+| {{bandera|CHI}}  [[Jorge Aravena (futbolista)|Jorge Aravena]] || Naval || 14
+|-
+| {{bandera|CHI}}  [[Miguel Ángel Gamboa]] || Universidad de Chile || 14
+|-
+| {{bandera|CHI}}  [[Juan Carlos Letelier]] || Audax Italiano || 13
+|-
+| {{bandera|URU}}  [[Jorge Luis Siviero]] || Cobreloa || 13
+|-
+| {{bandera|CHI}}  [[José Bernal(futbolista)|José Bernal]] || Magallanes || 13
+|-
+| {{bandera|URU}}  [[Washington Olivera]] || Cobreloa || 12
+|-
+| {{bandera|CHI}}  [[Arturo Jáuregui Peña|Arturo Jáuegui]] || Magallanes || 12
+|-
+| {{bandera|CHI}}  [[Miguel Ángel Neira]] || Universidad Católica || 12
+|-
+| {{bandera|CHI}}  [[Hugo Hernán Iter]] || Deportes La Serena || 11
+|-
+| {{bandera|CHI}}  [[Hugo Ubeda]] || O'Higgins || 11
+|-
+| {{bandera|URU}}  [[Alfredo Arias (entrenador)|Alfredo Arias]] ||  Palestino || 11
+|-
+| {{bandera|BRA}} [[Victorino López García|Torino]] || Deportes La Serena || 10
+|-
+| {{bandera|CHI}}  [[Ricardo Flores (futbolista chileno)|Ricardo Flores]] || Naval || 10
+|-
+| {{bandera|ARG}}  [[Horacio Simaldone]] || Unión Española || 10
+|-
+| {{bandera|CHI}}  [[Sandrino Castec]] || Universidad de Chile || 10
+|}
+</center>
+
+== Véase también ==
+* [[Copa Polla Gol 1981]]
+* [[Segunda División de Chile 1981]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile81.html RSSSF Chile 1981]
+
+{{sucesión
+| predecesor = [[Primera División de Chile 1980]]
+| título = [[Archivo:Scudettodechile.png|30px]]<br />Primera División 
+| período = 1981
+| sucesor = [[Primera División de Chile 1982]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporada 1981 de fútbol en Chile|1ra. division]]
+[[Categoría:Temporadas de la Primera División de Chile|1981]]

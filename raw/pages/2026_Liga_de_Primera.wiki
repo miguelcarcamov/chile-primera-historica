@@ -1,0 +1,905 @@
+{{Infobox football league season
+|name= [[Liga de Primera|Liga de Primera Mercado Libre]]
+|season= 2026
+|dates= {{nowrap|30 January – 14 December 2026}}
+|champions= [[Colo-Colo]] (35th title)
+|relegated= [[Unión La Calera]]<br/>[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|matches= 241
+|goals= 678
+|continental_cup1= [[2027 Copa Libertadores|Copa Libertadores]]
+|continental_cup1_qualifiers= Colo-Colo<br/>[[Club Universidad de Chile|Universidad de Chile]]<br/>{{nowrap|[[Coquimbo Unido]] (via [[2026 Copa de la Liga (Chile)|Copa de la Liga]])}}<br/>[[Everton de Viña del Mar|Everton]]
+|continental_cup2= [[2027 Copa Sudamericana|Copa Sudamericana]]
+|continental_cup2_qualifiers= [[Deportes Limache]]<br/>[[Deportes La Serena]]<br/>[[Ñublense]]<br/>[[Club Deportivo Universidad Católica|Universidad Católica]]
+|top_goalscorer= [[Fernando Zampedri]] (30 goals)
+|biggest_home_win= U. de Chile 6–0 Ñublense<br/>(12 October)
+|biggest_away_win= [[Deportes Concepción (Chile)|Dep. Concepción]] 1–5 U. de Chile<br/>(29 November)
+|highest_scoring= Colo-Colo 6–2 Ñublense<br/>(17 May)
+|longest_winning_run =
+|longest_unbeaten_run =
+|longest_winless_run =
+|longest_losing_run =
+|highest_attendance=
+|lowest_attendance=
+|total_attendance=
+|average_attendance=
+|prev_season= [[2025 Liga de Primera|2025]]
+|next_season= ''[[2027 Liga de Primera|2027]]''
+}}
+
+The '''2026 Liga de Primera''', known as '''Liga de Primera Mercado Libre 2026''' for sponsorship purposes,<ref>{{cite web |last1=Jeria |first1=Diego |url=https://redgol.cl/chile/nuevo-patrocinador-con-millonario-acuerdo-la-liga-de-primera-cambia-de-nombre-para-el-2026 |title=Millonario acuerdo: la Liga de Primera cambia de nombre para el 2026 con nuevo patrocinador |trans-title=Million-dollar deal: the Liga de Primera changes its name for 2026 with a new sponsor |language=es |publisher=RedGol |date=12 December 2025 |access-date=12 December 2025}}</ref> was the 96th season of the [[Liga de Primera]], [[Chile]]'s top-flight football league. The season began on 30 January and ended on 14 December 2026.<ref>{{cite web |last1=Catalán |first1=Javier |url=https://www.adnradio.cl/2025/11/24/con-nuevo-torneo-y-futbol-de-enero-a-diciembre-anfp-fija-las-fechas-para-el-inicio-de-las-competencias-de-2026/ |title=Con nuevo torneo y fútbol de enero a diciembre: ANFP fija las fechas para el inicio de las competencias de 2026 |trans-title=With a new tournament and football from January to December: ANFP sets the dates for the start of the 2026 competitions |language=es |publisher=[[ADN Radio Chile|ADN Radio]] |date=24 November 2025 |access-date=3 December 2025}}</ref><ref>{{cite web |last1=Viluñir Silva |first1=JP |url=https://redgol.cl/chile/todo-listo-anfp-le-pone-fecha-al-inicio-de-la-temporada-2026-de-la-liga-de-primera |title=Todo listo: ANFP le pone fecha al inicio de la temporada 2026 de la Liga de Primera |trans-title=Everything set: ANFP sets a date for the start of the 2026 Liga de Primera season |language=es |publisher=RedGol |date=12 December 2025 |access-date=12 December 2025}}</ref>
+
+[[Colo-Colo]] won their thirty-fifth league title in this season, clinching the championship with three rounds to go after a 2–1 win over [[Ñublense]] on 8 November 2026.<ref>{{cite web |last=Tapia |first=Carlos |url=https://www.latercera.com/el-deportivo/noticia/el-firmamento-albo-ahora-tiene-35-estrellas-colo-colo-suda-hasta-el-final-para-ser-el-campeon-de-la-liga-de-primera/ |title=El firmamento albo ahora tiene 35 estrellas: Colo Colo suda hasta el final para ser el campeón de la Liga de Primera |trans-title=The ''white'' firmament now boasts 35 ''stars'': Colo-Colo fight tooth and nail until the very end to become the Liga de Primera champions |language=es |publisher=[[La Tercera]] |date=8 November 2026 |access-date=8 November 2026}}</ref> [[Coquimbo Unido]] were the defending champions.
+
+== Format changes ==
+Although the competition kept its usual double round-robin format with teams playing each other twice for a total of 30 matchdays, changes were made to the distribution of international berths due to the introduction of a new competition named [[Copa de la Liga (Chile)|Copa de la Liga]] starting from this season.
+
+The Liga de Primera champions and runners-up still qualified for the group stage of the [[2027 Copa Libertadores]], whilst the team placing third in the league was set to face the [[2026 Copa Chile]] champions (eventually the next best-placed team in the league) in a play-off match for a berth into the Copa Libertadores second stage. The teams placing from sixth to eighth qualified for the [[2027 Copa Sudamericana]], with the loser of the play-off match between the third-placed and fourth-placed teams being entitled to claim the last Copa Sudamericana berth.<ref>{{cite web |last1=Zúñiga |first1=Alfonso |url=https://redgol.cl/chile/oficial-consejo-de-presidentes-aprueba-copa-de-la-liga-2026-y-redistribuye-cupos-internacionales |title=Oficial: Consejo de Presidentes aprueba Copa de la Liga 2026 y redistribuye cupos internacionales |trans-title=Official: Council of Presidents approves 2026 Copa de La Liga and redistributes international slots |language=es |publisher=RedGol |date=14 October 2025 |access-date=3 December 2025}}</ref>
+
+== Teams ==
+{{location map+ |Chile |float=right |width=300 |caption=Locations of the 2026 Liga de Primera teams. |places=
+{{location map~ |Chile |lat=-26.25 |long=-69.616667 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[C.D. Cobresal|Cobresal]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-29.953056 |long=-71.343333 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|[[Coquimbo Unido]]}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-36.815349 |long=-73.023698|label=<div style="font-size:80%;position:relative;left:0px;top:7px">{{nowrap|[[Deportes Concepción (Chile)|Dep. Concepción]]}}</div> |position=left |mark=Arrows 12x12 ne.svg}}
+{{location map~ |Chile |lat=-29.9 |long=-71.25 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|[[Deportes La Serena]]}}</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-33.012223|long=-71.25756|label=<div style="font-size:80%;position:relative;left:3px;top:10px">{{nowrap|[[Deportes Limache|Dep. Limache]]}}</div> |position=left |mark=Arrows 12x12 ne.svg}}
+{{location map~ |Chile |lat=-33.014444 |long=-71.535 |label=<div style="font-size:80%;position:relative;left:3px;top:-5px">[[Everton de Viña del Mar|Everton]]</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Chile |lat=-36.755072|long=-73.107662|label=<div style="font-size:80%;position:relative;right:0px;top:-4px">[[Huachipato FC|Huachipato]]</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Chile |lat=-36.618056 |long=-72.1075 |label=<div style="font-size:80%;position:relative;right:0px;top:-4px">[[Ñublense]]</div> |position=right |mark=Arrows 12x12 sw.svg}}
+{{location map~ |Chile |lat=-34.177761|long=-70.737555|label=<div style="font-size:80%;position:relative;right:0px;top:0px">[[O'Higgins F.C.|O'Higgins]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{Location map~ |Chile |lat=-33.45|long=-70.666667|label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''Santiago'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-32.786667|long=-71.197222|label=<div style="font-size:80%;position:relative;right:2px;top:0px">{{nowrap|[[Unión La Calera]]}}</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-36.815349 |long=-73.023698|label=<div style="font-size:80%;position:relative;left:0px;top:7px">{{nowrap|[[C.D. Universidad de Concepción|U. de Concepción]]}}</div> |position=right |mark=Arrows 12x12 nw.svg}}
+}}
+{{location map+ |Chile Santiago |float=right |width=300 |caption=Locations of the 2026 Liga de Primera teams – Santiago.|places=
+{{location map~ |Chile Santiago |lat=-33.54047|long=-70.57839|label=<div style="font-size:80%;position:relative;right:2px;top:0px">{{nowrap|[[Audax Italiano]]}}</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.505735|long=-70.606828|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Colo-Colo]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.521468|long=-70.673246|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Deportivo Palestino|Palestino]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.395954|long=-70.500507|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Deportivo Universidad Católica|U. Católica]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile Santiago |lat=-33.464503|long=-70.610708|label=<div style="font-size:80%;position:relative;right:2px;top:0px">[[Club Universidad de Chile|U. de Chile]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+}}
+Sixteen teams took part in the league in this season: the top 14 teams from the [[2025 Liga de Primera]], plus the [[2025 Primera B de Chile|2025 Primera B]] champions [[C.D. Universidad de Concepción|Universidad de Concepción]] and the winners of the [[2025 Primera B de Chile#Promotion playoff|Primera B promotion play-offs]] [[Deportes Concepción (Chile)|Deportes Concepción]]. Universidad de Concepción returned to the top tier after five years, clinching promotion as well as winning the Primera B tournament with a 3–0 victory over Deportes Copiapó on 1 November 2025,<ref>{{cite web |last1=Tapia |first1=Carlos |url=https://www.latercera.com/el-deportivo/noticia/el-campanil-regresa-a-primera-universidad-de-concepcion-se-queda-con-la-fiesta-de-copiapo-y-con-el-titulo-del-ascenso/ |title=El Campanil regresa a Primera: Universidad de Concepción se queda con la fiesta de Copiapó y con el título del Ascenso |trans-title=The ''Campanil'' returns to Primera: Universidad de Concepción claims both Copiapó's party and the Ascenso's title |language=es |publisher=[[La Tercera]] |date=1 November 2025 |access-date=3 December 2025}}</ref> whilst Deportes Concepción confirmed their first promotion to the top flight in 17 years after defeating Cobreloa in the promotion play-off finals on 7 December 2025.<ref>{{cite web |url=https://www.espn.cl/futbol/chile/nota/_/id/16058946/deportes-concepcion-derroto-cobreloa-retorno-liga-de-primera |title=Deportes Concepción derrotó a Cobreloa y firmó su retorno a la Liga de Primera |trans-title=Deportes Concepción defeated Cobreloa and secured their return to the Liga de Primera |language=es |publisher=[[ESPN (Latin America)|ESPN]] |date=7 December 2025 |access-date=7 December 2025}}</ref>
+
+The promoted teams replaced [[Deportes Iquique]], who were relegated after two seasons,<ref>{{cite web |last1=Bastidas |first1=Juan Miguel |url=https://tntsports.cl/nacional/Deportes-Iquique-descenso-ultima-fecha-vs-La-U-Dragon-Celeste-baja-de-categoria-llantos-lagrimas-20251205-0036.html |title=Everton se salva en la última jornada y Deportes Iquique desciende sin obrar el milagro |trans-title=Everton avoid relegation on the final day and Deportes Iquique are relegated without pulling off a miracle |language=es |publisher=[[TNT Sports (Chile)|TNT Sports]] |date=6 December 2025 |access-date=6 December 2025}}</ref> and [[Unión Española]], relegated to the second tier after 28 years.<ref>{{cite web |url=https://onefootball.com/es/noticias/tras-28-anos-de-su-ultimo-descenso-union-espanola-perdio-duelo-clave-ante-ohiggins-y-condeno-su-caida-a-la-liga-de-ascenso-2026-42029872 |title=Tras 28 años de su último descenso: Unión Española perdió duelo clave ante O'Higgins y condenó su caída a la Liga de Ascenso 2026 |trans-title=After 28 years since their last relegation: Unión Española lost a key match against O'Higgins and sealed their fall to the 2026 Liga de Ascenso |language=es |publisher=[[Onefootball]] |date=1 December 2025 |access-date=3 December 2025}}</ref>
+
+===Stadia and locations===
+{| class="wikitable sortable"
+! Team
+! City
+! Stadium
+! Capacity
+|-
+|[[Audax Italiano]] || [[Santiago]] ([[La Florida, Chile|La Florida]]) || [[Estadio Bicentenario de La Florida|Bicentenario de La Florida]] || 11,637
+|-
+|[[C.D. Cobresal|Cobresal]] || [[El Salvador, Chile|El Salvador]] || [[Estadio El Cobre de El Salvador|El Cobre]] || 11,240
+|-
+|[[Colo-Colo]] || Santiago ([[Macul]]) || [[Estadio Monumental David Arellano|Monumental David Arellano]] || 43,667
+|-
+|[[Coquimbo Unido]] || [[Coquimbo]] || [[Estadio Municipal Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]] || 15,809
+|-
+|[[Deportes Concepción (Chile)|Deportes Concepción]] || [[Concepción, Chile|Concepción]] || [[Estadio Ester Roa|Ester Roa Rebolledo]] || 30,448
+|-
+|[[Deportes La Serena]] || [[La Serena, Chile|La Serena]] || [[Estadio La Portada|La Portada]] || 17,134
+|-
+|[[Deportes Limache]] || [[Quillota]] || [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]{{efn-lr|Deportes Limache play their home matches at Estadio Municipal Lucio Fariña Fernández in Quillota since their regular stadium {{ill|Estadio Gustavo Ocaranza|es|Estadio Gustavo Ocaranza}} in [[Limache]] does not meet ANFP requirements.}} || 7,680
+|-
+|[[Everton de Viña del Mar|Everton]] || [[Viña del Mar]] ||[[Estadio Sausalito|Sausalito]] || 21,754
+|-
+|[[Huachipato FC|Huachipato]] || [[Talcahuano]] || [[Estadio CAP|Huachipato-CAP Acero]] || 10,032
+|-
+|[[Ñublense]] || [[Chillán]] || [[Estadio Municipal Nelson Oyarzún Arenas|Nelson Oyarzún Arenas]] || 11,319
+|-
+|[[O'Higgins F.C.|O'Higgins]] || [[Rancagua]] ||[[Estadio El Teniente|El Teniente]] || 12,476
+|-
+|[[Club Deportivo Palestino|Palestino]] || Santiago ([[La Cisterna]]) || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] || 8,000
+|-
+|[[Unión La Calera]] || [[La Calera, Chile|La Calera]] || [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]] || 8,353
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || Santiago ([[Las Condes]]) || [[Claro Arena]] || 20,249
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || Santiago ([[Ñuñoa]]) || [[Estadio Nacional Julio Martínez Prádanos|Nacional Julio Martínez Prádanos]] || 46,190
+|-
+|[[C.D. Universidad de Concepción|Universidad de Concepción]] || [[Concepción, Chile|Concepción]] || [[Estadio Ester Roa|Ester Roa Rebolledo]] || 30,448
+|}
+;Notes
+{{notelist-lr}}
+
+===Personnel and kits===
+{| class="wikitable sortable"
+! Team
+! Manager
+! Kit manufacturer
+! Main shirt sponsors
+|-
+| [[Audax Italiano]]
+| {{flagicon|ARG}} [[Patricio Graff]]
+| [[Macron (sportswear)|Macron]]
+| Apuestas Royal, Traverso
+|-
+| [[C.D. Cobresal|Cobresal]]
+| {{flagicon|CHI}} [[Gustavo Huerta]]
+| KS7
+| Apuestas Royal, Pullman Bus
+|-
+| [[Colo-Colo]]
+| {{flagicon|ARG}} [[Fernando Ortiz (footballer, born 1977)|Fernando Ortiz]]
+| [[Adidas]]
+| JugaBet
+|-
+| [[Coquimbo Unido]]
+| {{flagicon|CHI}} [[Hernán Caputto]]
+| [[Capelli Sport]]
+| Pin-Up Casino
+|-
+| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| {{flagicon|CHI}} [[Fernando Díaz (footballer)|Fernando Díaz]]
+| [[Kelme (company)|Kelme]]
+| Apuestas Royal
+|-
+| [[Deportes La Serena]]
+| {{flagicon|CHI}} [[Felipe Gutiérrez]]
+| Fiume
+| Apuestas Royal
+|-
+| [[Deportes Limache]]
+| {{flagicon|CHI}} [[Víctor Rivero]]
+| Claus-7
+| Apuestas Royal
+|-
+| [[Everton de Viña del Mar|Everton]]
+| {{flagicon|ARG}} [[Walter Ribonetto]]
+| [[Skechers]]
+| Terrawind
+|-
+| [[Huachipato FC|Huachipato]]
+| {{flagicon|CHI}} [[Jaime García (footballer)|Jaime García]]
+| [[Marathon Sports|Marathon]]
+| Apuestas Royal
+|-
+| [[Ñublense]]
+| {{flagicon|CHI}} [[Vicente Núñez]] (caretaker)
+| Macron
+| Apuestas Royal
+|-
+| [[O'Higgins F.C.|O'Higgins]]
+| {{flagicon|ARG}} [[Lucas Bovaglio]]
+| [[Joma]]
+| BC.GAME
+|-
+| [[Club Deportivo Palestino|Palestino]]
+| {{flagicon|CHI}} [[Roberto Ávalos]]<br/>{{flagicon|CHI}} [[Jorge Schwager]]<br/>(caretakers)
+| Capelli Sport
+| [[Bank of Palestine]]
+|-
+| [[Unión La Calera]]
+| {{flagicon|CHI}} [[John Armijo]]
+| [[Givova]]
+| Apuestas Royal
+|-
+| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| {{flagicon|ARG}} [[Daniel Garnero]]
+| [[Puma (brand)|Puma]]
+| [[Banco BICE|BICE]]
+|-
+| [[Club Universidad de Chile|Universidad de Chile]]
+| {{flagicon|ARG}} [[Fernando Gago]]
+| Adidas
+| JugaBet
+|-
+| [[C.D. Universidad de Concepción|Universidad de Concepción]]
+| {{flagicon|CHI}} [[Cristián Muñoz (footballer, born 1983)|Cristián Muñoz]]
+| Gladiatore (January – April)<br/>Macron (May – December)
+| Apuestas Royal
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+|Universidad de Concepción
+|{{flagicon|CHI}} [[Cristián Muñoz (footballer, born 1983)|Cristián Muñoz]]
+|rowspan=2|Resigned
+|1 December 2025<ref>{{cite web |last1=Catalán |first1=Bastián |url=https://www.alairelibre.cl/futbol/primera-b/u-de-conce-anuncia-salida-de-su-dt-con-duro-descargo/ |title="Debemos recuperar el tiempo perdido": U de Conce anuncia la salida de su DT con duro descargo |trans-title="We must make up for the lost time": ''U de Conce'' announce the departure of their coach with a harsh statement |language=es |publisher=Al Aire Libre |date=1 December 2025 |access-date=3 December 2025}}</ref>
+|rowspan=7|''Pre-season''
+|{{flagicon|ARG}} [[Juan Cruz Real]]
+|16 December 2025<ref>{{cite web |last=Urrutia |first=Joaquín |url=https://www.radioudec.cl/juan-cruz-real-asumio-la-direccion-tecnica-de-la-udec-para-la-temporada-2026/ |title=Juan Cruz Real asumió la dirección técnica de la UdeC para la temporada 2026 |trans-title=Juan Cruz Real took over the technical direction of UdeC for the 2026 season |language=es |publisher=Radio UdeC |date=16 December 2025 |access-date=17 December 2025}}</ref>
+|-
+|Coquimbo Unido
+|{{flagicon|CHI}} [[Esteban González (Chilean footballer)|Esteban González]]
+|6 December 2025<ref>{{cite web |last1=González |first1=Christian |last2=Parker |first2=Matías |url=https://www.latercera.com/el-deportivo/noticia/duro-mazazo-al-campeon-esteban-gonzalez-le-anuncia-su-salida-a-coquimbo-unido/ |title=Duro mazazo al campeón: Esteban González le anuncia su salida a Coquimbo Unido |trans-title=Major blow to the champion: Esteban González informs Coquimbo Unido of his departure |language=es |publisher=[[La Tercera]] |date=6 December 2025 |access-date=7 December 2025}}</ref>
+|{{flagicon|ARG}} [[Hernán Caputto]]
+|13 December 2025<ref>{{cite web |last1=González |first1=Vicente |url=https://www.latercera.com/el-deportivo/noticia/con-la-copa-libertadores-por-delante-coquimbo-unido-presenta-a-hernan-caputto-como-su-dt-para-el-2026/ |title=Con la Copa Libertadores por delante: Coquimbo Unido presenta a Hernán Caputto como su DT para el 2026 |trans-title=With the Copa Libertadores on the horizon: Coquimbo Unido present Hernán Caputto as their manager for 2026 |language=es |publisher=[[La Tercera]] |date=13 December 2025 |access-date=13 December 2025}}</ref>
+|-
+|Palestino
+|{{flagicon|ARG}} [[Lucas Bovaglio]]
+|rowspan=2|End of contract
+|7 December 2025<ref>{{cite web |url=https://cooperativa.cl/noticias/deportes/futbol/palestino/palestino-oficializo-la-salida-de-lucas-bovaglio/2025-12-07/163712.html |title=Palestino oficializó la salida de Lucas Bovaglio |trans-title=Palestino made official the exit of Lucas Bovaglio |language=es |publisher=[[Radio Cooperativa]] |date=7 December 2025 |access-date=7 December 2025}}</ref>
+|{{flagicon|CHI}} [[Cristián Muñoz (footballer, born 1983)|Cristián Muñoz]]
+|19 December 2025<ref>{{cite web |last=López Castro |first=Magdalena |url=https://www.alairelibre.cl/futbol/campeonato-nacional/munoz-llega-a-palestino-y-ya-mira-a-la-u-de-chile-en-la-sudamericana/ |title=Cristián Muñoz llega a Palestino con una señal potente que ya mira a la U de Chile en la Sudamericana |trans-title=Cristián Muñoz arrives at Palestino with a strong signal that he already has his sights set on U de Chile in the Copa Sudamericana |language=es |publisher=Al Aire Libre |date=19 December 2025 |access-date=19 December 2025}}</ref>
+|-
+|Ñublense
+|{{flagicon|CHI}} [[Ronald Fuentes]]
+|8 December 2025<ref>{{cite web |last1=Bustos |first1=Daniel |url=https://www.latercera.com/el-deportivo/noticia/nublense-comunica-la-salida-de-ronald-fuentes/ |title="Valoramos profundamente su trabajo": Ñublense comunica la salida de Ronald Fuentes |trans-title="We deeply value his work": Ñublense announce the departure of Ronald Fuentes |language=es |publisher=[[La Tercera]] |date=8 December 2025 |access-date=9 December 2025}}</ref>
+|{{flagicon|CHI}} [[Juan José Ribera]]
+|18 December 2025<ref>{{cite web |url=https://www.cooperativa.cl/noticias/deportes/futbol/nublense/nublense-oficializo-la-contratacion-de-juan-jose-ribera-como-nuevo/2025-12-18/215841.html |title=Ñublense oficializó la contratación de Juan José Ribera como nuevo director técnico |trans-title=Ñublense made official the signing of Juan José Ribera as new head coach |language=es |publisher=[[Radio Cooperativa]] |date=18 December 2025 |access-date=19 December 2025}}</ref>
+|-
+|Deportes La Serena
+|{{flagicon|ARG}} [[Mario Sciacqua]]
+|Sacked
+|11 December 2025<ref>{{cite web |last1=Rivera Valencia |first1=Carlos |url=https://www.diarioeldia.cl/noticias/2025/12/11/130909-mario-sciacqua-deja-cd-la-serena-tras-solo-nueve-fechas-y-un-duro-cierre-de-temporada |title=Mario Sciacqua deja CD La Serena tras solo nueve fechas y un duro cierre de temporada |trans-title=Mario Sciacqua leaves CD La Serena after only nine matches and a tough end to the season |language=es |publisher=[[El Día (Chile)|El Día]] |date=11 December 2025 |access-date=13 December 2025}}</ref>
+|{{flagicon|CHI}} [[Felipe Gutiérrez]]
+|26 December 2025<ref>{{cite web |last1=Solís Vega |first1=Francisco |url=https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2025/12/26/tras-polemico-paso-por-peru-la-serena-oficializa-a-felipe-gutierrez-como-director-tecnico-para-2026.shtml |title=Tras polémico paso por Perú: La Serena oficializa a Felipe Gutiérrez como director técnico para 2026 |trans-title=After controversial stint in Peru: La Serena officially appoint Felipe Gutiérrez as head coach for 2026 |language=es |publisher=[[Radio Bío-Bío]] |date=26 December 2025 |access-date=27 December 2025}}</ref>
+|-
+|O'Higgins
+|{{flagicon|ARG}} [[Francisco Meneghini]]
+|End of contract
+|22 December 2025<ref>{{cite web |last=García |first=Javier |url=https://www.encancha.cl/futbol-chileno/primera/2025/12/22/se-acabo-ohiggins-comunica-oficialmente-el-fin-de-ciclo-de-francisco-meneghini/ |title=Se acabó: O'Higgins comunica oficialmente el fin de ciclo de Francisco Meneghini |trans-title=It's over: O'Higgins officially inform the end of Francisco Meneghini's cycle |language=es |publisher=En Cancha |date=22 December 2025 |access-date=22 December 2025}}</ref>
+|{{flagicon|ARG}} [[Lucas Bovaglio]]
+|27 December 2025<ref>{{cite web |last=Miranda |first=Gonzalo |url=https://www.adnradio.cl/2025/12/27/fichaje-inesperado-ohiggins-se-olvida-de-paqui-y-tiene-nuevo-tecnico-para-la-temporada-2026/ |title=Fichaje inesperado: O'Higgins se olvida de 'Paqui' y tiene nuevo técnico para la temporada 2026 |trans-title=Unexpected signing: O'Higgins forget about ''Paqui'' and have a new head coach for the 2026 season |language=es |publisher=[[ADN Radio Chile|ADN Radio]] |date=27 December 2025 |access-date=29 December 2025}}</ref>
+|-
+|Universidad de Chile
+|{{flagicon|ARG}} [[Gustavo Álvarez]]
+|Mutual agreement
+|23 December 2025<ref>{{cite web |url=https://www.espn.cl/futbol/chile/nota/_/id/16116827/universidad-de-chile-oficializo-la-salida-de-su-entrenador-gustavo-alvarez |title=Universidad de Chile oficializó la salida de su entrenador Gustavo Álvarez |trans-title=Universidad de Chile made official the exit of their coach Gustavo Álvarez |language=es |publisher=[[ESPN (Latin America)|ESPN]] |date=23 December 2025 |access-date=25 December 2025}}</ref>
+|{{flagicon|ARG}} [[Francisco Meneghini]]
+|29 December 2025<ref>{{cite web |last=Arriaza |first=Bastián |url=https://chile.as.com/futbol/oficial-la-u-presento-a-su-nuevo-entrenador-f202512-n/ |title=Oficial: la U presentó a su nuevo entrenador |trans-title=Official: the ''U'' presented their new coach |language=es |publisher=[[Diario AS]] |date=29 December 2025 |access-date=29 December 2025}}</ref>
+|-
+|rowspan=2|Everton
+|{{flagicon|ARG}} [[Javier Torrente]]
+|Sacked
+|25 February 2026<ref name=EVE>{{cite web|url=https://www.emol.com/noticias/Deportes/2026/02/25/1192619/javier-torrente-everton.html|title=Javier Torrente se va de Everton y es el primer DT caído del Torneo Nacional|trans-title=Javier Torrente leaves Everton and is the Torneo Nacional's first sacked manager|publisher=[[El Mercurio]]|language=es|date=25 February 2026|accessdate=26 February 2026}}</ref>
+|16th
+|{{flagicon|CHI}} [[Davis González]]{{efn-lr|name=CM|Caretaker manager.}}
+|25 February 2026<ref name=EVE/>
+|-
+|{{flagicon|CHI}} [[Davis González]]
+|End of caretaker spell
+|8 March 2026<ref>{{cite web|last=Zúñiga |first=Alfonso |url=https://redgol.cl/chile/everton-vina-del-mar-nuevo-dt-extranjero-davis-gonzalez-interino-criticas-grupo-pachuca |title=Everton insistirá con DT extranjero pese al 100% de rendimiento de técnico interino |trans-title=Everton will insist on a foreign manager despite the interim manager's 100% performance |publisher=RedGol |language=es |date=8 March 2026 |access-date=10 March 2026}}</ref>
+|15th
+|{{flagicon|ARG}} [[Walter Ribonetto]]
+|10 March 2026<ref>{{cite web |url=https://www.cooperativa.cl/noticias/deportes/futbol/everton/everton-oficializo-a-walter-ribonetto-como-su-nuevo-entrenador/2026-03-10/164849.html |title=Everton oficializó a Walter Ribonetto como su nuevo entrenador |trans-title=Everton turned Walter Ribonetto official as their new coach |publisher=[[Radio Cooperativa]] |language=es |date=10 March 2026 |access-date=10 March 2026}}</ref>
+|-
+|Universidad de Chile
+|{{flagicon|ARG}} [[Francisco Meneghini]]
+|Sacked
+|10 March 2026<ref>{{cite web |last1=Parker |first1=Matías |last2=González |first2=Christian |url=https://www.latercera.com/el-deportivo/noticia/universidad-de-chile-se-queda-sin-dt-los-azules-despiden-a-paqui-meneghini/ |title=Universidad de Chile se queda sin DT: los azules despiden a Paqui Meneghini |trans-title=Universidad de Chile end up without a manager: the ''blues'' fire Paqui Meneghini |language=es |publisher=[[La Tercera]] |date=10 March 2026 |access-date=10 March 2026}}</ref>
+|12th
+|{{flagicon|CHI}} [[Jhon Valladares]]{{efn-lr|name=CM}}
+|11 March 2026<ref>{{cite web |url=https://espndeportes.espn.com/futbol/chile/nota/_/id/16421987/universidad-de-chile-oficializo-salida-de-meneghini-y-anuncio-quien-sera-el-tecnico-interino |title=Universidad de Chile oficializó salida de Meneghini y anunció quién será el técnico interino |trans-title=Universidad de Chile made official Meneghini's departure and announced who will be the interim manager |language=es |publisher=[[ESPN Deportes]] |date=11 March 2026 |access-date=12 March 2026}}</ref>
+|-
+|Universidad de Concepción
+|{{flagicon|ARG}} [[Juan Cruz Real]]
+|rowspan=2|Resigned
+|10 March 2026<ref>{{cite web |last=García |first=Javier |url=https://www.encancha.cl/futbol-chileno/primera/2026/03/10/sorpresa-total-en-la-u-de-conce-tras-amargar-a-la-u-su-dt-decidio-renunciar/ |title=Sorpresa total en la U. de Conce tras amargar a la U: su DT decidió renunciar |trans-title=Total shock at U. de Conce after upsetting the ''U'': their manager decided to resign |language=es |publisher=En Cancha |date=10 March 2026 |access-date=10 March 2026}}</ref>
+|11th
+|{{flagicon|ARG}} [[Facundo Gareca]]{{efn-lr|name=CM}}
+|11 March 2026<ref>{{cite web |url=https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/juan-cruz-dejo-la-banca-de-universidad-de-concepcion-por-situaciones/2026-03-11/180956.html |title=Juan Cruz dejó la banca de Universidad de Concepción por "situaciones personales" |trans-title=Juan Cruz left the Universidad de Concepción bench due to "personal issues" |language=es |publisher=[[Radio Cooperativa]] |date=11 March 2026 |access-date=12 March 2026}}</ref>
+|-
+|Deportes Concepción
+|{{flagicon|CHI}} [[Patricio Almendra]]
+|13 March 2026<ref>{{cite web |last=Pizarro |first=Felipe |url=https://tntsports.cl/nacional/patricio-almendra-renuncia-a-deportes-concepcion-tras-perder-ante-audax-italiano-en-el-ultimo-lugar-de-la-tabla-primera-division-chile-20260313-0022.html |title=Patricio Almendra renuncia tras derrota de Deportes Concepción: "Me voy con..." |trans-title=Patricio Almendra resigns after Deportes Concepción's defeat: "I'm leaving with..." |language=es |publisher=[[TNT Sports (Chile)|TNT Sports]] |date=13 March 2026 |access-date=17 March 2026}}</ref>
+|16th
+|{{flagicon|ARG}} [[Walter Lemma]]
+|17 March 2026<ref>{{cite web |url=https://www.cooperativa.cl/noticias/deportes/futbol/deportes-concepcion/deportes-concepcion-anuncio-a-walter-lemma-como-su-nuevo-tecnico/2026-03-17/151339.html |title=Deportes Concepción anunció a Walter Lemma como su nuevo técnico |trans-title=Deportes Concepción announced Walter Lemma as their new manager |language=es |publisher=[[Radio Cooperativa]] |date=12 March 2026 |access-date=17 March 2026}}</ref>
+|-
+|Universidad de Chile
+|{{flagicon|CHI}} [[Jhon Valladares]]
+|rowspan=2|End of caretaker spell
+|20 March 2026
+|8th
+|{{flagicon|ARG}} [[Fernando Gago]]
+|20 March 2026<ref>{{cite web |last=Mujica |first=Lucas |url=https://www.latercera.com/el-deportivo/noticia/jerarquia-internacional-la-u-oficializa-el-arribo-de-fernando-gago/ |title="Jerarquía internacional": la U oficializa el arribo de Fernando Gago |trans-title="International hierarchy": the ''U'' makes official the arrival of Fernando Gago |language=es |publisher=[[La Tercera]] |date=20 March 2026 |access-date=20 March 2026}}</ref>
+|-
+|Universidad de Concepción
+|{{flagicon|ARG}} [[Facundo Gareca]]
+|30 March 2026
+|5th
+|{{flagicon|URU}} [[Leonardo Ramos (footballer, born 1969)|Leonardo Ramos]]
+|27 March 2026<ref>{{cite web |last=Vera |first=Pablo |url=https://chile.as.com/futbol/universidad-de-concepcion-anuncia-a-su-nuevo-dt-paso-por-colo-colo-como-jugador-f202603-n/ |title=Universidad de Concepción anuncia a su nuevo DT: pasó por Colo Colo como jugador |trans-title=Universidad de Concepción announce their new head coach: he had a stint as Colo Colo player |language=es |publisher=[[Diario AS]] |date=27 March 2026 |access-date=3 April 2026}}</ref>
+|-
+|Palestino
+|{{flagicon|CHI}} [[Cristián Muñoz (footballer, born 1983)|Cristián Muñoz]]
+|Sacked
+|24 April 2026<ref>{{cite web |url=https://www.directvsports.com/futbol/otro-despido-en-el-futbol-chileno-cristian-munoz-dejo-de-ser-el-entrenador-de-palestino-20260425-0002.html |title=Otro despido en el fútbol chileno: Cristián Muñoz dejó de ser el entrenador de Palestino |trans-title=Another sacking in Chilean football: Cristián Muñoz ceased to be Palestino's coach |language=es |publisher=[[DSports]] |date=24 April 2026 |access-date=28 April 2026}}</ref>
+|9th
+|{{flagicon|ARG}} [[Guillermo Farré]]
+|26 April 2026<ref>{{cite web |url=https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-oficializo-a-guillermo-farre-como-su-nuevo-director-tecnico/2026-04-26/125233.html |title=Palestino oficializó a Guillermo Farré como su nuevo director técnico |trans-title=Palestino turned Guillermo Farré official as their new head coach |language=es |publisher=[[Radio Cooperativa]] |date=26 April 2026 |access-date=28 April 2026}}</ref>
+|-
+|Universidad de Concepción
+|{{flagicon|URU}} [[Leonardo Ramos (footballer, born 1969)|Leonardo Ramos]]
+|Resigned
+|12 May 2026<ref>{{cite web |last=González Lucay |first=Carlos |url=https://www.latercera.com/el-deportivo/noticia/universidad-de-concepcion-pierde-a-su-dt-por-segunda-vez-en-el-ano-leonardo-ramos-renuncia-para-dirigir-en-uruguay/ |title=Universidad de Concepción pierde a su DT por segunda vez en el año: Leonardo Ramos renuncia para dirigir en Uruguay |trans-title=Universidad de Concepción lose their head coach for the second time in the year: Leonardo Ramos resigns in order to manage in Uruguay |language=es |publisher=[[La Tercera]] |date=12 May 2026 |access-date=13 May 2026}}</ref>
+|12th
+|{{flagicon|CHI}} [[Ricardo Viveros (footballer, born 1975)|Ricardo Viveros]]{{efn-lr|Originally as caretaker manager, appointed on a permanent basis on 19 June 2026.<ref>{{cite web |last=Labrín |first=Luis Felipe |url=https://www.alairelibre.cl/futbol/campeonato-nacional/u-de-concepcion-definio-tecnico-resto-temporada/ |title=¡Confirmado! U de Concepción definió a su técnico para el resto de la temporada |trans-title=Confirmed! U de Concepción decided their manager for the remainder of the season |publisher=Al Aire Libre |language=es |date=19 June 2026 |access-date=21 June 2026}}</ref>}}
+|12 May 2026<ref>{{cite web |last=Ilic |first=Gabriel |url=https://www.encancha.cl/futbol-chileno/primera/2026/05/13/la-udec-recurre-a-un-historico-tras-el-insolito-abandono-de-leonardo-ramos/ |title=La UdeC recurre a un histórico tras el insólito abandono de Leonardo Ramos |trans-title=''UdeC'' turn to a veteran following the unusual abandonment by Leonardo Ramos |language=es |publisher=En Cancha |date=13 May 2026 |access-date=13 May 2026}}</ref>
+|-
+|Deportes Concepción
+|{{flagicon|ARG}} [[Walter Lemma]]
+|Mutual agreement
+|18 May 2026<ref name="DCO">{{cite web |last=Catalán |first=Bastián |url=https://www.alairelibre.cl/futbol/concepcion-salida-walter-lemma-dt/ |title=Duró dos meses en el cargo: Concepción se queda sin DT en plena lucha por no descender |trans-title=He lasted two months in the role: Concepción are left without a manager in the midst of the fight against relegation |language=es |publisher=Al Aire Libre |date=19 May 2026 |access-date=21 May 2026}}</ref>
+|16th
+|{{flagicon|CHI}} [[Fernando Díaz (footballer)|Fernando Díaz]]{{efn-lr|[[Alejandro Gutiérrez Silva|Alejandro Gutiérrez]] was the caretaker manager for the 13th round match against Huachipato.<ref name="DCO"/>}}
+|21 May 2026<ref>{{cite web |last=González |first=Christian |url=https://www.latercera.com/el-deportivo/noticia/para-salvarse-del-descenso-deportes-concepcion-sorprende-y-contrata-a-fernando-diaz/ |title=Para salvarse del descenso: Deportes Concepción sorprende y contrata a Fernando Díaz |trans-title=To avoid relegation: Deportes Concepción surprise by signing Fernando Díaz |language=es |publisher=[[La Tercera]] |date=21 May 2026 |access-date=24 May 2026}}</ref>
+|-
+|Audax Italiano
+|{{flagicon|ARG}} [[Gustavo Lema]]
+|Resigned
+|20 June 2026<ref>{{cite web |url=https://espndeportes.espn.com/futbol/chile/nota/_/id/16874884/audax-italiano-confirmo-salida-entrenador-gustavo-lema |title=Audax Italiano confirmó la salida del entrenador Gustavo Lema |trans-title=Audax Italiano confirmed the departure of coach Gustavo Lema |language=es |publisher=[[ESPN Deportes]] |date=20 June 2026 |access-date=9 July 2026}}</ref>
+|13th
+|{{flagicon|ARG}} [[Patricio Graff]]{{efn-lr|[[Ricardo Pablo Álvarez|Pablo Álvarez]] was the caretaker manager for the [[2026 Copa Chile]]'s 1st, 4th and 2nd matchdays.<ref>{{cite web |last=Francke |first=Lucas |url=https://www.encancha.cl/futbol-chileno/primera/2026/06/22/otro-dt-argentino-audax-italiano-definio-al-reemplazante-interino-de-gustavo-lema/ |title=Otro DT argentino: Audax Italiano definió al reemplazante interino de Gustavo Lema |trans-title=Another Argentine manager: Audax Italiano decided Gustavo Lema's interim replacement |language=es |publisher=En Cancha |date=22 June 2026 |access-date=9 July 2026}}</ref>}}
+|1 July 2026<ref>{{cite web |url=https://www.emol.com/noticias/Deportes/2026/07/01/1204421/audaxitaliano-nuevo-tecnico-patriciograff.html |title=Audax Italiano confirmó a Patricio Graff como su nuevo entrenador |trans-title=Audax Italiano confirmed Patricio Graff as their new coach |language=es |publisher=[[El Mercurio|Emol]] |date=1 July 2026 |access-date=9 July 2026}}</ref>
+|-
+|Universidad de Concepción
+|{{flagicon|CHI}} [[Ricardo Viveros (footballer, born 1975)|Ricardo Viveros]]
+|Return to the youth setup
+|4 August 2026<ref name="UDC">{{cite web |last=Catalán |first=Javier |url=https://www.adnradio.cl/2026/08/04/cambio-radical-en-la-u-de-concepcion-anuncian-a-su-cuarto-dt-de-la-temporada/ |title=Cambio radical en la U de Concepción: anuncian a su cuarto DT de la temporada |trans-title=Radical change at U de Concepción: they announce their fourth manager of the season |language=es |publisher=[[ADN Radio]] |date=4 August 2026 |access-date=6 August 2026}}</ref>
+|14th
+|{{flagicon|CHI}} [[Cristián Muñoz (footballer, born 1983)|Cristián Muñoz]]
+|4 August 2026<ref name="UDC"/>
+|-
+|rowspan=2|Unión La Calera
+|{{flagicon|ARG}} [[Martín Cicotello]]
+|Mutual agreement
+|8 September 2026<ref name="ULC">{{cite web |last=González |first=Christian |url=https://www.latercera.com/el-deportivo/noticia/union-la-calera-se-queda-sin-tecnico-martin-cicotello-deja-la-banca-cementera/ |title=Unión La Calera se queda sin técnico: Martín Cicotello deja la banca cementera |trans-title=Unión La Calera end up without a manager: Martín Cicotello leaves the cement bench |language=es |publisher=[[La Tercera]] |date=8 September 2026 |access-date=12 September 2026}}</ref>
+|rowspan=2|16th
+|{{flagicon|CHI}} [[Carlos Galdames]]{{efn-lr|name=CM}}
+|8 September 2026<ref name="ULC"/>
+|-
+|{{flagicon|CHI}} [[Carlos Galdames]]
+|End of caretaker spell
+|15 September 2026
+|{{flagicon|CHI}} [[John Armijo]]
+|15 September 2026<ref>{{cite web |last=Bustos |first=Daniel |url=https://www.latercera.com/el-deportivo/noticia/union-la-calera-oficializa-a-su-nuevo-dt-con-el-objetivo-de-conseguir-la-permanencia-en-primera/ |title=Unión La Calera oficializa a su nuevo DT con el objetivo de conseguir la permanencia en Primera |trans-title=Unión La Calera make official their new manager with the goal of securing survival in the First Division |language=es |publisher=[[La Tercera]] |date=15 September 2026 |access-date=16 September 2026}}</ref>
+|-
+|Ñublense
+|{{flagicon|CHI}} [[Juan José Ribera]]
+|rowspan=2|Sacked
+|12 October 2026<ref>{{cite web |last=Casanova |first=Esteban |url=https://www.encancha.cl/futbol-chileno/primera/2026/10/12/nublense-despide-a-juan-jose-ribera-tras-goleada-propinada-por-la-u-321643.html |title=Ñublense despide a Juan José Ribera tras goleada propinada por la U |trans-title=Ñublense fire Juan José Rivera after heavy defeat against the ''U'' |language=es |publisher=En Cancha |date=12 October 2026 |access-date=13 October 2026}}</ref>
+|10th
+|{{flagicon|CHI}} [[Vicente Núñez]]{{efn-lr|name=CM}}
+|13 October 2026<ref>{{Cite Instagram |author=Ñublense SADP |author-link=Ñublense |user=nublensesadp |postid=Dec6Dz3mDKx |title=Nuestro plantel profesional retomó los entrenamientos bajo las órdenes del cuerpo técnico institucional, liderado por el entrenador Vicente Núñez |trans-title=Our professional squad has resumed training under the guidance of the institutional coaching staff, led by head coach Vicente Núñez |language=es |date=13 October 2026 |access-date=17 October 2026}}</ref>
+|-
+|Palestino
+|{{flagicon|ARG}} [[Guillermo Farré]]
+|23 November 2026<ref name="PAL">{{cite web |url=https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-oficializo-salida-de-guillermo-farre-a-dos-fechas-del-cierre/2026-11-23/120757.html |title=Palestino oficializó salida de Guillermo Farré a dos fechas del cierre de la temporada |trans-title=Palestino turned official the departure of Guillermo Farré with two matchdays left in the season |language=es |publisher=[[Radio Cooperativa]] |date=23 November 2026 |access-date=24 November 2026}}</ref>
+|9th
+|{{flagicon|CHI}} [[Roberto Ávalos]]<br/>{{flagicon|CHI}} [[Jorge Schwager]]{{efn-lr|Caretaker managers until the end of the season.}}
+|23 November 2026<ref name="PAL"/>
+|}
+;Notes
+{{notelist-lr}}
+
+==Standings==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.campeonatochileno.cl/ligas/liga-de-primera-mercado-libre/ Campeonato Chileno], [https://www.soccerway.com/chile/liga-de-primera/standings/ Soccerway]
+
+<!-- Update team positions here -->
+|team_order=CC, UCH, UC, EVE, COQ, LIM, DLS, ÑUB, DCO, PAL, HUA, OHI, AUD, CSL, ULC, UDC
+
+<!-- Update team qualifications here (defined below) -->
+|result1=CLGS |result2=CLGS |result3=CLPO |result4=CLPO |result5=CL2S |result6=CS |result7=CS |result8=CS |result15=R |result16=R
+
+<!-- Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter) -->
+|update=complete
+|win_AUD=8 |draw_AUD=10|loss_AUD=12|gf_AUD=32|ga_AUD=40
+|win_CSL=9 |draw_CSL=6 |loss_CSL=15|gf_CSL=43|ga_CSL=54
+|win_CC=20 |draw_CC=5  |loss_CC=5  |gf_CC=64 |ga_CC=33 |status_CC=C
+|win_COQ=13|draw_COQ=5 |loss_COQ=12|gf_COQ=45|ga_COQ=40
+|win_DCO=11|draw_DCO=6 |loss_DCO=13|gf_DCO=31|ga_DCO=36
+|win_DLS=10|draw_DLS=12|loss_DLS=8 |gf_DLS=44|ga_DLS=45
+|win_LIM=13|draw_LIM=4 |loss_LIM=13|gf_LIM=51|ga_LIM=45
+|win_EVE=12|draw_EVE=8 |loss_EVE=10|gf_EVE=49|ga_EVE=39
+|win_HUA=10|draw_HUA=8 |loss_HUA=12|gf_HUA=37|ga_HUA=44
+|win_ÑUB=11|draw_ÑUB=9 |loss_ÑUB=10|gf_ÑUB=37|ga_ÑUB=44
+|win_OHI=10|draw_OHI=5 |loss_OHI=15|gf_OHI=36|ga_OHI=46
+|win_PAL=11|draw_PAL=5 |loss_PAL=14|gf_PAL=40|ga_PAL=44
+|win_ULC=9 |draw_ULC=6 |loss_ULC=15|gf_ULC=28|ga_ULC=44|status_ULC=R
+|win_UC=17 |draw_UC=4  |loss_UC=9  |gf_UC=61 |ga_UC=41
+|win_UCH=17|draw_UCH=6 |loss_UCH=7 |gf_UCH=53|ga_UCH=24
+|win_UDC=7 |draw_UDC=5 |loss_UDC=18|gf_UDC=25|ga_UDC=57|status_UDC=R
+
+<!-- Team definitions (wikilinks in table) -->
+|name_AUD=[[Audax Italiano]]
+|name_CSL=[[C.D. Cobresal|Cobresal]]
+|name_CC=[[Colo-Colo]]
+|name_COQ=[[Coquimbo Unido]]
+|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|name_DLS=[[Deportes La Serena]]
+|name_LIM=[[Deportes Limache]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato FC|Huachipato]]
+|name_ÑUB=[[Ñublense]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_ULC=[[Unión La Calera]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|name_UDC=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+
+<!-- Table settings and rules -->
+|show_limit=5
+|class_rules=1) Points, 2) Playoff game (only if needed to decide championship between two teams), 3) Goal difference, 4) Matches won, 5) Goals for, 6) Away goals for, 7) Red cards, 8) Yellow cards, 9) Drawing of lots.
+
+<!-- Qualification column definitions -->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS={{nowrap|Qualification for [[2027 Copa Libertadores#Group stage|Copa Libertadores group stage]]}}
+|col_CL2S=green2 |text_CL2S={{nowrap|Qualification for [[2027 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CLPO=green3 |text_CLPO=Qualification for [[#Copa Libertadores play-off|Copa Libertadores play-off]]
+|col_CS=blue1    |text_CS=Qualification for [[2027 Copa Sudamericana#First stage|Copa Sudamericana first stage]]
+|col_R=red1      |text_R=Relegation to [[Primera B de Chile|Liga de Ascenso]]
+|status_text_X=Assured of Copa Sudamericana, but may still qualify for Copa Libertadores
+|note_res_CL2S=Coquimbo Unido qualified for the Copa Libertadores second stage by winning the [[2026 Copa de la Liga (Chile)|2026 Copa de la Liga]].
+}}</onlyinclude>
+
+==Results==
+{{#invoke:Sports results|main
+|update=complete
+|source=[https://www.campeonatochileno.cl/ligas/liga-de-primera-mercado-libre/ Campeonato Chileno], [https://www.soccerway.com/chile/liga-de-primera/results/ Soccerway]
+|matches_style=FBR
+
+|team1=AUD |team2=CSL |team3=CC |team4=COQ |team5=DCO |team6=DLS |team7=LIM |team8=EVE |team9=HUA |team10=ÑUB |team11=OHI |team12=PAL |team13=ULC |team14=UC |team15=UCH |team16=UDC
+
+|name_AUD=[[Audax Italiano]]
+|name_CSL=[[C.D. Cobresal|Cobresal]]
+|name_CC=[[Colo-Colo]]
+|name_COQ=[[Coquimbo Unido]]
+|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|name_DLS=[[Deportes La Serena]]
+|name_LIM=[[Deportes Limache]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato FC|Huachipato]]
+|name_ÑUB=[[Ñublense]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_ULC=[[Unión La Calera]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|name_UDC={{nowrap|[[C.D. Universidad de Concepción|Universidad de Concepción]]}}
+
+|match_AUD_CSL=2–1
+|match_AUD_CC=0–1
+|match_AUD_COQ=0–1
+|match_AUD_DCO=3–0
+|match_AUD_DLS=1–1
+|match_AUD_LIM=2–2
+|match_AUD_EVE=1–0
+|match_AUD_HUA=1–1
+|match_AUD_ÑUB=2–2
+|match_AUD_OHI=1–0
+|match_AUD_PAL=2–1
+|match_AUD_ULC=0–0
+|match_AUD_UC=3–4
+|match_AUD_UCH=1–2
+|match_AUD_UDC=3–0
+
+|match_CSL_AUD=3–2
+|match_CSL_CC=1–0
+|match_CSL_COQ=3–2
+|match_CSL_DCO=0–2
+|match_CSL_DLS=0–1
+|match_CSL_LIM=2–5
+|match_CSL_EVE=2–2
+|match_CSL_HUA=1–0
+|match_CSL_ÑUB=0–1
+|match_CSL_OHI=2–3
+|match_CSL_PAL=2–0
+|match_CSL_ULC=4–0
+|match_CSL_UC=3–2
+|match_CSL_UCH=1–0
+|match_CSL_UDC=1–1
+
+|match_CC_AUD=5–1
+|match_CC_CSL=3–0
+|match_CC_COQ=3–1
+|match_CC_DCO=1–1
+|match_CC_DLS=2–2
+|match_CC_LIM=3–1
+|match_CC_EVE=2–0
+|match_CC_HUA=2–0
+|match_CC_ÑUB=6–2
+|match_CC_OHI=2–2
+|match_CC_PAL=0–1
+|match_CC_ULC=1–0
+|match_CC_UC=[[Colo Colo–Universidad Católica rivalry|3–0]]
+|match_CC_UCH=[[Chilean Superclásico|0–1]]
+|match_CC_UDC=6–1
+
+|match_COQ_AUD=3–0
+|match_COQ_CSL=3–2
+|match_COQ_CC=5–2
+|match_COQ_DCO=0–1
+|match_COQ_DLS=1–1
+|match_COQ_LIM=3–1
+|match_COQ_EVE=2–1
+|match_COQ_HUA=0–1
+|match_COQ_ÑUB=1–1
+|match_COQ_OHI=0–0
+|match_COQ_PAL=3–1
+|match_COQ_ULC=1–0
+|match_COQ_UC=1–2
+|match_COQ_UCH=0–1
+|match_COQ_UDC=1–0
+
+|match_DCO_AUD=0–1
+|match_DCO_CSL=1–1
+|match_DCO_CC=0–1
+|match_DCO_COQ=1–1
+|match_DCO_DLS=3–3
+|match_DCO_LIM=3–2
+|match_DCO_EVE=0–2
+|match_DCO_HUA=2–0
+|match_DCO_ÑUB=0–2
+|match_DCO_OHI=2–0
+|match_DCO_PAL=1–0
+|match_DCO_ULC=1–1
+|match_DCO_UC=3–0
+|match_DCO_UCH=1–5
+|match_DCO_UDC=1–0
+
+|match_DLS_AUD=0–0
+|match_DLS_CSL=3–3
+|match_DLS_CC=2–4
+|match_DLS_COQ=0–1
+|match_DLS_DCO=3–1
+|match_DLS_LIM=4–1
+|match_DLS_EVE=1–0
+|match_DLS_HUA=0–0
+|match_DLS_ÑUB=2–1
+|match_DLS_OHI=1–2
+|match_DLS_PAL=1–0
+|match_DLS_ULC=3–0
+|match_DLS_UC=2–2
+|match_DLS_UCH=0–3
+|match_DLS_UDC=1–1
+
+|match_LIM_AUD=2–0
+|match_LIM_CSL=3–0
+|match_LIM_CC=3–1
+|match_LIM_COQ=2–3
+|match_LIM_DCO=1–0
+|match_LIM_DLS=1–2
+|match_LIM_EVE=0–3
+|match_LIM_HUA=3–0
+|match_LIM_ÑUB=2–0
+|match_LIM_OHI=2–1
+|match_LIM_PAL=2–2
+|match_LIM_ULC=4–0
+|match_LIM_UC=0–2
+|match_LIM_UCH=1–3
+|match_LIM_UDC=3–0
+
+|match_EVE_AUD=1–1
+|match_EVE_CSL=3–1
+|match_EVE_CC=3–4
+|match_EVE_COQ=1–1
+|match_EVE_DCO=0–2
+|match_EVE_DLS=3–2
+|match_EVE_LIM=1–0
+|match_EVE_HUA=0–3
+|match_EVE_ÑUB=0–0
+|match_EVE_OHI=2–2
+|match_EVE_PAL=1–2
+|match_EVE_ULC=3–0{{efn|name=ULC}}
+|match_EVE_UC=0–1
+|match_EVE_UCH=0–0
+|match_EVE_UDC=3–1
+
+|match_HUA_AUD=3–2
+|match_HUA_CSL=3–3
+|match_HUA_CC=0–0
+|match_HUA_COQ=1–3
+|match_HUA_DCO=0–0
+|match_HUA_DLS=0–0
+|match_HUA_LIM=1–3
+|match_HUA_EVE=1–4
+|match_HUA_ÑUB=1–1
+|match_HUA_OHI=2–0
+|match_HUA_PAL=2–1
+|match_HUA_ULC=3–1
+|match_HUA_UC=0–3
+|match_HUA_UCH=2–1
+|match_HUA_UDC=5–1
+
+|match_ÑUB_AUD=1–0
+|match_ÑUB_CSL=2–0
+|match_ÑUB_CC=1–2
+|match_ÑUB_COQ=2–1
+|match_ÑUB_DCO=0–1
+|match_ÑUB_DLS=2–2
+|match_ÑUB_LIM=1–1
+|match_ÑUB_EVE=1–3
+|match_ÑUB_HUA=2–2
+|match_ÑUB_OHI=0–2
+|match_ÑUB_PAL=2–0
+|match_ÑUB_ULC=2–1
+|match_ÑUB_UC=1–2
+|match_ÑUB_UCH=1–0
+|match_ÑUB_UDC=2–2
+
+|match_OHI_AUD=2–1
+|match_OHI_CSL=1–1
+|match_OHI_CC=0–1
+|match_OHI_COQ=2–1
+|match_OHI_DCO=2–1
+|match_OHI_DLS=1–0
+|match_OHI_LIM=1–3
+|match_OHI_EVE=2–3
+|match_OHI_HUA=0–2
+|match_OHI_ÑUB=1–0
+|match_OHI_PAL=0–1
+|match_OHI_ULC=2–1
+|match_OHI_UC=1–0
+|match_OHI_UCH=0–1
+|match_OHI_UDC=0–1
+
+|match_PAL_AUD=0–0
+|match_PAL_CSL=4–2
+|match_PAL_CC=1–1
+|match_PAL_COQ=2–1
+|match_PAL_DCO=0–1
+|match_PAL_DLS=5–1
+|match_PAL_LIM=1–0
+|match_PAL_EVE=0–3
+|match_PAL_HUA=5–1
+|match_PAL_ÑUB=1–1
+|match_PAL_OHI=4–2
+|match_PAL_ULC=0–1
+|match_PAL_UC=2–3
+|match_PAL_UCH=0–0
+|match_PAL_UDC=2–1
+
+|match_ULC_AUD=3–0
+|match_ULC_CSL=0–3{{efn|name=ULC|Matches awarded as 3–0 losses for Unión La Calera by forfeit as they breached competition rules by fielding six foreign players, exceeding the quota of five. The original scores in those matches were Unión La Calera 3–1 Cobresal and Everton 0–1 Unión La Calera.<ref>{{cite news|url=https://www.adnradio.cl/2026/03/06/tribunal-de-disciplina-quita-seis-puntos-a-union-la-calera-por-infraccion-al-reglamento/ |title=Tribunal de Disciplina quita seis puntos a Unión La Calera por infracción al reglamento |trans-title=Disciplinary Court deducts six points from Unión La Calera for breach of regulations |publisher=[[ADN Radio]] |language=es |date=6 March 2026 |access-date=11 March 2026}}</ref>}}
+|match_ULC_CC=1–2
+|match_ULC_COQ=1–2
+|match_ULC_DCO=1–0
+|match_ULC_DLS=0–1
+|match_ULC_LIM=1–0
+|match_ULC_EVE=1–1
+|match_ULC_HUA=1–0
+|match_ULC_ÑUB=0–1
+|match_ULC_OHI=3–3
+|match_ULC_PAL=1–2
+|match_ULC_UC=3–1
+|match_ULC_UCH=2–2
+|match_ULC_UDC=2–1
+
+|match_UC_AUD=1–1
+|match_UC_CSL=2–0
+|match_UC_CC=[[Colo Colo–Universidad Católica rivalry|1–2]]
+|match_UC_COQ=3–1
+|match_UC_DCO=2–0
+|match_UC_DLS=3–3
+|match_UC_LIM=3–0
+|match_UC_EVE=2–2
+|match_UC_HUA=2–1
+|match_UC_ÑUB=1–2
+|match_UC_OHI=3–2
+|match_UC_PAL=6–1
+|match_UC_ULC=1–2
+|match_UC_UCH=[[Clásico Universitario|1–0]]
+|match_UC_UDC=5–1
+
+|match_UCH_AUD=0–0
+|match_UCH_CSL=2–1
+|match_UCH_CC=[[Chilean Superclásico|1–2]]
+|match_UCH_COQ=4–2
+|match_UCH_DCO=2–1
+|match_UCH_DLS=4–0
+|match_UCH_LIM=2–2
+|match_UCH_EVE=4–1
+|match_UCH_HUA=2–0
+|match_UCH_ÑUB=6–0
+|match_UCH_OHI=2–0
+|match_UCH_PAL=2–1
+|match_UCH_ULC=0–1
+|match_UCH_UC=[[Clásico Universitario|1–0]]
+|match_UCH_UDC=1–1
+
+|match_UDC_AUD=0–1
+|match_UDC_CSL=1–0
+|match_UDC_CC=1–2
+|match_UDC_COQ=1–0
+|match_UDC_DCO=2–1
+|match_UDC_DLS=0–2
+|match_UDC_LIM=0–1
+|match_UDC_EVE=0–3
+|match_UDC_HUA=0–2
+|match_UDC_ÑUB=2–3
+|match_UDC_OHI=3–2
+|match_UDC_PAL=1–0
+|match_UDC_ULC=0–0
+|match_UDC_UC=0–3
+|match_UDC_UCH=2–1
+}}
+{{notelist}}
+
+==Copa Libertadores play-off==
+[[Club Deportivo Universidad Católica|Universidad Católica]], as the team placing third in the Liga de Primera at the end of the season, were set to play the [[2026 Copa Chile]] champions in a single match with the winner qualifying for the [[2027 Copa Libertadores#Second stage|2027 Copa Libertadores second stage]] as ''Chile 4'' and the losing side entering the [[2027 Copa Sudamericana#First stage|2027 Copa Sudamericana first stage]] as ''Chile 4''.<ref>{{cite web |last=Echagüe |first=Patricio |url=https://redgol.cl/chile/copa-de-la-liga-la-via-mas-rapida-para-clasificar-a-la-libertadores-2027 |title=En apenas nueve partidos: La nueva Copa de la Liga es la más vía rápida para ir a la Libertadores 2027 |trans-title=In just nine matches: The new Copa de la Liga is the fastest way to go to the 2027 Libertadores |publisher=RedGol |language=es |date=20 March 2026 |access-date=14 June 2026}}</ref>
+
+However, since both Copa Chile finalists [[Colo-Colo]] and [[Club Universidad de Chile|Universidad de Chile]] qualified for the Copa Libertadores group stage on league performance, this match was played by [[Everton de Viña del Mar|Everton]], as the best-placed team in the Liga de Primera that had not yet qualified for the Copa Libertadores.<ref>{{cite web |last=Realpe |first=Rodrigo |url=https://bolavip.com/cl/nacional/quien-es-chile-4-el-enredo-que-define-al-ultimo-clasificado-del-futbol-chileno-a-copa-libertadores |title=¿Quién es Chile 4? El enredo que define al último clasificado del fútbol chileno a Copa Libertadores |trans-title=Who is Chile 4? The tangle that determines the last Copa Libertadores qualifier from Chilean football |publisher=BolaVIP |language=es |date=23 November 2026 |access-date=29 November 2026}}</ref>
+
+Everton won the match 3–1 and qualified for the Copa Libertadores second stage, while Universidad Católica entered the Copa Sudamericana first stage.<ref>{{cite web |last=Suárez |first=Cristóbal |url=https://www.encancha.cl/futbol-chileno/primera/2026/12/14/everton-derroto-a-la-uc-y-se-queda-con-el-cupo-a-copa-libertadores-329220.html |title=Everton tumba a Universidad Católica jugando con diez y le arrebata el cupo a la Copa Libertadores |trans-title=Everton defeat Universidad Católica while playing with ten men and snatch the Copa Libertadores spot from them |website=En Cancha |language=es |date=14 December 2026 |access-date=14 December 2026}}</ref>
+
+<onlyinclude><section begin="Copa Libertadores play-off" />{{Football box
+|date         = {{Start date|2026|12|14|df=y}}
+|time         = {{UTZ|20:00|-3}}
+|team1        = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2        = [[Everton de Viña del Mar|Everton]]
+|score        = 1–3
+|report       = https://www.soccerway.com/match/everton-Kr3LOxgm/u-catolica-Qe432hiO/?mid=Y9982BGG
+|goals1       =
+*[[Justo Giani|Giani]] {{goal|78}}
+|goals2       =
+*[[Nicolás Montiel|Montiel]] {{goal|33}}
+*[[Lucas Soto|Soto]] {{goal|81||90+5}}
+|stadium      = [[Claro Arena]]
+|location     = [[Santiago]]
+|attendance   = 13,849
+|referee      = Franco Jiménez
+}}<section end="Copa Libertadores play-off" /></onlyinclude>
+
+==Season statistics==
+===Top scorers===
+{| class="wikitable" border="1"
+|-
+! Rank
+! Player
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|CHI}} [[Fernando Zampedri]]
+|Universidad Católica
+| align=center | 30
+|-
+| align=center | 2
+|{{flagicon|ARG}} [[Javier Correa (footballer)|Javier Correa]]
+|Colo-Colo
+| align=center | 18
+|-
+| align=center | 3
+|{{flagicon|CHI}} [[Daniel Castro (footballer)|Daniel Castro]]
+|Deportes Limache
+| align=center | 15
+|-
+| align=center | 4
+|{{flagicon|CHI}} [[Eduardo Vargas]]
+|Universidad de Chile
+| align=center | 14
+|-
+| rowspan=2 align=center | 5
+|{{flagicon|CHI}} [[Arnaldo Castillo]]
+|O'Higgins
+| rowspan=2 align=center | 12
+|-
+|{{flagicon|URU}} [[Alan Medina Silva|Alan Medina]]
+|Everton
+|-
+| align=center | 7
+|{{flagicon|ARG}} [[Maximiliano Romero]]
+|Colo-Colo
+| align=center | 11
+|-
+| rowspan=4 align=center | 8
+|{{flagicon|ARG}} [[Nicolás Montiel]]
+|Everton
+| rowspan=4 align=center | 10
+|-
+|{{flagicon|CHI}} [[Sebastián Sáez]]
+|Unión La Calera
+|-
+|{{flagicon|ARG}} [[Lionel Altamirano]]
+|Huachipato
+|-
+|{{flagicon|ARG}} [[Justo Giani]]
+|Universidad Católica
+|}
+
+Source: [[BeSoccer]]<ref>{{cite web |title=Table of top scorers Primera Chile 2026 |url=https://www.besoccer.com/competition/rankings/primera_chile_one_league/2026/top-scorers |publisher=[[BeSoccer]] |access-date=7 February 2026}}</ref>
+
+=== Hat-tricks ===
+{| class="wikitable"
+|-
+! Player !! For !! Against !! Result !! Date
+|-
+|{{flagicon|CHI}} [[Fernando Zampedri]]
+|Universidad Católica
+|Universidad de Concepción
+|5–1 (H)<ref>{{Cite web |title=Universidad Católica vs Universidad de Concepción – Campeonato Chileno |url=https://www.campeonatochileno.cl/match/universidad-católica-universidad-de-concepción-2026-06-14/ |access-date=2026-06-19 |language=es}}</ref>
+|14 June 2026
+|-
+|{{flagicon|CHI}} [[Eduardo Vargas]]
+|Universidad de Chile
+|Everton
+|4–1 (H)<ref>{{Cite web |title=Universidad de Chile vs Everton – Campeonato Chileno |url=https://www.campeonatochileno.cl/wp-content/uploads/2026/10/Informe-Arbitro-UNIVERSIDAD-DE-CHILE-EVERTON.pdf|access-date=2026-11-09 |language=es}}</ref>
+|26 October 2026
+|-
+|{{flagicon|ARG}} [[Javier Correa (footballer)|Javier Correa]]
+|Colo-Colo
+|Universidad de Concepción
+|6–1 (H)<ref>{{Cite web |title=Colo-Colo vs Universidad de Concepción – Campeonato Chileno |url=https://www.campeonatochileno.cl/wp-content/uploads/2026/11/Informe-Arbitro-COLO-COLO-UNIVERSIDAD-DE-CONCEPCION.pdf|access-date=2026-11-09 |language=es}}</ref>
+|30 October 2026
+|-
+|{{flagicon|ARG}} [[Maximiliano Romero]]
+|Colo-Colo
+|Universidad Católica
+|3–0 (H)<ref>{{Cite web |title= Colo-Colo vs Universidad Católica - Campeonato Chileno|url=https://www.campeonatochileno.cl/match/colo-colo-universidad-cat%c3%b3lica-2026-11-22/|access-date=2026-11-22 |language=es}}</ref>
+|22 November 2026
+|}
+
+== Attendance ==
+=== Average home attendances ===
+{|class="wikitable sortable" style=text-align:center
+|-
+!width=25|Rank
+!width=170|Team
+!{{Tooltip|GP|Home games played}}
+!width=45|{{Tooltip|Cumulative|Cumulative total of all home games attendance}}
+!width=45|{{Tooltip|High|Highest season attendance}}
+!width=45|{{Tooltip|Low|Lowest season attendance}}
+!width=45|{{Tooltip|Mean|Statistical mean season attendance}}
+|-
+|1 || align=left |Colo-Colo || 15 || {{formatnum:{{#expr: ( + 24934 + 28271 + 38318 + 31296 + 32324 + 38782 + 29837 + 33454 + 21386 + 38938+ 38224 + 41255 + 31615 + 39687 + 22437)}}}} || 41,255 || bgcolor="#98fb98" | 21,386 || bgcolor="#98fb98" |{{formatnum:{{#expr: ( + 24934 + 28271 + 38318 + 31296 + 32324 + 38782 + 29837 + 33454 + 21386 + 38938+ 38224 + 41255 + 31615 + 39687 + 22437)/15 round 0}}}}
+|- 
+|2 || align=left |Universidad de Chile || 15 || {{formatnum:{{#expr: ( + 32326 + 20539 + 20033 + 23694 + 45000 + 13921 + 33948 + 20018 + 25218 + 46000 + 19498 + 6689 + 7474 + 8124 + 9033)}}}} || bgcolor="#98fb98" |46,000 || 6,689 || {{formatnum:{{#expr:( + 32326 + 20539 + 20033 + 23694 + 45000 + 13921 + 33948 + 20018 + 25218 + 46000 + 19498 + 6689 + 7474 + 8124 + 9033)/15 round 0}}}}
+|- 
+|3 || align=left |Universidad Católica || 15 || {{formatnum:{{#expr: ( + 15461 + 16459 + 17705 + 14371 + 15620 + 18516 + 15202 + 13872 + 13911 + 15144 + 13243 + 10131 + 17521 + 14242 + 13082)}}}} || 18,516 || 10,131 || {{formatnum:{{#expr:( + 15461 + 16459 + 17705 + 14371 + 15620 + 18516 + 15202 + 13872 + 13911 + 15144 + 13243 + 10131 + 17521 + 14242 + 13082)/15 round 0}}}}
+|- 
+|4 || align=left |Deportes Concepción || 15 || {{formatnum:{{#expr: ( + 9747 + 12101 + 14709 + 5921 + 6746 + 9777 + 7501 + 4232 + 11261 + 11014 + 10524 + 10123 + 8307 + 6902 + 16896)}}}} || 16,896 || 4,232 || {{formatnum:{{#expr:( + 9747 + 12101 + 14709 + 5921 + 6746 + 9777 + 7501 + 4232 + 11261 + 11014 + 10524 + 10123 + 8307 + 6902 + 16896)/15 round 0}}}}
+|-
+|5 || align="left" |Coquimbo Unido{{efn|Coquimbo Unido played behind closed doors in round 16 of the championship following a resolution by the Coquimbo Presidential Delegation.<ref>{{Cite web |last=Cooperativa.cl |title=Partido de Coquimbo ante U. de Conce se jugará sin público tras el incidente con Huachipato |url=https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/partido-de-coquimbo-ante-u-de-conce-se-jugara-sin-publico-tras-el/2026-08-31/192038.html |access-date=2026-10-17 |website=Cooperativa.cl|language=es |trans-title=Coquimbo match against U. de Conce to be played behind closed doors after Huachipato incident}}</ref>}}|| 14 || {{formatnum:{{#expr: ( + 7606 + 7713 + 9690 + 6493 + 6417 + 5304 + 6622 + 9606 + 5902 + 3500 + 4795 + 4874 + 5957 + 4886)}}}}|| 9,690 || 3,500 || {{formatnum:{{#expr:( + 7606 + 7713 + 9690 + 6493 + 6417 + 5304 + 6622 + 9606 + 5902 + 3500 + 4795 + 4874 + 5957 + 4886)/14 round 0}}}}
+|- 
+|6 || align="left" |O'Higgins || 15 || {{formatnum:{{#expr: ( + 6515 + 4263 + 6206 + 7438 + 5527 + 5363 + 5157 + 5366 + 5575 + 4763 + 4868 + 7032 + 4594 + 5632 + 7231)}}}}|| 7,438 || 4,263 || {{formatnum:{{#expr:( + 6515 + 4263 + 6206 + 7438 + 5527 + 5363 + 5157 + 5366 + 5575 + 4763 + 4868 + 7032 + 4594 + 5632 + 7231)/15 round 0}}}}
+|- 
+|7 || align=left |Ñublense || 15 || {{formatnum:{{#expr: ( + 4392 + 4395 + 7385 + 3814 + 8881 + 4881 + 4307 + 4039 + 3237 + 3914 + 5897 + 3762 + 2890 + 7395 + 4983)}}}} || 8,881 || 3,237 || {{formatnum:{{#expr:( + 4392 + 4395 + 7385 + 3814 + 8881 + 4881 + 4307 + 4039 + 3237 + 3914 + 5897 + 3762 + 2890 + 7395 + 4983)/15 round 0}}}}
+|- 
+|8 || align="left" |Everton{{efn|Everton played behind closed doors during the first two rounds of the tournament following an ANFP sanction due to incidents that occurred in 2025.<ref>{{Cite web |last=Molina |first=Sebastián |date=2025-11-06 |title=El castigo que complica a Everton por incidentes en el Sausalito |url=https://www.theclinic.cl/2025/11/06/el-castigo-que-complica-a-everton-en-su-lucha-por-la-permanencia-jugaran-sin-publico-en-partido-clave-tras-sancion-de-la-anfp-por-incidentes-en-el-sausalito/ |access-date=2026-04-08 |website=The Clinic |language=es |trans-title=The punishment that complicates Everton due to incidents at Sausalito Stadium}}</ref>}}|| 13 || {{formatnum:{{#expr: ( + 6214 + 3709 + 7683 + 3609 + 3083 + 4227 + 9640 + 2493 + 3010 + 8863 + 4374 + 3797 + 5363)}}}}|| 9,640 || 2,493 || {{formatnum:{{#expr:( + 6214 + 3709 + 7683 + 3609 + 3083 + 4227 + 9640 + 2493 + 3010 + 8863 + 4374 + 3797 + 5363)/13 round 0}}}}
+|-
+|9 || align="left" |Deportes La Serena || 15 || {{formatnum:{{#expr: ( + 5578 + 3783 + 2857 + 3286 + 3185 + 3205 + 2185 + 8995 + 2555 + 2943 + 2664 + 7031 + 2372 + 2536 + 6290)}}}} || 8,995 || 2,185 || {{formatnum:{{#expr:( + 5578 + 3783 + 2857 + 3286 + 3185 + 3205 + 2185 + 8995 + 2555 + 2943 + 2664 + 7031 + 2372 + 2536 + 6290)/15 round 0}}}}
+|- 
+|10 || align="left" |Universidad de Concepción || 15 || {{formatnum:{{#expr: ( + 1324 + 11125 + 1400 + 525 + 994 + 16217 + 876 + 893 + 527 + 14365 + 2255 + 1500 + 1225 + 1625 + 3439)}}}} || 16,217 || 525 || {{formatnum:{{#expr:( + 1324 + 11125 + 1400 + 525 + 994 + 16217 + 876 + 893 + 527 + 14365 + 2255 + 1500 + 1225 + 1625 + 3439)/15 round 0}}}}
+|- 
+|11 || align="left" |Huachipato{{efn|Huachipato played behind closed doors in round 2 of the championship following a resolution by the Biobío Presidential Delegation.<ref>{{Cite web |date=2026-02-05 |title=Huachipato y Universidad de Chile jugarán sin público en el Estadio CAP por seguridad |url=https://duplos.cl/deportes/eduardo-pacheco-huachipato-universidad-chile-biobio-66/252043/2026/02/05/ |access-date=2026-04-08 |language=es-CL |trans-title= Huachipato and Universidad de Chile will play behind closed doors at CAP Stadium due to security reasons}}</ref>}}|| 14 || {{formatnum:{{#expr: ( + 2744 + 3217 + 2539 + 2286 + 3051 + 4628 + 769 + 1644 + 2052 + 18555 + 2561 + 2589 + 5303 + 3349)}}}}|| 18,855 || 769 || {{formatnum:{{#expr:( + 2744 + 3217 + 2539 + 2286 + 3051 + 4628 + 769 + 1644 + 2052 + 18555 + 2561 + 2589 + 5303 + 3349)/14 round 0}}}}
+|- 
+|12 || align="left" |Unión La Calera || 15 || {{formatnum:{{#expr: ( + 2691 + 1931 + 2285 + 1799 + 1786 + 2270 + 1551 + 3671 + 1440 + 5600 + 1557 + 2013 + 2957 + 1778 + 5000)}}}}|| 5,600 || 1,440 || {{formatnum:{{#expr:( + 2691 + 1931 + 2285 + 1799 + 1786 + 2270 + 1551 + 3671 + 1440 + 5600 + 1557 + 2013 + 2957 + 1778 + 5000)/15 round 0}}}}
+|- 
+|13 || align="left" |Palestino || 15 || {{formatnum:{{#expr: ( + 2524 + 2347 + 2312 + 1639 + 2563 + 2018 + 1756 + 2073 + 833 + 1381 + 1566 + 4555 + 7010 + 1256 + 3523)}}}}|| 4,555 || 833 || {{formatnum:{{#expr:( + 2524 + 2347 + 2312 + 1639 + 2563 + 2018 + 1756 + 2073 + 833 + 1381 + 1566 + 4555 + 7010 + 1256 + 3523)/15 round 0}}}}
+|-
+|14 || align="left" |Deportes Limache || 15 || {{formatnum:{{#expr: ( + 2153 + 2981 + 2403 + 2650 + 1897 + 4456 + 2254 + 1194 + 3769 + 2291 + 1057 + 3118 + 1055 + 1345 + 3076)}}}}|| 4,456 || 1,057 || {{formatnum:{{#expr:( + 2153 + 2981 + 2403 + 2650 + 1897 + 4456 + 2254 + 1194 + 3769 + 2291 + 1057 + 3118 + 1055 + 1345 + 3076)/15 round 0}}}}
+|-
+|15 || align="left" |Audax Italiano || 15 || {{formatnum:{{#expr: ( + 1869 + 2143 + 3204 + 2515 + 3934 + 1985 + 1045 + 1187 + 4632 + 1396 + 1410 + 2448 + 1353 + 1603 + 2700)}}}}|| 4,632 || 1,045 || {{formatnum:{{#expr:( + 1869 + 2143 + 3204 + 2515 + 3934 + 1985 + 1045 + 1187 + 4632 + 1396 + 1410 + 2448 + 1353 + 1603 + 2700)/15 round 0}}}}
+|- 
+|16 || align=left |Cobresal || 15 || {{formatnum:{{#expr: ( + 237 + 712 + 221 + 365 + 308 + 2774 + 301 + 292 + 483 + 381 + 361 + 372 + 460 + 500 + 2024)}}}} || bgcolor="#ffc0cb"|2,774 || bgcolor="#ffc0cb" |221 || bgcolor="#ffc0cb"|{{formatnum:{{#expr:( + 237 + 712 + 221 + 365 + 308 + 2774 + 301 + 292 + 483 + 381 + 361 + 372 + 460 + 500 + 2024)/15 round 0}}}}
+|-
+! colspan=2| Total || 236 || 1,835,287 || 46,000 || 221 || {{formatnum:{{#expr:( + 1835287)/236 round 0}}}}
+|}
+{{Notelist}}
+Source: Worldfootball<ref>{{cite web |title=Liga de Primera 2026 Team-Statistics: Attendance Home»|url=https://www.worldfootball.net/competition/co98/chile-primera-division/attendance/|publisher=Worldfootball|access-date=13 March 2026}}</ref>
+
+==See also==
+*[[2026 Copa de la Liga (Chile)|2026 Copa de la Liga]]
+*[[2026 Liga de Ascenso]]
+*[[2026 Copa Chile]]
+*[[2026 Supercopa de Chile]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.campeonatochileno.cl/ligas/liga-de-primera-mercado-libre/ Liga de Primera on Campeonato Chileno's website] {{in lang|es}}
+
+{{Chilean Primera División}}
+{{2026 in Chilean football}}
+{{2026 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2026 Liga de Primera}}
+[[Category:Primera División de Chile seasons]]
+[[Category:2026 in Chilean football|1]]
+[[Category:2026 in South American football leagues|Chile]]

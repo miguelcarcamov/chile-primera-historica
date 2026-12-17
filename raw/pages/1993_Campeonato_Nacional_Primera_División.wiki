@@ -1,0 +1,640 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] Copa Banco del Estado
+|dates=10 July 1993 – 9 January 1994
+|champions=[[Colo-Colo]] (19th title)
+|relegated=[[Deportes Concepción (Chile)|Deportes Concepción]]<br>[[Deportes Iquique]]
+|matches=240
+|goals=587
+|continental_cup1=[[1994 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Colo-Colo]]<br>[[Unión Española]] (Liguilla winners)
+|continental_cup2=[[1993 Copa CONMEBOL]]
+|continental_cup2_qualifiers=[[Colo-Colo]] (Play-off winners)
+|top_goalscorer=[[Marco Antonio Figueroa|Marco Figueroa]]<br>(18 goals)
+|biggest_home_win= {{nowrap|[[Club Deportivo Universidad Católica|Universidad Católica]] 8–3 [[Deportes Antofagasta]]<br />(21 November)}} 
+|biggest_away_win= 
+|highest_attendance= 66,820 {{nowrap|[[Colo-Colo]] 3–0 [[Unión Española]]<br />(2 January)}}
+|lowest_attendance=
+|total_attendance=1,813,777
+|average_attendance=7,557
+|prev_season=[[1992 Primera División de Chile|1992]]
+|next_season=[[1994 Primera División de Chile|1994]]
+}}
+
+The 1993 Campeonato Nacional, known as '''Campeonato Nacional Copa [[Banco del Estado de Chile|Banco del Estado]] 1993''' for sponsorship purposes, was the 61st season of top-flight football in Chile. [[Colo-Colo]] won its 19th title following a 3–0 home win against [[Unión Española]] on 2 January 1994. [[Unión Española]] also qualified for the next [[1994 Copa Libertadores|Copa Libertadores]] as Liguilla winners.
+
+==Final table==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=COL|name_COL=[[Colo-Colo]]
+|team2=CLO|name_CLO=[[Cobreloa]]
+|team3=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team4=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team5=UES|name_UES=[[Unión Española]]
+|team6=DTE|name_DTE=[[Deportes Temuco]]
+|team7=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team8=DAN|name_DAN=[[Deportes Antofagasta]]
+|team9=DLS|name_DLS=[[Deportes La Serena]]
+|team10=EVE|name_EVE=[[Everton de Viña del Mar|Everton]]
+|team11=OSO|name_OSO=[[Provincial Osorno]]
+|team12=PAL|name_PAL=[[C.D. Palestino|Palestino]]
+|team13=COQ|name_COQ=[[Coquimbo Unido]]
+|team14=MEL|name_MEL=[[Deportes Melipilla]]
+|team15=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team16=IQU|name_IQU=[[Deportes Iquique]]
+|win_COL=17|draw_COL=10|loss_COL=3|gf_COL=50|ga_COL=21
+|win_CLO=14|draw_CLO=12|loss_CLO=4|gf_CLO=51|ga_CLO=38
+|win_UCA=15|draw_UCA=7|loss_UCA=8|gf_UCA=55|ga_UCA=35
+|win_UCH=13|draw_UCH=9|loss_UCH=8|gf_UCH=45|ga_UCH=25
+|win_UES=13|draw_UES=9|loss_UES=8|gf_UES=49|ga_UES=30
+|win_DTE=9|draw_DTE=14|loss_DTE=7|gf_DTE=44|ga_DTE=29
+|win_OHI=12|draw_OHI=8|loss_OHI=10|gf_OHI=37|ga_OHI=32
+|win_DAN=9|draw_DAN=13|loss_DAN=8|gf_DAN=35|ga_DAN=39
+|win_DLS=8|draw_DLS=11|loss_DLS=11|gf_DLS=23|ga_DLS=31
+|win_EVE=8|draw_EVE=11|loss_EVE=11|gf_EVE=29|ga_EVE=41
+|win_OSO=9|draw_OSO=8|loss_OSO=13|gf_OSO=23|ga_OSO=33
+|win_PAL=10|draw_PAL=6|loss_PAL=14|gf_PAL=28|ga_PAL=42
+|win_COQ=7|draw_COQ=11|loss_COQ=12|gf_COQ=30|ga_COQ=41
+|win_MEL=6|draw_MEL=13|loss_MEL=11|gf_MEL=34|ga_MEL=47
+|win_DCO=3|draw_DCO=13|loss_DCO=14|gf_DCO=23|ga_DCO=46
+|win_IQU=7|draw_IQU=5|loss_IQU=18|gf_IQU=31|ga_IQU=58
+
+|col_C=#ffd700|text_C=Champions and qualified for the [[1994 Copa Libertadores]]
+|result1=C
+|col_LPCL=#ACE1AF|text_LPCL=Qualified for the Liguilla Pre-Copa Libertadores
+|result2=LPCL|result3=LPCL|result4=LPCL|result5=LPCL|result6=LPCL|result7=LPCL
+|col_RP=#FFCCCC|text_RP=Promotion/relegation Liguilla
+|result13=RP|result14=RP
+|col_R=#F08080|text_R=Relegated to [[Primera B (Chile)|Segunda División]]
+|result15=R|result16=R
+|update=complete|source= [https://web.archive.org/web/20190827175247/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201993/Campeonato%20Nacional%201993.htm Solofutbol.cl]
+}}
+
+{{winners||Campeonato Nacional de Chile <br />1993 champion|[[Colo-Colo]]|19th}}
+==Results==
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=DAN|team2=CLO|team3=COL|team4=DCO|team5=COQ
+|team6=EVE|team7=IQU|team8=DLS|team9=OHI|team10=OSO
+|team11=PAL|team12=DTE|team13=MEL|team14=UCA|team15=UCH
+|team16=UES
+
+|name_DAN=[[Deportes Antofagasta|Antofagasta]]
+|match_DAN_CLO=1–3
+|match_DAN_COL=1–0
+|match_DAN_DCO=1–0
+|match_DAN_COQ=3–1
+|match_DAN_EVE=0–0
+|match_DAN_IQU=1–1
+|match_DAN_DLS=1–1
+|match_DAN_OHI=0–0
+|match_DAN_OSO=0–0
+|match_DAN_PAL=1–0
+|match_DAN_DTE=1–2
+|match_DAN_MEL=4–2
+|match_DAN_UCA=1–2
+|match_DAN_UCH=1–1
+|match_DAN_UES=0–2
+
+|name_CLO=[[Cobreloa]]
+|match_CLO_DAN=1–1
+|match_CLO_COL=2–0
+|match_CLO_DCO=4–0
+|match_CLO_COQ=2–0
+|match_CLO_EVE=4–2
+|match_CLO_IQU=1–1
+|match_CLO_DLS=2–2
+|match_CLO_OHI=2–1
+|match_CLO_OSO=4–3
+|match_CLO_PAL=1–1
+|match_CLO_DTE=1–1
+|match_CLO_MEL=2–1
+|match_CLO_UCA=2–1
+|match_CLO_UCH=2–1
+|match_CLO_UES=2–1
+
+|name_COL=[[Colo-Colo]]
+|match_COL_DAN=1–2
+|match_COL_CLO=0–0
+|match_COL_DCO=4–0
+|match_COL_COQ=3–1
+|match_COL_EVE=3–1
+|match_COL_IQU=4–0
+|match_COL_DLS=2–0
+|match_COL_OHI=2–1
+|match_COL_OSO=2–0
+|match_COL_PAL=2–0
+|match_COL_DTE=1–1
+|match_COL_MEL=2–0
+|match_COL_UCA=1–1
+|match_COL_UCH=1–1
+|match_COL_UES=3–0
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_DAN=3–1
+|match_DCO_CLO=0–1
+|match_DCO_COL=0–2
+|match_DCO_COQ=1–1
+|match_DCO_EVE=2–2
+|match_DCO_IQU=1–0
+|match_DCO_DLS=0–2
+|match_DCO_OHI=0–0
+|match_DCO_OSO=0–0
+|match_DCO_PAL=2–1
+|match_DCO_DTE=1–1
+|match_DCO_MEL=0–1
+|match_DCO_UCA=0–0
+|match_DCO_UCH=0–0
+|match_DCO_UES=1–3
+
+|name_COQ=[[Coquimbo Unido|Coquimbo]]
+|match_COQ_DAN=0–0
+|match_COQ_CLO=0–0
+|match_COQ_COL=1–1
+|match_COQ_DCO=0–0
+|match_COQ_EVE=0–1
+|match_COQ_IQU=2–0
+|match_COQ_DLS=0–0
+|match_COQ_OHI=1–2
+|match_COQ_OSO=1–1
+|match_COQ_PAL=2–1
+|match_COQ_DTE=3–2
+|match_COQ_MEL=2–2
+|match_COQ_UCA=1–0
+|match_COQ_UCH=2–0
+|match_COQ_UES=1–4
+
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|match_EVE_DAN=2–2
+|match_EVE_CLO=1–1
+|match_EVE_COL=1–2
+|match_EVE_DCO=1–0
+|match_EVE_COQ=3–2
+|match_EVE_IQU=3–2
+|match_EVE_DLS=0–0
+|match_EVE_OHI=1–0
+|match_EVE_OSO=0–0
+|match_EVE_PAL=1–1
+|match_EVE_DTE=1–1
+|match_EVE_MEL=2–2
+|match_EVE_UCA=1–0
+|match_EVE_UCH=3–0
+|match_EVE_UES=2–1
+
+|name_IQU=[[Deportes Iquique|Iquique]]
+|match_IQU_DAN=3–1
+|match_IQU_CLO=3–1
+|match_IQU_COL=3–3
+|match_IQU_DCO=1–0
+|match_IQU_COQ=1–2
+|match_IQU_EVE=0–0
+|match_IQU_DLS=3–1
+|match_IQU_OHI=1–2
+|match_IQU_OSO=0–1
+|match_IQU_PAL=2–0
+|match_IQU_DTE=0–4
+|match_IQU_MEL=1–2
+|match_IQU_UCA=2–1
+|match_IQU_UCH=0–0
+|match_IQU_UES=2–0
+
+|name_DLS=[[Deportes La Serena|La Serena]]
+|match_DLS_DAN=0–2
+|match_DLS_CLO=1–1
+|match_DLS_COL=1–1
+|match_DLS_DCO=3–3
+|match_DLS_COQ=0–0
+|match_DLS_EVE=1–0
+|match_DLS_IQU=3–1
+|match_DLS_OHI=1–0
+|match_DLS_OSO=1–0
+|match_DLS_PAL=0–0
+|match_DLS_DTE=1–0
+|match_DLS_MEL=3–1
+|match_DLS_UCA=1–0
+|match_DLS_UCH=0–1
+|match_DLS_UES=0–1
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_DAN=1–1
+|match_OHI_CLO=1–1
+|match_OHI_COL=0–0
+|match_OHI_DCO=1–0
+|match_OHI_COQ=1–1
+|match_OHI_EVE=1–0
+|match_OHI_IQU=5–2
+|match_OHI_DLS=2–0
+|match_OHI_OSO=2–0
+|match_OHI_PAL=1–0
+|match_OHI_DTE=0–2
+|match_OHI_MEL=5–1
+|match_OHI_UCA=4–3
+|match_OHI_UCH=2–1
+|match_OHI_UES=0–0
+
+|name_OSO=[[Provincial Osorno|Osorno]]
+|match_OSO_DAN=0–1
+|match_OSO_CLO=4–2
+|match_OSO_COL=0–1
+|match_OSO_DCO=1–0
+|match_OSO_COQ=0–1
+|match_OSO_EVE=2–1
+|match_OSO_IQU=2–0
+|match_OSO_DLS=0–0
+|match_OSO_OHI=3–0
+|match_OSO_PAL=0–0
+|match_OSO_DTE=1–0
+|match_OSO_MEL=1–1
+|match_OSO_UCA=0–2
+|match_OSO_UCH=1–0
+|match_OSO_UES=1–0
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_DAN=1–0
+|match_PAL_CLO=0–2
+|match_PAL_COL=0–2
+|match_PAL_DCO=3–2
+|match_PAL_COQ=3–2
+|match_PAL_EVE=2–0
+|match_PAL_IQU=2–0
+|match_PAL_DLS=2–1
+|match_PAL_OHI=1–0
+|match_PAL_OSO=3–0
+|match_PAL_DTE=1–1
+|match_PAL_MEL=1–0
+|match_PAL_UCA=2–1
+|match_PAL_UCH=1–5
+|match_PAL_UES=0–2
+
+|name_DTE=[[Deportes Temuco|Temuco]]
+|match_DTE_DAN=1–1
+|match_DTE_CLO=0–0
+|match_DTE_COL=1–1
+|match_DTE_DCO=1–1
+|match_DTE_COQ=2–0
+|match_DTE_EVE=3–0
+|match_DTE_IQU=4–1
+|match_DTE_DLS=0–0
+|match_DTE_OHI=2–0
+|match_DTE_OSO=3–0
+|match_DTE_PAL=3–0
+|match_DTE_MEL=1–1
+|match_DTE_UCA=1–2
+|match_DTE_UCH=1–1
+|match_DTE_UES=1–1
+
+|name_MEL=[[Deportes Melipilla|Melipilla]]
+|match_MEL_DAN=1–1
+|match_MEL_CLO=2–4
+|match_MEL_COL=0–0
+|match_MEL_DCO=1–1
+|match_MEL_COQ=2–0
+|match_MEL_EVE=0–0
+|match_MEL_IQU=1–0
+|match_MEL_DLS=2–0
+|match_MEL_OHI=0–4
+|match_MEL_OSO=2–2
+|match_MEL_PAL=1–1
+|match_MEL_DTE=2–1
+|match_MEL_UCA=1–1
+|match_MEL_UCH=2–3
+|match_MEL_UES=0–0
+
+|name_UCA=[[Club Deportivo Universidad Católica|U. Católica]]
+|match_UCA_DAN=8–3
+|match_UCA_CLO=1–1
+|match_UCA_COL=1–2
+|match_UCA_DCO=2–2
+|match_UCA_COQ=3–2
+|match_UCA_EVE=4–0
+|match_UCA_IQU=5–1
+|match_UCA_DLS=1–0
+|match_UCA_OHI=3–1
+|match_UCA_OSO=2–0
+|match_UCA_PAL=1–0
+|match_UCA_DTE=4–3
+|match_UCA_MEL=2–1
+|match_UCA_UCH=1–1
+|match_UCA_UES=1–1
+
+|name_UCH=[[Club Universidad de Chile|U. Chile]]
+|match_UCH_DAN=0–1
+|match_UCH_CLO=3–1
+|match_UCH_COL=1–2
+|match_UCH_DCO=6–1
+|match_UCH_COQ=2–0
+|match_UCH_EVE=2–0
+|match_UCH_IQU=4–0
+|match_UCH_DLS=3–1
+|match_UCH_OHI=0–0
+|match_UCH_OSO=2–0
+|match_UCH_PAL=3–0
+|match_UCH_DTE=0–0
+|match_UCH_MEL=1–0
+|match_UCH_UCA=0–1
+|match_UCH_UES=2–0
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_DAN=2–2
+|match_UES_CLO=5–1
+|match_UES_COL=1–2
+|match_UES_DCO=2–2
+|match_UES_COQ=1–1
+|match_UES_EVE=3–0
+|match_UES_IQU=1–0
+|match_UES_DLS=3–0
+|match_UES_OHI=3–0
+|match_UES_OSO=3–1
+|match_UES_PAL=3–0
+|match_UES_DTE=3–1
+|match_UES_MEL=2–2
+|match_UES_UCA=0–1
+|match_UES_UCH=1–1
+
+|update=complete|source= [https://web.archive.org/web/20190826161848/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201993/Resultados.htm Solofutbol.cl]
+}}
+
+==Top goalscorers==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||1||{{flagicon|CHI}} '''[[Marco Antonio Figueroa|Marco Figueroa]]'''||[[Cobreloa]]||18
+|-bgcolor="#F0F0F0"
+||2||{{flagicon|CHI}} Mario Araya||[[Deportes Melipilla]]||17
+|-
+||2||{{flagicon|CHI}} [[Luka Tudor]]||[[Club Deportivo Universidad Católica|Universidad Católica]]||17
+|-
+|}
+
+==Liguilla Pre-Copa Libertadores==
+=== Preliminary round ===
+{{TwoLegStart}}
+{{TwoLegResult|'''[[Club Universidad de Chile|Universidad de Chile]]'''||3–1|'''[[Unión Española]]'''*||3–0|0–1}}
+{{TwoLegResult|'''[[Cobreloa]]'''||4–3 |[[O'Higgins F.C.|O'Higgins]]||1–2|3–1}}
+{{TwoLegResult|[[Club Deportivo Universidad Católica|Universidad Católica]]||1–2|'''[[Deportes Temuco]]'''||1–1|0–1}}
+{{end}}
+<small>* Qualified as "Best Loser"</small>
+
+{{football box collapsible
+|date =18 January 1994
+|team1 = [[Deportes Temuco]]
+|score = 3 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Carlos María Morales|Morales]] {{goal|27}}<br>[[Miguel Latín|Latín]] {{goal|36}}<br>[[Cristián Montecinos|Montecinos]] {{goal|67|pen.}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 33,035
+|referee =E. Gamboa
+}}
+{{football box collapsible
+|date =18 January 1994
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 =
+|goals2 = 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 33,035
+|referee =E. Marín
+}}
+----
+{{football box collapsible
+|date =20 January 1994
+|team1 = [[Unión Española]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =M. Fuentes {{goal|37}}
+|goals2 = 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =33,962
+|referee =S. Imperatore
+}}
+{{football box collapsible
+|date =20 January 1994
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Temuco]]
+|goals1 =[[Juan Carlos Ibáñez|Ibáñez]] {{goal|39}}
+|goals2 ={{goal|72}} [[:es:Franz Arancibia|Arancibia]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =33,962
+|referee =H. Silva
+}}
+----
+{{football box collapsible
+|date =23 January 1994
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 2 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Ariel Beltramo|Beltramo]] {{goal|67}}<br>[[:es:Luis Abarca|Abarca]] {{goal|89}} 
+|goals2 ={{goal|52}} [[:es:Marcelo Álvarez (futbolista)|Álvarez]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =10,098
+|referee =C. Robles
+}}
+{{football box collapsible
+|date =23 January 1994
+|team1 = [[Unión Española]]
+|score = 1 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Temuco]]
+|goals1 =[[Mario Lucca|Lucca]] {{goal|58}}
+|goals2 =
+|stadium =[[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]], [[Santiago]]
+|attendance =11,561 
+|referee =I. Guerrero
+}}
+{| class="wikitable sortable"
+! Pos
+! TEAM
+! GP
+! W
+! D
+! L
+! GF
+! GA
+! GD
+! PTS
+|- align=center
+|- align=center style="background:#ACE1AF;"
+||'''1'''|| align=left |  '''[[Unión Española]]'''
+||3||2||1||0||2||0||2||'''5'''
+|- align=center
+||'''2'''|| align=left |  '''[[Club Universidad de Chile|Universidad de Chile]]'''
+||3||1||2||0||3||2||1||'''4'''
+|- align=center
+||'''3'''|| align=left |  '''[[Club de Deportes Temuco|Deportes Temuco]]'''
+||3||1||1||1||4||2||2||'''3'''
+|- align=center
+||'''4'''|| align=left |  '''[[Club de Deportes Cobreloa|Cobreloa]]'''
+||3||0||0||3||1||6||-5||'''0'''
+|}
+
+<small>[[Unión Española]] qualified for the [[1994 Copa Libertadores]]</small>
+
+==Copa CONMEBOL 1993 play-off==
+=== Preliminary round ===
+{{football box collapsible
+|date =14 July 1993
+|team1 = [[Colo-Colo]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Everton de Viña del Mar|Everton]]
+|goals1 =[[Jaime Pizarro|Pizarro]] {{goal|28}}
+|goals2 = {{goal|82}} [[:es:Mauro Meléndez|Meléndez]] 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance = 12,455
+|referee =I. Guerrero
+|penalties1 = [[:es:George Biehl|Biehl]] {{pengoal}}<br />[[Javier Margas|Margas]] {{pengoal}}<br />[[Eduardo Vilches|Vilches]] {{pengoal}}<br />[[Jaime Pizarro|Pizarro]] {{pengoal}}<br />Castillo {{penmiss}}
+|penaltyscore = 4 – 3
+|penalties2 = {{pengoal}} C. Rojas<br />{{pengoal}} [[:es:Mauro Meléndez|Meléndez]]<br /> {{pengoal}} Núñez<br />{{penmiss}} [[:es:Juan Carlos Kopriva|Kopriva]]<br />{{penmiss}} I. Herrera
+}}
+=== Final ===
+{{football box collapsible
+|date =21 July 1993
+|team1 = [[Colo-Colo]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Unión Española]]
+|goals1 =Castillo {{goal|72}}
+|goals2 = {{goal|64}} Figueroa
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =23,480
+|referee =H. Silva
+|penalties1 = [[Marcelo Vega (footballer, born 1971)|Vega]] {{pengoal}}<br />[[:es:George Biehl|Biehl]] {{pengoal}}<br />[[Leonel Herrera Silva|L. Herrera]] {{pengoal}}<br />[[Eduardo Vilches|Vilches]] {{pengoal}}<br />[[Jaime Pizarro|Pizarro]] {{pengoal}}
+|penaltyscore = 5 – 3
+|penalties2 = {{pengoal}} [[Juan Carreño López|Carreño]]<br />{{pengoal}} [[José Luis Sierra (footballer, born 1968)|Sierra]]<br />{{pengoal}} [[Mario Salas Saieg|Salas]]<br />{{penmiss}}  [[Ricardo Gónzalez (footballer)|R. González]]
+}}
+<small>[[Colo-Colo]] qualified for the [[1993 Copa CONMEBOL]]</small>
+
+==Promotion/relegation Liguilla==
+
+{{football box collapsible
+|date =13 January 1994
+|team1 = [[Regional Atacama]]
+|score = 0 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Melipilla|Melipilla]]
+|goals1 =
+|goals2 =
+|stadium =[[Estadio Francisco Sánchez Rumoroso|Estadio Sánchez Rumoroso]], [[Coquimbo]]
+|attendance = 
+|referee =
+}}
+{{football box collapsible
+|date =13 January 1994
+|team1 = [[Coquimbo Unido]]
+|score = 2 – 2
+|report = <!--match report link goes here -->
+|team2 = [[San Marcos de Arica|Deportes Arica]]
+|goals1 =Araya {{goal||pen.}}<br>[[Alejandro Glaría|Glaría]] {{goal}} 
+|goals2 = Zuñiga {{goal}}<br>Ortiz {{goal}} 
+|stadium =[[Estadio Francisco Sánchez Rumoroso|Estadio Sánchez Rumoroso]], [[Coquimbo]]
+|attendance = 
+|referee =
+}}
+----
+{{football box collapsible
+|date =16 January 1994
+|team1 = [[Regional Atacama]]
+|score = 3 – 0
+|report = <!--match report link goes here -->
+|team2 = [[San Marcos de Arica|Deportes Arica]]
+|goals1 =Fre {{goal}} {{goal}} {{goal}}
+|goals2 = 
+|stadium =[[Estadio Francisco Sánchez Rumoroso|Estadio Sánchez Rumoroso]], [[Coquimbo]]
+|attendance =
+|referee =
+}}
+{{football box collapsible
+|date =16 January 1994
+|team1 = [[Coquimbo Unido]]
+|score = 2 – 0
+|report = <!--match report link goes here -->
+|team2 = [[Deportes Melipilla|Melipilla]]
+|goals1 =Araya {{goal}}<br>Pajón {{goal}}
+|goals2 =
+|stadium =[[Estadio Francisco Sánchez Rumoroso|Estadio Sánchez Rumoroso]], [[Coquimbo]]
+|attendance =
+|referee =
+}}
+----
+{{football box collapsible
+|date =18 January 1994
+|team1 = [[Deportes Melipilla|Melipilla]]
+|score = 3 – 2
+|report = <!--match report link goes here -->
+|team2 = [[San Marcos de Arica|Deportes Arica]]
+|goals1 =Araya {{goal}} {{goal}} {{goal}}
+|goals2 =Hurtado {{goal}}<br>Prieto {{goal}} 
+|stadium =[[Estadio Francisco Sánchez Rumoroso|Estadio Sánchez Rumoroso]], [[Coquimbo]]
+|attendance =
+|referee =
+}}
+{{football box collapsible
+|date =18 January 1994
+|team1 = [[Coquimbo Unido]]
+|score = 1 – 1
+|report = <!--match report link goes here -->
+|team2 = [[Regional Atacama]]
+|goals1 =Esparza {{goal}}
+|goals2 =Castillo {{goal}}
+|stadium =[[Estadio Francisco Sánchez Rumoroso|Estadio Sánchez Rumoroso]], [[Coquimbo]]
+|attendance =
+|referee =
+}}
+{| class="wikitable sortable"
+! Pos
+! TEAM
+! GP
+! W
+! D
+! L
+! GF
+! GA
+! GD
+! Pts
+|- align=center
+|- align=center style="background:#ffd700;"
+||'''1'''|| align=left |  '''[[Regional Atacama]]'''
+||3||1||2||0||4||1||3||'''4'''
+|- align=center style="background:#ffd700;"
+||'''2'''|| align=left |  '''[[Coquimbo Unido]]'''
+||3||1||2||0||5||3||2||'''4'''
+|- align=center style="background:#F08080;"
+||'''3'''|| align=left |  '''[[Deportes Melipilla|Melipilla]]'''
+||3||1||1||1||3||4||-1||'''3'''
+|- align=center style="background:#F08080;"
+||'''4'''|| align=left |  '''[[San Marcos de Arica|Deportes Arica]]'''
+||3||0||1||2||4||8||-4||'''1'''
+|}
+
+<small>[[Regional Atacama]] and [[Coquimbo Unido]] play the 1994 [[Chilean Primera División|Primera División season]]</small>
+
+==See also==
+*[[1993 Copa Chile]]
+
+==Notes==
+{{reflist}}
+
+==References==
+*[https://www.rsssf.org/tablesc/chile93.html RSSSF Page]
+*{{Cite web|archive-url=https://web.archive.org/web/20190819022239/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201993/Campeonato%201993.html|url=http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/Campeonatos%20nacionales%20WEB/Temporada%201993/Campeonato%201993.html|title=CAMPEONATO NACIONAL 1993|website=solofutbol.cl|archive-date=August 19, 2019|access-date=August 18, 2020|language=es}}
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1993 Chilean Primera Division season}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1993 in South American football leagues|Chile]]
+[[Category:1993 in Chilean football]]

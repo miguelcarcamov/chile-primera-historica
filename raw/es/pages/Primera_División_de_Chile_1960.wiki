@@ -1,0 +1,231 @@
+{{Ficha de competición deportiva
+|nombre = Primera División 1960
+|deporte = Fútbol
+|país = {{bandera2|tamaño=15px|CHI}}
+|imagen = Colo-Colo, Estadio, 1960-06-09 (889).jpg
+|imagen_pie = Colo-Colo, campeón de la Primera División 1960
+|fecha de inicio = {{fecha|14|5|1960}}
+|fecha de cierre = {{fecha|4|12|1960}}
+|edición = 28.º
+|organizador = [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]]
+|campeón = '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]''' (8)
+|subcampeón = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|participantes = 14 equipos
+|partidos = 182
+|goles = 577 (3,17 goles por partido)
+|goleador = {{bandera|ARG|alt|tamaño=15px}} [[Juan Falcón (futbolista Argentino)|Juan Falcón]] ([[Club Deportivo Palestino|Palestino]]) (21 goles)
+|torneo1 = [[Copa de Campeones de América 1961|Copa de Campeones de América]]
+|clasificado1 = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|descendidos = [[Club Deportivo Magallanes|Magallanes]]
+|anterior = [[Primera División de Chile 1959|1959]]
+|actual = 1960
+|siguiente = [[Primera División de Chile 1961|1961]]
+}}
+
+El '''Campeonato Nacional de Fútbol de [[Liga de Primera|Primera División]] de 1960''' fue la 28.º edición de la máxima categoría del [[fútbol]] de [[Chile]]. Organizado por la [[Asociación Nacional de Fútbol Profesional|Asociación Central de Football]], comenzó el 14 de mayo y terminó el 4 de diciembre de 1960.
+
+Contó con la participación de catorce equipos, que disputaron el torneo en dos rondas con un [[sistema de todos contra todos]].
+
+El campeón del torneo fue [[Club Social y Deportivo Colo-Colo|Colo-Colo]], que consiguió su octavo título.<ref>{{cita noticia|título=Colo Colo abrumó a Rangers|url=https://arpa.udp.cl/index.php/la-nacion-12-de-diciembre-de-1960|fechaacceso=7 de noviembre de 2026|obra=[[La Nación (Chile)|La Nación]]|fecha=11 de diciembre de 1960|página=22}}</ref>
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+{{Columnas}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{decreciente}} Descendidos a [[Segunda División de Chile 1960|Segunda División]]
+|- style="background: #FFB0B0;"
+|align=center|'''{{abbr|Prom.|Promedio}}'''
+|'''[[Club de Deportes La Serena|Deportes La Serena]]'''
+|}
+{{Nueva columna}}
+{| class="wikitable sortable" border="1" style="font-size: 85%;
+! align="center"|Pos.
+! width=320|{{creciente}} Ascendidos de [[Segunda División de Chile 1959|Segunda División]]
+|- style="background: #ACE1AF;"
+|align=center|'''1.º'''
+|'''[[Club de Deportes Santiago Morning|Santiago Morning]]
+|}
+{{Final columnas}}
+
+=== Información ===
+{| class="wikitable" style="font-size: 90%;"
+!width=200|Equipo
+!width=150|Ciudad
+|-
+|{{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]]
+|[[Santiago de Chile|Santiago]]
+|-
+|{{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|Santiago
+|-
+|{{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]]
+|[[Viña del Mar]]
+|-
+|{{flagbdr|Sports flag icons - Gold black gold bars.svg}} [[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|Santiago
+|-
+|{{flagbdr|600px H Stripes Blue HEX-83D2F3 White.svg}} [[Club Deportivo Magallanes|Magallanes]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]]
+|[[Rancagua]]
+|-
+|{{flagbdr|600px Verde Rosso e Bianco (Strisce).png}} [[Club Deportivo Palestino|Palestino]]
+|Santiago
+|-
+|{{flagbdr|600px Rosso e Nero (Strisce Orizzontali).png}} [[Club Social de Deportes Rangers|Rangers]]
+|[[Talca]]
+|-
+|{{flagbdr|Giallo e Nero.svg}} [[San Luis de Quillota|San Luis]]
+|[[Quillota]]
+|-
+|{{flagbdr|Sports flag icons - White with narrow black V.svg}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+|Santiago
+|-
+|{{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|[[Valparaíso]]
+|-
+|{{flagbdr|600px solid HEX-FF0000.svg}} [[Unión Española]]
+|Santiago
+|-
+|{{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|Santiago
+|-
+|{{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]]
+|Santiago
+|}
+
+== Clasificación ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://www.rsssf.org/tablesc/chile60.html RSSSF]
+|puntos_ganado=2
+
+|nombre_AUD=[[Audax Italiano]]
+|nombre_COL=[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|nombre_EVE=[[Everton de Viña del Mar|Everton]]
+|nombre_FER=[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+|nombre_MAG=[[Club Deportivo Magallanes|Magallanes]]
+|nombre_OHI=[[Club Deportivo O'Higgins|O'Higgins]]
+|nombre_PAL=[[Club Deportivo Palestino|Palestino]]
+|nombre_RAN=[[Club Social de Deportes Rangers|Rangers]]
+|nombre_SLU=[[San Luis de Quillota|San Luis]]
+|nombre_SMO=[[Club de Deportes Santiago Morning|Santiago Morning]]
+|nombre_SWA=[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|nombre_UCA=[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|nombre_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|nombre_UNI=[[Unión Española]]
+
+|ganados_AUD=7|empates_AUD=10|perdidos_AUD=9|gf_AUD=27|gc_AUD=32
+|ganados_COL=14|empates_COL=7|perdidos_COL=5|gf_COL=52|gc_COL=31
+|ganados_EVE=13|empates_EVE=4|perdidos_EVE=9|gf_EVE=48|gc_EVE=39
+|ganados_FER=8|empates_FER=2|perdidos_FER=16|gf_FER=40|gc_FER=49
+|ganados_MAG=11|empates_MAG=2|perdidos_MAG=13|gf_MAG=42|gc_MAG=38
+|ganados_OHI=8|empates_OHI=9|perdidos_OHI=9|gf_OHI=40|gc_OHI=44
+|ganados_PAL=11|empates_PAL=7|perdidos_PAL=8|gf_PAL=50|gc_PAL=42
+|ganados_RAN=10|empates_RAN=4|perdidos_RAN=12|gf_RAN=32|gc_RAN=46
+|ganados_SLU=9|empates_SLU=4|perdidos_SLU=13|gf_SLU=40|gc_SLU=45
+|ganados_SMO=9|empates_SMO=7|perdidos_SMO=10|gf_SMO=36|gc_SMO=37
+|ganados_SWA=12|empates_SWA=8|perdidos_SWA=6|gf_SWA=43|gc_SWA=28
+|ganados_UCA=5|empates_UCA=8|perdidos_UCA=13|gf_UCA=41|gc_UCA=58
+|ganados_UCH=14|empates_UCH=3|perdidos_UCH=9|gf_UCH=46|gc_UCH=40
+|ganados_UNI=11|empates_UNI=5|perdidos_UNI=10|gf_UNI=40|gc_UNI=48
+
+|orden_equipo= COL, SWA, UCH, EVE, PAL, UNI, SMO, OHI, MAG, AUD, RAN, SLU, FER, UCA
+
+|estado_COL=C
+
+|encabezado_notas=Clasificación
+|color_C=gold|texto_C=Campeón y [[Copa de Campeones de América 1961|Copa de Campeones de América]]
+
+|resultado1=C
+}}
+
+{{clear}}
+{| cellspacing="0" width=100%
+|-
+|align=center|[[Archivo:Bianco e Nero.svg|borde|50px]]
+|-
+|align=center|'''Campeón<br>[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+|-
+|align=center|'''{{Ord|8.|vo}} título'''
+|}
+
+== Tabla de descenso por promedios ==
+Incluyó las temporadas 1958, 1959 y 1960. El equipo que ocupó la última posición descendió a la [[Liga de Ascenso de Chile|Segunda División]].
+
+{| align=center style="font-size: 90%; borde-collapse:collapse" borde=0 cellspacing=0 cellpadding=2 width=70%
+|- align=center bgcolor=#F5F5F5
+!width=20|<span style="color:#000000">{{abreviación|Pos.|Posición}}</span>
+!width=20|
+!width=250|<span style="color:#000000">Equipo</span>
+!width=40|<span style="color:#000000">[[Primera División de Chile 1958|1958]]</span>
+!width=40|<span style="color:#000000">[[Primera División de Chile 1959|1959]]</span>
+!width=40|<span style="color:#000000">1960</span>
+!width=40|<span style="color:#000000">Promedio</span>
+!width=250|<span style="color:#000000">Clasificación</span>
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|1||||style="text-align:left;"|[[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+||33||38||35||'''35,33'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|2||||style="text-align:left;"|[[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+||34||34||32||'''33,33'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|3||||style="text-align:left;"|[[Club Universidad de Chile|Universidad de Chile]]
+||31||38||31||'''33,33'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|4||||style="text-align:left;"|[[Club Deportivo O'Higgins|O'Higgins]]
+||23||34||25||'''27,33'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|5||||style="text-align:left;"|[[Club Deportivo Palestino|Palestino]]
+||31||19||29||'''26,33'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|6||||style="text-align:left;"|[[Everton de Viña del Mar|Everton]]
+||24||22||30||'''25,33'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|7||||style="text-align:left;"|[[Unión Española]]
+||22||26||27||'''25,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|8||||style="text-align:left;"|[[Club de Deportes Santiago Morning|Santiago Morning]]
+||--||--||25||'''25,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|9||||style="text-align:left;"|[[Club Deportivo Ferrobádminton|Ferrobádminton]]
+||24||27||18||'''23,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|10||||style="text-align:left;"|[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+||27||23||18||'''22,67'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|11||||style="text-align:left;"|[[Audax Italiano]]
+||22||20||24||'''22,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|12||||style="text-align:left;"|[[Club Social de Deportes Rangers|Rangers]]
+||21||21||24||'''22,00'''||
+|- align=center style="background:#F5F5F5;"
+| style="text-align:right;"|13||||style="text-align:left;"|[[San Luis de Quillota|San Luis]]
+||--||22||22||'''22,00'''||
+|- align=center style="background:#FFB0B0;"
+| style="text-align:right;"|14||||style="text-align:left;"|[[Club Deportivo Magallanes|Magallanes]]
+||18||23||24||'''21,67'''||Descenso a [[Segunda División de Chile 1961|Segunda División]]
+|}
+
+== Véase también ==
+* [[Segunda División de Chile 1960|Segunda División 1960]]
+* [[Copa Preparación 1960]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.rsssf.com/tablesc/chile60.html RSSSF Chile 1960]
+
+{{Sucesión
+| predecesor = [[Primera División de Chile 1959|1959]]
+| título = [[Liga de Primera|Primera División de Chile]] 
+| período = 1960
+| sucesor = [[Primera División de Chile 1961|1961]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Chile|1960]]
+[[Categoría:Temporada 1960 de fútbol en Chile|1]]

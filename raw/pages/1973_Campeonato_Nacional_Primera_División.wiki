@@ -1,0 +1,474 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]] 1973
+|dates=15 April 1973 – 23 February 1974
+|champions=[[Unión Española]] (3rd title)
+|relegated=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|matches=306
+|goals=857
+|continental_cup1=[[1974 Copa Libertadores]]
+|continental_cup1_qualifiers=[[Unión Española]]<br />[[Colo-Colo]]
+|top_goalscorer=[[Guillermo Yávar]]<br>(21 goals)
+|biggest_home_win= {{nowrap|[[Unión Española]] 6–0 [[Deportes Antofagasta|Antofagasta Portuario]]<br />(17 February 1974)}}
+|biggest_away_win= 
+|highest_attendance=63,185 {{nowrap|[[Colo-Colo]] 3–2 [[Club Deportivo Palestino|Palestino]]<br />(24 June)}} 
+|lowest_attendance=
+|total_attendance=2,031,819
+|average_attendance=6,750
+|prev_season=[[1972 Primera División de Chile|1972]]
+|next_season=[[1974 Primera División de Chile|1974]]
+}}
+The '''1973 Campeonato Nacional''' was Chilean first tier's 41st season. [[Unión Española]] was the tournament's champion.<ref>{{cite web |url =http://www.elmostrador.cl/noticias/deportes/destacados-deportes/2015/09/11/el-11-de-septiembre-de-1973-en-el-deporte/ |title = El 11 de septiembre de 1973 en el deporte | publisher = El Mostrador | access-date = 21 February 2018}}</ref>
+
+==Standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=UES|name_UES=[[Unión Española]]
+|team2=COL|name_COL=[[Colo-Colo]]
+|team3=HUA|name_HUA=[[Huachipato]]
+|team4=OHI|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|team5=DCO|name_DCO=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team6=MAG|name_MAG=[[Deportes Magallanes|Magallanes]]
+|team7=GCT|name_GCT=[[Deportes Temuco|Green Cross Temuco]]
+|team8=LSE|name_LSE=[[Deportes La Serena]]
+|team9=ANT|name_ANT=[[Deportes Antofagasta|Antofagasta Portuario]]
+|team10=LCA|name_LCA=[[Unión La Calera]]
+|team11=RAN|name_RAN=[[Rangers de Talca|Rangers]]
+|team12=SWA|name_SWA=[[Santiago Wanderers]]
+|team13=UCH|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|team14=LOT|name_LOT=[[Lota Schwager]]
+|team15=PAL|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|team16=NAV|name_NAV=[[Naval de Talcahuano|Naval]]
+|team17=SFE|name_SFE=[[Unión San Felipe]]
+|team18=UCA|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|win_UES=22|draw_UES=11|loss_UES=1|gf_UES=72|ga_UES=35
+|win_COL=18|draw_COL=11|loss_COL=5|gf_COL=63|ga_COL=43
+|win_HUA=17|draw_HUA=9|loss_HUA=8|gf_HUA=52|ga_HUA=28
+|win_OHI=14|draw_OHI=15|loss_OHI=5|gf_OHI=50|ga_OHI=33
+|win_DCO=14|draw_DCO=9|loss_DCO=11|gf_DCO=49|ga_DCO=35
+|win_MAG=12|draw_MAG=13|loss_MAG=9|gf_MAG=51|ga_MAG=44
+|win_GCT=15|draw_GCT=7|loss_GCT=12|gf_GCT=47|ga_GCT=45
+|win_LSE=13|draw_LSE=10|loss_LSE=11|gf_LSE=43|ga_LSE=33
+|win_ANT=12|draw_ANT=10|loss_ANT=12|gf_ANT=47|ga_ANT=46
+|win_LCA=14|draw_LCA=6|loss_LCA=14|gf_LCA=38|ga_LCA=46
+|win_RAN=11|draw_RAN=7|loss_RAN=16|gf_RAN=51|ga_RAN=57
+|win_SWA=10|draw_SWA=9|loss_SWA=15|gf_SWA=50|ga_SWA=61
+|win_UCH=10|draw_UCH=8|loss_UCH=16|gf_UCH=54|ga_UCH=64
+|win_LOT=8|draw_LOT=11|loss_LOT=15|gf_LOT=34|ga_LOT=41
+|win_PAL=8|draw_PAL=10|loss_PAL=16|gf_PAL=37|ga_PAL=58
+|win_NAV=7|draw_NAV=11|loss_NAV=16|gf_NAV=30|ga_NAV=53
+|win_SFE=10|draw_SFE=4|loss_SFE=20|gf_SFE=45|ga_SFE=72
+|win_UCA=5|draw_UCA=11|loss_UCA=18|gf_UCA=43|ga_UCA=62
+
+|col_CQ=#ffd700|text_CQ=Champions & Qualified to the [[1974 Copa Libertadores]]
+|result1=CQ
+|col_Q=#ACE1AF|text_Q=Qualified to the [[1974 Copa Libertadores]]
+|result2=Q
+|col_R=#F08080|text_R=Relegated to [[1974 Segunda División de Chile|1974 Segunda División]]
+|result18=R
+|update=complete|source=
+}}
+
+{{winners||[[Chilean Primera División|Campeonato Nacional]]<br />1973 champions|[[Unión Española]]|3rd}}
+
+==Scores==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ANT|team2=COL|team3=DCO|team4=GCT|team5=HUA
+|team6=LSE|team7=LOT|team8=MAG|team9=NAV|team10=OHI
+|team11=PAL|team12=RAN|team13=SFE|team14=LCA|team15=UCA
+|team16=UCH|team17=UES|team18=SWA
+
+|name_ANT=[[Deportes Antofagasta|Antofagasta]]
+|match_ANT_COL=0–1
+|match_ANT_DCO=1–1
+|match_ANT_GCT=1–0
+|match_ANT_HUA=0–1
+|match_ANT_LSE=2–1
+|match_ANT_LOT=0–0
+|match_ANT_MAG=2–0
+|match_ANT_NAV=2–0
+|match_ANT_OHI=2–2
+|match_ANT_PAL=1–1
+|match_ANT_RAN=0–0
+|match_ANT_SFE=3–1
+|match_ANT_LCA=1–0
+|match_ANT_UCA=2–1
+|match_ANT_UCH=3–1
+|match_ANT_UES=1–1
+|match_ANT_SWA=0–2
+
+|name_COL=[[Colo-Colo]]
+|match_COL_ANT=4–3
+|match_COL_DCO=2–1
+|match_COL_GCT=2–1
+|match_COL_HUA=1–3
+|match_COL_LSE=2–1
+|match_COL_LOT=5–3
+|match_COL_MAG=2–2
+|match_COL_NAV=2–1
+|match_COL_OHI=2–0
+|match_COL_PAL=3–2
+|match_COL_RAN=3–1
+|match_COL_SFE=6–2
+|match_COL_LCA=4–0
+|match_COL_UCA=3–2
+|match_COL_UCH=0–2
+|match_COL_UES=0–0
+|match_COL_SWA=3–3
+
+|name_DCO=[[Deportes Concepción (Chile)|Concepción]]
+|match_DCO_ANT=1–1
+|match_DCO_COL=0–0
+|match_DCO_GCT=5–1
+|match_DCO_HUA=0–1
+|match_DCO_LSE=2–1
+|match_DCO_LOT=2–1
+|match_DCO_MAG=0–2
+|match_DCO_NAV=2–0
+|match_DCO_OHI=0–0
+|match_DCO_PAL=1–1
+|match_DCO_RAN=0–1
+|match_DCO_SFE=3–0
+|match_DCO_LCA=2–2
+|match_DCO_UCA=3–1
+|match_DCO_UCH=2–1
+|match_DCO_UES=1–2
+|match_DCO_SWA=2–2
+
+|name_GCT=[[Deportes Temuco|Green Cross T.]]
+|match_GCT_ANT=1–0
+|match_GCT_COL=1–1
+|match_GCT_DCO=2–1
+|match_GCT_HUA=3–2
+|match_GCT_LSE=1–0
+|match_GCT_LOT=2–2
+|match_GCT_MAG=2–1
+|match_GCT_NAV=2–0
+|match_GCT_OHI=0–1
+|match_GCT_PAL=3–0
+|match_GCT_RAN=2–0
+|match_GCT_SFE=1–0
+|match_GCT_LCA=0–1
+|match_GCT_UCA=0–0
+|match_GCT_UCH=0–0
+|match_GCT_UES=2–2
+|match_GCT_SWA=2–1
+
+|name_HUA=[[Huachipato]]
+|match_HUA_ANT=0–1
+|match_HUA_COL=0–0
+|match_HUA_DCO=0–0
+|match_HUA_GCT=3–0
+|match_HUA_LSE=1–2
+|match_HUA_LOT=0–0
+|match_HUA_MAG=4–0
+|match_HUA_NAV=2–2
+|match_HUA_OHI=1–1
+|match_HUA_PAL=2–0
+|match_HUA_RAN=1–1
+|match_HUA_SFE=1–1
+|match_HUA_LCA=2–0
+|match_HUA_UCA=2–1
+|match_HUA_UCH=3–0
+|match_HUA_UES=2–1
+|match_HUA_SWA=1–2
+
+|name_LSE=[[Deportes La Serena|La Serena]]
+|match_LSE_ANT=1–0
+|match_LSE_COL=1–1
+|match_LSE_DCO=1–1
+|match_LSE_GCT=1–2
+|match_LSE_HUA=2–3
+|match_LSE_LOT=3–1
+|match_LSE_MAG=0–0
+|match_LSE_NAV=2–0
+|match_LSE_OHI=1–1
+|match_LSE_PAL=3–1
+|match_LSE_RAN=2–1
+|match_LSE_SFE=3–0
+|match_LSE_LCA=0–1
+|match_LSE_UCA=1–1
+|match_LSE_UCH=3–0
+|match_LSE_UES=0–1
+|match_LSE_SWA=1–0
+
+|name_LOT=[[Lota Schwager|Lota S.]]
+|match_LOT_ANT=0–0
+|match_LOT_COL=1–1
+|match_LOT_DCO=1–0
+|match_LOT_GCT=3–2
+|match_LOT_HUA=1–2
+|match_LOT_LSE=2–0
+|match_LOT_MAG=0–0
+|match_LOT_NAV=3–1
+|match_LOT_OHI=0–0
+|match_LOT_PAL=0–1
+|match_LOT_RAN=0–1
+|match_LOT_SFE=3–0
+|match_LOT_LCA=0–0
+|match_LOT_UCA=2–0
+|match_LOT_UCH=4–1
+|match_LOT_UES=0–3
+|match_LOT_SWA=1–0
+
+|name_MAG=[[Deportes Magallanes|Magallanes]]
+|match_MAG_ANT=2–1
+|match_MAG_COL=2–3
+|match_MAG_DCO=0–2
+|match_MAG_GCT=2–1
+|match_MAG_HUA=1–1
+|match_MAG_LSE=0–0
+|match_MAG_LOT=3–1
+|match_MAG_NAV=3–0
+|match_MAG_OHI=0–1
+|match_MAG_PAL=3–1
+|match_MAG_RAN=3–2
+|match_MAG_SFE=0–1
+|match_MAG_LCA=3–0
+|match_MAG_UCA=3–0
+|match_MAG_UCH=5–4
+|match_MAG_UES=0–0
+|match_MAG_SWA=3–1
+
+|name_NAV=[[Naval de Talcahuano|Naval]]
+|match_NAV_ANT=1–2
+|match_NAV_COL=0–0
+|match_NAV_DCO=0–1
+|match_NAV_GCT=2–0
+|match_NAV_HUA=0–2
+|match_NAV_LSE=2–1
+|match_NAV_LOT=1–0
+|match_NAV_MAG=2–2
+|match_NAV_OHI=2–1
+|match_NAV_PAL=0–0
+|match_NAV_RAN=0–0
+|match_NAV_SFE=1–0
+|match_NAV_LCA=0–1
+|match_NAV_UCA=1–1
+|match_NAV_UCH=2–1
+|match_NAV_UES=1–2
+|match_NAV_SWA=3–3
+
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|match_OHI_ANT=1–1
+|match_OHI_COL=0–2
+|match_OHI_DCO=0–1
+|match_OHI_GCT=2–0
+|match_OHI_HUA=1–0
+|match_OHI_LSE=2–2
+|match_OHI_LOT=2–0
+|match_OHI_MAG=3–3
+|match_OHI_NAV=1–1
+|match_OHI_PAL=2–0
+|match_OHI_RAN=3–2
+|match_OHI_SFE=3–0
+|match_OHI_LCA=4–2
+|match_OHI_UCA=1–0
+|match_OHI_UCH=4–1
+|match_OHI_UES=0–0
+|match_OHI_SWA=2–1
+
+|name_PAL=[[C.D. Palestino|Palestino]]
+|match_PAL_ANT=1–4
+|match_PAL_COL=1–1
+|match_PAL_DCO=1–3
+|match_PAL_GCT=1–1
+|match_PAL_HUA=0–3
+|match_PAL_LSE=1–2
+|match_PAL_LOT=1–0
+|match_PAL_MAG=0–0
+|match_PAL_NAV=1–1
+|match_PAL_OHI=1–2
+|match_PAL_RAN=1–1
+|match_PAL_SFE=3–2
+|match_PAL_LCA=2–1
+|match_PAL_UCA=4–3
+|match_PAL_UCH=2–1
+|match_PAL_UES=2–2
+|match_PAL_SWA=1–2
+
+|name_RAN=[[Rangers de Talca|Rangers]]
+|match_RAN_ANT=4–2
+|match_RAN_COL=2–4
+|match_RAN_DCO=0–2
+|match_RAN_GCT=1–3
+|match_RAN_HUA=1–1
+|match_RAN_LSE=0–0
+|match_RAN_LOT=3–2
+|match_RAN_MAG=2–0
+|match_RAN_NAV=4–1
+|match_RAN_OHI=2–1
+|match_RAN_PAL=1–0
+|match_RAN_SFE=3–4
+|match_RAN_LCA=4–0
+|match_RAN_UCA=1–2
+|match_RAN_UCH=3–0
+|match_RAN_UES=0–2
+|match_RAN_SWA=2–3
+
+|name_SFE=[[Unión San Felipe|San Felipe]]
+|match_SFE_ANT=0–3
+|match_SFE_COL=1–2
+|match_SFE_DCO=1–0
+|match_SFE_GCT=1–2
+|match_SFE_HUA=0–3
+|match_SFE_LSE=0–2
+|match_SFE_LOT=0–0
+|match_SFE_MAG=1–2
+|match_SFE_NAV=4–0
+|match_SFE_OHI=2–5
+|match_SFE_PAL=3–2
+|match_SFE_RAN=5–2
+|match_SFE_LCA=2–1
+|match_SFE_UCA=0–0
+|match_SFE_UCH=1–0
+|match_SFE_UES=1–4
+|match_SFE_SWA=6–2
+
+|name_LCA=[[Unión La Calera|La Calera]]
+|match_LCA_ANT=2–1
+|match_LCA_COL=3–1
+|match_LCA_DCO=0–2
+|match_LCA_GCT=2–1
+|match_LCA_HUA=1–0
+|match_LCA_LSE=1–2
+|match_LCA_LOT=1–0
+|match_LCA_MAG=2–1
+|match_LCA_NAV=0–0
+|match_LCA_OHI=0–0
+|match_LCA_PAL=2–1
+|match_LCA_RAN=1–1
+|match_LCA_SFE=1–0
+|match_LCA_UCA=2–0
+|match_LCA_UCH=2–3
+|match_LCA_UES=0–0
+|match_LCA_SWA=1–0
+
+|name_UCA=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|match_UCA_ANT=3–3
+|match_UCA_COL=0–1
+|match_UCA_DCO=2–5
+|match_UCA_GCT=2–2
+|match_UCA_HUA=0–1
+|match_UCA_LSE=1–1
+|match_UCA_LOT=2–0
+|match_UCA_MAG=1–1
+|match_UCA_NAV=0–2
+|match_UCA_OHI=2–2
+|match_UCA_PAL=0–1
+|match_UCA_RAN=3–1
+|match_UCA_SFE=1–2
+|match_UCA_LCA=2–1
+|match_UCA_UCH=3–3
+|match_UCA_UES=1–2
+|match_UCA_SWA=2–4
+
+|name_UCH=[[Club Universidad de Chile|U. de Chile]]
+|match_UCH_ANT=3–1
+|match_UCH_COL=0–0
+|match_UCH_DCO=2–0
+|match_UCH_GCT=0–2
+|match_UCH_HUA=1–2
+|match_UCH_LSE=0–2
+|match_UCH_LOT=1–1
+|match_UCH_MAG=1–1
+|match_UCH_NAV=5–2
+|match_UCH_OHI=1–1
+|match_UCH_PAL=4–2
+|match_UCH_RAN=4–1
+|match_UCH_SFE=2–1
+|match_UCH_LCA=3–2
+|match_UCH_UCA=2–2
+|match_UCH_UES=3–3
+|match_UCH_SWA=2–3
+
+|name_UES=[[Unión Española|U. Española]]
+|match_UES_ANT=6–0
+|match_UES_COL=2–0
+|match_UES_DCO=2–1
+|match_UES_GCT=4–3
+|match_UES_HUA=2–1
+|match_UES_LSE=1–0
+|match_UES_LOT=2–1
+|match_UES_MAG=2–2
+|match_UES_NAV=1–0
+|match_UES_OHI=1–1
+|match_UES_PAL=1–1
+|match_UES_RAN=2–1
+|match_UES_SFE=8–3
+|match_UES_LCA=2–0
+|match_UES_UCA=4–3
+|match_UES_UCH=1–0
+|match_UES_SWA=4–3
+
+|name_SWA=[[Santiago Wanderers|S. Wanderers]]
+|match_SWA_ANT=3–2
+|match_SWA_COL=2–1
+|match_SWA_DCO=3–2
+|match_SWA_GCT=1–2
+|match_SWA_HUA=2–1
+|match_SWA_LSE=1–1
+|match_SWA_LOT=1–1
+|match_SWA_MAG=1–1
+|match_SWA_NAV=1–1
+|match_SWA_OHI=0–0
+|match_SWA_PAL=0–1
+|match_SWA_RAN=0–2
+|match_SWA_SFE=0–0
+|match_SWA_LCA=2–5
+|match_SWA_UCA=0–1
+|match_SWA_UCH=0–2
+|match_SWA_UES=1–2
+|match_UCA_PAL_note=Game was awarded to Palestino as a 0-1 win by [[Walkover]].
+
+|update=complete|source=
+}}
+
+==Top goalscorers==
+{| class="wikitable"
+|-
+! Rank
+! Name
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|CHI}} [[Guillermo Yávar]]
+|[[Unión Española]]
+|align=center| 21
+|-
+| align=center | 2
+|{{flagicon|CHI}} Manuel García
+|[[Rangers de Talca|Rangers]]
+|align=center| 18
+|-
+| align=center | 3
+|{{flagicon|CHI}} [[Juan Carlos Orellana]]
+|[[Deportes Temuco|Green Cross Temuco]]
+|align=center| 18
+|-
+| align=center | 4
+|{{flagicon|CHI}} [[Jorge Socías]]
+|[[Club Universidad de Chile|Universidad de Chile]]
+|align=center| 18
+|-
+| align=center | 5
+|{{flagicon|CHI}} [[Alejandro Trujillo]]
+|[[Unión Española]]
+|align=center| 16
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.anfp.cl ANFP] {{in lang|es}}
+
+{{Chilean Primera División}}
+
+{{DEFAULTSORT:1973 Primera Division de Chile}}
+[[Category:Primera División de Chile seasons]]
+[[Category:1973 in Chilean football|Prim]]
+[[Category:1973 in South American football leagues|Chile]]

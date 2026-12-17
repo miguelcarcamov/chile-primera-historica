@@ -1,0 +1,819 @@
+{{Infobox football league season
+|name=[[Chilean Primera División|Campeonato Nacional]]
+|season=[[2018 in Chilean football|2018]]
+|dates=2 February – 2 December 2018
+|champions=[[Club Deportivo Universidad Católica|Universidad Católica]] (13th title)
+|relegated=[[Deportes Temuco]]<br />[[San Luis de Quillota|San Luis]]
+|matches=240
+|goals=619
+|continental_cup1=[[2019 Copa Libertadores|Copa Libertadores]]
+|continental_cup1_qualifiers=[[Club Deportivo Universidad Católica|Universidad Católica]]<br />[[C.D. Universidad de Concepción|Universidad de Concepción]]<br />[[Club Universidad de Chile|Universidad de Chile]]<br />[[Club Deportivo Palestino|Palestino]] ([[2018 Copa Chile|cup winners]])
+|continental_cup2=[[2019 Copa Sudamericana|Copa Sudamericana]]
+|continental_cup2_qualifiers=[[C.D. Antofagasta|Deportes Antofagasta]]<br />[[Colo-Colo]]<br />[[Unión La Calera]]<br />[[Unión Española]]
+|best_player=[[Luciano Aued]]<ref name="premiosgrafico">{{cite news |last1=Caldera |first1=Claudio |title=ANFP y El Gráfico premiaron a los mejores del fútbol chileno este 2018 |trans-title=ANFP and El Gráfico award the best of chilean football in 2018 |url=http://www.adnradio.cl/noticias/deportes/anfp-y-el-grafico-premiaron-a-los-mejores-del-futbol-chileno-este-2018/20181203/nota/3833025.aspx |access-date=6 January 2019 |language=es |publisher=ADN Radio |date=3 December 2018 |archive-date=13 April 2019 |archive-url=https://web.archive.org/web/20190413154304/http://www.adnradio.cl/noticias/deportes/anfp-y-el-grafico-premiaron-a-los-mejores-del-futbol-chileno-este-2018/20181203/nota/3833025.aspx |url-status=dead }}</ref>
+|top_goalscorer=[[Esteban Paredes]]<br />(19 goals)
+|best_goalkeeper=[[Matías Dituro]]<ref name="premiosgrafico" />
+|biggest_home_win=[[Unión La Calera]] 6–1 [[Club Universidad de Chile|U. de Chile]]<br />(22 April)
+|biggest_away_win=[[Deportes Temuco|Dep. Temuco]] 0–4 [[Deportes Iquique|Dep. Iquique]]<br />(6 April)<br />[[Deportes Temuco|Dep. Temuco]] 0–4 [[Huachipato]]<br />(21 September)<br />[[Unión La Calera]] 0–4 [[Everton de Viña del Mar|Everton]]<br />(22 September)
+|highest_scoring={{nowrap|[[Curicó Unido]] 4–4 [[Unión Española]]}}<br />(26 February)
+|highest_attendance=45,503<br />{{nowrap|[[Club Universidad de Chile|U. de Chile]] 0–0 [[Deportes Iquique|Dep. Iquique]]<br />(25 November)}}
+|lowest_attendance=
+|total_attendance=1,716,462
+|average_attendance=7,152
+|prev_season=[[2017 Chilean Primera División|2017]]
+|next_season=[[2019 Chilean Primera División|2019]]
+}}
+
+The '''2018 [[Chilean Primera División|Campeonato Nacional]]''', known as '''Campeonato Nacional Scotiabank 2018''' for sponsorship purposes, was the 88th season of top-flight football in [[Chile]]. The season started on 2 February and ended on 2 December. [[Colo-Colo]] were the defending champions, having won the [[2017 Chilean Primera División|2017 Transición]] tournament. [[Club Deportivo Universidad Católica|Universidad Católica]] won their thirteenth title on the last day of the season following a 2–1 win at [[Deportes Temuco]], who were relegated to the second tier with this defeat.<ref>{{cite web|url=https://www.latercera.com/el-deportivo/noticia/la-uc-abraza-la-estrella-13-sur/427434/|title=La UC abraza la estrella 13 en el sur|publisher=latercera.com|language=es|date=2 December 2018}}</ref>
+
+==Format changes==
+For the 2018 season, the [[Asociación Nacional de Fútbol Profesional]] (ANFP) approved a change of format from the Apertura-Clausura system that had been used in previous seasons, to a single tournament during the calendar year.<ref name=Format1>{{cite web|url=https://www.latercera.com/noticia/2018-vuelve-torneo-largo/|title=El 2018 vuelve el torneo largo|publisher=latercera.com|language=es}}</ref> The 16 teams played each other twice (once at home and once away) for a total of 30 matches. Qualification for the [[2019 Copa Libertadores|Copa Libertadores]] and [[2019 Copa Sudamericana|Copa Sudamericana]] was awarded to the top seven teams at the end of the season, as well as the [[2018 Copa Chile|Copa Chile]] champions, while the bottom two teams were automatically relegated.<ref name=Format2>{{cite web|url=https://www.t13.cl/noticia/deportes13/futbol-nacional/digan-verdad-web/a-europea-anfp-ratifica-torneo-largo-2018-varias-novedades|title=A la “europea”: ANFP ratifica torneo largo para el 2018 con varias novedades|publisher=t13.cl|language=es}}</ref>
+
+==Teams==
+===Stadia and locations===
+
+{{location map+ |Chile |float=right |width=300 |caption=Locations of the 2018 Chilean Primera División teams. |places=
+{{location map~ |Chile |lat=-34.983333|long=-71.233333|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Curicó Unido]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-23.670124 |long=-70.404564 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Antofagasta]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-20.216667|long=-70.15|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Iquique]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-38.75|long=-72.666667|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Deportes Temuco]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-33.033333|long=-71.533333|label=<div style="font-size:80%;position:relative;left:0px;top:-3px">[[Everton de Viña del Mar|Everton]]</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Chile |lat=-36.755072|long=-73.107662|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[Huachipato]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-34.177761|long=-70.737555|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[O'Higgins F.C.|O'Higgins]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Chile |lat=-32.887647|long=-71.251925|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[San Luis de Quillota|San Luis]]</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{Location map~ |Chile |lat=-33.45|long=-70.666667|label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''Santiago'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Chile |lat=-32.786667|long=-71.197222|label=<div style="font-size:80%;position:relative;left:0px;top:14px">[[Unión La Calera|U. La Calera]]</div> |position=top |mark=Arrows 12x12 s.svg}}
+{{location map~ |Chile |lat=-36.815349|long=-73.023698|label=<div style="font-size:80%;position:relative;left:0px;top:0px">[[C.D. Universidad de Concepción|U. de Concepción]]</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{Location map~ |mark=TransparentPlaceholder.png |Chile |lat=-20|long=-81|label=<small>'''Santiago teams:'''<br />[[Audax Italiano|A. Italiano]]<br />[[Colo-Colo]]<br />[[Club Deportivo Palestino|Palestino]]<br />[[Unión Española|U. Española]]<br />[[Club Deportivo Universidad Católica|U. Católica]]<br />[[Club Universidad de Chile|U. de Chile]]</small>}}
+}}
+
+{| class="wikitable sortable"
+! Team
+! City
+! Stadium
+|-
+|[[Audax Italiano]] || [[Santiago]] ([[La Florida, Chile|La Florida]]) || [[Estadio Bicentenario de La Florida|Bicentenario de La Florida]]<sup>'''a'''</sup>
+|-
+|[[Colo-Colo]] || Santiago ([[Macul]]) || [[Estadio Monumental David Arellano|Monumental David Arellano]]
+|-
+|[[Curicó Unido]] ||[[Curicó]] || [[Estadio La Granja|La Granja]] 
+|-
+|[[C.D. Antofagasta|Deportes Antofagasta]] || [[Antofagasta]] ||[[Estadio Regional de Antofagasta|Calvo y Bascuñán]] 
+|-
+|[[Deportes Iquique]] || [[Iquique]] || [[Estadio Municipal de Cavancha|Cavancha]]<sup>'''b'''</sup>
+|-
+|[[Deportes Temuco]] || [[Temuco]] || [[Estadio Municipal Germán Becker|Germán Becker]] 
+|-
+|[[Everton de Viña del Mar|Everton]] || [[Viña del Mar]] ||[[Estadio Sausalito|Sausalito]] 
+|-
+|[[Huachipato]] || [[Talcahuano]] || [[Estadio CAP|Huachipato-CAP Acero]]
+|-
+|[[O'Higgins F.C.|O'Higgins]] || [[Rancagua]] ||[[Estadio El Teniente|El Teniente]] 
+|-
+|[[Club Deportivo Palestino|Palestino]] || Santiago ([[La Cisterna]]) || [[Estadio Municipal de La Cisterna|Municipal de La Cisterna]] 
+|-
+|[[San Luis de Quillota|San Luis]] || [[Quillota]] || [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]<sup>'''c'''</sup>
+|-
+|[[Unión Española]] || Santiago  ([[Independencia, Chile|Independencia]]) || [[Estadio Santa Laura|Santa Laura-Universidad SEK]]
+|-
+|[[Unión La Calera]] || [[La Calera, Chile|La Calera]] || [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]<sup>'''d'''</sup>
+|-
+|[[Club Deportivo Universidad Católica|Universidad Católica]] || Santiago  ([[Las Condes]]) || [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|-
+|[[Club Universidad de Chile|Universidad de Chile]] || Santiago  ([[Ñuñoa]]) || [[Estadio Nacional Julio Martínez Prádanos|Nacional Julio Martínez Prádanos]] 
+|-
+|[[C.D. Universidad de Concepción|Universidad de Concepción]] || [[Concepción, Chile|Concepción]] || [[Estadio Ester Roa|Alcaldesa Ester Roa Rebolledo]] 
+|}
+<small>'''a:''' Audax Italiano played their home matches against Deportes Temuco and Everton at [[Estadio Municipal de La Pintana]] and [[Estadio El Teniente]] in [[Rancagua]] due to pitch renovation works at [[Estadio Bicentenario de La Florida]].<br />
+'''b:''' Deportes Iquique played their home matches against Universidad de Chile, Universidad Católica, and Colo-Colo at [[Estadio Zorros del Desierto]] in [[Calama, Chile|Calama]].<br />
+'''c:''' San Luis played their home matches against Deportes Temuco, O'Higgins, and Unión Española at [[Estadio Elías Figueroa Brander]] in [[Valparaíso]] due to pitch renovation works at Estadio Municipal Lucio Fariña Fernández.<br />
+'''d:''' Unión La Calera temporarily play their home matches at [[Estadio Municipal Lucio Fariña Fernández]] in [[Quillota]] due to remodeling works at [[Estadio Municipal Nicolás Chahuán Nazar]]. They played their home matches against Colo-Colo, Palestino, and Universidad Católica at [[Estadio Sausalito]] in [[Viña del Mar]] due to pitch renovation works at Estadio Municipal Lucio Fariña Fernández.</small>
+
+===Personnel and kits===
+{| class="wikitable sortable"
+! Team
+! Head coach
+! Captain
+! Kit manufacturer
+! Sponsors
+|-
+| [[Audax Italiano]] 
+| {{flagicon|CHI}} [[Juan José Ribera]]
+| {{flagicon|CHI}} [[Nicolás Peric]]
+| [[Macron (sportswear)|Macron]]
+| Traverso
+|-
+| [[Colo-Colo]]
+| {{flagicon|CHI}} [[Héctor Tapia]]
+| {{flagicon|CHI}} [[Esteban Paredes]]
+| [[Under Armour]]
+| [[MG Motor]]
+|-
+| [[Curicó Unido]] 
+| {{flagicon|CHI}} [[Jaime Vera]]
+| {{flagicon|ARG}} [[Martín Miguel Cortés|Martín Cortés]]
+| Onefit
+| Multihogar
+|-
+| [[C.D. Antofagasta|Deportes Antofagasta]] 
+| {{flagicon|ARG}} [[Gerardo Ameli]]
+| {{flagicon|CHI}} [[Gonzalo Villagra]]
+| Cafu
+| [[Minera Escondida]]
+|-
+| [[Deportes Iquique]]
+| {{flagicon|CHI}} [[Luis Musrri]]
+| {{flagicon|CHI}} [[Rodrigo Naranjo]]
+| Rete
+| [[Arturo Prat University|UNAP]]
+|-
+| [[Deportes Temuco]] 
+| {{flagicon|CHI}} [[Miguel Ponce]]
+| {{flagicon|CHI}} [[Cristián Canío]]
+| [[Joma]]
+| Rosen
+|-
+| [[Everton de Viña del Mar|Everton]] 
+| {{flagicon|ARG}} [[Javier Torrente]]
+| {{flagicon|CHI}} [[Marcos Velásquez]]
+| Pirma
+| [[Fox Sports Chile|Fox Sports]]
+|-
+| [[Huachipato]]
+| {{flagicon|ARG}} [[Nicolás Larcamón]]
+| {{flagicon|CHI}} [[Claudio Sepúlveda]]
+| [[Mitre Sports International|Mitre]]
+| PF
+|-
+| [[O'Higgins F.C.|O'Higgins]] 
+| {{flagicon|CHI}} [[Marco Antonio Figueroa]]
+| {{flagicon|CHI}} [[Albert Acevedo]]
+| [[Adidas]]
+| [[VTR (telecom company)|VTR]]
+|-
+| [[Club Deportivo Palestino|Palestino]] 
+| {{flagicon|CHI}} [[Ivo Basay]]
+| {{flagicon|CHI}} [[Diego Rosende]]
+| Training
+| Bank of Palestine
+|-
+| [[San Luis de Quillota|San Luis]]
+| {{flagicon|CHI}} [[Mauricio Riffo]]
+| {{flagicon|CHI}} [[Daniel Vicencio]]
+| Capelli Sport 
+| PF
+|-
+| [[Unión Española]] 
+| {{flagicon|CHI}} [[Fernando Díaz Seguel|Fernando Díaz]] (caretaker)
+| {{flagicon|CHI}} [[Diego Sánchez Carvajal|Diego Sánchez]]
+| [[Kappa (company)|Kappa]]
+| [[Universidad SEK]]
+|-
+| [[Unión La Calera]] 
+| {{flagicon|ARG}} [[Francisco Meneghini]]
+| {{flagicon|CHI}} [[Lucas Giovini]]
+| KS7
+| PF
+|-
+| [[Club Deportivo Universidad Católica|Universidad Católica]]  
+| {{flagicon|ESP}} [[Beñat San José]]
+| {{flagicon|CHI}} [[Cristián Álvarez (footballer, born 1980)|Cristian Álvarez]]
+| [[Umbro]]
+| [[DirecTV]]
+|-
+| [[Club Universidad de Chile|Universidad de Chile]] 
+| {{flagicon|ARG}} [[Frank Darío Kudelka|Frank Kudelka]]
+| {{flagicon|CHI}} [[Johnny Herrera (footballer)|Johnny Herrera]]
+| Adidas
+| [[Chevrolet]]
+|-
+| [[C.D. Universidad de Concepción|Universidad de Concepción]] 
+| {{flagicon|CHI}} [[Francisco Bozán]]
+| {{flagicon|ARG}} [[Alejandro Camargo]]
+| KS7
+| [[Universidad de Concepción]]
+|}
+
+===Managerial changes===
+
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+|Universidad Católica
+|{{flagicon|CHI}} [[Mario Salas Saieg|Mario Salas]]
+|rowspan=2|Mutual consent
+|10 December 2017<ref name=UCatolica1>{{cite web |url=http://www.adnradio.cl/noticias/deportes/fin-de-una-era-mario-salas-dejara-la-uc/20171129/nota/3651736.aspx|title=Fin de una era: Mario Salas dejará la UC|language=es|publisher=adnradio.cl|date=29 November 2017|access-date=22 December 2017}}</ref>
+|rowspan=3|''Pre-season''
+|{{flagicon|ESP}} [[Beñat San José]]
+|20 December 2017<ref name=UCatolica2>{{cite web |url=https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/benat-san-jose-sera-el-director-tecnico-de-universidad-catolica/2017-12-20/140355.html|title=Beñat San José será el director técnico de Universidad Católica|language=es|publisher=cooperativa.cl|date=20 December 2017|access-date=22 December 2017}}</ref>
+|-
+|Huachipato
+|{{flagicon|ARG}} [[César Vigevani]]
+|13 December 2017<ref name=Huachipato1>{{cite web|url=http://eldeportivo.latercera.com/el-deportivo/noticia/cesar-vigevani-deja-la-banca-huachipato-uno-no-puede-estar-donde-metas-diferentes/33894/|title=César Vigevani deja la banca de Huachipato: “Uno no puede estar donde hay metas diferentes”|language=es|publisher=eldeportivo.latercera.com|date=13 December 2017|access-date=22 December 2017|archive-url=https://web.archive.org/web/20171223102048/http://eldeportivo.latercera.com/el-deportivo/noticia/cesar-vigevani-deja-la-banca-huachipato-uno-no-puede-estar-donde-metas-diferentes/33894/|archive-date=23 December 2017|url-status=dead}}</ref>
+|{{flagicon|ARG}} [[Nicolás Larcamón]]
+|4 January 2018<ref name=Huachipato2>{{cite web |url=https://www.cooperativa.cl/noticias/deportes/futbol/huachipato/nicolas-larcamon-fue-anunciado-como-nuevo-entrenador-de-huachipato/2018-01-04/143023.html|title=Nicolás Larcamón fue anunciado como nuevo entrenador de Huachipato|language=es|publisher=cooperativa.cl|date=4 January 2018|access-date=4 January 2018}}</ref>
+|-
+|Deportes Antofagasta
+|{{flagicon|ARG}} [[Nicolás Larcamón]]
+|Resigned
+|25 December 2017<ref name=Antofagasta1>{{cite web |url=https://www.emol.com/noticias/Deportes/2017/12/25/888703/Presidente-de-Antofagasta-confirma-la-salida-de-Nicolas-Larcamon-Evidentemente-les-faltaba-un-poco-de-experiencia.html|title=Presidente de Antofagasta confirma la salida de Nicolás Larcamón: "Les faltaba un poco de experiencia"|language=es|publisher=emol.com|date=25 December 2017|access-date=4 January 2018}}</ref>
+|{{flagicon|ARG}} [[Gerardo Ameli]]
+|4 January 2018<ref name=Antofagasta2>{{cite web|url=http://eldeportivo.latercera.com/el-deportivo/noticia/argentino-gerardo-ameli-nuevo-entrenador-deportes-antofagasta/38056/|title=El argentino Gerardo Ameli es el nuevo entrenador de Deportes Antofagasta|language=es|publisher=eldeportivo.latercera.com|date=4 January 2018|access-date=4 January 2018|archive-url=https://web.archive.org/web/20180105123156/http://eldeportivo.latercera.com/el-deportivo/noticia/argentino-gerardo-ameli-nuevo-entrenador-deportes-antofagasta/38056/|archive-date=5 January 2018|url-status=dead}}</ref>
+|-
+|Deportes Iquique
+|{{flagicon|CHI}} [[Erick Guerrero Bravo|Erick Guerrero]]
+|Sacked
+|26 February 2018<ref name=Iquique1>{{cite web |url=https://www.emol.com/noticias/Deportes/2018/02/26/896616/El-Campeonato-Nacional-tiene-su-primera-victima-Iquique-despide-a-su-DT-luego-de-cuatro-fechas.html|title=El torneo tiene su primera "víctima": Iquique despide a su DT y Miguel Riffo tomará el cargo|language=es|publisher=emol.com|date=26 February 2018|access-date=27 February 2018}}</ref>
+|12th
+|{{flagicon|CHI}} [[Miguel Riffo]]
+|26 February 2018<ref name=Iquique1/>
+|-
+|Audax Italiano
+|{{flagicon|CHI}} [[Hugo Vilches]]
+|Mutual consent
+|13 April 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/hugo-vilches-deja-audax-italiano-fue-mutuo-acuerdo/132376/|title=Hugo Vilches deja Audax Italiano: “Fue de mutuo acuerdo”|language=es|publisher=latercera.com|date=13 April 2018}}</ref>
+|16th
+|{{flagicon|CHI}} [[Juan José Ribera]]
+|14 April 2018<ref>{{cite web |url=https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2018/04/14/juan-jose-ribera-se-transformo-en-el-nuevo-entrenador-de-audax-italiano.shtml|title=Juan José Ribera se transformó en el nuevo entrenador de Audax Italiano|language=es|publisher=www.biobiochile.cl|date=14 April 2018}}</ref>
+|-
+|Colo-Colo
+|{{flagicon|ARG}} [[Pablo Guede]]
+|Resigned
+|19 April 2018<ref>{{cite web |url=https://www.publimetro.cl/cl/grafico-chile/2018/04/19/guede-deja-colo-colo-renuncia.html|title=Terremoto Monumental: Pablo Guede ahora sí dejó de ser el técnico de Colo Colo|language=es|publisher=publimetro.cl|date=19 April 2018}}</ref>
+|4th
+|{{flagicon|CHI}} [[Agustín Salvatierra]] (caretaker)
+|19 April 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/luis-perez-agustin-salvatierra-dirigiran-colo-colo-ante-temuco/138194/|title=Agustín Salvatierra y Jorge Schwager dirigirán a Colo Colo ante Temuco|language=es|publisher=latercera.com|date=19 April 2018}}</ref>
+|-
+|Colo-Colo
+|{{flagicon|CHI}} [[Agustín Salvatierra]]
+|End of caretaker spell
+|24 April 2018
+|4th
+|{{flagicon|CHI}} [[Héctor Tapia]]
+|24 April 2018<ref>{{cite web |url=https://www.emol.com/noticias/Deportes/2018/04/24/903752/Regresa-a-casa-Hector-Tapia-es-confirmado-como-nuevo-tecnico-de-Colo-Colo.html|title=Regresa: Blanco y Negro se decide por Héctor Tapia para ser el nuevo técnico de Colo Colo|language=es|publisher=emol.com|date=24 April 2018}}</ref>
+|-
+|Universidad de Chile
+|{{flagicon|ARG}} [[Ángel Guillermo Hoyos]]
+|Sacked
+|27 April 2018<ref name=UChile1>{{cite web |url=https://www.ahoranoticias.cl/noticias/deportes/222651-confirmado-angel-guillermo-hoyos-deja-de-ser-el-tecnico-de-la-u.html|title=Confirmado: Ángel Guillermo Hoyos deja de ser el técnico de la "U"|language=es|publisher=ahoranoticias.cl|date=27 April 2018}}</ref>
+|2nd
+|{{flagicon|CHI}} [[Esteban Valencia (footballer, born 1972)|Esteban Valencia]] (caretaker)
+|27 April 2018<ref name=UChile1/>
+|-
+|Palestino
+|{{flagicon|ARG}} [[Germán Cavalieri]]
+|Resigned
+|18 May 2018<ref name=Palestino>{{cite web |url=https://www.publimetro.cl/cl/grafico-chile/2018/05/16/palestino-salida-cavalieri.html|title=Palestino confirma salida de Cavalieri y llegada del "Gallego" Méndez como nuevo DT|language=es|publisher=publimetro.cl|date=16 May 2018}}</ref>
+|10th
+|{{flagicon|ARG}} [[Sebastián Méndez]]
+|19 May 2018<ref name=Palestino/>
+|-
+|Universidad de Chile
+|{{flagicon|CHI}} [[Esteban Valencia (footballer, born 1972)|Esteban Valencia]]
+|End of caretaker spell
+|26 May 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/esteban-valencia-adios-la-u-nos-la-tranquilidad-haber-hecho-trabajo-profesional/181087/|title=Esteban Valencia en su adiós de la U: “Nos vamos con la tranquilidad de haber hecho un trabajo profesional”|language=es|publisher=latercera.com|date=26 May 2018}}</ref>
+|4th
+|{{flagicon|ARG}} [[Frank Darío Kudelka|Frank Kudelka]]
+|27 May 2018<ref>{{cite web |url=https://www.24horas.cl/deportes/futbol-nacional/frank-kudelka-es-el-nuevo-tecnico-de-universidad-de-chile-2722385|title=Frank Kudelka es el nuevo técnico de Universidad de Chile|language=es|publisher=24horas.cl|date=24 May 2018}}</ref>
+|-
+|San Luis
+|{{flagicon|CHI}} [[Miguel Ramírez (footballer, born 1970)|Miguel Ramírez]]
+|Resigned
+|26 May 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/miguel-ramirez-renuncia-la-banca-san-luis/180994/|title=Miguel Ramírez renuncia a la banca de San Luis|language=es|publisher=latercera.com|date=26 May 2018}}</ref>
+|14th
+|{{flagicon|ARG}} [[Diego Mario Francisco Osella|Diego Osella]]
+|5 June 2018<ref>{{cite web|url=https://redgol.cl/2018/6/oficial-san-luis-de-quillota-confirmo-a-di/|title=Oficial: San Luis de Quillota confirmó a Diego Osella como su nuevo entrenador|language=es|publisher=redgol.cl|date=5 June 2018}}{{Dead link|date=June 2020 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+|-
+|Everton
+|{{flagicon|ARG}} [[Vitamina Sánchez|Pablo Sánchez]]
+|Sacked
+|27 May 2018<ref>{{cite web |url=https://www.emol.com/noticias/Deportes/2018/05/27/907682/Pablo-Sanchez-fue-despedido-de-Everton-tras-cerrar-como-colista-la-primera-rueda-del-torneo.html|title=Pablo Sánchez habría sido despedido como DT de Everton tras cerrar como colista la primera rueda del torneo|language=es|publisher=emol.com|date=27 May 2018}}</ref>
+|16th
+|{{flagicon|ARG}} [[Javier Torrente]]
+|2 June 2018<ref>{{cite web |url=http://www.adnradio.cl/noticias/deportes/everton-confirma-el-arribo-de-javier-torrente-como-nuevo-dt/20180602/nota/3757560.aspx|title=Everton confirma el arribo de Javier Torrente como nuevo DT|language=es|publisher=adnradio.cl|date=2 June 2018|access-date=6 June 2018}}</ref>
+|-
+|Curicó Unido
+|{{flagicon|CHI}} [[Luis Marcoleta]]
+|Resigned
+|11 June 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/marcoleta-deja-la-banca-curico-unido-candidato-wanderers/200575/|title=Marcoleta deja la banca de Curicó Unido y es candidato en Wanderers|language=es|publisher=La Tercera|date=10 June 2018}}</ref>
+|12th
+|{{flagicon|CHI}} [[Jaime Vera]]
+|14 June 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/jaime-vera-nuevo-tecnico-curico-unido/205593/|title=Jaime Vera es el nuevo técnico de Curicó Unido|language=es|publisher=La Tercera|date=14 June 2018}}</ref>
+|-
+|Deportes Temuco
+|{{flagicon|ARG}} [[Dalcio Giovagnoli]]
+|Sacked
+|16 June 2018<ref>{{cite web |url=https://www.cdf.cl/cdf/copa-chile-mts/dalcio-giovagnoli-no-seguira-en-temuco/2018-06-16/193650.html|title=Dalcio Giovagnoli no seguirá en Temuco|language=es|publisher=CDF|date=16 June 2018}}</ref>
+|13th
+|{{flagicon|CHI}} [[Miguel Ponce]]
+|22 June 2018<ref>{{cite web |url=https://www.t13.cl/noticia/deportes13/futbol-nacional/digan-verdad-web/miguel-ponce-es-presentado-como-nuevo-tecnico-deportes-temuco|title=Miguel Ponce es presentado como nuevo técnico de Deportes Temuco|language=es|publisher=t13.cl|date=22 June 2018}}</ref>
+|-
+|O'Higgins
+|{{flagicon|ARG}} [[Gabriel Milito]]
+|Mutual consent
+|20 June 2018<ref>{{cite web |url=https://www.publimetro.cl/cl/grafico-chile/2018/06/20/no-va-mas-gabriel-milito-dejo-entrenador-ohiggins-tras-papelon-copa-chile.html|title=No va más: Gabriel Milito se va de O'Higgins tras el papelón ante Colchagua en Copa Chile|language=es|publisher=El Gráfico Chile|date=20 June 2018|access-date=6 July 2018}}</ref>
+|8th
+|{{flagicon|URU}} [[Mauricio Larriera]]
+|30 June 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/uruguayo-mauricio-larriera-nuevo-tecnico-ohiggins/227277/|title=El uruguayo Mauricio Larriera es el nuevo técnico de O’Higgins|language=es|publisher=La Tercera|date=30 June 2018|access-date=6 July 2018}}</ref>
+|-
+|O'Higgins
+|{{flagicon|URU}} [[Mauricio Larriera]]
+|Sacked
+|24 September 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/larriera-deja-ohiggins-tras-pesima-campana/328734/|title=Larriera deja O’Higgins tras pésima campaña|language=es|publisher=La Tercera|date=24 September 2018}}</ref>
+|9th
+|{{flagicon|CHI}} [[Marco Antonio Figueroa]]
+|26 September 2018<ref>{{cite web |url=http://www.adnradio.cl/noticias/deportes/marco-antonio-figueroa-sera-el-nuevo-entrenador-de-ohiggins/20180924/nota/3803419.aspx|title=Marco Antonio Figueroa será el nuevo entrenador de O'Higgins|language=es|publisher=ADN Radio|date=24 September 2018}}</ref>
+|-
+|San Luis
+|{{flagicon|ARG}} [[Diego Mario Francisco Osella|Diego Osella]]
+|rowspan=2|Resigned
+|1 October 2018<ref>{{cite web |url=https://www.publimetro.cl/cl/grafico-chile/2018/10/01/osella-renuncia-san-luis.html|title=Diego Osella abandona a un San Luis que tiene pie y medio en la Primera B|language=es|publisher=El Gráfico Chile|date=1 October 2018}}</ref>
+|16th
+|{{flagicon|CHI}} [[Mauricio Riffo]]
+|3 October 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/san-luis-recurre-viejo-conocido-salvarse-del-descenso/340942/|title=San Luis recurre a un viejo conocido para salvarse del descenso|language=es|publisher=La Tercera|date=3 October 2018}}</ref>
+|-
+|Palestino
+|{{flagicon|ARG}} [[Sebastián Méndez]]
+|8 October 2018<ref>{{cite web |url=http://www.adnradio.cl/noticias/deportes/sebastian-mendez-dejo-de-ser-el-director-tecnico-de-palestino/20181008/nota/3809319.aspx|title=Sebastián Méndez dejó de ser el director técnico de Palestino|language=es|publisher=ADN Radio|date=8 October 2018}}</ref>
+|14th
+|{{flagicon|CHI}} [[Ivo Basay]]
+|9 October 2018<ref>{{cite web |url=https://chile.as.com/chile/2018/10/08/futbol/1539035081_617262.html|title=Palestino confirma a Ivo Basay como su nuevo entrenador|language=es|publisher=AS Chile|date=8 October 2018}}</ref>
+|-
+|Deportes Iquique
+|{{flagicon|CHI}} [[Miguel Riffo]]
+|Mutual consent
+|10 October 2018<ref>{{cite web |url=https://chile.as.com/chile/2018/10/10/futbol/1539198352_500444.html|title=Riffo se va de Iquique y lo reemplaza un ex Colo Colo|language=es|publisher=AS Chile|date=10 October 2018}}</ref>
+|11th
+|{{flagicon|CHI}} [[Luis Musrri]]
+|12 October 2018<ref>{{cite web |url=https://www.emol.com/noticias/Deportes/2018/10/12/923828/Luis-Musrri-es-anunciado-como-el-nuevo-entrenador-de-Iquique.html|title=Luis Musrri es anunciado como el nuevo entrenador de Iquique|language=es|publisher=emol.com|date=12 October 2018}}</ref>
+|-
+|Unión Española
+|{{flagicon|ARG}} [[Martín Palermo]]
+|rowspan=2|Sacked
+|4 November 2018<ref name=UE>{{cite web |url=https://www.emol.com/noticias/Deportes/2018/11/04/926194/Union-Espanola-oficializa-la-salida-de-Martin-Palermo-tras-los-malos-resultados.html|title=Unión Española oficializa la salida de Martín Palermo tras el empate ante Everton|language=es|publisher=Emol.com|date=4 November 2018}}</ref>
+|8th
+|{{flagicon|CHI}} [[Fernando Díaz Seguel|Fernando Díaz]] (caretaker)
+|4 November 2018<ref name=UE/>
+|-
+|Unión La Calera
+|{{flagicon|CHI}} [[Víctor Rivero]]
+|6 November 2018<ref>{{cite web |url=https://www.latercera.com/el-deportivo/noticia/victor-rivero-deja-tecnico-la-calera/389626/|title=Víctor Rivero deja de ser el técnico de La Calera|language=es|publisher=La Tercera|date=6 November 2018}}</ref>
+|5th
+|{{flagicon|ARG}} [[Francisco Meneghini]]
+|8 November 2018<ref>{{cite web |url=http://www.adnradio.cl/noticias/deportes/francisco-meneghini-es-el-nuevo-tecnico-de-union-la-calera/20181108/nota/3822385.aspx|title=Francisco Meneghini es el nuevo técnico de Unión La Calera|language=es|publisher=ADN Radio|date=8 November 2018}}</ref>
+|}
+
+==Standings==
+<onlyinclude>{{#invoke:Sports table|main|style=football
+|update=complete
+|source=[http://anfp.cl/estadisticas ANFP], [https://www.soccerway.com/chile/liga-de-primera-2018/standings/ Soccerway] |class_rules=1) Points, 2) Goal difference, 3) Matches won, 4) Goals for, 5) Away goals for, 6) Red cards, 7) Yellow cards, 8) Drawing of lots.<br />
+In case there are two teams tied in points for first place: 2) Playoff game.
+
+|team1=UC |team2=UDC |team3=UCH |team4=ANT |team5=CC |team6=ULC |team7=UE |team8=OHI |team9=HUA |team10=AUD |team11=EVE |team12=CUR |team13=PAL |team14=DIQ |team15=TEM |team16=SL
+|result1=CLGS |result2=CLGS |result3=CL2S1 |result4=CS |result5=CS |result6=CS |result7=CS |result13=CL2S2 |result15=REL |result16=REL
+
+|win_AUD=8 |draw_AUD=10|loss_AUD=12|gf_AUD=40|ga_AUD=40
+|win_CC=12 |draw_CC=7  |loss_CC=11 |gf_CC=40 |ga_CC=38
+|win_CUR=8 |draw_CUR=10|loss_CUR=12|gf_CUR=35|ga_CUR=40
+|win_ANT=14|draw_ANT=11|loss_ANT=5 |gf_ANT=48|ga_ANT=33
+|win_DIQ=7 |draw_DIQ=11|loss_DIQ=12|gf_DIQ=34|ga_DIQ=42
+|win_TEM=6 |draw_TEM=10|loss_TEM=14|gf_TEM=29|ga_TEM=45|status_TEM=R
+|win_EVE=9 |draw_EVE=7 |loss_EVE=14|gf_EVE=39|ga_EVE=44
+|win_HUA=10|draw_HUA=9 |loss_HUA=11|gf_HUA=39|ga_HUA=32
+|win_OHI=12|draw_OHI=5 |loss_OHI=13|gf_OHI=41|ga_OHI=41
+|win_PAL=7 |draw_PAL=11|loss_PAL=12|gf_PAL=41|ga_PAL=45
+|win_SL=5  |draw_SL=8  |loss_SL=17 |gf_SL=24 |ga_SL=48 |status_SL=R
+|win_UE=9  |draw_UE=14 |loss_UE=7  |gf_UE=44 |ga_UE=42
+|win_ULC=13|draw_ULC=4 |loss_ULC=13|gf_ULC=38|ga_ULC=38
+|win_UC=17 |draw_UC=10 |loss_UC=3  |gf_UC=39 |ga_UC=25 |status_UC=C
+|win_UCH=18|draw_UCH=3 |loss_UCH=9 |gf_UCH=46|ga_UCH=37
+|win_UDC=18|draw_UDC=4 |loss_UDC=8 |gf_UDC=44|ga_UDC=31
+
+|name_AUD=[[Audax Italiano]]
+|name_CC=[[Colo-Colo]]
+|name_CUR=[[Curicó Unido]]
+|name_ANT=[[C.D. Antofagasta|Deportes Antofagasta]]
+|name_DIQ=[[Deportes Iquique]]
+|name_TEM=[[Deportes Temuco]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_SL=[[San Luis de Quillota|San Luis]]
+|name_UE=[[Unión Española]]
+|name_ULC=[[Unión La Calera]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|name_UDC=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+
+|show_limit=5
+|res_col_header=Qualification
+|col_CLGS=green1 |text_CLGS=Qualification to [[2019 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_CL2S1=green2 |text_CL2S1={{nowrap|Qualification to [[2019 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CL2S2=green2 |text_CL2S2={{nowrap|Qualification to [[2019 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CS=blue1 |text_CS=Qualification to [[2019 Copa Sudamericana#First stage|Copa Sudamericana first stage]]
+|col_REL=red1 |text_REL=Relegation to [[Primera B de Chile|Primera B]]
+|status_text_X=Assured of at least Copa Sudamericana, but may still qualify for Copa Libertadores
+|note_res_CL2S2=[[Club Deportivo Palestino|Palestino]] qualified for the [[2019 Copa Libertadores#Second stage|Copa Libertadores second stage]] by winning the [[2018 Copa Chile]].
+}}</onlyinclude>
+
+==Results==
+{{#invoke:Sports results|main
+|update=complete
+|source=[https://www.anfp.cl/programacion ANFP], [https://www.soccerway.com/chile/liga-de-primera-2018/fixtures/ Soccerway]
+|matches_style=FBR
+|team1=AUD |team2=CC |team3=CUR |team4=ANT |team5=DIQ |team6=TEM |team7=EVE |team8=HUA |team9=OHI |team10=PAL |team11=SL |team12=UE |team13=ULC |team14=UC |team15=UCH |team16=UDC 
+
+|name_AUD=[[Audax Italiano]]
+|name_CC=[[Colo-Colo]]
+|name_CUR=[[Curicó Unido]]
+|name_ANT=[[C.D. Antofagasta|Deportes Antofagasta]]
+|name_DIQ=[[Deportes Iquique]]
+|name_TEM=[[Deportes Temuco]]
+|name_EVE=[[Everton de Viña del Mar|Everton]]
+|name_HUA=[[Huachipato]]
+|name_OHI=[[O'Higgins F.C.|O'Higgins]]
+|name_PAL=[[Club Deportivo Palestino|Palestino]]
+|name_SL=[[San Luis de Quillota|San Luis]]
+|name_UE=[[Unión Española]]
+|name_ULC=[[Unión La Calera]]
+|name_UC=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|name_UCH=[[Club Universidad de Chile|Universidad de Chile]]
+|name_UDC={{nowrap|[[C.D. Universidad de Concepción|Universidad de Concepción]]}}
+
+|match_AUD_CC=1–1
+|match_AUD_CUR=4–1
+|match_AUD_ANT=0–0
+|match_AUD_DIQ=3–1
+|match_AUD_TEM=1–1
+|match_AUD_EVE=1–0
+|match_AUD_HUA=2–4
+|match_AUD_OHI=1–2
+|match_AUD_PAL=3–1
+|match_AUD_SL=1–1
+|match_AUD_UE=1–1
+|match_AUD_ULC=4–0
+|match_AUD_UC=0–0
+|match_AUD_UCH=2–3
+|match_AUD_UDC=4–1
+
+|match_CC_AUD=3–2
+|match_CC_CUR=2–0
+|match_CC_ANT=3–4
+|match_CC_DIQ=0–0
+|match_CC_TEM=2–0
+|match_CC_EVE=3–1
+|match_CC_HUA=2–1
+|match_CC_OHI=1–1
+|match_CC_PAL=0–0
+|match_CC_SL=3–2
+|match_CC_UE=1–1
+|match_CC_ULC=0–2
+|match_CC_UC=[[Colo Colo–Universidad Católica rivalry|1–0]]
+|match_CC_UCH=[[Chilean football derby|1–0]]
+|match_CC_UDC=0–2
+
+|match_CUR_AUD=3–0
+|match_CUR_CC=0–0
+|match_CUR_ANT=3–4
+|match_CUR_DIQ=0–0
+|match_CUR_TEM=1–1
+|match_CUR_EVE=3–1
+|match_CUR_HUA=2–1
+|match_CUR_OHI=1–0
+|match_CUR_PAL=0–0
+|match_CUR_SL=1–0
+|match_CUR_UE=4–4
+|match_CUR_ULC=2–0
+|match_CUR_UC=1–3
+|match_CUR_UCH=1–2
+|match_CUR_UDC=1–0
+
+|match_ANT_AUD=1–1
+|match_ANT_CC=1–2
+|match_ANT_CUR=2–0
+|match_ANT_DIQ=2–1
+|match_ANT_TEM=3–2
+|match_ANT_EVE=3–2
+|match_ANT_HUA=0–0
+|match_ANT_OHI=3–2
+|match_ANT_PAL=1–0
+|match_ANT_SL=1–0
+|match_ANT_UE=1–1
+|match_ANT_ULC=0–2
+|match_ANT_UC=1–1
+|match_ANT_UCH=4–0
+|match_ANT_UDC=1–0
+
+|match_DIQ_AUD=1–1
+|match_DIQ_CC=2–1
+|match_DIQ_CUR=2–2
+|match_DIQ_ANT=0–2
+|match_DIQ_TEM=2–1
+|match_DIQ_EVE=1–1
+|match_DIQ_HUA=2–0
+|match_DIQ_OHI=3–1
+|match_DIQ_PAL=2–1
+|match_DIQ_SL=2–2
+|match_DIQ_UE=0–1
+|match_DIQ_ULC=0–1
+|match_DIQ_UC=0–1
+|match_DIQ_UCH=1–2
+|match_DIQ_UDC=1–3
+
+|match_TEM_AUD=2–1
+|match_TEM_CC=1–0
+|match_TEM_CUR=1–2
+|match_TEM_ANT=1–1
+|match_TEM_DIQ=0–4
+|match_TEM_EVE=1–1
+|match_TEM_HUA=0–4
+|match_TEM_OHI=0–1
+|match_TEM_PAL=3–2
+|match_TEM_SL=2–2
+|match_TEM_UE=2–0
+|match_TEM_ULC=0–2
+|match_TEM_UC=1–2
+|match_TEM_UCH=0–1
+|match_TEM_UDC=1–1
+
+|match_EVE_AUD=1–0
+|match_EVE_CC=4–2
+|match_EVE_CUR=1–1
+|match_EVE_ANT=3–2
+|match_EVE_DIQ=2–3
+|match_EVE_TEM=2–2
+|match_EVE_HUA=0–0
+|match_EVE_OHI=0–1
+|match_EVE_PAL=3–0
+|match_EVE_SL=2–1
+|match_EVE_UE=1–1
+|match_EVE_ULC=1–3
+|match_EVE_UC=0–1
+|match_EVE_UCH=0–1
+|match_EVE_UDC=1–0
+
+|match_HUA_AUD=1–0
+|match_HUA_CC=1–2
+|match_HUA_CUR=1–0
+|match_HUA_ANT=0–0
+|match_HUA_DIQ=2–2
+|match_HUA_TEM=0–0
+|match_HUA_EVE=2–0
+|match_HUA_OHI=0–1
+|match_HUA_PAL=1–1
+|match_HUA_SL=1–1
+|match_HUA_UE=1–1
+|match_HUA_ULC=2–0
+|match_HUA_UC=3–0
+|match_HUA_UCH=0–1
+|match_HUA_UDC=3–0
+
+|match_OHI_AUD=4–0
+|match_OHI_CC=1–1
+|match_OHI_CUR=2–2
+|match_OHI_ANT=0–3
+|match_OHI_DIQ=2–1
+|match_OHI_TEM=2–0
+|match_OHI_EVE=1–2
+|match_OHI_HUA=2–1
+|match_OHI_PAL=2–2
+|match_OHI_SL=4–0
+|match_OHI_UE=1–1
+|match_OHI_ULC=2–3
+|match_OHI_UC=0–1
+|match_OHI_UCH=0–1
+|match_OHI_UDC=4–2
+
+|match_PAL_AUD=1–1
+|match_PAL_CC=2–1
+|match_PAL_CUR=2–1
+|match_PAL_ANT=1–1
+|match_PAL_DIQ=5–1
+|match_PAL_TEM=1–1
+|match_PAL_EVE=2–1
+|match_PAL_HUA=3–0
+|match_PAL_OHI=2–3
+|match_PAL_SL=0–1
+|match_PAL_UE=1–1
+|match_PAL_ULC=1–2
+|match_PAL_UC=2–2
+|match_PAL_UCH=1–3
+|match_PAL_UDC=1–2
+
+|match_SL_AUD=0–0
+|match_SL_CC=1–0
+|match_SL_CUR=1–0
+|match_SL_ANT=1–1
+|match_SL_DIQ=0–0
+|match_SL_TEM=1–2
+|match_SL_EVE=1–2
+|match_SL_HUA=2–4
+|match_SL_OHI=2–0
+|match_SL_PAL=0–1
+|match_SL_UE=0–2
+|match_SL_ULC=1–2
+|match_SL_UC=1–1
+|match_SL_UCH=1–2
+|match_SL_UDC=0–3
+
+|match_UE_AUD=2–4
+|match_UE_CC=3–2
+|match_UE_CUR=2–1
+|match_UE_ANT=1–1
+|match_UE_DIQ=0–0
+|match_UE_TEM=2–1
+|match_UE_EVE=2–2
+|match_UE_HUA=2–1
+|match_UE_OHI=2–0
+|match_UE_PAL=2–2
+|match_UE_SL=4–0
+|match_UE_ULC=1–1
+|match_UE_UC=1–1
+|match_UE_UCH=1–4
+|match_UE_UDC=2–3
+
+|match_ULC_AUD=1–0
+|match_ULC_CC=1–2
+|match_ULC_CUR=0–0
+|match_ULC_ANT=1–3
+|match_ULC_DIQ=1–0
+|match_ULC_TEM=0–1
+|match_ULC_EVE=0–4
+|match_ULC_HUA=0–2
+|match_ULC_OHI=4–0
+|match_ULC_PAL=1–1
+|match_ULC_SL=0–1
+|match_ULC_UE=1–0
+|match_ULC_UC=2–2
+|match_ULC_UCH=6–1
+|match_ULC_UDC=1–3
+
+|match_UC_AUD=1–0
+|match_UC_CC=[[Colo Colo–Universidad Católica rivalry|1–0]]
+|match_UC_CUR=2–1
+|match_UC_ANT=0–0
+|match_UC_DIQ=2–2
+|match_UC_TEM=2–1
+|match_UC_EVE=2–1
+|match_UC_HUA=3–1
+|match_UC_OHI=1–0
+|match_UC_PAL=2–1
+|match_UC_SL=2–1
+|match_UC_UE=3–1
+|match_UC_ULC=1–0
+|match_UC_UCH=[[Clásico Universitario|1–1]]
+|match_UC_UDC=1–0
+
+|match_UCH_AUD=1–2
+|match_UCH_CC=[[Chilean football derby|1–3]]
+|match_UCH_CUR=2–1
+|match_UCH_ANT=2–0
+|match_UCH_DIQ=0–0
+|match_UCH_TEM=2–1
+|match_UCH_EVE=2–0
+|match_UCH_HUA=2–2
+|match_UCH_OHI=1–0
+|match_UCH_PAL=1–2
+|match_UCH_SL=3–0
+|match_UCH_UE=1–2
+|match_UCH_ULC=1–0
+|match_UCH_UC=[[Clásico Universitario|2–0]]
+|match_UCH_UDC=1–2
+
+|match_UDC_AUD=1–0
+|match_UDC_CC=2–1
+|match_UDC_CUR=0–0
+|match_UDC_ANT=3–2
+|match_UDC_DIQ=3–0
+|match_UDC_TEM=0–0
+|match_UDC_EVE=2–0
+|match_UDC_HUA=1–0
+|match_UDC_OHI=0–2
+|match_UDC_PAL=3–2
+|match_UDC_SL=2–0
+|match_UDC_UE=1–0
+|match_UDC_ULC=2–1
+|match_UDC_UC=0–0
+|match_UDC_UCH=3–1
+}}
+
+==Top goalscorers==
+
+{| class="wikitable" border="1"
+|-
+! Rank
+! Name
+! Club
+! Goals
+|-
+| align=center | 1
+|{{flagicon|CHI}} [[Esteban Paredes]]
+|[[Colo-Colo]]
+|align=center| 19
+|-
+| align=center | 2
+|{{flagicon|PAN}} [[Gabriel Torres]]
+|[[Huachipato]]
+|align=center| 15
+|-
+| rowspan=2 align=center | 3
+|{{flagicon|CHI}} [[Matías Campos López]]
+|[[Club Deportivo Palestino|Palestino]]
+| rowspan=2 align=center| 14
+|-
+|{{flagicon|ARG}} [[Tobías Figueroa]]
+|[[Unión Española]]
+|-
+| align=center | 5
+|{{flagicon|VEN}} [[Eduard Bello]]
+|[[C.D. Antofagasta|Deportes Antofagasta]]
+|align=center| 13
+|-
+| align=center | 6
+|{{flagicon|CHI}} [[Patricio Rubio]]
+|[[Everton de Viña del Mar|Everton]]
+|align=center| 12
+|-
+| rowspan=3 align=center | 7
+|{{flagicon|PAR}} [[Mauro Andrés Caballero|Mauro Caballero]]
+|[[San Luis de Quillota|San Luis]]
+| rowspan=3 align=center| 11
+|-
+|{{flagicon|ARG}} [[Brian Fernández]]
+|[[Unión La Calera]]
+|-
+|{{flagicon|CHI}} [[Javier Parraguez]]
+|[[Huachipato]]
+|-
+| rowspan=2 align=center | 10
+|{{flagicon|ARG}} [[Ricardo Blanco (Argentine footballer)|Ricardo Blanco]]
+|[[Curicó Unido]]
+| rowspan=2 align=center| 9
+|-
+|{{flagicon|BRA}} [[Sergio Santos Gomes|Sergio Santos]]
+|[[Audax Italiano]]
+|}
+
+<small>Source: [https://www.soccerway.com/chile/liga-de-primera-2018/standings/ Soccerway]</small>
+
+==Attendances==
+
+Source:<ref>{{Cite web | title=La U se consolida como el equipo que congrega más gente en los estadios - La Tercera | url=https://www.latercera.com/el-deportivo/noticia/la-u-se-consolido-equipo-congrega-mas-gente-los-estadios/470797/ | access-date=2026-09-03 | website=www.latercera.com}}</ref>
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || Universidad de Chile || 30,031
+|-
+| 2 || Colo-Colo || 21,342
+|-
+| 3 || Universidad Católica || 10,745
+|-
+| 4 || Deportes Temuco || 7,030
+|-
+| 5 || Everton || 6,649
+|-
+| 6 || O'Higgins || 6,213
+|-
+| 7 || Universidad de Concepción || 5,196
+|-
+| 8 || Deportes Antofagasta || 4,128
+|-
+| 9 || Unión Española || 3,688
+|-
+| 10 || Curicó Unido || 3,670
+|-
+| 11 || Unión La Calera || 3,139
+|-
+| 12 || San Luis || 2,719
+|-
+| 13 || Audax Italiano || 2,688
+|-
+| 14 || Huachipato || 2,419
+|-
+| 15 || Deportes Iquique || 2,591
+|-
+| 16 || Palestino || 2,386
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.anfp.cl ANFP] {{in lang|es}}
+
+{{Chilean Primera División}}
+{{2018 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2018 Campeonato Nacional season}}
+[[Category:2018 in South American football leagues|Chile]]
+[[Category:Primera División de Chile seasons]]
+[[Category:2018 in Chilean football]]

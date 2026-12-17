@@ -11,6 +11,7 @@ import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+import yaml
 
 from .fetch import safe
 from .parse import parse_page
@@ -261,6 +262,9 @@ def main():
 
     # ---- arbitration: when en and es disagree, the official table decides which score it supports
     if discrepancies:
+        external = {(str(x["season"]), x["home"], x["away"], str(x["en_score"])): x
+                    for x in yaml.safe_load((ROOT / "config" / "external_checks.yaml").read_text()) or []}
+        seen_keys = set()
         tabs = defaultdict(list)
         for r in standings:
             if r["table_kind"] == "regular" and r["phase"] in ("league", "group"):
@@ -284,6 +288,7 @@ def main():
                 continue
             ms = by_t[(d["season_id"], d["tournament"])]
             hg, ag = (int(x) for x in d["es_score"].split("-"))
+            seen_keys.add((str(d["season_id"]), e["home_id"], e["away_id"], f"{e['home_goals']}-{e['away_goals']}"))
             alt = dict(e, home_id=d["home_club_id"], away_id=d["away_club_id"], home_goals=hg, away_goals=ag)
             before = misfit(ms, tables)
             after = misfit([alt if x is e else x for x in ms], tables)
@@ -300,6 +305,15 @@ def main():
                     e.update(awarded=1, played_home=hg, played_away=ag)
             else:
                 d["table_supports"] = "neither"
+                key = (str(d["season_id"]), e["home_id"], e["away_id"], f"{e['home_goals']}-{e['away_goals']}")
+                x = external.get(key)
+                if x:
+                    d["external_supports"], d["external_evidence"] = x["supports"], x["evidence"]
+                    if x["supports"] == "es":
+                        e.update(home_id=alt["home_id"], away_id=alt["away_id"], home_goals=hg, away_goals=ag,
+                                 _score_from="es")
+        for k in set(external) - seen_keys:
+            print("WARNING: external_checks.yaml entry matches no en/es discrepancy:", k)
         print("arbitration:", Counter((d["kind"], d["table_supports"]) for d in discrepancies))
 
     # validation: each standings table vs the matches in the same page + section

@@ -150,6 +150,8 @@ SCHEMA: dict[str, dict] = {
             ("es_date", "TEXT", ""),
             ("table_supports", "TEXT", "Qué marcador cuadra mejor con la tabla oficial: en | es | neither. Si es 'es', matches publica el de es"),
             ("published", "TEXT", "Qué fuente quedó en matches: en | es"),
+            ("external_supports", "TEXT", "Si la tabla no decide: versión (en|es) que respaldan RSSSF/CFDB, ver config/external_checks.yaml"),
+            ("external_evidence", "TEXT", "Qué dicen las fuentes externas consultadas"),
             ("es_source_id", "TEXT", "FK sources"),
         ],
     },
@@ -333,7 +335,9 @@ def normalize(pages: list[dict], standings: list[dict], matches: list[dict], val
         T["discrepancies"].append({"match_id": id_of_order[d["en_match_order"]], "en_score": d["en_score"],
                                    "es_score": d["es_score"], "es_date": d["es_date"], "kind": d["kind"],
                                    "table_supports": d.get("table_supports", ""),
-                                   "published": "es" if d.get("table_supports") == "es" else "en",
+                                   "published": "es" if "es" in (d.get("table_supports"), d.get("external_supports")) else "en",
+                                   "external_supports": d.get("external_supports", ""),
+                                   "external_evidence": d.get("external_evidence", ""),
                                    "es_home_club_id": d["home_club_id"], "es_away_club_id": d["away_club_id"],
                                    "es_source_id": src_of[d["es_page"]]})
 

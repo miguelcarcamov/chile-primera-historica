@@ -19,7 +19,7 @@ c-d-aviacion,Aviación,1974,1980,246
 c-d-regional-atacama,ATA,1984,1984,2
 c-d-regional-atacama,Atacama,1982,1996,186
 c-d-regional-atacama,Regional Atacama,1982,1996,16
-c-d-universidad-de-concepcion,U. Concepción,2003,2008,176
+c-d-universidad-de-concepcion,U. Concepción,2003,2008,175
 c-d-universidad-de-concepcion,U. de Concepción,2010,2010,34
 c-d-universidad-de-concepcion,Universidad de Concepción,2003,2026,484
 carlos-walker-martinez-football-club,C. Walker,1934,1934,11
@@ -28,9 +28,10 @@ club-de-deportes-green-cross,Green Cross,1933,1964,635
 club-deportivo-ferroviarios,Ferroviarios,1934,1934,12
 club-deportivo-metropolitano,Metropolitano,1939,1939,11
 club-deportivo-palestino,CD Palestino,2005,2005,1
+club-deportivo-palestino,P. Montt,1997,1997,1
 club-deportivo-palestino,PAL,1984,1984,2
 club-deportivo-palestino,PALE,1969,1970,4
-club-deportivo-palestino,Palestino,1953,2026,2431
+club-deportivo-palestino,Palestino,1953,2026,2430
 club-deportivo-universidad-catolica,U. Católica,1939,2008,1943
 club-deportivo-universidad-catolica,UCA,1984,1984,2
 club-deportivo-universidad-catolica,UCAT,1969,1970,4
@@ -70,6 +71,7 @@ deportes-concepcion,Concepción,1970,2008,984
 deportes-concepcion,D. Concepción,1968,1970,88
 deportes-concepcion,DCON,1969,1970,4
 deportes-concepcion,Deportes Concepción,1968,2026,148
+deportes-concepcion,U. Concepción,2008,2008,1
 deportes-copiapo,Deportes Copiapó,2003,2024,67
 deportes-iberia,Iberia,1946,1954,252
 deportes-iquique,Deportes Iquique,1980,2025,325
@@ -92,7 +94,9 @@ deportes-naval,Naval,2011,2011,2
 deportes-ovalle,Deportes Ovalle,1976,2003,6
 deportes-ovalle,Ovalle,1976,1977,68
 deportes-puerto-montt,Deportes Puerto Montt,1991,2008,82
-deportes-puerto-montt,P. Montt,1997,2001,161
+deportes-puerto-montt,Osorno,1997,1997,2
+deportes-puerto-montt,P. Montt,1997,2001,160
+deportes-puerto-montt,Palestino,1997,1997,1
 deportes-puerto-montt,Puerto Montt,2003,2008,140
 deportes-temuco,Deportes Temuco,1988,2018,127
 deportes-temuco,GCRT,1969,1970,4
@@ -124,7 +128,7 @@ nublense,Ñublense,1977,2026,611
 o-higgins-f-c,O'Higgins,1955,2026,2133
 o-higgins-f-c,OHI,1984,1984,2
 o-higgins-f-c,OHIG,1969,1970,4
-provincial-osorno,Osorno,1991,2008,279
+provincial-osorno,Osorno,1991,2008,277
 provincial-osorno,Provincial Osorno,1991,2008,27
 rangers-de-talca,RAN,1984,1984,2
 rangers-de-talca,RANG,1969,1970,4

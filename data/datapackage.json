@@ -625,6 +625,16 @@
       "description": "Qué fuente quedó en matches: en | es"
      },
      {
+      "name": "external_supports",
+      "type": "string",
+      "description": "Si la tabla no decide: versión (en|es) que respaldan RSSSF/CFDB, ver config/external_checks.yaml"
+     },
+     {
+      "name": "external_evidence",
+      "type": "string",
+      "description": "Qué dicen las fuentes externas consultadas"
+     },
+     {
       "name": "es_source_id",
       "type": "string",
       "description": "FK sources"

@@ -5,24 +5,24 @@ match_id,kind,en_score,es_score,table_supports,published,rsssf_supports,rsssf_pa
 1992-0165,score,1-0,0-1,es,es,none,,
 1995-0032,score,5-2,5-3,es,es,none,,
 1995-0122,score,4-3,5-4,es,es,none,,
-1997-0112,opponent,1-1,1-1,neither,en,none,,
-1997-0086,opponent,2-0,2-0,neither,en,none,,
-1997-0005,opponent,1-0,1-0,neither,en,none,,
-1997-0033,opponent,1-0,1-0,neither,en,none,,
+1997-0112,opponent,1-1,1-1,neither,es,es,chile97,Juan Pablo Andrés
+1997-0086,opponent,2-0,2-0,es,es,es,chile97,Juan Pablo Andrés
+1997-0005,opponent,1-0,1-0,neither,es,es,chile97,Juan Pablo Andrés
+1997-0033,opponent,1-0,1-0,es,es,es,chile97,Juan Pablo Andrés
 1997-0044,opponent,1-1,1-1,es,es,es,chile97,Juan Pablo Andrés
 1997-0234,score,0-2,1-2,es,es,es,chile97,Juan Pablo Andrés
 2002-0014,score,1-3,3-1,en,en,en,chile02,Juan Pablo Andrés
-2002-0016,score,1-1,3-3,neither,en,es,chile02,Juan Pablo Andrés
+2002-0016,score,1-1,3-3,neither,es,es,chile02,Juan Pablo Andrés
 2003-0216,score,0-3,2-2,neither,en,en,chile03,Juan Pablo Andrés
 2005-0052,score,1-0,0-0,es,es,es,chile05,Juan Pablo Andrés
-2005-0059,score,1-0,1-1,neither,en,es,chile05,Juan Pablo Andrés
+2005-0059,score,1-0,1-1,neither,es,es,chile05,Juan Pablo Andrés
 2005-0296,opponent,4-0,4-0,es,es,none,,
 2006-0045,score,0-1,1-0,es,es,es,chile06,Juan Pablo Andrés
 2006-0122,score,1-3,1-2,es,es,es,chile06,Juan Pablo Andrés
 2006-0267,opponent,2-4,2-4,es,es,es,chile06,Juan Pablo Andrés
-2008-0177,score,3-1,1-3,neither,en,es,chile08,Juan Pablo Andrés
+2008-0177,score,3-1,1-3,neither,es,es,chile08,Juan Pablo Andrés
 2008-0062,score,2-0,3-1,es,es,es,chile08,Juan Pablo Andrés
-2008-0089,opponent,2-4,2-4,neither,en,none,,
+2008-0089,opponent,2-4,2-4,es,es,es,chile08,Juan Pablo Andrés
 2008-0202,score,1-2,2-1,es,es,es,chile08,Juan Pablo Andrés
 2009-0091,score,1-1,1-0,es,es,es,chile09,Juan Pablo Andrés
 2009-0276,score,3-1,3-0,es,es,none,,

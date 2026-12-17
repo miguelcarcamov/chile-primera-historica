@@ -10947,6 +10947,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 1997-0002,agree,,,,chile97,Juan Pablo Andrés
 1997-0003,agree,,,,chile97,Juan Pablo Andrés
 1997-0004,agree,,,,chile97,Juan Pablo Andrés
+1997-0005,agree,,,,chile97,Juan Pablo Andrés
 1997-0006,agree,,,,chile97,Juan Pablo Andrés
 1997-0007,agree,,,,chile97,Juan Pablo Andrés
 1997-0008,agree,,,,chile97,Juan Pablo Andrés
@@ -10974,6 +10975,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 1997-0030,agree,,,,chile97,Juan Pablo Andrés
 1997-0031,agree,,,,chile97,Juan Pablo Andrés
 1997-0032,agree,,,,chile97,Juan Pablo Andrés
+1997-0033,agree,,,,chile97,Juan Pablo Andrés
 1997-0034,agree,,,,chile97,Juan Pablo Andrés
 1997-0035,agree,,,,chile97,Juan Pablo Andrés
 1997-0036,agree,,,,chile97,Juan Pablo Andrés
@@ -11026,6 +11028,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 1997-0083,agree,,,,chile97,Juan Pablo Andrés
 1997-0084,agree,,,,chile97,Juan Pablo Andrés
 1997-0085,agree,,,,chile97,Juan Pablo Andrés
+1997-0086,agree,,,,chile97,Juan Pablo Andrés
 1997-0087,agree,,,,chile97,Juan Pablo Andrés
 1997-0088,agree,,,,chile97,Juan Pablo Andrés
 1997-0089,agree,,,,chile97,Juan Pablo Andrés
@@ -11051,6 +11054,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 1997-0109,agree,,,,chile97,Juan Pablo Andrés
 1997-0110,agree,,,,chile97,Juan Pablo Andrés
 1997-0111,agree,,,,chile97,Juan Pablo Andrés
+1997-0112,agree,,,,chile97,Juan Pablo Andrés
 1997-0113,agree,,,,chile97,Juan Pablo Andrés
 1997-0114,agree,,,,chile97,Juan Pablo Andrés
 1997-0115,agree,,,,chile97,Juan Pablo Andrés
@@ -12275,7 +12279,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 2002-0013,agree,,,,chile02,Juan Pablo Andrés
 2002-0014,agree,,,,chile02,Juan Pablo Andrés
 2002-0015,score_differs,Cobreloa,3-0,Rangers,chile02,Juan Pablo Andrés
-2002-0016,score_differs,Cobreloa,3-3,Santiago Morning,chile02,Juan Pablo Andrés
+2002-0016,agree,,,,chile02,Juan Pablo Andrés
 2002-0017,agree,,,,chile02,Juan Pablo Andrés
 2002-0018,agree,,,,chile02,Juan Pablo Andrés
 2002-0019,agree,,,,chile02,Juan Pablo Andrés
@@ -13062,7 +13066,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 2005-0056,agree,,,,chile05,Juan Pablo Andrés
 2005-0057,agree,,,,chile05,Juan Pablo Andrés
 2005-0058,agree,,,,chile05,Juan Pablo Andrés
-2005-0059,score_differs,Everton,1-1,Deportes Concepción,chile05,Juan Pablo Andrés
+2005-0059,agree,,,,chile05,Juan Pablo Andrés
 2005-0060,agree,,,,chile05,Juan Pablo Andrés
 2005-0061,agree,,,,chile05,Juan Pablo Andrés
 2005-0062,agree,,,,chile05,Juan Pablo Andrés
@@ -14061,6 +14065,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 2008-0086,agree,,,,chile08,Juan Pablo Andrés
 2008-0087,agree,,,,chile08,Juan Pablo Andrés
 2008-0088,agree,,,,chile08,Juan Pablo Andrés
+2008-0089,agree,,,,chile08,Juan Pablo Andrés
 2008-0090,agree,,,,chile08,Juan Pablo Andrés
 2008-0091,agree,,,,chile08,Juan Pablo Andrés
 2008-0092,agree,,,,chile08,Juan Pablo Andrés
@@ -14148,7 +14153,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 2008-0174,agree,,,,chile08,Juan Pablo Andrés
 2008-0175,agree,,,,chile08,Juan Pablo Andrés
 2008-0176,agree,,,,chile08,Juan Pablo Andrés
-2008-0177,score_differs,Univ. de Concepción,1-3,Everton,chile08,Juan Pablo Andrés
+2008-0177,agree,,,,chile08,Juan Pablo Andrés
 2008-0178,agree,,,,chile08,Juan Pablo Andrés
 2008-0179,agree,,,,chile08,Juan Pablo Andrés
 2008-0180,agree,,,,chile08,Juan Pablo Andrés
@@ -18331,7 +18336,6 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 ,only_rsssf,Santiago Morning,1-0,Dep. Copiapó SA,chile07,Juan Pablo Andrés
 ,only_rsssf,Puerto Montt,2-0,Santiago Morning,chile07,Juan Pablo Andrés
 ,only_rsssf,Dep. Copiapó SA,4-3,Puerto Montt,chile07,Juan Pablo Andrés
-,only_rsssf,Dep. La Serena,2-4,Dep. Concepción,chile08,Juan Pablo Andrés
 ,only_rsssf,Everton,0-3,Audax Italiano,chile08,Juan Pablo Andrés
 ,only_rsssf,Colo Colo,3-1,Univ. Católica,chile08,Juan Pablo Andrés
 ,only_rsssf,Cobreloa,0-0,Ñublense,chile08,Juan Pablo Andrés
@@ -18435,10 +18439,6 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 ,only_rsssf,UNIVERSIDAD DE CHILE,2-1,Colo Colo,chile80,Eduardo Espina
 ,only_rsssf,Universidad de Chile,1-1,Universidad Católica,chile83,Eduardo Espina
 ,only_rsssf,Magallanes,1-0,Universidad de Chile,chile83,Eduardo Espina
-,only_rsssf,Union Espanola,1-1,Puerto Montt,chile97,Juan Pablo Andrés
-,only_rsssf,Antofagasta,1-0,Puerto Montt,chile97,Juan Pablo Andrés
-,only_rsssf,Deportes Temuco,2-0,Palestino,chile97,Juan Pablo Andrés
-,only_rsssf,Deportes Concepcion,1-0,Puerto Montt,chile97,Juan Pablo Andrés
 ,only_rsssf,U. Catolica,1-1,U. de Chile,chile99,Juan Pablo Andrés
 ,only_rsssf,Cobreloa,3-0,Huachipato,chile99,Juan Pablo Andrés
 ,only_rsssf,Stgo. Morning,1-2,Palestino,chile99,Juan Pablo Andrés

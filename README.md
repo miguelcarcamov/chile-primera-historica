@@ -65,6 +65,10 @@ sources (revisión exacta de cada página)   validation · crosscheck · discrep
    con crédito al autor de cada página) y su "voto" en cada discrepancia en/es
    (`discrepancies_rsssf_vote.csv`). En todos los casos en que la tabla oficial decidió una
    discrepancia y la RSSSF tiene el partido, la RSSSF coincide con esa decisión.
+   Si la tabla no decide, la discrepancia se contrasta a mano con RSSSF y con
+   [CFDB](https://www.cfdb.cl) (consultas puntuales, sin extraer su base) y el veredicto queda en
+   `config/external_checks.yaml`, con la evidencia. Se publica siempre el valor de una de las dos
+   Wikipedias, nunca un dato de la fuente externa.
 5. **Partidos adjudicados.** Cuando en trae un 3-0 oficial, es el marcador jugado y la tabla confirma el
    3-0, el partido queda con `awarded = 1`, el oficial en `home_goals/away_goals` y el jugado en
    `played_home/played_away` (confirmado en prensa, p. ej. Everton–La Calera 2026, Colo-Colo–Cobresal 2011).

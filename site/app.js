@@ -236,6 +236,7 @@ function viewDatos() {
     { k: "home", label: "Local (en)", cls: "l" }, { k: "en_score", label: "en" }, { k: "es_score", label: "es" },
     { k: "away", label: "Visita (en)", cls: "l" }, { k: "kind", label: "Tipo", cls: "l" },
     { k: "table_supports", label: "La tabla oficial apoya", cls: "l" }, { k: "rsssf", label: "RSSSF apoya", cls: "l" },
+    { k: "external_evidence", label: "Verificación externa", cls: "l" },
     { k: "published", label: "Publicado", cls: "l" },
   ], S.disc, { sort: "match_id", dir: 1 });
   table($("#d-seasons"), [

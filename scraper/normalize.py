@@ -112,6 +112,7 @@ SCHEMA: dict[str, dict] = {
             ("source_block", "TEXT", "matrix_module | matrix_wikitable | footballbox | leg_template | tie_wikitable | pair_wikitable | es_matchsheet | es_fixture_table"),
             ("crosscheck", "TEXT", "en_only (sin contraparte en es) | agree (en y es coinciden) | conflict (marcadores distintos: ver discrepancies) | es_only (falta en en, agregado desde es)"),
             ("detail_source_id", "TEXT", "FK sources: página de es.wikipedia de la que salen fecha/estadio/árbitro/goles, si aplica"),
+            ("correction", "TEXT", "Si el marcador se corrigió por una verificación externa (config/external_checks.yaml): fuente y evidencia"),
         ],
     },
     "referees": {
@@ -149,7 +150,7 @@ SCHEMA: dict[str, dict] = {
             ("es_score", "TEXT", "Marcador en es.wikipedia"),
             ("es_date", "TEXT", ""),
             ("table_supports", "TEXT", "Qué marcador cuadra mejor con la tabla oficial: en | es | neither. Si es 'es', matches publica el de es"),
-            ("published", "TEXT", "Qué fuente quedó en matches: en | es"),
+            ("published", "TEXT", "Qué versión quedó en matches: en | es. Prioridad: verificación externa (CFDB) > tabla oficial > es > en"),
             ("external_supports", "TEXT", "Si la tabla no decide: versión (en|es) que respaldan RSSSF/CFDB, ver config/external_checks.yaml"),
             ("external_evidence", "TEXT", "Qué dicen las fuentes externas consultadas"),
             ("es_source_id", "TEXT", "FK sources"),
@@ -320,7 +321,8 @@ def normalize(pages: list[dict], standings: list[dict], matches: list[dict], val
             "referee": m.get("referee", ""), "var": m.get("var", ""),
             "attendance": to_int(m.get("attendance")), "has_note": int(bool(m.get("has_note"))),
             "source_id": src_of[m["page"]], "source_block": m["source"], "crosscheck": xc,
-            "detail_source_id": src_of.get(m.get("es_page"), "") if m.get("es_page") else ""})
+            "detail_source_id": src_of.get(m.get("es_page"), "") if m.get("es_page") else "",
+            "correction": m.get("correction", "")})
         for n, g in enumerate(m.get("_goals") or [], 1):
             mi = re.match(r"\d+", g.minute or "")
             T["goals"].append({"match_id": mid, "n": n,
@@ -335,7 +337,7 @@ def normalize(pages: list[dict], standings: list[dict], matches: list[dict], val
         T["discrepancies"].append({"match_id": id_of_order[d["en_match_order"]], "en_score": d["en_score"],
                                    "es_score": d["es_score"], "es_date": d["es_date"], "kind": d["kind"],
                                    "table_supports": d.get("table_supports", ""),
-                                   "published": "es" if "es" in (d.get("table_supports"), d.get("external_supports")) else "en",
+                                   "published": d.get("published", "en"),
                                    "external_supports": d.get("external_supports", ""),
                                    "external_evidence": d.get("external_evidence", ""),
                                    "es_home_club_id": d["home_club_id"], "es_away_club_id": d["away_club_id"],

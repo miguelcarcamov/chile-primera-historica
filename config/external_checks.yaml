@@ -1,22 +1,44 @@
-# Discrepancias en/es que la tabla oficial no puede decidir, contrastadas una a una con fuentes externas.
-# Solo se publica el valor de una de las dos Wikipedias ("supports"): nada de las fuentes externas entra a la base.
-# Clave estable: temporada + local/visita + marcador según en.wikipedia.
-# rsssf: lo que dice la página RSSSF de la temporada; cfdb: consulta puntual a CFDB (cfdb.cl) el 2026-12-17.
-- {season: "1997", home: union-espanola, away: club-deportivo-palestino, en_score: 1-1, supports: es,
-   evidence: "CFDB: Unión Española 1-1 Deportes Puerto Montt, 1997-03-23"}
-- {season: "1997", home: deportes-temuco, away: deportes-puerto-montt, en_score: 2-0, supports: es,
-   evidence: "CFDB: Deportes Temuco 2-0 Palestino, 1997-04-20"}
-- {season: "1997", home: deportes-antofagasta, away: provincial-osorno, en_score: 1-0, supports: es,
-   evidence: "CFDB: Deportes Antofagasta 1-0 Deportes Puerto Montt, 1997-04-20"}
-- {season: "1997", home: deportes-concepcion, away: provincial-osorno, en_score: 1-0, supports: es,
-   evidence: "CFDB: Deportes Concepción 1-0 Deportes Puerto Montt, 1997-05-11"}
-- {season: "2002", home: cobreloa, away: santiago-morning, en_score: 1-1, supports: es,
-   evidence: "RSSSF y CFDB: 3-3 (CFDB: 2002-03-24)"}
-- {season: "2003", home: deportes-puerto-montt, away: audax-italiano, en_score: 0-3, supports: en,
-   evidence: "RSSSF y CFDB: 0-3 (CFDB: 2003-10-26)"}
-- {season: "2005", home: everton-de-vina-del-mar, away: deportes-concepcion, en_score: 1-0, supports: es,
-   evidence: "RSSSF y CFDB: 1-1 (CFDB: 2005-04-29)"}
-- {season: "2008", home: c-d-universidad-de-concepcion, away: everton-de-vina-del-mar, en_score: 3-1, supports: es,
-   evidence: "RSSSF y CFDB: 1-3 (CFDB: 2008-02-09)"}
-- {season: "2008", home: deportes-la-serena, away: c-d-universidad-de-concepcion, en_score: 2-4, supports: es,
-   evidence: "CFDB: Deportes La Serena 2-4 Deportes Concepción, 2008-03-01"}
+# Verificaciones externas, partido a partido. Orden de confianza del proyecto:
+#   verificación externa (CFDB) > tabla oficial > es.wikipedia > en.wikipedia
+# Clave estable: temporada + local/visita + marcador tal como lo trae en.wikipedia (ids de clubs.csv).
+# Dos tipos de entrada:
+#   supports: en|es  -> en una discrepancia en/es, qué versión respalda la fuente externa (se publica esa)
+#   score: "h-a"     -> corrección directa (local-visita según la clave), cuando ninguna Wikipedia lo trae bien
+# CFDB (cfdb.cl) se consulta solo de forma puntual, como permite su uso normal; RSSSF solo para contraste.
+# Fecha de las consultas: 2026-12-17.
+
+# --- discrepancias en/es que la tabla oficial no decide
+- {season: "1997", home: union-espanola, away: club-deportivo-palestino, en_score: 1-1, supports: es, by: cfdb,
+   evidence: "Unión Española 1-1 Deportes Puerto Montt, 1997-03-23"}
+- {season: "1997", home: deportes-temuco, away: deportes-puerto-montt, en_score: 2-0, supports: es, by: cfdb,
+   evidence: "Deportes Temuco 2-0 Palestino, 1997-04-20"}
+- {season: "1997", home: deportes-antofagasta, away: provincial-osorno, en_score: 1-0, supports: es, by: cfdb,
+   evidence: "Deportes Antofagasta 1-0 Deportes Puerto Montt, 1997-04-20"}
+- {season: "1997", home: deportes-concepcion, away: provincial-osorno, en_score: 1-0, supports: es, by: cfdb,
+   evidence: "Deportes Concepción 1-0 Deportes Puerto Montt, 1997-05-11"}
+- {season: "2002", home: cobreloa, away: santiago-morning, en_score: 1-1, supports: es, by: rsssf+cfdb,
+   evidence: "3-3 (CFDB: 2002-03-24)"}
+- {season: "2003", home: deportes-puerto-montt, away: audax-italiano, en_score: 0-3, supports: en, by: rsssf+cfdb,
+   evidence: "0-3 (CFDB: 2003-10-26)"}
+- {season: "2005", home: everton-de-vina-del-mar, away: deportes-concepcion, en_score: 1-0, supports: es, by: rsssf+cfdb,
+   evidence: "1-1 (CFDB: 2005-04-29)"}
+- {season: "2008", home: c-d-universidad-de-concepcion, away: everton-de-vina-del-mar, en_score: 3-1, supports: es, by: rsssf+cfdb,
+   evidence: "1-3 (CFDB: 2008-02-09)"}
+- {season: "2008", home: deportes-la-serena, away: c-d-universidad-de-concepcion, en_score: 2-4, supports: es, by: cfdb,
+   evidence: "Deportes La Serena 2-4 Deportes Concepción, 2008-03-01"}
+
+# --- discrepancias en/es en que la tabla oficial apoya a en: contraste con CFDB
+- {season: "2002", home: cobreloa, away: club-deportivo-palestino, en_score: 1-3, supports: en, by: rsssf+cfdb,
+   evidence: "1-3 (CFDB: 2002-02-16)"}
+- {season: "2009", home: huachipato-fc, away: club-universidad-de-chile, en_score: 2-0, supports: es, by: cfdb,
+   evidence: "Huachipato 1-0 Universidad de Chile, 2009-11-08 (la tabla de en.wikipedia apoyaba el 2-0)"}
+
+# --- correcciones directas: RSSSF y CFDB coinciden contra la base (que viene de en.wikipedia)
+- {season: "1972", home: o-higgins-f-c, away: huachipato-fc, en_score: 2-1, score: 2-0, by: rsssf+cfdb,
+   evidence: "O'Higgins 2-0 Huachipato, 1972-09-30"}
+- {season: "1996", home: colo-colo, away: deportes-temuco, en_score: 0-0, score: 4-1, by: rsssf+cfdb,
+   evidence: "Colo-Colo 4-1 Deportes Temuco, 1996-09-15"}
+- {season: "1961", home: audax-italiano, away: club-deportivo-palestino, en_score: 2-4, score: 1-2, by: cfdb,
+   evidence: "Audax Italiano 1-2 Palestino, 1961-06-10"}
+- {season: "1961", home: club-deportivo-palestino, away: audax-italiano, en_score: 2-1, score: 2-4, by: cfdb,
+   evidence: "Palestino 2-4 Audax Italiano, 1961-09-16"}

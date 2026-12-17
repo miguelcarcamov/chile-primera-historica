@@ -27,7 +27,7 @@ season_id,year,n_tournaments,n_matches,validation
 1958,1958,1,182,ok
 1959,1959,1,183,ok
 1960,1960,1,182,ok
-1961,1961,1,184,mismatch
+1961,1961,1,184,goals_only
 1962,1962,1,307,ok
 1963,1963,1,306,goals_only
 1964,1964,1,306,goals_only
@@ -62,7 +62,7 @@ season_id,year,n_tournaments,n_matches,validation
 1993,1993,1,260,mismatch
 1994,1994,1,251,ok
 1995,1995,1,250,ok
-1996,1996,1,252,mismatch
+1996,1996,1,252,ok
 1997,1997,3,242,mismatch
 1998,1998,1,250,goals_only
 1999,1999,1,347,mismatch

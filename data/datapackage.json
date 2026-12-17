@@ -427,6 +427,11 @@
       "name": "detail_source_id",
       "type": "string",
       "description": "FK sources: página de es.wikipedia de la que salen fecha/estadio/árbitro/goles, si aplica"
+     },
+     {
+      "name": "correction",
+      "type": "string",
+      "description": "Si el marcador se corrigió por una verificación externa (config/external_checks.yaml): fuente y evidencia"
      }
     ],
     "primaryKey": "match_id",
@@ -622,7 +627,7 @@
      {
       "name": "published",
       "type": "string",
-      "description": "Qué fuente quedó en matches: en | es"
+      "description": "Qué versión quedó en matches: en | es. Prioridad: verificación externa (CFDB) > tabla oficial > es > en"
      },
      {
       "name": "external_supports",

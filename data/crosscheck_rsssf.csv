@@ -3624,7 +3624,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 1961-0003,agree,,,,chile61,Eduardo Espina
 1961-0004,agree,,,,chile61,Eduardo Espina
 1961-0005,agree,,,,chile61,Eduardo Espina
-1961-0006,score_differs,Audax Italiano,4-2,Palestino,chile61,Eduardo Espina
+1961-0006,agree_other_venue,,,,chile61,Eduardo Espina
 1961-0007,agree,,,,chile61,Eduardo Espina
 1961-0008,agree,,,,chile61,Eduardo Espina
 1961-0009,agree,,,,chile61,Eduardo Espina
@@ -3697,7 +3697,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 1961-0076,agree,,,,chile61,Eduardo Espina
 1961-0077,agree,,,,chile61,Eduardo Espina
 1961-0078,agree,,,,chile61,Eduardo Espina
-1961-0079,agree,,,,chile61,Eduardo Espina
+1961-0079,agree_other_venue,,,,chile61,Eduardo Espina
 1961-0080,agree,,,,chile61,Eduardo Espina
 1961-0081,agree,,,,chile61,Eduardo Espina
 1961-0082,agree,,,,chile61,Eduardo Espina
@@ -7099,7 +7099,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 1972-0173,agree,,,,chile72,Eduardo Espina
 1972-0174,agree,,,,chile72,Eduardo Espina
 1972-0175,agree,,,,chile72,Eduardo Espina
-1972-0176,score_differs,O'Higgins,2-0,Huachipato,chile72,Eduardo Espina
+1972-0176,agree,,,,chile72,Eduardo Espina
 1972-0177,agree,,,,chile72,Eduardo Espina
 1972-0178,score_differs,O'Higgins,3-0,Lota Schwager,chile72,Eduardo Espina
 1972-0179,agree,,,,chile72,Eduardo Espina
@@ -10763,7 +10763,7 @@ match_id,status,rsssf_home,rsssf_score,rsssf_away,rsssf_page,author
 1996-0068,agree,,,,chile96,Juan Pablo Andrés
 1996-0069,agree,,,,chile96,Juan Pablo Andrés
 1996-0070,agree,,,,chile96,Juan Pablo Andrés
-1996-0071,score_differs,Colo Colo,4-1,Temuco,chile96,Juan Pablo Andrés
+1996-0071,agree,,,,chile96,Juan Pablo Andrés
 1996-0072,agree,,,,chile96,Juan Pablo Andrés
 1996-0073,agree,,,,chile96,Juan Pablo Andrés
 1996-0074,agree,,,,chile96,Juan Pablo Andrés

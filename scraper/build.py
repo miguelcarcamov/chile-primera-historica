@@ -260,11 +260,22 @@ def main():
         s["n_matches"] = per_season[s["season_id"]]
         s["n_teams"] = len({r["team_id"] for r in standings if r["season_id"] == s["season_id"]})
 
+    # ---- external checks (config/external_checks.yaml). Trust order: CFDB check > official table > es > en.
+    ext_all = yaml.safe_load((ROOT / "config" / "external_checks.yaml").read_text()) or []
+    key_of = lambda season, h, a, sc: (str(season), h, a, str(sc))
+    external = {key_of(x["season"], x["home"], x["away"], x["en_score"]): x for x in ext_all if "supports" in x}
+    fixes = {key_of(x["season"], x["home"], x["away"], x["en_score"]): x for x in ext_all if "score" in x}
+    seen_keys = set()
+    for m in matches:
+        k = key_of(m["season_key"], m["home_id"], m["away_id"], f"{m['home_goals']}-{m['away_goals']}")
+        x = fixes.get(k)
+        if x:
+            seen_keys.add(k)
+            m["home_goals"], m["away_goals"] = (int(v) for v in str(x["score"]).split("-"))
+            m["correction"] = f"{x['by']}: {x['evidence']}"
+
     # ---- arbitration: when en and es disagree, the official table decides which score it supports
     if discrepancies:
-        external = {(str(x["season"]), x["home"], x["away"], str(x["en_score"])): x
-                    for x in yaml.safe_load((ROOT / "config" / "external_checks.yaml").read_text()) or []}
-        seen_keys = set()
         tabs = defaultdict(list)
         for r in standings:
             if r["table_kind"] == "regular" and r["phase"] in ("league", "group"):
@@ -292,29 +303,25 @@ def main():
             alt = dict(e, home_id=d["home_club_id"], away_id=d["away_club_id"], home_goals=hg, away_goals=ag)
             before = misfit(ms, tables)
             after = misfit([alt if x is e else x for x in ms], tables)
-            if after < before:
-                d["table_supports"] = "es"
+            d["table_supports"] = "es" if after < before else "en" if after > before else "neither"
+            x = external.get(key_of(d["season_id"], e["home_id"], e["away_id"], f"{e['home_goals']}-{e['away_goals']}"))
+            if x:
+                d["external_supports"], d["external_evidence"] = x["supports"], f"{x['by']}: {x['evidence']}"
+            winner = x["supports"] if x else "en" if d["table_supports"] == "en" else "es"
+            d["published"] = winner
+            if winner == "es":
                 e.update(home_id=alt["home_id"], away_id=alt["away_id"], home_goals=hg, away_goals=ag,
                          _score_from="es")
-            elif after > before:
-                d["table_supports"] = "en"
+            elif d["kind"] == "score" and (e["home_goals"], e["away_goals"]) in ((3, 0), (0, 3)) \
+                    and d["table_supports"] == "en":
                 # official 3-0/0-3 in en, a different score in es, and the table counts the 3-0:
                 # a match awarded by the disciplinary tribunal; es reports the score played on the pitch
-                if d["kind"] == "score" and (e["home_goals"], e["away_goals"]) in ((3, 0), (0, 3)):
-                    d["kind"] = "awarded"
-                    e.update(awarded=1, played_home=hg, played_away=ag)
-            else:
-                d["table_supports"] = "neither"
-                key = (str(d["season_id"]), e["home_id"], e["away_id"], f"{e['home_goals']}-{e['away_goals']}")
-                x = external.get(key)
-                if x:
-                    d["external_supports"], d["external_evidence"] = x["supports"], x["evidence"]
-                    if x["supports"] == "es":
-                        e.update(home_id=alt["home_id"], away_id=alt["away_id"], home_goals=hg, away_goals=ag,
-                                 _score_from="es")
-        for k in set(external) - seen_keys:
-            print("WARNING: external_checks.yaml entry matches no en/es discrepancy:", k)
-        print("arbitration:", Counter((d["kind"], d["table_supports"]) for d in discrepancies))
+                d["kind"] = "awarded"
+                e.update(awarded=1, played_home=hg, played_away=ag)
+        print("arbitration:", Counter((d["kind"], d["table_supports"], d.get("external_supports", ""), d.get("published", ""))
+                                      for d in discrepancies))
+    for k in (set(external) | set(fixes)) - seen_keys:
+        print("WARNING: external_checks.yaml entry matches nothing:", k)
 
     # validation: each standings table vs the matches in the same page + section
     by_sec = defaultdict(list)

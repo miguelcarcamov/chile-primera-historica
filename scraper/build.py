@@ -52,6 +52,13 @@ def tournament_of(title: str, section: str) -> str:
     return "Campeonato"
 
 
+CUP_PAGE = re.compile(r"^\d{4}(?:[–-]\d{2})? Copa ")
+
+
+def cup_name(title: str) -> str:
+    return re.sub(r"^\d{4}(?:[–-]\d{2})?\s*", "", title)       # "2019 Copa Chile" -> "Copa Chile"
+
+
 def season_meta(title: str) -> dict:
     m = re.match(r"^(\d{4})(?:[–-](\d{2,4}))?", title)
     y = int(m.group(1))
@@ -185,7 +192,8 @@ def main():
         meta = season_meta(p["title"])
         sid, year = meta["season_id"], meta["year"]
         tours = set()
-        for r in res.standings:
+        is_cup = bool(CUP_PAGE.match(p["title"]))
+        for r in ([] if is_cup else res.standings):
             d = r.__dict__.copy()
             tour = tournament_of(p["title"], r.section)
             tours.add(tour)
@@ -196,17 +204,21 @@ def main():
             standings.append(d)
         for m in res.matches:
             d = m.__dict__.copy()
-            tour = tournament_of(p["title"], m.section)
+            d["_goals"] = d.pop("goals") if is_cup and d.get("goals") else None
+            if not is_cup:
+                d.pop("goals", None)
+            tour = cup_name(p["title"]) if is_cup else tournament_of(p["title"], m.section)
             tours.add(tour)
             order += 1
-            d.update(meta, page=p["title"], tournament=tour, phase=classify_phase(m.section), _order=order,
+            d.update(meta, page=p["title"], tournament=tour, phase="cup" if is_cup else classify_phase(m.section),
+                     _order=order,
                      home_id=reg.team_id(m.home_link, m.home_label, year),
                      away_id=reg.team_id(m.away_link, m.away_label, year))
             matches.append(d)
         issues += [{"page": p["title"], "issue": i} for i in res.issues]
         issues += [{"page": p["title"], "issue": f"unresolved transclusion: {t}"}
                    for t in res.transclusions if (t.lstrip(":") if t.startswith(":") else "Template:" + t) not in templates]
-        if not res.standings:
+        if not res.standings and not is_cup:
             issues.append({"page": p["title"], "issue": "no standings table parsed"})
         if not res.matches:
             issues.append({"page": p["title"], "issue": "no matches parsed"})

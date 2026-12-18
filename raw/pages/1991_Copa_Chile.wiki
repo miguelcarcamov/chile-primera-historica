@@ -1,0 +1,678 @@
+{{ infobox football tournament season
+| title = [[Copa Chile]]
+| year = 1991
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 36
+| defending_champions = 
+| winners = [[Club Deportivo Universidad Católica|Universidad Católica]]
+| second = [[Cobreloa]]
+| matches =
+| goals =
+| scoring_leader =[[Gustavo De Luca]] ([[O'Higgins F.C.|O'Higgins]]) 12 goals
+| award =
+| prev_season = [[1990 Copa Apertura|1990]]
+| next_season = [[1992 Copa Chile|1992]]
+}}
+
+The '''1991 Copa Chile-Digeder''' was the 21st edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on March 2, 1991, and concluded on November 13, 1991. [[Club Deportivo Universidad Católica|Universidad Católica]] won the competition for their third time, beating [[Cobreloa]] 1–0 on the final. 
+The points system used in the first round of the tournament was; 2 points for the winner; and, in case of a tie, each team took 1 point.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 2 March 1991<br />21 April 1991
+|-
+| Round of 16 || 4–11 September 1991
+|-
+| Quarterfinals || 3–16 October 1991
+|-
+| Semi-finals || 23 October 1991<br />6 November 1991
+|-
+| Final || 13 November 1991
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the second round
+|}
+
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Antofagasta|DANT]]!!width="50"|[[Deportes Arica|DARI]]!!width="50"|[[Cobresal|CSAL]]!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|[[Regional Atacama|RATA]]
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|1&ndash;1
+|0&ndash;0
+|1&ndash;0
+|0&ndash;1
+|-
+![[Deportes Arica|D. Arica]]
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|2&ndash;1
+|0&ndash;3
+|1&ndash;1
+|-
+![[Cobresal]]
+|1&ndash;0
+|4&ndash;0
+|bgcolor="#CCCCCC"| 
+|4&ndash;1
+|1&ndash;1
+|1&ndash;1
+|-
+![[Cobreloa]]
+|1&ndash;0
+|7&ndash;0
+|5&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|4&ndash;2
+|-
+![[Deportes Iquique|D. Iquique]]
+|0&ndash;1
+|3&ndash;1
+|0&ndash;3
+|1&ndash;3
+|bgcolor="#CCCCCC"| 
+|3&ndash;4
+|-
+![[Regional Atacama|R. Atacama]]
+|1&ndash;5
+|0&ndash;1
+|1&ndash;2
+|0&ndash;1
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Cobreloa]]
+| 15
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Cobresal]]
+| 13
+|- bgcolor=#ccffcc
+! 3
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 11
+|-
+! 4
+|style="text-align: left;"| [[Deportes Arica]]
+| 8
+|-
+! 5
+|style="text-align: left;"| [[Deportes Iquique]]
+| 7
+|-
+! 6
+|style="text-align: left;"| [[Regional Atacama]]
+| 6
+|}
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Everton de Viña del Mar|EVER]]!!width="50"|[[Coquimbo Unido|COQU]]!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|[[Santiago Wanderers|SWAN]]!!width="50"|[[Unión La Calera|ULCA]]!!width="50"|[[Deportes Ovalle|DOVA]]
+|-
+![[Everton de Viña del Mar|Everton]]
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|3&ndash;1
+|3&ndash;2
+|0&ndash;0
+|1&ndash;1
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|0&ndash;0
+|1&ndash;3
+|2&ndash;1
+|-
+![[Deportes La Serena|D. La Serena]]
+|2&ndash;2
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|3&ndash;1
+|4&ndash;0
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|3&ndash;1
+|0&ndash;0
+|2&ndash;0
+|bgcolor="#CCCCCC"| 
+|5&ndash;1
+|1&ndash;0
+|-
+![[Unión La Calera|U. La Calera]]
+|2&ndash;3
+|2&ndash;1
+|1&ndash;2
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|-
+![[Deportes Ovalle|D. Ovalle]]
+|2&ndash;1
+|0&ndash;0
+|0&ndash;4
+|1&ndash;1
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes La Serena]]
+| 13
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 11 (+5)
+|- bgcolor=#ccffcc
+! 3
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 11 (+2)
+|-
+! 4
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 11 (+1)
+|-
+! 5
+|style="text-align: left;"| [[Unión La Calera]]
+| 7
+|- 
+! 6
+|style="text-align: left;"| [[Deportes Ovalle]]
+| 6
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Unión Española|UESP]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|[[:es:Soinca Bata|SOIN]]!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Unión San Felipe|USFE]]!!width="50"|[[Trasandino de Los Andes|CAND]]
+|-
+![[Unión Española|U. Española]]
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|1&ndash;1
+|1&ndash;0
+|8&ndash;2
+|4&ndash;2
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|3&ndash;2
+|4&ndash;0
+|4&ndash;1
+|-
+![[:es:Soinca Bata|Soinca Bata]]
+|1&ndash;0
+|0&ndash;2
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|3&ndash;0
+|2&ndash;1
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|0&ndash;1
+|0&ndash;3
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|1&ndash;1
+|-
+![[Unión San Felipe|U. San Felipe]]
+|3&ndash;1
+|1&ndash;4
+|4&ndash;1
+|1&ndash;3
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|-
+![[Trasandino de Los Andes|Cobreandino]]
+|0&ndash;2
+|1&ndash;2
+|0&ndash;2
+|0&ndash;0
+|0&ndash;2
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 17
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Unión Española]]
+| 13
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[:es:Soinca Bata|Soinca Bata]]
+| 12
+|-
+! 4
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 8
+|-
+! 5
+|style="text-align: left;"| [[Unión San Felipe]]
+| 8
+|-
+! 6
+|style="text-align: left;"| [[Trasandino de Los Andes|Cobreandino]]
+| 2
+|}
+|}
+
+===Group 4===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Deportes Magallanes|MAGA]]!!width="50"|[[O'Higgins F.C.|OHIG]]!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|[[Rangers de Talca|RANG]]
+|-
+![[C.D. Palestino|Palestino]]
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|3&ndash;1
+|2&ndash;3
+|2&ndash;1
+|1&ndash;0
+|-
+![[Colo-Colo]]
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|2&ndash;0
+|5&ndash;0
+|5&ndash;1
+|-
+![[Deportes Magallanes|Magallanes]]
+|1&ndash;2
+|1&ndash;3
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|1&ndash;0
+|0&ndash;3
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|3&ndash;4
+|1&ndash;1
+|3&ndash;0
+|bgcolor="#CCCCCC"| 
+|5&ndash;3
+|2&ndash;0
+|-
+![[Audax Italiano|Audax I.]]
+|2&ndash;3
+|2&ndash;0
+|2&ndash;0
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;3
+|-
+![[Rangers de Talca|Rangers]]
+|0&ndash;3
+|1&ndash;2
+|3&ndash;0
+|2&ndash;3
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc" 
+! 1
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 16
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Colo-Colo]]
+| 13 (+10)
+|- bgcolor=#ccffcc
+! 3
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 13 (+6)
+|-
+! 4
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 8
+|-
+! 5
+|style="text-align: left;"| [[Audax Italiano]]
+| 5
+|-
+! 6
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 5
+|}
+|}
+
+===Group 5===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Colchagua|DCOL]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]!!width="50"|[[Ñublense|ÑUBL]]!!width="50"|[[Fernández Vial|FVIA]]!!width="50"|[[Lota Schwager|LSCH]]!!width="50"|[[Iberia Los Angeles|IBER]]
+|-
+![[Deportes Colchagua|D. Colchagua]]
+|bgcolor="#CCCCCC"| 
+|0&ndash;2
+|0&ndash;0
+|1&ndash;0
+|3&ndash;1
+|1&ndash;2
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|3&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;0
+|2&ndash;1
+|2&ndash;1
+|5&ndash;0
+|-
+![[Ñublense]]
+|2&ndash;0
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|0&ndash;0
+|2&ndash;2
+|0&ndash;0
+|-
+![[Fernández Vial]]
+|3&ndash;0
+|1&ndash;3
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|1&ndash;2
+|-
+![[Lota Schwager|Lota S.]]
+|2&ndash;2
+|2&ndash;2
+|1&ndash;2
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|5&ndash;1
+|-
+![[Iberia Los Angeles|Iberia]]
+|1&ndash;1
+|1&ndash;0
+|1&ndash;3
+|1&ndash;1
+|3&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 15
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Ñublense]]
+| 13
+|- 
+! 3
+|style="text-align: left;"| [[Iberia Los Angeles|Iberia]]
+| 11
+|-
+! 4
+|style="text-align: left;"| [[Fernández Vial]]
+| 9
+|-
+! 5
+|style="text-align: left;"| [[Deportes Colchagua]]
+| 8
+|-
+! 6
+|style="text-align: left;"| [[Lota Schwager]]
+| 5
+|}
+|}
+
+===Group 6===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Linares|DLIN]]!!width="50"|[[CD Huachipato|HUAC]]!!width="50"|LOZA!!width="50"|[[Deportes Temuco|DTEM]]!!width="50"|[[Provincial Osorno|POSO]]!!width="50"|[[Deportes Puerto Montt|DPMO]]
+|-
+![[Deportes Linares|D. Linares]]
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|2&ndash;0
+|0&ndash;0
+|1&ndash;1
+|3&ndash;0
+|-
+![[CD Huachipato|Huachipato]]
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|3&ndash;2
+|1&ndash;0
+|0&ndash;1
+|-
+!Lozapenco
+|3&ndash;0
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|0&ndash;2
+|1&ndash;0
+|-
+![[Deportes Temuco|D. Temuco]]
+|2&ndash;0
+|3&ndash;1
+|6&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|2&ndash;1
+|-
+![[Provincial Osorno|P. Osorno]]
+|6&ndash;2
+|2&ndash;0
+|0&ndash;1
+|2&ndash;3
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|-
+![[Deportes Puerto Montt|D. Puerto Montt]]
+|3&ndash;1
+|3&ndash;0
+|2&ndash;1
+|1&ndash;0
+|4&ndash;2
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Deportes Temuco]]
+| 14
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Deportes Puerto Montt]]
+| 12
+|-
+! 3
+|style="text-align: left;"| [[Provincial Osorno]]
+| 10
+|-
+! 4
+|style="text-align: left;"| [[CD Huachipato|Huachipato]]
+| 9
+|-
+! 5
+|style="text-align: left;"| Lozapenco
+| 8
+|-
+! 6
+|style="text-align: left;"| [[Deportes Linares]]
+| 7
+|}
+|}
+
+==Round of 16==
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Cobresal]]||3–3 (5-6[[Penalty shootout (association football)|p]])|'''[[Cobreloa]]'''||1–2|2–1}}
+{{TwoLegResult|[[Deportes Antofagasta]]||0–2|'''[[C.D. Palestino|Palestino]]'''||0–0|0–2}}
+{{TwoLegResult|[[Deportes La Serena]]||1–1 (3-4[[Penalty shootout (association football)|p]])|'''[[Coquimbo Unido]]'''||1–0|0–1}}
+{{TwoLegResult|[[Santiago Wanderers]]||1–5|'''[[Colo-Colo]]'''||1–1|0–4}}
+{{TwoLegResult|'''[[Unión Española]]'''||4–0|[[Deportes Temuco]]||3–0|1–0}}
+{{TwoLegResult|[[:es:Soinca Bata|Soinca Bata]]||2–6|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||2–2|0–4}}
+{{TwoLegResult|[[Ñublense]]||1–3|'''[[O'Higgins F.C.|O'Higgins]]'''||0–3|1–0}}
+{{TwoLegResult|[[Deportes Puerto Montt]]||2–3|'''[[Deportes Concepción (Chile)|Deportes Concepción]]'''||1–2|1–1}}
+|}
+
+==Quarterfinals==
+
+{{TwoLegStart}}
+{{TwoLegResult|'''[[Cobreloa]]'''||4–3|[[Coquimbo Unido]]||3–0|1–3}}
+{{TwoLegResult|[[Unión Española]]||1–1 ([[away goals rule|a]])|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||1–1|0–0}}
+{{TwoLegResult|'''[[O'Higgins F.C.|O'Higgins]]'''||3–3 ([[away goals rule|a]])|[[Deportes Concepción (Chile)|Deportes Concepción]]||1–1|2–2}}
+{{TwoLegResult|'''[[C.D. Palestino|Palestino]]'''||5–1|[[Colo-Colo]]||5–1|0–0}}
+|}
+
+==Semifinals==
+{{football box
+|date=October 23, 1991
+|team1=[[O'Higgins F.C.|O'Higgins]]
+|score= 2 &ndash; 1
+|report=
+|team2=[[Cobreloa]]
+|goals1=[[Gustavo De Luca|De Luca]] {{goal|11}}<br />[[Ronald Pablo Baroni|Baroni]] {{goal|78}}
+|goals2={{goal|44|pen.}} [[Marco Antonio Figueroa|Figueroa]] 
+|stadium=[[Estadio El Teniente]], [[Rancagua]]
+|attendance=4,165
+|referee=S. Imperatore}}
+----
+{{football box
+|date=October 24, 1991
+|team1=[[C.D. Palestino|Palestino]]
+|score= 1 &ndash; 1
+|report=
+|team2=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1=[[Juan Alvariño|Alvariño]] {{goal|25|pen.}}
+|goals2={{goal|12}} [[Gerardo Reinoso|Reinoso]] 
+|stadium=[[Estadio Santa Laura]], [[Santiago, Chile|Santiago]]
+|attendance=2,029
+|referee=C. Robles}}
+----
+{{football box
+|date=October 30, 1991
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 1 &ndash; 1
+|report=
+|team2=[[C.D. Palestino|Palestino]]
+|goals1= [[Gerardo Reinoso|Reinoso]] {{goal|75}}
+|goals2={{goal|71}} Soto 
+|stadium=[[Estadio San Carlos de Apoquindo]], [[Santiago, Chile|Santiago]]
+|attendance=4,025
+|referee=I. Guerrero
+|penalties1 = [[Jorge Contreras|Contreras]]  {{pengoal}} <br /> [[Nelson Parraguez|Parraguez]] {{pengoal}} <br />[[José del Solar|Del Solar]] {{pengoal}} <br /> [[Fabián Estay|Estay]] {{pengoal}}
+|penaltyscore = 4 &ndash; 3
+|penalties2 = {{pengoal}} [[Juan Alvariño|Alvariño]]<br /> {{penmiss}} Lacroix<br /> {{pengoal}} Soto<br /> {{pengoal}} Jélvez<br /> {{penmiss}} [[Víctor Hugo Castañeda|Castañeda]]
+}}
+----
+{{football box
+|date=November 6, 1991
+|team1=[[Cobreloa]]
+|score= 5 &ndash; 1
+|report=
+|team2=[[O'Higgins F.C.|O'Higgins]]
+|goals1= Bustos {{goal|8}}<br />[[Marco Antonio Figueroa|Figueroa]] {{goal|25}}, {{goal|77}}<br />Meléndez {{goal|31|o.g.}}<br />Pino {{goal|78|pen.}}
+|goals2={{goal|29}} [[Ronald Pablo Baroni|Baroni]] 
+|stadium=[[Estadio Municipal de Calama]], [[Calama, Chile|Calama]]
+|attendance=2,279
+|referee=V. Ojeda}}
+
+==Final==
+{{football box
+|date=November 13, 1991
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 1 &ndash; 0
+|report=
+|team2=[[Cobreloa]]
+|goals1=[[José Alberto Percudani|Percudani]] {{goal|28}}
+|goals2= 
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=8,830
+|referee=E. Marín}}
+
+==Top goalscorer==
+*[[Gustavo De Luca]] ([[O'Higgins F.C.|O'Higgins]]) 12 goals
+
+==See also==
+* [[1991 Primera División de Chile|1991 Campeonato Nacional]]
+* [[Chilean Primera División B|Primera B]]
+
+==References==
+*Revista Minuto 90, (Santiago, Chile) March–November 1991 (scores & information)
+*[https://www.rsssf.org/tablesc/chile91.html RSSSF]
+
+{{Copa Chile}}
+
+[[Category:1991 in Chilean football|Copa Chile]]
+[[Category:1991 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1991]]

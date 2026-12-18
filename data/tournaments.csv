@@ -25,10 +25,15 @@ tournament_id,season_id,name,source_id
 1956-campeonato,1956,Campeonato,1956-campeonato-nacional-primera-division
 1957-campeonato,1957,Campeonato,1957-campeonato-nacional-primera-division
 1958-campeonato,1958,Campeonato,1958-campeonato-nacional-primera-division
+1958-copa-chile,1958,Copa Chile,1958-copa-chile
 1959-campeonato,1959,Campeonato,1959-campeonato-nacional-primera-division
+1959-copa-chile,1959,Copa Chile,1959-copa-chile
 1960-campeonato,1960,Campeonato,1960-campeonato-nacional-primera-division
+1960-copa-preparacion,1960,Copa Preparación,1960-copa-preparacion
 1961-campeonato,1961,Campeonato,1961-campeonato-nacional-primera-division
+1961-copa-chile-green-cross,1961,Copa Chile Green Cross,1961-copa-chile-green-cross
 1962-campeonato,1962,Campeonato,1962-campeonato-nacional-primera-division
+1962-copa-preparacion,1962,Copa Preparación,1962-copa-preparacion
 1963-campeonato,1963,Campeonato,1963-campeonato-nacional-primera-division
 1964-campeonato,1964,Campeonato,1964-campeonato-nacional-primera-division
 1965-campeonato,1965,Campeonato,1965-campeonato-nacional-primera-division
@@ -47,34 +52,59 @@ tournament_id,season_id,name,source_id
 1972-campeonato,1972,Campeonato,1972-campeonato-nacional-primera-division
 1973-campeonato,1973,Campeonato,1973-campeonato-nacional-primera-division
 1974-campeonato,1974,Campeonato,1974-campeonato-nacional-primera-division
+1974-copa-chile,1974,Copa Chile,1974-copa-chile
 1975-campeonato,1975,Campeonato,1975-campeonato-nacional-primera-division
+1975-copa-chile,1975,Copa Chile,1975-copa-chile
 1976-campeonato,1976,Campeonato,1976-campeonato-nacional-primera-division
 1977-campeonato,1977,Campeonato,1977-campeonato-nacional-primera-division
+1977-copa-chile,1977,Copa Chile,1977-copa-chile
 1978-campeonato,1978,Campeonato,1978-campeonato-nacional-primera-division
 1979-campeonato,1979,Campeonato,1979-campeonato-nacional-primera-division
+1979-copa-polla-gol,1979,Copa Polla Gol,1979-copa-polla-gol
 1980-campeonato,1980,Campeonato,1980-campeonato-nacional-primera-division
+1980-copa-polla-gol,1980,Copa Polla Gol,1980-copa-polla-gol
 1981-campeonato,1981,Campeonato,1981-campeonato-nacional-primera-division
+1981-copa-polla-gol,1981,Copa Polla Gol,1981-copa-polla-gol
 1982-campeonato,1982,Campeonato,1982-campeonato-nacional-primera-division
+1982-copa-polla-gol,1982,Copa Polla Gol,1982-copa-polla-gol
 1983-campeonato,1983,Campeonato,1983-campeonato-nacional-primera-division
+1983-copa-polla-gol,1983,Copa Polla Gol,1983-copa-polla-gol
+1983-copa-republica,1983,Copa República,1983-copa-republica
 1984-campeonato,1984,Campeonato,1984-campeonato-nacional-primera-division
+1984-copa-polla-gol,1984,Copa Polla Gol,1984-copa-polla-gol
 1985-campeonato,1985,Campeonato,1985-campeonato-nacional-primera-division
+1985-copa-polla-gol,1985,Copa Polla Gol,1985-copa-polla-gol
 1986-campeonato,1986,Campeonato,1986-campeonato-nacional-primera-division
+1986-copa-polla-lan-chile,1986,Copa Polla Lan Chile,1986-copa-polla-lan-chile
 1987-campeonato,1987,Campeonato,1987-campeonato-nacional-primera-division
+1987-copa-lan-chile,1987,Copa Lan Chile,1987-copa-lan-chile
 1988-campeonato,1988,Campeonato,1988-campeonato-nacional-primera-division
+1988-copa-digeder,1988,Copa Digeder,1988-copa-digeder
 1989-campeonato,1989,Campeonato,1989-campeonato-nacional-primera-division
+1989-copa-digeder,1989,Copa Digeder,1989-copa-digeder
+1989-copa-invierno,1989,Copa Invierno,1989-copa-invierno
 1990-campeonato,1990,Campeonato,1990-campeonato-nacional-primera-division
+1990-copa-apertura,1990,Copa Apertura,1990-copa-apertura
 1991-campeonato,1991,Campeonato,1991-campeonato-nacional-primera-division
+1991-copa-chile,1991,Copa Chile,1991-copa-chile
 1992-campeonato,1992,Campeonato,1992-campeonato-nacional-primera-division
+1992-copa-chile,1992,Copa Chile,1992-copa-chile
 1993-campeonato,1993,Campeonato,1993-campeonato-nacional-primera-division
+1993-copa-chile,1993,Copa Chile,1993-copa-chile
 1994-campeonato,1994,Campeonato,1994-campeonato-nacional-primera-division
+1994-copa-chile,1994,Copa Chile,1994-copa-chile
 1995-campeonato,1995,Campeonato,1995-campeonato-nacional-primera-division
+1995-copa-chile,1995,Copa Chile,1995-copa-chile
 1996-campeonato,1996,Campeonato,1996-campeonato-nacional-primera-division
+1996-copa-chile,1996,Copa Chile,1996-copa-chile
 1997-apertura,1997,Apertura,1997-campeonato-nacional-primera-division
 1997-campeonato,1997,Campeonato,1997-campeonato-nacional-primera-division
 1997-clausura,1997,Clausura,1997-campeonato-nacional-primera-division
 1998-campeonato,1998,Campeonato,1998-campeonato-nacional-primera-division
+1998-copa-apertura,1998,Copa Apertura,1998-copa-apertura
 1999-campeonato,1999,Campeonato,1999-campeonato-nacional-primera-division
 2000-campeonato,2000,Campeonato,2000-campeonato-nacional-primera-division
+2000-copa-apertura,2000,Copa Apertura,2000-copa-apertura
 2001-campeonato,2001,Campeonato,2001-campeonato-nacional-primera-division
 2002-apertura,2002,Apertura,2002-campeonato-nacional-primera-division
 2002-campeonato,2002,Campeonato,2002-campeonato-nacional-primera-division
@@ -93,36 +123,54 @@ tournament_id,season_id,name,source_id
 2008-apertura,2008,Apertura,2008-torneo-apertura
 2008-campeonato,2008,Campeonato,2008-campeonato-nacional-primera-division
 2008-clausura,2008,Clausura,2008-torneo-clausura
+2008-09-copa-chile,2008-09,Copa Chile,200809-copa-chile
 2009-apertura,2009,Apertura,2009-campeonato-nacional-primera-division
 2009-clausura,2009,Clausura,2009-campeonato-nacional-primera-division
+2009-copa-chile,2009,Copa Chile,2009-copa-chile
 2010-campeonato,2010,Campeonato,2010-primera-division-of-chile
+2010-copa-chile-bicentenario,2010,Copa Chile Bicentenario,2010-copa-chile-bicentenario
 2011-apertura,2011,Apertura,2011-campeonato-nacional-primera-division
 2011-campeonato,2011,Campeonato,2011-campeonato-nacional-primera-division
 2011-clausura,2011,Clausura,2011-campeonato-nacional-primera-division
+2011-copa-chile,2011,Copa Chile,2011-copa-chile
 2012-apertura,2012,Apertura,2012-campeonato-nacional-primera-division
 2012-campeonato,2012,Campeonato,2012-campeonato-nacional-primera-division
 2012-clausura,2012,Clausura,2012-campeonato-nacional-primera-division
+2012-13-copa-chile,2012-13,Copa Chile,201213-copa-chile
 2013-campeonato,2013,Campeonato,2013-campeonato-nacional-primera-division
 2013-transicion,2013,Transición,2013-campeonato-nacional-primera-division
 2013-14-apertura,2013-14,Apertura,201314-campeonato-nacional-primera-division
 2013-14-campeonato,2013-14,Campeonato,201314-campeonato-nacional-primera-division
 2013-14-clausura,2013-14,Clausura,201314-campeonato-nacional-primera-division
+2013-14-copa-chile,2013-14,Copa Chile,201314-copa-chile
 2014-15-apertura,2014-15,Apertura,201415-campeonato-nacional-primera-division
 2014-15-campeonato,2014-15,Campeonato,201415-campeonato-nacional-primera-division
 2014-15-clausura,2014-15,Clausura,201415-campeonato-nacional-primera-division
+2014-15-copa-chile,2014-15,Copa Chile,201415-copa-chile
+2015-copa-chile,2015,Copa Chile,2015-copa-chile
 2015-16-apertura,2015-16,Apertura,201516-campeonato-nacional-primera-division
 2015-16-campeonato,2015-16,Campeonato,201516-campeonato-nacional-primera-division
 2015-16-clausura,2015-16,Clausura,201516-campeonato-nacional-primera-division
+2016-copa-chile,2016,Copa Chile,2016-copa-chile
 2016-17-apertura,2016-17,Apertura,201617-campeonato-nacional-primera-division
 2016-17-campeonato,2016-17,Campeonato,201617-campeonato-nacional-primera-division
 2016-17-clausura,2016-17,Clausura,201617-campeonato-nacional-primera-division
 2017-campeonato,2017,Campeonato,2017-campeonato-nacional-primera-division
+2017-copa-chile,2017,Copa Chile,2017-copa-chile
 2018-campeonato,2018,Campeonato,2018-campeonato-nacional-primera-division
+2018-copa-chile,2018,Copa Chile,2018-copa-chile
 2019-campeonato,2019,Campeonato,2019-campeonato-nacional-primera-division
+2019-copa-chile,2019,Copa Chile,2019-copa-chile
 2020-campeonato,2020,Campeonato,2020-campeonato-nacional-primera-division
 2021-campeonato,2021,Campeonato,2021-campeonato-nacional-primera-division
+2021-copa-chile,2021,Copa Chile,2021-copa-chile
 2022-campeonato,2022,Campeonato,2022-campeonato-nacional-primera-division
+2022-copa-chile,2022,Copa Chile,2022-copa-chile
 2023-campeonato,2023,Campeonato,2023-campeonato-nacional-primera-division
+2023-copa-chile,2023,Copa Chile,2023-copa-chile
 2024-campeonato,2024,Campeonato,2024-campeonato-nacional-primera-division
+2024-copa-chile,2024,Copa Chile,2024-copa-chile
 2025-campeonato,2025,Campeonato,2025-liga-de-primera
+2025-copa-chile,2025,Copa Chile,2025-copa-chile
 2026-campeonato,2026,Campeonato,2026-liga-de-primera
+2026-copa-chile,2026,Copa Chile,2026-copa-chile

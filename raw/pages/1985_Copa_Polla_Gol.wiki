@@ -1,0 +1,756 @@
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Polla Gol]]
+| year = 1985
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = 
+| second = 
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1984 Copa Polla Gol|1984]]
+| next_season = [[1986 Copa Polla Lan Chile|1986]]
+}}
+
+The '''1985 Copa Polla Gol''' was the 15th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on January 26, 1985, and concluded on May 8, 1985. [[Chilean Primera División|First]] and [[Chilean Primera División B|second]] level teams took part in the tournament. [[Colo-Colo]] won the competition for their fifth time, beating Palestino 1–0 in the final.<ref>{{Cite web|url=http://historiadecolocolo.com/1985-copa.html|title = Historia de Colo-Colo - Copa Chile 1985 - Estadísticas}}</ref>  The points system used in the first round of the tournament was; 2 points for the winner but, if the winner team scores 4 or more goals, they won 3 points; in case of a tie, every team took 1 point but, no points for each team if the score were 0–0. The winners of each group, plus the second place of group 3, and the two best second places of the others groups, advanced to the quarterfinals.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 26 January 1985<br />21 April 1985
+|-
+| Quarterfinals || 27–28 April 1985
+|-
+| Semifinals || 5 May 1985
+|-
+| Final|| 8 May 1985
+|}
+
+==Group Round==
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Arica|DAR]]!!width="50"|[[Deportes Iquique|DIQ]]!!width="50"|[[Cobreloa|CLO]]!!width="50"|[[Deportes Antofagasta|DAN]]!!width="50"|[[Cobresal|CSA]]!!width="50"|[[Regional Atacama|RAT]]!!width="50"|[[Coquimbo Unido|COQ]]!!width="50"|[[Deportes La Serena|DLS]]
+|-
+![[Deportes Arica|D. Arica]]
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|1&ndash;0
+|3&ndash;1
+|1&ndash;1
+|1&ndash;0
+|1&ndash;1
+|1&ndash;0
+|-
+![[Deportes Iquique|D. Iquique]]
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|2&ndash;0
+|0&ndash;2
+|0&ndash;0
+|1&ndash;0
+|1&ndash;3
+|-
+![[Cobreloa]]
+|4&ndash;0
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|1&ndash;0
+|2&ndash;2
+|1&ndash;0
+|1&ndash;0
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|2&ndash;1
+|0&ndash;0
+|0&ndash;2
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|0&ndash;3
+|0&ndash;2
+|2&ndash;0
+|-
+![[Cobresal]]
+|3&ndash;0
+|4&ndash;0
+|0&ndash;3
+|4&ndash;2
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|1&ndash;0
+|3&ndash;0
+|-
+![[Regional Atacama|R. Atacama]]
+|4&ndash;1
+|2&ndash;0
+|0&ndash;0
+|1&ndash;0
+|0&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|6&ndash;1
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|0&ndash;0
+|2&ndash;2
+|2&ndash;3
+|2&ndash;0
+|1&ndash;1
+|2&ndash;2
+|bgcolor="#CCCCCC"| 
+|0&ndash;0
+|-
+![[Deportes La Serena|D. La Serena]]
+|2&ndash;0
+|0&ndash;1
+|1&ndash;1
+|0&ndash;4
+|1&ndash;1
+|2&ndash;0
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Cobreloa]]
+| 22
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Cobresal]]
+| 21
+|- 
+! 3
+|style="text-align: left;"| [[Regional Atacama]]
+| 16
+|-
+! 4
+|style="text-align: left;"| [[Deportes Arica]]
+| 11
+|-
+! 5
+|style="text-align: left;"| [[Deportes Iquique]]
+| 10
+|-
+! 6
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 9 (-4)
+|-
+! 7
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 9 (-9)
+|-
+! 8
+|style="text-align: left;"| [[Deportes La Serena]]
+| 9 (-11)
+|}
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Ovalle|DOV]]!!width="50"|[[San Luis de Quillota|SLU]]!!width="50"|[[Unión La Calera|ULC]]!!width="50"|[[Unión San Felipe|USF]]!!width="50"|[[Trasandino de Los Andes|TRA]]!!width="50"|[[Quintero Unido|QUI]]!!width="50"|[[Everton de Viña del Mar|EVE]]!!width="50"|[[Santiago Wanderers|SWA]]
+|-
+![[Deportes Ovalle|D. Ovalle]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|1&ndash;0
+|1&ndash;2
+|0&ndash;2
+|1&ndash;0
+|0&ndash;1
+|4&ndash;1
+|-
+![[San Luis de Quillota|San Luis]]
+|0&ndash;1
+|bgcolor="#CCCCCC"| 
+|0&ndash;0
+|2&ndash;2
+|5&ndash;0
+|4&ndash;1
+|0&ndash;1
+|2&ndash;0
+|-
+![[Unión La Calera|U. La Calera]]
+|1&ndash;2
+|2&ndash;3
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|1&ndash;1
+|1&ndash;1
+|3&ndash;0
+|1&ndash;1
+|-
+![[Unión San Felipe|U. San Felipe]]
+|0&ndash;0
+|1&ndash;0
+|0&ndash;4
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|0&ndash;1
+|3&ndash;0
+|0&ndash;2
+|-
+![[Trasandino de Los Andes|Trasandino]]
+|2&ndash;0
+|2&ndash;1
+|5&ndash;4
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|0&ndash;0
+|1&ndash;0
+|-
+![[Quintero Unido|Quintero U.]]
+|1&ndash;1
+|1&ndash;2
+|2&ndash;1
+|2&ndash;2
+|2&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;2
+|0&ndash;2
+|-
+![[Everton de Viña del Mar|Everton]]
+|1&ndash;1
+|2&ndash;1
+|0&ndash;3
+|1&ndash;1
+|4&ndash;0
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|2&ndash;2
+|1&ndash;1
+|2&ndash;0
+|1&ndash;0
+|2&ndash;2
+|0&ndash;1
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes Ovalle]]
+| 16 (+2)
+|- 
+! 2
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 16 (-1)
+|-
+! 3
+|style="text-align: left;"| [[Trasandino de Los Andes|Trasandino]]
+| 16 (-5)
+|-
+! 4
+|style="text-align: left;"| [[San Luis de Quillota|San Luis]]
+| 15
+|-
+! 5
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 14
+|-
+! 6
+|style="text-align: left;"| [[Unión San Felipe]]
+| 13
+|-
+! 7
+|style="text-align: left;"| [[Unión La Calera]]
+| 11 (+3)
+
+|-
+! 8
+|style="text-align: left;"| [[Quintero Unido]]
+| 11 (-5)
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Deportivo Universidad Católica|UCA]]!!width="50"|[[Unión Española|UES]]!!width="50"|[[Club Universidad de Chile|UCH]]!!width="50"|[[Colo-Colo|COL]]!!width="50"|PAL!!width="50"|[[Audax Italiano|AUD]]!!width="50"|[[Deportes Magallanes|MAG]]!!width="50"|[[O'Higgins F.C.|OHI]]
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|bgcolor="#CCCCCC"|
+|0&ndash;1
+|1&ndash;4
+|0&ndash;1
+|1&ndash;2
+|2&ndash;1
+|3&ndash;1
+|2&ndash;0
+|-
+![[Unión Española|U. Española]]
+|1&ndash;3
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|1&ndash;1
+|3&ndash;3
+|1&ndash;1
+|2&ndash;3
+|2&ndash;0
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|5&ndash;4
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;2
+|3&ndash;2
+|1&ndash;1
+|2&ndash;2
+|1&ndash;0
+|-
+![[Colo-Colo]]
+|1&ndash;2
+|1&ndash;0
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;0
+|2&ndash;0
+|1&ndash;1
+|4&ndash;0
+|-
+![[C.D. Palestino|Palestino]]
+|3&ndash;2
+|2&ndash;1
+|2&ndash;1
+|3&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;2
+|3&ndash;1
+|1&ndash;2
+|-
+![[Audax Italiano|Audax I.]]
+|1&ndash;0
+|1&ndash;1
+|0&ndash;1
+|2&ndash;5
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|1&ndash;0
+|-
+![[Deportes Magallanes|Magallanes]]
+|2&ndash;3
+|1&ndash;5
+|1&ndash;1
+|3&ndash;5
+|3&ndash;0
+|3&ndash;2
+|bgcolor="#CCCCCC"| 
+|3&ndash;2
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|0&ndash;1
+|0&ndash;3
+|1&ndash;0
+|0&ndash;3
+|1&ndash;6
+|4&ndash;2
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Colo-Colo]]
+| 24
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| Palestino
+| 18
+|- 
+! 3
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 17
+|-
+! 4
+|style="text-align: left;"| [[Unión Española]]
+| 16
+|-
+! 5
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 14 
+|-
+! 6
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 12
+|-
+! 7
+|style="text-align: left;"| [[Audax Italiano]]
+| 10
+|-
+! 8
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 9
+|}
+|}
+
+===Group 4===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Unión Santa Cruz|USC]]!!width="50"|[[Curicó Unido|CUR]]!!width="50"|[[Rangers de Talca|RAN]]!!width="50"|[[Deportes Linares|DLI]]!!width="50"|[[Naval de Talcahuano|NAV]]!!width="50"|[[Huachipato|HUA]]!!width="50"|[[Fernández Vial|FVI]]!!width="50"|[[Deportes Concepción (Chile)|DCO]]
+|-
+![[Unión Santa Cruz|U. Santa Cruz]]
+|bgcolor="#CCCCCC"|
+|2&ndash;2
+|0&ndash;1
+|3&ndash;1
+|1&ndash;1
+|1&ndash;2
+|2&ndash;1
+|2&ndash;0
+|-
+![[Curicó Unido|Curicó U.]]
+|3&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;2
+|3&ndash;2
+|0&ndash;1
+|3&ndash;0
+|1&ndash;1
+|1&ndash;1
+|-
+![[Rangers de Talca|Rangers]]
+|3&ndash;1
+|1&ndash;3
+|bgcolor="#CCCCCC"| 
+|8&ndash;1
+|0&ndash;1
+|1&ndash;3
+|2&ndash;3
+|3&ndash;2
+|-
+![[Deportes Linares|D. Linares]]
+|2&ndash;4
+|1&ndash;7
+|2&ndash;4
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|0&ndash;3
+|1&ndash;4
+|0&ndash;1
+|-
+![[Naval de Talcahuano|Naval]]
+|2&ndash;2
+|4&ndash;1
+|0&ndash;0
+|5&ndash;2
+|bgcolor="#CCCCCC"| 
+|0&ndash;3
+|1&ndash;1
+|1&ndash;0
+|-
+![[Huachipato]]
+|4&ndash;1
+|4&ndash;2
+|1&ndash;1
+|5&ndash;1
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|1&ndash;2
+|-
+![[Fernández Vial|F. Vial]]
+|1&ndash;1
+|2&ndash;0
+|1&ndash;0
+|2&ndash;0
+|3&ndash;0
+|2&ndash;0
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|2&ndash;0
+|0&ndash;0
+|2&ndash;1
+|1&ndash;0
+|1&ndash;1
+|1&ndash;0
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Fernández Vial]]
+| 22
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Huachipato]]
+| 19
+|- 
+! 3
+|style="text-align: left;"| [[Naval de Talcahuano|Naval]]
+| 18
+|-
+! 4
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 15 (+6)
+|-
+! 5
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 15 (+1)
+|-
+! 6
+|style="text-align: left;"| [[Curicó Unido]]
+| 14
+|-
+! 7
+|style="text-align: left;"| [[Unión Santa Cruz]]
+| 13
+|-
+! 8
+|style="text-align: left;"| [[Deportes Linares]]
+| 0
+|}
+|}
+
+===Group 5===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Lota Schwager|LOT]]!!width="50"|[[Deportes Iberia|IBE]]!!width="50"|[[Malleco Unido|MAL]]!!width="50"|[[:es:Club de Deportes Victoria|DVI]]!!width="50"|[[Deportes Temuco|GCC]]!!width="50"|[[Deportes Valdivia|DVA]]!!width="50"|[[Provincial Osorno|POS]]!!width="50"|[[Deportes Puerto Montt|DPM]]
+|-
+![[Lota Schwager|Lota S.]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|2&ndash;3
+|0&ndash;1
+|0&ndash;0
+|1&ndash;0
+|1&ndash;1
+|2&ndash;1
+|-
+![[Deportes Iberia|Iberia B.B.]]
+|2&ndash;2
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|3&ndash;1
+|3&ndash;1
+|1&ndash;1
+|2&ndash;1
+|1&ndash;1
+|-
+![[Malleco Unido|Malleco U.]]
+|1&ndash;0
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|2&ndash;1
+|1&ndash;1
+|2&ndash;1
+|2&ndash;0
+|-
+![[:es:Club de Deportes Victoria|D. Victoria]]
+|2&ndash;0
+|1&ndash;0
+|3&ndash;3
+|bgcolor="#CCCCCC"| 
+|4&ndash;0
+|2&ndash;2
+|4&ndash;1
+|2&ndash;1
+|-
+![[Deportes Temuco|Green Cross C.]]
+|2&ndash;1
+|2&ndash;4
+|3&ndash;1
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;2
+|3&ndash;0
+|0&ndash;4
+|-
+![[Deportes Valdivia|D. Valdivia]]
+|2&ndash;1
+|2&ndash;0
+|0&ndash;0
+|4&ndash;1
+|3&ndash;0
+|bgcolor="#CCCCCC"| 
+|2&ndash;2
+|1&ndash;0
+|-
+![[Provincial Osorno|P. Osorno]]
+|0&ndash;1
+|3&ndash;0
+|0&ndash;1
+|2&ndash;1
+|1&ndash;1
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|-
+![[Deportes Puerto Montt|D. Puerto Montt]]
+|1&ndash;1
+|1&ndash;0
+|3&ndash;0
+|0&ndash;0
+|4&ndash;0
+|2&ndash;0
+|3&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Malleco Unido]]
+| 20
+|-
+! 2
+|style="text-align: left;"| [[Deportes Valdivia]]
+| 17
+|- 
+! 3
+|style="text-align: left;"| [[Deportes Puerto Montt]]
+| 16 (+11)
+|-
+! 4
+|style="text-align: left;"| [[:es:Club de Deportes Victoria|Deportes Victoria]]
+| 16 (+4)
+|-
+! 5
+|style="text-align: left;"| [[Deportes Iberia|Iberia Bío-Bío]]
+| 11 <small>(-3;GF:17)</small>
+|-
+! 6
+|style="text-align: left;"| [[Lota Schwager]]
+| 11 <small>(-3;GF:13)</small>
+|-
+! 7
+|style="text-align: left;"| [[Provincial Osorno]]
+| 9 (-8)
+|-
+! 8
+|style="text-align: left;"| [[Deportes Temuco|Green Cross Cautín]]
+| 9 (-14)
+|}
+|}
+
+==Quarterfinals==
+{| class="wikitable" style="text-align: center"
+|-
+!width=220|Home team
+!width=80|Score
+!width=220|Away team
+|-
+|align=right|'''[[Huachipato]]'''
+|1–0
+|align=left|[[Malleco Unido]]
+|-
+|align=right|[[Fernández Vial]]
+|0–4
+|align=left|'''[[Deportes Ovalle]]'''
+|-
+|align=right|'''[[C.D. Palestino|Palestino]]'''
+|2–1
+|align=left|[[Cobreloa]]
+|-
+|align=right|'''[[Colo-Colo]]'''
+|3–1
+|align=left|[[Cobresal]]
+|}
+
+==Semifinals==
+{{football box
+|date=May 5, 1985
+|team1=[[C.D. Palestino|Palestino]]
+|score= 1–0
+|report=
+|team2=[[Huachipato]]
+|goals1=[[Alfredo Núñez|Núñez]] {{goal|83}}
+|goals2=
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=10,332
+|referee=M. Lira}}
+{{football box
+|date=May 5, 1985
+|team1=[[Colo-Colo]]
+|score= 4–0
+|report=
+|team2=[[Deportes Ovalle]]
+|goals1=[[Víctor Cabrera (Chilean footballer)|Cabrera]] {{goal|52}}<br />[[Leonel Herrera Rojas|Herrera]] {{goal|56|pen.}}<br />[[Jaime Vera|Vera]] {{goal|64}}<br />J. Gutierrez {{goal|79}}
+|goals2=
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=10,332
+|referee=S. Vásquez}}
+
+==Final==
+{{football box
+|date=May 8, 1985
+|team1=[[Colo-Colo]]
+|score= 1–0
+|report=
+|team2=[[C.D. Palestino|Palestino]]
+|goals1= [[Horacio Simaldone|Simaldone]] {{goal|57}}
+|goals2=
+|stadium=[[Estadio Santa Laura]], [[Santiago, Chile|Santiago]]
+|attendance=11,285
+|referee=H. Silva}}
+
+==Top goalscorer==
+* [[Alfredo Núñez]] (Palestino) 11 goals
+* Luis Martínez ([[Curicó Unido]]) 11 goals
+
+==See also==
+* [[1985 Primera División de Chile|1985 Campeonato Nacional]]
+
+==References==
+{{Reflist}}
+
+==Sources==
+*[http://solofutbol.cl/futbol%20chileno/Copa%20Chile/Torneos/Polla%20Gol%201985.htm solofutbol]
+
+{{Copa Chile}}
+
+[[Category:1985 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1985]]
+[[Category:1985 in Chilean football]]

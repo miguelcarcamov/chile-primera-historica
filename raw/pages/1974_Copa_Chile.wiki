@@ -1,0 +1,855 @@
+{{ infobox football tournament season
+| title = [[Copa Chile]]
+| year = 1974
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = 
+| second = 
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1962 Copa Preparación|1962]]
+| next_season = [[1975 Copa Chile|1975]]
+}}
+
+The '''1974 Copa Chile''' was the sixth edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on April 6, 1974, and concluded on August 25, 1974. [[Colo-Colo]] won the competition for the second time, beating [[Santiago Wanderers]] 3–0 on the final. The points system in the group round awarded 2 points for a win. In the event of a tie, 1 point was awarded to the winner and no points for the loser of a penalty shoot-out.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round || 6 April 1974<br />31 July 1974
+|-
+| Quarterfinals || 4–11 August 1974
+|-
+| Semi-finals || 15–21 August 1974
+|-
+| Final || 25 August 1974
+|}
+
+==Group Round==
+
+===Northern Group===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Antofagasta|ANT]]!!width="50"|[[Coquimbo Unido|COQ]]!!width="50"|[[Deportes La Serena|LSE]]!!width="50"|[[Deportes Ovalle|OVA]]!!width="50"|[[San Luis de Quillota|SLU]]!!width="50"|[[Unión La Calera|LCA]]!!width="50"|[[Unión San Felipe|SFE]]!!width="50"|[[Trasandino de Los Andes|TRA]]!!width="50"|[[Everton de Viña del Mar|EVE]]!!width="50"|[[Santiago Wanderers|SWA]]
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|bgcolor="#CCCCCC"|
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|2–3
+|1–0
+|2–1
+|3–0
+|1–0
+|0–0 <small>(8-7[[Penalty shootout (association football)|
+p]])</small>
+|0–1
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|1–3
+|bgcolor="#CCCCCC"|
+|0–2
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|1–1 <small>(5-3[[Penalty shootout (association football)|
+p]])</small>
+|1–0
+|1–0
+|4–4 <small>(3-2[[Penalty shootout (association football)|
+p]])</small>
+|1–1 <small>(3-5[[Penalty shootout (association football)|
+p]])</small>
+|1–3
+|-
+![[Deportes La Serena|D. La Serena]]
+|1–2
+|2–2 <small>(5-3[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|1–2
+|3–0
+|2–1
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|2–1
+|1–0
+|1–2
+|-
+![[Deportes Ovalle|D. Ovalle]]
+|3–2
+|3–0
+|0–1
+|bgcolor="#CCCCCC"|
+|2–0
+|1–2
+|0–1
+|0–0 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|4–1
+|1–0
+|-
+![[San Luis de Quillota|San Luis]]
+|2–0
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|2–5
+|2–1
+|bgcolor="#CCCCCC"|
+|6–1
+|1–2
+|0–1
+|0–2
+|3–0
+|-
+![[Unión La Calera|U. La Calera]]
+|2–2  <small>(3-5[[Penalty shootout (association football)|
+p]])</small>
+|2–1
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|0–3
+|1–2
+|bgcolor="#CCCCCC"|
+|4–3
+|0–2
+|1–0
+|1–0
+|-
+![[Unión San Felipe|U. San Felipe]]
+|1–1 <small>(5-3[[Penalty shootout (association football)|
+p]])</small>
+|7–0
+|3–4
+|2–2 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|1–0
+|3–0
+|bgcolor="#CCCCCC"|
+|5–0
+|2–1
+|1–2
+|-
+![[Trasandino de Los Andes|Trasandino]]
+|3–0
+|2–1
+|0–2
+|3–1
+|2–2 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|3–1
+|2–1
+|bgcolor="#CCCCCC"|
+|0–1
+|1–1 <small>(5-4[[Penalty shootout (association football)|
+p]])</small>
+|-
+![[Everton de Viña del Mar|Everton]]
+|3–3 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|4–0
+|2–0
+|0–1
+|2–0
+|4–2
+|1–3
+|0–1
+|bgcolor="#CCCCCC"|
+|2–0
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|3–1
+|3–1
+|2–0
+|2–1
+|4–1
+|2–0
+|1–0
+|2–1
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|-
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 23
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Deportes La Serena]]
+| 22
+|-
+! 3
+|style="text-align: left;"| [[Trasandino de Los Andes|Trasandino]]
+| 19
+|- 
+! 4
+|style="text-align: left;"| [[Unión San Felipe]]
+| 18
+|-
+! 5
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 18
+|-
+! 6
+|style="text-align: left;"| [[Deportes Ovalle]]
+| 17
+|-
+! 7
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 16
+|-
+! 8
+|style="text-align: left;"| [[Unión La Calera]]
+| 11
+|-
+! 9
+|style="text-align: left;"| [[San Luis de Quillota|San Luis]]
+| 10
+|-
+! 10
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 7
+|}
+|}
+
+===Central Group===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Deportivo Universidad Católica|UCA]]!!width="50"|[[Colo-Colo|COL]]!!width="50"|[[Club Universidad de Chile|UCH]]!!width="50"|[[Unión Española|UES]]!!width="50"|[[Santiago Morning|SMO]]!!width="50"|[[Audax Italiano|AUD]]!!width="50"|[[C.D. Palestino|PAL]]!!width="50"|[[Deportes Magallanes|MAG]]!!width="50"|[[Club Deportivo Ferroviarios|FER]]!!width="50"|[[Deportes Aviación|AVI]]!!width="50"|[[San Antonio Unido|SAU]]!!width="50"|[[O'Higgins F.C.|OHI]]
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|bgcolor="#CCCCCC"|
+|4–1
+|1–2
+|0–1
+|1–1 <small>(5-3[[Penalty shootout (association football)|
+p]])</small>
+|1–0
+|0–1
+|3–3 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|0–1
+|1–2
+|4–1
+|2–3
+|-
+![[Colo-Colo]]
+|3–1
+|bgcolor="#CCCCCC"|
+|2–1
+|2–1
+|2–2 <small>(4-5[[Penalty shootout (association football)|
+p]])</small>
+|5–2
+|0–1
+|0–1
+|3–1
+|1–0
+|5–0
+|1–2
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|4–1
+|2–1
+|bgcolor="#CCCCCC"|
+|4–2
+|5–1
+|0–0 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|2–1
+|3–1
+|2–2 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|0–3
+|1–0
+|3–1
+|-
+![[Unión Española|U. Española]]
+|0–3
+|2–2 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|1–0
+|bgcolor="#CCCCCC"|
+|1–0
+|2–1
+|1–2
+|0–0 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|1–0
+|2–0
+|2–1
+|0–0 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|-
+![[Santiago Morning|S. Morning]]
+|3–0
+|0–2
+|2–2 <small>(2-3[[Penalty shootout (association football)|
+p]])</small>
+|2–2 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|2–0
+|0–1
+|1–0
+|1–0
+|2–2 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|3–1
+|3–3 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|-
+![[Audax Italiano|Audax I.]]
+|0–2
+|0–3
+|1–2
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|0–2
+|bgcolor="#CCCCCC"|
+|1–2
+|1–3
+|0–0 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|2–1
+|1–2
+|1–2
+|-
+![[C.D. Palestino|Palestino]]
+|1–0
+|2–0
+|2–2 <small>(4-5[[Penalty shootout (association football)|
+p]])</small>
+|2–1
+|3–0
+|4–0
+|bgcolor="#CCCCCC"|
+|2–2 <small>(4-5[[Penalty shootout (association football)|
+p]])</small>
+|3–0
+|3–1
+|3–1
+|1–0
+|-
+![[Deportes Magallanes|Magallanes]]
+|2–2 <small>(4-5[[Penalty shootout (association football)|
+p]])</small>
+|1–3
+|1–2
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|0–3
+|3–3 <small>(4-5[[Penalty shootout (association football)|
+p]])</small>
+|0–1
+|bgcolor="#CCCCCC"|
+|1–0
+|2–1
+|6–2
+|1–2
+|-
+![[Club Deportivo Ferroviarios|Ferroviarios]]
+|1–4
+|0–2
+|3–4
+|1–3
+|0–2
+|1–1 <small>(5-3[[Penalty shootout (association football)|
+p]])</small>
+|1–2
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|2–1
+|1–4
+|-
+![[Deportes Aviación|Aviación]]
+|2–0
+|0–1
+|1–0
+|1–0
+|2–1
+|0–0 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|1–3
+|1–1 <small>(4-2[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|5–1
+|0–0 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|-
+![[San Antonio Unido|San Antonio U.]]
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|0–1
+|2–1
+|2–1
+|0–2
+|0–2
+|0–1
+|1–2
+|3–0
+|1–1 <small>(5-4[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|1–2
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|3–2
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|1–0
+|1–1 <small>(5-3[[Penalty shootout (association football)|
+p]])</small>
+|3–0
+|2–3
+|1–7
+|1–2
+|4–0
+|1–0
+|2–2 <small>(5-3[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|-
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 38
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Colo-Colo]]
+| 28 (+17)
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 28 (+12)
+|- 
+! 4
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 25
+|-
+! 5
+|style="text-align: left;"| [[Santiago Morning]]
+| 21
+|-
+! 6
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 20
+|-
+! 7
+|style="text-align: left;"| [[Deportes Aviación|Aviación]]
+| 20
+|-
+! 8
+|style="text-align: left;"| [[Unión Española]]
+| 18
+|-
+! 9
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 14
+|-
+! 10
+|style="text-align: left;"| [[San Antonio Unido]]
+| 8
+|-
+! 11
+|style="text-align: left;"| [[Audax Italiano]]
+| 8
+|-
+! 12
+|style="text-align: left;"| [[Club Deportivo Ferroviarios|Ferroviarios]]
+| 5
+|}
+|}
+
+===Southern Group===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Curicó Unido|CUR]]!!width="50"|[[Rangers de Talca|RAN]]!!width="50"|[[Deportes Linares|LRO]]!!width="50"|[[Independiente de Cauquenes|IND]]!!width="50"|[[Ñublense|ÑUB]]!!width="50"|[[Naval de Talcahuano|NAV]]!!width="50"|[[Huachipato|HUA]]!!width="50"|[[Deportes Concepción (Chile)|CON]]!!width="50"|[[Lota Schwager|LOT]]!!width="50"|[[Deportes Iberia|IBE]]!!width="50"|[[Malleco Unido|MAL]]!!width="50"|[[Deportes Temuco|GCT]]
+|-
+![[Curicó Unido|Curicó U.]]
+|bgcolor="#CCCCCC"|
+|0–3
+|9–0
+|2–0
+|0–2
+|3–2
+|1–0
+|1–1 <small>(6-7[[Penalty shootout (association football)|
+p]])</small>
+|1–2
+|2–1
+|3–0
+|2–0
+|-
+![[Rangers de Talca|Rangers]]
+|4–2
+|bgcolor="#CCCCCC"|
+|4–1
+|2–1
+|3–1
+|0–0 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|1–3
+|1–2
+|3–0
+|<ref name="wo2">Match not played.</ref>
+|2–2 <small>(5-4[[Penalty shootout (association football)|
+p]])</small>
+|-
+![[Deportes Linares|Lister Rossel]]
+|0–1
+|1–2
+|bgcolor="#CCCCCC"|
+|1–2
+|0–2
+|2–2 <small>(5-4[[Penalty shootout (association football)|
+p]])</small>
+|0–2
+|0–4
+|1–1 <small>(5-4[[Penalty shootout (association football)|
+p]])</small>
+|3–1
+|3–0
+|0–3
+|-
+![[Independiente de Cauquenes|Independiente C.]]
+|1–1 <small>(4-2[[Penalty shootout (association football)|
+p]])</small>
+|0–1
+|2–1
+|bgcolor="#CCCCCC"|
+|1–1 <small>(4-5[[Penalty shootout (association football)|
+p]])</small>
+|0–1
+|0–1
+|1–1 <small>(2-4[[Penalty shootout (association football)|
+p]])</small>
+|3–4
+|5–2
+|3–5
+|0–2
+|-
+![[Ñublense]]
+|5–1
+|2–1
+|1–1 <small>(5-3[[Penalty shootout (association football)|
+p]])</small>
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|0–2
+|1–2
+|2–1
+|1–2
+|3–1
+|1–1 <small>(2-4[[Penalty shootout (association football)|
+p]])</small>
+|1–3
+|-
+![[Naval de Talcahuano|Naval]]
+|3–1
+|2–2 <small>(1-4[[Penalty shootout (association football)|
+p]])</small>
+|6–3
+|4–0
+|2–1
+|bgcolor="#CCCCCC"|
+|0–0 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|0–1
+|1–0
+|2–0
+|7–0
+|2–0
+|-
+![[Huachipato]]
+|2–1
+|3–1
+|8–0
+|3–2
+|2–0
+|0–1
+|bgcolor="#CCCCCC"|
+|1–0
+|0–0 <small>(3-2[[Penalty shootout (association football)|
+p]])</small>
+|7–0
+|3–1
+|2–1
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|1–2
+|1–0
+|1–0
+|2–1
+|1–0
+|2–0
+|2–2 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|2–0
+|3–0
+|6–0
+|2–3
+|-
+![[Lota Schwager|Lota S.]]
+|4–1
+|2–0
+|3–2
+|1–0
+|4–0
+|0–1
+|0–1
+|2–1
+|bgcolor="#CCCCCC"|
+|1–0
+|2–0
+|1–0
+|-
+![[Deportes Iberia|Iberia]]
+|1–1 <small>(2-3[[Penalty shootout (association football)|
+p]])</small>
+|1–0
+|1–1 <small>(3-4[[Penalty shootout (association football)|
+p]])</small>
+|3–1
+|2–2 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|0–1
+|0–1
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|0–2
+|bgcolor="#CCCCCC"|
+|0–1
+|1–1 <small>(2-4[[Penalty shootout (association football)|
+p]])</small>
+|-
+![[Malleco Unido|Malleco U.]]
+|0–1
+|1–2
+|1–0
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|2–4
+|0–1
+|1–3
+|0–4
+|0–1
+|0–0 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|bgcolor="#CCCCCC"|
+|0–1
+|-
+![[Deportes Temuco|Green Cross T.]]
+|3–0
+|4–0
+|5–0
+|5–1
+|3–1
+|1–1 <small>(4-3[[Penalty shootout (association football)|
+p]])</small>
+|1–2
+|1–0
+|2–1
+|4–2
+|4–1
+|bgcolor="#CCCCCC"|
+|-
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Huachipato]]
+| 34
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Deportes Temuco|Green Cross Temuco]]
+| 30 (+27)
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Lota Schwager]]
+| 30 (+17)
+|- 
+! 4
+|style="text-align: left;"| [[Naval de Talcahuano|Naval]]
+| 29
+|-
+! 5
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 27
+|-
+! 6
+|style="text-align: left;"| [[Curicó Unido]]
+| 21
+|-
+! 7
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 21
+|-
+! 8
+|style="text-align: left;"| [[Ñublense]]
+| 18
+|-
+! 9
+|style="text-align: left;"| [[Malleco Unido]]
+| 9
+|-
+! 10
+|style="text-align: left;"| [[Independiente de Cauquenes|Independiente Cauquenes]]
+| 7
+|-
+! 11
+|style="text-align: left;"| [[Deportes Linares|Lister Rossel]]
+| 7
+|-
+! 12
+|style="text-align: left;"| [[Deportes Iberia|Iberia Los Ángeles]]
+| 5
+|}
+|}
+
+==Quarterfinals==
+{{TwoLegStart}}
+{{TwoLegResult|'''[[Colo-Colo]]'''||4–3|[[Deportes Temuco|Green Cross Temuco]]||2–1|2–2}}
+{{TwoLegResult|[[Deportes La Serena]]||2–4|'''[[C.D. Palestino|Palestino]]'''||1–1|1–3}}
+{{TwoLegResult|[[Lota Schwager]]||2–2<ref name="wo3">Huachipato qualified due to better group position.</ref>|'''[[Huachipato]]'''||1–1|1–1}}
+{{TwoLegResult|'''[[Santiago Wanderers]]'''||5–1|[[Club Universidad de Chile|Universidad de Chile]]||3–1|2–0}}
+|}
+
+==Semifinals==
+{{football box
+|date=15 August 1974
+|team1=[[Santiago Wanderers]]
+|score= 0 &ndash; 0
+|report=
+|team2=[[C.D. Palestino|Palestino]]
+|goals1=
+|goals2=
+|stadium=[[Estadio Elías Figueroa Brander|Estadio Municipal]], [[Valparaíso]]
+|attendance=13,809 
+|referee=L. Cantillana}}
+----
+{{football box
+|date=15 August 1974
+|team1=[[Colo-Colo]]
+|score= 1 &ndash; 2
+|report=
+|team2=[[Huachipato]]
+|goals1=[[:es:Hugo Solís|Solís]] {{goal|41}}
+|goals2=[[Carlos Sintas|Sintas]] {{goal|54}}, {{goal|58}}
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=10,788
+|referee=M. Lira}}
+----
+{{football box
+|date=18 August 1974
+|team1=[[C.D. Palestino|Palestino]]
+|score= 1 &ndash; 1 <small>([[Away goals rule|a]])</small>
+|report=
+|team2=[[Santiago Wanderers]]
+|goals1= Henry {{goal|90}} 
+|goals2= {{goal|87}} Mena
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=6,915
+|referee=E. Rojas}}
+----
+{{football box
+|date=18 August 1974
+|team1=[[Huachipato]]
+|score= 1 &ndash; 2
+|report=
+|team2=[[Colo-Colo]]
+|goals1=Silva {{goal|68}}
+|goals2={{goal|69}} [[Miguel Ángel Gamboa|Gamboa]]<br>{{goal|89}} [[Julio Crisosto|Crisosto]]
+|stadium=[[Estadio Las Higueras]], [[Talcahuano]]
+|attendance=12,254 
+|referee=R. Hormazabal}}
+----
+{{football box
+|date=21 August 1974
+|team1=[[Colo-Colo]]
+|score= 2 &ndash; 1
+|report=
+|team2=[[Huachipato]]
+|goals1=[[:es:Luis Araneda Jorquera|Araneda]] {{goal|31}}<br />[[Miguel Ángel Gamboa|Gamboa]] {{goal|77}} 
+|goals2={{goal|43}} [[Miguel Ángel Neira|Neira]]
+|stadium=[[Estadio El Teniente]], [[Rancagua]]
+|attendance=13,212 
+|referee=J. Silvagno}}
+
+==Final==
+{{football box
+|date=25 August 1974
+|team1=[[Colo-Colo]]
+|score= 3 &ndash; 0
+|report=
+|team2=[[Santiago Wanderers]]
+|goals1=[[:es:Luis Araneda Jorquera|Araneda]] {{goal|21}}, {{goal|66}}<br />[[Miguel Ángel Gamboa|Gamboa]] {{goal|82}}
+|goals2=
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=50,468
+|referee=R. Hormazabal}}
+
+==Top goalscorer==
+*[[Oscar Fabbiani]] ([[Unión San Felipe]]) 21 goals
+
+==See also==
+* [[1974 Primera División de Chile|1974 Campeonato Nacional]]
+* [[1974 Segunda División de Chile|1974 Segunda División]]
+* [[Chilean Primera División B|Primera B]]
+
+== References ==
+{{reflist}}
+
+* Revista Estadio, (Santiago, Chile) April–August 1974 (scores & information)
+* {{cite web |title=Chile 1974 |url=https://www.rsssf.org/tablesc/chile74.html |website=RSSSF |access-date=19 October 2026}}
+
+{{Copa Chile}}
+
+[[Category:1974 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1974]]
+[[Category:1974 in Chilean football|Copa]]

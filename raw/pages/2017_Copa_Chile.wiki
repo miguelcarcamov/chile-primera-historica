@@ -1,0 +1,1189 @@
+{{infobox football tournament season
+|title=[[Copa Chile]]
+|year=2017
+|other_titles=Copa Chile MTS
+|image=
+|imagesize=300px
+|caption=
+|country=Chile
+|num_teams= 32
+|champions={{nowrap|[[Santiago Wanderers]] (3rd title)}}
+|runner-up=[[Club Universidad de Chile|Universidad de Chile]]
+|matches= 61
+|goals= 158
+|continentalcup1=[[2018 Copa Libertadores|Copa Libertadores]]
+|continentalcup1 qualifiers=[[Santiago Wanderers]]
+|continentalcup2 qualifiers=
+|top goal scorer= [[Jorge Ortega]] (6 goals)
+|prevseason=[[2016 Copa Chile|2016]]
+|nextseason=[[2018 Copa Chile|2018]]
+}}
+
+The '''2017 Copa Chile''', (officially known as '''Copa Chile MTS 2017''' because of its sponsorship), was the 38th edition of the [[Copa Chile]], the country's national cup tournament. The competition started on 9 July 2017<ref name=Start_date>{{cite web |url=http://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-programacion-de-la-primera-fase-de-copa-chile-2017/2017-06-20/165321.html |title=La programación de la primera fase de Copa Chile 2017 |trans-title=The schedule for the 2017 Copa Chile first stage |publisher=Cooperativa.cl |language=Spanish |date=7 July 2017}}</ref> with the first round and ended on 11 November 2017. [[Santiago Wanderers]] were the winners, beating [[Club Universidad de Chile|Universidad de Chile]] 3–1 in the final to win their third title and first since 1961, and qualified for the [[2018 Copa Libertadores]].
+== Format ==
+The 2017 Copa Chile is based on a system of direct elimination with double-legged ties, similar to the [[Copa del Rey]]. All participating teams start the competition in the first round, with the 16 [[Primera B de Chile|Primera B]] teams being drawn against the 16 [[Chilean Primera División|Primera División]] teams.
+
+== Prizes ==
+The champions of this edition earned the right to compete in the [[2018 Copa Libertadores]] as ''Chile 3'' (qualifying to the second round of the continental tournament). Besides, they also earned the right to play the 2018 [[Supercopa de Chile]]. The runners-up would be able to qualify for the [[2018 Copa Sudamericana]], taking the ''Chile 4'' berth for that tournament, however, since runners-up [[Club Universidad de Chile|Universidad de Chile]] had already qualified for the Copa Libertadores, the Copa Sudamericana berth was passed to [[2017 Chilean Primera División|the league]].
+
+==Schedule==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| First Round || July 9, 2017<br />July 22, 2017
+|-
+| Round of 16 || August 23, 2017<br />September 6, 2017
+|-
+| Quarterfinals || September 13, 2017<br />October 9, 2017
+|-
+| Semifinals || October 18, 2017<br />October 25, 2017
+|-
+| Final || November 11, 2017
+|}
+
+==First round==
+The first legs were played on 9–22 July, and the second legs will be played on 21–23 July and 2–9 August 2017.
+{{TwoLeg start}}
+{{TwoLegResult|[[Deportes Puerto Montt]]||0–2|'''[[Deportes Temuco]]'''||0–0|0–2}}
+{{TwoLegResult|[[A.C. Barnechea|Barnechea]]||2–6|'''[[Audax Italiano]]'''||1–2|1–4}}
+{{TwoLegResult|'''[[O'Higgins F.C.|O'Higgins]]'''||4–3|[[Santiago Morning]]||1–3|3–0}}
+{{TwoLegResult|'''[[San Marcos de Arica]]'''||2–1|[[Deportes Iquique]]||2–0|0–1}}
+{{TwoLegResult|'''[[Deportes Iberia|Iberia]]'''||4–0|[[C.D. Universidad de Concepción|Universidad de Concepción]]||2–0|2–0}}
+{{TwoLegResult|[[Deportes La Serena]]||4–5|'''[[Colo-Colo]]'''||4–1|0–4}}
+{{TwoLegResult|[[C.D. Cobresal|Cobresal]]||2–3|'''[[Santiago Wanderers]]'''||2–0|0–3}}
+{{TwoLegResult|[[Rangers de Talca|Rangers]]||1–4|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||0–1|1–3}}
+{{TwoLegResult|[[Deportes Copiapó]]||2–3|'''[[San Luis de Quillota|San Luis]]'''||2–1|0–2}}
+{{TwoLegResult|'''[[Coquimbo Unido]]'''||4–3|[[Everton de Viña del Mar|Everton]]||3–2|1–1}}
+{{TwoLegResult|[[Deportes Magallanes|Magallanes]]||1–2|'''[[Curicó Unido]]'''||1–1|0–1}}
+{{TwoLegResult|'''[[Unión San Felipe]]'''||2–2 {{pso|5–4}}|[[Unión Española]]||1–2|1–0}}
+{{TwoLegResult|[[Unión La Calera]]||2–3|'''[[Club Deportivo Palestino|Palestino]]'''||1–1|1–2}}
+{{TwoLegResult|[[Ñublense]]||0–4|'''[[Club Universidad de Chile|Universidad de Chile]]'''||0–2|0–2}}
+{{TwoLegResult|[[C.D. Cobreloa|Cobreloa]]||1–2|'''[[C.D. Antofagasta|Deportes Antofagasta]]'''||0–1|1–1}}
+{{TwoLegResult|[[Deportes Valdivia]]||1–6|'''[[Huachipato]]'''||1–2|0–4}}
+|}
+
+===First leg===
+{{Football box collapsible
+|date       = {{Start date|2017|7|9|df=y}}
+|time       = 12:00
+|team1      = [[Rangers de Talca|Rangers]]
+|team2      = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score      = 0–1
+|report     = http://www.anfp.cl/noticia/28788/universidad-catolica-supero-con-lo-justo-a-rangers-en-el-inicio-de-la-copa-chile-mts
+|goals2     = [[Germán Lanaro|Lanaro]] {{goal|4}}
+|stadium    = [[Estadio Fiscal de Talca|Estadio Fiscal]]
+|location   = [[Talca]]
+|attendance = 4,556
+|referee    = [[Piero Maza]]
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|9|df=y}}
+|time       = 15:30
+|team1      = [[Deportes La Serena]]
+|team2      = [[Colo-Colo]]
+|score      = 4–1
+|report     = http://www.anfp.cl/noticia/28789/deportes-la-serena-goleo-a-colo-colo-y-dio-la-sorpresa-en-la-copa-chile-mts
+|goals1     = [[John Mosquera|Mosquera]] {{goal|21||90+2}}<br>[[Jonathan Suazo|Suazo]] {{goal|57}}<br>[[Albano Becica|Becica]] {{goal|88|pen.}}
+|goals2     = [[Esteban Paredes|E. Paredes]] {{goal|83}}
+|stadium    = [[Estadio La Portada]]
+|location   = [[La Serena, Chile|La Serena]]
+|attendance = 9,174
+|referee    = [[Jorge Osorio]]
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|9|df=y}}
+|time       = 15:30
+|team1      = [[Deportes Valdivia]]
+|team2      = [[Huachipato]]
+|score      = 1–2
+|report     = http://www.anfp.cl/noticia/28790/huachipato-remo-desde-atras-para-vencer-a-deportes-valdivia-por-la-copa-chile-mts
+|goals1     = [[Jorge Lagües|Lagües]] {{goal|11}}
+|goals2     = [[Joaquín Verdugo|Verdugo]] {{goal|18}}<br>[[José Bizama|Bizama]] {{goal|39}}
+|stadium    = Parque Municipal
+|location   = [[Valdivia]]
+|attendance = 1,557
+|referee    = Christian Andaur
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|14|df=y}}
+|time       = 19:00
+|team1      = [[A.C. Barnechea|Barnechea]]
+|team2      = [[Audax Italiano]]
+|score      = 1–2
+|report     = http://www.anfp.cl/noticia/28818/audax-italiano-da-el-primer-golpe-y-vence-con-lo-justo-a-barnechea
+|goals1     = [[Allan Luttecke|Luttecke]] {{goal|14}}
+|goals2     = [[Sergio Santos Gomes|Santos]] {{goal|54}}<br>[[Bryan Carrasco|Carrasco]] {{goal|79|pen.}}
+|stadium    = Municipal de Lo Barnechea
+|location   = [[Lo Barnechea]], [[Santiago]]
+|attendance = 810
+|referee    = Felipe Jara
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|15|df=y}}
+|time       = 15:00
+|team1      = [[C.D. Cobresal|Cobresal]]
+|team2      = [[Santiago Wanderers]]
+|score      = 2–0
+|report     = http://www.anfp.cl/noticia/28821/cobresal-impuso-su-localia-y-saca-ventaja-sobre-santiago-wanderers
+|goals1     = [[Ever Cantero|Cantero]] {{goal|5}}<br>[[Jorge Romo (Chilean footballer)|J. Romo]] {{goal|90+2}}
+|stadium    = [[Estadio El Cobre de El Salvador|Estadio El Cobre]]
+|location   = [[El Salvador, Chile|El Salvador]]
+|attendance = 438
+|referee    = Christian Rojas
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|15|df=y}}
+|time       = 18:00
+|team1      = [[Deportes Puerto Montt]]
+|team2      = [[Deportes Temuco]]
+|score      = 0–0
+|report     = http://www.anfp.cl/noticia/28822/deportes-puerto-montt-y-deportes-temuco-dejan-la-llave-abierta-tras-igualar-sin-goles
+|stadium    = [[Estadio Regional de Chinquihue|Chinquihue]]
+|location   = [[Puerto Montt]]
+|attendance = 5,187
+|referee    = [[Piero Maza]]
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|15|df=y}}
+|time       = 20:45
+|team1      = [[Unión La Calera]]
+|team2      = [[Club Deportivo Palestino|Palestino]]
+|score      = 1–1
+|report     = http://www.anfp.cl/noticia/28823/union-la-calera-y-palestino-dejan-la-llave-igualada-en-quillota
+|goals1     = [[Rafael Viotti|Viotti]] {{goal|6|pen.}}
+|goals2     = [[Yerko Rojas|Rojas]] {{goal|46}}
+|stadium    = [[Estadio Municipal Lucio Fariña Fernández|Estadio Lucio Fariña]]
+|location   = [[Quillota]]
+|attendance = 531
+|referee    = Felipe González
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|16|df=y}}
+|time       = 12:00
+|team1      = [[Coquimbo Unido]]
+|team2      = [[Everton de Viña del Mar|Everton]]
+|score      = 3–2
+|report     = http://www.anfp.cl/noticia/28824/coquimbo-unido-da-el-primer-golpe-y-derrota-a-everton-en-el-puerto
+|goals1     = [[Leandro Reymúndez|Reymúndez]] {{goal|9}}<br>[[Iván Ledezma|Ledezma]] {{goal|24|pen.|75|pen.}}
+|goals2     = [[Raúl Becerra|Becerra]] {{goal|10}}<br>[[Juan Cuevas|Cuevas]] {{goal|32}}
+|stadium    = [[Estadio Municipal Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|location   = [[Coquimbo]]
+|attendance = 2,046
+|referee    = [[Julio Bascuñán]]
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|16|df=y}}
+|time       = 15:30
+|team1      = [[Deportes Iberia|Iberia]]
+|team2      = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|score      = 2–0
+|report     = http://www.anfp.cl/noticia/28826/deportes-iberia-se-hizo-fuerte-de-local-venciendo-a-universidad-de-concepcion
+|goals1     = [[Giovanni Asken|Asken]] {{goal|56}}<br>[[Diego González Fuentes|D. González]] {{goal|88}}
+|stadium    = [[Estadio Municipal de Los Ángeles|Estadio Municipal]]
+|location   = [[Los Ángeles, Chile|Los Ángeles]]
+|attendance = 829
+|referee    = Patricio Polic
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|16|df=y}}
+|time       = 15:30
+|team1      = [[Ñublense]]
+|team2      = [[Club Universidad de Chile|Universidad de Chile]]
+|score      = 0–2
+|report     = http://www.anfp.cl/noticia/28827/universidad-de-chile-se-impone-a-nublense-en-chillan-y-toma-ventaja-en-su-llave
+|goals2     = [[Francisco Arancibia|Arancibia]] {{goal|35}}<br>[[Fabián Monzón|Monzón]] {{goal|80}}
+|stadium    = [[Estadio Municipal Nelson Oyarzún Arenas|Estadio Nelson Oyarzún]]
+|location   = [[Chillán]]
+|attendance = 7,758
+|referee    = Héctor Jona
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|16|df=y}}
+|time       = 16:00
+|team1      = [[San Marcos de Arica]]
+|team2      = [[Deportes Iquique]]
+|score      = 2–0
+|report     = http://www.anfp.cl/noticia/28828/san-marcos-toma-la-delantera-tras-vencer-a-deportes-iquique-en-el-clasico-nortino
+|goals1     = [[Leonardo Olivera|Olivera]] {{goal|30}}<br>[[Sebastián González (Argentine footballer)|S. González]] {{goal|53}}
+|stadium    = [[Estadio Carlos Dittborn]]
+|location   = [[Arica]]
+|attendance = 2,256
+|referee    = Eduardo Gamboa
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|16|df=y}}
+|time       = 16:00
+|team1      = [[Deportes Copiapó]]
+|team2      = [[San Luis de Quillota]]
+|score      = 2–1
+|report     = http://www.anfp.cl/noticia/28829/deportes-copiapo-logro-agonico-triunfo-ante-san-luis-en-vallenar
+|goals1     = [[Nicolás Millán|Millán]] {{goal|26}}<br>[[Juan Manuel Gómez|Gómez]] {{goal|84}}
+|goals2     = [[Mauro Andrés Caballero|Caballero]] {{goal|23}}
+|stadium    = Estadio Municipal Nelson Rojas
+|location   = [[Vallenar]]
+|attendance = 430
+|referee    = Omar Oporto
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|16|df=y}}
+|time       = 16:00
+|team1      = [[C.D. Cobreloa|Cobreloa]]
+|team2      = [[C.D. Antofagasta|Deportes Antofagasta]]
+|score      = 0–1
+|report     = http://www.anfp.cl/noticia/28830/deportes-antofagasta-logra-ajustado-triunfo-ante-cobreloa-en-calama
+|goals2     = [[Mario Briceño|Briceño]] {{goal|52}}
+|stadium    = [[Estadio Zorros del Desierto]]
+|location   = [[Calama, Chile|Calama]]
+|attendance = 3,495
+|referee    = Francisco Gilabert
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|16|df=y}}
+|time       = 18:00
+|team1      = [[Unión San Felipe]]
+|team2      = [[Unión Española]]
+|score      = 1–2
+|report     = http://www.anfp.cl/noticia/28831/union-espanola-vence-a-union-san-felipe-y-tiene-la-primera-opcion-de-avanzar
+|goals1     = [[Miguel Orellana|Orellana]] {{goal|22|pen.}}
+|goals2     = [[César Pinares|Pinares]] {{goal|4}}<br>[[Carlos Muñoz (Chilean footballer)|Muñoz]] {{goal|18}}
+|stadium    = [[Estadio Municipal Lucio Fariña Fernández|Estadio Lucio Fariña]]
+|location   = [[Quillota]]
+|attendance = 
+|referee    = Rafael Troncoso
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|18|df=y}}
+|time       = 15:00
+|team1      = [[Deportes Magallanes|Magallanes]]
+|team2      = [[Curicó Unido]]
+|score      = 1–1
+|report     = http://www.anfp.cl/noticia/28840/magallanes-y-curico-unido-llegan-igualados-de-cara-a-la-revancha
+|goals1     = [[Nicolás Núñez|Núñez]] {{goal|59}}
+|goals2     = [[Gabriel Vargas (footballer, born 1983)|Vargas]] {{goal|31}}
+|stadium    = Municipal de San Bernardo
+|location   = [[San Bernardo, Chile|San Bernardo]]
+|attendance = 740
+|referee    = Benjamín Saravia
+|note       = The match was originally scheduled for 15 July 2017, but was postponed due to a snow storm that affected the cities of [[Santiago]] and [[Rancagua]].<ref name="Snow">{{cite news|title=Conoce los encuentros suspendidos a causa de la nevazón|trans-title=Meet the suspended matches due to snow|url=http://www.anfp.cl/noticia/28820/conoce-los-encuentros-suspendidos-a-causa-de-la-nevazon|accessdate=1 August 2017|publisher=ANFP|date=15 July 2017}}</ref>
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 16:00
+|team1      = [[O'Higgins F.C.|O'Higgins]]
+|team2      = [[Santiago Morning]]
+|score      = 1–3
+|report     = http://www.anfp.cl/noticia/28865/santiago-morning-dio-el-primer-golpe-ante-ohiggins-en-rancagua
+|goals1     = [[Pablo Calandria|Calandria]] {{goal|56}}
+|goals2     = [[Diego Cerón|Cerón]] {{goal|18||80}}<br>[[Jorge Gatica|Gatica]] {{goal|90}}
+|stadium    = [[Estadio El Teniente]]
+|location   = [[Rancagua]]
+|attendance = 3,214
+|referee    = [[Jorge Osorio]]
+|note       = The match was originally scheduled for 15 July 2017, but was postponed due to a snow storm that affected the cities of [[Santiago]] and [[Rancagua]].<ref name="Snow">{{cite news|title=Conoce los encuentros suspendidos a causa de la nevazón|trans-title=Meet the suspended matches due to snow|url=http://www.anfp.cl/noticia/28820/conoce-los-encuentros-suspendidos-a-causa-de-la-nevazon|accessdate=1 August 2017|publisher=ANFP|date=15 July 2017}}</ref>
+}}
+
+===Second leg===
+{{Football box collapsible
+|date       = {{Start date|2017|7|21|df=y}}
+|time       = 19:30
+|team1      = [[Santiago Wanderers]]
+|team2      = '''[[C.D. Cobresal|Cobresal]]'''
+|score      = 3–0
+|aggregatescore = 3–2
+|report     = http://www.anfp.cl/noticia/28858/santiago-wanderers-logro-agonica-clasificacion-superando-a-cobresal
+|goals1     = [[Francisco Piña|Piña]] {{goal|21}}<br>[[Bernardo Cerezo|Cerezo]] {{goal|82}}<br>[[Enzo Gutiérrez|E. Gutiérrez]] {{goal|90+3}}
+|stadium    = [[Estadio Elías Figueroa Brander]]
+|location   = [[Valparaíso]]
+|attendance = 5,445
+|referee    = Eduardo Gamboa
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 12:00
+|team1      = '''[[Everton de Viña del Mar|Everton]]'''
+|team2      = [[Coquimbo Unido]]
+|score      = 1–1
+|aggregatescore = 3–4
+|report     = http://www.anfp.cl/noticia/28860/coquimbo-unido-empato-con-everton-en-vina-del-mar-y-asegura-su-paso-a-los-octavos-de-final
+|goals1     = [[Lucas Mugni|Mugni]] {{goal|39}}
+|goals2     = [[Iván Ledezma|Ledezma]] {{goal|31}}
+|stadium    = [[Estadio Sausalito]]
+|location   = [[Viña del Mar]]
+|attendance = 3,050
+|referee    = Francisco Gilabert
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 15:00
+|team1      = [[Huachipato]]
+|team2      = '''[[Deportes Valdivia]]'''
+|score      = 4–0
+|aggregatescore = 6–1
+|report     = http://www.anfp.cl/noticia/28861/huachipato-goleo-a-deportes-valdivia-y-avanza-a-la-siguiente-fase
+|goals1     = [[César Valenzuela|C. Valenzuela]] {{goal|18}}<br>[[Javier Parraguez|Parraguez]] {{goal|33}}<br>[[Yeferson Soteldo|Soteldo]] {{goal|38}}<br>[[Jorge Ortega|Ortega]] {{goal|40}}
+|stadium    = [[Estadio CAP]]
+|location   = [[Talcahuano]]
+|attendance = 851
+|referee    = Rafael Troncoso
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 15:00
+|team1      = [[Deportes Temuco]]
+|team2      = '''[[Deportes Puerto Montt]]'''
+|score      = 2–0
+|aggregatescore = 2–0
+|report     = http://www.anfp.cl/noticia/28862/deportes-temuco-aseguro-su-clasificacion-al-derrotar-a-deportes-puerto-montt
+|goals1     = [[Matías Donoso|Donoso]] {{goal|34}}<br>[[Rubén Farfán|Farfán]] {{goal|85}}
+|stadium    = [[Estadio Municipal Germán Becker|Estadio Germán Becker]]
+|location   = [[Temuco]]
+|attendance = 4,438
+|referee    = César Deischler
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 15:00
+|team1      = '''[[Unión Española]]'''
+|team2      = [[Unión San Felipe]]
+|score      = 0–1
+|aggregatescore = 2–2
+|report     = http://www.anfp.cl/noticia/28863/union-san-felipe-sorprendio-a-union-espanola-en-independencia-y-se-instala-en-octavos-de-final
+|goals2     = [[Emmanuel Pío|Pío]] {{goal|70}}
+|stadium    = [[Estadio Santa Laura-Universidad SEK|Estadio Santa Laura]]
+|location   = [[Independencia, Chile|Independencia]], [[Santiago]]
+|attendance = 1,801
+|referee    = Cristián Andaur
+|penaltyscore = 4–5
+|penalties1 = [[César Pinares|Pinares]] {{pengoal}}<br>[[Carlos Muñoz (Chilean footballer)|Muñoz]] {{pengoal}}<br>[[Mario Larenas|Larenas]] {{pengoal}}<br>[[Nicolás Mancilla|Mancilla]] {{penmiss}}<br>[[Sebastián Jaime|Jaime]] {{pengoal}}
+|penalties2 = {{pengoal}} [[Juan Méndez (chilean footballer)|Méndez]]<br>{{pengoal}} Ri. González<br>{{pengoal}} [[Emmanuel Pío|Pío]]<br>{{pengoal}} [[Félix Cortés|F. Cortés]]<br>{{pengoal}} [[Miguel Orellana|Orellana]]
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 17:00
+|team1      = [[San Luis de Quillota]]
+|team2      = '''[[Deportes Copiapó]]'''
+|score      = 2–0
+|aggregatescore = 3–2
+|report     = http://www.anfp.cl/noticia/28864/san-luis-logra-un-agonico-triunfo-ante-deportes-copiapo-y-clasifica-a-octavos-de-final
+|goals1     = [[Felipe Saavedra|Saavedra]] {{goal|29}}<br>[[Álvaro Cesped|Cesped]] {{goal|90+2|pen.}}
+|stadium    = [[Estadio Municipal Lucio Fariña Fernández|Estadio Lucio Fariña]]
+|location   = [[Quillota]]
+|attendance = 1,740
+|referee    = Ángelo Hermosilla
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 18:00
+|team1      = [[Club Universidad de Chile|Universidad de Chile]]
+|team2      = '''[[Ñublense]]'''
+|score      = 2–0
+|aggregatescore = 4–0
+|report     = http://www.anfp.cl/noticia/28866/universidad-de-chile-avanzo-a-octavos-de-final-tras-superar-a-nublense
+|goals1     = [[Yerko Leiva|Y. Leiva]] {{goal|4}}<br>[[Leandro Benegas|Benegas]] {{goal|74}}
+|stadium    = [[Estadio Nacional Julio Martínez Prádanos|Estadio Nacional]]
+|location   = [[Ñuñoa]], [[Santiago]]
+|attendance = 31,879
+|referee    = Ángelo Hermosilla
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 18:00
+|team1      = [[Curicó Unido]]
+|team2      = '''[[Deportes Magallanes|Magallanes]]'''
+|score      = 1–0
+|aggregatescore = 2–1
+|report     = http://www.anfp.cl/noticia/28867/curico-unido-se-hace-fuerte-en-casa-frente-a-magallanes-y-avanza-la-siguiente-fase
+|goals1     = [[Nelson Rebolledo|Rebolledo]] {{goal|89|pen.}}
+|stadium    = [[Estadio La Granja]]
+|location   = [[Curicó]]
+|attendance = 2,263
+|referee    = Fabián Aracena
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 18:30
+|team1      = '''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|team2      = [[Deportes Iberia|Iberia]]
+|score      = 0–2
+|aggregatescore = 0–4
+|report     = http://www.anfp.cl/noticia/28868/deportes-iberia-repitio-la-dosis-superando-a-universidad-de-concepcion
+|goals2     = [[Braulio Baeza (footballer)|Baeza]] {{goal|30}}<br>[[Diego González Fuentes|D. González]] {{goal|69}}
+|stadium    = [[Estadio Municipal de Concepción|Estadio Ester Roa]]
+|location   = [[Concepción, Chile|Concepción]]
+|attendance = 1,057
+|referee    = Christian Rojas
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|22|df=y}}
+|time       = 20:00
+|team1      = [[Audax Italiano]]
+|team2      = '''[[A.C. Barnechea|Barnechea]]'''
+|score      = 4–1
+|aggregatescore = 6–2
+|report     = http://www.anfp.cl/noticia/28869/audax-italiano-aseguro-la-llave-frente-a-barnechea-y-es-rival-de-la-u
+|goals1     = [[Bryan Carrasco|Carrasco]] {{goal|23}}<br>[[Juan Leiva (footballer)|J. Leiva]] {{goal|45||77||90+4}}
+|goals2     = [[Manuel Rivera (chilean footballer)|Rivera]] {{goal|69}}
+|stadium    = [[Estadio Bicentenario de La Florida]]
+|location   = [[La Florida, Chile|La Florida]], [[Santiago]]
+|attendance = 925
+|referee    = Claudio Aranda
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|23|df=y}}
+|time       = 12:00
+|team1      = '''[[Deportes Iquique]]'''
+|team2      = [[San Marcos de Arica]]
+|score      = 1–0
+|aggregatescore = 1–2
+|report     = http://www.anfp.cl/noticia/28871/pese-a-caer-ante-deportes-iquique-por-la-cuenta-minima-san-marcos-se-instala-la-siguiente-fase
+|goals1     = [[Hans Salinas|Salinas]] {{goal|47}}
+|stadium    = Estadio Cavancha
+|location   = [[Iquique]]
+|attendance = 1,985
+|referee    = Patricio Polic
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|23|df=y}}
+|time       = 15:30
+|team1      = [[Club Deportivo Palestino|Palestino]]
+|team2      = '''[[Unión La Calera]]'''
+|score      = 2–1
+|aggregatescore = 3–2
+|report     = http://www.anfp.cl/noticia/28872/palestino-vencio-en-la-agonia-a-union-la-calera-y-avanzo-hasta-la-siguiente-ronda
+|goals1     = [[Roberto Gutiérrez|R. Gutiérrez]] {{goal|20}}<br>[[Fabián Carmona|Carmona]] {{goal|88}}
+|goals2     = [[Gonzalo Abán|Abán]] {{goal|5}}
+|stadium    = [[Estadio Municipal de La Cisterna]]
+|location   = [[La Cisterna]], [[Santiago]]
+|attendance = 
+|referee    = Roberto Tobar
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|7|23|df=y}}
+|time       = 16:00
+|team1      = [[C.D. Antofagasta|Deportes Antofagasta]]
+|team2      = '''[[C.D. Cobreloa|Cobreloa]]'''
+|score      = 1–1
+|aggregatescore = 2–1
+|report     = http://www.anfp.cl/noticia/28874/deportes-antofagasta-iguala-con-cobreloa-y-avanza-en-copa-chile
+|goals1     = [[Flavio Ciampichetti|Ciampichetti]] {{goal|37}}
+|goals2     = [[Lucas Simón|Simón]] {{goal|40}}
+|stadium    = [[Estadio Regional de Antofagasta|Estadio Regional Calvo y Bascuñán]]
+|location   = [[Antofagasta]]
+|attendance = 3,000
+|referee    = Felipe González
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|2|df=y}}
+|time       = 15:30
+|team1      = '''[[Santiago Morning]]'''
+|team2      = [[O'Higgins F.C.|O'Higgins]]
+|score      = 0–3
+|aggregatescore = 3–4
+|report     = http://www.anfp.cl/noticia/28940/ohiggins-remonto-la-serie-ante-santiago-morning-y-avanzo-en-copa-chile
+|goals2     = [[Martín Rolle|Rolle]] {{goal|14}}<br>[[Fabricio Fontanini|Fontanini]] {{goal|38}}<br>[[Pablo Calandria|Calandria]] {{goal|41}}
+|stadium    = [[Estadio Municipal de La Pintana|Municipal de La Pintana]]
+|location   = [[La Pintana]], [[Santiago]]
+|attendance = 552
+|referee    = Eduardo Gamboa
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|2|df=y}}
+|time       = 20:00
+|team1      = [[Colo-Colo]]
+|team2      = '''[[Deportes La Serena]]'''
+|score      = 4–0
+|aggregatescore = 5–4
+|report     = http://www.anfp.cl/noticia/28943/colo-colo-dio-vuelta-la-llave-ante-deportes-la-serena-y-avanza-a-octavos-de-final
+|goals1     = [[Gabriel Suazo|Suazo]] {{goal|45}}<br>[[Esteban Paredes|E. Paredes]] {{goal|50||79}}<br>[[Jaime Valdés|Valdés]] {{goal|71}}
+|stadium    = [[Estadio Monumental David Arellano|Estadio Monumental]]
+|location   = [[Macul]], [[Santiago]]
+|attendance = 15,274
+|referee    = Patricio Polic
+|note       = The match was originally scheduled for 15 July 2017, but was postponed due to a snow storm that affected the cities of [[Santiago]] and [[Rancagua]].<ref name="Snow" />
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|9|df=y}}
+|time       = 20:00
+|team1      = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2      = '''[[Rangers de Talca|Rangers]]'''
+|score      = 3–1
+|aggregatescore = 4–1
+|report     = http://www.anfp.cl/noticia/29005/la-uc-vuelve-a-vencer-a-rangers-y-accede-a-octavos-de-final
+|goals1     = [[Carlos Espinosa|Espinosa]] {{goal|36||51}}<br>[[Diego Buonanotte|Buonanotte]] {{goal|39}}
+|goals2     = [[Diego García Medina|García]] {{goal|26}}
+|stadium    = [[Estadio San Carlos de Apoquindo]]
+|location   = [[Las Condes]], [[Santiago]]
+|attendance = 4,083
+|referee    = César Deischler
+|note       = The match was originally scheduled for 15 July 2017, but was postponed due to a snow storm that affected the cities of [[Santiago]] and [[Rancagua]].<ref name="Snow" />
+}}
+
+==Bracket==
+{{16TeamBracket|legs=2/2/2/1|aggregate=y
+| team-width = 180
+| RD1 = Round of 16
+| RD2 = Quarterfinals
+| RD3 = Semifinals
+| RD4 = Final
+
+| RD1-seed01      = 15
+| RD1-team01      = '''[[C.D. Antofagasta|Deportes Antofagasta]]'''
+| RD1-score01-1   = 4
+| RD1-score01-2   = 4
+| RD1-score01-agg = 8
+| RD1-seed02      = 4
+| RD1-team02      = [[San Marcos de Arica]]
+| RD1-score02-1   = 0
+| RD1-score02-2   = 2
+| RD1-score02-agg = 2
+| RD1-seed03      = 13
+| RD1-team03      = [[Club Deportivo Palestino|Palestino]]
+| RD1-score03-1   = 1
+| RD1-score03-2   = 1
+| RD1-score03-agg = 2
+| RD1-seed04      = 11
+| RD1-team04      = '''[[Curicó Unido]]'''
+| RD1-score04-1   = 2
+| RD1-score04-2   = 2
+| RD1-score04-agg = 4
+| RD1-seed05      = 14
+| RD1-team05      = '''[[Club Universidad de Chile|Universidad de Chile]]'''
+| RD1-score05-1   = 3
+| RD1-score05-2   = 1
+| RD1-score05-agg = 4
+| RD1-seed06      = 2
+| RD1-team06      = [[Audax Italiano]]
+| RD1-score06-1   = 0
+| RD1-score06-2   = 0
+| RD1-score06-agg = 0
+| RD1-seed07      = 10
+| RD1-team07      = [[Coquimbo Unido]]
+| RD1-score07-1   = 0
+| RD1-score07-2   = 1
+| RD1-score07-agg = 1
+| RD1-seed08      = 9
+| RD1-team08      = '''[[San Luis de Quillota|San Luis]]'''
+| RD1-score08-1   = 3
+| RD1-score08-2   = 4
+| RD1-score08-agg = 7
+| RD1-seed09      = 6
+| RD1-team09      = [[Colo-Colo]]
+| RD1-score09-1   = 2
+| RD1-score09-2   = 0
+| RD1-score09-agg = 2
+| RD1-seed10      = 5
+| RD1-team10      = '''[[Deportes Iberia|Iberia]]'''
+| RD1-score10-1   = 3
+| RD1-score10-2   = 2
+| RD1-score10-agg = 5
+| RD1-seed11      = 7
+| RD1-team11      = '''[[Santiago Wanderers]]'''
+| RD1-score11-1   = 2
+| RD1-score11-2   = 2
+| RD1-score11-agg = 4
+| RD1-seed12      = 3
+| RD1-team12      = [[O'Higgins F.C.|O'Higgins]]
+| RD1-score12-1   = 0
+| RD1-score12-2   = 0
+| RD1-score12-agg = 0
+| RD1-seed13      = 16
+| RD1-team13      = '''[[Huachipato]]'''
+| RD1-score13-1   = 1
+| RD1-score13-2   = 3
+| RD1-score13-agg = 4
+| RD1-seed14      = 8
+| RD1-team14      = [[Club Deportivo Universidad Católica|Universidad Católica]]
+| RD1-score14-1   = 1
+| RD1-score14-2   = 2
+| RD1-score14-agg = 3
+| RD1-seed15      = 12
+| RD1-team15      = '''[[Unión San Felipe]]'''
+| RD1-score15-1   = 0
+| RD1-score15-2   = 1
+| RD1-score15-agg = 1
+| RD1-seed16      = 1
+| RD1-team16      = [[Deportes Temuco]]
+| RD1-score16-1   = 0
+| RD1-score16-2   = 0
+| RD1-score16-agg = 0
+
+| RD2-seed01      = 15
+| RD2-team01      = '''[[C.D. Antofagasta|Deportes Antofagasta]]''' {{pso}}
+| RD2-score01-1   = 1
+| RD2-score01-2   = 0
+| RD2-score01-agg = 1 (4)
+| RD2-seed02      = 11
+| RD2-team02      = [[Curicó Unido]]
+| RD2-score02-1   = 1
+| RD2-score02-2   = 0
+| RD2-score02-agg = 1 (2)
+| RD2-seed03      = 14
+| RD2-team03      = '''[[Club Universidad de Chile|Universidad de Chile]]'''
+| RD2-score03-1   = 1
+| RD2-score03-2   = 2
+| RD2-score03-agg = 3
+| RD2-seed04      = 9
+| RD2-team04      = [[San Luis de Quillota|San Luis]]
+| RD2-score04-1   = 0
+| RD2-score04-2   = 2
+| RD2-score04-agg = 2
+| RD2-seed05      = 5
+| RD2-team05      = [[Deportes Iberia|Iberia]]
+| RD2-score05-1   = 1
+| RD2-score05-2   = 1
+| RD2-score05-agg = 2 (3)
+| RD2-seed06      = 7
+| RD2-team06      = '''[[Santiago Wanderers]]''' {{pso}}
+| RD2-score06-1   = 1
+| RD2-score06-2   = 1
+| RD2-score06-agg = 2 (4)
+| RD2-seed07      = 16
+| RD2-team07      = '''[[Huachipato]]'''
+| RD2-score07-1   = 3
+| RD2-score07-2   = 1
+| RD2-score07-agg = 4
+| RD2-seed08      = 12
+| RD2-team08      = [[Unión San Felipe]]
+| RD2-score08-1   = 1
+| RD2-score08-2   = 1
+| RD2-score08-agg = 2
+
+| RD3-seed01      = 15
+| RD3-team01      = [[C.D. Antofagasta|Deportes Antofagasta]]
+| RD3-score01-1   = 0
+| RD3-score01-2   = 1
+| RD3-score01-agg = 1
+| RD3-seed02      = 14
+| RD3-team02      = '''[[Club Universidad de Chile|Universidad de Chile]]'''
+| RD3-score02-1   = 2
+| RD3-score02-2   = 0
+| RD3-score02-agg = 2
+| RD3-seed03      = 7
+| RD3-team03      = '''[[Santiago Wanderers]]''' {{pso}}
+| RD3-score03-1   = 1
+| RD3-score03-2   = 0
+| RD3-score03-agg = 1 (5)
+| RD3-seed04      = 16
+| RD3-team04      = [[Huachipato]]
+| RD3-score04-1   = 1
+| RD3-score04-2   = 0
+| RD3-score04-agg = 1 (3)
+
+| RD4-seed01      = 14
+| RD4-team01      = [[Club Universidad de Chile|Universidad de Chile]]
+| RD4-score01     = 1
+| RD4-seed02      = 7
+| RD4-team02      = '''[[Santiago Wanderers]]'''
+| RD4-score02     = 3
+}}
+
+==Round of 16==
+The draw for the round of 16 (and subsequent phases) was held on 7 July 2017.<ref>{{cite news|title=Se definió el cuadro completo de la Copa Chile 2017|trans-title=The final bracket for the 2017 Copa Chile was defined|url=http://www.latercera.com/noticia/se-definio-cuadro-completo-la-copa-chile-2017/|accessdate=20 July 2017|work=latercera.com|date=7 July 2017|language=Spanish}}</ref> Starting from this round, the order of legs in each tie will depend on the number assigned to the first round tie won by each team. The team with the highest number in each tie will host the second leg.
+
+{{TwoLeg start}}
+{{TwoLegResult|[[San Marcos de Arica]]||2–8|'''[[C.D. Antofagasta|Deportes Antofagasta]]'''||0–4|2–4}}
+{{TwoLegResult|'''[[Curicó Unido]]'''||4–2|[[Club Deportivo Palestino|Palestino]]||2–1|2–1}}
+{{TwoLegResult|[[Audax Italiano]]||0–4|'''[[Club Universidad de Chile|Universidad de Chile]]'''||0–3|0–1}}
+{{TwoLegResult|'''[[San Luis de Quillota|San Luis]]'''||7–1|[[Coquimbo Unido]]||3–0{{Cref2|A}}|4–1}}
+{{TwoLegResult|'''[[Deportes Iberia|Iberia]]'''||5–3|[[Colo-Colo]]||3–2|2–0}}
+{{TwoLegResult|[[O'Higgins F.C.|O'Higgins]]||0–4|'''[[Santiago Wanderers]]'''||0–2|0–2}}
+{{TwoLegResult|[[Club Deportivo Universidad Católica|Universidad Católica]]||3–4|'''[[Huachipato]]'''||1–1|2–3}}
+{{TwoLegResult|[[Deportes Temuco]]||0–1|'''[[Unión San Felipe]]'''||0–0|0–1}}
+|}
+
+;Notes
+{{Cnote2 Begin}}
+{{Cnote2|A|ANFP awarded a 3–0 win in favour of [[San Luis de Quillota|San Luis]] after [[Coquimbo Unido]] failed to field a U-20 player for at least 45 minutes, as stated in the rules of the tournament. The original result was a 2–2 draw.<ref name="San Luis v Coquimbo Unido">{{cite web |url=http://anfpfotos.cl/notas/Sentencia/aqu%C3%AD.pdf |title=Tribunal de Disciplina |publisher=[[Asociación Nacional de Fútbol Profesional|ANFP]] |accessdate=3 September 2017}}</ref>}}
+{{Cnote2 End}}
+
+===First leg===
+{{Football box collapsible
+|date       = {{Start date|2017|8|23|df=y}}
+|time       = 18:00
+|team1      = [[Deportes Temuco]]
+|team2      = [[Unión San Felipe]]
+|score      = 0–0
+|report     = http://www.anfp.cl/noticia/29125/deportes-temuco-iguala-con-union-san-felipe-y-dejan-la-llave-abierta
+|stadium    = [[Estadio Municipal Germán Becker|Estadio Germán Becker]]
+|location   = [[Temuco]]
+|attendance = 
+|referee    = Cristián Andaur
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|23|df=y}}
+|time       = 19:30
+|team1      = [[San Luis de Quillota]]
+|team2      = [[Coquimbo Unido]]
+|score      = 3–0<br />Awarded<ref name="San Luis v Coquimbo Unido"/>
+|report     = 
+|goals1     = [[Diego Cháves|Cháves]] {{goal|14|pen.}}<br>[[Gerson Martínez|Martínez]] {{goal|79}}
+|goals2     = [[Leandro Reymúndez|Reymúndez]] {{goal|45+2}}<br>[[Washington Torres|Torres]] {{goal|57}}
+|stadium    = [[Estadio Municipal Lucio Fariña Fernández|Estadio Lucio Fariña]]
+|location   = [[Quillota]]
+|attendance = 
+|referee    = Franco Arrué
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|23|df=y}}
+|time       = 20:00
+|team1      = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2      = [[Huachipato]]
+|score      = 1–1
+|report     = http://www.anfp.cl/noticia/29128/huachipato-rescato-un-agonico-empate-ante-universidad-catolica
+|goals1     = [[Jeisson Vargas|Vargas]] {{goal|53}}
+|goals2     = [[Jorge Ortega|Ortega]] {{goal|90}}
+|stadium    = [[Estadio San Carlos de Apoquindo]]
+|location   = [[Las Condes]], [[Santiago]]
+|attendance = 4,064
+|referee    = Patricio Polic
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|23|df=y}}
+|time       = 21:30
+|team1      = [[San Marcos de Arica]]
+|team2      = [[C.D. Antofagasta|Deportes Antofagasta]]
+|score      = 0–4
+|report     = http://www.anfp.cl/noticia/29129/deportes-antofagasta-goleo-a-san-marcos-de-arica-y-toma-ventaja-en-su-llave
+|goals1     =
+|goals2     = [[Pablo Corral|Corral]] {{goal|23}}<br>[[José Pablo Soda|Soda]] {{goal|57||64}}<br>[[Germán Estigarribia|Estigarribia]] {{goal|87}}
+|stadium    = [[Estadio Carlos Dittborn]]
+|location   = [[Arica]]
+|attendance = 
+|referee    = Ángelo Hermosilla
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|29|df=y}}
+|time       = 20:00
+|team1      = [[Curicó Unido]]
+|team2      = [[Club Deportivo Palestino|Palestino]]
+|score      = 2–1
+|report     = http://www.anfp.cl/noticia/29177/curico-unido-vencio-en-el-ultimo-suspiro-a-palestino-y-da-el-primer-golpe
+|goals1     = [[Nelson Rebolledo|Rebolledo]] {{goal|84}} <br> [[Francisco Ronaldo Silva|F. Silva]] {{goal|90+4}}
+|goals2     = [[Richard Paredes|R. Paredes]] {{goal|8}}
+|stadium    = [[Estadio La Granja|La Granja]]
+|location   = [[Curicó]]
+|attendance = 1,814
+|referee    = Cristian Andaur Bobadilla
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|30|df=y}}
+|time       = 18:00
+|team1      = [[Audax Italiano]]
+|team2      = [[Club Universidad de Chile|Universidad de Chile]]
+|score      = 0–3
+|report     = http://www.anfp.cl/noticia/29187/universidad-de-chile-saca-ventaja-en-su-serie-con-triunfo-como-visita-ante-audax-italiano
+|goals1     =
+|goals2     = [[Isaac Díaz|Díaz]] {{goal|33}}<br>[[Mauricio Pinilla|Pinilla]] {{goal|40||44}}
+|stadium    = [[Estadio Bicentenario de La Florida]]
+|location   = [[La Florida, Chile|La Florida]], [[Santiago]]
+|attendance = 4,874
+|referee    = Patricio Polic
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|30|df=y}}
+|time       = 20:30
+|team1      = [[Deportes Iberia|Iberia]]
+|team2      = [[Colo-Colo]]
+|score      = 3–2
+|report     = http://www.anfp.cl/noticia/29189/deportes-iberia-lo-da-vuelta-y-da-el-primer-golpe-ante-colo-colo
+|goals1     = [[Diego Opazo|Opazo]] {{goal|60}}<br>[[Marcelo Jorquera|Jorquera]] {{goal|83}}<br>[[Alexis Delgado (footballer)|Delgado]] {{goal|85}}
+|goals2     = [[Gonzalo Fierro|Fierro]] {{goal|50}}<br>[[Nicolás Maturana|Maturana]] {{goal|57}}
+|stadium    = [[Estadio Municipal de Concepción|Estadio Ester Roa]]
+|location   = [[Concepción, Chile|Concepción]]
+|attendance = 12,210
+|referee    = Francisco Gilabert
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|8|31|df=y}}
+|time       = 16:30
+|team1      = [[O'Higgins F.C.|O'Higgins]]
+|team2      = [[Santiago Wanderers]]
+|score      = 0–2
+|report     = http://www.anfp.cl/noticia/29196/santiago-wanderers-da-el-primer-paso-venciendo-a-ohiggins-en-rancagua
+|goals1     =
+|goals2     = [[Enzo Gutiérrez|E. Gutiérrez]] {{goal|2}}<br>[[Roberto Saldías|Saldías]] {{goal|45+2}}
+|stadium    = [[Estadio El Teniente]]
+|location   = [[Rancagua]]
+|attendance = 2,380
+|referee    = [[Jorge Osorio]]
+}}
+
+{{reflist|group=note}}
+
+===Second leg===
+{{Football box collapsible
+|date       = {{Start date|2017|8|30|df=y}}
+|time       = 16:00
+|team1      = [[Unión San Felipe]]
+|team2      = '''[[Deportes Temuco]]'''
+|score      = 1–0
+|aggregatescore = 1–0
+|report     = http://www.anfp.cl/noticia/29188/union-san-felipe-vence-por-la-minima-a-deportes-temuco-y-es-el-primer-cuartofinalista
+|goals1     = [[Miguel Orellana|Orellana]] {{goal|22}}
+|goals2     = 
+|stadium    = [[Estadio Municipal de San Felipe]]
+|location   = [[San Felipe, Chile|San Felipe]]
+|attendance = 671
+|referee    = [[Julio Bascuñán]]
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|9|1|df=y}}
+|time       = 20:00
+|team1      = '''[[Coquimbo Unido]]'''
+|team2      = [[San Luis de Quillota]]
+|score      = 1–4
+|aggregatescore = 1–7
+|report     = http://www.anfp.cl/noticia/29204/san-luis-vence-a-coquimbo-unido-y-avanza-a-cuartos-de-final
+|goals1     = [[Camilo Melivilú|Melivilú]] {{goal|78}}
+|goals2     = [[Mauro Andrés Caballero|Caballero]] {{goal|26|pen.|57}}<br>[[Gerson Martínez|Martínez]] {{goal|49}}<br>[[Ignacio Lara|Lara]] {{goal|84}}
+|stadium    = [[Estadio Municipal Francisco Sánchez Rumoroso|Francisco Sánchez Rumoroso]]
+|location   = [[Coquimbo]]
+|attendance = 2,630
+|referee    = Ángelo Hermosilla
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|9|2|df=y}}
+|time       = 12:00
+|team1      = '''[[Club Deportivo Palestino|Palestino]]'''
+|team2      = [[Curicó Unido]]
+|score      = 1–2
+|aggregatescore = 2–4
+|report     = http://www.anfp.cl/noticia/29205/curico-unido-es-el-tercer-cuartofinalista-tras-dejar-en-el-camino-a-palestino
+|goals1     = [[Roberto Gutiérrez|R. Gutiérrez]] {{goal|3}}
+|goals2     = [[Gabriel Vargas (footballer, born 1983)|Vargas]] {{goal|32}}<br>[[José Luis Silva|J. Silva]] {{goal|90}}
+|stadium    = [[Estadio Municipal de La Cisterna]]
+|location   = [[La Cisterna]], [[Santiago]]
+|attendance = 
+|referee    = [[Julio Bascuñán]]
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|9|2|df=y}}
+|time       = 19:00
+|team1      = [[Club Universidad de Chile|Universidad de Chile]]
+|team2      = '''[[Audax Italiano]]'''
+|score      = 1–0
+|aggregatescore = 4–0
+|report     = http://www.anfp.cl/noticia/29209/universidad-de-chile-vence-a-audax-italiano-y-es-el-cuarto-equipo-en-sumarse-a-los-cuartos-de-final
+|goals1     = [[Isaac Díaz|Díaz]] {{goal|5}}
+|goals2     = 
+|stadium    = [[Estadio Nacional Julio Martínez Prádanos|Estadio Nacional]]
+|location   = [[Ñuñoa]], [[Santiago]]
+|attendance = 23,098
+|referee    = [[Piero Maza]]
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|9|3|df=y}}
+|time       = 17:00
+|team1      = '''[[Colo-Colo]]'''
+|team2      = [[Deportes Iberia|Iberia]]
+|score      = 0–2
+|aggregatescore = 2–5
+|report     = http://www.anfp.cl/noticia/29219/deportes-iberia-se-queda-con-la-llave-ante-colo-colo-y-es-el-quinto-cuartofinalista
+|goals1     =
+|goals2     = [[Braulio Baeza (footballer)|Baeza]] {{goal|5||66}}
+|stadium    = [[Estadio Monumental David Arellano|Estadio Monumental]]
+|location   = [[Macul]], [[Santiago]]
+|attendance = 12,477
+|referee    = Patricio Polic
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|9|3|df=y}}
+|time       = 20:00
+|team1      = [[Santiago Wanderers]]
+|team2      = '''[[O'Higgins F.C.|O'Higgins]]'''
+|score      = 2–0
+|aggregatescore = 4–0
+|report     = http://www.anfp.cl/noticia/29221/santiago-wanderers-avanzo-a-cuartos-de-final-tras-quedarse-con-la-llave-ante-ohiggins
+|goals1     = [[Ezequiel Luna|Luna]] {{goal|38}}<br>[[Luis Pavez Muñoz|Pavez]] {{goal|90+1}}
+|goals2     = 
+|stadium    = [[Estadio Elías Figueroa Brander]]
+|location   = [[Valparaíso]]
+|attendance = 
+|referee    = César Deischler
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|9|6|df=y}}
+|time       = 19:45
+|team1      = [[C.D. Antofagasta|Deportes Antofagasta]]
+|team2      = '''[[San Marcos de Arica]]'''
+|score      = 4–2
+|aggregatescore = 8–2
+|report     = http://www.anfp.cl/noticia/29235/deportes-antofagasta-avanza-a-cuartos-de-final-superando-a-san-marcos-de-arica
+|goals1     = [[Paulo Magalhães|Magalhães]] {{goal|10||27}}<br>[[Luis Gabriel Valenzuela|L. Valenzuela]] {{goal|25}}<br>[[Jason Flores|Flores]] {{goal|37}}
+|goals2     = [[Octavio Pozo|Pozo]] {{goal|7}}<br>[[Alejandro Gaete|Gaete]] {{goal|58}}
+|stadium    = [[Estadio Regional de Antofagasta|Estadio Regional Calvo y Bascuñan]]
+|location   = [[Antofagasta]]
+|attendance = 
+|referee    = Felipe González
+}}
+{{Football box collapsible
+|date       = {{Start date|2017|9|6|df=y}}
+|time       = 20:00
+|team1      = [[Huachipato]]
+|team2      = '''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|score      = 3–2
+|aggregatescore = 4–3
+|report     = http://www.anfp.cl/noticia/29237/huachipato-se-queda-con-la-llave-ante-la-uc-y-es-el-ultimo-en-conseguir-boletos-a-cuartos-de-final
+|goals1     = [[Yeferson Soteldo|Soteldo]] {{goal|14||68}}<br>[[Jorge Ortega|Ortega]] {{goal|81}}
+|goals2     = [[Diego Buonanotte|Buonanotte]] {{goal|58}}<br>[[Cristián Álvarez (footballer, born 1980)|Álvarez]] {{goal|90+1}}
+|stadium    = [[Estadio CAP]]
+|location   = [[Talcahuano]]
+|attendance = 
+|referee    = [[Julio Bascuñán]]
+}}
+
+==Quarterfinals==
+The schedule was released on 7 September. Matches were played from 13 September to 9 October.<ref>{{cite news|title=La Copa Chile MTS ya tiene a los ochos clubes que siguen en carrera|trans-title=Copa Chile MTS already has the eight teams which are still in competition|url=http://www.anfp.cl/noticia/29240/la-copa-chile-mts-ya-tiene-a-los-ochos-clubes-que-siguen-en-carrera|accessdate=7 September 2017|publisher=ANFP|date=7 September 2017|language=Spanish}}</ref>
+{{TwoLeg start}}
+{{TwoLegResult|[[Curicó Unido]]||1–1 {{pso|2–4}}|'''[[C.D. Antofagasta|Deportes Antofagasta]]'''||1–1|0–0}}
+{{TwoLegResult|[[San Luis de Quillota|San Luis]]||2–3|'''[[Club Universidad de Chile|Universidad de Chile]]'''||0–1|2–2}}
+{{TwoLegResult|[[Deportes Iberia|Iberia]]||2–2 {{pso|3–4}}|'''[[Santiago Wanderers]]'''||1–1|1–1}}
+{{TwoLegResult|[[Unión San Felipe]]||2–4|'''[[Huachipato]]'''||1–3|1–1}}
+|}
+===First leg===
+{{Football box collapsible
+|date         = {{Start date|2017|9|13|df=y}}
+|time         = 17:30
+|team1        = [[Curicó Unido]]
+|score        = 1–1
+|report       = http://www.anfp.cl/noticia/29294/deportes-antofagasta-empata-sobre-la-hora-ante-curico-unido-en-el-inicio-de-los-cuartos-de-final
+|team2        = [[C.D. Antofagasta|Deportes Antofagasta]]
+|goals1       = [[Gary Tello|Tello]] {{goal|63}}
+|goals2       = [[Pablo Corral|Corral]] {{goal|90+1}}
+|stadium      = [[Estadio La Granja]]
+|location     = [[Curicó]]
+|attendance   = 2,000
+|referee      = Franco Arrué
+}}
+{{Football box collapsible
+|date         = {{Start date|2017|9|13|df=y}}
+|time         = 20:00
+|team1        = [[Unión San Felipe]]
+|score        = 1–3
+|report       = http://www.anfp.cl/noticia/29296/huachipato-da-el-primer-paso-venciendo-como-visitante-a-union-san-felipe
+|team2        = [[Huachipato]]
+|goals1       = [[Emmanuel Pío|Pío]] {{goal|36}}
+|goals2       = [[Juan Córdova|Córdova]] {{goal|47}}<br>[[Yeferson Soteldo|Soteldo]] {{goal|64}}<br>[[Jorge Ortega|Ortega]] {{goal|67}}
+|stadium      = [[Estadio Municipal de San Felipe|Estadio Municipal]]
+|location     = [[San Felipe, Chile|San Felipe]]
+|attendance   = 
+|referee      = Héctor Jona
+}}
+{{Football box collapsible
+|date         = {{Start date|2017|9|14|df=y}}
+|time         = 17:30
+|team1        = [[San Luis de Quillota]]
+|score        = 0–1
+|report       = http://www.anfp.cl/noticia/29304/universidad-de-chile-tomo-leve-ventaja-en-su-llave-tras-vencer-a-san-luis
+|team2        = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1       = 
+|goals2       = [[Fabián Monzón|Monzón]] {{goal|29}}
+|stadium      = [[Estadio Municipal Lucio Fariña Fernández|Estadio Lucio Fariña]]
+|location     = [[Quillota]]
+|attendance   = 3,370
+|referee      = Eduardo Gamboa
+}}
+{{Football box collapsible
+|date         = {{Start date|2017|9|14|df=y}}
+|time         = 20:00
+|team1        = [[Deportes Iberia|Iberia]]
+|score        = 1–1
+|report       = http://www.anfp.cl/noticia/29308/santiago-wanderers-rescato-un-empate-sobre-la-hora-ante-deportes-iberia-y-deja-la-llave-abierta
+|team2        = [[Santiago Wanderers]]
+|goals1       = [[Mauricio Gómez|Gómez]] {{goal|55}}
+|goals2       = [[Enzo Gutiérrez|E. Gutiérrez]] {{goal|90}}
+|stadium      = [[Estadio Municipal de Los Ángeles|Estadio Municipal]]
+|location     = [[Los Ángeles, Chile|Los Ángeles]]
+|attendance   = 2,651
+|referee      = Cristián Andaur
+}}
+
+===Second leg===
+{{Football box collapsible
+|date         = {{Start date|2017|9|27|df=y}}
+|time         = 18:00
+|team1        = [[Santiago Wanderers]]
+|score        = 1–1
+|aggregatescore = 2–2
+|report       = http://www.anfp.cl/noticia/29389/santiago-wanderers-es-el-primer-semifinalista-tras-imponerse-en-penales-frente-a-deportes-iberia
+|team2        = '''[[Deportes Iberia|Iberia]]'''
+|goals1       = [[Jean Paul Pineda|Pineda]] {{goal|46}}
+|goals2       = [[Mario Pardo (footballer)|Pardo]] {{goal|56}}
+|stadium      = [[Estadio Elías Figueroa Brander|Estadio Elías Figueroa]]
+|location     = [[Valparaíso]]
+|attendance   = 4,893
+|referee      = Ángelo Hermosilla
+|penalties1   = [[Enzo Gutiérrez|E. Gutiérrez]] {{pengoal}}<br>[[Andrés Robles|Robles]] {{penmiss}}<br>[[Jean Paul Pineda|Pineda]] {{pengoal}}<br>[[Marco Medel|Medel]] {{pengoal}}<br>[[César Cortés|C. Cortés]] {{pengoal}}
+|penaltyscore = 4–3
+|penalties2   = {{pengoal}} [[Sebastián Silva (footballer)|S. Silva]]<br>{{pengoal}} [[Braulio Baeza (footballer)|Baeza]]<br>{{pengoal}} [[Juan Gutiérrez (Chilean footballer)|J. Gutiérrez]]<br>{{penmiss}} Delgado<br>{{penmiss}} [[Diego González Fuentes|D. González]]
+}}
+{{Football box collapsible
+|date         = {{Start date|2017|9|27|df=y}}
+|time         = 21:00
+|team1        = [[Huachipato]]
+|score        = 1–1
+|aggregatescore = 4–2
+|report       = http://anfp.cl/noticia/29390/huachipato-mantuvo-la-ventaja-sobre-union-san-felipe-y-avanzo-a-semifinales
+|team2        = '''[[Unión San Felipe]]'''
+|goals1       = [[Jorge Ortega|Ortega]] {{goal|69}}
+|goals2       = Ri. González {{goal|48}}
+|stadium      = [[Estadio CAP]]
+|location     = [[Talcahuano]]
+|attendance   = 5,000
+|referee      = Cristián Andaur
+}}
+{{Football box collapsible
+|date         = {{Start date|2017|10|8|df=y}}
+|time         = 16:00
+|team1        = [[C.D. Antofagasta|Deportes Antofagasta]]
+|score        = 0–0
+|aggregatescore = 1–1
+|report       = http://www.anfp.cl/noticia/29468/deportes-antofagasta-vencio-en-penales-a-curico-unido-y-saco-pasajes-a-semifinales
+|team2        = '''[[Curicó Unido]]'''
+|goals1       = 
+|goals2       = 
+|stadium      = [[Estadio Regional de Antofagasta|Estadio Regional Calvo y Bascuñán]]
+|location     = [[Antofagasta]]
+|attendance   = 3,066
+|referee      = [[Piero Maza]]
+|penalties1   = [[Luis Gabriel Valenzuela|L. Valenzuela]] {{pengoal}}<br>[[Flavio Ciampichetti|Ciampichetti]] {{pengoal}}<br>[[Bruno Romo|B. Romo]] {{pengoal}}<br>[[Pablo Corral|Corral]] {{pengoal}}
+|penaltyscore = 4–2
+|penalties2   = {{penmiss}} [[Nelson Rebolledo|Rebolledo]]<br>{{pengoal}} Alvarado<br>{{penmiss}} Gauna<br>{{pengoal}} [[Sebastián Zúñiga|Zúñiga]]
+}}
+{{Football box collapsible
+|date         = {{Start date|2017|10|9|df=y}}
+|time         = 17:00
+|team1        = [[Club Universidad de Chile|Universidad de Chile]]
+|score        = 2–2
+|aggregatescore = 3–2
+|report       = http://www.anfp.cl/noticia/29476/la-u-empato-con-san-luis-y-es-el-ultimo-clasificado-a-semifinales
+|team2        = '''[[San Luis de Quillota]]'''
+|goals1       = [[Sebastián Ubilla|Ubilla]] {{goal|42}}<br>[[Nicolás Guerra|Guerra]] {{goal|47}}
+|goals2       = [[Ronald González Tabilo|Ro. González]] {{goal|84}}<br>[[Johan Manuel Bravo|Bravo]] {{goal|90+1}}
+|stadium      = [[Estadio Nacional Julio Martínez Prádanos|Estadio Nacional]]
+|location     = [[Ñuñoa]], [[Santiago]]
+|attendance   = 28,098
+|referee      = César Deischler
+}}
+
+==Semifinals==
+Matches were played from 18 to 25 October.
+{{TwoLeg start}}
+{{TwoLegResult|'''[[Club Universidad de Chile|Universidad de Chile]]'''||2–1|[[C.D. Antofagasta|Deportes Antofagasta]]||2–0|0–1}}
+{{TwoLegResult|'''[[Santiago Wanderers]]'''||1–1 {{pso|5–3}}|[[Huachipato]]||1–1|0–0}}
+|}
+
+===First leg===
+{{football box collapsible
+|date = {{Start date|2017|10|18|df=y}}
+|time = 18:00
+|score = 1–1
+|report = http://www.anfp.cl/noticia/29537/santiago-wanderers-y-huachipato-dejan-la-llave-abierta-tras-igualar-en-valparaiso
+|team1 = [[Santiago Wanderers]]
+|goals1 = [[Mario López Quintana|López]] {{goal|28}}
+|team2 = [[Huachipato]]
+|goals2 = [[Jorge Ortega|Ortega]] {{goal|50}}
+|stadium = [[Estadio Elías Figueroa Brander|Estadio Elías Figueroa]]
+|location = [[Valparaíso]]
+|attendance = 4,595
+|referee = Eduardo Gamboa
+}}
+{{football box collapsible
+|date = {{Start date|2017|10|18|df=y}}
+|time = 21:00
+|score = 2–0
+|report = http://www.anfp.cl/noticia/29543/la-u-supera-a-deportes-antofagasta-dando-el-primer-paso-a-la-final
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1 = [[Matías Rodríguez (footballer, born 1986)|M. Rodríguez]] {{goal|13}}<br>[[Nicolás Guerra|Guerra]] {{goal|45+4}}
+|team2 = [[C.D. Antofagasta|Deportes Antofagasta]]
+|goals2 = 
+|stadium = [[Estadio Nacional Julio Martínez Prádanos|Estadio Nacional]]
+|location = [[Ñuñoa]], [[Santiago]]
+|attendance = 22,207
+|referee = Patricio Polic
+}}
+
+===Second leg===
+{{football box collapsible
+|date = {{Start date|2017|10|25|df=y}}
+|time = 18:00
+|score = 0–0
+|aggregatescore = 1–1
+|report = http://www.anfp.cl/noticia/29597/santiago-wanderers-es-el-primer-finalista-tras-vencer-a-huachipato-por-lanzamientos-penales
+|team1 = '''[[Huachipato]]'''
+|goals1 = 
+|team2 = [[Santiago Wanderers]]
+|goals2 = 
+|stadium = [[Estadio CAP]]
+|location = [[Talcahuano]]
+|attendance = 3,477
+|referee = [[Jorge Osorio]]
+|penalties1   = [[Leonardo Povea|Povea]] {{pengoal}}<br>[[Jorge Ortega|Ortega]] {{pengoal}}<br>[[Claudio Sepúlveda|Sepúlveda]] {{pengoal}}<br>Zoch {{penmiss}}
+|penaltyscore = 3–5
+|penalties2   = {{pengoal}} [[Enzo Gutiérrez|E. Gutiérrez]]<br>{{pengoal}} [[Jean Paul Pineda|Pineda]]<br>{{pengoal}} [[Marco Medel|Medel]]<br>{{pengoal}} [[Gabriel Castellón|Castellón]]<br>{{pengoal}} [[César Cortés|C. Cortés]]
+}}
+{{football box collapsible
+|date = {{Start date|2017|10|25|df=y}}
+|time = 21:15
+|score = 1–0
+|aggregatescore = 1–2
+|report = http://www.anfp.cl/noticia/29598/la-u-accede-a-la-gran-final-pese-a-caer-frente-a-deportes-antofagasta
+|team1 = '''[[C.D. Antofagasta|Deportes Antofagasta]]'''
+|goals1 = [[Pablo Corral|Corral]] {{goal|87|pen.}}
+|team2 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals2 = 
+|stadium = [[Estadio Regional de Antofagasta|Estadio Regional Calvo y Bascuñán]]
+|location = [[Antofagasta]]
+|attendance = 6,824
+|referee = [[Julio Bascuñán]]
+}}
+
+==Final==
+On 26 October 2017, the ANFP announced that the Copa Chile Final would be played on 11 November 2017 in Concepción.<ref>{{cite web|title=¡Programación confirmada! @udechile y @swanderers definirán al campeón de la #CopaChileMTS el 11 de noviembre. 17:00 horas, en el Ester Roa|trans-title=Schedule confirmed! U. de Chile and Wanderers will define the Copa Chile MTS winner on 11 November, 17:00, at the Ester Roa stadium|url=https://twitter.com/ANFPChile/status/923590667493879808|website=Twitter|publisher=@ANFPChile|accessdate=26 October 2017|language=Spanish|date=26 October 2017}}</ref>
+
+{{Football box
+|date         = {{Start date|2017|11|11|df=y}}
+|time         = 17:00
+|team1        = [[Club Universidad de Chile|Universidad de Chile]]
+|score        = 1–3
+|report       = http://www.anfp.cl/noticia/29709/santiago-wanderers-derroto-a-la-u-y-es-el-nuevo-campeon-de-la-copa-chile-mts
+|team2        = [[Santiago Wanderers]]
+|goals1       = [[David Pizarro|Pizarro]] {{goal|73}}
+|goals2       = [[Enzo Gutiérrez|E. Gutiérrez]] {{goal|34||71|pen.}}<br>[[Jean Paul Pineda|Pineda]] {{goal|51}}
+|stadium      = [[Estadio Municipal de Concepción|Estadio Ester Roa]], [[Concepción, Chile|Concepción]]
+|attendance   = 24,246
+|referee      = Eduardo Gamboa
+|penalties1   = 
+|penaltyscore = 
+|penalties2   = 
+}}
+
+==Top goalscorers==
+{| class="wikitable"
+|-
+!width=28| Pos !! Player !! Club !! Goals
+|-
+|align=center rowspan=1| 1
+| {{flagicon|PAR}} [[Jorge Ortega]] || [[Huachipato]] ||align=center| 6
+|-
+|align=center rowspan=1| 2
+| {{flagicon|ARG}} [[Enzo Gutiérrez]] || [[Santiago Wanderers]] ||align=center| 5
+|-
+|align=center rowspan=1| 3
+| {{flagicon|VEN}} [[Yeferson Soteldo]] || [[Huachipato]] ||align=center| 4
+|-
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.anfp.cl/copa-chile Official site of the Copa Chile] {{in lang|es}}
+
+{{Copa Chile}}
+{{2017 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2017 Copa Chile}}
+[[Category:2017 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|2017]]
+[[Category:2017 in Chilean football|Copa Chile]]

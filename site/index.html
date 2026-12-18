@@ -20,6 +20,9 @@
   <button role="tab" data-tab="tabla" aria-selected="true">Tabla histórica</button>
   <button role="tab" data-tab="equipo">Equipo</button>
   <button role="tab" data-tab="h2h">Cara a cara</button>
+  <button role="tab" data-tab="copa">Copa Chile</button>
+  <button role="tab" data-tab="jugadores">Jugadores</button>
+  <button role="tab" data-tab="arbitros">Árbitros</button>
   <button role="tab" data-tab="partidos">Partidos</button>
   <button role="tab" data-tab="localia">Localía</button>
   <button role="tab" data-tab="sql">SQL</button>
@@ -35,6 +38,7 @@
     <label><input type="checkbox" name="phase" value="group" checked> Grupos</label>
     <label><input type="checkbox" name="phase" value="playoff"> Playoffs/liguillas</label>
     <label><input type="checkbox" name="phase" value="promotion_relegation"> Promoción</label>
+    <label><input type="checkbox" name="phase" value="cup"> Copa Chile</label>
   </fieldset>
   <label>Puntos por victoria
     <select id="f-pts"><option value="3">3 (estándar actual)</option><option value="2">2 (sistema antiguo)</option></select>
@@ -68,6 +72,42 @@
     </div>
     <div id="h-tiles" class="tiles"></div>
     <div class="table-wrap"><table id="h-list"></table></div>
+  </section>
+
+  <section id="tab-copa" class="tab" hidden>
+    <h2>Copa Chile</h2>
+    <p class="muted">Todas las ediciones con página en English Wikipedia (1958–2026, con huecos: algunas ediciones antiguas no traen cuadro de resultados). Se suman a las estadísticas de otras pestañas marcando «Copa Chile» en los filtros; por defecto quedan fuera para no mezclar liga y copa.</p>
+    <div id="c-tiles" class="tiles"></div>
+    <h3>Títulos por club</h3>
+    <div id="c-chart" class="chart"></div>
+    <h3>Ediciones</h3>
+    <div class="table-wrap"><table id="c-table"></table></div>
+  </section>
+
+  <section id="tab-jugadores" class="tab" hidden>
+    <div class="row-head"><h2>Goleadores</h2><label>Buscar <input id="j-q" type="search" placeholder="Esteban Paredes" autocomplete="off"></label></div>
+    <p class="callout">Cobertura: los goles con autor y minuto existen sobre todo <b>desde 1992</b> (fichas de es.wikipedia) y en las copas recientes; antes solo hay marcadores. No hay alineaciones ni tarjetas, así que no se calculan minutos jugados ni goles por partido jugado. Un jugador es el artículo de Wikipedia al que enlaza la ficha; si la ficha no lo enlaza, el gol no se atribuye. Los autogoles no se cuentan al autor.</p>
+    <div id="j-tiles" class="tiles"></div>
+    <h3>Máximos goleadores en el rango elegido</h3>
+    <div id="j-chart" class="chart"></div>
+    <div id="j-one" hidden><h3 id="j-one-title"></h3><div id="j-one-chart" class="chart"></div></div>
+    <h3>Tabla</h3>
+    <div class="table-wrap"><table id="j-table"></table></div>
+  </section>
+
+  <section id="tab-arbitros" class="tab" hidden>
+    <h2>Árbitros</h2>
+    <p class="callout">Cobertura: el árbitro figura en ~7.400 partidos, casi todos desde 1992 (y sin dato en varios años 1995–2004). Los penales son los <b>convertidos</b> que aparecen en las fichas, no los cobrados. Lo que se mide es lo que el dato permite: resultados y goles, no decisiones arbitrales.</p>
+    <div id="a-tiles" class="tiles"></div>
+    <h3>Árbitros con más partidos</h3>
+    <div id="a-chart" class="chart"></div>
+    <h3>Ranking (≥30 partidos)</h3>
+    <div class="table-wrap"><table id="a-table"></table></div>
+    <h3>¿Un árbitro favorece a un equipo?</h3>
+    <p class="muted">Para cada árbitro con ≥10 partidos de un equipo se compara el rendimiento del equipo con ese árbitro contra el mismo equipo con otros árbitros, separando local y visita. Con decenas de árbitros, algunos saldrán «significativos» por puro azar, por eso se muestra cuántos esperaría el azar y cuántos sobreviven a la corrección por comparaciones múltiples.</p>
+    <div class="row-head"><span></span><select id="a-team" aria-label="Equipo"></select></div>
+    <p id="a-verdict" class="callout"></p>
+    <div class="table-wrap"><table id="a-team-table"></table></div>
   </section>
 
   <section id="tab-partidos" class="tab" hidden>
@@ -138,5 +178,6 @@
   Datos: English y Spanish Wikipedia (CC BY-SA 4.0), con verificación de CFDB y RSSSF. Código: MIT. ¿Un error? Corrígelo en Wikipedia o abre un issue en el repositorio.
 </footer>
 <script src="app.js"></script>
+<script src="extra.js"></script>
 </body>
 </html>

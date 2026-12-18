@@ -1,0 +1,304 @@
+{{ infobox football tournament season
+| title = [[Copa Chile]]
+| year = 1959
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = 
+| second = 
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1958 Copa Chile|1958]]
+| next_season = [[1960 Copa Preparación|1960]]
+}}
+
+The '''1959 Copa Chile''' was the second edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on November 21, 1959, and concluded on December 22, 1959. [[Santiago Wanderers]] won the competition for the first time, beating [[Deportes La Serena]] on the final.
+
+Matches were scheduled to be played at the stadium of the team named first on the date specified for each round. From the beginning of the second Round, if scores were level after 90 minutes had been played, an [[Extra time (association football)|extra time]] took place.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| First round || 21 November 1959<br />2 December 1959
+|-
+| Second round || 5–6 December 1959
+|-
+| Quarterfinals || 12 December 1959
+|-
+| Semifinals || 19 December 1959
+|-
+| Finals || 22 December 1959
+|}
+
+==First round==
+
+{| class="wikitable" style="text-align: center;"
+|-
+!colspan=3|Teams
+!colspan=2|Scores
+!colspan=3|Tie-breakers
+|-
+!width="210"|Team #1
+!width="50"|[[Playoff format|Agg.]]
+!width="190"|Team #2
+!width="55"|1st leg
+!width="55"|2nd leg
+!width="50"|Replay
+|-
+|align=right| '''[[Audax Italiano]]'''
+|8–3
+|align=left| San Bernardo Central
+|6–1
+|2–2
+|—
+|-
+|align=right| '''[[Deportes Magallanes|Magallanes]]'''
+|1–1
+|align=left| [[Fernández Vial]]
+|1–0
+|0–1
+|4—2
+|-
+|align=right| '''[[Colo-Colo]]'''
+|6–2
+|align=left| Selección Arica
+|6–0
+|0–2
+|—
+|-
+|align=right| '''[[Club Universidad de Chile|Universidad de Chile]]'''
+|2–0
+|align=left| [[Ñublense]]
+|0–0
+|2–0
+|—
+|-
+|align=right| '''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|5–4
+|align=left| [[Deportes Colchagua|Deportivo San Fernando]]
+|3–2
+|2–2
+|—
+|-
+|align=right| '''[[Santiago Wanderers]]'''
+|6–5
+|align=left| [[Unión San Felipe]]
+|4–2
+|2–3
+|—
+|-
+|align=right| '''[[Unión La Calera]]'''
+|6–5
+|align=left| [[San Luis de Quillota|San Luis]]
+|2–3
+|4–2
+|—
+|-
+|align=right| '''[[O'Higgins F.C.|O'Higgins]]'''
+|6–3
+|align=left| Universidad Técnica
+|3–2
+|3–1
+|—
+|-
+|align=right| Selección Cauquenes
+|1–6
+|align=left| '''[[Unión Española]]'''
+|1–3
+|0–3
+|—
+|-
+|align=right| Selección Calama
+|0–7
+|align=left| '''[[Deportes La Serena]]'''
+|0–1
+|0–6
+|—
+|-
+|align=right| '''[[Trasandino de Los Andes|Trasandino]]'''
+|4–2
+|align=left| [[Ferrobádminton]]
+|2–1
+|2–1
+|—
+|-
+|align=right| '''[[Deportivo Thomas Bata|Thomas Bata]]'''
+|5–4
+|align=left| [[C.D. Green Cross|Green Cross]]
+|3–3
+|2–1
+|—
+|-
+|align=right| Selección Copiapó
+|2–5
+|align=left| '''[[Santiago Morning]]'''
+|2–4
+|0–1
+|—
+|-
+|align=right| [[Naval de Talcahuano|Naval]]
+|2–5
+|align=left| '''[[C.D. Palestino|Palestino]]'''
+|1–1
+|1–4
+|—
+|-
+|align=right| '''[[Rangers de Talca|Rangers]]'''
+|5–3
+|align=left| Selección Pitrufquén
+|5–1
+|0–2
+|—
+|-
+|align=right| [[Coquimbo Unido]]
+|2–7
+|align=left| '''[[Everton de Viña del Mar|Everton]]'''
+|1–2
+|1–5
+|—
+|-
+|}
+
+==Second round==
+
+{| class="wikitable" style="text-align: center"
+|-
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|align=right| '''[[O'Higgins F.C.|O'Higgins]]'''
+|3&ndash;0
+|align=left| [[Unión Española]]
+|-
+|align=right| '''[[Colo-Colo]]'''
+|4&ndash;0
+|align=left| [[Everton de Viña del Mar|Everton]]
+|-
+|align=right| '''[[Deportes La Serena]]'''
+|6&ndash;0
+|align=left| [[Deportivo Thomas Bata|Thomas Bata]]
+|-
+|align=right| '''[[Santiago Wanderers]]'''
+|4&ndash;3
+|align=left| [[Unión La Calera]]
+|-
+|align=right| [[Rangers de Talca|Rangers]]
+|3&ndash;3 ([[Coin toss|ct]])
+|align=left| '''[[Deportes Magallanes|Magallanes]]'''
+|-
+|align=right| [[C.D. Palestino|Palestino]]
+|2&ndash;2 ([[Coin toss|ct]])
+|align=left| '''[[Trasandino de Los Andes|Trasandino]]'''
+|-
+|align=right| '''[[Club Universidad de Chile|Universidad de Chile]]'''
+|3&ndash;1
+|align=left| [[Audax Italiano]]
+|-
+|align=right|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|3&ndash;1 
+|align=left|[[Santiago Morning]]
+|}
+
+==Quarterfinals==
+
+{| class="wikitable" style="text-align: center"
+|-
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|align=right| '''[[Club Universidad de Chile|Universidad de Chile]]'''
+|5&ndash;3
+|align=left| [[Deportes Magallanes|Magallanes]]
+|-
+|align=right| '''[[Colo-Colo]]'''
+|2&ndash;1
+|align=left| [[O'Higgins F.C.|O'Higgins]]
+|-
+|align=right| '''[[Santiago Wanderers]]'''
+|2&ndash;1
+|align=left| [[Club Deportivo Universidad Católica|Universidad Católica]]
+|-
+|align=right| '''[[Deportes La Serena]]'''
+|1&ndash;0
+|align=left| [[Trasandino de Los Andes|Trasandino]]
+|}
+
+==Semifinals==
+{{football box
+|date=December 19, 1959
+|team1=[[Club Universidad de Chile|Universidad de Chile]]
+|score= 2 &ndash; 3
+|report=
+|team2=[[Deportes La Serena]]
+|goals1= [[Carlos Campos Silva|Campos]] {{goal|23}}, {{goal|70}} 
+|goals2={{goal|7}} López<br />{{goal|18}} Pérez<br />{{goal|67}} [[Orlando Aravena|Aravena]]
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=15,685
+|referee=D. Santos}}
+----
+{{football box
+|date=December 19, 1959
+|team1=[[Colo-Colo]]
+|score= 0 &ndash; 4
+|report=
+|team2=[[Santiago Wanderers]]
+|goals1=
+|goals2={{goal|9}} Bozzalla<br />{{goal|18}}, {{goal|70}} Reynoso<br />{{goal|80}} [[Armando Tobar|Tobar]] 
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=15,685
+|referee=C. Robles}}
+
+==Third-place match==
+{{football box
+|date=December 22, 1959
+|team1=[[Colo-Colo]]
+|score= 0 &ndash; 1
+|report=
+|team2=[[Club Universidad de Chile|Universidad de Chile]]
+|goals1=
+|goals2={{goal|75}} Ibarra
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=5,245
+|referee=P. Zarkadis}}
+
+==Finals==
+{{football box
+|date=December 22, 1959
+|team1=[[Santiago Wanderers]]
+|score= 5 &ndash; 1
+|report=
+|team2=[[Deportes La Serena]]
+|goals1=R. Díaz {{goal|35}}, {{goal|41}}, {{goal|55}}<br />Reynoso {{goal|49}}, {{goal|73}}
+|goals2={{goal|28|pen.}} [[Arturo Farías|Farías]]
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=5,245
+|referee=J. Silva}}
+
+==Top goalscorers==
+* [[José Sulantay]] ([[Deportes La Serena]]) 6 goals
+* Juan Soto ([[Colo-Colo]]) 6 goals
+* Héctor Torres ([[Deportes Magallanes|Magallanes]]) 6 goals
+
+==See also==
+* [[1959 Primera División de Chile|1959 Campeonato Nacional]]
+* [[Primera B (Chile)|Primera B]]
+
+==References==
+*Revista Estadio (Santiago, Chile) November, December 1959 (revised scores & information)
+*[https://web.archive.org/web/20051114183415/http://rsssf.com/tablesc/chile59.html RSSSF] (secondary source, some mistakes in it)
+
+{{Copa Chile}}
+
+{{DEFAULTSORT:Copa Chile 1959}}
+[[Category:1959 in Chilean football|Copa Chile]]
+[[Category:1959 in domestic association football cups|Chil]]
+[[Category:Copa Chile seasons|1959]]

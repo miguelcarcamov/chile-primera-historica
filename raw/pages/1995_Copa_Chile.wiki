@@ -1,0 +1,590 @@
+{{ infobox football tournament season
+| title = [[Copa Chile]]
+| year = 1995
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| winners = [[Club Deportivo Universidad Católica|Universidad Católica]]
+| second = [[C.D. Cobreloa|Cobreloa]]
+| matches =
+| goals =
+| scoring_leader = [[Alberto Acosta]] (10 goals)
+| award =
+| prev_season = [[1994 Copa Chile|1994]]
+| next_season = [[1996 Copa Chile|1996]]
+}}
+
+The '''1995 Copa Chile''' was the 25th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on February 11, 1995, and concluded on September 14, 1995. [[Club Deportivo Universidad Católica|Universidad Católica]] won the competition for their fourth time, beating [[Cobreloa]] 4–2 in the final.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 11 February 1995<br />22 March 1995
+|-
+| Second round || 10–17 May 1995
+|-
+| Quarterfinals || 1–15 August 1995
+|-
+| Semi-finals || 22–30 August 1995
+|-
+| Final || 14 September 1995
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the Quarterfinals
+|- bgcolor=#ccccff
+|Teams that progressed to the second round
+|}
+
+===Group 1A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Antofagasta|DANT]]!!width="50"|[[Regional Atacama|RATA]]!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|bgcolor="#CCCCCC"|
+|1&ndash;2
+|3&ndash;1
+|1&ndash;1
+|-
+![[Regional Atacama|R. Atacama]]
+|3&ndash;2
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|2&ndash;3
+|-
+![[Cobreloa]]
+|2&ndash;0
+|4&ndash;0
+|bgcolor="#CCCCCC"|
+|2&ndash;3
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|3&ndash;0
+|4&ndash;0
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 16
+|- bgcolor=#ccccff
+! 2
+|style="text-align: left;"| [[Cobreloa]]
+| 7
+|-
+! 3
+|style="text-align: left;"| [[Regional Atacama]]
+| 7
+|-
+! 4
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 4
+|}
+|}
+
+===Group 2A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Unión Española|UESP]]!!width="50"|[[Deportes La Serena|DLSR]]!!width="50"|[[Coquimbo Unido|COQU]]
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|2&ndash;0
+|5&ndash;0
+|-
+![[Unión Española|U. Española]]
+|1&ndash;2
+|bgcolor="#CCCCCC"|
+|0&ndash;1
+|2&ndash;0
+|-
+![[Deportes La Serena|D. La Serena]]
+|0&ndash;0
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;1
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|1&ndash;0
+|1&ndash;1
+|1&ndash;0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 13
+|- bgcolor=#ccccff
+! 2
+|style="text-align: left;"| [[Deportes La Serena]]
+| 8
+|-
+! 3
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 7
+|-
+! 4
+|style="text-align: left;"| [[Unión Española]]
+| 5
+|}
+|}
+
+===Group 3A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[O'Higgins F.C.|OHIG]]!!width="50"|[[Everton de Viña del Mar|EVER]]!!width="50"|[[C.D. Palestino|PALE]]
+|-
+![[Colo-Colo]]
+|bgcolor="#CCCCCC"|
+|3&ndash;1
+|7&ndash;1
+|1&ndash;0
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;2
+|1&ndash;1
+|-
+![[Everton de Viña del Mar|Everton]]
+|1&ndash;2
+|0&ndash;0
+|bgcolor="#CCCCCC"|
+|3&ndash;2
+|-
+![[C.D. Palestino|Palestino]]
+|2&ndash;3
+|2&ndash;3
+|0&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+!width=140 |Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Colo-Colo]]
+| 16
+|- bgcolor=#ccccff
+! 2
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 8
+|-
+! 3
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 7
+|-
+! 4
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 1
+|}
+|}
+
+===Group 4A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Temuco|DTEM]]!!width="50"|[[Provincial Osorno|POSO]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]!!width="50"|[[Huachipato|HUAC]]
+|-
+![[Deportes Temuco|D. Temuco]]
+|bgcolor="#CCCCCC"|
+|2&ndash;1
+|0&ndash;2
+|1&ndash;1
+|-
+![[Provincial Osorno|P. Osorno]]
+|0&ndash;2
+|bgcolor="#CCCCCC"|
+|0&ndash;2
+|0&ndash;1
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|1&ndash;3
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;1
+|-
+![[Huachipato]]
+|4&ndash;2
+|2&ndash;1
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 11
+|- bgcolor=#ccccff
+! 2
+|style="text-align: left;"| [[Huachipato]]
+| 11
+|-
+! 3
+|style="text-align: left;"| [[Deportes Temuco]]
+| 10
+|-
+! 4
+|style="text-align: left;"| [[Provincial Osorno]]
+| 1
+|}
+|}
+
+===Group 1B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Arica|DARI]]!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|[[Cobresal|CSAL]]!!width="50"|[[Deportes Ovalle|DOVA]]
+|-
+![[Deportes Arica|D. Arica]]
+|bgcolor="#CCCCCC"|
+|0&ndash;1
+|0&ndash;2
+|3&ndash;1
+|-
+![[Deportes Iquique|D. Iquique]]
+|3&ndash;1
+|bgcolor="#CCCCCC"|
+|0&ndash;2
+|2&ndash;1
+|-
+![[Cobresal]]
+|4&ndash;2
+|5&ndash;2
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|-
+![[Deportes Ovalle|D. Ovalle]]
+|2&ndash;0
+|0&ndash;0
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccccff
+! 1
+|style="text-align: left;"| [[Cobresal]]
+| 16
+|-
+! 2
+|style="text-align: left;"| [[Deportes Iquique]]
+| 10
+|-
+! 3
+|style="text-align: left;"| [[Deportes Ovalle]]
+| 5
+|-
+! 4
+|style="text-align: left;"| [[Deportes Arica]]
+| 3
+|}
+|}
+
+===Group 2B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Santiago Wanderers|SWAN]]!!width="50"|[[Unión La Calera|ULCA]]!!width="50"|[[Unión San Felipe|USFE]]!!width="50"|[[Audax Italiano|AUDI]]
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|bgcolor="#CCCCCC"|
+|4&ndash;0
+|2&ndash;1
+|4&ndash;1
+|-
+![[Unión La Calera|U. La Calera]]
+|0&ndash;5
+|bgcolor="#CCCCCC"|
+|1&ndash;3
+|0&ndash;1
+|-
+![[Unión San Felipe|U. San Felipe]]
+|1&ndash;3
+|3&ndash;0
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|-
+![[Audax Italiano|Audax I.]]
+|1&ndash;1
+|2&ndash;0
+|0&ndash;0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccccff
+! 1
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 16
+|-
+! 2
+|style="text-align: left;"| [[Audax Italiano]]
+| 9
+|-
+! 3
+|style="text-align: left;"| [[Unión San Felipe]]
+| 8
+|-
+! 4
+|style="text-align: left;"| [[Unión La Calera]]
+| 0
+|}
+|}
+
+===Group 3B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Melipilla|DMEL]]!!width="50"|[[Deportes Colchagua|DCOL]]!!width="50"|[[Unión Santa Cruz|USCR]]!!width="50"|[[Rangers de Talca|RANG]]
+|-
+![[Deportes Melipilla|D. Melipilla]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|1&ndash;1
+|2&ndash;2
+|-
+![[Deportes Colchagua|D. Colchagua]]
+|4&ndash;3
+|bgcolor="#CCCCCC"|
+|4&ndash;1
+|3&ndash;0
+|-
+![[Unión Santa Cruz|U. Santa Cruz]]
+|1&ndash;1
+|0&ndash;1
+|bgcolor="#CCCCCC"|
+|0&ndash;0
+|-
+![[C.S.D. Rangers|Rangers]]
+|1&ndash;1
+|1&ndash;1
+|1&ndash;0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccccff
+! 1
+|style="text-align: left;"| [[Deportes Colchagua]]
+| 13
+|-
+! 2
+|style="text-align: left;"| [[Deportes Melipilla]]
+| 7
+|-
+! 3
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 7
+|-
+! 4
+|style="text-align: left;"| [[Unión Santa Cruz]]
+| 3
+|}
+|}
+
+===Group 4B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Linares Unido|DLIN]]!!width="50"|[[Ñublense|ÑUBL]]!!width="50"|[[Fernández Vial|FVIA]]!!width="50"|[[Deportes Puerto Montt|DPMO]]
+|-
+![[Linares Unido|D. Linares]]
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|1&ndash;1
+|2&ndash;2
+|-
+![[Ñublense]]
+|2&ndash;0
+|bgcolor="#CCCCCC"|
+|4&ndash;2
+|1&ndash;1
+|-
+![[Fernández Vial]]
+|3&ndash;1
+|4&ndash;0
+|bgcolor="#CCCCCC"|
+|0&ndash;0
+|-
+![[Deportes Puerto Montt|D. Puerto Montt]]
+|0&ndash;1
+|1&ndash;2
+|2&ndash;2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccccff
+! 1
+|style="text-align: left;"| [[Ñublense]]
+| 11
+|-
+! 2
+|style="text-align: left;"| [[Fernández Vial]]
+| 9
+|-
+! 3
+|style="text-align: left;"| [[Deportes Linares]]
+| 6
+|-
+! 4
+|style="text-align: left;"| [[Deportes Puerto Montt]]
+| 4
+|}
+|}
+
+==Second round==
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Cobresal]]||3–6|'''[[Cobreloa]]'''||1–1|2–5}}
+{{TwoLegResult|[[Santiago Wanderers]]||2–3|'''[[Deportes La Serena]]'''||0–2|2–1}}
+{{TwoLegResult|[[Deportes Colchagua]]||4–6|'''[[Everton de Viña del Mar|Everton]]'''||2–1|2–5}}
+{{TwoLegResult|'''[[Ñublense]]'''||4–3|[[C.D. Huachipato|Huachipato]]||2–1|2–2}}
+|}
+
+==Quarterfinals==
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Deportes La Serena]]||3–6|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||1–5|2–1}}
+{{TwoLegResult|[[Everton de Viña del Mar|Everton]]||1–6|'''[[Deportes Concepción (Chile)|Deportes Concepción]]'''||0–2|1–4}}
+{{TwoLegResult|'''[[Cobreloa]]'''||4–3|[[C.F. Universidad de Chile|Universidad de Chile]]||3–2|1–1}}
+{{TwoLegResult|'''[[Ñublense]]'''||4–4 ([[Away goals rule|a]])|[[Colo-Colo]]||2–0|2–4}}
+|}
+
+==Semifinals==
+{{football box
+|date=August 22, 1995
+|team1=[[Ñublense]]
+|score= 1 &ndash; 3
+|report=
+|team2=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1= Valdir P. {{goal|66}}
+|goals2=[[Alberto Acosta|Acosta]] {{goal|4|pen.}}<br />[[Rodrigo Barrera|Barrera]] {{goal|42}} <br />[[Lukas Tudor|Tudor]] {{goal|60}}
+|stadium=[[Estadio Nelson Oyarzun]], [[Chillán]]
+|attendance=12,000
+|referee=E. Marin}}
+----
+{{football box
+|date=August 23, 1995
+|team1=[[Cobreloa]]
+|score= 3 &ndash; 1
+|report=
+|team2=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1= Glaría {{goal|39}}, {{goal|52}}, {{goal|90}}
+|goals2= F. Pérez {{goal|76}}
+|stadium=[[Estadio Municipal de Calama|Estadio Municipal]], [[Calama, Chile|Calama]]
+|attendance=2,627
+|referee=J. Toro}}
+----
+{{football box
+|date=August 29, 1995
+|team1=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|score= 1 &ndash; 0
+|report=
+|team2=[[Cobreloa]]
+|goals1= Guajardo {{goal|75}}
+|goals2=
+|stadium=[[Estadio Municipal de Concepción|Estadio Municipal]], [[Concepción, Chile|Concepción]]
+|attendance=8,436
+|referee=I. Guerrero}}
+----
+{{football box
+|date=August 30, 1995
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 5 &ndash; 2
+|report=
+|team2=[[Ñublense]]
+|goals1= [[Alberto Acosta|Acosta]] {{goal|27|pen.}}, {{goal|34}}, {{goal|36}}, {{goal|67}}, {{goal|86}}
+|goals2=Valdir P. {{goal|4}}, {{goal|66}}
+|stadium=[[Estadio San Carlos de Apoquindo]], [[Santiago, Chile|Santiago]]
+|attendance=3,051
+|referee=N. Mondria}}
+
+==Final==
+{{football box
+|date=September 14, 1995
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 4 &ndash; 2
+|report=
+|team2=[[Cobreloa]]
+|goals1=[[Alberto Acosta|Acosta]] {{goal|7}}<br />[[Sebastian Rozental|Rozental]] {{goal|17}} <br />[[Rodrigo Barrera|Barrera]] {{goal|60}}<br />M. Rojas {{goal|66|o.g.}}
+|goals2=Miranda {{goal|22}} <br />[[Pedro González Vera|P. González]] {{goal|44}}
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=8,328
+|referee=E. Gamboa}}
+
+==Top goalscorer==
+*[[Alberto Acosta]] ([[Club Deportivo Universidad Católica|U. Católica]]) 10 goals
+
+==See also==
+* [[1995 Chilean Primera División|1995 Campeonato Nacional]]
+* [[Primera B (Chile)|Primera B]]
+
+==References==
+*Revista Don Balon (Santiago, Chile) February–September 1995 (revised scores & information)
+*[https://www.rsssf.org/tablesc/chile95.html RSSSF] (secondary source, too many mistakes)
+
+{{Copa Chile}}
+
+[[Category:1995 in Chilean football|Copa Chile]]
+[[Category:1995 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1995]]

@@ -148,3 +148,10 @@ sobre `config/teams.yaml` o el parser.
 ## Citar
 
 Si usas estos datos, cita el repositorio y "Contribuyentes de Wikipedia" (CC BY-SA 4.0).
+
+
+## Copa Chile, jugadores y árbitros
+
+- **Copa Chile** (48 páginas de English Wikipedia, 1958–2026) entra en `matches` con `phase = 'cup'`; el torneo es el nombre de la copa (Copa Chile, Copa Polla Gol, Copa Digeder…). Sin tabla de posiciones, así que no hay validación contra tabla. Algunas ediciones antiguas no traen cuadro de resultados y quedan fuera.
+- **`players`**: la identidad de un goleador es el artículo de Wikipedia al que enlaza la ficha del partido (`goals.player_id`). Si la ficha no enlaza al jugador, el gol queda sin identidad. Los homónimos se distinguen por el título completo del artículo; un mismo jugador con título distinto en en/es podría aparecer duplicado.
+- El sitio suma las pestañas **Copa Chile**, **Jugadores** y **Árbitros** (con la prueba de «¿favorece a un equipo?», que corrige por comparaciones múltiples).

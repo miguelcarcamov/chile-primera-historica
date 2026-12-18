@@ -128,12 +128,39 @@ def fetch_es(pin: bool):
     print("es ok:", len(pages), "pages")
 
 
+CUP_CATEGORY = "Category:Copa Chile seasons"
+CUP_RE = re.compile(r"^\d{4}(?:[–-]\d{2})? Copa ")
+
+
+def fetch_cups(pin: bool):
+    """Copa Chile editions (en.wikipedia category). Added to raw/manifest.json without touching the league pages."""
+    man_path = RAW / "manifest.json"
+    man = json.loads(man_path.read_text())
+    if pin:
+        revs = [m["revid"] for m in man["pages"] if CUP_RE.match(m["title"])]
+        pages = fetch_contents(revids=revs)
+    else:
+        titles = sorted(m["title"] for m in category_members(CUP_CATEGORY) if m["ns"] == 0 and CUP_RE.match(m["title"]))
+        print(f"{len(titles)} Copa Chile pages")
+        pages = fetch_contents(titles=titles)
+    for p in pages:
+        (RAW / "pages" / f"{safe(p['title'])}.wiki").write_text(p["content"])
+    keep = [m for m in man["pages"] if not CUP_RE.match(m["title"])]
+    man["pages"] = keep + [{k: v for k, v in x.items() if k != "content"} for x in pages]
+    man_path.write_text(json.dumps(man, ensure_ascii=False, indent=1))
+    print("cups ok:", len(pages), "pages")
+
+
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--cups", action="store_true", help="only (re)fetch the Copa Chile pages")
     ap.add_argument("--wiki", choices=["en", "es", "all"], default="all")
     ap.add_argument("--pin", action="store_true", help="fetch the revids stored in raw/manifest.json")
     ap.add_argument("--only", nargs="*", help="restrict to these page titles (debugging)")
     a = ap.parse_args()
+    if a.cups:
+        fetch_cups(a.pin)
+        return
     if a.wiki in ("es", "all"):
         fetch_es(a.pin)
     if a.wiki == "es":

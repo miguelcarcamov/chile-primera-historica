@@ -1,0 +1,323 @@
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Lan Chile]]
+| year = 1987
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = 
+| second = 
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1986 Copa Polla Lan Chile|1986]]
+| next_season = [[1988 Copa Digeder|1988]]
+}}
+
+The '''1987 Copa Lan Chile''' was the 17th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on February 28, 1987, and concluded on July 22, 1987. Only first level teams took part in the tournament. [[Cobresal]] won the competition for their first time, beating [[Colo-Colo]] 2–0 in the final.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 28 February 1987<br />7 June 1987
+|-
+| Final || 22 July 1987
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the Final
+|}
+
+===Group North===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Cobresal|CSAL]]!!width="50"|[[Everton de Viña del Mar|EVER]]!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[San Luis de Quillota|SLUI]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|[[Club Universidad de Chile|UCHI]]
+|-
+![[Cobreloa]]
+|bgcolor="#CCCCCC"|
+|1&ndash;2
+|1&ndash;0
+|2&ndash;1
+|3&ndash;2
+|1&ndash;1
+|0&ndash;0
+|2&ndash;0
+|-
+![[Cobresal]]
+|2&ndash;0
+|bgcolor="#CCCCCC"| 
+|4&ndash;1
+|4&ndash;1
+|3&ndash;0
+|3&ndash;0
+|2&ndash;0
+|0&ndash;1
+|-
+![[Everton de Viña del Mar|Everton]]
+|2&ndash;2
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|4&ndash;0
+|3&ndash;1
+|1&ndash;1
+|0&ndash;1
+|-
+![[Deportes Iquique|D. Iquique]]
+|1&ndash;1
+|1&ndash;1
+|0&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|0&ndash;0
+|0&ndash;2
+|2&ndash;2
+|-
+![[C.D. Palestino|Palestino]]
+|1&ndash;1
+|2&ndash;2
+|0&ndash;2
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|1&ndash;6
+|1&ndash;1
+|-
+![[San Luis de Quillota|San Luis]]
+|0&ndash;0
+|0&ndash;0
+|2&ndash;1
+|0&ndash;0
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|0&ndash;0
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|2&ndash;0
+|1&ndash;1
+|2&ndash;2
+|5&ndash;1
+|2&ndash;1
+|3&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|1&ndash;2
+|0&ndash;0
+|4&ndash;1
+|2&ndash;1
+|1&ndash;0
+|2&ndash;3
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Cobresal]]
+| 19 (+15)
+|- 
+! 2
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 19 (+14)
+|- 
+! 3
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 16 (+3)
+|-
+! 4
+|style="text-align: left;"| [[Cobreloa]]
+| 16 (+1)
+|-
+! 5
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 15
+|-
+! 6
+|style="text-align: left;"| [[San Luis de Quillota|San Luis]]
+| 13
+|-
+! 7
+|style="text-align: left;"| [[Deportes Iquique]]
+| 8
+|-
+! 8
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 6
+|}
+|}
+
+===Group South===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]!!width="50"|[[Fernández Vial|FVIA]]!!width="50"|[[Huachipato|HUAC]]!!width="50"|[[Lota Schwager|LOTA]]!!width="50"|[[Naval de Talcahuano|NAVA]]!!width="50"|[[Rangers de Talca|RANG]]!!width="50"|[[Unión Española|UESP]]
+|-
+![[Colo-Colo]]
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|2&ndash;1
+|3&ndash;1
+|1&ndash;0
+|0&ndash;0
+|2&ndash;1
+|7&ndash;1
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|2&ndash;3
+|2&ndash;3
+|0&ndash;0
+|2&ndash;0
+|2&ndash;0
+|0&ndash;1
+|-
+![[Fernández Vial|F. Vial]]
+|0&ndash;0
+|4&ndash;3
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|1&ndash;2
+|0&ndash;3
+|2&ndash;1
+|0&ndash;0
+|-
+![[Huachipato]]
+|0&ndash;0
+|0&ndash;0
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|4&ndash;1
+|1&ndash;2
+|3&ndash;0
+|1&ndash;0
+|-
+![[Lota Schwager|Lota S.]]
+|1&ndash;2
+|3&ndash;0
+|3&ndash;3
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|0&ndash;0
+|3&ndash;1
+|2&ndash;2
+|-
+![[Naval de Talcahuano|Naval]]
+|3&ndash;3
+|1&ndash;1
+|3&ndash;2
+|1&ndash;1
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|2&ndash;0
+|-
+![[Rangers de Talca|Rangers]]
+|3&ndash;0
+|0&ndash;2
+|3&ndash;1
+|1&ndash;0
+|0&ndash;2
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|-
+![[Unión Española|U. Española]]
+|0&ndash;0
+|5&ndash;1
+|3&ndash;2
+|2&ndash;0
+|0&ndash;2
+|3&ndash;4
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Colo-Colo]]
+| 19 (+9)
+|-
+! 2
+|style="text-align: left;"| [[Naval de Talcahuano|Naval]]
+| 19 (+7)
+|- 
+! 3
+|style="text-align: left;"| [[Lota Schwager]]
+| 16
+|-
+! 4
+|style="text-align: left;"| [[Huachipato]]
+| 13
+|-
+! 5
+|style="text-align: left;"| [[Fernández Vial]]
+| 12 (−4)
+|-
+! 6
+|style="text-align: left;"| [[Unión Española]]
+| 12 (−6)
+|-
+! 7
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 11
+|-
+! 8
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 10
+|}
+|}
+
+==Final==
+{{football box
+|date=July 22, 1987
+|team1=[[Cobresal]]
+|score= 2 – 0 
+|report=
+|team2=[[Colo-Colo]]
+|goals1= [[Iván Zamorano|Zamorano]] {{goal|54}}<br />[[Sergio Salgado|Salgado]] {{goal|58}}
+|goals2= 
+|stadium=[[Estadio Regional de Antofagasta|Estadio Regional]], [[Antofagasta]]
+|attendance=13,148
+|referee=V. Ojeda}}
+
+==Top goalscorer==
+*[[Iván Zamorano]] ([[Cobresal]]) 13 goals
+
+==See also==
+* [[1987 Primera División de Chile|1987 Campeonato Nacional]]
+
+==References==
+*Revista Deporte Total, (Santiago, Chile) March–July 1987 (scores & information)
+*[http://solofutbol.cl/futbol%20chileno/Copa%20Chile/Torneos/Campeonato%20de%20Apertura%201987/Posiciones%20Campeonato%20de%20Apertura%201987.htm Solofutbol]
+
+{{Copa Chile}}
+
+[[Category:1987 in Chilean football|Copa Chile]]
+[[Category:1987 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1987]]

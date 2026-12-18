@@ -40,6 +40,7 @@ def clean(s: str) -> str:
     s = re.sub(r"<br\s*/?>", "\n", s, flags=re.I)
     s = re.sub(r"<[^>]+>", "", s)
     s = s.replace("'''", "").replace("''", "").replace("&nbsp;", " ")
+    s = re.sub(r"&[nm]dash;", "–", s)
     s = re.sub(r"\{\{[^{}]*\}\}", "", s)
     return re.sub(r"[ \t]+", " ", s).strip()
 

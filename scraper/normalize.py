@@ -71,6 +71,15 @@ SCHEMA: dict[str, dict] = {
             ("n_seasons", "INTEGER", "Temporadas con datos"),
         ],
     },
+    "players": {
+        "pk": ["player_id"],
+        "desc": "Goleadores. La identidad sale del artículo de Wikipedia al que enlaza la ficha del partido; sin enlace no hay identidad.",
+        "cols": [
+            ("player_id", "TEXT", "Slug del título del artículo (sin la desambiguación entre paréntesis)"),
+            ("name", "TEXT", "Nombre completo según el título del artículo"),
+            ("n_goals", "INTEGER", "Goles con identidad en la base (penales incluidos, autogoles no)"),
+        ],
+    },
     "club_eras": {
         "desc": "Nombre oficial de un club en cada época (curado a mano en config/club_history.yaml, solo clubes con cambios conocidos).",
         "pk": ["club_id", "first_season"],
@@ -150,6 +159,7 @@ SCHEMA: dict[str, dict] = {
             ("minute_int", "INTEGER", "Minuto base (90+2 -> 90)"),
             ("penalty", "INTEGER", "1 si fue de penal"),
             ("own_goal", "INTEGER", "1 si fue autogol"),
+            ("player_id", "TEXT", "FK players: identidad según el artículo de Wikipedia enlazado; vacío si la ficha no enlaza al jugador"),
         ],
     },
     "discrepancies": {
@@ -230,7 +240,7 @@ FKS = {
     "standings": [("stage_id", "stages", "stage_id"), ("club_id", "clubs", "club_id"),
                   ("source_id", "sources", "source_id")],
     "validation": [("stage_id", "stages", "stage_id")],
-    "goals": [("match_id", "matches", "match_id"), ("club_id", "clubs", "club_id")],
+    "goals": [("match_id", "matches", "match_id"), ("club_id", "clubs", "club_id"), ("player_id", "players", "player_id")],
     "matches": [("stage_id", "stages", "stage_id"), ("home_club_id", "clubs", "club_id"),
                 ("away_club_id", "clubs", "club_id"), ("source_id", "sources", "source_id"),
                 ("referee_id", "referees", "referee_id")],
@@ -263,6 +273,19 @@ LEFT JOIN club_eras ce ON ce.club_id = x.club_id AND s.year BETWEEN ce.first_sea
 
 
 # --------------------------------------------------------------------------- helpers
+
+PLAYER_TITLES: dict = {}
+
+
+def player_id(link: str) -> str:
+    """Slug of the full Wikipedia article title: '(footballer, born 1954)' stays in the id because it is what
+    tells two namesakes apart. The display name drops it. '' when the match sheet does not link the player."""
+    title = (link or "").split("#")[0].strip()
+    pid = slug(title)
+    if pid:
+        PLAYER_TITLES.setdefault(pid, re.sub(r"\s*\([^)]*\)\s*$", "", title).strip())
+    return pid
+
 
 def season_label(title: str) -> tuple[str, int]:
     m = re.match(r"^(\d{4})(?:[–-](\d{2,4}))?", title)
@@ -347,7 +370,12 @@ def normalize(pages: list[dict], standings: list[dict], matches: list[dict], val
             T["goals"].append({"match_id": mid, "n": n,
                                "club_id": m["home_id"] if g.side == "home" else m["away_id"],
                                "player": g.player, "minute": g.minute, "minute_int": int(mi.group(0)) if mi else None,
-                               "penalty": int(g.penalty), "own_goal": int(g.own_goal)})
+                               "penalty": int(g.penalty), "own_goal": int(g.own_goal),
+                               "player_id": player_id(getattr(g, "link", ""))})
+    T["players"] = []
+    cnt = Counter(g["player_id"] for g in T["goals"] if g["player_id"] and not g["own_goal"])
+    for pid, title in sorted(PLAYER_TITLES.items()):
+        T["players"].append({"player_id": pid, "name": title, "n_goals": cnt.get(pid, 0)})
     from . import referees as refs
     rid, T["referees"] = refs.build(Counter(m["referee"] for m in T["matches"] if m["referee"]))
     for m in T["matches"]:
@@ -468,7 +496,7 @@ def write(T: dict[str, list[dict]], out: Path, sqlite_name: str = "primera.sqlit
         fks = [f'FOREIGN KEY ("{c}") REFERENCES {rt}("{rc}")' for c, rt, rc in FKS.get(name, [])]
         con.execute(f"CREATE TABLE {name} ({', '.join(cols + [f'PRIMARY KEY ({', '.join(pk)})'] + fks)})")
     for name in ["sources", "seasons", "tournaments", "stages", "clubs", "club_names", "club_eras", "referees", "matches",
-                 "standings", "validation", "goals", "discrepancies", "crosscheck"]:
+                 "standings", "validation", "players", "goals", "discrepancies", "crosscheck"]:
         cols = [c for c, _, _ in SCHEMA[name]["cols"]]
         con.executemany(f"INSERT INTO {name} VALUES ({','.join('?' * len(cols))})",
                         [[r.get(c) if r.get(c) != "" or c in ("date", "stadium", "referee", "name", "status", "detail")

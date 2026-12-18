@@ -1,0 +1,601 @@
+{{ infobox football tournament season
+| title = [[Copa Chile]]
+| year = 2010
+| other_title =
+| image =
+| imagesize =
+| caption =
+| country = Chile
+| num_teams = 76
+| champions = [[Municipal Iquique]]
+| runner-up = [[Deportes Concepción (Chile)|Deportes Concepción]]
+| matches =
+| goals =
+| top goal scorer = [[Matías Jara]] (9 goals)
+| player =
+| prevseason = [[2009 Copa Chile|2009]]
+| nextseason = [[2011 Copa Chile|2011]]
+}}
+
+The '''2010 [[Copa Chile]] Bicentenario''' was the 31st edition of the competition. The competition started on March 27, 2010 with the preliminary rounds and concludes on December 8, 2010 with the Final. The winner qualifies for the [[2011 Copa Sudamericana]].
+
+==Schedule==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Preliminary Rounds || March 27, 2010<br />April 18, 2010
+|-
+| First round || May 13, 2010<br />May 23, 2010
+|-
+| Second Round || May 27, 2010<br />June 6, 2010
+|-
+| Third Round || September 4, 2010<br />September 8, 2010
+|-
+| Quarterfinals || October 7, 2010<br />October 11, 2010
+|-
+| Semifinals || October 27, 2010
+|-
+| Final || December 8, 2010
+|}
+
+==First round==
+The first leg was played between May 13 and 19 May 2010, with the second legs played between May 20 and 23. The team with the most points after the two legs advanced to the next round. If both teams were equal on points, a penalty shootout took place (goal difference and away goals did not count).
+
+{| class="wikitable" style="text-align: center;"
+|-
+!colspan=3|Teams
+!colspan=2|Scores
+!colspan=3|Tie-breakers
+|-
+!width="210"|Team #1
+!width="50"|{{Tooltip|[[Points (association football)|Points]]|Points}}
+!width="190"|Team #2
+!width="55"|1st leg
+!width="55"|2nd leg
+!width="50"|{{Tooltip|[[Penalty shootout (association football)|Penalties]]|Penalty shootout}}
+|-
+|align=right| Selección San Pedro de Atacama
+|0:6
+|align=left| '''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|0–4
+|0–10
+|—
+|-
+|align=right| '''[[Curicó Unido]]'''
+|3:3
+|align=left| [[Colo-Colo]]
+|4–2
+|0–5
+|4–3
+|-
+|align=right| '''General Velásquez (Puchuncaví)'''
+|3:3
+|align=left| [[Municipal La Pintana]]
+|3–1
+|0–1
+|5–4
+|-
+|align=right| [[Deportes Colchagua]]
+|0:6
+|align=left| '''[[C.D. O'Higgins|O'Higgins]]'''
+|0–2
+|2–3
+|—
+|-
+|align=right| '''[[Deportes Temuco]]'''
+|4:1
+|align=left| [[Unión Temuco]]
+|2–0
+|2–2
+|—
+|-
+|align=right| Deportes Tocopilla
+|0:6
+|align=left| '''[[Municipal Iquique]]'''
+|2–4
+|1–6
+|—
+|-
+|align=right| Municipal Mejillones
+|0:6
+|align=left| '''[[Deportes Antofagasta]]'''
+|0–1
+|0–2
+|—
+|-
+|align=right| [[San Antonio Unido]]
+|0:6
+|align=left| '''[[C.D. Palestino|Palestino]]'''
+|1–2
+|0–6
+|—
+|-
+|align=right| Municipal Hijuelas
+|0:6
+|align=left| '''[[Unión La Calera]]'''
+|0–2
+|0–4
+|—
+|-
+|align=right| [[Provincial Talagante]]
+|0:6
+|align=left| '''[[Santiago Morning]]'''
+|1–3
+|3–5
+|
+|-
+|align=right| Selección Vallenar
+|0:6
+|align=left| '''[[Deportes La Serena]]'''
+|0–12
+|0–7
+|—
+|-
+|align=right| Municipal Pozo Almonte
+|1:4
+|align=left| '''[[San Marcos de Arica]]'''
+|1–2
+|3–3
+|—
+|-
+|align=right| '''[[Lota Schwager]]'''
+|3.3
+|align=left| [[Club Universidad de Chile|Universidad de Chile]]
+|1–2
+|4–2
+|4–3
+|-
+|align=right| '''[[Prat de Punta Arenas]]'''
+|0:6
+|align=left| '''[[Deportes Puerto Montt]]'''
+|0–5
+|0–5
+|—
+|-
+|align=right| [[Deportivo Lo Barnechea]]
+|3:3
+|align=left| '''[[Santiago Wanderers]]'''
+|2–1
+|1–2
+|7–8
+|-
+|align=right| Rengo Unido
+|0:6
+|align=left| '''[[Cobreloa]]'''
+|1–8
+|1–4
+|—
+|-
+|align=right| Juventud Varsovia (Lo Espejo)
+|0:6
+|align=left| '''[[Audax Italiano]]'''
+|0–5
+|0–13
+|—
+|-
+|align=right| Deportes Quilicura
+|0:6
+|align=left| '''[[Unión Española]]'''
+|0–4
+|0–4
+|—
+|-
+|align=right| Lord Cochrane (Aysén)
+|0:6
+|align=left| '''[[Provincial Osorno]]'''
+|0–6
+|0–8
+|—
+|-
+|align=right| [[C.D. Magallanes|Magallanes]]
+|0:6
+|align=left| '''[[San Luis Quillota|San Luis]]'''
+|0–1
+|1–3
+|—
+|-
+|align=right| Deportes Paniahue (Santa Cruz)
+|0:6
+|align=left| '''[[Rangers de Talca|Rangers]]'''
+|0–2
+|0–7
+|—
+|-
+|align=right| Luchador Coñaripe (Licanray)
+|0:6
+|align=left| '''[[CD Huachipato|Huachipato]]'''
+|1–6
+|1–12
+|—
+|-
+|align=right| [[C.D.F.A. Arturo Fernández Vial|Fernández Vial]]
+|0:6
+|align=left| '''[[Deportes Concepción (Chile)|Deportes Concepción]]'''
+|0–3
+|2–4
+|—
+|-
+|align=right| Lord Cochrane (Concepción)
+|0:6
+|align=left| '''[[Deportes Naval|Naval]]'''
+|1–2
+|1–2
+|—
+|-
+|align=right| Óscar Bonilla (Linares)
+|0:6
+|align=left| '''[[Linares Unido]]'''
+|0–1
+|0–2
+|—
+|-
+|align=right| [[Deportes Ovalle]]
+|0:6
+|align=left| '''[[Coquimbo Unido]]'''
+|1–6
+|1–4
+|—
+|-
+|align=right| [[Trasandino de Los Andes|Trasandino]]
+|1:4
+|align=left| '''[[Unión San Felipe]]'''
+|1–3
+|1–1
+|—
+|-
+|align=right| [[Deportes Copiapó]]
+|0:6
+|align=left| '''[[Cobresal]]'''
+|1–3
+|1–2
+|—
+|-
+|align=right| [[Iberia Los Angeles|Iberia]]
+|0:6
+|align=left| '''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|0–3
+|1–4
+|—
+|-
+|align=right| [[Deportes Melipilla]]
+|1:4
+|align=left| '''[[Everton de Viña del Mar|Everton]]'''
+|1–1
+|1–5
+|—
+|-
+|align=right| Unión Wanderers (Valdivia)
+|0:6
+|align=left| '''[[Ñublense]]'''
+|0–4
+|0–5
+|—
+|-
+|align=right| Sportverein Jugendland
+|2:2
+|align=left| '''Pudahuel Barrancas'''
+|1–1
+|2–2
+|1–4
+|}
+
+==Second round==
+The first leg was played between May 27 and June 1, with the second legs played between June 2 and 6. The team with the most points after the two legs advanced to the next round. If both teams were equal on points, a penalty shootout took place (goal difference and away goals did not count).
+
+{| class="wikitable" style="text-align: center;"
+|-
+!colspan=3|Teams
+!colspan=2|Scores
+!colspan=3|Tie-breakers
+|-
+!width="210"|Team #1
+!width="50"|{{Tooltip|[[Points (association football)|Points]]|Points}}
+!width="190"|Team #2
+!width="55"|1st leg
+!width="55"|2nd leg
+!width="50"|{{Tooltip|[[Penalty shootout (association football)|Penalties]]|Penalty shootout}}
+|-
+|align=right| [[San Marcos de Arica]]
+|3:3
+|align=left| '''[[Municipal Iquique]]'''
+|5–4
+|0–1
+|2–4
+|-
+|align=right| [[Deportes Antofagasta]]
+|1:4
+|align=left| '''[[Cobreloa]]'''
+|0–0
+|0–1
+|—
+|-
+|align=right| '''[[Coquimbo Unido]]'''
+|3:3
+|align=left| [[Deportes La Serena]]
+|2–1
+|0–1
+|8–7
+|-
+|align=right| '''[[Unión La Calera]]'''
+|4:1
+|align=left| [[Everton de Viña del Mar|Everton]]
+|1–1
+|3–1
+|—
+|-
+|align=right| General Velásquez (Puchuncaví)
+|0:6
+|align=left| '''[[San Luis Quillota|San Luis]]'''
+|1–2
+|1–4
+|—
+|-
+|align=right| [[Unión San Felipe]]
+|3:3
+|align=left| '''[[Santiago Wanderers]]'''
+|2–1
+|0–3
+|5–6
+|-
+|align=right| [[Santiago Morning]]
+|1:4
+|align=left| '''[[C.D. Palestino|Palestino]]'''
+|2–6
+|2–2
+|—
+|-
+|align=right| '''[[Audax Italiano]]'''
+|6:0
+|align=left| [[Cobresal]]
+|2–1
+|3–1
+|—
+|-
+|align=right| Pudahuel Barrancas
+|0:6
+|align=left| '''[[Unión Española]]'''
+|5–8
+|1–6
+|—
+|-
+|align=right| [[Deportes Temuco]]
+|0:6
+|align=left| '''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|0–5
+|3–5
+|—
+|-
+|align=right| [[Rangers de Talca|Rangers]]
+|2:2
+|align=left| '''[[Curicó Unido]]'''
+|1–1
+|0–0
+|2–4
+|-
+|align=right| '''[[Linares Unido]]'''
+|3:3
+|align=left| [[C.D. O'Higgins|O'Higgins]]
+|1–0
+|0–3
+|4–3
+|-
+|align=right| '''[[Deportes Concepción (Chile)|Deportes Concepción]]'''
+|6:0
+|align=left| [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|1–0
+|2–1
+|—
+|-
+|align=right| [[Lota Schwager]]
+|1:4
+|align=left| '''[[C.D. Huachipato|Huachipato]]'''
+|1–2
+|2–2
+|—
+|-
+|align=right| [[Deportes Naval|Naval]]
+|0:6
+|align=left| '''[[Ñublense]]'''
+|0–2
+|0–2
+|—
+|-
+|align=right| '''[[Deportes Puerto Montt]]'''
+|4:1
+|align=left| [[Provincial Osorno]]
+|0–0
+|7–3
+|—
+|-
+|}
+
+==Third round==
+Played one-legged
+
+{| class="wikitable" style="text-align: center"
+|-
+!Date
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|September 1
+|align=right|[[Coquimbo Unido]]
+|0&ndash;3
+|align=left|'''[[Unión Española]]'''
+|-
+|September 4
+|align=right|'''[[C.D. Palestino|Palestino]]'''
+|3&ndash;0
+|align=left|[[San Luis Quillota|San Luis]]
+|-
+|September 4
+|align=right|[[Linares Unido]]
+|0&ndash;4
+|align=left|'''[[Ñublense]]'''
+|-
+|September 5
+|align=right|'''[[Deportes Puerto Montt]]'''
+|4&ndash;2
+|align=left|[[Club Deportivo Universidad Católica|Universidad Católica]]
+|-
+|September 5
+|align=right|'''[[Unión La Calera]]'''
+|1&ndash;0
+|align=left|[[Santiago Wanderers]]
+|-
+|September 8
+|align=right|'''[[Curicó Unido]]'''
+|1&ndash;0
+|align=left|[[Audax Italiano]]
+|-
+|September 8
+|align=right|'''[[Deportes Concepción (Chile)|Deportes Concepción]]'''
+|1&ndash;1 (4&ndash;1[[Penalty shootout (association football)|p]])
+|align=left|[[C.D. Huachipato|Huachipato]]
+|-
+|September 8
+|align=right|'''[[Municipal Iquique]]'''
+|2&ndash;1
+|align=left|[[Cobreloa]]
+|}
+
+==Quarterfinals==
+Played one-legged
+
+{| class="wikitable" style="text-align: center"
+|-
+!Date
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|October 7
+|align=right|[[Curicó Unido]]
+|0&ndash;2
+|align=left|'''[[C.D. Palestino|Palestino]]'''
+|-
+|October 7
+|align=right|'''[[Deportes Concepción (Chile)|Deportes Concepción]]'''
+|3&ndash;1
+|align=left|[[Unión La Calera]]
+|-
+|October 7
+|align=right|'''[[Municipal Iquique]]'''
+|2&ndash;0
+|align=left|[[Ñublense]]
+|-
+|October 11
+|align=right|'''[[Deportes Puerto Montt]]'''
+|2&ndash;1
+|align=left|[[Unión Española]]
+|}
+
+==Semifinals==
+{{footballbox
+|date=October 27, 2010
+|team1=[[Deportes Puerto Montt]]
+|score= 2 &ndash; 3
+|report=
+|team2=[[Municipal Iquique]]
+|goals1= Peralta {{goal|56}}<br />[[Ricardo Parada|Parada]] {{goal|86}}
+|goals2= Contreras {{goal|26}}<br />[[Fernando Martel|Martel]] {{goal|30}}<br />Carilao {{goal|80}}
+|stadium=[[Estadio Regional de Chinquihue]], [[Puerto Montt]]
+|attendance=4,800
+|referee=[[Enrique Osses]]
+}}
+----
+{{footballbox
+|date=October 27, 2010
+|team1=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|score= 0 &ndash; 0
+|report=
+|team2=[[C.D. Palestino|Palestino]]
+|goals1= 
+|goals2= 
+|stadium=[[Estadio Municipal de Concepción]], [[Concepción, Chile|Concepción]]
+|attendance=3,610
+|referee=Jorge Osorio
+|penalties1 = [[Hamilton Ricard|Ricard]] {{pengoal}} <br /> Almendra {{pengoal}} <br /> Nasa {{pengoal}} <br /> Salazar {{pengoal}}
+|penaltyscore = 4 &ndash; 2
+|penalties2 = {{pengoal}} [[César Henríquez|Henríquez]] <br /> {{penmiss}} [[Rodolfo Moya|Moya]] <br /> {{pengoal}} Carrasco <br /> {{penmiss}} [[Rodrigo Riquelme (footballer, born 1984)|Riquelme]]
+}}
+
+
+==Final==
+{{footballbox
+|date=December 8, 2010
+|team1= [[Municipal Iquique]]
+|score= 1 &ndash; 1
+|report=[http://www.anfp.cl/detalle_noticia.php?noticia=8841 Report]
+|team2=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|goals1= Ramos {{goal|36}}
+|goals2= [[Hamilton Ricard|Ricard]] {{goal|33}}
+|stadium=[[Estadio Francisco Sanchez Rumoroso]], [[Coquimbo]]
+|attendance= 2,124
+|referee= Jorge Osorio
+|penalties1 = Ayala {{pengoal}} <br />[[Leonardo Mas|Mas]] {{pengoal}} <br />Millape {{pengoal}} <br />[[Rodrigo Núñez|Núñez]] {{pengoal}} <br />[[Fernando Martel|Martel]] {{penmiss}}
+|penaltyscore = 4 &ndash; 3
+|penalties2 = {{pengoal}} [[Hamilton Ricard|Ricard]] <br /> {{penmiss}} Almendra <br /> {{pengoal}} Nasa <br /> {{pengoal}} Figueroa <br /> {{penmiss}} Salazar 
+}}
+
+
+{| class="wikitable" style="text-align: center; margin: 0 auto;"
+|-
+!Copa Chile<br />2010 Champion
+|-
+|<br>'''[[Municipal Iquique|Iquique]]'''<br/>'''Second Title'''
+|}
+
+==Top goalscorers==
+{| class="wikitable" border="1"
+|-
+!width="23"| Pos
+! Name
+! Club
+! Goals
+|-
+|align=center|1
+|{{flagicon|ARG}} [[Matías Jara]]
+|[[C.D. Huachipato|Huachipato]]
+|align=center|9
+|-
+|align=center|2
+|{{flagicon|ARG}} [[Pablo Vranjicán]]
+|[[Club Deportivo Universidad Católica|Universidad Católica]]
+|align=center|8
+|-
+|align=center rowspan=4|3
+|{{flagicon|Chile}} [[Leonardo Monje]]
+|[[Unión Española]]
+|align=center|7
+|-
+|{{flagicon|Chile}} [[Cristián Canío]]
+|[[Audax Italiano]]
+|align=center|7
+|}
+
+==See also==
+* [[2010 Chilean Primera División season|2010 Primera División season]]
+* [[Chilean Primera División B|Primera División B]]
+* [[Chilean Tercera División A|Tercera División A]]
+* [[Chilean Tercera División B|Tercera División B]]
+
+==External links==
+* [https://web.archive.org/web/20100605055406/http://www.anfp.cl/anfp2/portal_copachile.php Official site of the Copa Chile] {{in lang|es}}
+* [https://web.archive.org/web/20100513061546/http://www.terceradivision.cl/Copa%20Chile.htm Website of the Copa Chile] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=412575 1st Round, 1st legs (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=413723 1st Round, 2nd legs (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=415325 2nd Round, 1st legs (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=416614 2nd Round, 2nd legs (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=433753 3rd Round (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=440107 Quarterfinals (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=443870 Semifinals (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=451527 Final (Diario El Mercurio)] {{in lang|es}}
+
+{{Copa Chile}}
+{{2010 in South American Football (CONMEBOL)}}
+
+[[Category:2010 in domestic association football cups|Chile]]
+[[Category:2010 in Chilean football|Copa Chile]]
+[[Category:Copa Chile seasons|2010]]

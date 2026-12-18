@@ -1,0 +1,525 @@
+{{Short description | Football tournament in Chile won by Everton}}
+{{more footnotes needed|date=January 2019}}
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Polla Gol]]
+| year = 1984
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = 
+| second = 
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1983 Copa Polla Gol|1983]]
+| next_season = [[1985 Copa Polla Gol|1985]]
+}}
+
+The '''1984 Copa Polla Gol''' was the 14th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on May 13, 1984, and concluded on July 25, 1984. Only [[Chilean Primera División|first level]] teams took part in the tournament. [[Everton de Viña del Mar|Everton]] won the competition for their first time, beating [[Club Deportivo Universidad Católica|Universidad Católica]] 3–0 in the final.
+
+== Calendar ==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 13 May 1984<br />8 July 1984
+|-
+| Semifinals || 15 July 1984<br />19 July 1984
+|-
+| Final|| 25 July 1984
+|}
+
+== Group Round ==
+=== North Group ===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Arica|DARI]]!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|[[Deportes Antofagasta|DANT]]!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Cobresal|CSAL]]!!width="50"|[[Regional Atacama|RATA]]
+|-
+![[Deportes Arica|D. Arica]]
+|bgcolor="#CCCCCC"|
+|4–0
+|0–1
+|0–0
+|1–4
+|1–0
+|-
+![[Deportes Iquique|D. Iquique]]
+|3–0
+|bgcolor="#CCCCCC"|
+|5–1
+|0–2
+|0–1
+|2–2
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|3–2
+|1–2
+|bgcolor="#CCCCCC"|
+|0–0
+|4–3
+|3–2
+|-
+![[Cobreloa]]
+|1–1
+|2–0
+|4–0
+|bgcolor="#CCCCCC"|
+|0–0
+|1–0
+|-
+![[Cobresal]]
+|2–0
+|5–0
+|2–1
+|2–2
+|bgcolor="#CCCCCC"|
+|1–1
+|-
+![[Regional Atacama|R. Atacama]]
+|0–0
+|1–0
+|0–0
+|2–1
+|1–2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Cobresal]]
+| 15
+|-
+! 2
+|style="text-align: left;"| [[Cobreloa]]
+| 13
+|-
+! 3
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 10
+|-
+! 4
+|style="text-align: left;"| [[Regional Atacama]]
+| 8
+|-
+! 5
+|style="text-align: left;"| [[Deportes Arica]]
+| 7 (-5)
+|-
+! 6
+|style="text-align: left;"| [[Deportes Iquique]]
+| 7 (-7)
+|}
+|}
+
+=== Central Group ===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|[[Coquimbo Unido|COQU]]!!width="50"|[[Unión San Felipe|USFE]]!!width="50"|[[Trasandino de Los Andes|TRAS]]!!width="50"|[[San Luis de Quillota|SLUI]]!!width="50"|[[Everton de Viña del Mar|EVER]]!!width="50"|[[Santiago Wanderers|SWAN]]
+|-
+![[Deportes La Serena|D. La Serena]]
+|bgcolor="#CCCCCC"|
+|2–2
+|0–1
+|6–1
+|<ref name="wo2">Not played</ref>
+|0–1
+|1–1
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|3–1
+|bgcolor="#CCCCCC"|
+|1–0
+|4–1
+|2–0
+|1–2
+|2–0
+|-
+![[Unión San Felipe|U. San Felipe]]
+|2–0
+|4–1
+|bgcolor="#CCCCCC"|
+|0–1
+|1–1
+|2–1
+|1–0
+|-
+![[Trasandino de Los Andes|Trasandino]]
+|3–1
+|<ref name="wo2" />
+|1–1
+|bgcolor="#CCCCCC"|
+|1–0
+|2–1
+|1–1
+|-
+![[San Luis de Quillota|San Luis]]
+|1–2
+|1–0
+|3–0
+|1–1
+|bgcolor="#CCCCCC"|
+|1–1
+|0–0
+|-
+![[Everton de Viña del Mar|Everton]]
+|0–0
+|1–0
+|1–0
+|3–1
+|2–0
+|bgcolor="#CCCCCC"|
+|<ref name="wo2" />
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|<ref name="wo2" />
+|5–1
+|4–1
+|1–0
+|0–1
+|1–0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 17
+|-
+! 2
+|style="text-align: left;"| [[Unión San Felipe]]
+| 14
+|-
+! 3
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 12 (+4)
+|-
+! 4
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 12 <small>(-1;GF:20)</small>
+|-
+! 5
+|style="text-align: left;"| [[San Luis de Quillota|San Luis]]
+| 12 <small>(-1;GF:10)</small>
+|-
+! 6
+|style="text-align: left;"| [[Trasandino de Los Andes|Trasandino]]
+| 12 (-10)
+|-
+! 7
+|style="text-align: left;"| [[Deportes La Serena]]
+| 9
+|}
+|}
+
+=== Interzone ===
+{| class="wikitable" style="text-align:center"
+|-
+!!width="70"|[[Club Deportivo Universidad Católica|UCAT]]!!width="30"|6–2!!width="50"|[[Trasandino de Los Andes|TRAS]]!!width="30"|0–0
+|-
+!!width="70"|[[Unión San Felipe|USFE]]!!width="30"|4–1!!width="50"|[[Unión Española|UESP]]!!width="30"|<ref name="wo2" />
+|-
+!!width="70"|[[C.D. Palestino|PALE]]!!width="30"|3–2!!width="50"|[[Coquimbo Unido|COQU]]!!width="30"|1–1
+|-
+!!width="70"|[[Deportes La Serena|DLSE]]!!width="30"|2–1!!width="50"|[[Deportes Magallanes|MAGA]]!!width="30"|4–1
+|-
+!!width="70"|[[Colo-Colo|COLO]]!!width="30"|1–0!!width="50"|[[Santiago Wanderers|SWAN]]!!width="30"|1–1
+|-
+!!width="70"|[[Everton de Viña del Mar|EVER]]!!width="30"|0–0!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="30"|0–1
+|-
+!!width="70"|[[San Luis de Quillota|SLUI]]!!width="30"|1–1!!width="50"|[[Audax Italiano|AUDI]]!!width="30"|0–0
+|}
+
+=== Metropolitan Group ===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Unión Española|UESP]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Audax Italiano|AUDA]]!!width="50"|[[Deportes Magallanes|MAGA]]
+|-
+![[Unión Española|U. Española]]
+|bgcolor="#CCCCCC"|
+|4–1
+|1–0
+|1–1
+|1–0
+|0–0
+|2–2
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|<ref name="wo2" />
+|bgcolor="#CCCCCC"|
+|1–0
+|1–1
+|1–0
+|1–1
+|2–1
+|-
+![[C.D. Palestino|Palestino]]
+|1–1
+|1–2
+|bgcolor="#CCCCCC"|
+|2–2
+|2–2
+|3–0
+|0–2
+|-
+![[Colo-Colo]]
+|2–3
+|2–3
+|4–0
+|bgcolor="#CCCCCC"|
+|0–1
+|2–0
+|4–0
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|1–1
+|0–1
+|3–1
+|2–1
+|bgcolor="#CCCCCC"|
+|7–1
+|1–1
+|-
+![[Audax Italiano|Audax I.]]
+|1–0
+|1–1
+|1–0
+|2–3
+|4–2
+|bgcolor="#CCCCCC"|
+|0–3
+|-
+![[Deportes Magallanes|Magallanes]]
+|2–2
+|0–0
+|2–1
+|2–2
+|0–0
+|4–2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 19
+|-
+! 2
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 16
+|-
+! 3
+|style="text-align: left;"| [[Colo-Colo]]
+| 15
+|-
+! 4
+|style="text-align: left;"| [[Unión Española]]
+| 14
+|-
+! 5
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 13
+|-
+! 6
+|style="text-align: left;"| [[Audax Italiano]]
+| 11
+|-
+! 7
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 8
+|}
+|}
+
+=== South Group ===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[O'Higgins F.C.|OHIG]]!!width="50"|[[Rangers de Talca|RANG]]!!width="50"|[[Naval de Talcahuano|NAVA]]!!width="50"|[[Huachipato|HUAC]]!!width="50"|[[Fernández Vial|FVIA]]!!width="50"|[[Deportes Temuco|GRCT]]
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|bgcolor="#CCCCCC"|
+|5–4
+|1–2
+|3–4
+|0–1
+|0–3
+|-
+![[Rangers de Talca|Rangers]]
+|5–2
+|bgcolor="#CCCCCC"|
+|0–5
+|1–1
+|0–0
+|0–2
+|-
+![[Naval de Talcahuano|Naval]]
+|2–3
+|1–2
+|bgcolor="#CCCCCC"|
+|0–0
+|1–1
+|1–0
+|-
+![[Huachipato]]
+|1–1
+|2–0
+|4–1
+|bgcolor="#CCCCCC"|
+|2–0
+|0–2
+|-
+![[Fernández Vial|F. Vial]]
+|4–3
+|1–0
+|1–0
+|0–1
+|bgcolor="#CCCCCC"|
+|0–1
+|-
+![[Deportes Temuco|Green Cross T.]]
+|4–2
+|0–1
+|1–1
+|3–1
+|2–1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes Temuco|Green Cross Temuco]]
+| 15
+|-
+! 2
+|style="text-align: left;"| [[Huachipato]]
+| 13
+|-
+! 3
+|style="text-align: left;"| [[Fernández Vial]]
+| 10
+|-
+! 4
+|style="text-align: left;"| [[Naval de Talcahuano|Naval]]
+| 9
+|-
+! 5
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 8
+|-
+! 6
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 5
+|}
+|}
+
+== Semifinals ==
+
+{{football box
+|date=July 15, 1984
+|team1=[[Deportes Temuco|Green Cross Temuco]]
+|score= 0 – 0
+|report=
+|team2=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1= 
+|goals2= 
+|stadium=[[Estadio Municipal Germán Becker|Estadio Municipal]], [[Temuco]]
+|attendance=9,945
+|referee=G. Castro}}
+----
+{{football box
+|date=July 15, 1984
+|team1=[[Cobresal]]
+|score= 1 – 0
+|report=
+|team2=[[Everton de Viña del Mar|Everton]]
+|goals1=Pedetti {{goal|38}}
+|goals2=
+|stadium=[[Estadio El Cobre de El Salvador|Estadio El Cobre]], [[El Salvador, Chile|El Salvador]]
+|attendance=4,425
+|referee=M. Lira}}
+----
+{{football box
+|date=July 18, 1984
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 3 – 2
+|report=
+|team2=[[Deportes Temuco|Green Cross Temuco]]
+|goals1= [[Jorge Orlando Aravena Plaza|Aravena]] {{goal|19|pen.}}<br />[[Juan Ramón Isasi|Isasi]] {{goal|32}}<br />[[:es:Juvenal Vargas|Vargas]] {{goal|89}}
+|goals2= {{goal|4|pen.}} Arias<br />{{goal|18}} Miranda
+|stadium=[[Estadio Santa Laura]], [[Santiago]]
+|attendance=5,734
+|referee=S. Vásquez}}
+----
+{{football box
+|date=July 19, 1984
+|team1=[[Everton de Viña del Mar|Everton]]
+|score= 2 – 0
+|report=
+|team2=[[Cobresal]]
+|goals1=[[Washington Olivera|Olivera]] {{goal|40}}<br />[[Luis Alberto Ramos|Ramos]] {{goal|75}}
+|goals2= 
+|stadium=[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance=7,446
+|referee=H. Silva}}
+
+== Final ==
+{{football box
+|date=July 25, 1984
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 0 – 3
+|report=
+|team2=[[Everton de Viña del Mar|Everton]]
+|goals1=
+|goals2= {{goal|6}} [[Luis Alberto Ramos|Ramos]] <br />{{goal|16}} [[:es:Pedro Pablo Díaz|P. Díaz]] <br />{{goal|55}} [[Washington Olivera|Olivera]]
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=13,500
+|referee=J. Silvagno}}
+
+== Top goalscorer ==
+* [[Aníbal González (footballer, born 1964)|Aníbal González]] ([[O'Higgins F.C.|O'Higgins]]) 11 goals
+
+== See also ==
+* [[1984 Primera División de Chile|1984 Campeonato Nacional]]
+
+== References ==
+<!--- See [[Wikipedia:Footnotes]] on how to create references using  tags which will then appear here automatically -->
+{{Reflist|30em}}
+
+== Sources ==
+*[http://solofutbol.cl/futbol%20chileno/Copa%20Chile/Torneos/Polla%20Gol%201984.htm solofutbol]
+
+{{Copa Chile}}
+
+[[Category:1984 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1984]]
+[[Category:1984 in Chilean football]]

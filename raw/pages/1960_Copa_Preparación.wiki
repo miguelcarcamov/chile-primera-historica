@@ -1,0 +1,424 @@
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Preparación]]
+| year = 1960
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = [[Deportes La Serena]]
+| second = [[Santiago Wanderers]]
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1959 Copa Chile|1959]]
+| next_season = [[1961 Copa Chile Green Cross|1961]]
+}}
+
+The '''1960 Copa Preparación''' was the third edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on March 26, 1960, and concluded on May 1, 1960. [[Deportes La Serena]] won the competition for the first time, beating [[Santiago Wanderers]] 4–1 in the final.
+
+Matches were scheduled to be played at the stadium of the team named first on the date specified for each round. If scores were level after 90 minutes had been played, an [[Extra time (association football)|extra time]] took place. If at the end of these 30 minutes Extra time periods, the teams have scored an equal number of goals, a coin toss took place.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round || 26 March - 10 April 1960
+|-
+| Qualifying Playoff || 13 April 1960
+|-
+| Quarterfinals || 17 April 1960
+|-
+| Semifinals || 24 April 1960
+|-
+| Final || 1 May 1960
+|}
+
+==Group round==
+
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|[[Coquimbo Unido|Coquimbo U.]]!!width="50"|0–2!!width="100"|[[Deportes La Serena|D. La Serena]]
+|-
+!!width="130"|Selec. Ovalle!!width="50"|0–2!!width="100"|[[Coquimbo Unido|Coquimbo U.]]
+|-
+!!width="130"|[[Deportes La Serena|D. La Serena]]!!width="50"|6–1!!width="100"|Selec. Ovalle
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Deportes La Serena]]
+| 4
+|-
+! 2
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 2
+|- 
+! 3
+|style="text-align: left;"| Selección Ovalle
+| 0
+|}
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|[[Trasandino de Los Andes|Trasandino]]!!width="50"|0–2!!width="100"|[[Santiago Wanderers|S. Wanderers]]
+|-
+!!width="130"|[[Santiago Wanderers|S. Wanderers]]!!width="50"|4–1!!width="100"|[[San Luis Quillota|San Luis]]
+|-
+!!width="130"|[[San Luis Quillota|San Luis]]!!width="50"|2–2!!width="100"|[[Trasandino de Los Andes|Trasandino]]
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 4
+|-
+! 2
+|style="text-align: left;"| [[Trasandino de Los Andes|Trasandino]]
+| 1
+|- 
+! 3
+|style="text-align: left;"| [[San Luis Quillota|San Luis]]
+| 1
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|[[Everton de Viña del Mar|Everton]]!!width="50"|2–1!!width="100"|[[Unión San Felipe|U. San Felipe]]
+|-
+!!width="130"|[[Unión San Felipe|U. San Felipe]]!!width="50"|2–3!!width="100"|[[Unión La Calera|U. La Calera]]
+|-
+!!width="130"|[[Unión La Calera|U. La Calera]]!!width="50"|2–0!!width="100"|[[Everton de Viña del Mar|Everton]]
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Unión La Calera]]
+| 4
+|-
+! 2
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 2
+|- 
+! 3
+|style="text-align: left;"| [[Unión San Felipe]]
+| 0
+|}
+|}
+
+===Group 4===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|[[Deportes Magallanes|Magallanes]]!!width="50"|0–2!!width="100"|[[Santiago Morning|S. Morning]]
+|-
+!!width="130"|[[Club Universidad de Chile|U. de Chile]]!!width="50"|1–1!!width="100"|[[Deportes Magallanes|Magallanes]]
+|-
+!!width="130"|[[Santiago Morning|S. Morning]]!!width="50"|1–2!!width="100"|[[Club Universidad de Chile|U. de Chile]]
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 3
+|-
+! 2
+|style="text-align: left;"| [[Santiago Morning]]
+| 2
+|- 
+! 3
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 1
+|}
+|}
+
+===Group 5===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|[[Colo-Colo]]!!width="50"|1–2!!width="100"|[[Club Deportivo Universidad Católica|U. Católica]]
+|-
+!!width="130"|[[C.D. Green Cross|Green Cross]]!!width="50"|3–2!!width="100"|[[Colo-Colo]]
+|-
+!!width="130"|[[Club Deportivo Universidad Católica|U. Católica]]!!width="50"|2–1!!width="100"|[[C.D. Green Cross|Green Cross]]
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 4
+|-
+! 2
+|style="text-align: left;"| [[C.D. Green Cross|Green Cross]]
+| 2
+|- 
+! 3
+|style="text-align: left;"| [[Colo-Colo]]
+| 0
+|}
+|}
+
+===Group 6===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|U. Técnica!!width="50"|0–2!!width="100"|[[Badminton F.C.|Ferrobádminton]]
+|-
+!!width="130"|[[Audax Italiano|Audax I.]]!!width="50"|6–0!!width="100"|U. Técnica
+|-
+!!width="130"|[[Badminton F.C.|Ferrobádminton]]!!width="50"|3–4!!width="100"|[[Audax Italiano|Audax I.]]
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Audax Italiano]]
+| 4
+|-
+! 2
+|style="text-align: left;"| [[Badminton F.C.|Ferrobádminton]]
+| 2
+|- 
+! 3
+|style="text-align: left;"| Universidad Técnica
+| 0
+|}
+|}
+
+===Group 7===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|[[C.D. Palestino|Palestino]]!!width="50"|0–0!!width="100"|[[Iberia Los Ángeles|Iberia]]
+|-
+!!width="130"|[[Unión Española|U. Española]]!!width="50"|1–1!!width="100"|[[C.D. Palestino|Palestino]]
+|-
+!!width="130"|[[Iberia Los Ángeles|Iberia]]!!width="50"|2–3!!width="100"|[[Unión Española|U. Española]]
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Unión Española]]
+| 3
+|-
+! 2
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 2
+|- 
+! 3
+|style="text-align: left;"| [[Iberia Los Ángeles|Iberia]]
+| 1
+|}
+|}
+
+===Group 8===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|San Bernardo C.!!width="50"|2–4!!width="110"|[[Deportes Colchagua|D. Colchagua]]
+|-
+!!width="130"|[[C.D. O'Higgins|O'Higgins]]!!width="50"|3–0!!width="120"|San Bernardo C.
+|-
+!!width="130"|[[Deportes Colchagua|D. Colchagua]]!!width="50"|1–0!!width="110"|[[C.D. O'Higgins|O'Higgins]]
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ffffcc
+! 1
+|style="text-align: left;"| [[Deportes Colchagua]]
+| 4
+|-
+! 2
+|style="text-align: left;"| [[C.D. O'Higgins|O'Higgins]]
+| 2
+|- 
+! 3
+|style="text-align: left;"| San Bernardo Central
+| 0
+|}
+|}
+
+===Group 9===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!!width="130"|Alianza!!width="50"|0–3!!width="100"|[[Rangers de Talca|Rangers]]
+|-
+!!width="130"|[[Ñublense]]!!width="50"|2–0!!width="100"|Alianza
+|-
+!!width="130"|[[Rangers de Talca|Rangers]]!!width="50"|2–3!!width="100"|[[Ñublense]]
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ffffcc
+! 1
+|style="text-align: left;"| [[Ñublense]]
+| 4
+|-
+! 2
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 2
+|- 
+! 3
+|style="text-align: left;"| Alianza de Curicó
+| 0
+|}
+|}
+
+==Qualifying Playoff==
+Between winners groups 8 and 9
+
+{| class="wikitable" style="text-align: center"
+|-
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|align=right|[[Deportes Colchagua]]
+|0&ndash;1
+|align=left|'''[[Ñublense]]'''
+|}
+
+==Quarterfinals==
+
+{| class="wikitable" style="text-align: center"
+|-
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|align=right|'''[[Deportes La Serena]]'''
+|6&ndash;0
+|align=left|[[Club Deportivo Universidad Católica|Universidad Católica]]
+|-
+|align=right|'''[[Santiago Wanderers]]'''
+|2&ndash;2 ([[Coin toss|ct]])
+|align=left|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|align=right|'''[[Audax Italiano]]'''
+|5&ndash;3
+|align=left|[[Unión Española]]
+|-
+|align=right|[[Ñublense]]
+|1&ndash;1 ([[Coin toss|ct]])
+|align=left|'''[[Unión La Calera]]'''
+|}
+
+==Semifinals==
+{{football box
+|date=April 24, 1960
+|team1=[[Santiago Wanderers]]
+|score= 2 &ndash; 0
+|report=
+|team2=[[Unión La Calera]]
+|goals1= Méndez {{goal|57}} <br />Zuleta {{goal|56|o.g.}}
+|goals2=
+|stadium=[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance=2,272
+|referee=S. Bustamante}}
+----
+{{football box
+|date=April 24, 1960
+|team1=[[Audax Italiano]]
+|score= 2 &ndash; 3
+|report=
+|team2=[[Deportes La Serena]]
+|goals1= R. Cortés {{goal|52|pen.}}<br />Vargas {{goal|67}}
+|goals2=Aravena {{goal|12}} <br />Pinnola {{goal|15}}, {{goal|60}}
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=3,336
+|referee=L. Cantillana}}
+
+==Final==
+{{football box
+|date=May 1, 1960
+|team1=[[Deportes La Serena]]
+|score= 4 &ndash; 1
+|report=
+|team2=[[Santiago Wanderers]]
+|goals1= [[José Sulantay|Sulantay]] {{goal|11}}, {{goal|66}} <br />Boazalla {{goal|44|o.g.}} <br />Farías {{goal|56|pen.}}
+|goals2= Salinas {{goal|45+}} 
+|stadium=[[Estadio La Portada]], [[La Serena, Chile|La Serena]]
+|attendance=9,259
+|referee=D. Santos}}
+
+==Top goalscorers==
+* [[José Sulantay]] ([[Deportes La Serena|D. La Serena]]) 7 goals,
+* Juan Pinnola ([[Deportes La Serena|D. La Serena]]) 7 goals
+
+==See also==
+* [[1960 Primera División de Chile|1960 Campeonato Nacional]]
+* [[Primera B (Chile)|Primera B]]
+
+==References==
+*Diario El Mercurio (Santiago, Chile) March, April, May 1960 (revised scores & information)
+*[https://www.rsssf.org/tablesc/chile60.html RSSSF] (secondary source, many mistakes)
+
+{{Copa Chile}}
+
+{{DEFAULTSORT:Copa Preparacion 1960}}
+[[Category:Copa Chile seasons|1960]]
+[[Category:1960 in Chilean football|Copa Chile]]
+[[Category:1960 in domestic association football cups|Chil]]

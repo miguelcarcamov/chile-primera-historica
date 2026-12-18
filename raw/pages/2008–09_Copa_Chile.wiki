@@ -1,0 +1,349 @@
+{{ infobox football tournament season
+| title               = [[Copa Chile]]
+| year                = 2008–09
+| other_title         =
+| image               =
+| imagesize           =150px
+| caption             =
+| country             = Chile
+| num_teams           = 55
+| champions           = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+| runner-up           = [[Deportes Ovalle]]
+| matches             =
+| goals               =
+| top goal scorer     = [[Lucas Barrios]],<br />[[Gamadiel García]],<br />[[Manuel Neira]] (4 goals)
+| player              =
+| prevseason          = [[2000 Copa Apertura|2000]]
+| nextseason          = [[2009 Copa Chile|2009]]
+}}
+
+The '''2008 Copa Chile''' was the 29th edition of the tournament. It began on July 6, 2008, and ended on February 17, 2009. The winner of ''Copa Chile 2008'' is eligible to play a berth in the [[Copa Sudamericana 2009]]. In the final [[C.D. Universidad de Concepción|Universidad de Concepción]] defeated the [[Tercera División de Chile|third division]] team [[Deportes Ovalle]] 2–1, thereby claiming their first title.
+
+== Calendar ==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Preliminary Round || 6–27 July 2008
+|-
+| First Round || 13 August<br />18 September 2008
+|-
+| Second Round|| 25 September<br />11 October 2008
+|-
+| Third Round|| 16–30 October 2008
+|-
+| Quarterfinals || 3–5 February 2009
+|-
+| Semifinals || 11 February 2009
+|-
+| Final || 17 February 2009
+|}
+
+== Preliminary round ==
+{{TwoLegStart}}
+{{TwoLegResult|Selección Punta Arenas||2–7|'''[[Deportes Magallanes|Magallanes]]'''||1–2|1–5}}
+{{TwoLegResult|[[A.C. Barnechea|Deportivo Lo Barnechea]]||4–6|'''[[Provincial Talagante]]'''||1–3|3–3}}
+{{TwoLegResult|'''Deportes Tocopilla'''||3–3 (5-4[[Penalty shootout (association football)|p]])|[[Municipal Mejillones]]||2–1|1–2}}
+{{TwoLegResult|'''[[Unión Temuco]]'''||5–2|[[Deportes Temuco]]||3–0|2–2}}
+{{TwoLegResult|[[Deportes Naval|Naval]]||0–2|'''[[Deportes Valdivia]]'''||0–2|0–0}}
+{{TwoLegResult|Unión Bellavista||6–10|'''Deportivo Ormazábal'''||4–4|2–6}}
+{{TwoLegResult|[[Ferroviarios de Chile|Ferroviarios]]||3–3 ([[Away goals rule|a]])|'''[[Deportes Ovalle]]'''||3–3|0–0}}
+{{TwoLegResult|[[Trasandino de Los Andes|Trasandino]]||0–3|'''[[Linares Unido]]'''||0–1|0–2}}
+{{TwoLegResult|'''[[Malleco Unido]]'''||3–1|[[Deportes Iberia|Iberia]]||1–1|2–0}}
+{{TwoLegResult|Cabildo AGC||4–5|'''[[Unión Quilpué]]'''||1–2|3–3}}
+{{TwoLegResult|'''[[Deportes Santa Cruz]]'''||4–4 ([[Away goals rule|a]])|[[Deportes Colchagua]]||3–0|1–4}}
+{{TwoLegResult|'''Selección Coyhaique'''||6–5|Selección Puerto Aysén||4–1|2–4}}
+|}
+
+== First round ==
+
+{| class="wikitable" style="text-align: center"
+|-
+!width=220|Home team
+!width=80|Score
+!width=220|Away team
+|-
+|align=right|[[Unión Temuco]]
+|2–4
+|align=left|'''[[C.D. Arturo Fernández Vial|Fernández Vial]]'''
+|-
+|align=right|[[Malleco Unido]]
+
+|1–1 (2-4[[Penalty shootout (association football)|p]])
+|align=left|'''[[Lota Schwager]]'''
+|-
+|align=right|'''Deportivo Ormazábal'''
+|2–1
+|align=left|[[San Marcos de Arica]]
+|-
+|align=right|[[Unión Quilpué]] 
+|0–2
+|align=left|'''[[San Luis de Quillota|San Luis]]'''
+|-
+|align=right|'''[[Provincial Talagante]]'''
+|1–1 (6-5[[Penalty shootout (association football)|p]])
+|align=left|'''[[Unión San Felipe]]'''*
+|-
+|align=right|[[Linares Unido]]
+|1–1 (5-6[[Penalty shootout (association football)|p]])
+|align=left|'''[[Curicó Unido]]'''
+|-
+|align=right|'''Deportes Tocopilla'''
+|1–1 (7-6[[Penalty shootout (association football)|p]])
+|align=left|[[Municipal Iquique]]
+|-
+|align=right|'''[[Deportes Ovalle]]'''
+|3–1
+|align=left|[[Coquimbo Unido]]
+|-
+|align=right|[[Deportes Santa Cruz]]
+|1–3
+|align=left|'''[[Unión La Calera]]'''
+|-
+|align=right|'''[[Deportes Valdivia]]''' 
+|1–0
+|align=left|[[Deportes Puerto Montt]]
+|-
+|align=right|'''[[Deportes Magallanes|Magallanes]]''' 
+|1–0
+|align=left|[[Deportes Copiapó]]
+|-
+|align=right|Selección Coyhaique
+|0–6
+|align=left|'''[[Santiago Wanderers]]'''
+|}
+<small>* Qualified as "Best Loser"</small>
+
+== Second round ==
+{| class="wikitable" style="text-align: center"
+|-
+!width=220|Home team
+!width=80|Score
+!width=220|Away team
+|-
+|align=right|[[C.D. Arturo Fernández Vial|Fernández Vial]]
+|2–4
+|align=left|'''[[Colo-Colo]]'''
+|-
+|align=right|'''[[Unión La Calera]]'''
+|1–1 (4-3[[Penalty shootout (association football)|p]])
+|align=left|[[Everton de Viña del Mar|Everton]]
+|-
+|align=right|Deportes Tocopilla
+|1–3
+|align=left|'''[[Cobreloa]]'''
+|-
+|align=right|Deportivo Ormazábal
+|0–1
+|align=left|'''[[Deportes Antofagasta]]'''
+|-
+|align=right|'''[[Santiago Wanderers]]'''
+|1–0
+|align=left|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|align=right|[[Deportes Magallanes|Magallanes]]
+|0–2
+|align=left|'''[[Cobresal]]'''
+|-
+|align=right|[[Lota Schwager]]
+|0–0 (3-4[[Penalty shootout (association football)|p]])
+|align=left|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|-
+|align=right|[[San Luis de Quillota|San Luis]]
+|0–2
+|align=left|'''[[Unión Española]]'''
+|-
+|align=right|'''[[Deportes Ovalle]]''' 
+|0–0 (5-4[[Penalty shootout (association football)|p]])
+|align=left|[[Deportes La Serena]]
+|-
+|align=right|[[Provincial Talagante]] 
+|0–1
+|align=left|'''[[Deportes Melipilla]]'''
+|-
+|align=right|[[Deportes Valdivia]]
+|0–6
+|align=left|'''[[Provincial Osorno]]'''
+|-
+|align=right|[[Unión San Felipe]]
+|2–2 (4-5[[Penalty shootout (association football)|p]])
+|align=left|'''[[Rangers de Talca|Rangers]]'''
+|-
+|align=right|[[Curicó Unido]]
+|1–2
+|align=left|'''[[O'Higgins F.C.|O'Higgins]]'''
+|-
+|align=right|'''[[Audax Italiano]]'''
+|3–0
+|align=left|[[Club Deportivo Universidad Católica|Universidad Católica]]
+|-
+|align=right|[[C.D. Palestino|Palestino]] 
+|0–1
+|align=left|'''[[Santiago Morning]]'''
+|-
+|align=right|[[Ñublense]]
+|1–1 (3-5[[Penalty shootout (association football)|p]])
+|align=left|'''[[Huachipato]]'''
+|}
+
+== Third round ==
+{| class="wikitable" style="text-align: center"
+|-
+!width=220|Home team
+!width=80|Score
+!width=220|Away team
+|-
+|align=right|'''[[Unión Española]]'''
+|4–3
+|align=left|[[Santiago Morning]]
+|-
+|align=right|'''[[Santiago Wanderers]]'''
+|2–2 (4-3[[Penalty shootout (association football)|p]])
+|align=left|[[Audax Italiano]]
+|-
+|align=right|'''[[Huachipato]]'''
+|2–1
+|align=left|[[O'Higgins F.C.|O'Higgins]]
+|-
+|align=right|'''[[Deportes Melipilla]]'''
+|2–1
+|align=left|[[Rangers de Talca|Rangers]]
+|-
+|align=right|'''[[Cobreloa]]'''
+|0–0 (5-4[[Penalty shootout (association football)|p]])
+|align=left|[[Deportes Antofagasta]]
+|-
+|align=right|[[Provincial Osorno]]
+|1–1 (1-4[[Penalty shootout (association football)|p]])
+|align=left|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|-
+|align=right|'''[[Deportes Ovalle]]'''
+|1–1 (4-3[[Penalty shootout (association football)|p]])
+|align=left|[[Cobresal]]
+|-
+|align=right|[[Union La Calera]]
+|3–3 (4-5[[Penalty shootout (association football)|p]])
+|align=left|'''[[Colo-Colo]]'''
+|}
+
+== Quarterfinals ==
+{| class="wikitable" style="text-align: center"
+|-
+!width=220|Home team
+!width=80|Score
+!width=220|Away team
+|-
+|align=right|[[Cobreloa]]
+|0–3
+|align=left|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|-
+|align=right|'''[[Deportes Ovalle]]'''
+|2–2 (4-1[[Penalty shootout (association football)|p]])
+|align=left|[[Colo-Colo]]
+|-
+|align=right|[[Santiago Wanderers]]
+|0–0 (2-4[[Penalty shootout (association football)|p]])
+|align=left|'''[[Huachipato]]'''
+|-
+|align=right|[[Deportes Melipilla]]
+|0–1
+|align=left|'''[[Unión Española]]'''
+|}
+
+== Semifinals ==
+{{football box
+|date=February 11, 2009
+|team1=[[Deportes Ovalle]]
+|score= 2 – 2
+|report=
+|team2=[[C.D. Huachipato|Huachipato]]
+|goals1= Canales {{goal|40}} <br /> Canales {{goal|52}}
+|goals2= Llanos {{goal|58}} <br /> [[Gamadiel García|García]] {{goal|87}}
+|stadium=[[Estadio Municipal de La Florida|Estadio Bicentenario de La Florida]], [[La Florida, Chile|La Florida]]
+|attendance=3,500
+|referee=Claudio Fuenzalida
+|penalties1 = Sanchez {{pengoal}} <br /> Saez {{pengoal}} <br /> Cadiz {{pengoal}}
+|penaltyscore = 3–0
+|penalties2 = {{penmiss}} [[Dagoberto Currimilla|Currimilla]] <br /> {{penmiss}} Zelaye <br /> {{penmiss}} [[Gamadiel García|García]]
+}}
+----
+{{football box
+|date=February 11, 2009
+|team1=[[Unión Española]]
+|score= 1 – 2
+|report=
+|team2=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|goals1= [[José Luis Sierra (footballer, born 1968)|Sierra]] {{goal|3}}
+|goals2= [[Julio César Laffatigue|Laffatigue]] {{goal|10}} <br /> [[Gabriel Vargas Venegas|Vargas]] {{goal|13}}
+|stadium=[[Estadio Municipal de La Florida|Estadio Bicentenario de La Florida]], [[La Florida, Chile|La Florida]]
+|attendance=3,500
+|referee=Claudio Puga}}
+
+== Final ==
+{{football box
+|date=February 17, 2009
+|team1=[[Deportes Ovalle]]
+|score= 1 – 2
+|report=
+|team2=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|goals1= G. Soto {{goal|5}}
+|goals2= [[Gabriel Vargas Venegas|Vargas]] {{goal|10}} <br /> Solís {{goal|51}}
+|stadium=[[Estadio Francisco Sánchez Rumoroso]], [[Coquimbo]]
+|attendance=17,073
+|referee=Jorge Osorio}}
+
+{| class="wikitable" style="text-align: center; margin: 0 auto;"
+|-
+!Copa Chile<br />2008 Champion
+|-
+|[[Image:Flag of Biobío Region, Chile.svg|border|100px]]<br>'''[[C.D. Universidad de Concepción|U. de Concepción]]'''<br/>'''First Title'''
+|}
+
+== Top goalscorers ==
+
+{| class="wikitable sortable" style="font-size: 95%;"
+!Goalscorers
+!Goals
+!Team
+|-
+|{{flagicon|ARG}} '''[[Lucas Barrios]]'''
+|{{center|4}}
+|[[Colo-Colo]]
+|-
+|{{flagicon|Chile}} '''[[Gamadiel García]]'''
+|{{center|4}}
+|[[C.D. Huachipato|Huachipato]]
+|-
+|{{flagicon|Chile}} '''[[Manuel Neira]]'''
+|{{center|4}}
+|[[Unión Española]]
+|-
+|{{flagicon|Chile}} Carlos Espinosa
+|{{center|3}}
+|[[Deportes Melipilla]]
+|-
+|{{flagicon|Chile}} [[Joel Soto]]
+|{{center|3}}
+|[[Santiago Wanderers]]
+|-
+|{{flagicon|Chile}} [[Esteban Paredes]]
+|{{center|3}}
+|[[Santiago Morning]]
+|-
+|{{flagicon|ARG}} [[Julio César Laffatigue]]
+|{{center|3}}
+|[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|}
+
+== See also ==
+* [[Primera División Chilena 2008|Primera División 2008]]
+* [[Primera B (Chile)|Primera B]]
+* [[Tercera División de Chile|Tercera División]]
+
+== References ==
+* [https://web.archive.org/web/20090114114505/http://www.anfp.cl/index.html Official site]
+
+{{Copa Chile}}
+{{DEFAULTSORT:2008-09 Copa Chile}}
+[[Category:2008 in Chilean football|Copa Chile]]
+[[Category:2008 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons]]

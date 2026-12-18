@@ -1,0 +1,612 @@
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Polla Gol]]
+| year = 1983
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = 
+| second = 
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1982 Copa Polla Gol|1982]]
+| next_season = [[1984 Copa Polla Gol|1984]]
+}}
+
+The '''1983 Copa Polla Gol''' was the 13th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on March 6, 1983, and concluded on July 10, 1983. Only [[Chilean Primera División|first level]] teams took part in the tournament. [[Club Deportivo Universidad Católica|Universidad Católica]] won the competition for their first time, winning the final liguilla. In this edition, and for the first time, the Chilean Cup qualified teams to [[1984 Copa Libertadores|Copa Libertadores]]; in this case, the champions [[Club Deportivo Universidad Católica|Universidad Católica]] and the runners-up [[O'Higgins F.C.|O'Higgins]].
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 6 March 1983<br />29 May 1983
+|-
+| Second Round || 5 June 1983<br />29 June 1983
+|-
+| Final Liguilla || 3–10 July 1983
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the Second Round
+|}
+
+===North Group===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Arica|ARI]]!!width="50"|[[Deportes Iquique|IQU]]!!width="50"|[[Deportes Antofagasta|ANT]]!!width="50"|[[Cobreloa|CLO]]!!width="50"|[[Regional Atacama|ATA]]!!width="50"|[[Unión San Felipe|SFE]]!!width="50"|[[Trasandino de Los Andes|TRA]]!!width="50"|[[C.D. Palestino|PAL]]!!width="50"|[[Deportes Magallanes|MAG]]!!width="50"|[[Club Deportivo Universidad Católica|UCA]]
+|-
+![[Deportes Arica|Arica]]
+|bgcolor="#CCCCCC"|
+|4–2
+|2–1
+|2–1
+|4–0
+|3–1
+|3–0
+|4–1
+|2–2
+|1–4
+|-
+![[Deportes Iquique|Iquique]]
+|3–1
+|bgcolor="#CCCCCC"|
+|2–1
+|0–0
+|1–0
+|7–2
+|1–1
+|1–1
+|1–2
+|3–3
+|-
+![[Deportes Antofagasta|Antofagasta]]
+|2–3
+|1–1
+|bgcolor="#CCCCCC"|
+|1–1
+|2–0
+|2–0
+|1–2
+|4–1
+|1–2
+|1–1
+|-
+![[Cobreloa]]
+|0–0
+|3–0
+|1–1
+|bgcolor="#CCCCCC"|
+|2–0
+|2–1
+|1–0
+|3–1
+|3–0
+|2–2
+|-
+![[Regional Atacama|Atacama]]
+|2–2
+|0–2
+|2–1
+|1–0
+|bgcolor="#CCCCCC"|
+|1–0
+|1–1
+|1–1
+|0–0
+|1–4
+|-
+![[Unión San Felipe|San Felipe]]
+|1–1
+|2–0
+|0–1
+|1–3
+|1–1
+|bgcolor="#CCCCCC"|
+|1–3
+|2–4
+|0–0
+|1–2
+|-
+![[Trasandino de Los Andes|Trasandino]]
+|4–0
+|2–2
+|3–2
+|0–2
+|2–3
+|2–1
+|bgcolor="#CCCCCC"|
+|0–2
+|2–3
+|2–1
+|-
+![[C.D. Palestino|Palestino]]
+|2–1
+|3–2
+|6–1
+|1–0
+|5–0
+|3–0
+|1–1
+|bgcolor="#CCCCCC"|
+|0–2
+|0–4
+|-
+![[Deportes Magallanes|Magallanes]]
+|3–1
+|0–2
+|2–0
+|1–2
+|1–2
+|1–0
+|4–0
+|1–2
+|bgcolor="#CCCCCC"|
+|2–1
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|1–1
+|2–0
+|1–0
+|2–0
+|2–0
+|4–3
+|2–2
+|1–4
+|4–2
+|bgcolor="#CCCCCC"|
+|-
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 25 
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Cobreloa]]
+| 23 (+12)
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 23 (+10)
+|- bgcolor="#ccffcc"
+! 4
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 21 (+5)'''*'''
+|-
+! 5
+|style="text-align: left;"| [[Deportes Arica]]
+| 21 (+5)
+|-
+! 6
+|style="text-align: left;"| [[Deportes Iquique]]
+| 18
+|-
+! 7
+|style="text-align: left;"| [[Trasandino de Los Andes|Trasandino]]
+| 17
+|-
+! 8
+|style="text-align: left;"| [[Regional Atacama]]
+| 15
+|-
+! 9
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 12
+|-
+! 10
+|style="text-align: left;"| [[Unión San Felipe]]
+| 5
+|}
+|}
+<small>[[Deportes Magallanes|Magallanes]] qualified for the second round due to its better group head-to-head results (3-1 & 2-2)</small>
+
+===South Group===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Everton de Viña del Mar|EVE]]!!width="50"|[[Santiago Wanderers|SWA]]!!width="50"|[[Unión Española|UES]]!!width="50"|[[Audax Italiano|AUD]]!!width="50"|[[Club Universidad de Chile|UCH]]!!width="50"|[[Colo-Colo|COL]]!!width="50"|[[O'Higgins F.C.|OHI]]!!width="50"|[[Rangers de Talca|RAN]]!!width="50"|[[Naval de Talcahuano|NAV]]!!width="50"|[[Fernández Vial|FVI]]
+|-
+![[Everton de Viña del Mar|Everton]]
+|bgcolor="#CCCCCC"|
+|1–1
+|2–1
+|0–0
+|2–3
+|0–2
+|1–2
+|1–1
+|0–0
+|1–1
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|2–0
+|bgcolor="#CCCCCC"|
+|1–1
+|2–0
+|0–1
+|2–1
+|2–0
+|0–6
+|3–1
+|2–3
+|-
+![[Unión Española|U. Española]]
+|0–3
+|1–0
+|bgcolor="#CCCCCC"|
+|1–1
+|1–1
+|0–1
+|2–2
+|2–3
+|0–0
+|5–1
+|-
+![[Audax Italiano|Audax I.]]
+|2–4
+|3–0
+|2–3
+|bgcolor="#CCCCCC"|
+|0–3
+|2–0
+|2–3
+|4–2
+|0–3
+|0–2
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|1–2
+|3–0
+|1–1
+|1–1
+|bgcolor="#CCCCCC"|
+|0–0
+|1–2
+|1–1
+|2–0
+|0–0
+|-
+![[Colo-Colo]]
+|4–2
+|2–0
+|3–0
+|2–1
+|4–1
+|bgcolor="#CCCCCC"|
+|4–2
+|2–5
+|1–2
+|3–0
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|0–0
+|2–1
+|0–0
+|1–1
+|3–0
+|0–2
+|bgcolor="#CCCCCC"|
+|0–0
+|2–2
+|3–1
+|-
+![[Rangers de Talca|Rangers]]
+|2–2
+|0–0
+|3–0
+|2–1
+|1–0
+|2–1
+|2–2
+|bgcolor="#CCCCCC"|
+|1–1
+|2–2
+|-
+![[Naval de Talcahuano|Naval]]
+|1–1
+|0–1
+|3–3
+|2–3
+|4–1
+|0–0
+|2–0
+|0–1
+|bgcolor="#CCCCCC"|
+|1–0
+|-
+![[Fernández Vial|F. Vial]]
+|0–1
+|1–2
+|0–0
+|1–0
+|1–3
+|0–2
+|0–0
+|1–1
+|0–0
+|bgcolor="#CCCCCC"|
+|-
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 25
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Colo-Colo]]
+| 24
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 20
+|- bgcolor="#ccffcc"
+! 4
+|style="text-align: left;"| [[Naval de Talcahuano|Naval]]
+| 18 (+3)
+|-
+! 5
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 18  (0)
+|-
+! 6
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 18 (0)
+|-
+! 7
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 17
+|-
+! 8
+|style="text-align: left;"| [[Unión Española]]
+| 15
+|-
+! 9
+|style="text-align: left;"| [[Fernández Vial]]
+| 13
+|-
+! 10
+|style="text-align: left;"| [[Audax Italiano]]
+| 12
+|}
+|}
+
+==Second round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the Final Liguilla
+|}
+
+===Group A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Deportivo Universidad Católica|UCA]]!!width="50"|[[C.D. Palestino|PAL]]!!width="50"|[[Colo-Colo|COL]]!!width="50"|[[Deportes Magallanes|MAG]]
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|1&ndash;0
+|5&ndash;0
+|-
+![[C.D. Palestino|Palestino]]
+|1&ndash;3
+|bgcolor="#CCCCCC"| 
+|0&ndash;0
+|0&ndash;0
+|-
+![[Colo-Colo]]
+|1&ndash;2
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|-
+![[Deportes Magallanes|Magallanes]]
+|2&ndash;6
+|2&ndash;4
+|1&ndash;5
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 10 
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 7
+|-
+! 3
+|style="text-align: left;"| [[Colo-Colo]]
+| 6
+|-
+! 4
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 1
+|}
+|}
+
+===Group B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Cobreloa|CLO]]!!width="50"|[[O'Higgins F.C.|OHI]]!!width="50"|[[Rangers de Talca|RAN]]!!width="50"|[[Naval de Talcahuano|NAV]]
+|-
+![[Cobreloa]]
+|bgcolor="#CCCCCC"| 
+|4&ndash;0
+|5&ndash;0
+|1&ndash;1
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;3
+|3&ndash;0
+|-
+![[Rangers de Talca|Rangers]]
+|2&ndash;2
+|2&ndash;2
+|bgcolor="#CCCCCC"| 
+|2&ndash;3
+|-
+![[Naval de Talcahuano|Naval]]
+|0&ndash;2
+|2&ndash;2
+|3&ndash;4
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Cobreloa]]
+| 9
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 6
+|-
+! 3
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 5
+|-
+! 4
+|style="text-align: left;"| [[Naval de Talcahuano|Naval]]
+| 4
+|}
+|}
+
+==Final Liguilla==
+
+=== First matchday ===
+{{football box 
+|date =3 July 1983
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 1 &ndash; 0
+|report = <!--match report link goes here -->
+|team2 = [[O'Higgins F.C.|O'Higgins]]
+|goals1 =[[Jorge Orlando Aravena Plaza|Aravena]] {{goal|28}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =9,747
+|referee =M. Lira
+}}
+{{football box 
+|date =3 July 1983
+|team1 = [[C.D. Palestino|Palestino]]
+|score = 4 &ndash; 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =Benzi {{goal|19}}<br>[[Víctor Hugo Castañeda|Castañeda]] {{goal|59}}<br>[[Leonardo Montenegro|Montenegro]] {{goal|73}}<br>Román {{goal|83}}
+|goals2 = 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =9,747
+|referee =V. Ojeda
+}}
+
+=== Second matchday ===
+{{football box
+|date =7 July 1983
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 3 &ndash; 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Jorge Orlando Aravena Plaza|Aravena]] {{goal|12}}, {{goal|35}}, {{goal|47}}
+|goals2 ={{goal|72|pen.}} [[:es:Hugo Tabilo|Tabilo]]
+|stadium =[[Estadio Santa Laura]], [[Santiago]]
+|attendance =8,571
+|referee =S. Vázquez
+}}
+{{football box
+|date =7 July 1983
+|team1 = [[C.D. Palestino|Palestino]]
+|score = 1 &ndash; 2
+|report = <!--match report link goes here -->
+|team2 = [[O'Higgins F.C.|O'Higgins]]
+|goals1 = [[Víctor Hugo Castañeda|Castañeda]] {{goal|39}}
+|goals2 = {{goal|18}} Geoffroy<br>{{goal|70}} Gallardo
+|stadium =[[Estadio Santa Laura]], [[Santiago]]
+|attendance =8,571
+|referee =J. Silvagno
+}}
+
+=== Third matchday ===
+{{football box 
+|date =10 July 1983
+|team1 = [[O'Higgins F.C.|O'Higgins]]
+|score = 2 &ndash; 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 = Geoffroy {{goal|37}}<br>Guajardo {{goal|55}} 
+|goals2 ={{goal|35}} [[:es:Víctor Merello|Merello]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =12,663
+|referee =G. Castro
+}}
+{{football box 
+|date =10 July 1983
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 2 &ndash; 1
+|report = <!--match report link goes here -->
+|team2 = [[C.D. Palestino|Palestino]]
+|goals1 =[[Juan Ramón Isasi|Isasi]] {{goal|56}}<br>[[Jorge Orlando Aravena Plaza|Aravena]] {{goal|85}} 
+|goals2 ={{goal|82}} [[Edgardo Fuentes|Fuentes]]
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =12,663
+|referee =H. Silva
+}}
+
+==Top goalscorer==
+* [[Jorge Orlando Aravena Plaza|Jorge Aravena]] ([[Club Deportivo Universidad Católica|Universidad Católica]]) 23 goals
+
+==See also==
+* [[1983 Primera División de Chile|1983 Campeonato Nacional]]
+* [[1983 Copa República]]
+
+==Sources==
+{{Reflist}}
+*[https://www.rsssf.org/tablesc/chile83.html RSSSF]
+
+{{Copa Chile}}
+
+[[Category:1983 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1983]]
+[[Category:1983 in Chilean football]]

@@ -1,0 +1,511 @@
+{{infobox football tournament season
+|title=[[Copa Chile]]
+|year=2013–14
+|other_title=Copa Chile MTS
+<!-- Commented out: |image= Copa Chile MTS.png -->
+|imagesize=
+|caption=
+|country=Chile
+|num_teams= 32
+|champions=[[Deportes Iquique]]
+|runner-up=[[Huachipato]]
+|matches=
+|goals=
+|top goal scorer=[[Rodrigo Ezequiel Díaz|Rodrigo Díaz]] (8 goals)
+|player=
+|prevseason=[[2012–13 Copa Chile|2012–13]]
+|nextseason=[[2014–15 Copa Chile|2014–15]]
+}}
+
+The '''2013–14 Copa Chile''', (officially known as ''Copa Chile MTS 2013/14'' because of its sponsorship), was the 34th edition of the [[Copa Chile]], the country's national cup tournament. The competition started on June 23, 2013 with the First Round and concludes on 2014 with the Final. The winner qualifies for the [[2014 Copa Sudamericana]] and the 2014 [[Supercopa de Chile]].
+
+==Schedule==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| First Round || June 25, 2013<br />August 14, 2013
+|-
+| Second Round || September 7, 2013<br />October 13, 2013
+|-
+| Quarterfinals || November 12, 2013<br />November 20, 2013
+|-
+| Semifinals || January 28, 2014<br />February 6, 2014
+|-
+| Final || April 16, 2014
+|}
+
+==Teams==
+A total 32 clubs were accepted for the competition. For this edition the teams are from the Primera División and Primera B, only.
+
+==First round==
+On this round every team plays home and away against every other team in its group. The best 2 teams from each group advance to the next round.
+
+===Group 1===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 1
+|res_col_header=Q
+|show_positions=n
+
+|team1=DCON|name_DCON=[[Deportes Concepción (Chile)|Deportes Concepción]]
+|team2=DTEM|name_DTEM=[[Deportes Temuco]]
+|team3=ÑUBL|name_ÑUBL=[[Ñublense]]
+|team4=UCHI|name_UCHI=[[Club Universidad de Chile|Universidad de Chile]]
+|win_DCON=2|draw_DCON=4|loss_DCON=0|gf_DCON=10|ga_DCON=6|status_DCON=A
+|win_DTEM=3|draw_DTEM=1|loss_DTEM=2|gf_DTEM=8|ga_DTEM=6|status_DTEM=A
+|win_ÑUBL=1|draw_ÑUBL=3|loss_ÑUBL=2|gf_ÑUBL=11|ga_ÑUBL=14|status_ÑUBL=
+|win_UCHI=1|draw_UCHI=2|loss_UCHI=3|gf_UCHI=8|ga_UCHI=11|status_UCHI=
+
+|col_A=#CCFFCC|status_text_A=Advanced to [[#Second round|Knockout stage]]
+|result1=A|result2=A
+
+|show_matches=y
+|short_style=noflag
+|matches_style=FBR|solid_cell=grey
+
+|match_UCHI_ÑUBL=2–2
+|match_UCHI_DCON=2–2
+|match_UCHI_DTEM=0–1
+
+|match_ÑUBL_UCHI=4–2
+|match_ÑUBL_DCON=1–1
+|match_ÑUBL_DTEM=1–3
+
+|match_DCON_UCHI=2–1
+|match_DCON_ÑUBL=2–2
+|match_DCON_DTEM=3–0
+
+|match_DTEM_UCHI=0–1
+|match_DTEM_ÑUBL=4–1
+|match_DTEM_DCON=0–0
+
+|update=complete|source=
+}}</onlyinclude>
+===Group 2===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 2
+|res_col_header=Q
+|show_positions=n
+
+|team1=UCON|name_UCON=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|team2=HUAC|name_HUAC=[[CD Huachipato|Huachipato]]
+|team3=LSCH|name_LSCH=[[Lota Schwager]]
+|team4=NAVA|name_NAVA=[[Deportes Naval|Naval]]
+|win_UCON=2|draw_UCON=4|loss_UCON=0|gf_UCON=7|ga_UCON=3|status_UCON=A
+|win_HUAC=2|draw_HUAC=4|loss_HUAC=0|gf_HUAC=5|ga_HUAC=3|status_HUAC=A
+|win_LSCH=0|draw_LSCH=5|loss_LSCH=1|gf_LSCH=4|ga_LSCH=5|status_LSCH=
+|win_NAVA=0|draw_NAVA=3|loss_NAVA=3|gf_NAVA=4|ga_NAVA=9|status_NAVA=
+
+|col_A=#CCFFCC|status_text_A=Advanced to [[#Second round|Knockout stage]]
+|result1=A|result2=A
+
+|show_matches=y
+|short_style=noflag
+|matches_style=FBR|solid_cell=grey
+
+|match_HUAC_NAVA=1–0
+|match_HUAC_UCON=1–1
+|match_HUAC_LSCH=0–0
+
+|match_NAVA_HUAC=0–1
+|match_NAVA_UCON=1–1
+|match_NAVA_LSCH=1–1
+
+|match_UCON_HUAC=1–1
+|match_UCON_NAVA=3–0
+|match_UCON_LSCH=0–0
+
+|match_LSCH_HUAC=1–1
+|match_LSCH_NAVA=2–2
+|match_LSCH_UCON=0–2
+
+|update=complete|source=
+}}</onlyinclude>
+===Group 3===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 3
+|res_col_header=Q
+|show_positions=n
+
+|team1=OHIG|name_OHIG=[[O'Higgins F.C.|O'Higgins]]
+|team2=CURI|name_CURI=[[Curicó Unido]]
+|team3=AUDI|name_AUDI=[[Audax Italiano]]
+|team4=MAGA|name_MAGA=[[Deportes Magallanes|Magallanes]]
+|win_OHIG=4|draw_OHIG=0|loss_OHIG=2|gf_OHIG=10|ga_OHIG=5|status_OHIG=A
+|win_CURI=2|draw_CURI=2|loss_CURI=2|gf_CURI=6|ga_CURI=6|status_CURI=A
+|win_AUDI=2|draw_AUDI=2|loss_AUDI=2|gf_AUDI=8|ga_AUDI=9|status_AUDI=
+|win_MAGA=1|draw_MAGA=2|loss_MAGA=3|gf_MAGA=6|ga_MAGA=10|status_MAGA=
+
+|col_A=#CCFFCC|status_text_A=Advanced to [[#Second round|Knockout stage]]
+|result1=A|result2=A
+
+|show_matches=y
+|short_style=noflag
+|matches_style=FBR|solid_cell=grey
+
+|match_OHIG_AUDI=0–1
+|match_OHIG_MAGA=0–1
+|match_OHIG_CURI=1–0
+
+|match_AUDI_OHIG=0–4
+|match_AUDI_MAGA=2–2
+|match_AUDI_CURI=1–1
+
+|match_MAGA_OHIG=1–2
+|match_MAGA_AUDI=1–4
+|match_MAGA_CURI=1–1
+
+|match_CURI_OHIG=2–3
+|match_CURI_AUDI=1–0
+|match_CURI_MAGA=1–0
+
+|update=complete|source=
+}}</onlyinclude>
+===Group 4===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 4
+|res_col_header=Q
+|show_positions=n
+
+|team1=UCAT|name_UCAT=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|team2=PALE|name_PALE=[[C.D. Palestino|Palestino]]
+|team3=UESP|name_UESP=[[Unión Española]]
+|team4=BARN|name_BARN=[[A.C. Barnechea|Barnechea]]
+|win_UCAT=4|draw_UCAT=2|loss_UCAT=0|gf_UCAT=12|ga_UCAT=5|status_UCAT=A
+|win_PALE=3|draw_PALE=1|loss_PALE=2|gf_PALE=10|ga_PALE=8|status_PALE=A
+|win_UESP=1|draw_UESP=2|loss_UESP=3|gf_UESP=11|ga_UESP=13|status_UESP=
+|win_BARN=1|draw_BARN=1|loss_BARN=4|gf_BARN=6|ga_BARN=13|status_BARN=
+
+|col_A=#CCFFCC|status_text_A=Advanced to [[#Second round|Knockout stage]]
+|result1=A|result2=A
+
+|show_matches=y
+|short_style=noflag
+|matches_style=FBR|solid_cell=grey
+
+|match_UCAT_UESP=2–1
+|match_UCAT_PALE=0–0
+|match_UCAT_BARN=4–0
+
+|match_UESP_UCAT=2–2
+|match_UESP_PALE=3–0
+|match_UESP_BARN=2–3
+
+|match_PALE_UCAT=1–2
+|match_PALE_UESP=5–2
+|match_PALE_BARN=2–0
+
+|match_BARN_UCAT=1–2
+|match_BARN_UESP=1–1
+|match_BARN_PALE=1–2
+
+|update=complete|source=
+}}</onlyinclude>
+===Group 5===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 5
+|res_col_header=Q
+|show_positions=n
+
+|team1=COLO|name_COLO=[[Colo-Colo]]
+|team2=USFE|name_USFE=[[Unión San Felipe]]
+|team3=SMOR|name_SMOR=[[Santiago Morning]]
+|team4=RANG|name_RANG=[[Rangers de Talca|Rangers]]
+|win_COLO=4|draw_COLO=1|loss_COLO=1|gf_COLO=12|ga_COLO=5|status_COLO=A
+|win_USFE=3|draw_USFE=3|loss_USFE=0|gf_USFE=12|ga_USFE=8|status_USFE=A
+|win_SMOR=1|draw_SMOR=1|loss_SMOR=4|gf_SMOR=3|ga_SMOR=8|status_SMOR=
+|win_RANG=0|draw_RANG=3|loss_RANG=3|gf_RANG=2|ga_RANG=8|status_RANG=
+
+|col_A=#CCFFCC|status_text_A=Advanced to [[#Second round|Knockout stage]]
+|result1=A|result2=A
+
+|show_matches=y
+|short_style=noflag
+|matches_style=FBR|solid_cell=grey
+
+|match_COLO_USFE=2–3
+|match_COLO_SMOR=1–0
+|match_COLO_RANG=2–0
+
+|match_USFE_COLO=2–2
+|match_USFE_SMOR=2–1
+|match_USFE_RANG=1–1
+
+|match_SMOR_COLO=0–2
+|match_SMOR_USFE=1–3
+|match_SMOR_RANG=1–0
+
+|match_RANG_COLO=0–3
+|match_RANG_USFE=1–1
+|match_RANG_SMOR=0–0
+
+|update=complete|source={{citation needed|date=September 2025}}
+}}</onlyinclude>
+===Group 6===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 6
+|res_col_header=Q
+|show_positions=n
+
+|team1=EVER|name_EVER=[[Everton de Viña del Mar|Everton]]
+|team2=SLUI|name_SLUI=[[San Luis Quillota|San Luis]]
+|team3=SWAN|name_SWAN=[[Santiago Wanderers]]
+|team4=ULCA|name_ULCA=[[Unión La Calera]]
+|win_EVER=4|draw_EVER=0|loss_EVER=2|gf_EVER=7|ga_EVER=4|status_EVER=A
+|win_SLUI=3|draw_SLUI=2|loss_SLUI=1|gf_SLUI=7|ga_SLUI=5|status_SLUI=A
+|win_SWAN=3|draw_SWAN=1|loss_SWAN=2|gf_SWAN=12|ga_SWAN=8|status_SWAN=
+|win_ULCA=0|draw_ULCA=1|loss_ULCA=5|gf_ULCA=3|ga_ULCA=12|status_ULCA=
+
+|col_A=#CCFFCC|status_text_A=Advanced to [[#Second round|Knockout stage]]
+|result1=A|result2=A
+
+|show_matches=y
+|short_style=noflag
+|matches_style=FBR|solid_cell=grey
+
+|match_EVER_SWAN=2–0
+|match_EVER_ULCA=2–0
+|match_EVER_SLUI=0–1
+
+|match_SWAN_EVER=1–2
+|match_SWAN_ULCA=3–1
+|match_SWAN_SLUI=1–1
+
+|match_ULCA_EVER=0–1
+|match_ULCA_SWAN=1–4
+|match_ULCA_SLUI=0–1
+
+|match_SLUI_EVER=2–0
+|match_SLUI_SWAN=1–3
+|match_SLUI_ULCA=1–1
+
+|update=complete|source=
+}}</onlyinclude>
+
+===Group 7===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 7
+|res_col_header=Q
+|show_positions=n
+
+|team1=COQU|name_COQU=[[Coquimbo Unido]]
+|team2=CSAL|name_CSAL=[[Cobresal]]
+|team3=DCOP|name_DCOP=[[Deportes Copiapó]]
+|team4=DLSE|name_DLSE=[[Deportes La Serena]]
+|win_COQU=3|draw_COQU=2|loss_COQU=1|gf_COQU=6|ga_COQU=2|status_COQU=A
+|win_CSAL=2|draw_CSAL=3|loss_CSAL=1|gf_CSAL=8|ga_CSAL=5|status_CSAL=A
+|win_DCOP=1|draw_DCOP=3|loss_DCOP=2|gf_DCOP=5|ga_DCOP=9|status_DCOP=
+|win_DLSE=1|draw_DLSE=2|loss_DLSE=3|gf_DLSE=5|ga_DLSE=8|status_DLSE=
+
+|col_A=#CCFFCC|status_text_A=Advanced to [[#Second round|Knockout stage]]
+|result1=A|result2=A
+
+|show_matches=y
+|short_style=noflag
+|matches_style=FBR|solid_cell=grey
+
+|match_DLSE_COQU=0–2
+|match_DLSE_CSAL=1–1
+|match_DLSE_DCOP=1–1
+
+|match_COQU_DLSE=0–2
+|match_COQU_CSAL=1–0
+|match_COQU_DCOP=3–0
+
+|match_CSAL_DLSE=2–1
+|match_CSAL_COQU=0–0
+|match_CSAL_DCOP=4–1
+
+|match_DCOP_DLSE=2–0
+|match_DCOP_COQU=0–0
+|match_DCOP_CSAL=1–1
+
+|update=complete|source=
+}}</onlyinclude>
+===Group 8===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group 8
+|res_col_header=Q
+|show_positions=n
+
+|team1=CLOA|name_CLOA=[[Cobreloa]]
+|team2=DIQU|name_DIQU=[[Deportes Iquique]]
+|team3=DANT|name_DANT=[[Deportes Antofagasta]]
+|team4=SMAR|name_SMAR=[[San Marcos de Arica]]
+|win_CLOA=4|draw_CLOA=2|loss_CLOA=0|gf_CLOA=10|ga_CLOA=4|status_CLOA=A
+|win_DIQU=3|draw_DIQU=1|loss_DIQU=2|gf_DIQU=12|ga_DIQU=8|status_DIQU=A
+|win_DANT=2|draw_DANT=1|loss_DANT=3|gf_DANT=5|ga_DANT=10|status_DANT=
+|win_SMAR=0|draw_SMAR=2|loss_SMAR=4|gf_SMAR=5|ga_SMAR=10|status_SMAR=
+
+|col_A=#CCFFCC|status_text_A=Advanced to [[#Second round|Knockout stage]]
+|result1=A|result2=A
+
+|show_matches=y
+|short_style=noflag
+|matches_style=FBR|solid_cell=grey
+
+|match_CLOA_SMAR=1–0
+|match_CLOA_DIQU=3–3
+|match_CLOA_DANT=1–0
+
+|match_SMAR_CLOA=1–1
+|match_SMAR_DIQU=0–2
+|match_SMAR_DANT=2–2
+
+|match_DIQU_CLOA=0–1
+|match_DIQU_SMAR=3–2
+|match_DIQU_DANT=4–0
+
+|match_DANT_CLOA=0–3
+|match_DANT_SMAR=1–0
+|match_DANT_DIQU=2–0
+
+|update=complete|source=
+}}</onlyinclude>
+
+==Second round==
+{{TwoLegStart}}
+{{TwoLegResult|'''[[O'Higgins F.C.|O'Higgins]]'''||6–1|[[C.D. Palestino|Palestino]]||5–0|1–1}}
+{{TwoLegResult|[[Deportes Concepción (Chile)|Deportes Concepción]]||1–1 (3-4[[Penalty shootout (association football)|p]])|'''[[Huachipato]]'''||0–0|1–1}}
+{{TwoLegResult|'''[[Deportes Temuco]]'''||0–0 (5-3[[Penalty shootout (association football)|p]])|[[C.D. Universidad de Concepción|Universidad de Concepción]]||0–0|0–0}}
+{{TwoLegResult|'''[[Unión San Felipe]]'''||1–1 (5-4[[Penalty shootout (association football)|p]])|[[Everton de Viña del Mar|Everton]]||1–0|0–1}}
+{{TwoLegResult|'''[[San Luis Quillota|San Luis]]'''||6–3|[[Colo-Colo]]||4–3|2–0}}
+{{TwoLegResult|[[Coquimbo Unido]]||2–5|'''[[Deportes Iquique]]'''||0–2|2–3}}
+{{TwoLegResult|'''[[Cobresal]]'''||2–2  (3-1[[Penalty shootout (association football)|p]])|[[Cobreloa]]||0–0|2–2}}
+{{TwoLegResult|[[Curicó Unido]]||1–3|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||1–1|0–2}}
+|}
+
+==Quarterfinals==
+{{TwoLegStart}}
+{{TwoLegResult|[[Deportes Temuco]]||0–6|'''[[Huachipato]]'''||0–4|0–2}}
+{{TwoLegResult|[[Cobresal]]||0–2|'''[[Deportes Iquique]]'''||0–1|0–1}}
+{{TwoLegResult|'''[[Unión San Felipe]]'''||4–3|[[San Luis de Quillota|San Luis]]||1–1|3–2}}
+{{TwoLegResult|[[O'Higgins F.C.|O'Higgins]]||3–3 (4-5[[Penalty shootout (association football)|p]])|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||2–1|1–2}}
+|}
+
+==Semifinals==
+===First leg===
+{{football box collapsible
+|bg=ffffff
+|date = 28 January 2014
+|time =
+|round =
+|team1 = [[Huachipato]]
+|score = 1–0
+|report =
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 = [[Juan José Morales|Morales]] {{goal|6}}
+|goals2 = 
+|stadium = [[Estadio CAP]]
+|location = [[Talcahuano]]
+|attendance = 4,094
+|referee = Patricio Polic
+}}
+{{football box collapsible
+|bg=ffffff
+|date = 29 January 2014
+|time = 
+|round = 
+|team1 = [[Unión San Felipe]]
+|score = 0–2
+|aet = 
+|report =
+|team2 = [[Deportes Iquique]]
+|goals1 =
+|goals2 = [[César Pinares|Pinares]] {{goal|18}}<br />[[Gerson Martínez|Martínez]] {{goal|88}}
+|stadium = [[Estadio Municipal de San Felipe]]
+|location = [[San Felipe, Chile|San Felipe]]
+|attendance = 2,000
+|referee = Jorge Osorio
+}}
+
+===Second leg===
+{{football box collapsible
+|bg=ffffff
+|date = 5 February 2014
+|time =
+|round =
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 1–2
+|aggregatescore= 1–3
+|report =
+|team2 = [[Huachipato]]
+|goals1 = [[José Luis Muñoz|Muñoz]] {{goal|73}}
+|goals2 = [[Felipe Reynero|Reynero]] {{goal|17}}<br />[[David Llanos|Llanos]] {{goal|90+1}}
+|stadium = [[Estadio San Carlos de Apoquindo]]
+|location = [[Santiago]]
+|attendance = 5,000
+|referee = Claudio Puga
+}}
+{{football box collapsible
+|bg=ffffff
+|date = 6 February 2014
+|time = 
+|round = 
+|team1 = [[Deportes Iquique]]
+|score = 1–0
+|aggregatescore= 3–0
+|aet = 
+|report =
+|team2 = [[Unión San Felipe]]
+|goals1 = [[Walter Mazzolatti|Mazzolatti]] {{goal|75}}
+|goals2 =  
+|stadium = [[Estadio Tierra de Campeones]]
+|location = [[Iquique]]
+|attendance = 3,292
+|referee = Eduardo Gamboa
+}}
+
+==Final==
+
+{{football box 
+|date = 16 April 2014
+|time = 21:30
+|round =
+|team1 = [[Huachipato]]
+|score = 1–3
+|report = http://www.anfp.cl/noticia/20822/deportes-iquique-se-corono-campeon-de-la-copa-chile-mts-20132014
+|team2 = [[Deportes Iquique]]
+|goals1 = [[Francisco Arrué|Arrué]] {{goal|84|pen.}}
+|goals2 = {{goal|4}} [[Manuel Villalobos|Villalobos]]<br />{{goal|12|o.g.}} [[Nicolás Corvetto|Crovetto]]<br />{{goal|86}} [[César Pinares|Pinares]] 
+|stadium=[[Estadio Monumental David Arellano]]
+|location = [[Santiago]]
+|attendance =4,950
+|referee = [[Julio Bascuñán]]
+}}
+
+{| class="wikitable" style="text-align: center; margin: 0 auto;"
+|-
+!Copa Chile<br />2013–14 Champion
+|-
+|<br>'''[[Deportes Iquique]]'''<br/>'''Third Title'''
+|}
+
+==Top goalscorers==
+{| class="wikitable"
+|-
+!width=28| Pos !! Player !! Club !! Goals
+|-
+|align=center| 1
+| {{flagicon|ARG}} [[Rodrigo Ezequiel Díaz|Rodrigo Díaz]] || [[Deportes Iquique]] ||align=center| 8
+|-
+|align=center| 2
+| {{flagicon|ARG}} [[Pablo Calandria]] || [[O'Higgins F.C.|O'Higgins]] ||align=center| 7
+|-
+|align=center rowspan=2| 3
+| {{flagicon|ARG}} [[Carlos Salom]] || [[Deportes Concepción (Chile)|Deportes Concepción]] ||align=center| 5
+|-
+| {{flagicon|PAR}} [[Cris Martinez]] || [[San Luis de Quillota|San Luis]] ||align=center| 5
+|}
+
+==References==
+* [https://web.archive.org/web/20090802073420/http://www.anfp.cl/portal_copachile.php Official site of the Copa Chile] {{in lang|es}}
+* {{cite web |title=Copa Chile 2013 |website=[[Soccerway]] |url=https://int.soccerway.com/national/chile/copa-chile/2013/|archive-url=https://web.archive.org/web/20241225140927/https://int.soccerway.com/national/chile/copa-chile/2013/s8255/final-stages/|url-status=dead|archive-date=December 25, 2024}}
+
+{{Copa Chile}}
+{{2013 in South American football (CONMEBOL)}}
+{{2014 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2013-14 Copa Chile}}
+[[Category:2013–14 in Chilean football|Copa Chile]]
+[[Category:2013–14 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons]]

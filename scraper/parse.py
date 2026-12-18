@@ -54,6 +54,51 @@ class StandingRow:
 
 
 @dataclass
+class Goal:
+    side: str             # home | away (the side the goal counts for)
+    player: str
+    minute: str
+    penalty: bool = False
+    own_goal: bool = False
+    link: str = ""        # article title of the scorer
+
+
+MIN_RE = re.compile(r"^\d{1,3}(?:\+\d{1,2})?['′]?$")
+
+
+def box_goals(raw: str, side: str) -> list[Goal]:
+    """goals1/goals2 of a Football box: '*[[Player|Short]] {{goal|26}} {{pengoal|60}} {{goal|45|o.g.}}'."""
+    out = []
+    for line in re.split(r"<br\s*/?>|\n", raw or ""):
+        code = mwp.parse(line)
+        ts = [t for t in code.filter_templates() if str(t.name).strip().lower() in ("goal", "pengoal", "ogoal", "owngoal")]
+        if not ts:
+            continue
+        rest = line
+        for t in ts:
+            rest = rest.replace(str(t), " ")
+        player = clean(rest).strip(" *,-")
+        link = next((str(w.title).strip() for w in mwp.parse(rest).filter_wikilinks()
+                     if not re.match(r"^(file|image|category)", str(w.title).strip(), re.I)), "")
+        for t in ts:
+            name = str(t.name).strip().lower()
+            vals = [str(p.value).strip() for p in t.params if not p.showkey]
+            mins = [v.replace("'", "").replace("′", "") for v in vals if MIN_RE.match(v)]
+            flags = " ".join(v.lower() for v in vals if v and not MIN_RE.match(v))
+            pen = name == "pengoal" or "pen" in flags
+            og = name in ("ogoal", "owngoal") or "o.g" in flags or flags.strip() in ("og", "a.g.")
+            for mi in mins or [""]:
+                out.append(Goal(side, player, mi, pen, og, link))
+    return out
+
+
+def start_date(raw: str) -> str:
+    """{{Start date|2019|6|13|df=y}} -> 2019-06-13; anything else is cleaned text."""
+    m = re.search(r"\{\{\s*(?:start[ -]date|dts|date)\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})", raw or "", re.I)
+    return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else clean(raw or "")
+
+
+@dataclass
 class MatchRow:
     section: str
     source: str           # matrix_module | matrix_wikitable | footballbox | leg_template | tie_wikitable
@@ -72,6 +117,7 @@ class MatchRow:
     referee: str = ""
     attendance: str = ""
     extra: str = ""       # aet / penalties / raw cell
+    goals: list = field(default_factory=list)   # Football box goals1/goals2 -> [Goal]
     note: str = ""        # footnote text from the source (module match_X_Y_note), e.g. "awarded ... originally ended 14-1"
 
 
@@ -170,6 +216,8 @@ def sports_results(t, sec: str, idx: int) -> list[MatchRow]:
 
 def football_box(t, sec: str, idx: int) -> list[MatchRow]:
     sc = parse_scores(_p(t, "score", ""))
+    if not sc and clean(_p(t, "score1", "")).isdigit() and clean(_p(t, "score2", "")).isdigit():
+        sc = parse_scores(f"{clean(_p(t, 'score1'))}–{clean(_p(t, 'score2'))}")   # |score1= 0 |score2= 1
     if not sc:
         return []
     h = team_ref(_p(t, "team1", ""))
@@ -183,9 +231,12 @@ def football_box(t, sec: str, idx: int) -> list[MatchRow]:
     raw_score = clean(_p(t, "score", ""))
     if re.search(r"a\.?e\.?t", raw_score, re.I):
         extra.append("aet")
-    return [MatchRow(sec, "footballbox", idx, h[0], h[1], a[0], a[1], sc[0].home, sc[0].away, True, 1,
-                     sc[0].note, clean(_p(t, "date", "")), clean(_p(t, "stadium", "")),
-                     clean(_p(t, "referee", "")), clean(_p(t, "attendance", "")), "; ".join(extra))]
+    leg = 2 if re.search(r"2nd|second|vuelta", clean(_p(t, "round", "")), re.I) else 1
+    row = MatchRow(sec, "footballbox", idx, h[0], h[1], a[0], a[1], sc[0].home, sc[0].away, True, leg,
+                   sc[0].note, start_date(_p(t, "date", "")), clean(_p(t, "stadium", "")),
+                   clean(_p(t, "referee", "")), clean(_p(t, "attendance", "")), "; ".join(extra))
+    row.goals = box_goals(_p(t, "goals1", ""), "home") + box_goals(_p(t, "goals2", ""), "away")
+    return [row]
 
 
 # --------------------------------------------------------------------------- knockout ties

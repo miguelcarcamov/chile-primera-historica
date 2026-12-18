@@ -1,0 +1,231 @@
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Preparación]]
+| year = 1962
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = [[Luis Cruz Martínez de Curicó|Luis Cruz Martínez]]
+| second = [[Club Deportivo Universidad Católica|Universidad Católica]]
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1961 Copa Chile Green Cross|1961]]
+| next_season = [[1974 Copa Chile|1974]]
+}}
+
+The '''1962 Copa Preparación''' was the fifth edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on April 15, 1962, and concluded on May 20, 1962. [[Luis Cruz Martínez de Curicó|Luis Cruz Martínez]] won the competition for the first time, beating [[Club Deportivo Universidad Católica|Universidad Católica]] 2–1 in the final.
+
+Matches were scheduled to be played at the stadium of the team named first on the date specified for each round. If scores were level after 90 minutes had been played, an [[Extra time (association football)|extra time]] took place. If scores were still level after the 30 minutes extra time, a [[Penalty shootout (association football)|penalty shootout]] took place, where every team designated one kicker, who takes 3 penalty kicks. If at the end of these three rounds of kicks the teams have scored an equal number of goals, a coin toss took place.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| First round || 15 April 1962
+|-
+| Second round || 21–25 April 1962
+|-
+| Third round || 28 April 1962
+|-
+| Semi-finals || 12–13 May 1962
+|-
+| Final || 20 May 1962
+|}
+
+==First round==
+
+{| class="wikitable" style="text-align: center"
+|-
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|align=right|[[Linares Unido|Lister Rossel]]
+|1&ndash;3
+|align=left|'''[[Luis Cruz Martínez de Curicó|Luis Cruz Martínez]]'''
+|-
+|align=right|'''[[San Antonio Unido]]'''
+|3&ndash;2
+|align=left|[[Colo-Colo]]
+|-
+|align=right|'''[[Ñublense]]'''
+|2&ndash;1
+|align=left|[[Rangers de Talca|Rangers]]
+|-
+|align=right|[[Unión San Felipe]]
+|0&ndash;2
+|align=left|'''[[Santiago Morning]]'''
+|-
+|align=right|Valparaíso Ferroviario
+|1&ndash;3
+|align=left|'''[[Unión Española]]'''
+|-
+|align=right|'''Universidad Técnica'''
+|2&ndash;1
+|align=left|[[Club Universidad de Chile|Universidad de Chile]]
+|-
+|align=right|'''[[C.D. Green Cross|Green Cross]]'''
+|2&ndash;1
+|align=left|San Bernardo Central
+|-
+|align=right|[[C.D. Magallanes|Magallanes]]
+|0&ndash;1
+|align=left|'''[[C.D. O'Higgins|O'Higgins]]'''
+|-
+|align=right|[[C.D.S.C. Iberia|Iberia]]
+|1&ndash;3
+|align=left|'''[[Santiago Wanderers]]'''
+|-
+|align=right|'''[[Trasandino de Los Andes|Trasandino]]'''
+|2&ndash;1
+|align=left|[[Audax Italiano]]
+|-
+|align=right|'''[[Unión La Calera]]'''
+|3&ndash;2
+|align=left|[[Ferrobádminton]]
+|-
+|align=right|'''Deportivo Municipal'''*
+|2&ndash;3
+|align=left|'''[[C.D. Palestino|Palestino]]'''
+|-
+|align=right|'''[[Everton de Viña del Mar|Everton]]'''
+|4&ndash;2
+|align=left|[[San Luis Quillota|San Luis]]
+|-
+|align=right|'''[[Coquimbo Unido]]'''
+|3&ndash;0
+|align=left|[[Deportes La Serena]]
+|-
+|align=right|[[Deportes Colchagua]]
+|1&ndash;6
+|align=left|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|}
+
+<small>* Qualified as "Best Loser"</small>
+
+==Second round==
+
+{| class="wikitable" style="text-align: center"
+|-
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|align=right|'''[[Luis Cruz Martínez de Curicó|Luis Cruz Martínez]]'''
+|0&ndash;0 (3&ndash;2[[Penalty shootout (association football)|p]])
+|align=left|[[Ñublense]]
+|-
+|align=right|[[Unión La Calera]]
+|1&ndash;1 (2&ndash;2[[Penalty shootout (association football)|p]]) ([[Coin toss|ct]])
+|align=left|'''[[Santiago Wanderers]]'''
+|-
+|align=right|[[C.D. Green Cross|Green Cross]]
+|0&ndash;3
+|align=left|'''[[Unión Española]]'''
+|-
+|align=right|[[Trasandino de Los Andes|Trasandino]]
+|1&ndash;2
+|align=left|'''[[Everton de Viña del Mar|Everton]]'''
+|-
+|align=right|[[San Antonio Unido]]
+|1&ndash;1 (2&ndash;3[[Penalty shootout (association football)|p]])
+|align=left|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|-
+|align=right|Universidad Técnica
+|2&ndash;3
+|align=left|'''[[Santiago Morning]]'''
+|-
+|align=right|[[Coquimbo Unido]]
+|2&ndash;3
+|align=left|'''[[C.D. Palestino|Palestino]]'''
+|-
+|align=right|'''[[C.D. O'Higgins|O'Higgins]]'''
+|1&ndash;0
+|align=left|Deportivo Municipal
+|}
+
+==Third round==
+
+{| class="wikitable" style="text-align: center"
+|-
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|align=right|'''[[Luis Cruz Martínez de Curicó|Luis Cruz Martínez]]'''
+|2&ndash;0
+|align=left|[[Unión Española]]
+|-
+|align=right|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''
+|4&ndash;2
+|align=left|[[Santiago Morning]]
+|-
+|align=right|'''[[Santiago Wanderers]]'''
+|2&ndash;2 (3&ndash;3[[Penalty shootout (association football)|p]]) ([[Coin toss|ct]])
+|align=left|[[Everton de Viña del Mar|Everton]]
+|-
+|align=right|'''[[C.D. O'Higgins|O'Higgins]]'''
+|2&ndash;1
+|align=left|[[C.D. Palestino|Palestino]]
+|}
+
+==Semifinals==
+{{football box
+|date=May 12, 1962
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 4 &ndash; 3 ([[Extra time|a.e.t.]]) |
+|report=
+|team2=[[C.D. O'Higgins|O'Higgins]]
+|goals1= Ibáñez {{goal|29}} <br />Ramírez {{goal|62}} <br />Nackwacki {{goal|89}} <br />Pesce {{goal|107}}
+|goals2={{goal|35}}, {{goal|69}} Cabrera<br />{{goal|38}} Herrera 
+|stadium=[[:es:Estadio Independencia (Chile)|Estadio Independencia]], [[Santiago, Chile|Santiago]]
+|attendance=7,000
+|referee=A. Reginatto}}
+----
+{{football box
+|date=May 13, 1962
+|team1=[[Luis Cruz Martínez de Curicó|Luis Cruz Martínez]]
+|score= 1 &ndash; 0
+|report=
+|team2=[[Santiago Wanderers]]
+|goals1= Guajardo {{goal|53}}
+|goals2=
+|stadium=[[Estadio La Granja]], [[Curicó]]
+|attendance=3,106
+|referee=J. Cruzat}}
+
+==Final==
+{{football box
+|date=May 20, 1962
+|team1=[[Club Deportivo Universidad Católica|Universidad Católica]]
+|score= 1 &ndash; 2
+|report=
+|team2=[[Luis Cruz Martínez de Curicó|Luis Cruz Martínez]]
+|goals1= Ibáñez {{goal|56|pen.}}
+|goals2={{goal|29}} Verdugo<br />{{goal|58}} Riquelme 
+|stadium=[[Estadio Independencia (Chile)|Estadio Independencia]], [[Santiago, Chile|Santiago]]
+|attendance=7,104
+|referee=S. Bustamante}}
+
+==Top goalscorer==
+* Hernán Zamora ([[Club Deportivo Universidad Católica|U. Católica]]) 5 goals
+
+==See also==
+* [[1962 Primera División de Chile|1962 Campeonato Nacional]]
+* [[Primera B (Chile)|Primera B]]
+
+==References==
+*Revista Estadio (Santiago, Chile) April, May 1962 (revised scores & information)
+*[https://web.archive.org/web/20060505031129/http://www.rsssf.com/tablesc/chile62.html RSSSF] (secondary source)
+
+{{Copa Chile}}
+
+{{DEFAULTSORT:Copa Preparacion 1962}}
+[[Category:1962 in Chilean football|Copa Chile]]
+[[Category:1962 in domestic association football cups|Chil]]
+[[Category:Copa Chile seasons|1962]]

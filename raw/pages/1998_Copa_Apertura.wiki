@@ -1,0 +1,365 @@
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Apertura]]
+| year = 1998
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 16
+| winners = [[Club Universidad de Chile|Universidad de Chile]]
+| second = [[Audax Italiano]]
+| matches =
+| goals =
+| scoring_leader = [[Alejandro Carrasco]] (5 goals)
+| award =
+| prev_season = [[1996 Copa Chile|1996]]
+| next_season = [[2000 Copa Apertura|2000]]
+}}
+
+The '''1998 Copa Apertura''' was the 27th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on February 14, 1998, and concluded on April 1, 1998. Only [[Chilean Primera División|first level]] teams took part in the tournament. [[Club Universidad de Chile|Universidad de Chile]] won the competition for their second time, beating [[Audax Italiano]] on the finals.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 14 February 1998<br />8 March 1998
+|-
+| Semi-finals || 14–21 March 1998
+|-
+| Finals || 28 March 1998<br />1 April 1998
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the Semifinals
+|}
+
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Coquimbo Unido|COQU]]!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|[[Deportes Iquique|DIQU]]
+|-
+![[Cobreloa]]
+|bgcolor="#CCCCCC"| 
+|5&ndash;0
+|1&ndash;1
+|4&ndash;1
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|4&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;2
+|2&ndash;0
+|-
+![[Deportes La Serena|D. La Serena]]
+|3&ndash;2
+|0&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|-
+![[Deportes Iquique|D. Iquique]]
+|2&ndash;2
+|2&ndash;0
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+!width=135 |Team
+|Points
+|-bgcolor="#ccffcc" 
+! 1
+|style="text-align: left;"| [[Deportes La Serena]]
+| 10
+|- 
+! 2
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 9
+|-
+! 3
+|style="text-align: left;"| [[Cobreloa]]
+| 8
+|-
+! 4
+|style="text-align: left;"| [[Deportes Iquique]]
+| 7
+|}
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Rangers de Talca|RANG]]!!width="50"|[[Santiago Wanderers|SWAN]]
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|2&ndash;1
+|2&ndash;0
+|-
+![[Colo-Colo]]
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|1&ndash;0
+|-
+![[Rangers de Talca|Rangers]]
+|0&ndash;3
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|3&ndash;0
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|1&ndash;1
+|3&ndash;1
+|2&ndash;2
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 13 
+|- 
+! 2
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 10
+|-
+! 3
+|style="text-align: left;"| [[Colo-Colo]]
+| 6
+|-
+! 4
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 5
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]
+|-
+![[Audax Italiano|Audax I.]]
+|bgcolor="#CCCCCC"| 
+|4&ndash;0
+|2&ndash;1
+|2&ndash;0
+|-
+![[C.D. Palestino|Palestino]]
+|2&ndash;4
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|1&ndash;4
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|1&ndash;0
+|2&ndash;2
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|1&ndash;1
+|2&ndash;2
+|5&ndash;3
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Audax Italiano]]
+| 13
+|- 
+! 2
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 8
+|-
+! 3
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 7
+|-
+! 4
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 5
+|}
+|}
+
+===Group 4===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Temuco|DTEM]]!!width="50"|[[Deportes Puerto Montt|DPMO]]!!width="50"|[[Provincial Osorno|POSO]]!!width="50"|[[CD Huachipato|HUAC]]
+|-
+![[Deportes Temuco|D. Temuco]]
+|bgcolor="#CCCCCC"| 
+|0&ndash;3
+|1&ndash;0
+|1&ndash;1
+|-
+![[Deportes Puerto Montt|D. Puerto Montt]]
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|0&ndash;1
+|-
+![[Provincial Osorno|P. Osorno]]
+|1&ndash;3
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|-
+![[CD Huachipato|Huachipato]]
+|1&ndash;2
+|3&ndash;2
+|0&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+!width=150 |Team
+|Points
+|-bgcolor="#ccffcc" 
+! 1
+|style="text-align: left;"| [[Deportes Temuco]]
+| 11
+|- 
+! 2
+|style="text-align: left;"| [[Deportes Puerto Montt]]
+| 10
+|-
+! 3
+|style="text-align: left;"| [[Huachipato]]
+| 7
+|-
+! 4
+|style="text-align: left;"| [[Provincial Osorno]]
+| 6
+|}
+|}
+
+==Semifinals==
+{{football box
+|date=March 14, 1998
+|team1=[[Deportes La Serena]]
+|score= 0 &ndash; 3
+|report=
+|team2=[[Club Universidad de Chile|Universidad de Chile]]
+|goals1= 
+|goals2={{goal|26}}, {{goal|33}} [[Flavio Maestri|Maestri]]<br />{{goal|48}} [[Rodrigo Barrera|Barrera]] 
+|stadium=[[Estadio La Portada]], [[La Serena, Chile|La Serena]]
+|attendance=13,182
+|referee=M. Peña}}
+----
+{{football box
+|date=March 15, 1998
+|team1=[[Deportes Temuco]]
+|score= 0 &ndash; 0
+|report=
+|team2=[[Audax Italiano]]
+|goals1= 
+|goals2= 
+|stadium=[[Estadio Municipal Germán Becker]], [[Temuco]]
+|attendance=8,000
+|referee=[[Mario Sanchez Yanten|M. Sánchez]]}}
+----
+{{football box
+|date=March 21, 1998
+|team1=[[Audax Italiano]]
+|score= 2 &ndash; 0
+|report=
+|team2=[[Deportes Temuco]]
+|goals1=[[Carlos Guirland|Guirland]] {{goal|1}}, {{goal|83|pen.}}
+|goals2= 
+|stadium=[[Estadio San Carlos de Apoquindo]], [[Santiago, Chile|Santiago]]
+|attendance=1,500
+|referee=E. Gamboa}}
+----
+{{football box
+|date=March 21, 1998
+|team1=[[Club Universidad de Chile|Universidad de Chile]]
+|score= 2 &ndash; 2
+|report=
+|team2=[[Deportes La Serena]]
+|goals1= [[Edison Mafla|Mafla]] {{goal|34}}<br />[[Flavio Maestri|Maestri]] {{goal|40}}
+|goals2= {{goal|18}} Ceballos<br />{{goal|19}} [[Felipe Flores Quijada|Flores]] 
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=17,587
+|referee=R. Selman}}
+
+==Finals==
+
+=== First leg ===
+{{football box
+|date=March 28, 1998
+|time=19:10 ([[UTC-4]]) 
+|team1=[[Club Universidad de Chile|Universidad de Chile]]
+|score= 1&ndash;1
+|report=
+|team2=[[Audax Italiano]]
+|goals1=[[Esteban Valencia (footballer, born 1972)|Valencia]] {{goal|10}}
+|goals2={{goal|44}} [[Alejandro Carrasco|Carrasco]] 
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=21,000
+|referee=G. Aros}}
+----
+
+=== Second leg ===
+{{football box
+|date = April 1, 1998
+|time = 20:10 ([[UTC-4]])
+|team1=[[Audax Italiano]]
+|score= 0&ndash;2
+|report=
+|team2=[[Club Universidad de Chile|Universidad de Chile]]
+|goals1=
+|goals2={{goal|4}} [[Esteban Valencia (footballer, born 1972)|Valencia]]<br />{{goal|7}} [[Edison Mafla|Mafla]] 
+|stadium=[[Estadio Santa Laura]], [[Santiago, Chile|Santiago]]
+|attendance=20,000
+|referee=C. Lemus}}
+
+{| class="wikitable" style="text-align: center; margin: 0 auto;"
+|-
+!Copa Chile<br />1998 Champion
+|-
+|[[File:UdeChileLogo.png|70px|Universidad de Chile]]<br>'''[[Club Universidad de Chile|U. de Chile]]'''<br/>'''Second Title'''
+|}
+
+==Top goalscorer==
+*[[Alejandro Carrasco]] ([[Audax Italiano]]) 5 goals
+
+==See also==
+* [[1998 Primera División de Chile|1998 Campeonato Nacional]]
+
+==References==
+*[https://www.rsssf.org/tablesc/chile98.html RSSSF]
+
+{{Copa Chile}}
+
+[[Category:1998 in Chilean football|Copa Chile]]
+[[Category:1998 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1998]]

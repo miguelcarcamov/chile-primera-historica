@@ -1,0 +1,573 @@
+{{ infobox football tournament season
+| title               = [[Copa Chile]]
+| year                = 2009
+| other_title         =
+| image               =
+| imagesize           =
+| caption             =
+| country             = Chile
+| num_teams           = 81
+| champions           = [[Unión San Felipe]]
+| runner-up           = [[Municipal Iquique]]
+| matches             =
+| goals               =
+| top goal scorer     = [[Angel Vildozo]] (5 goals)
+| player              =
+| prevseason          = [[2008–09 Copa Chile|2008–09]]
+| nextseason          = [[2010 Copa Chile Bicentenario|2010]]
+}}
+
+The '''2009 [[Copa Chile]]''' was the 30th edition of the competition. The competition started on May 10, 2009 with the preliminary round and concluded on November 15, 2009 with the Final. The winner qualifies for the [[2010 Copa Sudamericana]].
+
+==Schedule==
+{| class="wikitable" style="text-align:center"
+! Round !! Date !! Number of fixtures !! width=100 | Clubs !! width=180 |New entries this round
+|-
+| Preliminary round || May 10, 2009<br />May 17, 2009 || 6 || 81 → 75 || '''12''' Regional Amateur Champions
+|-
+| First round || May 24, 2009<br />June 7, 2009 || 11 || 75 → 64  || '''16''' Tercera B Clubs<br />'''1''' Regional Amateur Champion
+|-
+| Second round || June 10, 2009<br />June 29, 2009 || 6 || 64 → 58 || '''1''' Tercera B Club
+|-
+| Third Round || June 10, 2009<br />June 29, 2009 || 11 || 58 → 47 || '''16''' Tercera Division Clubs<br />'''2''' Regional Amateur Champions
+|-
+| Fourth Round || August 5, 2009<br />August 19, 2009 || 15 || 47 → 32 || '''1''' Primera Division Club<br />'''14''' Primera B Clubs<br /> '''1''' Provincial Amateur Team
+|-
+| Fifth Round || August 26, 2009<br />September 16, 2009 || 16 || 32 → 16 || '''17''' Primera Division Clubs
+|-
+| Round of 16 || September 30, 2009<br />October 13, 2009 || 8 || 16 → 8 || -
+|-
+| Quarterfinals || October 21, 2009<br />November 3, 2009 || 4 || 8 → 4 || -
+|-
+| Semifinals || November 11, 2009 || 2 || 4 → 2 || -
+|-
+| Final || November 15, 2009 || 1 || 2 → 1 || -
+|}
+
+==Teams==
+A record 82 clubs were accepted for the competition; one club, ''Luis Matte Larrain'', folded before the fixtures were released, leaving 81 clubs to appear in the draw. The teams for this edition are the teams from the Primera Division, Primera B, Tercera Division, regional amateur club champions, and selected amateur teams.
+
+=== [[Chilean Primera División|Primera División]] ===
+{{col-start}}
+{{col-break|width=50%}}
+*[[Audax Italiano]]
+*[[Cobreloa]]
+*[[Cobresal]]
+*[[Colo-Colo]]
+*[[Curicó Unido]]
+*[[Deportes La Serena]]
+*[[Everton de Viña del Mar|Everton]]
+*[[C.D. Huachipato|Huachipato]]
+*[[Municipal Iquique]]
+{{col-break}}
+*[[Ñublense]]
+*[[C.D. O'Higgins|O'Higgins]]
+*[[C.D. Palestino|Palestino]]
+*[[C.S.D. Rangers|Rangers]]
+*[[Santiago Morning]]
+*[[Unión Española]]
+*[[Club Deportivo Universidad Católica|Universidad Católica]]
+*[[Club Universidad de Chile|Universidad de Chile]]
+*[[C.D. Universidad de Concepción|Universidad de Concepción]]
+{{col-end}}
+
+=== [[Primera B de Chile|Primera B]] ===
+{{col-start}}
+{{col-break|width=50%}}
+*[[Coquimbo Unido]]
+*[[Deportes Antofagasta]]
+*[[Deportes Concepción (Chile)|Deportes Concepción]]
+*[[Deportes Copiapó]]
+*[[Deportes Melipilla]]
+*[[Deportes Puerto Montt]]
+*[[Lota Schwager]]
+{{col-break}}
+*[[Deportes Naval|Naval]]
+*[[Provincial Osorno]]
+*[[San Marcos de Arica]]
+*[[Santiago Wanderers]]
+*[[San Luis Quillota|San Luis]]
+*[[Unión La Calera]]
+*[[Unión San Felipe]]
+{{col-end}}
+
+=== [[Chilean Tercera División|Tercera División]]===
+{{col-start}}
+{{col-break|width=50%}}
+*Provincial AGC
+*[[Deportivo Lo Barnechea]]
+*[[Deportes Colchagua]]
+*[[Deportes Ovalle]]
+*[[Deportes Temuco]]
+*[[Deportes Valdivia]]
+*[[C.D.F.A. Arturo Fernández Vial|Fernández Vial]]
+*[[Iberia Los Ángeles|Iberia]]
+{{col-break}}
+*[[Linares Unido]]
+*[[C.D. Magallanes|Magallanes]]
+*Municipal Mejillones
+*[[Corporación Peñalolén]]
+*[[San Antonio Unido]]
+*[[Trasandino de Los Andes|Trasandino]]
+*[[Unión Quilpué]]
+*[[Unión Temuco]]
+{{col-end}}
+
+=== [[Tercera B (Chile)|Cuarta División]] ===
+{{col-start}}
+{{col-break|width=50%}}
+*Academia Quilpué
+*[[Academia Samuel Reyes]]
+*Corporación Ñuñoa
+*Deportes Cerro Navia
+*Deportes Quilicura
+*[[Deportes Santa Cruz]]
+*Enfoque de Rancagua
+*[[Ferroviarios de Chile|Ferroviarios]]
+*[[General Velásquez]]
+{{col-break}}
+*Juventud Padre Hurtado
+*Juventud Puente Alto
+*[[Lautaro de Buin]]
+*[[Municipal La Pintana]]
+*[[Provincial Talagante]]
+*Pudahuel Barrancas
+*[[Universidad Iberoamericana]]
+{{col-end}}
+
+=== Regional teams ===
+{{col-start}}
+{{col-break|width=50%}}
+*[[Antofagasta Region|Antofagasta]] - Asotel (Antofagasta)
+*[[Araucanía Region|Araucanía]] - Luchador (Lican Ray)
+*[[Arica and Parinacota Region|Arica & Parinacota]] - Trasandino de Socoroma (Arica)
+*[[Atacama Region|Atacama]] - Juventus (Caldera)
+*[[Aisén Region|Aysén]] - Lord Cochrane (Aysén)
+*[[Biobío Region|Biobío]] - Lord Cochrane (Concepción)
+*[[Coquimbo Region|Coquimbo]] - David Arellano (Coquimbo)
+*[[Los Lagos Region|Los Lagos]] - Deportivo Lintz
+{{col-break}}
+*[[Los Ríos Region|Los Ríos]] - Audax de Futrono
+*[[Magallanes and Antártica Chilena Region|Magallanes]] - [[Prat de Punta Arenas]]
+*[[Maule Region|Maule]] - Favorita (Lontué)
+*[[O'Higgins Region|O'Higgins]] - Juan Lyon (Pichidegua)
+*[[Santiago Metropolitan Region|Santiago Metropolitan]] - Manuel Rodríguez (Puente Alto)
+*[[Tarapacá Region|Tarapacá]] - Yungay (Iquique)
+*[[Valparaíso Region|Valparaíso]] - Balmaceda (San Antonio)
+{{col-end}}
+
+=== Special invitee ===
+*[[CF Rapa Nui|Selección Rapa Nui]]
+
+==First round==
+This round comprised the 2009 Tercera B teams (except one), one Regional Amateur Champion, plus five of the winners of the preliminary round.
+
+{{TwoLegStart}}
+{{TwoLegResult|'''Trasandino de Socoroma (Arica)'''||4–4 ([[Away goals rule|a]])|Asotel (Antofagasta)||3–0|1–4}}
+{{TwoLegResult|Juan Lyon (Pichidegua)||2–3|'''Balmaceda (San Antonio)'''||1–2|1–1}}
+{{TwoLegResult|'''Luchador (Lican Ray)'''||6–2|Audax de Futrono||1–1|5–1}}
+{{TwoLegResult|Academia Quilpué||0–6|'''Deportes Quilicura'''||0–2|0–4}}
+{{TwoLegResult|'''Pudahuel Barrancas'''||3–3 (4–3 [[Penalty shootout (association football)|p]])|'''Deportes Cerro Navia'''||3–0|0–3}}
+{{TwoLegResult|'''[[Provincial Talagante]]'''||9–2|Juventud Padre Hurtado||3–0|6–2}}
+{{TwoLegResult|[[Ferroviarios de Chile|Ferroviarios]]||2–5|'''Universidad Iberoamericana'''||2–4|0–1}}
+{{TwoLegResult|Real León||0–4|'''Corporación Ñuñoa'''||0–2|0–2}}
+{{TwoLegResult|'''[[Municipal La Pintana]]'''||9–2|[[Lautaro de Buin]]||6–2|3–0}}
+{{TwoLegResult|'''[[Academia Samuel Reyes]]'''||3–2|[[C.D. General Velásquez|General Velásquez]]||2–0|1–2}}
+{{TwoLegResult|Enfoque de Rancagua||1–6|'''[[Deportes Santa Cruz]]'''||1–3|0–3}}
+|}
+
+==Second round==
+This round comprised the winners of the first round (except one), the remaining 2009 Tercera B team, and one Regional Amateur Champion team.
+
+{{TwoLegStart}}
+{{TwoLegResult|Trasandino de Socoroma (Arica)||2–3|'''Balmaceda (San Antonio)'''||1–0|1–3}}
+{{TwoLegResult|Academia Samuel Reyes||1–4|'''Lord Cochrane (Concepción)'''||1–2|0–2}}
+{{TwoLegResult|'''[[Municipal La Pintana]]'''||7–5|Universidad Iberoamericana||4–2|3–3}}
+{{TwoLegResult|'''Deportes Quilicura'''||3–2|Juventud Puente Alto||3–1|0–1}}
+{{TwoLegResult|Corporación Ñuñoa||1–2|'''[[Deportes Santa Cruz]]'''||1–1|0–1}}
+{{TwoLegResult|Deportes Cerro Navia||1–6|'''[[Provincial Talagante]]'''||0–1|1–5}}
+|}
+
+==Third round==
+This round comprised the winners of the second round (except two), the remaining winner of the first round, the 2009 Tercera División teams, plus two Regional Amateur Champion teams.
+
+{{TwoLegStart}}
+{{TwoLegResult|[[San Antonio Unido]]||3–7|'''[[Deportes Colchagua]]'''||1–1|2–6}}
+{{TwoLegResult|Municipal Mejillones||2–3|'''[[Deportes Ovalle]]'''||1–1|1–2}}
+{{TwoLegResult|[[Trasandino de Los Andes|Trasandino]]||2–4|'''[[Corporación Peñalolén]]'''||2–4|0–0}}
+{{TwoLegResult|'''[[Municipal La Pintana]]'''||2–2 ([[Away goals rule|a]])|Deportes Quilicura||0–0|2–2}}
+{{TwoLegResult|[[Deportes Santa Cruz]]||1–2|'''[[Provincial Talagante]]'''||0–1|1–1}}
+{{TwoLegResult|'''[[Deportivo Lo Barnechea]]'''||4–2|[[Unión Quilpué]]||2–1|2–1}}
+{{TwoLegResult|'''[[C.D. Magallanes|Magallanes]]'''||7–2|Provincial AGC||3–0|4–2}}
+{{TwoLegResult|'''[[Deportes Temuco]]'''||5–4|[[Iberia Los Ángeles|Iberia]]||2–1|3–3}}
+{{TwoLegResult|[[Linares Unido]]||2–2 ([[Away goals rule|a]])|'''[[Fernández Vial]]'''||2–1|0–1}}
+{{TwoLegResult|'''[[Unión Temuco]]'''||5–0|[[Deportes Valdivia]]||3–0|2–0}}
+{{TwoLegResult|'''[[Prat de Punta Arenas]]'''||4–3|Lord Cochrane (Aysén)||1–0|3–3}}
+|}
+
+==Fourth round==
+The Fourth Round marks the beginning of the competition for professional teams. The draw for the Fourth Round was held on July 31, 2009 and was conducted by the "Manager of National Tournaments", René Rosas. This round comprised the winners of the Third Round, the 2009 Primera B teams, [[Chilean Primera División|Primera División]] team Colo-Colo, and special invitee [[CF Rapa Nui|Selección Rapa Nui]] (the [[Easter Island]] Team).
+
+{| class="wikitable" style="text-align: center"
+|-
+!Date
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|August 5
+|align=right|'''[[Unión Temuco]]'''
+|4&ndash;1
+|align=left|[[Deportes Naval|Naval]]
+|-
+|August 5
+|align=right|[[CF Rapa Nui|Selección Rapa Nui]]
+|0&ndash;4
+|align=left|'''[[Colo-Colo]]'''
+|-
+|August 5
+|align=right|'''[[Deportes Temuco]]'''
+|3&ndash;1
+|align=left|[[Deportes Concepción (Chile)|Deportes Concepción]]
+|-
+|August 12
+|align=right|[[Deportivo Lo Barnechea]]
+|2&ndash;2 (2&ndash;3 [[Penalty shootout (association football)|p]])
+|align=left|'''[[Deportes Melipilla]]'''
+
+|-
+|August 12
+|align=right|[[Deportes Ovalle]]
+|0&ndash;0 (2&ndash;3 [[Penalty shootout (association football)|p]])
+|align=left|'''[[Coquimbo Unido]]'''
+|-
+|August 12
+|align=right|[[Equipo Peñalolén]]
+|2&ndash;3
+|align=left|'''[[Unión San Felipe]]'''
+|-
+|August 12
+|align=right|[[C.D. Magallanes|Magallanes]]
+|1&ndash;1 (3&ndash;5 [[Penalty shootout (association football)|p]])
+|align=left|'''[[Santiago Wanderers]]'''
+|-
+|August 13
+|align=right|Balmaceda (San Antonio)
+|0&ndash;0 (1&ndash;3 [[Penalty shootout (association football)|p]])
+|align=left|'''[[Deportes Copiapó]]'''
+|-
+|August 13
+|align=right|[[C.D.F.A. Arturo Fernández Vial|Fernández Vial]]
+|1&ndash;2
+|align=left|'''[[Lota Schwager]]'''
+|-
+|August 12/19
+|align=right|[[Deportes Colchagua]]
+|1&ndash;1 (4&ndash;5 [[Penalty shootout (association football)|p]])
+|align=left|'''[[Unión La Calera]]'''
+|-
+|August 19
+|align=right|[[Provincial Talagante]]
+|1&ndash;1 (3&ndash;4 [[Penalty shootout (association football)|p]])
+|align=left|'''[[Deportes Antofagasta]]'''
+|-
+|August 19
+|align=right|Lord Cochrane (Concepción)
+|0&ndash;0 (3&ndash;5 [[Penalty shootout (association football)|p]])
+|align=left|'''[[San Luis Quillota|San Luis]]'''
+|-
+|August 19
+|align=right|[[Municipal La Pintana]]
+|1&ndash;2
+|align=left|'''[[San Marcos de Arica]]'''
+|-
+|August 19
+|align=right|Luchador (Lican Ray)
+|1&ndash;2
+|align=left|'''[[Deportes Puerto Montt]]'''
+|-
+|August 19
+|align=right|[[Prat de Punta Arenas]]
+|1&ndash;2
+|align=left|'''[[Provincial Osorno]]'''
+|}
+
+==Fifth round==
+{| class="wikitable" style="text-align: center"
+|-
+!Date
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|August 26
+|align=right|'''[[Unión San Felipe]]'''
+|2&ndash;1
+|align=left|[[C.D. O'Higgins|O'Higgins]]
+|-
+|August 26
+|align=right|'''[[Deportes Antofagasta]]'''
+|2&ndash;1
+|align=left|[[Cobreloa]]
+|-
+|August 26
+|align=right|[[San Marcos de Arica]]
+|2&ndash;2 (5&ndash;6 [[Penalty shootout (association football)|p]])
+|align=left|'''[[Municipal Iquique]]'''
+|-
+|August 26
+|align=right|'''[[San Luis Quillota|San Luis]]'''
+|2&ndash;2 (5&ndash;3 [[Penalty shootout (association football)|p]])
+|align=left|[[C.F. Universidad de Chile|Universidad de Chile]]
+|-
+|September 2
+|align=right|[[C.D. Palestino|Palestino]]
+|0&ndash;1
+|align=left|'''[[Curicó Unido]]'''
+|-
+|September 2
+|align=right|'''[[Lota Schwager]]'''
+|2&ndash;1
+|align=left|[[C.D. Huachipato|Huachipato]]
+|-
+|September 2
+|align=right|[[Deportes Copiapó]]
+|0&ndash;4
+|align=left|'''[[Cobresal]]'''
+|-
+|September 2
+|align=right|'''[[Coquimbo Unido]]'''
+|1&ndash;1 (4&ndash;3 [[Penalty shootout (association football)|p]])
+|align=left|[[Deportes La Serena]]
+|-
+|September 2
+|align=right|[[Unión La Calera]]
+|2&ndash;5
+|align=left|'''[[Unión Española]]'''
+|-
+|September 2
+|align=right|[[Audax Italiano]]
+|2&ndash;3
+|align=left|'''[[Santiago Morning]]'''
+|-
+|September 2
+|align=right|'''[[Deportes Melipilla]]'''
+|2&ndash;0
+|align=left|[[Rangers de Talca|Rangers]]
+|-
+|September 2
+|align=right|'''[[Unión Temuco]]'''
+|2&ndash;0
+|align=left|[[Club Deportivo Universidad Católica|Universidad Católica]]
+|-
+|September 15
+|align=right|[[Deportes Puerto Montt]]
+|0&ndash;3
+|align=left|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|-
+|September 16
+|align=right|'''[[Santiago Wanderers]]'''
+|0&ndash;0 (5&ndash;4 [[Penalty shootout (association football)|p]])
+|align=left|[[Everton de Viña del Mar|Everton]]
+|-
+|September 16
+|align=right|'''[[Provincial Osorno]]'''
+|2&ndash;1
+|align=left|[[Ñublense]]
+|-
+|September 16
+|align=right|[[Deportes Temuco]]
+|0&ndash;4
+|align=left|'''[[Colo-Colo]]'''
+|}
+
+==Final phase==
+===Round of 16===
+
+{| class="wikitable" style="text-align: center"
+|-
+!Date
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|September 30
+|align=right|[[Santiago Wanderers]]
+|0&ndash;0 (3&ndash;5 [[Penalty shootout (association football)|p]])
+|align=left|'''[[Santiago Morning]]'''
+|-
+|September 30
+|align=right|[[San Luis Quillota|San Luis]]
+|1&ndash;1 (4&ndash;5 [[Penalty shootout (association football)|p]])
+|align=left|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|-
+|October 6
+|align=right|'''[[Coquimbo Unido]]'''
+|1&ndash;0
+|align=left|[[Cobresal]]
+|-
+|October 7
+|align=right|[[Deportes Melipilla]]
+|2&ndash;4
+|align=left|'''[[Curicó Unido]]'''
+|-
+|October 7
+|align=right|'''[[Unión Temuco]]'''
+|2&ndash;2 (5&ndash;4 [[Penalty shootout (association football)|p]])
+|align=left|[[Provincial Osorno]]
+|-
+|October 7
+|align=right|[[Deportes Antofagasta]]
+|0&ndash;1
+|align=left|'''[[Municipal Iquique]]'''
+|-
+|October 7
+|align=right|[[Lota Schwager]]
+|0&ndash;1
+|align=left|'''[[Colo-Colo]]'''
+|-
+|October 13
+|align=right|'''[[Unión San Felipe]]'''
+|1&ndash;0
+|align=left|[[Unión Española]]
+|}
+
+===Quarterfinals===
+
+{| class="wikitable" style="text-align: center"
+|-
+!Date
+!width=190|Home team
+!width=80|Score
+!width=190|Away team
+|-
+|October 21
+|align=right|'''[[Unión San Felipe]]'''
+|1&ndash;1 (6&ndash;5 [[Penalty shootout (association football)|p]])
+|align=left|[[Colo-Colo]]
+|-
+|October 28
+|align=right|[[Unión Temuco]]
+|0&ndash;0 (5&ndash;6 [[Penalty shootout (association football)|p]])
+|align=left|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''
+|-
+|October 28
+|align=right|[[Curicó Unido]]
+|1&ndash;3
+|align=left|'''[[Santiago Morning]]'''
+|-
+|November 3
+|align=right|[[Coquimbo Unido]]
+|0&ndash;1
+|align=left|'''[[Municipal Iquique]]'''
+|}
+
+===Semifinals===
+{{football box
+|date=November 11, 2009
+|team1=[[Unión San Felipe]]
+|score= 2 &ndash; 0
+|report=
+|team2=[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|goals1= Carvajal {{goal|41}} <br /> Domínguez {{goal|88}}
+|goals2=
+|stadium=[[Estadio Municipal de San Felipe]], [[San Felipe, Chile|San Felipe]]
+|attendance=3,000
+|referee=Eduardo Gamboa}}
+----
+{{football box
+|date=November 11, 2009
+|team1=[[Municipal Iquique]]
+|score= 1 &ndash; 1
+|report=
+|team2=[[Santiago Morning]]
+|goals1= Fica {{goal|67}}
+|goals2= Ríos {{goal|31}}
+|stadium=[[Estadio Tierra de Campeones]], [[Iquique]]
+|attendance=5,000
+|referee=Eduardo Ponce
+|penalties1 = Campozano {{pengoal}} <br /> [[Boris Sagredo|Sagredo]] {{pengoal}} <br /> Naranjo {{pengoal}} <br /> [[Rodrigo Pérez (footballer, born 1973)|Pérez]] {{pengoal}}
+|penaltyscore = 4 &ndash; 2
+|penalties2 =  {{penmiss}} Basaure <br /> {{pengoal}} Ríos <br /> {{pengoal}} [[Reinaldo Navia|Navia]] <br /> {{penmiss}} F. Díaz
+}}
+
+===Final===
+{{football box
+|date=November 15, 2009
+|team1=[[Unión San Felipe]]
+|score= 3 &ndash; 0
+|report=
+|team2=[[Municipal Iquique]]
+|goals1= Vildozo {{goal|20|pen.|45}} <br /> Briceño {{goal|90+2}}
+|goals2=
+|stadium=[[Estadio Regional Chiledeportes]], [[Valparaíso]]
+|attendance=5,000
+|referee=[[Carlos Chandía]] 
+}}
+
+{| class="wikitable" style="text-align: center; margin: 0 auto;"
+|-
+!Copa Chile<br />2009 Champion
+|-
+|[[File:Bandera de San Felipe.svg|180px]]<br>'''[[Unión San Felipe|U. San Felipe]]'''<br/>'''First Title'''
+|}
+
+==Top goalscorers==
+{| class="wikitable" border="1"
+|-
+!width="23"| Pos
+! Name
+! Club
+! Goals
+|-
+|align=center|1
+|{{flagicon|ARG}} [[Angel Vildozo]] 
+|[[Unión San Felipe]]
+|align=center|5
+|-
+|align=center|2
+|{{flagicon|PAR}} [[Cristian Bogado]]
+|[[Colo-Colo]]
+|align=center|4
+|-
+|align=center rowspan=4|3
+|{{flagicon|Chile}} Humberto Álvarez
+|[[Unión Temuco]]
+|align=center|3
+|-
+|{{flagicon|ARG}} [[Gustavo Canales]]
+|[[Unión Española]]
+|align=center|3
+|-
+|{{flagicon|Chile}} Víctor Césped
+|[[Unión Temuco]]
+|align=center|3
+|-
+|{{flagicon|ARG}} [[Diego Rivarola]]
+|[[Santiago Morning]]
+|align=center|3
+|}
+
+==See also==
+* [[Primera División Chilena 2009|Primera División 2009]]
+* [[Primera B (Chile)|Primera B]]
+* [[Tercera División de Chile|Tercera División]]
+* [[Tercera División B de Chile|Tercera División B]]
+
+==External links==
+* [https://web.archive.org/web/20090802073420/http://www.anfp.cl/portal_copachile.php Official site of the Copa Chile] {{in lang|es}}
+* [https://web.archive.org/web/20090206084901/http://anfp.cl/descargas/6.pdf Official regulations] {{in lang|es}}
+* [http://www.terceradivision.cl Website of the Copa Chile] {{Webarchive|url=https://web.archive.org/web/20211019184440/http://www.terceradivision.cl/ |date=2021-10-19 }} {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=370303 4th Round (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=372435 5th Round (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=378167 Round of 16 (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=381094 Quarterfinals (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=384363 Semifinals (Diario El Mercurio)] {{in lang|es}}
+* [http://www.emol.com/noticias/deportes/detalle/detallenoticias.asp?idnoticia=385082 Final (Diario El Mercurio)] {{in lang|es}}
+
+{{Copa Chile}}
+{{2009 in South American Football (CONMEBOL)}}
+
+[[Category:2009 in Chilean football|Copa Chile]]
+[[Category:2009 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|2009]]

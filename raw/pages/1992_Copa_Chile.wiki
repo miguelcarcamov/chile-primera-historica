@@ -1,0 +1,632 @@
+{{ infobox football tournament season
+| title = [[Copa Chile]]
+| year = 1992
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 27
+| winners = [[Unión Española|U. Española]]
+| second = [[Colo-Colo]]
+| matches =
+| goals =
+| scoring_leader = [[Marcelo Vega (footballer, born 1971)|Marcelo Vega]] (13 goals)
+| prev_season = [[1991 Copa Chile|1991]]
+| next_season = [[1993 Copa Chile|1993]]
+}}
+
+The '''1992 Copa Chile''' was the 22nd edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on February 29, 1992, and concluded on June 18, 1992. [[Unión Española|U. Española]] won the competition for their second time, beating [[Colo-Colo]] 3–1 on the final. 
+The points system used in the first round of the tournament was; 2 points for the winner but, if the winner team scores 4 or more goals, they won 3 points; in case of a tie, every team took 1 point but, no points for each team if the score were 0–0.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 29 February 1992<br />7 May 1992
+|-
+| Round of 16 || 10–14 May 1992
+|-
+| Quarterfinals || 17–21 May 1992
+|-
+| Semi-finals || 24 May 1992<br />3 June 1992
+|-
+| Final || 18 June 1992
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the second round
+|}
+
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Antofagasta|DANT]]!!width="50"|[[Deportes Arica|DARI]]!!width="50"|[[Cobresal|CSAL]]!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|[[Regional Atacama|RATA]]
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|bgcolor="#CCCCCC"|
+|0&ndash;0
+|3&ndash;0
+|3&ndash;1
+|4&ndash;0
+|1&ndash;0
+|-
+![[Deportes Arica|D. Arica]]
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|1&ndash;3
+|2&ndash;0
+|2&ndash;3
+|-
+![[Cobresal]]
+|2&ndash;0
+|7&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|1&ndash;0
+|2&ndash;2
+|-
+![[Cobreloa]]
+|1&ndash;0
+|2&ndash;0
+|5&ndash;0
+|bgcolor="#CCCCCC"| 
+|4&ndash;0
+|3&ndash;1
+|-
+![[Deportes Iquique|D. Iquique]]
+|0&ndash;0
+|1&ndash;2
+|2&ndash;1
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|2&ndash;2
+|-
+![[Regional Atacama|R. Atacama]]
+|1&ndash;1
+|2&ndash;1
+|0&ndash;0
+|0&ndash;1
+|3&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Cobreloa]]
+| 19
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 11
+|- 
+! 3
+|style="text-align: left;"| [[Regional Atacama]]
+| 9
+|-
+! 4
+|style="text-align: left;"| [[Cobresal]]
+| 9
+|-
+! 5
+|style="text-align: left;"| [[Deportes Arica]]
+| 7
+|-
+! 6
+|style="text-align: left;"| [[Deportes Iquique]]
+| 1
+|}
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Everton de Viña del Mar|EVER]]!!width="50"|[[Coquimbo Unido|COQU]]!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|[[Santiago Wanderers|SWAN]]!!width="50"|[[Unión La Calera|ULCA]]!!width="50"|[[Unión San Felipe|USFE]]
+|-
+![[Everton de Viña del Mar|Everton]]
+|bgcolor="#CCCCCC"| 
+|1&ndash;2
+|0&ndash;0
+|1&ndash;1
+|6&ndash;1
+|3&ndash;0
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|2&ndash;2
+|bgcolor="#CCCCCC"| 
+|0&ndash;0
+|1&ndash;1
+|0&ndash;0
+|2&ndash;0
+|-
+![[Deportes La Serena|D. La Serena]]
+|0&ndash;2
+|0&ndash;2
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|5&ndash;0
+|4&ndash;1
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|2&ndash;4
+|1&ndash;3
+|0&ndash;4
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|3&ndash;0
+|-
+![[Unión La Calera|U. La Calera]]
+|4&ndash;4
+|1&ndash;1
+|1&ndash;3
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|-
+![[Unión San Felipe|U. San Felipe]]
+|3&ndash;3
+|1&ndash;2
+|0&ndash;2
+|1&ndash;1
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes La Serena]]
+| 15
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 14
+|-
+! 3
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 13
+|-
+! 4
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 8
+|-
+! 5
+|style="text-align: left;"| [[Unión La Calera]]
+| 5
+|- 
+! 6
+|style="text-align: left;"| [[Unión San Felipe]]
+| 4
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|[[Rangers de Talca|RANG]]
+|-
+![[C.D. Palestino|Palestino]]
+|bgcolor="#CCCCCC"| 
+|3&ndash;0
+|2&ndash;2
+|4&ndash;1
+|2&ndash;1
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|2&ndash;3
+|6&ndash;1
+|2&ndash;0
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|2&ndash;2
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|2&ndash;1
+|-
+![[Audax Italiano|Audax I.]]
+|0&ndash;1
+|3&ndash;3
+|1&ndash;5
+|bgcolor="#CCCCCC"| 
+|5&ndash;2
+|-
+![[Rangers de Talca|Rangers]]
+|1&ndash;1
+|5&ndash;3
+|0&ndash;4
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 18
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 16
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 10
+|-
+! 4
+|style="text-align: left;"| [[Audax Italiano]]
+| 9
+|-
+! 5
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 6
+|}
+|}
+
+====Intergroup scores (groups 3-4)====
+{| class="wikitable" style="text-align:center"
+|-
+!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|3–3!!width="50"|[[Colo-Colo|COLO]]!!width="50"|2–0
+|-
+!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|3–1!!width="50"|[[Deportes Melipilla|DMEL]]!!width="50"|1–3
+|-
+!!width="50"|[[Deportes Colchagua|DCOL]]!!width="50"|3–1!!width="50"|[[Rangers de Talca|RANG]]!!width="50"|0–1
+|-
+!!width="50"|[[Deportes Magallanes|MAGA]]!!width="50"|2–3!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|3–2
+|-
+!!width="50"|[[Unión Española|UESP]]!!width="50"|0–1!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|2–1
+|}
+
+===Group 4===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Unión Española|UESP]]!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Deportes Magallanes|MAGA]]!!width="50"|[[Deportes Melipilla|DMEL]]!!width="50"|[[Deportes Colchagua|DCOL]]
+|-
+![[Unión Española|U. Española]]
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|3&ndash;4
+|5&ndash;0
+|4&ndash;0
+|-
+![[Colo-Colo]]
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;2
+|0&ndash;1
+|2&ndash;0
+|-
+![[Deportes Magallanes|Magallanes]]
+|1&ndash;3
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|2&ndash;1
+|-
+![[Deportes Melipilla|D. Melipilla]]
+|2&ndash;3
+|4&ndash;1
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|-
+![[Deportes Colchagua|D. Colchagua]]
+|0&ndash;2
+|1&ndash;4
+|2&ndash;1
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc" 
+! 1
+|style="text-align: left;"| [[Unión Española]]
+| 13
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Colo-Colo]]
+| 12
+|- bgcolor=#ccffcc
+! 3
+|style="text-align: left;"| [[Deportes Colchagua]]
+| 10
+|-
+! 4
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 9
+|-
+! 5
+|style="text-align: left;"| [[Deportes Melipilla]]
+| 8
+|}
+|}
+
+===Group 5===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Huachipato|HUAC]]!!width="50"|[[O'Higgins F.C.|OHIG]]!!width="50"|[[Fernández Vial|FVIA]]!!width="50"|[[Lota Schwager|LSCH]]!!width="50"|[[Unión Santa Cruz|USCR]]
+|-
+![[Huachipato]]
+|bgcolor="#CCCCCC"| 
+|3&ndash;0
+|4&ndash;2
+|2&ndash;2
+|4&ndash;0
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|6&ndash;1
+|3&ndash;1
+|-
+![[Fernández Vial|F. Vial]]
+|0&ndash;0
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|0&ndash;1
+|0&ndash;1
+|-
+![[Lota Schwager|Lota S.]]
+|2&ndash;2
+|2&ndash;1
+|0&ndash;0
+|bgcolor="#CCCCCC"| 
+|3&ndash;3
+|-
+![[Unión Santa Cruz|U. Santa Cruz]]
+|1&ndash;1
+|2&ndash;5
+|3&ndash;2
+|0&ndash;0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Huachipato]]
+| 16
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 13
+|- 
+! 3
+|style="text-align: left;"| [[Lota Schwager]]
+| 8
+|-
+! 4
+|style="text-align: left;"| [[Unión Santa Cruz]]
+| 8
+|-
+! 5
+|style="text-align: left;"| [[Fernández Vial]]
+| 4
+|}
+|}
+
+====Intergroup scores (groups 5-6)====
+{| class="wikitable" style="text-align:center"
+|-
+!!width="50"|[[Deportes Iberia|IBER]]!!width="50"|3–2!!width="50"|[[Unión Santa Cruz|USCR]]!!width="50"|2–1
+|-
+!!width="50"|[[O'Higgins F.C.|OHIG]]!!width="50"|0–0!!width="50"|[[Provincial Osorno|POSO]]!!width="50"|1–1
+|-
+!!width="50"|[[Deportes Temuco|DTEM]]!!width="50"|1–2!!width="50"|[[Huachipato|HUAC]]!!width="50"|4–3
+|-
+!!width="50"|[[Fernández Vial|FVIA]]!!width="50"|0–0!!width="50"|[[Deportes Concepción (Chile)|DCON]]!!width="50"|1–2
+|-
+!!width="50"|[[Deportes Puerto Montt|DPMO]]!!width="50"|3–2!!width="50"|[[Lota Schwager|LSCH]]!!width="50"|1–1
+|}
+
+===Group 6===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Provincial Osorno|POSO]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]!!width="50"|[[Deportes Puerto Montt|DPMO]]!!width="50"|[[Deportes Temuco|DTEM]]!!width="50"|[[Deportes Iberia|IBER]]
+|-
+![[Provincial Osorno|P. Osorno]]
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|4&ndash;0
+|1&ndash;0
+|6&ndash;1
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|4&ndash;0
+|1&ndash;1
+|-
+![[Deportes Puerto Montt|D. Puerto Montt]]
+|2&ndash;1
+|3&ndash;1
+|bgcolor="#CCCCCC"|
+|5&ndash;2
+|1&ndash;1
+|-
+![[Deportes Temuco|D. Temuco]]
+|2&ndash;0
+|0&ndash;0
+|1&ndash;0
+|bgcolor="#CCCCCC"|
+|4&ndash;1
+|-
+![[Deportes Iberia|Iberia]]
+|0&ndash;0
+|1&ndash;1
+|2&ndash;2
+|0&ndash;3
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Provincial Osorno]]
+| 12
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Deportes Puerto Montt]]
+| 12
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 9
+|-
+! 4
+|style="text-align: left;"| [[Deportes Temuco]]
+| 9
+|-
+! 5
+|style="text-align: left;"| [[Deportes Iberia|Iberia]]
+| 7
+|}
+|}
+
+==Round of 16==
+
+{{TwoLegStart}}
+{{TwoLegResult|'''[[Deportes Antofagasta]]'''||4–4 (3-1[[Penalty shootout (association football)|p]])|[[Cobreloa]]||2–2|2–2}}
+{{TwoLegResult|[[Deportes La Serena]]||2–3|'''[[Coquimbo Unido]]'''||1–2|1–1}}
+{{TwoLegResult|'''[[Deportes Concepción (Chile)|Deportes Concepción]]'''||2–1|[[Huachipato]]||1–1|1–0}}
+{{TwoLegResult|[[Provincial Osorno]]||1–6|'''[[Club Universidad de Chile|Universidad de Chile]]'''||1–2|0–4}}
+{{TwoLegResult|[[Deportes Puerto Montt]]||0–5|'''[[Unión Española]]'''||0–3|0–2}}
+{{TwoLegResult|[[Everton de Viña del Mar|Everton]]||2–5|'''[[Colo-Colo]]'''||1–2|1–3}}
+{{TwoLegResult|[[C.D. Palestino|Palestino]]||2–2 (3-5[[Penalty shootout (association football)|p]])|'''[[O'Higgins F.C.|O'Higgins]]'''||1–1|1–1}}
+{{TwoLegResult|[[Deportes Colchagua]]||0–7|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||0–1|0–6}}
+|}
+
+==Quarterfinals==
+
+{{TwoLegStart}}
+{{TwoLegResult|[[O'Higgins F.C.|O'Higgins]]||1–4|'''[[Deportes Antofagasta]]'''||1–3|0–1}}
+{{TwoLegResult|'''[[Club Universidad de Chile|Universidad de Chile]]'''||3–2|[[Coquimbo Unido]]||1–0|2–2}}
+{{TwoLegResult|[[Deportes Concepción (Chile)|Deportes Concepción]]||3–6|'''[[Unión Española]]'''||0–1|3–5}}
+{{TwoLegResult|'''[[Colo-Colo]]'''||6–4|[[Club Deportivo Universidad Católica|Universidad Católica]]||2–3|4–1}}
+|}
+
+==Semifinals==
+{{football box
+|date=May 24, 1992
+|team1=[[Club Universidad de Chile|Universidad de Chile]]
+|score= 0 &ndash; 0
+|report=
+|team2=[[Unión Española]]
+|goals1=
+|goals2=
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=42,092
+|referee=C. Robles}}
+----
+{{football box
+|date=May 24, 1992
+|team1=[[Deportes Antofagasta]]
+|score= 3 &ndash; 1
+|report=
+|team2=[[Colo-Colo]]
+|goals1=[[Mario Véner|Véner]] {{goal|17}}<br />Villalba {{goal|20}}, {{goal|76}}
+|goals2=[[Héctor Adomaitis|Adomaitis]] {{goal|87}}
+|stadium=[[Estadio Regional de Antofagasta|Estadio Regional]], [[Antofagasta]]
+|attendance=26,052
+|referee=E. Marín}}
+----
+{{football box
+|date=June 3, 1992
+|team1=[[Unión Española]]
+|score= 4 &ndash; 1
+|report=
+|team2=[[Club Universidad de Chile|Universidad de Chile]]
+|goals1= [[Marcelo Vega (footballer, born 1971)|Vega]] {{goal|13}}, {{goal|80}}, {{goal|85}}<br />[[Jorge Dely Valdés|Dely Valdes]] {{goal|66}}
+|goals2= Romero {{goal|88}}
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=33,425
+|referee=E. Gamboa}}
+----
+{{football box
+|date=June 3, 1992
+|team1=[[Colo-Colo]]
+|score= 4 &ndash; 0
+|report=
+|team2=[[Deportes Antofagasta]]
+|goals1= [[Jaime Pizarro|Pizarro]] {{goal|15}}<br />[[Gabriel Mendoza|Mendoza]] {{goal|35}}<br />[[Gustavo De Luca|De Luca]] {{goal|85}}<br />[[Lizardo Garrido|Garrido]] {{goal|89}}
+|goals2= 
+|stadium=[[Estadio Monumental David Arellano]], [[Santiago, Chile|Santiago]]
+|attendance=41,457
+|referee=I. Guerrero}}
+
+==Final==
+{{football box
+|date=June 18, 1992
+|team1=[[Unión Española]]
+|score= 3 &ndash; 1
+|report=
+|team2=[[Colo-Colo]]
+|goals1=[[Marcelo Vega (footballer, born 1971)|Vega]] {{goal|31}}, {{goal|80}}, {{goal|85}} 
+|goals2= Own-goal {{goal|86}}
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=76,909
+|referee=E. Marín}}
+
+==Top goalscorer==
+*[[Marcelo Vega (footballer, born 1971)|Marcelo Vega]] ([[Unión Española|U. Española]]) 13 goals
+
+==See also==
+* [[1992 Primera División de Chile|1992 Campeonato Nacional]]
+* [[Primera B (Chile)|Primera B]]
+
+==References==
+*Revista Triunfo, ''La Nación'' (Santiago, Chile) March–June 1992 (revised scores & information)
+*[https://www.rsssf.org/tablesc/chile92.html RSSSF]
+
+{{Copa Chile}}
+
+[[Category:1992 in Chilean football|Copa Chile]]
+[[Category:1992 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1992]]

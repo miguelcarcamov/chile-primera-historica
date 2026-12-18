@@ -35,6 +35,7 @@ class Goal:
     minute: str
     penalty: bool = False
     own_goal: bool = False
+    link: str = ""       # article title of the scorer ("Johan Fuentes"), when the source links the player
 
 
 @dataclass
@@ -128,6 +129,15 @@ def attendance(raw: str) -> int | None:
     return int(v) if v else None
 
 
+def player_link(text: str) -> str:
+    """Article title of the first wikilink in a goal line (File:/Archivo: links skipped)."""
+    for wl in mwp.parse(text).filter_wikilinks():
+        t = str(wl.title).strip()
+        if t and not re.match(r"^(archivo|file|imagen|image|categor)", t, re.I):
+            return t
+    return ""
+
+
 def goals(raw: str, side: str) -> list[Goal]:
     out = []
     for chunk in re.split(r"<br\s*/?>|\n|;", raw):
@@ -135,7 +145,12 @@ def goals(raw: str, side: str) -> list[Goal]:
         gols = [t for t in code.filter_templates() if str(t.name).strip().lower() == "gol"]
         if not gols:
             continue
-        player = clean(str(chunk)[:str(chunk).lower().find("{{gol")]).strip(" ,")
+        # home goals are written "Player {{gol|min}}", away goals "{{gol|min}} Player": drop the templates, keep the rest
+        rest = str(chunk)
+        for g_ in gols:
+            rest = rest.replace(str(g_), " ")
+        player = clean(rest).strip(" ,-*")
+        link = player_link(rest)
         for g in gols:
             vals = [str(p.value).strip() for p in g.params]
             mins = []
@@ -150,7 +165,7 @@ def goals(raw: str, side: str) -> list[Goal]:
             if not mins:
                 mins = [["", False, False]]
             for mi, pen, og in mins:
-                out.append(Goal(side, player, mi, pen, og))
+                out.append(Goal(side, player, mi, pen, og, link))
     return out
 
 

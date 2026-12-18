@@ -4,16 +4,16 @@
 const S = { matches: [], standings: [], clubs: [], seasons: [], name: {}, eras: {}, raw: {}, base: "data/", current: {} };
 const TABLES = ["matches", "stages", "tournaments", "seasons", "clubs", "standings", "sources", "validation", "club_names", "club_eras",
   "crosscheck", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote"];
-const LAZY = ["referees", "goals"];   // only for the SQL tab
+const LAZY = ["referees", "goals", "players"];   // only for the SQL tab
 const $ = (s) => document.querySelector(s);
 const NUM = new Set(["year", "home_goals", "away_goals", "leg", "pos", "pld", "w", "d", "l", "gf", "ga", "pts",
   "win_points", "adjust_points", "table_idx", "n_teams", "n_matches", "revid", "n_seasons", "n_tournaments",
   "ord", "pen_home", "pen_away", "attendance", "n_mismatched", "first_season", "last_season", "n_rows", "round",
   "ht_home", "ht_away", "n_en", "n_es", "agree", "score_conflict", "opponent_conflict", "venue_conflict",
   "en_duplicate_dropped", "es_internal_conflict", "only_en", "only_es", "only_es_no_en", "only_es_not_added",
-  "unresolved_club", "minute_int", "n", "n_rsssf", "n_db", "agree_other_venue", "score_differs", "only_rsssf",
+  "unresolved_club", "minute_int", "n", "n_goals", "n_rsssf", "n_db", "agree_other_venue", "score_differs", "only_rsssf",
   "only_db_league", "unresolved"]);
-const BOOL = new Set(["venue_known", "aet", "has_note"]);
+const BOOL = new Set(["venue_known", "aet", "has_note", "penalty", "own_goal"]);
 const fmt1 = (x) => (isFinite(x) ? x.toFixed(2) : "–");
 const pct = (x) => (isFinite(x) ? (100 * x).toFixed(1) + "%" : "–");
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -366,10 +366,10 @@ async function init() {
 
   const counts = aggregate(S.matches, 3).sort((a, b) => b.pj - a.pj);
   const teamOpts = counts.map((r) => `<option value="${esc(r.key)}">${esc(tn(r.key))}</option>`).join("");
-  ["#e-team", "#h-a", "#h-b"].forEach((s) => ($(s).innerHTML = teamOpts));
+  ["#e-team", "#h-a", "#h-b", "#a-team"].forEach((s) => ($(s).innerHTML = teamOpts));
   $("#p-team").innerHTML += teamOpts; $("#p-opp").innerHTML += teamOpts;
   if (S.name["club-universidad-de-chile"]) $("#h-b").value = "club-universidad-de-chile";
-  if (S.name["colo-colo"]) { $("#h-a").value = "colo-colo"; $("#e-team").value = "colo-colo"; }
+  if (S.name["colo-colo"]) { $("#h-a").value = "colo-colo"; $("#e-team").value = "colo-colo"; $("#a-team").value = "colo-colo"; }
 
   $("#summary").textContent = `${S.matches.length.toLocaleString("es-CL")} partidos · ${S.seasons.length} temporadas (${years[0]}–${years[years.length - 1]}) · ${S.clubs.length} clubes · fuente: Wikipedia, revisiones fijadas`;
 
@@ -381,7 +381,8 @@ async function init() {
     render();
   });
   document.querySelectorAll(".filters select, .filters input").forEach((i) => i.addEventListener("change", render));
-  ["#e-team", "#h-a", "#h-b"].forEach((s) => $(s).addEventListener("change", render));
+  ["#e-team", "#h-a", "#h-b", "#a-team"].forEach((s) => $(s).addEventListener("change", render));
+  $("#j-q").addEventListener("input", () => render());
   document.querySelectorAll(".dl").forEach((b) => b.onclick = () => download(b.dataset.dl));
   $("#q-examples").innerHTML = Object.keys(EXAMPLES).map((k) => `<option>${k}</option>`).join("");
   $("#q-examples").onchange = () => ($("#q-text").value = EXAMPLES[$("#q-examples").value]);

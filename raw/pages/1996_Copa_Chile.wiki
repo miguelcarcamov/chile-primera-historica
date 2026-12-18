@@ -1,0 +1,604 @@
+{{ infobox football tournament season
+| title = [[Copa Chile]]
+| year = 1996
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = 
+| second = 
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1995 Copa Chile|1995]]
+| next_season = [[1998 Copa Apertura|1998]]
+}}
+
+The '''1996 Copa Chile''' was the 26th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on February 17, 1996, and concluded on November 30, 1996. [[Colo-Colo]] won the competition for their tenth time, beating [[Rangers de Talca|Rangers]] in the finals.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 17 February 1996<br />10 March 1996
+|-
+| Quarterfinals || 9–17 July 1996
+|-
+| Semi-finals || 24 September 1996<br />26 November 1996
+|-
+| Final || 28–30 November 1996
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the Quarterfinals
+|}
+
+===Group 1A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Antofagasta|DANT]]!!width="50"|[[Regional Atacama|RATA]]!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Coquimbo Unido|COQU]]
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|2&ndash;2
+|5&ndash;0
+|-
+![[Regional Atacama|R. Atacama]]
+|3&ndash;0
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|1&ndash;1
+|-
+![[Cobreloa]]
+|1&ndash;1
+|5&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;0
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|1&ndash;2
+|2&ndash;2
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 11
+|- 
+! 2
+|style="text-align: left;"| [[Cobreloa]]
+| 10
+|-
+! 3
+|style="text-align: left;"| [[Regional Atacama]]
+| 6
+|-
+! 4
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 3
+|}
+|}
+
+===Group 2A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Unión Española|UESP]]!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[Santiago Wanderers|SWAN]]
+|-
+![[Colo-Colo]]
+|bgcolor="#CCCCCC"|
+|2&ndash;0
+|3&ndash;0
+|2&ndash;0
+|-
+![[Unión Española|U. Española]]
+|1&ndash;3
+|bgcolor="#CCCCCC"|
+|0&ndash;3
+|2&ndash;3
+|-
+![[C.D. Palestino|Palestino]]
+|0&ndash;1
+|4&ndash;0
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|1&ndash;6
+|2&ndash;2
+|2&ndash;2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Colo-Colo]]
+| 18
+|- 
+! 2
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 8
+|-
+! 3
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 6
+|-
+! 4
+|style="text-align: left;"| [[Unión Española]]
+| 1
+|}
+|}
+
+===Group 3A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|[[O'Higgins F.C.|OHIG]]!!width="50"|[[CD Huachipato|HUAC]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|bgcolor="#CCCCCC"|
+|0&ndash;0
+|4&ndash;0
+|4&ndash;1
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|1&ndash;2
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|3&ndash;0
+|-
+![[CD Huachipato|Huachipato]]
+|1&ndash;2
+|3&ndash;1
+|bgcolor="#CCCCCC"|
+|0&ndash;2
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|3&ndash;4
+|2&ndash;0
+|1&ndash;4
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+!width=140 |Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 16
+|- 
+! 2
+|style="text-align: left;"| [[CD Huachipato|Huachipato]]
+| 7
+|-
+! 3
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 6
+|-
+! 4
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 5
+|}
+|}
+
+===Group 4A===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|[[Deportes Temuco|DTEM]]!!width="50"|[[Provincial Osorno|POSO]]
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|bgcolor="#CCCCCC"|
+|4&ndash;2
+|3&ndash;0
+|1&ndash;0
+|-
+![[Audax Italiano|A. Italiano]]
+|0&ndash;2
+|bgcolor="#CCCCCC"|
+|0&ndash;0
+|2&ndash;1
+|-
+![[Deportes Temuco|D. Temuco]]
+|0&ndash;1
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|3&ndash;0
+|-
+![[Provincial Osorno|P. Osorno]]
+|1&ndash;0
+|3&ndash;2
+|0&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 15
+|- 
+! 2
+|style="text-align: left;"| [[Deportes Temuco]]
+| 10
+|-
+! 3
+|style="text-align: left;"| [[Provincial Osorno]]
+| 6
+|-
+! 4
+|style="text-align: left;"| [[Audax Italiano]]
+| 4
+|}
+|}
+
+===Group 1B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Arica|DARI]]!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|[[Cobresal|CSAL]]!!width="50"|[[Deportes Magallanes|MAGA]]
+|-
+![[Deportes Arica|D. Arica]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|1&ndash;2
+|1&ndash;2
+|-
+![[Deportes Iquique|D. Iquique]]
+|0&ndash;0
+|bgcolor="#CCCCCC"|
+|3&ndash;2
+|4&ndash;1
+|-
+![[Cobresal]]
+|2&ndash;1
+|1&ndash;4
+|bgcolor="#CCCCCC"|
+|4&ndash;3
+|-
+![[Deportes Magallanes|Magallanes]]
+|3&ndash;0
+|2&ndash;1
+|2&ndash;2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes Iquique]]
+| 10 (+5)
+|-
+! 2
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 10 (+1)
+|-
+! 3
+|style="text-align: left;"| [[Cobresal]]
+| 10 (-1)
+|-
+! 4
+|style="text-align: left;"| [[Deportes Arica]]
+| 4
+|}
+|}
+
+===Group 2B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|[[Deportes Ovalle|DOVA]]!!width="50"|[[Unión San Felipe|USFE]]!!width="50"|[[Everton de Viña del Mar|EVER]]
+|-
+![[Deportes La Serena|D. La Serena]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|4&ndash;1
+|1&ndash;0
+|-
+![[Deportes Ovalle|D. Ovalle]]
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;0
+|1&ndash;1
+|-
+![[Unión San Felipe|U. San Felipe]]
+|1&ndash;5
+|2&ndash;0
+|bgcolor="#CCCCCC"|
+|1&ndash;3
+|-
+![[Everton de Viña del Mar|Everton]]
+|3&ndash;0
+|0&ndash;1
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes La Serena]]
+| 13
+|-
+! 2
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 10
+|-
+! 3
+|style="text-align: left;"| [[Deportes Ovalle]]
+| 8
+|-
+! 4
+|style="text-align: left;"| [[Unión San Felipe]]
+| 3
+|}
+|}
+
+===Group 3B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Melipilla|DMEL]]!!width="50"|[[Deportes Colchagua|DCOL]]!!width="50"|[[Deportes Santa Cruz|USCR]]!!width="50"|[[Rangers de Talca|RANG]]
+|-
+![[Deportes Melipilla|D. Melipilla]]
+|bgcolor="#CCCCCC"|
+|4&ndash;1
+|1&ndash;0
+|2&ndash;1
+|-
+![[Deportes Colchagua|D. Colchagua]]
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|2&ndash;2
+|-
+![[Deportes Santa Cruz|U. Santa Cruz]]
+|0&ndash;1
+|2&ndash;4
+|bgcolor="#CCCCCC"|
+|1&ndash;3
+|-
+![[Rangers de Talca|Rangers]]
+|1&ndash;0
+|2&ndash;0
+|6&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 13
+|-
+! 2
+|style="text-align: left;"| [[Deportes Melipilla]]
+| 12
+|-
+! 3
+|style="text-align: left;"| [[Deportes Colchagua]]
+| 8
+|-
+! 4
+|style="text-align: left;"| [[Deportes Santa Cruz|Unión Santa Cruz]]
+| 1
+|}
+|}
+
+===Group 4B===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Linares|DLIN]]!!width="50"|[[Ñublense|ÑUBL]]!!width="50"|[[Fernández Vial|FVIA]]!!width="50"|[[Deportes Puerto Montt|DPMO]]
+|-
+![[Deportes Linares|D. Linares]]
+|bgcolor="#CCCCCC"|
+|1&ndash;2
+|2&ndash;2
+|1&ndash;3
+|-
+![[Ñublense]]
+|1&ndash;0
+|bgcolor="#CCCCCC"|
+|0&ndash;1
+|1&ndash;0
+|-
+![[Fernández Vial]]
+|3&ndash;1
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|-
+![[Deportes Puerto Montt|D. Puerto Montt]]
+|2&ndash;0
+|2&ndash;2
+|1&ndash;0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes Puerto Montt]]
+| 11 (+4)
+|-
+! 2
+|style="text-align: left;"| [[Ñublense]]
+| 11 (+2)
+|-
+! 3
+|style="text-align: left;"| [[Fernández Vial]]
+| 9
+|-
+! 4
+|style="text-align: left;"| [[Deportes Linares]]
+| 1
+|}
+|}
+
+==Quarterfinals==
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Deportes Iquique]]||2–5|'''[[Deportes Antofagasta]]'''||0–1|2–4}}
+{{TwoLegResult|[[Deportes La Serena]]||1–2|'''[[Colo-Colo]]'''||1–1|0–1}}
+{{TwoLegResult|'''[[Rangers de Talca|Rangers]]'''||2–2 ([[Away goals rule|a]])|[[Club Deportivo Universidad Católica|Universidad Católica]]||1–0|1–2}}
+{{TwoLegResult|[[Deportes Puerto Montt]]||0–5|'''[[Club Universidad de Chile|Universidad de Chile]]'''||0–0|0–5}}
+|}
+
+==Semifinals==
+{{football box
+|date=September 24, 1996
+|team1=[[Rangers de Talca|Rangers]]
+|score= 1&ndash;0
+|report=
+|team2=[[Deportes Antofagasta]]
+|goals1= Rojas {{goal|33}}
+|goals2=
+|stadium=[[Estadio Fiscal de Talca|Estadio Fiscal]], [[Talca]]
+|attendance=5,717
+|referee=R. Hormazabal}}
+----
+{{football box
+|date=September 30, 1996
+|team1=[[Deportes Antofagasta]]
+|score= 3&ndash;2
+|report=
+|team2=[[Rangers de Talca|Rangers]]
+|goals1= [[Rubén Acosta (footballer)|Acosta]] {{goal|29}}, {{goal|50}}<br /> Cruz {{goal|67}}
+|goals2= {{goal|48}} Rojas<br />{{goal|80}} De Gregorio
+|stadium=[[Estadio Regional de Antofagasta|Estadio Regional]], [[Antofagasta]]
+|attendance=7,503
+|referee=N. Mondria}}
+----
+{{football box
+|date=November 19, 1996
+|team1=[[Colo-Colo]]
+|score= 2&ndash;3
+|report=
+|team2=[[Club Universidad de Chile|Universidad de Chile]]
+|goals1= [[Pedro Reyes (footballer)|Reyes]] {{goal|11}}<br />[[Hector Tapia|Tapia]] {{goal|79}}
+|goals2= {{goal|9}} Sanchez <br />{{goal|25}} [[Leonardo Rodríguez|Rodríguez]]<br />{{goal|90}} [[Cristian Traverso|Traverso]] 
+|stadium=[[Estadio Monumental David Arellano]], [[Santiago, Chile|Santiago]]
+|attendance=16,893
+|referee=C. Lemus}}
+----
+{{football box
+|date=November 26, 1996
+|team1=[[Club Universidad de Chile|Universidad de Chile]]
+|score= 0&ndash;2
+|report=
+|team2=[[Colo-Colo]]
+|goals1= 
+|goals2= {{goal|6|pen.}} [[Ivo Basay|Basay]]<br />{{goal|71}} [[Marcelo Espina|Espina]] 
+|stadium=[[Estadio Nacional de Chile]], [[Santiago, Chile|Santiago]]
+|attendance=24,928
+|referee=C. Robles}}
+
+==Finals==
+{{football box
+|date=November 28, 1996
+|team1=[[Rangers de Talca|Rangers]]
+|score= 1&ndash;1
+|report=
+|team2=[[Colo-Colo]]
+|goals1= Andrade {{goal|15}}
+|goals2= {{goal|74}} [[Hector Tapia|Tapia]] 
+|stadium=[[Estadio Fiscal de Talca|Estadio Fiscal]], [[Talca]]
+|attendance=13,343
+|referee=R. Hormazabal}}
+----
+{{football box
+|date=November 30, 1996
+|team1=[[Colo-Colo]]
+|score= 1&ndash;0
+|report=
+|team2=[[Rangers de Talca|Rangers]]
+|goals1= [[Hector Tapia|Tapia]] {{goal|38}}
+|goals2=
+|stadium=[[Estadio Monumental David Arellano]], [[Santiago, Chile|Santiago]]
+|attendance=30,000
+|referee=E. Gamboa}}
+
+==Top goalscorers==
+{| class="wikitable" style="font-size:95%; text-align:center;"
+|-
+!width="30"|Pos　
+!width="205"|Name
+!width="205"|Team
+!width="50"|Goals
+|-
+||1||{{flagicon|CHI}} '''Hermes Navarro'''||[[Deportes Magallanes|Magallanes]]||9
+|-bgcolor="#F0F0F0"
+||2||{{flagicon|CHI}} [[Fernando Vergara]]||[[Colo-Colo]]||7
+|-
+|| ||{{flagicon|CHI}} [[Eladio Rojas (footballer, born 1934)|Eladio Rojas]]||[[Rangers de Talca|Rangers]]||7
+|-bgcolor="#F0F0F0"
+||4||{{flagicon|URU}} [[Daniel Fascioli]]||[[Deportes Antofagasta]]||6
+|}
+
+==See also==
+* [[1996 Primera División de Chile|1996 Campeonato Nacional]]
+* [[Chilean Primera División B|Primera B]]
+
+==References==
+*Revista Don Balon (Santiago, Chile) February–November 1996 (scores & information)
+*[https://web.archive.org/web/20160111075709/http://www.rsssf.com/tablesc/chile96.html RSSSF] (secondary source)
+
+{{Copa Chile}}
+
+[[Category:1996 in Chilean football|Copa Chile]]
+[[Category:1996 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1996]]

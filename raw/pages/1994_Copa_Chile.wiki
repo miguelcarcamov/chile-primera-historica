@@ -1,0 +1,637 @@
+{{ infobox football tournament season
+| title = [[Copa Chile]]
+| year = 1994
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 32
+| winners = [[Colo-Colo]]
+| second = [[O'Higgins F.C.|O'Higgins]]
+| matches = 
+| goals =
+| scoring_leader = Tied at 12 goals: [[Alejandro Glaría]], [[Marcelo Salas]]
+| award =
+| prev_season = [[1993 Copa Chile|1993]]
+| next_season = [[1995 Copa Chile|1995]]
+}}
+
+The '''1994 Copa Chile''' was the 24th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on March 5, 1994, and concluded on August 24, 1994. [[Colo-Colo]] won the competition for their fourth time, beating [[C.D. O'Higgins|O'Higgins]] on penalties in the final.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 5 March 1994<br />24 April 1994
+|-
+| Second round || 15–18 June 1994
+|-
+| Quarterfinals || 25–29 June 1994
+|-
+| Semi-finals || 26 July 1994<br />10 August 1994
+|-
+| Final || 24 August 1994
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the second round
+|}
+
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Antofagasta|DANT]]!!width="50"|[[Deportes Arica|DARI]]!!width="50"|[[Cobresal|CSAL]]!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Deportes Iquique|DIQU]]
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|bgcolor="#CCCCCC"|
+|6&ndash;0
+|3&ndash;0
+|3&ndash;0
+|2&ndash;0
+|-
+![[Deportes Arica|D. Arica]]
+|1&ndash;2
+|bgcolor="#CCCCCC"|
+|3&ndash;1
+|0&ndash;1
+|2&ndash;1
+|-
+![[Cobresal]]
+|3&ndash;2
+|0&ndash;0
+|bgcolor="#CCCCCC"|
+|1&ndash;3
+|1&ndash;2
+|-
+![[Cobreloa]]
+|3&ndash;0
+|3&ndash;2
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|5&ndash;3
+|-
+![[Deportes Iquique|D. Iquique]]
+|2&ndash;1
+|4&ndash;3
+|0&ndash;0
+|3&ndash;0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Cobreloa]]
+| 15
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Deportes Antofagasta]]
+| 13
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Deportes Iquique]]
+| 12
+|-
+! 4
+|style="text-align: left;"| [[Deportes Arica]]
+| 5
+|-
+! 5
+|style="text-align: left;"| [[Cobresal]]
+| 4
+|}
+|}
+
+====Intergroup scores (groups 1-2)====
+{| class="wikitable" style="text-align:center"
+|-
+!!width="50"|[[Cobresal|CSAL]]!!width="50"|0-1!!width="50"|[[Regional Atacama|RATA]]!!width="50"|1-0
+|-
+!!width="50"|[[Deportes Ovalle|DOVA]]!!width="50"|2-2!!width="50"|[[Cobreloa|CLOA]]!!width="50"|4-0
+|-
+!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|1-0!!width="50"|[[Coquimbo Unido|COQU]]!!width="50"|0-0
+|-
+!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|1-1!!width="50"|[[Deportes Antofagasta|DANT]]!!width="50"|1-0
+|-
+!!width="50"|[[Unión La Calera|ULCA]]!!width="50"|2-1!!width="50"|[[Deportes Arica|DARI]]!!width="50"|0-3
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Regional Atacama|RATA]]!!width="50"|[[Coquimbo Unido|COQU]]!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|[[Deportes Ovalle|DOVA]]!!width="50"|[[Unión La Calera|ULCA]]
+|-
+![[Regional Atacama|R. Atacama]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|2&ndash;0
+|1&ndash;0
+|4&ndash;1
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|0&ndash;1
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|3&ndash;1
+|3&ndash;3
+|-
+![[Deportes La Serena|D. La Serena]]
+|1&ndash;2
+|0&ndash;0
+|bgcolor="#CCCCCC"|
+|2&ndash;0
+|1&ndash;1
+|-
+![[Deportes Ovalle|D. Ovalle]]
+|2&ndash;1
+|1&ndash;1
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;1
+|-
+![[Unión La Calera|U. La Calera]]
+|1&ndash;0
+|1&ndash;1
+|0&ndash;2
+|0&ndash;0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Regional Atacama]]
+| 16
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Unión La Calera]]
+| 10
+|-
+! 3
+|style="text-align: left;"| [[Deportes La Serena]]
+| 9
+|-
+! 4
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 8
+|-
+! 5
+|style="text-align: left;"| [[Deportes Ovalle]]
+| 8
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Everton de Viña del Mar|EVER]]!!width="50"|[[Unión San Felipe|USFE]]!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Unión Española|UESP]]!!width="50"|[[Santiago Wanderers|SWAN]]
+|-
+![[Everton de Viña del Mar|Everton]]
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|0&ndash;2
+|3&ndash;0
+|1&ndash;1
+|-
+![[Unión San Felipe|U. San Felipe]]
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|0&ndash;2
+|1&ndash;3
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|3&ndash;1
+|4&ndash;1
+|bgcolor="#CCCCCC"|
+|4&ndash;0
+|4&ndash;2
+|-
+![[Unión Española|U. Española]]
+|1&ndash;1
+|2&ndash;1
+|0&ndash;2
+|bgcolor="#CCCCCC"|
+|4&ndash;1
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|0&ndash;1
+|0&ndash;0
+|0&ndash;2
+|1&ndash;2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 18
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Unión Española]]
+| 12
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 11
+|-
+! 4
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 7
+|-
+! 5
+|style="text-align: left;"| [[Unión San Felipe]]
+| 4
+|}
+|}
+
+====Intergroup scores (groups 3-4)====
+{| class="wikitable" style="text-align:center"
+|-
+!!width="50"|[[Colo-Colo|COLO]]!!width="50"|1-1!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|4-1
+|-
+!!width="50"|[[Everton de Viña del Mar|EVER]]!!width="50"|4-2!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|4-2
+|-
+!!width="50"|[[Unión San Felipe|USFE]]!!width="50"|2-2!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|3-1
+|-
+!!width="50"|[[Unión Española|UESP]]!!width="50"|1-0!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|1-1
+|-
+!!width="50"|[[Santiago Wanderers|SWAN]]!!width="50"|2-2!!width="50"|[[Deportes Melipilla|DMEL]]!!width="50"|0-2
+|}
+
+===Group 4===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[Deportes Melipilla|DMEL]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]
+|-
+![[Audax Italiano]]
+|bgcolor="#CCCCCC"|
+|3&ndash;4
+|1&ndash;2
+|1&ndash;0
+|0&ndash;1
+|-
+![[Colo-Colo]]
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|3&ndash;2
+|4&ndash;1
+|1&ndash;1
+|-
+![[C.D. Palestino|Palestino]]
+|4&ndash;1
+|0&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;1
+|1&ndash;0
+|-
+![[Deportes Melipilla|D. Melipilla]]
+|2&ndash;0
+|1&ndash;1
+|2&ndash;3
+|bgcolor="#CCCCCC"|
+|0&ndash;2
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|1&ndash;1
+|3&ndash;4
+|2&ndash;1
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|-bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Colo-Colo]]
+| 14
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 12
+|-
+! 3
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 10
+|-
+! 4
+|style="text-align: left;"| [[Audax Italiano]]
+| 7
+|-
+! 5
+|style="text-align: left;"| [[Deportes Melipilla]]
+| 5
+|}
+|}
+
+===Group 5===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Colchagua|DCOL]]!!width="50"|[[Huachipato|HUAC]]!!width="50"|[[O'Higgins F.C.|OHIG]]!!width="50"|[[Ñublense|ÑUBL]]!!width="50"|[[Rangers de Talca|RANG]]!!width="50"|[[Unión Santa Cruz|USCR]]
+|-
+![[Deportes Colchagua|D. Colchagua]]
+|bgcolor="#CCCCCC"|
+|0&ndash;1
+|0&ndash;0
+|1&ndash;2
+|2&ndash;0
+|1&ndash;0
+|-
+![[Huachipato]]
+|4&ndash;1
+|bgcolor="#CCCCCC"|
+|0&ndash;0
+|4&ndash;0
+|1&ndash;2
+|2&ndash;0
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|1&ndash;1
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|3&ndash;1
+|1&ndash;1
+|1&ndash;0
+|-
+![[Ñublense]]
+|2&ndash;2
+|0&ndash;0
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|4&ndash;5
+|-
+![[Rangers de Talca|Rangers]]
+|1&ndash;0
+|0&ndash;0
+|3&ndash;1
+|3&ndash;2
+|bgcolor="#CCCCCC"|
+|1&ndash;0
+|-
+![[Unión Santa Cruz|U. Santa Cruz]]
+|2&ndash;2
+|2&ndash;1
+|2&ndash;2
+|2&ndash;1
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 13
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Huachipato]]
+| 11
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 11
+|-
+! 4
+|style="text-align: left;"| [[Unión Santa Cruz]]
+| 10
+|-
+! 5
+|style="text-align: left;"| [[Deportes Colchagua]]
+| 8
+|-
+! 6
+|style="text-align: left;"| [[Ñublense]]
+| 7
+|}
+|}
+
+===Group 6===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Provincial Osorno|POSO]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]!!width="50"|[[Deportes Puerto Montt|DPMO]]!!width="50"|[[Deportes Temuco|DTEM]]!!width="50"|[[Lota Schwager|LSCH]]!!width="50"|[[Fernández Vial|FVIA]]
+|-
+![[Provincial Osorno|P. Osorno]]
+|bgcolor="#CCCCCC"|
+|0&ndash;1
+|0&ndash;0
+|1&ndash;1
+|2&ndash;0
+|1&ndash;1
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|1&ndash;0
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|3&ndash;2
+|1&ndash;2
+|2&ndash;1
+|-
+![[Deportes Puerto Montt|D. Puerto Montt]]
+|1&ndash;1
+|0&ndash;2
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|0&ndash;0
+|0&ndash;0
+|-
+![[Deportes Temuco|D. Temuco]]
+|0&ndash;1
+|2&ndash;2
+|1&ndash;2
+|bgcolor="#CCCCCC"|
+|1&ndash;1
+|1&ndash;0
+|-
+![[Lota Schwager|Lota S.]]
+|0&ndash;1
+|1&ndash;2
+|0&ndash;1
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;4
+|-
+![[Fernández Vial|F. Vial]]
+|0&ndash;2
+|2&ndash;0
+|0&ndash;0
+|4&ndash;2
+|4&ndash;0
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor=#ccffcc
+! 1
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 14
+|- bgcolor=#ccffcc
+! 2
+|style="text-align: left;"| [[Provincial Osorno]]
+| 12
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Fernández Vial]]
+| 11
+|-
+! 4
+|style="text-align: left;"| [[Deportes Puerto Montt]]
+| 11
+|-
+! 5
+|style="text-align: left;"| [[Deportes Temuco]]
+| 7
+|-
+! 6
+|style="text-align: left;"| [[Lota Schwager]]
+| 5
+|}
+|}
+
+==Second round==
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Huachipato]]||2–5|'''[[Colo-Colo]]'''||1–3|1–2}}
+{{TwoLegResult|'''[[Everton de Viña del Mar|Everton]]'''||4–2|[[Deportes La Serena]]||1–1|3–1}}
+{{TwoLegResult|[[Unión La Calera]]||1–8|'''[[Cobreloa]]'''||1–3|0–5}}
+{{TwoLegResult|[[Provincial Osorno]]||1–3|'''[[Rangers de Talca|Rangers]]'''||1–3|0–0}}
+{{TwoLegResult|[[Fernández Vial]]||0–4|'''[[Club Universidad de Chile|Universidad de Chile]]'''||0–0|0–4}}
+{{TwoLegResult|'''[[Deportes Antofagasta]]'''||6–5|[[Unión Española]]||4–1|2–4}}
+{{TwoLegResult|'''[[O'Higgins F.C.|O'Higgins]]'''||3–2|[[Deportes Concepción (Chile)|Deportes Concepción]]||1–0|2–2}}
+{{TwoLegResult|[[Deportes Iquique]]||3–6|'''[[Regional Atacama]]'''||3–1|0–5}}
+|}
+
+==Quarterfinals==
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Rangers de Talca|Rangers]]||1–3|'''[[Colo-Colo]]'''||1–0|0–3}}
+{{TwoLegResult|'''[[O'Higgins F.C.|O'Higgins]]'''||5–3|[[Everton de Viña del Mar|Everton]]||2–1|3–2}}
+{{TwoLegResult|'''[[Deportes Antofagasta]]'''||4–3|[[Cobreloa]]||3–2|1–1}}
+{{TwoLegResult|'''[[Club Universidad de Chile|Universidad de Chile]]'''||6–3|[[Regional Atacama]]||5–0|1–3}}
+|}
+
+==Semifinals==
+{{football box
+|date=July 26, 1994
+|team1=[[O'Higgins F.C.|O'Higgins]]
+|score= 3 &ndash; 3
+|report=
+|team2=[[Club Universidad de Chile|Universidad de Chile]]
+|goals1=[[Jaime Riveros|Riveros]] {{goal|5}}, {{goal|47}} <br />Moyano {{goal|23}}
+|goals2=[[Fabián Guevara|Guevara]] {{goal|29}}<br />[[Patricio Mardones|Mardones]] {{goal|38}} <br />[[Marcelo Salas|Salas]] {{goal|55|pen.}}
+|stadium=[[Estadio El Teniente]], [[Rancagua]]
+|attendance=4,582
+|referee=E. Marín}}
+----
+{{football box
+|date=August 4, 1994
+|team1=[[Deportes Antofagasta]]
+|score= 0 &ndash; 2
+|report=
+|team2=[[Colo-Colo]]
+|goals1=
+|goals2=[[Miguel Ramírez (footballer, born 1970)|Ramírez]] {{goal|47}}<br />[[Héctor Tapia|Tapia]] {{goal|53}}
+|stadium=[[Estadio Regional de Antofagasta|Estadio Regional]], [[Antofagasta]]
+|attendance=13,000
+|referee=[[Hernán Silva|H. Silva]]}}
+----
+{{football box
+|date=August 4, 1994
+|team1=[[Club Universidad de Chile|Universidad de Chile]]
+|score= 1 &ndash; 2
+|report=
+|team2=[[O'Higgins F.C.|O'Higgins]]
+|goals1= [[Marcelo Salas|Salas]] {{goal|65}}
+|goals2= Moyano {{goal|45}}<br />Soto {{goal|89}}
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=25,900
+|referee=S. Imperatore}}
+----
+{{football box
+|date=August 10, 1994
+|team1=[[Colo-Colo]]
+|score= 3 &ndash; 1
+|report=
+|team2=[[Deportes Antofagasta]]
+|goals1= [[Toninho dos Santos (footballer, born 1965)|Toninho]] {{goal|36}}, {{goal|84}}<br />[[Patricio Yáñez|Yáñez]] {{goal|73}}
+|goals2= Arturi {{goal|63}}
+|stadium=[[Estadio Monumental David Arellano|Estadio Monumental D. Arellano]], [[Santiago]]
+|attendance=8,147
+|referee=[[Mario Sanchez Yanten|M. Sanchez]]}}
+
+==Final==
+{{football box
+|date=August 24, 1994
+|team1=[[Colo-Colo]]
+|score= 1 &ndash; 1
+|report=
+|team2=[[O'Higgins F.C.|O'Higgins]]
+|goals1=[[Marcelo Vega (footballer, born 1971)|Vega]] {{goal|40}}
+|goals2= Molina {{goal|71}}
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance=31,371
+|referee=[[Hernán Silva|H. Silva]]
+|penalties1 = [[Miguel Ramírez (footballer, born 1970)|Ramírez]] {{pengoal}}<br />[[Marcelo Vega (footballer, born 1971)|Vega]] {{penmiss}}<br />[[Pedro Reyes (footballer)|Reyes]] {{pengoal}}<br />[[Toninho dos Santos (footballer, born 1965)|Toninho]] {{penmiss}}<br />[[Marco Etcheverry|Etcheverry]] {{pengoal}}
+|penaltyscore = 3 – 2
+|penalties2 = {{penmiss}} Meléndez<br />{{pengoal}} J. Díaz<br /> {{pengoal}} Chacón<br />{{penmiss}} Illesca<br />{{penmiss}} W. Rojas
+}}
+
+==Top goalscorers==
+*[[Alejandro Glaría]] ([[Cobreloa]]) 12 goals
+*[[Marcelo Salas]] ([[C.F. Universidad de Chile|U. de Chile]]) 12 goals
+
+==See also==
+* [[1994 Primera División de Chile|1994 Campeonato Nacional]]
+* [[Primera B (Chile)|Primera B]]
+
+==References==
+*Revista Don Balon (Santiago, Chile) March–August 1994 (revised scores & information)
+*[https://www.rsssf.org/tablesc/chile94.html RSSSF] (secondary source)
+
+{{Copa Chile}}
+
+[[Category:1994 in Chilean football|Copa Chile]]
+[[Category:1994 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1994]]

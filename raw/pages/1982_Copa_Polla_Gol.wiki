@@ -1,0 +1,377 @@
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Polla Gol]]
+| year = 1982
+| other_titles =
+| image =
+| image_size =
+| caption =
+| country = Chile
+| num_teams = 
+| defending_champions = 
+| winners = 
+| second = 
+| matches =
+| goals =
+| scoring_leader = 
+| award =
+| prev_season = [[1981 Copa Polla Gol|1981]]
+| next_season = [[1983 Copa Polla Gol|1983]]
+}}
+
+The '''1982 Copa Polla Gol''' was the 12th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on March 13, 1982, and concluded on June 10, 1982. Only [[Chilean Primera División|first level]] teams took part in the tournament. [[Colo-Colo]] won the competition for the fourth time, winning the final liguilla. The points system in the first round awarded 2 points for a win, increased to 3 points if the team scored 4 or more goals. In the event of a tie, each team was awarded 1 point, but no points were awarded if the score was 0–0.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 13 March 1982<br />16 May 1982
+|-
+| Quarterfinals || 20–23 May 1982
+|-
+| Final Liguilla || 30 May 1982<br />10 June 1982
+|}
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the Quarterfinals
+|}
+
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|[[Deportes Arica|DARI]]!!width="50"|[[Regional Atacama|RATA]]
+|-
+![[Deportes Iquique|D. Iquique]]
+|bgcolor="#CCCCCC"|
+|2&ndash;1
+|2&ndash;1
+|1&ndash;1
+|6&ndash;2
+|-
+![[Cobreloa]]
+|1&ndash;1
+|bgcolor="#CCCCCC"|
+|4&ndash;0
+|4&ndash;1
+|3&ndash;0
+|-
+![[Deportes La Serena|D. La Serena]]
+|1&ndash;4
+|2&ndash;1
+|bgcolor="#CCCCCC"|
+|2&ndash;6
+|2&ndash;3
+|-
+![[Deportes Arica|D. Arica]]
+|1&ndash;1
+|1&ndash;1
+|2&ndash;0
+|bgcolor="#CCCCCC"|
+|4&ndash;1
+|-
+![[Regional Atacama|R. Atacama]]
+|0&ndash;0
+|1&ndash;2
+|4&ndash;0
+|2&ndash;2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes Iquique]]
+| 13
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Cobreloa]]
+| 12 (+9)
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Deportes Arica]]
+| 12 (+6)
+|-
+! 4
+|style="text-align: left;"| [[Regional Atacama]]
+| 6
+|-
+! 5
+|style="text-align: left;"| [[Deportes La Serena]]
+| 2
+|}
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Unión Española|UESP]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Audax Italiano|AUDA]]
+|-
+![[Unión Española|U. Española]]
+|bgcolor="#CCCCCC"|
+|1&ndash;2
+|0&ndash;0
+|1&ndash;0
+|1&ndash;1
+|2&ndash;2
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|2&ndash;2
+|bgcolor="#CCCCCC"|
+|1&ndash;2
+|0&ndash;5
+|2&ndash;1
+|4&ndash;2
+|-
+![[C.D. Palestino|Palestino]]
+|2&ndash;3
+|0&ndash;2
+|bgcolor="#CCCCCC"|
+|0&ndash;2
+|1&ndash;1
+|1&ndash;2
+|-
+![[Colo-Colo]]
+|1&ndash;0
+|0&ndash;1
+|3&ndash;2
+|bgcolor="#CCCCCC"|
+|0&ndash;3
+|4&ndash;1
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|2&ndash;0
+|0&ndash;0
+|2&ndash;1
+|0&ndash;0
+|bgcolor="#CCCCCC"|
+|3&ndash;1
+|-
+![[Audax Italiano|Audax I.]]
+|0&ndash;2
+|4&ndash;3
+|1&ndash;2
+|1&ndash;0
+|1&ndash;2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Club Universidad de Chile|Universidad de Chile]]
+| 12 (+8)
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[Colo-Colo]]
+| 12 (+6)
+|- bgcolor="#ccffcc"
+! 3
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 12 (0)
+|-
+! 4
+|style="text-align: left;"| [[Unión Española]]
+| 9
+|-
+! 5
+|style="text-align: left;"| [[Audax Italiano]]
+| 8
+|-
+! 6
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 5
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Naval de Talcahuano|NAVA]]!!width="50"|[[Deportes Magallanes|MAGA]]!!width="50"|[[Rangers de Talca|RANG]]!!width="50"|[[Santiago Morning|SMOR]]!!width="50"|[[O'Higgins F.C.|OHIG]]
+|-
+![[Naval de Talcahuano|Naval]]
+|bgcolor="#CCCCCC"|
+|2&ndash;1
+|5&ndash;1
+|2&ndash;1
+|2&ndash;2
+|-
+![[Deportes Magallanes|Magallanes]]
+|4&ndash;1
+|bgcolor="#CCCCCC"|
+|7&ndash;2
+|1&ndash;0
+|1&ndash;2
+|-
+![[Rangers de Talca|Rangers]]
+|4&ndash;1
+|0&ndash;2
+|bgcolor="#CCCCCC"|
+|2&ndash;2
+|1&ndash;1
+|-
+![[Santiago Morning|S. Morning]]
+|1&ndash;1
+|1&ndash;2
+|0&ndash;6
+|bgcolor="#CCCCCC"|
+|2&ndash;4
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|1&ndash;1
+|0&ndash;1
+|2&ndash;2
+|4&ndash;2
+|bgcolor="#CCCCCC"|
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Deportes Magallanes|Magallanes]]
+| 14
+|- bgcolor="#ccffcc"
+! 2
+|style="text-align: left;"| [[O'Higgins F.C.|O'Higgins]]
+| 12
+|-
+! 3
+|style="text-align: left;"| [[Naval de Talcahuano|Naval]]
+| 10
+|-
+! 4
+|style="text-align: left;"| [[Rangers de Talca|Rangers]]
+| 9
+|-
+! 5
+|style="text-align: left;"| [[Santiago Morning]]
+| 2
+|}
+|}
+
+==Quarterfinals==
+{{TwoLegStart}}
+{{TwoLegResult|'''[[Cobreloa]]'''||7–2|[[Deportes Magallanes|Magallanes]]||5–1|2–1}}
+{{TwoLegResult|[[Deportes Arica]]||2–6|'''[[Colo-Colo]]'''||1–4|1–2}}
+{{TwoLegResult|[[O'Higgins F.C.|O'Higgins]]||1–2|'''[[Club Universidad de Chile|Universidad de Chile]]'''||1–1|0–1}}
+{{TwoLegResult|'''[[Club Deportivo Universidad Católica|Universidad Católica]]'''||3–1|[[Deportes Iquique]]||2–1|1–0}}
+|}
+
+==Final Liguilla==
+===First matchday===
+
+{{football box 
+|date =30 May 1982
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 0 &ndash; 2
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =
+|goals2 = {{goal|8}}, {{goal|20}} Valentini
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =28,766
+|referee =H. Silva
+}}
+{{football box 
+|date =30 May 1982
+|team1 = [[Colo-Colo]]
+|score = 1 &ndash; 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =Álvarez {{goal|85}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =28,766
+|referee =V. Ojeda
+}}
+
+===Second matchday===
+
+{{football box
+|date =5 June 1982
+|team1 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|score = 1 &ndash; 1
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[Juvenal Olmos|Olmos]] {{goal|78}}
+|goals2 = {{goal|89}} Ahumada
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =17,220
+|referee =M. Lira
+}}
+{{football box
+|date =5 June 1982
+|team1 = [[Colo-Colo]]
+|score = 3 &ndash; 1
+|report = <!--match report link goes here -->
+|team2 = [[Club Universidad de Chile|Universidad de Chile]]
+|goals1 =[[Severino Vasconcelos|Vasconcelos]] {{goal|43}}<br />[[René Houseman|Houseman]] {{goal|70}}<br />Álvarez {{goal|80}}
+|goals2 ={{goal|20}} Silva 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =17,220
+|referee =J. Silvagno
+}}
+
+===Third matchday===
+
+{{football box 
+|date =10 June 1982
+|team1 = [[Club Universidad de Chile|Universidad de Chile]]
+|score = 1 &ndash; 0
+|report = <!--match report link goes here -->
+|team2 = [[Cobreloa]]
+|goals1 =[[:es:Liminha|Liminha]] {{goal|38}}
+|goals2 =
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =3,331
+|referee =G. Budge
+}}
+{{football box 
+|date =10 June 1982
+|team1 = [[Colo-Colo]]
+|score = 2 &ndash; 0
+|report = <!--match report link goes here -->
+|team2 = [[Club Deportivo Universidad Católica|Universidad Católica]]
+|goals1 =[[Own-goal]] {{goal|14}}<br>[[Severino Vasconcelos|Vasconcelos]] {{goal|65}}
+|goals2 = 
+|stadium =[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago]]
+|attendance =3,331
+|referee =S. Vásquez
+}}
+
+==Top goalscorers==
+* [[Luis Marcoleta]] ([[Deportes Magallanes|Magallanes]]) 8 goals,
+* [[Severino Vasconcelos]] ([[Colo-Colo]]) 8 goals
+
+==See also==
+* [[1982 Primera División de Chile|1982 Campeonato Nacional]]
+
+==Sources==
+{{Reflist}}
+*[https://www.rsssf.org/tablesc/chile82.html RSSSF]
+
+{{Copa Chile}}
+
+[[Category:1982 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|1982]]
+[[Category:1982 in Chilean football|Copa]]

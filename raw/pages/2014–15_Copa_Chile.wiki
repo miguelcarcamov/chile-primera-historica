@@ -1,0 +1,651 @@
+{{infobox football tournament season
+|title=[[Copa Chile]]
+|year=2014–15
+|other_title=Copa Chile MTS
+<!-- Commented out: |image= Copa Chile MTS.png -->
+|imagesize=
+|caption=
+|country=Chile
+|num_teams= 32
+|champions= [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|runner-up=[[Club Deportivo Palestino|Palestino]]
+|matches=
+|goals=
+|top goal scorer=[[Carlos González Espínola|Carlos González]] (8 goals)
+|player=
+|prevseason=[[2013–14 Copa Chile|2013–14]]
+|nextseason=[[2015 Copa Chile|2015]]
+}}
+
+The '''2014–15 Copa Chile''', (officially known as ''Copa Chile MTS 2014/15'' because of its sponsorship), was the 35th edition of the [[Copa Chile]], the country's national cup tournament. The competition started on May 16, 2014 with the First Round and concludes on 2015 with the Final. The winner qualifies for the [[2015 Copa Sudamericana]] and the 2015 [[Supercopa de Chile]].
+
+==Schedule==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| First Round || May 16, 2014<br />September 23, 2014
+|-
+| Second Round || October 7, 2014<br />October 29, 2014
+|-
+| Quarterfinals || November 12, 2014<br />December 4, 2014
+|-
+| Semifinals || January 14, 2015<br />January 21, 2015
+|-
+| Final || March 28, 2015
+|}
+
+==Teams==
+A total 32 clubs were accepted for the competition. For this edition the teams are from the Primera División and Primera B, only.
+
+==First round==
+On this round every team plays home and away against every other team in its group. The best 2 teams from each group advance to the next round.
+
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align: center;"
+|-
+!width=165 |Team
+!width=20 |{{Tooltip| Pld | Played}}
+!width=20 |{{Tooltip| W | Won}}
+!width=20 |{{Tooltip| D | Drawn}}
+!width=20 |{{Tooltip| L | Lost}}
+!width=20 |{{Tooltip| GF | Goals for}}
+!width=20 |{{Tooltip| GA | Goals against}}
+!width=20 |{{Tooltip| GD | Goal difference}}
+!width=20 |{{Tooltip| Pts | Points}}
+|- align=center bgcolor=CCFFCC
+|align=left|[[Deportes Magallanes|Magallanes]]
+|6||4||1||1||14||6||+8||'''13'''
+|- align=center bgcolor=CCFFCC
+|align=left|[[Audax Italiano]]
+|6||4||1||1||11||7||+4||'''13'''
+|- align=center 
+|align=left|[[Club Universidad de Chile|Universidad de Chile]] 
+|6||2||2||2||11||7||+4||'''8'''
+|- align=center 
+|align=left|[[Santiago Morning]]
+|6||0||0||6||5||21||-16||'''0'''
+|}
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Universidad de Chile|UCHI]]!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|[[Deportes Magallanes|MAGA]]!!width="50"|[[Santiago Morning|SMOR]]
+|-
+![[Club Universidad de Chile|U. de Chile]]
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|1&ndash;3
+|3&ndash;0
+|-
+![[Audax Italiano|Audax I.]]
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;2
+|3&ndash;1
+|-
+![[Deportes Magallanes|Magallanes]]
+|1&ndash;1
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|-
+![[Santiago Morning|S. Morning]]
+|1&ndash;5
+|2&ndash;3
+|0&ndash;4
+|bgcolor="#CCCCCC"| 
+|}
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align: center;"
+|-
+!width=165 |Team
+!width=20 |{{Tooltip| Pld | Played}}
+!width=20 |{{Tooltip| W | Won}}
+!width=20 |{{Tooltip| D | Drawn}}
+!width=20 |{{Tooltip| L | Lost}}
+!width=20 |{{Tooltip| GF | Goals for}}
+!width=20 |{{Tooltip| GA | Goals against}}
+!width=20 |{{Tooltip| GD | Goal difference}}
+!width=20 |{{Tooltip| Pts | Points}}
+|- align=center bgcolor=CCFFCC
+|align=left|[[Coquimbo Unido]]
+|6||3||2||1||7||7||0||'''11'''
+|- align=center bgcolor=CCFFCC
+|align=left|[[Cobresal]] 
+|6||3||0||3||10||7||+3||'''9'''
+|- align=center 
+|align=left|[[Deportes La Serena]]
+|6||2||2||2||10||8||+2||'''8'''
+|- align=center 
+|align=left|[[Deportes Copiapó]]
+|6||1||2||3||8||13||-5||'''5'''
+|}
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Cobresal|CSAL]]!!width="50"|[[Deportes Copiapó|DCOP]]!!width="50"|[[Deportes La Serena|DLSE]]!!width="50"|[[Coquimbo Unido|COQU]]
+|-
+![[Cobresal]]
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|2&ndash;0
+|3&ndash;0
+|-
+![[Deportes Copiapó|D. Copiapó]]
+|3&ndash;1
+|bgcolor="#CCCCCC"| 
+|3&ndash;3
+|1&ndash;2
+|-
+![[Deportes La Serena|D. La Serena]]
+|2&ndash;1
+|4&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|2&ndash;1
+|1&ndash;1
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align: center;"
+|-
+!width=165 |Team
+!width=20 |{{Tooltip| Pld | Played}}
+!width=20 |{{Tooltip| W | Won}}
+!width=20 |{{Tooltip| D | Drawn}}
+!width=20 |{{Tooltip| L | Lost}}
+!width=20 |{{Tooltip| GF | Goals for}}
+!width=20 |{{Tooltip| GA | Goals against}}
+!width=20 |{{Tooltip| GD | Goal difference}}
+!width=20 |{{Tooltip| Pts | Points}}
+|- align=center bgcolor=CCFFCC
+|align=left|[[Deportes Antofagasta]]
+|6||2||4||0||11||5||+6||'''10'''
+|- align=center bgcolor=CCFFCC
+|align=left|[[San Marcos de Arica]] 
+|6||3||1||2||8||9||-1||'''10'''
+|- align=center
+|align=left|[[Cobreloa]]
+|6||2||3||1||9||6||+3||'''9'''
+|- align=center 
+|align=left|[[Deportes Iquique]]
+|6||0||2||4||4||12||-8||'''2'''
+|}
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Deportes Iquique|DIQU]]!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[San Marcos de Arica|SMAR]]!!width="50"|[[Deportes Antofagasta|DANT]]
+|-
+![[Deportes Iquique|D. Iquique]]
+|bgcolor="#CCCCCC"| 
+|1&ndash;2
+|0&ndash;2
+|1&ndash;1
+|-
+![[Cobreloa]]
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|4&ndash;1
+|1&ndash;1
+|-
+![[San Marcos de Arica|San Marcos]]
+|3&ndash;0
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|-
+![[Deportes Antofagasta|D. Antofagasta]]
+|3&ndash;1
+|1&ndash;1
+|4&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|}
+
+===Group 4===
+{|
+|
+{| class="wikitable" style="text-align: center;"
+|-
+!width=165 |Team
+!width=20 |{{Tooltip| Pld | Played}}
+!width=20 |{{Tooltip| W | Won}}
+!width=20 |{{Tooltip| D | Drawn}}
+!width=20 |{{Tooltip| L | Lost}}
+!width=20 |{{Tooltip| GF | Goals for}}
+!width=20 |{{Tooltip| GA | Goals against}}
+!width=20 |{{Tooltip| GD | Goal difference}}
+!width=20 |{{Tooltip| Pts | Points}}
+|- align=center bgcolor=CCFFCC
+|align=left|[[Unión Española]]
+|6||3||1||2||9||6||+3||'''10'''
+|- align=center bgcolor=CCFFCC
+|align=left|[[Unión San Felipe]] 
+|6||3||1||2||12||10||+2||'''10'''
+|- align=center 
+|align=left|[[Everton de Viña del Mar|Everton]]
+|6||3||0||3||9||11||-2||'''9'''
+|- align=center 
+|align=left|[[Unión La Calera]]
+|6||2||0||4||8||11||-3||'''6'''
+|}
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Unión Española|UESP]]!!width="50"|[[Unión La Calera|ULCA]]!!width="50"|[[Everton de Viña del Mar|EVER]]!!width="50"|[[Unión San Felipe|USFE]]
+|-
+![[Unión Española|U. Española]]
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|2&ndash;1
+|1&ndash;2
+|-
+![[Unión La Calera|U. La Calera]]
+|0&ndash;3
+|bgcolor="#CCCCCC"| 
+|4&ndash;1
+|1&ndash;2
+|-
+![[Everton de Viña del Mar|Everton]]
+|0&ndash;1
+|2&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|-
+![[Unión San Felipe|U. San Felipe]]
+|2&ndash;2
+|3&ndash;1
+|2&ndash;3
+|bgcolor="#CCCCCC"| 
+|}
+|}
+
+===Group 5===
+{|
+|
+{| class="wikitable" style="text-align: center;"
+|-
+!width=175 |Team
+!width=20 |{{Tooltip| Pld | Played}}
+!width=20 |{{Tooltip| W | Won}}
+!width=20 |{{Tooltip| D | Drawn}}
+!width=20 |{{Tooltip| L | Lost}}
+!width=20 |{{Tooltip| GF | Goals for}}
+!width=20 |{{Tooltip| GA | Goals against}}
+!width=20 |{{Tooltip| GD | Goal difference}}
+!width=20 |{{Tooltip| Pts | Points}}
+|- align=center bgcolor=CCFFCC
+|align=left|[[C.D. Universidad de Concepción|Universidad de Concepción]]
+|6||4||1||1||10||6||+4||'''13'''
+|- align=center bgcolor=CCFFCC
+|align=left|[[Club Deportivo Palestino|Palestino]] 
+|6||3||0||3||3||4||+2||'''9'''
+|- align=center 
+|align=left|[[Colo-Colo]]
+|6||3||0||3||7||8||-1||'''9'''
+|- align=center 
+|align=left|[[Rangers de Talca|Rangers]]
+|6||1||1||4||6||11||-5||'''4'''
+|}
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Club Deportivo Palestino|PALE]]!!width="50"|[[C.D. Universidad de Concepción|UCON]]!!width="50"|[[Rangers de Talca|RANG]]
+|-
+![[Colo-Colo]]
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|0&ndash;1
+|3&ndash;1
+|-
+![[Club Deportivo Palestino|Palestino]]
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|0&ndash;1
+|-
+![[C.D. Universidad de Concepción|U. de Concepción]]
+|3&ndash;0
+|0&ndash;3
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|-
+![[Rangers de Talca|Rangers]]
+|1&ndash;2
+|0&ndash;1
+|2&ndash;2
+|bgcolor="#CCCCCC"| 
+|}
+|}
+
+===Group 6===
+{|
+|
+{| class="wikitable" style="text-align: center;"
+|-
+!width=165 |Team
+!width=20 |{{Tooltip| Pld | Played}}
+!width=20 |{{Tooltip| W | Won}}
+!width=20 |{{Tooltip| D | Drawn}}
+!width=20 |{{Tooltip| L | Lost}}
+!width=20 |{{Tooltip| GF | Goals for}}
+!width=20 |{{Tooltip| GA | Goals against}}
+!width=20 |{{Tooltip| GD | Goal difference}}
+!width=20 |{{Tooltip| Pts | Points}}
+|- align=center bgcolor=CCFFCC
+|align=left|[[Lota Schwager]]
+|6||4||2||0||8||2||+6||'''14'''
+|- align=center bgcolor=CCFFCC
+|align=left|[[Deportes Temuco]] 
+|6||2||3||1||7||5||+2||'''9'''
+|- align=center 
+|align=left|[[Huachipato]]
+|6||2||2||2||8||9||-1||'''8'''
+|- align=center 
+|align=left|[[Deportes Concepción (Chile)|Deportes Concepción]]
+|6||0||1||5||8||15||-7||'''1'''
+|}
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Huachipato|HUAC]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]!!width="50"|[[Deportes Temuco|DTEM]]!!width="50"|[[Lota Schwager|LSCH]]
+|-
+![[Huachipato]]
+|bgcolor="#CCCCCC"| 
+|5&ndash;4
+|1&ndash;1
+|0&ndash;2
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|1&ndash;2
+|-
+![[Deportes Temuco|D. Temuco]]
+|1&ndash;0
+|3&ndash;1
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|-
+![[Lota Schwager]]
+|0&ndash;0
+|2&ndash;0
+|1&ndash;1
+|bgcolor="#CCCCCC"| 
+|}
+|}
+
+===Group 7===
+{|
+|
+{| class="wikitable" style="text-align: center;"
+|-
+!width=165 |Team
+!width=20 |{{Tooltip| Pld | Played}}
+!width=20 |{{Tooltip| W | Won}}
+!width=20 |{{Tooltip| D | Drawn}}
+!width=20 |{{Tooltip| L | Lost}}
+!width=20 |{{Tooltip| GF | Goals for}}
+!width=20 |{{Tooltip| GA | Goals against}}
+!width=20 |{{Tooltip| GD | Goal difference}}
+!width=20 |{{Tooltip| Pts | Points}}
+|- align=center bgcolor=CCFFCC
+|align=left|[[Santiago Wanderers]]
+|6||4||1||1||17||8||+9||'''13'''
+|- align=center bgcolor=CCFFCC
+|align=left|[[San Luis de Quillota|San Luis]] 
+|6||3||1||2||9||10||-1||'''10'''
+|- align=center 
+|align=left|[[O'Higgins F.C.|O'Higgins]]
+|6||3||0||3||9||11||-2||'''9'''
+|- align=center 
+|align=left|[[A.C. Barnechea|Barnechea]]
+|6||1||0||5||7||13||-6||'''3'''
+|}
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Santiago Wanderers|SWAN]]!!width="50"|[[O'Higgins F.C.|OHIG]]!!width="50"|[[A.C. Barnechea|BARN]]!!width="50"|[[San Luis de Quillota|SLUI]]
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|1&ndash;3
+|7&ndash;2
+|-
+![[O'Higgins F.C.|O'Higgins]]
+|1&ndash;4
+|bgcolor="#CCCCCC"| 
+|3&ndash;2
+|0&ndash;1
+|-
+![[A.C. Barnechea|Barnechea]]
+|1&ndash;2
+|1&ndash;3
+|bgcolor="#CCCCCC"| 
+|0&ndash;2
+|-
+![[San Luis de Quillota|San Luis]]
+|1&ndash;1
+|1&ndash;2
+|2&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|}
+
+===Group 8===
+{|
+|
+{| class="wikitable" style="text-align: center;"
+|-
+!width=165 |Team
+!width=20 |{{Tooltip| Pld | Played}}
+!width=20 |{{Tooltip| W | Won}}
+!width=20 |{{Tooltip| D | Drawn}}
+!width=20 |{{Tooltip| L | Lost}}
+!width=20 |{{Tooltip| GF | Goals for}}
+!width=20 |{{Tooltip| GA | Goals against}}
+!width=20 |{{Tooltip| GD | Goal difference}}
+!width=20 |{{Tooltip| Pts | Points}}
+|- align=center bgcolor=CCFFCC
+|align=left|[[Ñublense]]
+|6||4||1||1||11||9||+2||'''13'''
+|- align=center bgcolor=CCFFCC
+|align=left|[[Curicó Unido]] 
+|6||3||1||2||10||8||+2||'''10'''
+|- align=center 
+|align=left|[[Club Deportivo Universidad Católica|Universidad Católica]]
+|6||2||2||2||6||4||+2||'''8'''
+|- align=center 
+|align=left|[[Iberia Los Ángeles|Iberia]]
+|6||0||2||4||5||11||-6||'''2'''
+|}
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]!!width="50"|[[Ñublense|ÑUBL]]!!width="50"|[[Curicó Unido|CURI]]!!width="50"|[[Iberia Los Ángeles|IBER]]
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|2&ndash;0
+|1&ndash;1
+|-
+![[Ñublense]]
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|1&ndash;0
+|-
+![[Curicó Unido|Curicó U.]]
+|1&ndash;0
+|5&ndash;2
+|bgcolor="#CCCCCC"| 
+|1&ndash;1
+|-
+![[Iberia Los Ángeles|Iberia]]
+|0&ndash;2
+|2&ndash;4
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|}
+|}
+
+==Second round==
+{{TwoLegStart}}
+{{TwoLegResult|[[San Luis de Quillota|San Luis]]||3–3 (5-6[[Penalty shootout (association football)|p]])|'''[[Unión Española]]'''||3–0|0–3}}
+{{TwoLegResult|[[Cobresal]]||2–2 (4-5[[Penalty shootout (association football)|p]])|'''[[San Marcos de Arica]]'''||1–1|1–1}}
+{{TwoLegResult|'''[[Unión San Felipe]]'''||2–2 (6-5[[Penalty shootout (association football)|p]])|[[Santiago Wanderers]]||1–2|1–0}}
+{{TwoLegResult|[[Deportes Magallanes|Magallanes]]||3–4|'''[[C.D. Palestino|Palestino]]'''||2–0|1–4}}
+{{TwoLegResult|[[Lota Schwager]]||2–4|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''||0–0|2–4}}
+{{TwoLegResult|'''[[Deportes Temuco]]'''||3–3 (4-2[[Penalty shootout (association football)|p]])|[[Ñublense]]||2–0|1–3}}
+{{TwoLegResult|[[Coquimbo Unido]]||0–8|'''[[Deportes Antofagasta]]'''||0–3|0–5}}
+{{TwoLegResult|[[Curicó Unido]]||1–4|'''[[Audax Italiano]]'''||0–0|1–4}}
+|}
+
+==Quarterfinals==
+{{TwoLegStart}}
+{{TwoLegResult|[[Deportes Temuco]]||0–2|'''[[C.D. Universidad de Concepción|Universidad de Concepción]]'''||0–1|0–1}}
+{{TwoLegResult|[[San Marcos de Arica]]||2–2 (2-4[[Penalty shootout (association football)|p]])|'''[[Deportes Antofagasta]]'''||2–2|0–0}}
+{{TwoLegResult|[[Audax Italiano]]||2–3|'''[[C.D. Palestino|Palestino]]'''||2–2|0–1}}
+{{TwoLegResult|[[Unión San Felipe]]||1–1 (2-4[[Penalty shootout (association football)|p]])|'''[[Unión Española]]'''||0–0|1–1}}
+|}
+
+==Semifinals==
+===First leg===
+{{football box collapsible
+|bg=ffffff
+|date = 14 January 2015
+|time = 18:00
+|round =
+|team1 = [[Deportes Antofagasta]]
+|score = 1–1
+|report = http://anfp.cl/noticia/22927/deportes-antofagasta-y-palestino-dejan-la-llave-abierta-tras-igualar-en-mejillones
+|team2 = [[Club Deportivo Palestino|Palestino]]
+|goals1 = [[Cristián Álvarez (footballer, born 1980)|Álvarez]] {{goal|58}}
+|goals2 = {{goal|71}} [[Alejandro Contreras|Contreras]] 
+|stadium = [[:es:Estadio Municipal de Mejillones|Municipal de Mejillones]]
+|location = [[Mejillones]]
+|attendance = 990
+|referee = Jorge Osorio
+}}
+{{football box collapsible
+|bg=ffffff
+|date = 14 January 2015
+|time = 21:15
+|round = 
+|team1 = [[Unión Española]]
+|score = 2–1
+|report = http://anfp.cl/noticia/22929/union-espanola-supero-con-lo-justo-a-universidad-de-concepcion
+|team2 = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|goals1 = [[Juan Carlos Ferreyra|Ferreyra]] {{goal|5}}<br />[[Sergio López (footballer, born 1989)|López]] {{goal|65}}
+|goals2 = {{goal|79}} [[Diego Churín|Churín]] 
+|stadium = [[Estadio Santa Laura-Universidad SEK|Santa Laura]]
+|location = [[Independencia, Chile|Independencia]], [[Santiago]]
+|attendance = 1,873
+|referee = Claudio Puga
+}}
+
+===Second leg===
+{{football box collapsible
+|date = 21 January 2015
+|time = 17:00
+|round =
+|team1 = [[Club Deportivo Palestino|Palestino]]
+|score = 5–1
+|aggregatescore= 6–2
+|report = http://www.anfp.cl/noticia/23001/palestino-goleo-a-deportes-antofagasta-y-accede-a-la-final
+|team2 = [[Deportes Antofagasta]]
+|goals1 = [[Germán Lanaro|Lanaro]] {{goal|2}}, {{goal|74}}<br />[[Marcos Riquelme|M. Riquelme]] {{goal|18}}<br />[[Renato Ramos|Ramos]] {{goal|24}}, {{goal|78}}
+|goals2 = {{goal|29}} [[Rodrigo Riquelme (footballer, born 1984)|R. Riquelme]] 
+|stadium = [[Estadio Municipal de La Cisterna|Municipal]]
+|location = [[La Cisterna]], [[Santiago]]
+|attendance = 926
+|referee = Roberto Tobar
+}}
+{{football box collapsible
+|date = 21 January 2015
+|time = 20:00
+|round = 
+|team1 = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|score = 2–1
+|aggregatescore = 3–3
+|report = http://www.anfp.cl/noticia/23003/universidad-de-concepcion-es-finalista-tras-vencer-a-union-espanola-por-penales
+|team2 = [[Unión Española]]
+|goals1 = [[Pedro Muñoz (Chilean footballer)|Muñoz]] {{goal|64}}, {{goal|90+4}}
+|goals2 = {{goal|76}} [[Juan Carlos Ferreyra|Ferreyra]] 
+|stadium = [[Estadio CAP|CAP]]
+|location = [[Talcahuano]]
+|attendance = 2,096
+|referee = Jorge Osorio
+|penalties1 = [[Diego Churín|Churín]] {{pengoal}}<br />[[Diego Guastavino|Guastavino]] {{pengoal}}<br />[[José Huentelaf|Huentelaf]] {{penmiss}}<br />[[Pedro Muñoz (Chilean footballer)|Muñoz]] {{pengoal}}<br />[[Gabriel Vargas (footballer, born 1983)|Vargas]] {{pengoal}}
+|penaltyscore = 4–3
+|penalties2 = {{pengoal}} [[René Lima|Lima]]<br />{{pengoal}} [[Juan Carlos Ferreyra|Ferreyra]]<br />{{penmiss}} [[Carlos Salom|Salom]]<br />{{penmiss}} [[Gonzalo Abán|Abán]]<br />{{pengoal}} [[Diego Scotti|Scotti]]
+}}
+
+==Finals==
+{{Football box
+|date = 28 March 2015
+|time = 19:10
+|team1 = [[C.D. Universidad de Concepción|Universidad de Concepción]]
+|score = 3–2
+|aet = 
+|report = [http://www.anfp.cl/noticia/23587/universidad-de-concepcion-se-corona-por-segunda-vez-al-vencer-a-palestino Report]
+|team2 = [[Club Deportivo Palestino|Palestino]]
+|goals1 = [[Paulo Díaz|Díaz]] {{goal|4|o.g.}}<br />[[Gabriel Vargas (footballer, born 1983)|Vargas]] {{goal|10}}<br />[[Francisco Portillo (footballer, born 1984)|Portillo]] {{Sent off|0|39}}<br />[[Fernando Manríquez|Manríquez]] {{goal|80}}
+|goals2 = {{goal|81}} [[:es:Jorge Guajardo|Guajardo]]<br />{{goal|89}} [[Diego Cháves|Cháves]] 
+|stadium = [[Estadio Fiscal de Talca|Estadio Fiscal]], [[Talca]]
+|attendance = 3,360
+|referee = [[Enrique Osses]]
+|penalties1 =
+|penaltyscore =
+|penalties2 =
+}}
+
+{| class="wikitable" style="text-align: center; margin: 0 auto;"
+|-
+!Copa Chile<br />2014–15 Champion
+|-
+|'''[[C.D. Universidad de Concepción|U. de Concepción]]'''<br/>'''Second Title'''
+|}
+
+==Top goalscorers==
+{| class="wikitable"
+|-
+!width=28| Pos !! Player !! Club !! Goals
+|-
+|align=center | 1
+| {{flagicon|PAR}} [[Carlos González Espínola|Carlos González]] || [[Deportes Magallanes|Magallanes]] ||align=center| 8
+|-
+|align=center | 2
+| {{flagicon|CHI}} [[:es:Pedro Muñoz Zúñiga|Pedro Muñoz]] || [[C.D. Universidad de Concepción|Universidad de Concepción]] ||align=center| 7
+|-
+|align=center | 3
+| {{flagicon|CHI}} [[Ronnie Fernández]] || [[Santiago Wanderers]] ||align=center| 6
+|}
+
+==References==
+* [https://web.archive.org/web/20150121025519/http://www.anfp.cl/copachile Official site of the Copa Chile] {{in lang|es}}
+* {{cite web |title=Copa Chile 2014/2015 |website=[[Soccerway]] |url=https://int.soccerway.com/national/chile/copa-chile/2014/|archive-url=https://web.archive.org/web/20240523092443/https://int.soccerway.com/national/chile/copa-chile/2014/s9383/final-stages/|url-status=dead|archive-date=May 23, 2024}}
+
+{{Copa Chile}}
+{{2014 in South American football (CONMEBOL)}}
+{{2015 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2014-15 Copa Chile}}
+[[Category:2014–15 in Chilean football|Copa Chile]]
+[[Category:2014–15 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons]]

@@ -1,42 +1,77 @@
 club_id,name,first_season,last_season,n_rows
-a-c-barnechea,Barnechea,2012,2014,39
+11-de-septiembre,11 de Septiembre,2024,2024,1
+a-c-barnechea,Barnechea,2012,2024,65
+a-c-barnechea,Barnechea (2),2021,2022,3
+a-c-barnechea,Deportivo Lo Barnechea,2008,2008,2
+academia-quilpue,Academia Quilpué,2009,2009,2
+academia-samuel-reyes,Academia Samuel Reyes,2009,2009,4
+alas-portuarias,Alas Portuarias,2024,2024,1
+alianza-de-curico,Alianza de Curicó,1958,1958,1
+asotel,Asotel (Antofagasta),2009,2009,2
+audax-de-futrono,Audax de Futrono,2009,2009,2
+audax-italiano,"!width=""50""|AUDI",1992,1992,4
 audax-italiano,AUD,1984,1984,2
 audax-italiano,AUDI,1969,1970,4
 audax-italiano,Antofagasta,1997,1997,1
 audax-italiano,Audax,1933,2008,1639
 audax-italiano,Audax I.,1968,1970,48
-audax-italiano,Audax Italiano,1933,2026,776
+audax-italiano,Audax Italiano,1933,2026,860
 badminton-f-c,Badminton,1933,1949,117
 badminton-f-c,Bádminton,1933,1945,205
-badminton-f-c,Ferrobádminton,1950,1966,484
+badminton-f-c,Ferrobádminton,1950,1966,487
+balmaceda,Balmaceda (San Antonio),2009,2011,7
+barcelona,Barcelona,2024,2024,1
+barnechea-f-c,Barnechea,2012,2012,2
+barnechea-f-c,Deportivo Barnechea,2011,2011,4
+bories,Bories,2023,2023,2
+brujas-de-salamanca,Brujas de Salamanca,2023,2024,3
+brujas-de-salamanca,Brujas de Salamanca (4),2022,2022,1
+c-d-arturo-fernandez-vial,"!width=""50""|FVIA",1992,1992,4
 c-d-arturo-fernandez-vial,Arturo Fernández Vial,1983,1983,1
 c-d-arturo-fernandez-vial,F. Vial,1983,1992,250
 c-d-arturo-fernandez-vial,F.Vial,1991,1991,30
 c-d-arturo-fernandez-vial,FVI,1984,1984,2
 c-d-arturo-fernandez-vial,Fernandez Vial,2003,2003,2
-c-d-arturo-fernandez-vial,Fernández Vial,1984,2006,14
-c-d-aviacion,Aviación,1974,1980,246
+c-d-arturo-fernandez-vial,Fernández Vial,1983,2024,44
+c-d-arturo-fernandez-vial,Fernández Vial (2),2021,2022,2
+c-d-aviacion,Aviación,1974,1980,252
+c-d-colchagua,Colchagua,2018,2019,7
+c-d-colchagua,Colchagua (3),2021,2021,1
+c-d-f-a-arturo-fernandez-vial,Fernández Vial,2009,2012,3
+c-d-general-velasquez,General Velásquez,2009,2009,2
 c-d-regional-atacama,ATA,1984,1984,2
 c-d-regional-atacama,Atacama,1982,1996,186
-c-d-regional-atacama,Regional Atacama,1982,1996,16
+c-d-regional-atacama,Regional Atacama,1982,1996,26
+c-d-s-c-aguara,Aguará,2023,2023,2
+c-d-s-c-aguara,Aguará (5),2022,2022,1
+c-d-s-c-iberia,Iberia,1962,1962,1
 c-d-universidad-de-concepcion,U. Concepción,2003,2008,175
 c-d-universidad-de-concepcion,U. de Concepción,2010,2010,34
-c-d-universidad-de-concepcion,Universidad de Concepción,2003,2026,484
+c-d-universidad-de-concepcion,Universidad de Concepción,2003,2026,536
+c-d-universidad-de-concepcion,Universidad de Concepción (2),2021,2022,2
+cabildo-agc,Cabildo AGC,2008,2008,2
 carlos-walker-martinez-football-club,C. Walker,1934,1934,11
 carlos-walker-martinez-football-club,Carlos Walker,1934,1934,1
-club-de-deportes-green-cross,Green Cross,1933,1964,635
-club-deportivo-ferroviarios,Ferroviarios,1934,1934,12
+cd-colchagua,Colchagua,2023,2023,3
+cd-huachipato,Huachipato,1990,1990,1
+cd-trasandino,Trasandino,2023,2024,4
+cd-trasandino,Trasandino (3),2022,2022,2
+central-norte,Central Norte,2024,2024,1
+cf-rapa-nui,Selección Rapa Nui,2009,2009,1
+chimbarongo,Chimbarongo,2023,2023,3
+club-de-deportes-green-cross,Green Cross,1933,1964,638
+club-deportivo-ferroviarios,Ferroviarios,1934,1975,14
 club-deportivo-metropolitano,Metropolitano,1939,1939,11
 club-deportivo-palestino,CD Palestino,2005,2005,1
 club-deportivo-palestino,P. Montt,1997,1997,1
 club-deportivo-palestino,PAL,1984,1984,2
 club-deportivo-palestino,PALE,1969,1970,4
-club-deportivo-palestino,Palestino,1953,2026,2430
+club-deportivo-palestino,Palestino,1953,2026,2523
 club-deportivo-universidad-catolica,U. Católica,1939,2008,1943
 club-deportivo-universidad-catolica,UCA,1984,1984,2
 club-deportivo-universidad-catolica,UCAT,1969,1970,4
 club-deportivo-universidad-catolica,Univ. Católica,2010,2010,34
-club-deportivo-universidad-catolica,Universidad Católica,1939,2026,843
+club-deportivo-universidad-catolica,Universidad Católica,1939,2026,975
 club-deportivo-universidad-catolica,Universidad Católica *,2006,2006,1
 club-deportivo-universidad-catolica,Universidad Católica*,1991,1991,2
 club-universidad-de-chile,U. Chile,1990,2006,466
@@ -44,130 +79,305 @@ club-universidad-de-chile,U. de Chile,1938,2008,1585
 club-universidad-de-chile,UCH,1984,1984,2
 club-universidad-de-chile,UCHI,1969,1970,4
 club-universidad-de-chile,Univ. de Chile,2010,2010,34
-club-universidad-de-chile,Universidad de Chile,1938,2026,840
+club-universidad-de-chile,Universidad de Chile,1938,2026,977
 club-universidad-de-chile,Universidad de Chile*,1992,1992,2
 cobreloa,CLO,1984,1984,2
-cobreloa,Cobreloa,1977,2024,1415
+cobreloa,Cobreloa,1977,2026,1527
+cobreloa,Cobreloa (2),2021,2022,2
 cobresal,CSA,1984,1984,2
-cobresal,Cobresal,1982,2026,1234
-colchagua-cd,Deportes Colchagua,1994,1994,2
+cobresal,Cobresal,1982,2026,1286
+cobresal,Cobresal (1),2022,2022,1
+colchagua-cd,"!width=""50""|DCOL",1992,1992,2
+colchagua-cd,Colchagua,2012,2012,2
+colchagua-cd,Deportes Colchagua,1960,2011,15
+colchagua-cd,Deportivo San Fernando,1958,1958,1
+colo-colito,Colo-Colito (6),2022,2022,2
+colo-colo,"!width=""50""|COLO",1993,1993,4
 colo-colo,COL,1984,1984,2
 colo-colo,COLO,1969,1970,4
-colo-colo,Colo-Colo,1933,2026,2986
+colo-colo,Colo-Colo,1933,2026,3145
+colo-colo,Colo-Colo (1),2021,2021,1
+comunal-cabrero,Comunal Cabrero,2023,2024,5
+concon-national,Concón National,2023,2024,3
+condor-de-pichidegua,Cóndor de Pichidegua (6),2022,2022,1
+constitucion,Constitución,2023,2023,1
 coquimbo-unido,COQ,1984,1984,2
 coquimbo-unido,Coquimbo,1963,2006,724
-coquimbo-unido,Coquimbo U.,2004,2004,17
-coquimbo-unido,Coquimbo Unido,1963,2026,323
-curico-unido,Curicó Unido,2009,2023,243
+coquimbo-unido,Coquimbo U.,2004,2015,19
+coquimbo-unido,Coquimbo Unido,1961,2026,398
+coquimbo-unido,Coquimbo Unido (2),2021,2021,1
+corporacion-nunoa,Corporación Ñuñoa,2009,2009,4
+corporacion-penalolen,Corporación Peñalolén,2009,2011,6
+curico-unido,Curicó Unido,1975,2026,292
+dante,Dante (Nueva Imperial),2011,2011,2
+dante-de-nueva-imperial,Dante de Nueva Imperial (6),2022,2022,1
+defensor-casablanca,Defensor Casablanca,2011,2011,2
 deportes-antofagasta,ANT,1984,1984,2
 deportes-antofagasta,ANTP,1969,1970,4
 deportes-antofagasta,Antofagasta,1971,2014,680
 deportes-antofagasta,Antofagasta P.,1969,1970,68
 deportes-antofagasta,Antofagasta Portuario,1969,1973,7
-deportes-antofagasta,Deportes Antofagasta,1981,2022,353
+deportes-antofagasta,Deportes Antofagasta,1975,2026,423
 deportes-antofagasta,Regional Antofagasta,1974,1977,4
-deportes-concepcion,Concepción,1970,2008,984
+deportes-cerro-navia,Deportes Cerro Navia,2009,2011,6
+deportes-colina,Deportes Colina,2019,2023,6
+deportes-colina,Deportes Colina (3),2021,2021,1
+deportes-concepcion,"!width=""50""|DCON",1993,1993,4
+deportes-concepcion,Concepción,1970,2012,986
 deportes-concepcion,D. Concepción,1968,1970,88
 deportes-concepcion,DCON,1969,1970,4
-deportes-concepcion,Deportes Concepción,1968,2026,148
+deportes-concepcion,Deportes Concepción,1968,2026,195
+deportes-concepcion,Deportes Concepción (3),2021,2022,3
 deportes-concepcion,U. Concepción,2008,2008,1
-deportes-copiapo,Deportes Copiapó,2003,2024,67
-deportes-iberia,Iberia,1946,1954,252
-deportes-iquique,Deportes Iquique,1980,2025,325
+deportes-copiapo,Copiapó,2012,2012,2
+deportes-copiapo,Deportes Copiapó,2003,2024,94
+deportes-copiapo,Deportes Copiapó (2),2021,2022,2
+deportes-iberia,Iberia,1946,2023,268
+deportes-iberia,Iberia (3),2021,2022,3
+deportes-iquique,"!width=""50""|DIQU",1994,1994,2
+deportes-iquique,Deportes Iquique,1980,2026,381
+deportes-iquique,Deportes Iquique (2),2021,2022,2
 deportes-iquique,IQU,1984,1984,2
 deportes-iquique,Iquique,1980,2014,566
-deportes-iquique,Municipal Iquique,2009,2010,40
+deportes-iquique,Municipal Iquique,2008,2010,50
+deportes-la-serena,"!width=""50""|DLSE",1994,1994,4
 deportes-la-serena,D. La Serena,1968,2010,144
 deportes-la-serena,DLSE,1969,1970,4
-deportes-la-serena,Deportes La Serena,1958,2026,324
+deportes-la-serena,Deportes La Serena,1958,2026,390
 deportes-la-serena,LSE,1984,1984,2
 deportes-la-serena,La Serena,1958,2012,1093
-deportes-limache,Deportes Limache,2025,2026,62
+deportes-limache,Deportes Limache,2018,2026,75
+deportes-limache,Deportes Limache (3),2021,2022,3
+deportes-linares,Deportes Linares,1975,2024,10
+deportes-linares,Linares,2012,2012,2
+deportes-magallanes,"!width=""50""|MAGA",1992,1993,6
 deportes-magallanes,MAG,1984,1984,2
 deportes-magallanes,MAGA,1969,1970,4
-deportes-magallanes,Magallanes,1933,2023,1410
-deportes-melipilla,Deportes Melipilla,1992,2021,92
-deportes-melipilla,Melipilla,1993,2008,109
+deportes-magallanes,Magallanes,1933,2025,1484
+deportes-magallanes,Magallanes (2),2021,2022,3
+deportes-melipilla,Deportes Melipilla,1992,2024,113
+deportes-melipilla,Deportes Melipilla (2),2022,2022,1
+deportes-melipilla,Melipilla,1993,2012,111
 deportes-naval,Deportes Talcahuano,2003,2003,1
-deportes-ovalle,Deportes Ovalle,1976,2003,6
+deportes-naval,Naval,2008,2012,7
+deportes-ovalle,"!width=""50""|DOVA",1994,1994,4
+deportes-ovalle,Deportes Ovalle,1975,2011,31
 deportes-ovalle,Ovalle,1976,1977,68
-deportes-puerto-montt,Deportes Puerto Montt,1991,2008,82
+deportes-paniahue,Deportes Paniahue (Santa Cruz),2011,2011,2
+deportes-puerto-montt,"!width=""50""|DPMO",1992,1992,2
+deportes-puerto-montt,Deportes Puerto Montt,1991,2026,129
+deportes-puerto-montt,Deportes Puerto Montt (2),2021,2022,2
 deportes-puerto-montt,Osorno,1997,1997,2
 deportes-puerto-montt,P. Montt,1997,2001,160
 deportes-puerto-montt,Palestino,1997,1997,1
-deportes-puerto-montt,Puerto Montt,2003,2008,140
-deportes-temuco,Deportes Temuco,1988,2018,127
+deportes-puerto-montt,Puerto Montt,2003,2012,142
+deportes-quilicura,Deportes Quilicura,2009,2012,10
+deportes-quillon,Deportes Quillón,2023,2024,3
+deportes-quillon,Deportes Quillón (4),2022,2022,1
+deportes-recoleta,Deportes Recoleta,2018,2024,5
+deportes-recoleta,Deportes Recoleta (2),2022,2022,1
+deportes-recoleta,Deportes Recoleta (3),2021,2021,1
+deportes-rengo,Deportes Rengo,2019,2024,4
+deportes-rengo,Deportes Rengo (4),2022,2022,1
+deportes-santa-cruz,Deportes Santa Cruz,2008,2026,27
+deportes-santa-cruz,Deportes Santa Cruz (2),2021,2022,2
+deportes-temuco,"!width=""50""|DTEM",1992,1992,2
+deportes-temuco,Deportes Temuco,1988,2025,180
+deportes-temuco,Deportes Temuco (2),2021,2022,2
 deportes-temuco,GCRT,1969,1970,4
 deportes-temuco,GCT,1984,1984,2
 deportes-temuco,Green Cross T.,1965,1984,624
-deportes-temuco,Green Cross Temuco,1965,1984,29
-deportes-temuco,Temuco,1992,2005,343
-deportes-valdivia,Deportes Valdivia,1988,1989,2
-deportes-valdivia,Valdivia,1988,1989,60
+deportes-temuco,Green Cross Temuco,1965,1984,39
+deportes-temuco,Temuco,1992,2012,345
+deportes-tocopilla,Deportes Tocopilla,2008,2008,4
+deportes-valdivia,Deportes Valdivia,1988,2023,28
+deportes-valdivia,Deportes Valdivia (3),2021,2022,2
+deportes-valdivia,Valdivia,1988,2012,62
+deportes-vallenar,Deportes Vallenar,2018,2019,5
 deportivo-aleman,D. Alemán,1934,1934,11
 deportivo-aleman,Deportivo Alemán,1934,1934,1
+deportivo-lo-barnechea,Deportivo Lo Barnechea,2009,2009,3
+deportivo-municipal,Deportivo Municipal,1962,1962,1
+deportivo-municipal,Deportivo Municipal*,1962,1962,1
+deportivo-ormazabal,Deportivo Ormazábal,2008,2008,4
+deportivo-thomas-bata,Thomas Bata,1959,1959,1
+electrico-refineria,Eléctrico Refinería,2023,2023,1
+enfoque-de-rancagua,Enfoque de Rancagua,2009,2012,8
+equipo-penalolen,Equipo Peñalolén,2009,2009,1
+estrella-del-mar,Estrella del Mar (Lota),2011,2011,2
+everton-de-vina-del-mar,"!width=""50""|EVER",1994,1994,4
 everton-de-vina-del-mar,EVE,1984,1984,2
 everton-de-vina-del-mar,EVER,1969,1970,4
-everton-de-vina-del-mar,Everton,1944,2026,2290
+everton-de-vina-del-mar,Everton,1944,2026,2377
+everton-de-vina-del-mar,Everton (1),2021,2021,1
+favorita,Favorita (Lontué),2011,2011,2
+ferroviario-comercial,Ferroviario Comercial,2023,2023,2
+ferroviarios-de-chile,Ferroviarios,2008,2009,4
+general-velasquez,General Velásquez,2018,2024,9
+general-velasquez,General Velásquez (3),2021,2022,3
+gol-y-gol,Gol y Gol,2023,2023,2
+huachipato-fc,"!width=""50""|HUAC",1993,1993,2
 huachipato-fc,HUA,1984,1984,2
 huachipato-fc,HUAC,1969,1970,4
-huachipato-fc,Huachipato,1967,2026,1863
+huachipato-fc,Huachipato,1967,2026,1956
 huachipato-fc,La Serena,2006,2006,1
+iberia-los-angeles,Iberia,2009,2012,8
+imperial-unido,Imperial Unido,2024,2024,3
 independiente-de-cauquenes,Independiente,1979,1979,1
+independiente-de-cauquenes,Independiente (Cauquenes),2018,2019,5
+independiente-de-cauquenes,Independiente de Cauquenes,1975,2022,4
+independiente-de-cauquenes,Independiente de Cauquenes (3),2021,2022,3
+jose-miguel-carrera,José Miguel Carrera (Purranque),2011,2011,2
+juan-fernandez-islands,Juan Fernández Islands,2024,2024,1
+juan-lyon,Juan Lyon (Pichidegua),2009,2009,2
+juvenil-seminario,Juvenil Seminario,2024,2024,1
+juventud-hospital,Juventud Hospital (Chañaral),2011,2011,2
+juventud-padre-hurtado,Juventud Padre Hurtado,2009,2009,2
+juventud-puente-alto,Juventud Puente Alto,2009,2009,2
+juventud-unida,Juventud Unida,2023,2023,1
+la-higuera,La Higuera,2023,2023,1
+la-higuera,La Higuera (6),2022,2022,2
+la-obra,La Obra (6),2022,2022,1
+lautaro-de-buin,Lautaro de Buin,2009,2024,11
+lautaro-de-buin,Lautaro de Buin (3),2021,2022,3
+liga-universitaria,Liga Universitaria,2023,2023,1
+linares-unido,Linares Unido,2008,2011,10
+linares-unido,Lister Rossel,1962,1962,1
+lord-cochrane,Lord Cochrane (Aysén),2009,2009,2
+lord-cochrane,Lord Cochrane (Concepción),2009,2009,3
 lota-schwager,LOTS,1970,1970,2
 lota-schwager,Lota S.,1970,1987,410
-lota-schwager,Lota Schwager,1970,2007,61
-malleco-unido,Malleco Unido,1977,1977,1
+lota-schwager,Lota Schwager,1970,2014,85
+luchador,Luchador (Lican Ray),2009,2009,3
+luis-cruz-martinez-de-curico,Luis Cruz Martínez,1962,1962,5
+malleco-unido,Malleco Unido,1975,2018,9
+marcos-trincado,Marcos Trincado,2024,2024,1
 morning-star-sport-club,Morning S.,1933,1934,18
 morning-star-sport-club,Morning Star,1933,1934,2
+municipal-la-pintana,Municipal La Pintana,2009,2011,11
+municipal-mejillones,Municipal Mejillones,2008,2024,9
+municipal-pozo-almonte,Municipal Pozo Almonte,2011,2011,2
+municipal-puente-alto,Municipal Puente Alto,2023,2024,3
+municipal-santiago,Municipal Santiago,2018,2018,2
 naval-de-talcahuano,NAV,1984,1984,2
-naval-de-talcahuano,Naval,1972,1990,584
-nublense,Ñublense,1977,2026,611
-o-higgins-f-c,O'Higgins,1955,2026,2133
+naval-de-talcahuano,Naval,1972,1990,603
+naval-de-talcahuano,Naval*,1983,1983,2
+norte-unido,Norte Unido,2024,2024,1
+nublense,"!width=""50""|ÑUBL",1993,1993,2
+nublense,Ñublense,1960,2026,679
+o-higgins-f-c,"!width=""50""|OHIG",1992,1992,4
+o-higgins-f-c,O'Higgins,1955,2026,2224
 o-higgins-f-c,OHI,1984,1984,2
 o-higgins-f-c,OHIG,1969,1970,4
+ojanco,Ojanco,2023,2023,1
+pilmahue,Pilmahue,2019,2019,1
+poblacion-nogales,Población Nogales,2023,2023,1
+prat-de-punta-arenas,Prat de Punta Arenas,2009,2009,3
+presidente-ibanez,Presidente Ibáñez,2024,2024,1
+provincial-agc,Provincial AGC,2009,2009,2
+provincial-osorno,"!width=""50""|POSO",1993,1993,4
 provincial-osorno,Osorno,1991,2008,277
-provincial-osorno,Provincial Osorno,1991,2008,27
+provincial-osorno,Provincial Osorno,1991,2024,46
+provincial-ovalle,Provincial Ovalle,2018,2024,8
+provincial-ovalle,Provincial Ovalle (4),2022,2022,2
+provincial-ranco,Provincial Ranco,2023,2023,2
+provincial-ranco,Provincial Ranco (4),2022,2022,2
+provincial-talagante,Provincial Talagante,2008,2012,15
+pudahuel-barrancas,Pudahuel Barrancas,2009,2011,6
+quesos-kumey,Quesos Kümey (Río Negro),2011,2011,2
+quintero-unido,Quintero Unido,2023,2023,3
+quintero-unido,Quintero Unido (4),2022,2022,1
+rancagua-sur,Rancagua Sur,2023,2023,2
 rangers-de-talca,RAN,1984,1984,2
 rangers-de-talca,RANG,1969,1970,4
-rangers-de-talca,Rangers,1953,2013,1596
+rangers-de-talca,Rangers,1953,2024,1650
+rangers-de-talca,Rangers (2),2021,2022,2
+real-juventud-san-joaquin,Real San Joaquín,2023,2024,4
+real-juventud-san-joaquin,Real San Joaquín (3),2022,2022,2
+real-leon,Real León,2009,2009,2
+rodelindo-roman,Rodelindo Román (3),2021,2022,3
+san-antonio-unido,San Antonio Unido,1962,2024,23
+san-antonio-unido,San Antonio Unido (3),2021,2022,3
+san-antonio-unido,San Antonio Unido (Temuco),2023,2024,2
+san-bernardo-central,San Bernardo Central,1958,1962,3
+san-bernardo-unido,San Bernardo Unido (6),2022,2022,2
 san-luis-de-quillota,SLU,1984,1984,2
-san-luis-de-quillota,San Luis,1956,2018,653
-san-luis-de-quillota,San Luis de Quillota,2015,2015,3
+san-luis-de-quillota,San Luis,1956,2025,695
+san-luis-de-quillota,San Luis (2),2021,2022,2
+san-luis-de-quillota,San Luis de Quillota,2015,2017,9
 san-marcos-de-arica,ARI,1984,1984,2
 san-marcos-de-arica,Arica,1982,1985,134
-san-marcos-de-arica,Deportes Arica,1979,2003,13
+san-marcos-de-arica,Deportes Arica,1979,2003,17
 san-marcos-de-arica,San Marcos,2013,2014,57
-san-marcos-de-arica,San Marcos de Arica,2009,2017,39
+san-marcos-de-arica,San Marcos de Arica,2008,2024,73
+san-marcos-de-arica,San Marcos de Arica (2),2021,2021,1
+san-marcos-de-arica,San Marcos de Arica (3),2022,2022,1
+santiago-city,Santiago City,2023,2024,4
 santiago-morning,S. Morning,1936,2010,1224
 santiago-morning,SMOR,1969,1969,2
 santiago-morning,Santiago,1934,1935,23
-santiago-morning,Santiago Morning,1936,2011,152
+santiago-morning,Santiago Morning,1936,2024,198
+santiago-morning,Santiago Morning (2),2021,2022,2
 santiago-national-f-c,S. National,1933,1948,193
 santiago-national-f-c,S. National J.,1940,1941,36
 santiago-national-f-c,Santiago National,1933,1948,14
 santiago-national-f-c,Santiago National Juventus,1940,1941,2
+santiago-wanderers,"!width=""50""|SWAN",1994,1994,2
 santiago-wanderers,S. Wanderers,1937,2010,1574
 santiago-wanderers,SWA,1984,1984,2
 santiago-wanderers,SWAN,1969,1970,4
-santiago-wanderers,Santiago Wanderers,1937,2021,474
+santiago-wanderers,Santiago Wanderers,1937,2025,556
+santiago-wanderers,Santiago Wanderers (2),2022,2022,1
 santiago-wanderers,U. Católica,2005,2005,1
-soinca-bata,Soinca Bata,1991,1991,3
+seleccion-coyhaique,Selección Coyhaique,2008,2008,3
+seleccion-osorno,Selección Osorno,1961,1961,1
+seleccion-puerto-aysen,Selección Puerto Aysén,2008,2008,2
+seleccion-punta-arenas,Selección Punta Arenas,2008,2008,2
+seleccion-san-pedro-de-atacama,Selección San Pedro de Atacama,2011,2011,2
+seleccion-schwager,Selección Schwager,1961,1961,2
+soinca-bata,Soinca Bata,1991,1991,5
+teniente-merino,Teniente Merino,2023,2023,2
+tomas-greig,Tomás Greig,2018,2018,2
+trasandino,Trasandino (Socoroma),2023,2023,1
 trasandino-de-los-andes,TRA,1984,1984,2
-trasandino-de-los-andes,Trasandino,1976,1984,70
+trasandino-de-los-andes,Trasandino,1959,2019,93
+trasandino-de-socoroma,Trasandino de Socoroma (Arica),2009,2009,4
+tricolor-municipal,Tricolor Municipal (5),2022,2022,1
+union-bellavista,Unión Bellavista,2008,2023,4
+union-bellavista,Unión Bellavista (6),2022,2022,1
+union-companias,Unión Compañías,2023,2023,1
+union-companias,Unión Compañías (4),2022,2022,1
+union-espanola,"!width=""50""|UESP",1992,1994,10
 union-espanola,U. Española,1933,2010,2067
 union-espanola,U.D. Española,1934,1934,11
 union-espanola,UES,1984,1984,2
 union-espanola,UESP,1969,1970,4
 union-espanola,Unión Deportiva Española,1934,1934,1
-union-espanola,Unión Española,1933,2025,784
+union-espanola,Unión Española,1933,2025,903
+union-espanola,Unión Española (1),2022,2022,1
 union-espanola,Unión Española *,2006,2006,1
-union-espanola,Unión Española*,1993,1993,2
+union-espanola,Unión Española*,1983,1993,4
+union-glorias-navales,Unión Glorias Navales,2024,2024,1
+union-iquique,Unión Iquique,2023,2023,1
+union-la-calera,"!width=""50""|ULCA",1994,1994,2
 union-la-calera,La Calera,1962,1985,378
 union-la-calera,U. La Calera,1968,1970,109
 union-la-calera,ULCA,1969,1970,4
-union-la-calera,Unión La Calera,1962,2026,516
+union-la-calera,Union La Calera,2008,2008,1
+union-la-calera,Unión La Calera,1958,2026,563
+union-quilpue,Unión Quilpué,2008,2009,5
+union-san-felipe,"!width=""50""|USFE",1994,1994,2
 union-san-felipe,SFE,1984,1984,2
 union-san-felipe,San Felipe,1962,2005,668
 union-san-felipe,U. San Felipe,1968,2010,72
-union-san-felipe,Unión San Felipe,1962,2012,126
+union-san-felipe,Unión San Felipe,1958,2024,171
+union-san-felipe,Unión San Felipe (2),2021,2022,2
+union-san-felipe,Unión San Felipe*,2008,2008,1
+union-santa-cruz,"!width=""50""|USCR",1993,1993,2
+union-santa-maria,Unión Santa María,2011,2011,2
+union-temuco,Unión Temuco,2008,2012,17
+union-wanderers,Unión Wanderers (Valdivia),2011,2011,2
+universidad-iberoamericana,Universidad Iberoamericana,2009,2009,4
+universidad-tecnica,Universidad Técnica,1962,1962,2
+valparaiso-ferroviario,Valparaíso Ferroviario,1962,1962,1
+vicente-perez,Vicente Pérez,2024,2024,1

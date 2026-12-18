@@ -1,0 +1,344 @@
+{{ infobox football tournament season
+| title = [[Copa Chile|Copa Apertura]]
+| year = 2000
+| other_title =
+| image =
+| imagesize =
+| caption =
+| country = Chile
+| num_teams = 16
+| champions = [[C.F. Universidad de Chile|Universidad de Chile]]
+| runner-up = [[Santiago Morning]]
+| matches =
+| goals =
+| top goal scorer = [[Fernando Martel]] (7 goals)
+| player =
+| prevseason = [[1998 Copa Apertura|1998]]
+| nextseason = [[2008–09 Copa Chile|2008–09]]
+}}
+
+The '''2000 Copa Apertura''' was the 28th edition of the [[Copa Chile|Chilean Cup]] tournament. The competition started on February 19, 2000 and concluded on May 11, 2000. Only [[Primera División de Chile|first level]] teams took part in the tournament. [[C.F. Universidad de Chile|Universidad de Chile]] won the competition for their third time, beating [[Santiago Morning]] 2–1 in the final.
+
+==Calendar==
+{| class="wikitable" style="text-align: center"
+! Round !! Date
+|-
+| Group Round|| 11 February 2000<br />2 April 2000
+|-
+| Semi-finals || 3-4 May 2000
+|-
+| Finals || 11-16 May 2000
+|}
+
+
+==Group Round==
+{| class="wikitable"
+|-
+!Key to colours in group tables
+|- bgcolor=#ccffcc
+|Teams that progressed to the Semifinals
+|}
+
+===Group 1===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[C.F. Universidad de Chile|UCHI]]!!width="50"|[[Unión Española|UESP]]!!width="50"|[[C.D. O'Higgins|OHIG]]!!width="50"|[[Deportes Concepción (Chile)|DCON]]
+|-
+![[C.F. Universidad de Chile|U. de Chile]]
+|bgcolor="#CCCCCC"| 
+|3&ndash;1
+|4&ndash;0
+|0&ndash;0
+|-
+![[Unión Española|U. Española]]
+|2&ndash;2
+|bgcolor="#CCCCCC"| 
+|5&ndash;2
+|6&ndash;1
+|-
+![[C.D. O'Higgins|O'Higgins]]
+|0&ndash;4
+|2&ndash;3
+|bgcolor="#CCCCCC"| 
+|0&ndash;0
+|-
+![[Deportes Concepción (Chile)|D. Concepción]]
+|0&ndash;2
+|2&ndash;2
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[C.F. Universidad de Chile|Universidad de Chile]]
+| 14
+|- 
+! 2
+|style="text-align: left;"| [[Unión Española]]
+| 11
+|-
+! 3
+|style="text-align: left;"| [[Deportes Concepción (Chile)|Deportes Concepción]]
+| 6
+|-
+! 4
+|style="text-align: left;"| [[C.D. O'Higgins|O'Higgins]]
+| 1
+|}
+|}
+
+===Group 2===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Audax Italiano|AUDI]]!!width="50"|[[Santiago Wanderers|SWAN]]!!width="50"|[[Santiago Morning|SMOR]]!!width="50"|[[Club Deportivo Universidad Católica|UCAT]]
+|-
+![[Audax Italiano|Audax I.]]
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|2&ndash;2
+|2&ndash;3
+|-
+![[Santiago Wanderers|S. Wanderers]]
+|0&ndash;3
+|bgcolor="#CCCCCC"| 
+|0&ndash;1
+|0&ndash;0
+|-
+![[Santiago Morning|S. Morning]]
+|2&ndash;1
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|3&ndash;0
+|-
+![[Club Deportivo Universidad Católica|U. Católica]]
+|1&ndash;1
+|2&ndash;0
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+|Team
+|Points
+|- bgcolor="#ccffcc"
+! 1
+|style="text-align: left;"| [[Santiago Morning]]
+| 13
+|- 
+! 2
+|style="text-align: left;"| [[Club Deportivo Universidad Católica|Universidad Católica]]
+| 11
+|-
+! 3
+|style="text-align: left;"| [[Audax Italiano]]
+| 8
+|-
+! 4
+|style="text-align: left;"| [[Santiago Wanderers]]
+| 1
+|}
+|}
+
+===Group 3===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Colo-Colo|COLO]]!!width="50"|[[Deportes Puerto Montt|DPMO]]!!width="50"|[[Provincial Osorno|POSO]]!!width="50"|[[C.D. Huachipato|HUAC]]
+|-
+![[Colo-Colo]]
+|bgcolor="#CCCCCC"| 
+|5&ndash;2
+|4&ndash;0
+|2&ndash;1
+|-
+![[Deportes Puerto Montt|D. Puerto Montt]]
+|1&ndash;2
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|1&ndash;1
+|-
+![[Provincial Osorno|P. Osorno]]
+|1&ndash;3
+|6&ndash;1
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|-
+![[C.D. Huachipato|Huachipato]]
+|0&ndash;0
+|5&ndash;0
+|5&ndash;3
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+!width=140 |Team
+|Points
+|-bgcolor="#ccffcc" 
+! 1
+|style="text-align: left;"| [[Colo-Colo]]
+| 16
+|- 
+! 2
+|style="text-align: left;"| [[C.D. Huachipato|Huachipato]]
+| 8
+|-
+! 3
+|style="text-align: left;"| [[Provincial Osorno]]
+| 6
+|-
+! 4
+|style="text-align: left;"| {{nowrap|[[Deportes Puerto Montt]]}}
+| 4
+|}
+|}
+
+===Group 4===
+{|
+|
+{| class="wikitable" style="text-align:center"
+|-
+!width="125"|&nbsp;!!width="50"|[[Cobreloa|CLOA]]!!width="50"|[[Coquimbo Unido|COQU]]!!width="50"|[[C.D. Palestino|PALE]]!!width="50"|[[Everton de Viña del Mar|EVER]]
+|-
+![[Cobreloa]]
+|bgcolor="#CCCCCC"| 
+|2&ndash;0
+|3&ndash;0
+|1&ndash;2
+|-
+![[Coquimbo Unido|Coquimbo U.]]
+|0&ndash;1
+|bgcolor="#CCCCCC"| 
+|1&ndash;0
+|0&ndash;1
+|-
+![[C.D. Palestino|Palestino]]
+|2&ndash;2
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|2&ndash;1
+|-
+![[Everton de Viña del Mar|Everton]]
+|0&ndash;2
+|1&ndash;2
+|1&ndash;0
+|bgcolor="#CCCCCC"| 
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+|Rank
+!width=135 |Team
+|Points
+|-bgcolor="#ccffcc" 
+! 1
+|style="text-align: left;"| [[Cobreloa]]
+| 13
+|- 
+! 2
+|style="text-align: left;"| [[Everton de Viña del Mar|Everton]]
+| 9
+|-
+! 3
+|style="text-align: left;"| [[C.D. Palestino|Palestino]]
+| 7
+|-
+! 4
+|style="text-align: left;"| [[Coquimbo Unido]]
+| 6
+|}
+|}
+
+==Semifinals==
+{{footballbox
+|date=May 3, 2000
+|team1=[[Club Universidad de Chile|Universidad de Chile]]
+|score= 3 &ndash; 1
+|report=
+|team2=[[Colo-Colo]]
+|goals1= [[Felipe Flores (footballer, born 1977)|Flores]] {{goal|29|o.g.}}<br />[[Pedro González Vera|P. González]] {{goal|79}}<br />[[Rodrigo Barrera|Barrera]] {{goal|88}}
+|goals2= {{goal|37}} [[José Luis Sierra (footballer, born 1968)|Sierra]] 
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=15,000
+|referee=[[Mario Sanchez Yanten|M. Sánchez]]}}
+----
+{{footballbox
+|date=May 4, 2000
+|team1=[[Santiago Morning]]
+|score= 4 &ndash; 0
+|report=
+|team2=[[Cobreloa]]
+|goals1= Carreño {{goal|55}}<br />Ibarra {{goal|65}}<br />[[Fernando Martel|Martel]] {{goal|67}}<br />[[Francisco Arrué|Arrué]] {{goal|75}}
+|goals2= 
+|stadium=[[Estadio Santa Laura]], [[Santiago, Chile|Santiago]]
+|attendance=5,000
+|referee=M. Peña}}
+
+==Third-place match==
+{{footballbox
+|date=May 16, 2000
+|team1=[[Colo-Colo]]
+|score= 0 &ndash; 0 ([[Extra time|a.e.t.]]) |
+|report=
+|team2=[[Cobreloa]]
+|goals1=
+|goals2= 
+|stadium=[[Estadio Sausalito]], [[Viña del Mar]]
+|attendance=700
+|referee=C. Lemus
+|penalties1 = [[Luis Guajardo|Guajardo]] {{penmiss}}<br />[[Álvaro Sarabia|Sarabia]] {{pengoal}}<br />[[Alonso Zúñiga|Zúñiga]] {{penmiss}}<br />[[Felipe Flores (footballer, born 1977)|Flores]] {{pengoal}}
+|penaltyscore = 2 – 4
+|penalties2 = {{pengoal}} [[Fernando Cornejo (footballer, born 1969)|Cornejo]]<br /> {{pengoal}} [[Mauricio Donoso|Donoso]]<br />{{pengoal}} [[César Díaz (Chilean footballer)|C. Díaz]]<br />{{pengoal}} [[:es:Marcelo Miranda Díaz|Miranda]]
+}}
+
+==Final==
+
+{{main|2000 Copa Apertura Final}}
+
+{{footballbox
+|date=May 11, 2000
+|team1=[[Club Universidad de Chile|Universidad de Chile]]
+|score= 2 &ndash; 1 ([[Extra time|a.e.t.]]) |
+|report=
+|team2=[[Santiago Morning]]
+|goals1=[[Clarence Acuña|Acuña]] {{goal|7}}, {{golden goal|118}}
+|goals2={{goal|54}} [[Fernando Martel|Martel]] 
+|stadium=[[Estadio Nacional de Chile|Estadio Nacional]], [[Santiago, Chile|Santiago]]
+|attendance=13,529
+|referee=C. Robles}}
+
+
+{| class="wikitable" style="text-align: center; margin: 0 auto;"
+|-
+!Copa Chile<br />2000 Champion
+|-
+|[[File:UdeChileLogo.png|70px|Universidad de Chile]]<br>'''[[C.F. Universidad de Chile|U. de Chile]]'''<br/>'''Third Title'''
+|}
+
+==Top goalscorer==
+*[[Fernando Martel]] ([[Santiago Morning]]) 7 goals
+
+==See also==
+* [[2000 Primera División of Chile|2000 Campeonato Nacional]]
+
+==References==
+*[https://www.rsssf.org/tablesc/chile00.html RSSSF]
+
+{{Copa Chile}}
+[[Category:2000 in Chilean football|Copa Chile]]
+[[Category:2000 in domestic association football cups|Chile]]
+[[Category:Copa Chile seasons|2000]]

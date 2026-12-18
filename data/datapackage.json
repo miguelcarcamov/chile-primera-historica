@@ -235,6 +235,35 @@
    }
   },
   {
+   "name": "players",
+   "path": "players.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Goleadores. La identidad sale del artículo de Wikipedia al que enlaza la ficha del partido; sin enlace no hay identidad.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "type": "string",
+      "description": "Slug del título del artículo (sin la desambiguación entre paréntesis)"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Nombre completo según el título del artículo"
+     },
+     {
+      "name": "n_goals",
+      "type": "integer",
+      "description": "Goles con identidad en la base (penales incluidos, autogoles no)"
+     }
+    ],
+    "primaryKey": [
+     "player_id"
+    ]
+   }
+  },
+  {
    "name": "club_eras",
    "path": "club_eras.csv",
    "format": "csv",
@@ -607,6 +636,11 @@
       "name": "own_goal",
       "type": "integer",
       "description": "1 si fue autogol"
+     },
+     {
+      "name": "player_id",
+      "type": "string",
+      "description": "FK players: identidad según el artículo de Wikipedia enlazado; vacío si la ficha no enlaza al jugador"
      }
     ],
     "primaryKey": [
@@ -626,6 +660,13 @@
       "reference": {
        "resource": "clubs",
        "fields": "club_id"
+      }
+     },
+     {
+      "fields": "player_id",
+      "reference": {
+       "resource": "players",
+       "fields": "player_id"
       }
      }
     ]

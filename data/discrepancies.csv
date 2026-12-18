@@ -14,7 +14,7 @@ match_id,en_score,kind,es_home_club_id,es_away_club_id,es_score,es_date,table_su
 1997-0234,0-2,score,union-espanola,club-universidad-de-chile,1-2,1997-09-27,es,es,,,es-anexo-torneo-clausura-1997-resultados-de-la-fase-regular
 2002-0014,1-3,score,cobreloa,club-deportivo-palestino,3-1,2002-02-16,en,en,en,rsssf+cfdb: 1-3 (CFDB: 2002-02-16),es-anexo-torneo-apertura-2002-detalle-de-resultados
 2002-0016,1-1,score,cobreloa,santiago-morning,3-3,2002-03-24,neither,es,es,rsssf+cfdb: 3-3 (CFDB: 2002-03-24),es-anexo-torneo-apertura-2002-detalle-de-resultados
-2003-0216,0-3,score,deportes-puerto-montt,audax-italiano,2-2,,neither,en,en,rsssf+cfdb: 0-3 (CFDB: 2003-10-26),es-torneo-clausura-2003
+2003-0218,0-3,score,deportes-puerto-montt,audax-italiano,2-2,,neither,en,en,rsssf+cfdb: 0-3 (CFDB: 2003-10-26),es-torneo-clausura-2003
 2005-0052,1-0,score,coquimbo-unido,rangers-de-talca,0-0,2005-04-08,es,es,,,es-anexo-torneo-apertura-2005-resultados-de-la-fase-regular
 2005-0059,1-0,score,everton-de-vina-del-mar,deportes-concepcion,1-1,2005-04-29,neither,es,es,rsssf+cfdb: 1-1 (CFDB: 2005-04-29),es-anexo-torneo-apertura-2005-resultados-de-la-fase-regular
 2005-0296,4-0,opponent,club-deportivo-palestino,santiago-wanderers,4-0,2005-07-15,es,es,,,es-anexo-torneo-clausura-2005-resultados-de-la-fase-regular
@@ -28,7 +28,7 @@ match_id,en_score,kind,es_home_club_id,es_away_club_id,es_score,es_date,table_su
 2009-0091,1-1,score,o-higgins-f-c,nublense,1-0,2009-04-08,es,es,,,es-anexo-torneo-apertura-2009-resultados-de-la-fase-regular
 2009-0276,3-1,score,union-espanola,curico-unido,3-0,2009-11-01,es,es,,,es-anexo-torneo-clausura-2009-resultados-de-la-fase-regular
 2009-0214,2-0,score,huachipato-fc,club-universidad-de-chile,1-0,2009-11-08,en,es,es,"cfdb: Huachipato 1-0 Universidad de Chile, 2009-11-08 (la tabla de en.wikipedia apoyaba el 2-0)",es-anexo-torneo-clausura-2009-resultados-de-la-fase-regular
-2010-0035,2-1,score,cobresal,audax-italiano,3-1,2010-04-11,es,es,,,es-anexo-primera-division-de-chile-2010-detalle-de-resultados
+2010-0050,2-1,score,cobresal,audax-italiano,3-1,2010-04-11,es,es,,,es-anexo-primera-division-de-chile-2010-detalle-de-resultados
 2011-0025,0-3,awarded,colo-colo,cobresal,2-2,2011-01-30,en,en,,,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
 2011-0067,3-3,score,o-higgins-f-c,cobresal,3-0,2011-03-05,es,es,,,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
 2011-0022,2-2,score,cobresal,union-san-felipe,1-2,2011-05-15,es,es,,,es-anexo-torneo-apertura-2011-resultados-de-la-fase-regular
@@ -41,5 +41,5 @@ match_id,en_score,kind,es_home_club_id,es_away_club_id,es_score,es_date,table_su
 2014-15-0271,0-0,score,union-la-calera,audax-italiano,2-2,2015-04-04,es,es,,,es-anexo-torneo-clausura-2015-detalle-de-resultados
 2014-15-0192,1-1,en_duplicate,union-la-calera,cobresal,,,,en,,,es-anexo-torneo-clausura-2015-detalle-de-resultados
 2020-0305,2-1,score,c-d-universidad-de-concepcion,club-deportivo-universidad-catolica,1-2,2021-02-14,es,es,,,es-anexo-primera-division-de-chile-2020-detalle-de-resultados
-2026-0117,3-0,awarded,everton-de-vina-del-mar,union-la-calera,0-1,2026-02-02,en,en,,,es-anexo-liga-de-primera-2026-detalle-de-resultados
-2026-0182,0-3,awarded,union-la-calera,cobresal,3-1,2026-02-09,en,en,,,es-anexo-liga-de-primera-2026-detalle-de-resultados
+2026-0146,3-0,awarded,everton-de-vina-del-mar,union-la-calera,0-1,2026-02-02,en,en,,,es-anexo-liga-de-primera-2026-detalle-de-resultados
+2026-0211,0-3,awarded,union-la-calera,cobresal,3-1,2026-02-09,en,en,,,es-anexo-liga-de-primera-2026-detalle-de-resultados

@@ -1,2 +1,8 @@
 page,issue
 1945 Campeonato Nacional Primera División,[] matrix header order differs from row order; columns assigned by the empty diagonal
+1992 Copa Chile,[Group Round > Group 3 > Intergroup scores (groups 3-4)] matrix column/row link mismatch: Colo-Colo vs Deportes Colchagua
+1992 Copa Chile,[Group Round > Group 5 > Intergroup scores (groups 5-6)] matrix column/row link mismatch: Unión Santa Cruz vs Deportes Temuco
+1993 Copa Chile,[Group Round > Group 3 > Intergroup scores (groups 3-4)] matrix column/row link mismatch: C.D. Palestino vs Deportes Magallanes
+1993 Copa Chile,[Group Round > Group 5 > Intergroup scores (groups 5-6)] matrix column/row link mismatch: Deportes Puerto Montt vs Ñublense
+1994 Copa Chile,[Group Round > Group 1 > Intergroup scores (groups 1-2)] matrix column/row link mismatch: Regional Atacama vs Deportes Iquique
+1994 Copa Chile,[Group Round > Group 3 > Intergroup scores (groups 3-4)] matrix column/row link mismatch: Club Universidad de Chile vs Unión San Felipe

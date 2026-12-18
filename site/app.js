@@ -3,7 +3,7 @@
 
 const S = { matches: [], standings: [], clubs: [], seasons: [], name: {}, eras: {}, raw: {}, base: "data/", current: {} };
 const TABLES = ["matches", "stages", "tournaments", "seasons", "clubs", "standings", "sources", "standing_tables", "club_names", "club_eras",
-  "crosschecks", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote", "crosscheck_referees_cup"];
+  "crosschecks", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote", "crosscheck_referees_cup", "missing_matches"];
 const LAZY = ["referees", "referee_names", "goals", "players", "stadiums"];   // only for the SQL tab
 const $ = (s) => document.querySelector(s);
 const NUM = new Set(["year", "home_goals", "away_goals", "leg", "pos", "pld", "w", "d", "l", "gf", "ga", "pts",
@@ -12,7 +12,7 @@ const NUM = new Set(["year", "home_goals", "away_goals", "leg", "pos", "pld", "w
   "ht_home", "ht_away", "n_en", "n_es", "agree", "score_conflict", "opponent_conflict", "venue_conflict",
   "en_duplicate_dropped", "es_internal_conflict", "only_en", "only_es", "only_es_no_en", "only_es_not_added",
   "unresolved_club", "minute_int", "n", "n_goals", "position", "n_rsssf", "n_db", "agree_other_venue", "score_differs", "only_rsssf",
-  "only_db_league", "unresolved"]);
+  "only_db_league", "unresolved", "missing_matches"]);
 const BOOL = new Set(["venue_known", "aet", "has_note", "penalty", "own_goal"]);
 const fmt1 = (x) => (isFinite(x) ? x.toFixed(2) : "–");
 const pct = (x) => (isFinite(x) ? (100 * x).toFixed(1) + "%" : "–");
@@ -262,6 +262,11 @@ function viewDatos() {
     { k: "external_evidence", label: "Verificación externa (CFDB/RSSSF)", cls: "l" },
     { k: "published", label: "Publicado", cls: "l" },
   ], S.disc, { sort: "match_id", dir: 1 });
+  table($("#d-gaps"), [
+    { k: "season_id", label: "Temporada", cls: "l" }, { k: "tournament", label: "Torneo", cls: "l" }, { k: "stage", label: "Etapa", cls: "l" },
+    { k: "missing_matches", label: "Faltan" }, { k: "clubs_short", label: "Clubes con menos partidos que su tabla", cls: "l" },
+    { k: "probable_fixtures", label: "Candidatos", cls: "l" },
+  ], S.gaps, { sort: "season_id", dir: 1 });
   table($("#d-seasons"), [
     { k: "season_id", label: "Temporada", cls: "l" }, { k: "tournaments", label: "Torneos", cls: "l" },
     { k: "n_matches", label: "Partidos" },
@@ -389,7 +394,7 @@ async function init() {
     added: (c.only_es || 0) + (c.only_es_no_en || 0) }));
   const mById = by(S.matches, "match_id");
   S.rsssf = D.crosscheck_rsssf_summary;
-  S.refcup = D.crosscheck_referees_cup;
+  S.refcup = D.crosscheck_referees_cup; S.gaps = D.missing_matches;
   const vote = by(D.discrepancies_rsssf_vote, "match_id");
   S.disc = D.discrepancies.map((d) => { const m = mById[d.match_id] || {};
     return { ...d, season: m.season_id, home: tn(m.home_id, m.year), away: tn(m.away_id, m.year), rsssf: vote[d.match_id]?.rsssf_supports || "" }; });

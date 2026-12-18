@@ -371,12 +371,12 @@ async function viewAsistencia() {
   const minN = season ? 1 : team ? 3 : 10;
   const rows = [...byClub].filter(([, r]) => r.v.length >= minN).map(([c, r]) => ({ c, club: tn(c), n: r.v.length, avg: mean(r.v), max: Math.max(...r.v), total: sumBy(r.v, (x) => x) }));
   $("#as-h1").textContent = (total ? "Público acumulado" : "Público promedio") + (team ? ` de ${tn(team)} según el rival` : " como local");
-  $("#as-s1").textContent = `${when}${team ? " · local o visita" : ""}${minN > 1 ? ` · clubes con al menos ${minN} partidos con cifra` : ""}`;
+  $("#as-s1").textContent = `${when} · «Con cifra» = partidos con público registrado${team ? " · local o visita" : ""}${minN > 1 ? ` · clubes con al menos ${minN} partidos con cifra` : ""}`;
   $("#as-h2").textContent = team ? "Detalle por rival" : "Detalle por club (como local)";
   const mk = total ? "total" : "avg";
   barChart($("#as-bars"), [...rows].sort((a, b) => b[mk] - a[mk]).slice(0, 20).map((r) => ({ label: r.club, v: r[mk],
     tip: `${r.n} partidos · promedio ${nf(r.avg)} · acumulado ${nf(r.total)} · máximo ${nf(r.max)}` })), { fmt: nf, W: 560 });
-  table($("#as-clubs"), [{ k: "club", label: team ? "Rival" : "Club", cls: "l" }, { k: "n", label: "Partidos" }, { k: "avg", label: "Promedio", html: (r) => nf(r.avg) },
+  table($("#as-clubs"), [{ k: "club", label: team ? "Rival" : "Club", cls: "l" }, { k: "n", label: "Con cifra" }, { k: "avg", label: "Promedio", html: (r) => nf(r.avg) },
     { k: "max", label: "Máximo", html: (r) => nf(r.max) }, { k: "total", label: "Total", html: (r) => nf(r.total) }], rows, { sort: mk, dir: -1 });
 
   const lineMs = withAtt.filter((m) => !team || m.home_id === team);
@@ -389,7 +389,7 @@ async function viewAsistencia() {
     [...scope].sort((a, b) => b.attendance - a.attendance).slice(0, 15).map((m) => ({ season_id: m.season_label, line: matchLine(m), attendance: m.attendance, tip: X.stadium[m.stadium_id]?.name || "" })), { sort: "attendance", dir: -1 });
   const st = new Map();
   for (const m of scope) if (m.stadium_id) { const r = st.get(m.stadium_id) || []; r.push(m.attendance); st.set(m.stadium_id, r); }
-  table($("#as-stad"), [{ k: "name", label: "Estadio", cls: "l" }, { k: "n", label: "Partidos" }, { k: "avg", label: "Promedio", html: (r) => nf(r.avg) }, { k: "max", label: "Máximo", html: (r) => nf(r.max) }],
+  table($("#as-stad"), [{ k: "name", label: "Estadio", cls: "l" }, { k: "n", label: "Con cifra" }, { k: "avg", label: "Promedio", html: (r) => nf(r.avg) }, { k: "max", label: "Máximo", html: (r) => nf(r.max) }],
     [...st].filter(([, v]) => v.length >= (season || team ? 1 : 20)).map(([id, v]) => ({ name: (X.stadium[id]?.name || id).replace(/^Estadio /, ""), n: v.length, avg: mean(v), max: Math.max(...v) })), { sort: "avg", dir: -1 });
   const D = new Map();
   for (const m of all.filter(involved)) { const d = Math.floor(m.year / 10) * 10, r = D.get(d) || { n: 0, c: 0 }; r.n++; if (hasAtt(m) || m.attendance === 0) r.c++; D.set(d, r); }

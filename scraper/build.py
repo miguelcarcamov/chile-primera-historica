@@ -395,7 +395,10 @@ def main():
             issues.append({"page": m["page"], "issue": f"{m['season_key']} {m['home_id']} plays itself ({m['home_goals']}-{m['away_goals']})"})
     write_csv(out / "issues.csv", issues, ["page", "issue"])
 
+    from .gaps import find
+    gaps = find(out / "primera.sqlite", out)
     c = Counter(v["status"] for v in validation)
+    print(f"missing matches vs official tables: {sum(int(g['missing_matches']) for g in gaps)} in {len(gaps)} tables")
     print(f"{len(seasons)} pages | {len(matches)} matches | {len(standings)} standings rows | "
           f"{len(reg.labels)} teams | tables: {dict(c)} | issues: {len(issues)}")
 

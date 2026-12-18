@@ -14,9 +14,9 @@ function loadExtra() {
 }
 
 /* ------------------------------------------------------------------ horizontal bars (one series, value at the tip) */
-function barChart(el, rows, { fmt = (v) => v.toLocaleString("es-CL"), unit = "" } = {}) {
+function barChart(el, rows, { fmt = (v) => v.toLocaleString("es-CL"), unit = "", W = 1000 } = {}) {
   if (!rows.length) { el.innerHTML = '<p class="muted">Sin datos para estos filtros.</p>'; return; }
-  const W = 1000, rowH = 30, bar = 18, m = { l: 190, r: 70, t: 4, b: 4 }, H = m.t + m.b + rows.length * rowH;
+  const rowH = 30, bar = 18, m = { l: W < 700 ? 140 : 190, r: 60, t: 4, b: 4 }, H = m.t + m.b + rows.length * rowH;
   const max = Math.max(...rows.map((r) => r.v)) || 1;
   const sx = (v) => ((W - m.l - m.r) * v) / max;
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de barras"><g>${rows.map((r, i) => {
@@ -204,4 +204,103 @@ async function viewCopa() {
     { k: "score", label: "Final" }, { k: "runner", label: "Finalista", cls: "l" }, { k: "n", label: "Partidos" }], rows, { sort: "season", dir: -1 });
 }
 
-Object.assign(VIEWS, { jugadores: viewJugadores, arbitros: viewArbitros, copa: viewCopa });
+/* ------------------------------------------------------------------ Inicio */
+function stackedColumns(el, cols, colors, names, W = 1000) {
+  const H = 300, m = { l: 40, r: 10, t: 8, b: 26 }, n = cols.length, band = (W - m.l - m.r) / n, bw = Math.min(band - 6, 64);
+  const Y = (v) => m.t + (H - m.t - m.b) * (1 - v);
+  const grid = [0, .25, .5, .75, 1].map((v) => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${Math.round(v * 100)}%</text>`).join("");
+  const bars = cols.map((c, i) => {
+    let acc = 0; const x = m.l + i * band + (band - bw) / 2;
+    const segs = c.parts.map((v, k) => {
+      const y1 = Y(acc + v), h = Y(acc) - y1; acc += v;
+      const lab = k !== 1 && v > 0.12 ? `<text x="${x + bw / 2}" y="${y1 + h / 2 + 4}" text-anchor="middle" class="seglab">${Math.round(v * 100)}</text>` : "";
+      return `<rect class="seg" x="${x}" y="${y1 + 1}" width="${bw}" height="${Math.max(h - 2, 0)}" rx="${k === 2 ? 4 : 0}" fill="${colors[k]}"/>${lab}`;
+    }).join("");
+    return `<g class="col" data-i="${i}">${segs}<rect class="hit" x="${m.l + i * band}" y="${m.t}" width="${band}" height="${H - m.t - m.b}"/><text x="${x + bw / 2}" y="${H - 8}" text-anchor="middle" class="xl">${esc(c.label)}</text></g>`;
+  }).join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Barras apiladas al 100 %"><g class="grid axis">${grid}</g><g class="axis">${bars}</g></svg><div class="tip" hidden></div>`;
+  const tip = el.querySelector(".tip");
+  el.querySelectorAll(".col").forEach((g) => {
+    const show = (ev) => { const c = cols[+g.dataset.i], b = el.querySelector("svg").getBoundingClientRect();
+      tip.hidden = false; tip.innerHTML = `<b>${esc(c.label)}</b> · ${c.n} partidos<br>` + c.parts.map((v, k) => `<span style="color:${colors[k]}">●</span> ${names[k]} <b>${(v * 100).toFixed(1)}%</b>`).join("<br>");
+      tip.style.left = Math.min((ev.clientX - b.left) + 12, b.width - tip.offsetWidth - 4) + "px"; tip.style.top = "20px"; };
+    g.onpointermove = show; g.onpointerleave = () => (tip.hidden = true);
+  });
+}
+
+function heatmap(el, rowLabels, colLabels, M, { fmt = (v) => v.toFixed(2), lo = 0, hi = 2.5 } = {}) {
+  const W = 1000, m = { l: 150, t: 26, r: 6 }, cw = (W - m.l - m.r) / colLabels.length, ch = 26, H = m.t + rowLabels.length * ch + 4;
+  const ramp = ["#cce3fd", "#84b9f3", "#338ced", "#1b64be", "#0e3d7e"], hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const col = (v) => { const t = Math.min(1, Math.max(0, (v - lo) / (hi - lo))) * (ramp.length - 1), i = Math.min(Math.floor(t), ramp.length - 2), f = t - i;
+    const a = hex(ramp[i]), b = hex(ramp[i + 1]); return `rgb(${a.map((x, k) => Math.round(x + (b[k] - x) * f)).join(",")})`; };
+  const cells = M.map((row, r) => row.map((v, c) => v == null
+    ? `<rect x="${m.l + c * cw + 1}" y="${m.t + r * ch + 1}" width="${cw - 2}" height="${ch - 2}" rx="3" fill="var(--grid)"/>`
+    : `<g class="cell" data-r="${r}" data-c="${c}" tabindex="0"><rect x="${m.l + c * cw + 1}" y="${m.t + r * ch + 1}" width="${cw - 2}" height="${ch - 2}" rx="3" fill="${col(v.v)}"/>
+       <text x="${m.l + c * cw + cw / 2}" y="${m.t + r * ch + ch / 2 + 4}" text-anchor="middle" font-size="11.5" fill="${(v.v - lo) / (hi - lo) > .45 ? "#fff" : "#191919"}">${fmt(v.v)}</text></g>`).join("")).join("");
+  const heads = colLabels.map((c, i) => `<text x="${m.l + i * cw + cw / 2}" y="${m.t - 9}" text-anchor="middle" class="xl">${esc(c)}</text>`).join("");
+  const rows = rowLabels.map((r, i) => `<text x="${m.l - 8}" y="${m.t + i * ch + ch / 2 + 4}" text-anchor="end" class="lbl">${esc(r)}</text>`).join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa de calor"><g class="axis">${heads}</g>${rows}${cells}</svg><div class="tip" hidden></div>`;
+  const tip = el.querySelector(".tip");
+  el.querySelectorAll(".cell").forEach((g) => { const show = (ev) => { const v = M[+g.dataset.r][+g.dataset.c], b = el.querySelector("svg").getBoundingClientRect();
+    tip.hidden = false; tip.innerHTML = `<b>${esc(rowLabels[+g.dataset.r])}</b> · ${esc(colLabels[+g.dataset.c])}<br>${fmt(v.v)} pts/PJ · ${v.n} partidos`;
+    tip.style.left = Math.min((ev.clientX || b.left + 60) - b.left + 12, b.width - tip.offsetWidth - 4) + "px"; tip.style.top = ((+g.dataset.r + 1) * ch * b.width) / W + "px"; };
+    g.onpointermove = show; g.onfocus = show; g.onpointerleave = g.onblur = () => (tip.hidden = true); });
+}
+
+async function viewInicio() {
+  await loadExtra();
+  const lg = S.matches.filter((m) => m.phase === "league");
+  const decade = (y) => Math.floor(y / 10) * 10;
+  // hero
+  const seasons = new Set(lg.map((m) => m.season_id)).size, goals = sumBy(lg, (m) => m.home_goals + m.away_goals);
+  const named = X.goals.filter((g) => g.player_id).length;
+  $("#i-hero").innerHTML = [[S.matches.length.toLocaleString("es-CL"), "partidos en la base"], [seasons, "temporadas desde 1933"], [goals.toLocaleString("es-CL"), "goles en liga"],
+    [(S.clubs.length).toString(), "clubes (liga y copa)"], [named.toLocaleString("es-CL"), "goles con autor"]].map(([v, k]) => `<div class="tile"><div class="v">${v}</div><div class="k">${k}</div></div>`).join("");
+  // results by decade
+  const D = new Map();
+  for (const m of lg.filter((m) => m.venue_known)) { const d = decade(m.year), r = D.get(d) || { n: 0, h: 0, e: 0, a: 0 }; r.n++;
+    if (m.home_goals > m.away_goals) r.h++; else if (m.home_goals === m.away_goals) r.e++; else r.a++; D.set(d, r); }
+  const dec = [...D].sort((a, b) => a[0] - b[0]).filter(([, r]) => r.n >= 100);
+  stackedColumns($("#i-results"), dec.map(([d, r]) => ({ label: `${d}s`, n: r.n, parts: [r.h / r.n, r.e / r.n, r.a / r.n] })),
+    ["var(--series-1)", "var(--draw)", "var(--series-2)"], ["Gana local", "Empate", "Gana visita"], 560);
+  // goals per match by season
+  const G = new Map();
+  for (const m of lg) { const r = G.get(m.season_label) || { y: m.year, n: 0, g: 0 }; r.n++; r.g += m.home_goals + m.away_goals; G.set(m.season_label, r); }
+  const gs = [...G].sort((a, b) => a[1].y - b[1].y || String(a[0]).localeCompare(String(b[0])));
+  lineChart($("#i-goals"), gs.map(([k, r]) => ({ x: k, y: r.g / r.n, tip: `${(r.g / r.n).toFixed(2)} goles por partido · ${r.n} partidos` })), { yMin: 0, W: 560, H: 300 });
+  // heatmap: ppg by decade for the clubs with most league matches
+  const cnt = new Map(); for (const m of lg) for (const c of [m.home_id, m.away_id]) cnt.set(c, (cnt.get(c) || 0) + 1);
+  const top = [...cnt].sort((a, b) => b[1] - a[1]).slice(0, 14).map(([c]) => c), decs = [...new Set(lg.map((m) => decade(m.year)))].sort();
+  const P = {};
+  for (const m of lg) for (const [c, gf, gc] of [[m.home_id, m.home_goals, m.away_goals], [m.away_id, m.away_goals, m.home_goals]]) {
+    if (!top.includes(c)) continue; const k = c + "|" + decade(m.year), r = P[k] || (P[k] = { pts: 0, n: 0 }); r.n++; r.pts += gf > gc ? 3 : gf === gc ? 1 : 0; }
+  heatmap($("#i-heat"), top.map((c) => tn(c)), decs.map((d) => `${d}s`), top.map((c) => decs.map((d) => { const r = P[c + "|" + d]; return r && r.n >= 30 ? { v: r.pts / r.n, n: r.n } : null; })), { lo: 0.6, hi: 2.4 });
+  // facts
+  const by = (f) => lg.reduce((b, m) => (f(m) > f(b) ? m : b), lg[0]);
+  const desc = (m) => `${tn(m.home_id, m.year)} ${m.home_goals}–${m.away_goals} ${tn(m.away_id, m.year)} <span class="muted">(${m.season_label})</span>`;
+  const bigW = by((m) => Math.abs(m.home_goals - m.away_goals)), rec = lg.filter((m) => m.year >= 1990);
+  const bigG = rec.reduce((b, m) => (Math.abs(m.home_goals - m.away_goals) > Math.abs(b.home_goals - b.away_goals) ? m : b), rec[0]);
+  const gsr = gs.filter(([, r]) => r.n > 100), hi = gsr.reduce((a, b) => (b[1].g / b[1].n > a[1].g / a[1].n ? b : a)), lo = gsr.reduce((a, b) => (b[1].g / b[1].n < a[1].g / a[1].n ? b : a));
+  const draws = lg.filter((m) => m.home_goals === 0 && m.away_goals === 0).length;
+  const hv = lg.filter((m) => m.venue_known), hw = hv.filter((m) => m.home_goals > m.away_goals).length / hv.length;
+  $("#i-facts").innerHTML = [["Mayor goleada", desc(bigW)], ["Mayor goleada desde 1990", desc(bigG)], ["Temporada más goleadora", `${hi[0]}: ${(hi[1].g / hi[1].n).toFixed(2)} goles por partido`],
+    ["Temporada menos goleadora", `${lo[0]}: ${(lo[1].g / lo[1].n).toFixed(2)} goles por partido`], ["Empates sin goles", `${draws.toLocaleString("es-CL")} (${pct(draws / lg.length)} de los partidos)`],
+    ["Ventaja de local", `El local gana ${pct(hw)} de los partidos con localía conocida`]].map(([k, v]) => `<div class="fact"><span class="muted">${k}</span><b>${v}</b></div>`).join("");
+  // scorers + clubs
+  const sc = new Map();
+  for (const g of X.goals) if (g.player_id && !g.own_goal && X.mById[g.match_id].phase === "league") sc.set(g.player_id, (sc.get(g.player_id) || 0) + 1);
+  barChart($("#i-scorers"), [...sc].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([id, v]) => ({ label: X.players[id]?.name || id, v })), { W: 560 });
+  barChart($("#i-clubs"), [...cnt].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([c, v]) => ({ label: tn(c), v })), { W: 560 });
+}
+
+/* theme toggle (remembers the choice) */
+(() => {
+  const root = document.documentElement, btn = $("#theme"), saved = localStorage.getItem("theme");
+  if (saved) root.dataset.theme = saved;
+  const cur = () => root.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const label = () => (btn.textContent = cur() === "dark" ? "☀ Claro" : "☾ Oscuro");
+  label();
+  btn.onclick = () => { root.dataset.theme = cur() === "dark" ? "light" : "dark"; localStorage.setItem("theme", root.dataset.theme); label(); };
+})();
+
+Object.assign(VIEWS, { inicio: viewInicio, jugadores: viewJugadores, arbitros: viewArbitros, copa: viewCopa });

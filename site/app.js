@@ -102,9 +102,9 @@ function table(el, cols, rows, opts = {}) {
 }
 
 /* ------------------------------------------------------------------ line chart (one series) */
-function lineChart(el, pts, { yFmt = fmt1, yMin = null } = {}) {
+function lineChart(el, pts, { yFmt = fmt1, yMin = null, W = 1000, H = 260 } = {}) {
   if (!pts.length) { el.innerHTML = '<p class="muted">Sin datos para estos filtros.</p>'; return; }
-  const W = 1000, H = 260, m = { l: 44, r: 16, t: 12, b: 34 };
+  const m = { l: 44, r: 16, t: 12, b: 34 };
   const ys = pts.map((p) => p.y);
   let lo = yMin ?? Math.min(...ys), hi = Math.max(...ys);
   if (hi === lo) hi = lo + 1;
@@ -117,7 +117,7 @@ function lineChart(el, pts, { yFmt = fmt1, yMin = null } = {}) {
   for (let v = lo; v <= hi + stepY / 2; v += stepY) {
     grid.push(`<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${yFmt(v)}</text>`);
   }
-  const step = Math.ceil(pts.length / 12);
+  const step = Math.ceil(pts.length / (W < 700 ? 7 : 12));
   const xl = pts.map((p, i) => (i % step === 0 || i === pts.length - 1)
     ? `<text x="${X(i)}" y="${H - 10}" text-anchor="middle">${esc(p.x)}</text>` : "").join("");
   const path = pts.map((p, i) => `${i ? "L" : "M"}${X(i)},${Y(p.y)}`).join("");
@@ -332,7 +332,7 @@ async function runSQL() {
 
 /* ------------------------------------------------------------------ wiring */
 const VIEWS = { tabla: viewTabla, equipo: viewEquipo, h2h: viewH2H, partidos: viewPartidos, localia: viewLocalia, datos: viewDatos, sql: () => {} };
-let active = "tabla";
+let active = "inicio";
 function render() { VIEWS[active](); }
 
 function download(kind) {

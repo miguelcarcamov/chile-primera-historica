@@ -11,13 +11,15 @@
 <body>
 <header>
   <div class="wrap">
-    <h1>Primera División de Chile <span class="muted">· datos abiertos desde 1933</span></h1>
+    <button id="theme" type="button" aria-label="Cambiar tema claro/oscuro">☾ Tema</button>
+    <h1><span class="star" aria-hidden="true"></span>Primera División de Chile <span class="muted">· datos abiertos desde 1933</span></h1>
     <p class="muted" id="summary">Cargando datos…</p>
   </div>
 </header>
 
 <nav class="wrap tabs" role="tablist">
-  <button role="tab" data-tab="tabla" aria-selected="true">Tabla histórica</button>
+  <button role="tab" data-tab="inicio" aria-selected="true">Inicio</button>
+  <button role="tab" data-tab="tabla">Tabla histórica</button>
   <button role="tab" data-tab="equipo">Equipo</button>
   <button role="tab" data-tab="h2h">Cara a cara</button>
   <button role="tab" data-tab="copa">Copa Chile</button>
@@ -47,7 +49,26 @@
 </section>
 
 <main class="wrap">
-  <section id="tab-tabla" class="tab">
+  <section id="tab-inicio" class="tab">
+    <div id="i-hero" class="hero"></div>
+    <div class="grid2">
+      <div class="card"><h3>¿Quién gana: local, empate o visita?</h3><p class="sub">Porcentaje de partidos de liga por década, solo con localía conocida.</p>
+        <div class="legend"><span><i style="background:var(--series-1)"></i>Gana local</span><span><i style="background:var(--draw)"></i>Empate</span><span><i style="background:var(--series-2)"></i>Gana visita</span></div>
+        <div id="i-results" class="chart"></div></div>
+      <div class="card"><h3>El fútbol chileno marca menos goles</h3><p class="sub">Goles por partido, temporada a temporada (liga).</p><div id="i-goals" class="chart"></div></div>
+    </div>
+    <div class="card" style="margin-top:22px"><h3>Quién dominó cada época</h3>
+      <p class="sub">Puntos por partido de los clubes con más partidos en la liga, por década (3 por victoria, 1 por empate). Más oscuro = más puntos; gris = no jugó esa década.</p>
+      <div id="i-heat" class="chart"></div></div>
+    <h3>Récords y curiosidades</h3>
+    <div id="i-facts" class="facts"></div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card"><h3>Máximos goleadores (desde 1992)</h3><p class="sub">Solo goles con autor identificado.</p><div id="i-scorers" class="chart"></div></div>
+      <div class="card"><h3>Los clubes con más partidos</h3><p class="sub">Partidos de liga en la base.</p><div id="i-clubs" class="chart"></div></div>
+    </div>
+  </section>
+
+  <section id="tab-tabla" class="tab" hidden>
     <div class="row-head"><h2>Tabla histórica</h2><button class="dl" data-dl="tabla">Descargar CSV</button></div>
     <p class="muted">Calculada partido a partido con los filtros de arriba. Las tablas oficiales de cada temporada están en <code>standings.csv</code>.</p>
     <div class="table-wrap"><table id="t-tabla"></table></div>

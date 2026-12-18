@@ -6,3 +6,14 @@ page,issue
 1993 Copa Chile,[Group Round > Group 5 > Intergroup scores (groups 5-6)] matrix column/row link mismatch: Deportes Puerto Montt vs Ñublense
 1994 Copa Chile,[Group Round > Group 1 > Intergroup scores (groups 1-2)] matrix column/row link mismatch: Regional Atacama vs Deportes Iquique
 1994 Copa Chile,[Group Round > Group 3 > Intergroup scores (groups 3-4)] matrix column/row link mismatch: Club Universidad de Chile vs Unión San Felipe
+,1934-0033: goal list gives 5-0 but the score is 5-3
+,1997-0039: goal list gives 2-3 but the score is 2-4
+,1997-0089: goal list gives 3-0 but the score is 4-0
+,1997-0201: goal list gives 1-0 but the score is 1-1
+,2017-0160: goal list gives 2-2 but the score is 3-0
+,2019-0212: goal list gives 4-3 but the score is 0-3
+,2021-0275: goal list gives 3-1 but the score is 0-3
+,2023-0047: goal list gives 2-1 but the score is 0-3
+,2023-0313: goal list gives 0-3 but the score is 3-0
+,2015-16-0065: goal list gives 1-0 but the score is 3-0
+,2002-0020 goal 1 (Baeza): minute '241' is not a valid minute

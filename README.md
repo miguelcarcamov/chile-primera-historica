@@ -16,29 +16,47 @@ engsoccerdata) no incluyen Chile, y los datasets disponibles parten en 2008 o 20
 ~23.000 partidos y ~2.500 filas de tablas de posiciones, 1933–2026. Desde 1992 (y en 1933–34),
 fecha, estadio, **árbitro**, público y **goles con minuto, penal y autogol** para unos 7.000 partidos.
 
-Esquema normalizado (claves foráneas verificadas en cada build):
+Esquema **v2** (3FN, claves foráneas, `CHECK`, `UNIQUE` y *triggers* verificados en cada build):
 
 ```
-seasons ─< tournaments ─< stages ─< matches >─ clubs ─< club_names
-                                 │         └─< goals
-                                 └─< standings          referees >─ matches
-sources (revisión exacta de cada página)   validation · crosscheck · discrepancies
+seasons ─< tournaments ─< stages ─< matches >─ clubs ─< club_names / club_eras
+                              │        │  ├─ stadiums
+                              │        │  ├─ referees ─< referee_names
+                              │        │  └─< goals >─ players
+                              └─< standing_tables ─< standings
+sources (revisión exacta de cada página)        discrepancies · crosschecks
 ```
 
 | Tabla | Una fila es |
 |---|---|
-| `matches` | un partido: local, visita, marcador, fecha (jornada), entretiempo, alargue/penales, fecha, estadio, árbitro, público, fuente y resultado del contraste |
+| `matches` | un partido: local, visita, marcador, jornada, entretiempo, alargue/penales, **`match_date` (ISO 8601)**, `date_text` (texto original si no era ISO), `stadium_id`, `referee_id`, **`attendance`** (0 = a puertas cerradas), fuente y resultado del contraste |
 | `goals` | un gol: club, jugador, minuto, penal, autogol |
-| `standings` | un club en una tabla de posiciones, tal como la publica la fuente (puntos oficiales y descuentos) |
+| `standing_tables` | una tabla de posiciones (clase, fuente) y su validación contra la suma de los partidos |
+| `standings` | un club en una tabla de posiciones, tal como la publica la fuente |
 | `stages` / `tournaments` / `seasons` | la fase, el torneo (Campeonato, Apertura, Clausura, ...) y la temporada |
-| `clubs` / `club_names` | un club (`club_id` estable) y cada nombre con que aparece, con su período |
-| `referees` | un árbitro, con todas sus variantes de escritura unificadas |
-| `validation` | una tabla de posiciones contrastada con la suma de sus partidos |
-| `crosscheck` / `discrepancies` | el contraste English vs Spanish Wikipedia, por torneo y partido a partido |
+| `clubs` / `club_names` / `club_eras` | un club (`club_id` estable), cada nombre con su período |
+| `stadiums` | un estadio canónico (`config/stadiums.yaml` unifica variantes) con su ciudad |
+| `referees` / `referee_names` | un árbitro y cada variante de escritura (una por fila) |
+| `players` | un jugador (por artículo de Wikipedia) |
+| `crosschecks` / `discrepancies` | el contraste English vs Spanish Wikipedia, por torneo y partido a partido |
 | `sources` | una revisión exacta de una página de Wikipedia |
 
-`primera.sqlite` trae las mismas tablas y dos vistas listas para usar: `v_matches` y
-`v_standings` (con nombres de clubes, temporada y torneo). El diccionario de columnas está en
+### Qué cambió de v1 a v2 (`PRAGMA user_version = 2`, `datapackage` 2.0.0)
+
+- **Fechas**: `date` pasa a `match_date` en ISO; lo que no era ISO se convirtió (`12 April 1984`, `1 de abril de 1976`),
+  o se infirmó el año con la temporada cuando solo traía día y mes. Lo que no es una fecha (`Dom`, `Cancelado`) queda solo en `date_text`.
+- **Público**: `attendance` es entero (0 = sin público, 2020–21); cifras que estaban en el campo árbitro se movieron.
+- **1FN/2FN/3FN**: `referees.variants` → `referee_names`; `table_kind`/`source_id` salen de `standings` hacia `standing_tables`
+  (que absorbe `validation`); estadio y ciudad salen de `matches` hacia `stadiums`; las columnas derivadas
+  (`n_seasons`, `n_matches`, …) ya no se guardan: son las vistas `v_clubs`, `v_seasons`, `v_referees`, `v_players`.
+- **`match_id` estable**: hash de la etapa y los equipos, ya no depende del orden de construcción. El id viejo queda en `legacy_match_id`.
+- `stages.ord` → `position`; `crosscheck` → `crosschecks`; `goals.player` → `goals.player_name`.
+- **Integridad**: `NOT NULL`, `CHECK` (goles ≥ 0, local ≠ visita, booleanos, fecha ISO, público 0–250 000), `UNIQUE`, claves compuestas y
+  *triggers*: un gol solo puede ser de un club del partido, la fecha debe caer en la temporada, el `match_id` no cambia.
+- **Índices** en las claves foráneas más consultadas (parciales cuando la columna es mayormente nula) y `ANALYZE` al construir.
+
+`primera.sqlite` trae las mismas tablas y vistas listas para usar: `v_matches`, `v_standings`, `v_seasons`,
+`v_clubs`, `v_referees` y `v_players` (con nombres, temporada, torneo y totales). El diccionario de columnas está en
 [`data/datapackage.json`](data/datapackage.json) ([Frictionless Data](https://specs.frictionlessdata.io/)).
 
 ## Cómo se garantiza la calidad
@@ -87,9 +105,9 @@ sources (revisión exacta de cada página)   validation · crosscheck · discrep
 ## Limitaciones conocidas (léelas antes de sacar conclusiones)
 
 - **Antes de 1992 hay una sola fuente** (salvo 1933–34): sin árbitros ni goles, y sin contraste
-  partido a partido. En esas décadas, 36 tablas no cuadran con sus partidos y 13 solo difieren en goles (`validation`):
+  partido a partido. En esas décadas, 36 tablas no cuadran con sus partidos y 13 solo difieren en goles (`standing_tables`):
   pueden ser errores de Wikipedia, partidos adjudicados o resultados que faltan. Los detalles están
-  en `validation.detail`.
+  en `standing_tables.validation_detail`.
 - **Árbitros y goles**: casi completos en 1992–94, 1997, 2005 y 2007–2026; fuera de eso, escasos.
   **Tarjetas** no hay de forma sistemática: cualquier análisis de arbitraje debe usar penales y
   resultados, no expulsiones.
@@ -134,7 +152,7 @@ pd.read_sql("""SELECT year, home, home_goals, away_goals, away, referee
 ## Cómo corregir un dato
 
 El dato vive en Wikipedia: **corrígelo allá** (con fuente) y la próxima actualización lo trae, con su
-revisión registrada. `discrepancies.csv` y `validation.csv` son una buena lista de pendientes. Si el
+revisión registrada. `discrepancies.csv` y `standing_tables.csv` son una buena lista de pendientes. Si el
 problema es de interpretación (un club mal unido, una sección mal clasificada), abre un issue o un PR
 sobre `config/teams.yaml` o el parser.
 

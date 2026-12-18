@@ -1,5 +1,6 @@
 {
  "name": "chile-primera-historica",
+ "version": "2.0.0",
  "title": "Primera División de Chile: resultados y tablas desde 1933",
  "licenses": [
   {
@@ -30,22 +31,34 @@
      {
       "name": "source_id",
       "type": "string",
-      "description": "Slug del título de la página"
+      "description": "Slug del título de la página",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "wiki",
       "type": "string",
-      "description": "en | es"
+      "description": "en | es",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "title",
       "type": "string",
-      "description": "Título de la página"
+      "description": "Título de la página",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "revid",
       "type": "integer",
-      "description": "ID de la revisión usada"
+      "description": "ID de la revisión usada",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "rev_timestamp",
@@ -55,10 +68,18 @@
      {
       "name": "url",
       "type": "string",
-      "description": "Enlace permanente a la revisión"
+      "description": "Enlace permanente a la revisión",
+      "constraints": {
+       "required": true
+      }
      }
     ],
-    "primaryKey": "source_id"
+    "primaryKey": [
+     "source_id"
+    ],
+    "missingValues": [
+     ""
+    ]
    }
   },
   {
@@ -66,36 +87,32 @@
    "path": "seasons.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "description": "Una temporada de Primera División.",
+   "description": "Una temporada de Primera División. Los conteos y la validación están en la vista v_seasons.",
    "schema": {
     "fields": [
      {
       "name": "season_id",
       "type": "string",
-      "description": "1933, 2013-14, ..."
+      "description": "1933, 2013-14, ...",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "year",
       "type": "integer",
-      "description": "Año de inicio"
-     },
-     {
-      "name": "n_tournaments",
-      "type": "integer",
-      "description": "Torneos con datos en la temporada"
-     },
-     {
-      "name": "n_matches",
-      "type": "integer",
-      "description": "Partidos registrados"
-     },
-     {
-      "name": "validation",
-      "type": "string",
-      "description": "ok | goals_only | partial | mismatch | unverified (peor estado de sus tablas)"
+      "description": "Año de inicio",
+      "constraints": {
+       "required": true
+      }
      }
     ],
-    "primaryKey": "season_id"
+    "primaryKey": [
+     "season_id"
+    ],
+    "missingValues": [
+     ""
+    ]
    }
   },
   {
@@ -109,38 +126,63 @@
      {
       "name": "tournament_id",
       "type": "string",
-      "description": "season_id + torneo"
+      "description": "season_id + torneo",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "season_id",
       "type": "string",
-      "description": "FK seasons"
+      "description": "FK seasons",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "name",
       "type": "string",
-      "description": "Campeonato | Apertura | Clausura | Transición | Metropolitano | Provincial"
+      "description": "Campeonato | Apertura | Clausura | Transición | Metropolitano | Provincial",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "source_id",
       "type": "string",
-      "description": "FK sources: página de la que sale"
+      "description": "FK sources: página de la que sale",
+      "constraints": {
+       "required": true
+      }
      }
     ],
-    "primaryKey": "tournament_id",
+    "primaryKey": [
+     "tournament_id"
+    ],
+    "missingValues": [
+     ""
+    ],
     "foreignKeys": [
      {
-      "fields": "season_id",
+      "fields": [
+       "season_id"
+      ],
       "reference": {
        "resource": "seasons",
-       "fields": "season_id"
+       "fields": [
+        "season_id"
+       ]
       }
      },
      {
-      "fields": "source_id",
+      "fields": [
+       "source_id"
+      ],
       "reference": {
        "resource": "sources",
-       "fields": "source_id"
+       "fields": [
+        "source_id"
+       ]
       }
      }
     ]
@@ -157,36 +199,60 @@
      {
       "name": "stage_id",
       "type": "string",
-      "description": "tournament_id + sección"
+      "description": "tournament_id + sección",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "tournament_id",
       "type": "string",
-      "description": "FK tournaments"
+      "description": "FK tournaments",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "name",
       "type": "string",
-      "description": "Ruta de encabezados de la sección en Wikipedia ('' = sección principal)"
+      "description": "Ruta de encabezados de la sección en Wikipedia ('' = sección principal)",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "phase",
       "type": "string",
-      "description": "league | group | playoff | promotion_relegation | cup"
+      "description": "league | group | playoff | promotion_relegation | cup",
+      "constraints": {
+       "required": true
+      }
      },
      {
-      "name": "ord",
+      "name": "position",
       "type": "integer",
-      "description": "Orden de aparición en la página"
+      "description": "Orden de aparición en la página",
+      "constraints": {
+       "required": true
+      }
      }
     ],
-    "primaryKey": "stage_id",
+    "primaryKey": [
+     "stage_id"
+    ],
+    "missingValues": [
+     ""
+    ],
     "foreignKeys": [
      {
-      "fields": "tournament_id",
+      "fields": [
+       "tournament_id"
+      ],
       "reference": {
        "resource": "tournaments",
-       "fields": "tournament_id"
+       "fields": [
+        "tournament_id"
+       ]
       }
      }
     ]
@@ -197,69 +263,36 @@
    "path": "clubs.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "description": "Un club. La identidad sale del artículo de Wikipedia al que enlazan las fuentes.",
+   "description": "Un club (identidad estable a través de cambios de nombre). Temporadas y partidos están en v_clubs.",
    "schema": {
     "fields": [
      {
       "name": "club_id",
       "type": "string",
-      "description": "Slug estable del artículo"
+      "description": "Slug estable del artículo",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "name",
       "type": "string",
-      "description": "Nombre corto para mostrar"
+      "description": "Nombre corto para mostrar",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "wiki_title",
       "type": "string",
       "description": "Artículo en English Wikipedia"
-     },
-     {
-      "name": "first_season",
-      "type": "integer",
-      "description": "Primer año con datos"
-     },
-     {
-      "name": "last_season",
-      "type": "integer",
-      "description": "Último año con datos"
-     },
-     {
-      "name": "n_seasons",
-      "type": "integer",
-      "description": "Temporadas con datos"
-     }
-    ],
-    "primaryKey": "club_id"
-   }
-  },
-  {
-   "name": "players",
-   "path": "players.csv",
-   "format": "csv",
-   "encoding": "utf-8",
-   "description": "Goleadores. La identidad sale del artículo de Wikipedia al que enlaza la ficha del partido; sin enlace no hay identidad.",
-   "schema": {
-    "fields": [
-     {
-      "name": "player_id",
-      "type": "string",
-      "description": "Slug del título del artículo (sin la desambiguación entre paréntesis)"
-     },
-     {
-      "name": "name",
-      "type": "string",
-      "description": "Nombre completo según el título del artículo"
-     },
-     {
-      "name": "n_goals",
-      "type": "integer",
-      "description": "Goles con identidad en la base (penales incluidos, autogoles no)"
      }
     ],
     "primaryKey": [
-     "player_id"
+     "club_id"
+    ],
+    "missingValues": [
+     ""
     ]
    }
   },
@@ -274,22 +307,34 @@
      {
       "name": "club_id",
       "type": "string",
-      "description": "FK clubs"
+      "description": "FK clubs",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "first_season",
       "type": "integer",
-      "description": "Primer año con este nombre"
+      "description": "Primer año con este nombre",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "last_season",
       "type": "integer",
-      "description": "Último año con este nombre"
+      "description": "Último año con este nombre",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "name",
       "type": "string",
-      "description": "Nombre del club en esa época"
+      "description": "Nombre del club en esa época",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "note",
@@ -301,12 +346,19 @@
      "club_id",
      "first_season"
     ],
+    "missingValues": [
+     ""
+    ],
     "foreignKeys": [
      {
-      "fields": "club_id",
+      "fields": [
+       "club_id"
+      ],
       "reference": {
        "resource": "clubs",
-       "fields": "club_id"
+       "fields": [
+        "club_id"
+       ]
       }
      }
     ]
@@ -323,12 +375,18 @@
      {
       "name": "club_id",
       "type": "string",
-      "description": "FK clubs"
+      "description": "FK clubs",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "name",
       "type": "string",
-      "description": "Nombre tal como aparece"
+      "description": "Nombre tal como aparece",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "first_season",
@@ -348,14 +406,172 @@
      "club_id",
      "name"
     ],
+    "missingValues": [
+     ""
+    ],
     "foreignKeys": [
      {
-      "fields": "club_id",
+      "fields": [
+       "club_id"
+      ],
       "reference": {
        "resource": "clubs",
-       "fields": "club_id"
+       "fields": [
+        "club_id"
+       ]
       }
      }
+    ]
+   }
+  },
+  {
+   "name": "referees",
+   "path": "referees.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Un árbitro (una persona, aunque Wikipedia lo escriba de varias maneras; ver referee_names). Totales en v_referees.",
+   "schema": {
+    "fields": [
+     {
+      "name": "referee_id",
+      "type": "string",
+      "description": "Slug del nombre más usado",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Nombre más usado",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "referee_id"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "referee_names",
+   "path": "referee_names.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Cada manera en que las fuentes escriben el nombre de un árbitro.",
+   "schema": {
+    "fields": [
+     {
+      "name": "referee_id",
+      "type": "string",
+      "description": "FK referees",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Variante tal como aparece",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "referee_id",
+     "name"
+    ],
+    "missingValues": [
+     ""
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "referee_id"
+      ],
+      "reference": {
+       "resource": "referees",
+       "fields": [
+        "referee_id"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "players",
+   "path": "players.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Goleadores. La identidad sale del artículo de Wikipedia al que enlaza la ficha del partido; sin enlace no hay identidad. Totales en v_players.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "type": "string",
+      "description": "Slug del título del artículo (sin la desambiguación entre paréntesis)",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Nombre completo según el título del artículo",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "player_id"
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "stadiums",
+   "path": "stadiums.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Un estadio y su ciudad. El nombre sale de la fuente (el más frecuente); la ciudad es la más frecuente entre las fichas, sin paréntesis ni región.",
+   "schema": {
+    "fields": [
+     {
+      "name": "stadium_id",
+      "type": "string",
+      "description": "Slug del nombre, sin el prefijo 'Estadio'",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Nombre",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "Ciudad o comuna"
+     }
+    ],
+    "primaryKey": [
+     "stadium_id"
+    ],
+    "missingValues": [
+     ""
     ]
    }
   },
@@ -370,36 +586,62 @@
      {
       "name": "match_id",
       "type": "string",
-      "description": "season_id + correlativo (estable para una misma revisión)"
+      "description": "Identificador estable: hash del partido (fase, local, visita, n.º de enfrentamiento); no cambia al agregar otros partidos",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "legacy_match_id",
+      "type": "string",
+      "description": "Identificador de la versión 1 (año-correlativo); solo para equivalencias"
      },
      {
       "name": "stage_id",
       "type": "string",
-      "description": "FK stages"
+      "description": "FK stages",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "home_club_id",
       "type": "string",
-      "description": "FK clubs. Local nominal: ver venue_known"
+      "description": "FK clubs. Local nominal: ver venue_known",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "away_club_id",
       "type": "string",
-      "description": "FK clubs"
+      "description": "FK clubs",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "home_goals",
       "type": "integer",
-      "description": "Goles en los 90' (o 120' si aet)"
+      "description": "Goles en los 90' (o 120' si aet)",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "away_goals",
-      "type": "integer"
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "leg",
       "type": "integer",
-      "description": "1, 2, ... cuando el mismo cruce se repite en la misma celda o llave"
+      "description": "1, 2, ... cuando el mismo cruce se repite en la misma celda o llave",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "round",
@@ -409,7 +651,10 @@
      {
       "name": "venue_known",
       "type": "integer",
-      "description": "1 si la fuente dice quién fue local; 0 en matrices triangulares, listas sin encabezado y partidos únicos"
+      "description": "1 si la fuente dice quién fue local; 0 en matrices triangulares, listas sin encabezado y partidos únicos",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "ht_home",
@@ -423,7 +668,10 @@
      {
       "name": "awarded",
       "type": "integer",
-      "description": "1 si el resultado oficial fue dado por secretaría (p. ej. 3-0 por alinear extranjeros de más); home_goals/away_goals es el oficial"
+      "description": "1 si el resultado oficial fue dado por secretaría (p. ej. 3-0 por alinear extranjeros de más); home_goals/away_goals es el oficial",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "played_home",
@@ -437,7 +685,10 @@
      {
       "name": "aet",
       "type": "integer",
-      "description": "1 si hubo alargue"
+      "description": "1 si hubo alargue",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "pen_home",
@@ -449,42 +700,47 @@
       "type": "integer"
      },
      {
-      "name": "date",
+      "name": "match_date",
       "type": "string",
-      "description": "Fecha tal como la trae la fuente (solo Football box)"
+      "description": "Fecha ISO 8601 (AAAA-MM-DD). Vacía si la fuente no la trae o no se pudo interpretar"
      },
      {
-      "name": "stadium",
-      "type": "string"
-     },
-     {
-      "name": "city",
-      "type": "string"
-     },
-     {
-      "name": "referee",
+      "name": "date_text",
       "type": "string",
-      "description": "Árbitro principal, tal como lo escribe la fuente"
+      "description": "Texto original de la fecha cuando no era ISO (convertida o con el año inferido de la temporada); vacío si ya era ISO"
+     },
+     {
+      "name": "stadium_id",
+      "type": "string",
+      "description": "FK stadiums"
      },
      {
       "name": "referee_id",
       "type": "string",
-      "description": "FK referees (variantes de escritura unificadas)"
+      "description": "FK referees"
      },
      {
-      "name": "var",
+      "name": "referee_raw",
       "type": "string",
-      "description": "Árbitro VAR (desde 2022)"
+      "description": "Árbitro tal como lo escribe la fuente"
+     },
+     {
+      "name": "var_info",
+      "type": "string",
+      "description": "Árbitros de VAR según la ficha, si los trae"
      },
      {
       "name": "attendance",
       "type": "integer",
-      "description": "Público"
+      "description": "Asistencia declarada por la ficha; 0 = a puertas cerradas (2020-21)"
      },
      {
       "name": "has_note",
       "type": "integer",
-      "description": "1 si la celda tiene nota al pie (p. ej. partido adjudicado): revisar la fuente"
+      "description": "1 si la celda tiene nota al pie (p. ej. partido adjudicado): revisar la fuente",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "note",
@@ -494,7 +750,10 @@
      {
       "name": "source_id",
       "type": "string",
-      "description": "FK sources: página de la que sale el resultado"
+      "description": "FK sources: página de la que sale el resultado",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "source_block",
@@ -517,76 +776,91 @@
       "description": "Si el marcador se corrigió por una verificación externa (config/external_checks.yaml): fuente y evidencia"
      }
     ],
-    "primaryKey": "match_id",
+    "primaryKey": [
+     "match_id"
+    ],
+    "missingValues": [
+     ""
+    ],
     "foreignKeys": [
      {
-      "fields": "stage_id",
+      "fields": [
+       "stage_id"
+      ],
       "reference": {
        "resource": "stages",
-       "fields": "stage_id"
+       "fields": [
+        "stage_id"
+       ]
       }
      },
      {
-      "fields": "home_club_id",
+      "fields": [
+       "home_club_id"
+      ],
       "reference": {
        "resource": "clubs",
-       "fields": "club_id"
+       "fields": [
+        "club_id"
+       ]
       }
      },
      {
-      "fields": "away_club_id",
+      "fields": [
+       "away_club_id"
+      ],
       "reference": {
        "resource": "clubs",
-       "fields": "club_id"
+       "fields": [
+        "club_id"
+       ]
       }
      },
      {
-      "fields": "source_id",
+      "fields": [
+       "stadium_id"
+      ],
       "reference": {
-       "resource": "sources",
-       "fields": "source_id"
+       "resource": "stadiums",
+       "fields": [
+        "stadium_id"
+       ]
       }
      },
      {
-      "fields": "referee_id",
+      "fields": [
+       "referee_id"
+      ],
       "reference": {
        "resource": "referees",
-       "fields": "referee_id"
+       "fields": [
+        "referee_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "sources",
+       "fields": [
+        "source_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "detail_source_id"
+      ],
+      "reference": {
+       "resource": "sources",
+       "fields": [
+        "source_id"
+       ]
       }
      }
     ]
-   }
-  },
-  {
-   "name": "referees",
-   "path": "referees.csv",
-   "format": "csv",
-   "encoding": "utf-8",
-   "description": "Un árbitro. Unifica variantes de escritura (tildes, iniciales, segundos nombres, erratas).",
-   "schema": {
-    "fields": [
-     {
-      "name": "referee_id",
-      "type": "string",
-      "description": "Slug del nombre más usado"
-     },
-     {
-      "name": "name",
-      "type": "string",
-      "description": "Nombre más usado"
-     },
-     {
-      "name": "variants",
-      "type": "string",
-      "description": "Todas las formas en que aparece"
-     },
-     {
-      "name": "n_matches",
-      "type": "integer",
-      "description": "Partidos dirigidos con datos"
-     }
-    ],
-    "primaryKey": "referee_id"
    }
   },
   {
@@ -600,20 +874,29 @@
      {
       "name": "match_id",
       "type": "string",
-      "description": "FK matches"
+      "description": "FK matches",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "n",
       "type": "integer",
-      "description": "Orden dentro del partido"
+      "description": "Orden dentro del partido",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "club_id",
       "type": "string",
-      "description": "FK clubs: equipo al que se le cuenta el gol"
+      "description": "FK clubs: equipo al que se le cuenta el gol",
+      "constraints": {
+       "required": true
+      }
      },
      {
-      "name": "player",
+      "name": "player_name",
       "type": "string",
       "description": "Jugador tal como aparece (autogol: el jugador rival)"
      },
@@ -630,12 +913,18 @@
      {
       "name": "penalty",
       "type": "integer",
-      "description": "1 si fue de penal"
+      "description": "1 si fue de penal",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "own_goal",
       "type": "integer",
-      "description": "1 si fue autogol"
+      "description": "1 si fue autogol",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "player_id",
@@ -647,26 +936,259 @@
      "match_id",
      "n"
     ],
+    "missingValues": [
+     ""
+    ],
     "foreignKeys": [
      {
-      "fields": "match_id",
+      "fields": [
+       "match_id"
+      ],
       "reference": {
        "resource": "matches",
-       "fields": "match_id"
+       "fields": [
+        "match_id"
+       ]
       }
      },
      {
-      "fields": "club_id",
+      "fields": [
+       "club_id"
+      ],
       "reference": {
        "resource": "clubs",
-       "fields": "club_id"
+       "fields": [
+        "club_id"
+       ]
       }
      },
      {
-      "fields": "player_id",
+      "fields": [
+       "player_id"
+      ],
       "reference": {
        "resource": "players",
-       "fields": "player_id"
+       "fields": [
+        "player_id"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "standing_tables",
+   "path": "standing_tables.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Una tabla de posiciones de Wikipedia (dentro de una fase) con su contraste contra los partidos: reproduce la antigua tabla validation.",
+   "schema": {
+    "fields": [
+     {
+      "name": "stage_id",
+      "type": "string",
+      "description": "FK stages",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "table_idx",
+      "type": "integer",
+      "description": "Número de la tabla dentro de la fase",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "table_kind",
+      "type": "string",
+      "description": "regular | aggregate (tabla acumulada o de descenso)",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "FK sources",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "validation_status",
+      "type": "string",
+      "description": "ok | goals_only | mismatch | no_matches; vacío si la tabla no se contrastó"
+     },
+     {
+      "name": "scope",
+      "type": "string",
+      "description": "section (partidos de la misma sección) | tournament (todo el torneo: incluye interzonales)"
+     },
+     {
+      "name": "n_teams",
+      "type": "integer"
+     },
+     {
+      "name": "n_matches",
+      "type": "integer"
+     },
+     {
+      "name": "n_mismatched",
+      "type": "integer"
+     },
+     {
+      "name": "validation_detail",
+      "type": "string",
+      "description": "Primeras diferencias: tabla vs partidos"
+     }
+    ],
+    "primaryKey": [
+     "stage_id",
+     "table_idx"
+    ],
+    "missingValues": [
+     ""
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "stage_id"
+      ],
+      "reference": {
+       "resource": "stages",
+       "fields": [
+        "stage_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "sources",
+       "fields": [
+        "source_id"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "standings",
+   "path": "standings.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Una fila de una tabla de posiciones tal como la publica la fuente.",
+   "schema": {
+    "fields": [
+     {
+      "name": "stage_id",
+      "type": "string",
+      "description": "FK stages",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "table_idx",
+      "type": "integer",
+      "description": "Número de bloque en la página (una fase puede tener varias tablas)",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "club_id",
+      "type": "string",
+      "description": "FK clubs",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "pos",
+      "type": "integer"
+     },
+     {
+      "name": "pld",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "type": "integer"
+     },
+     {
+      "name": "d",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "type": "integer"
+     },
+     {
+      "name": "gf",
+      "type": "integer"
+     },
+     {
+      "name": "ga",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "type": "integer",
+      "description": "Puntos oficiales (incluye descuentos y bonificaciones)"
+     },
+     {
+      "name": "win_points",
+      "type": "integer",
+      "description": "2 o 3 puntos por victoria"
+     },
+     {
+      "name": "adjust_points",
+      "type": "integer",
+      "description": "Descuentos/bonificaciones"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Marca de la fuente: C campeón, R descenso, ..."
+     }
+    ],
+    "primaryKey": [
+     "stage_id",
+     "table_idx",
+     "club_id"
+    ],
+    "missingValues": [
+     ""
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "stage_id",
+       "table_idx"
+      ],
+      "reference": {
+       "resource": "standing_tables",
+       "fields": [
+        "stage_id",
+        "table_idx"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "club_id"
+      ],
+      "reference": {
+       "resource": "clubs",
+       "fields": [
+        "club_id"
+       ]
       }
      }
     ]
@@ -683,7 +1205,10 @@
      {
       "name": "match_id",
       "type": "string",
-      "description": "FK matches"
+      "description": "FK matches",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "en_score",
@@ -693,7 +1218,10 @@
      {
       "name": "kind",
       "type": "string",
-      "description": "awarded (en trae el 3-0 oficial adjudicado, es el marcador jugado; la tabla confirma el oficial) | score (mismo cruce, otro marcador) | opponent (mismo local o visita y marcador, otro rival) | venue (es invierte local/visita o da otro marcador para un cruce que en ya tiene) | en_duplicate (en lista el partido dos veces, invertido; se eliminó la copia y match_id apunta al que se conservó)"
+      "description": "awarded (en trae el 3-0 oficial adjudicado, es el marcador jugado; la tabla confirma el oficial) | score (mismo cruce, otro marcador) | opponent (mismo local o visita y marcador, otro rival) | venue (es invierte local/visita o da otro marcador para un cruce que en ya tiene) | en_duplicate (en lista el partido dos veces, invertido; se eliminó la copia y match_id apunta al que se conservó)",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "es_home_club_id",
@@ -743,27 +1271,60 @@
     "primaryKey": [
      "match_id"
     ],
+    "missingValues": [
+     ""
+    ],
     "foreignKeys": [
      {
-      "fields": "match_id",
+      "fields": [
+       "match_id"
+      ],
       "reference": {
        "resource": "matches",
-       "fields": "match_id"
+       "fields": [
+        "match_id"
+       ]
       }
      },
      {
-      "fields": "es_source_id",
+      "fields": [
+       "es_home_club_id"
+      ],
+      "reference": {
+       "resource": "clubs",
+       "fields": [
+        "club_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "es_away_club_id"
+      ],
+      "reference": {
+       "resource": "clubs",
+       "fields": [
+        "club_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "es_source_id"
+      ],
       "reference": {
        "resource": "sources",
-       "fields": "source_id"
+       "fields": [
+        "source_id"
+       ]
       }
      }
     ]
    }
   },
   {
-   "name": "crosscheck",
-   "path": "crosscheck.csv",
+   "name": "crosschecks",
+   "path": "crosschecks.csv",
    "format": "csv",
    "encoding": "utf-8",
    "description": "Resumen del contraste en vs es por torneo (solo fase regular).",
@@ -772,7 +1333,10 @@
      {
       "name": "tournament_id",
       "type": "string",
-      "description": "FK tournaments"
+      "description": "FK tournaments",
+      "constraints": {
+       "required": true
+      }
      },
      {
       "name": "n_en",
@@ -842,184 +1406,19 @@
     "primaryKey": [
      "tournament_id"
     ],
+    "missingValues": [
+     ""
+    ],
     "foreignKeys": [
      {
-      "fields": "tournament_id",
+      "fields": [
+       "tournament_id"
+      ],
       "reference": {
        "resource": "tournaments",
-       "fields": "tournament_id"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "name": "standings",
-   "path": "standings.csv",
-   "format": "csv",
-   "encoding": "utf-8",
-   "description": "Una fila de una tabla de posiciones tal como la publica la fuente.",
-   "schema": {
-    "fields": [
-     {
-      "name": "stage_id",
-      "type": "string",
-      "description": "FK stages"
-     },
-     {
-      "name": "table_idx",
-      "type": "integer",
-      "description": "Número de bloque en la página (una fase puede tener varias tablas)"
-     },
-     {
-      "name": "table_kind",
-      "type": "string",
-      "description": "regular | aggregate (tabla acumulada o de descenso)"
-     },
-     {
-      "name": "club_id",
-      "type": "string",
-      "description": "FK clubs"
-     },
-     {
-      "name": "pos",
-      "type": "integer"
-     },
-     {
-      "name": "pld",
-      "type": "integer"
-     },
-     {
-      "name": "w",
-      "type": "integer"
-     },
-     {
-      "name": "d",
-      "type": "integer"
-     },
-     {
-      "name": "l",
-      "type": "integer"
-     },
-     {
-      "name": "gf",
-      "type": "integer"
-     },
-     {
-      "name": "ga",
-      "type": "integer"
-     },
-     {
-      "name": "pts",
-      "type": "integer",
-      "description": "Puntos oficiales (incluye descuentos y bonificaciones)"
-     },
-     {
-      "name": "win_points",
-      "type": "integer",
-      "description": "2 o 3 puntos por victoria"
-     },
-     {
-      "name": "adjust_points",
-      "type": "integer",
-      "description": "Descuentos/bonificaciones"
-     },
-     {
-      "name": "status",
-      "type": "string",
-      "description": "Marca de la fuente: C campeón, R descenso, ..."
-     },
-     {
-      "name": "source_id",
-      "type": "string",
-      "description": "FK sources"
-     }
-    ],
-    "primaryKey": [
-     "stage_id",
-     "table_idx",
-     "club_id"
-    ],
-    "foreignKeys": [
-     {
-      "fields": "stage_id",
-      "reference": {
-       "resource": "stages",
-       "fields": "stage_id"
-      }
-     },
-     {
-      "fields": "club_id",
-      "reference": {
-       "resource": "clubs",
-       "fields": "club_id"
-      }
-     },
-     {
-      "fields": "source_id",
-      "reference": {
-       "resource": "sources",
-       "fields": "source_id"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "name": "validation",
-   "path": "validation.csv",
-   "format": "csv",
-   "encoding": "utf-8",
-   "description": "Contraste de cada tabla publicada contra la suma de sus partidos.",
-   "schema": {
-    "fields": [
-     {
-      "name": "stage_id",
-      "type": "string",
-      "description": "FK stages"
-     },
-     {
-      "name": "table_idx",
-      "type": "integer"
-     },
-     {
-      "name": "status",
-      "type": "string",
-      "description": "ok | goals_only (G/E/P cuadran, goles no) | mismatch | no_matches"
-     },
-     {
-      "name": "scope",
-      "type": "string",
-      "description": "section (partidos de la misma sección) | tournament (todo el torneo: incluye interzonales)"
-     },
-     {
-      "name": "n_teams",
-      "type": "integer"
-     },
-     {
-      "name": "n_matches",
-      "type": "integer"
-     },
-     {
-      "name": "n_mismatched",
-      "type": "integer"
-     },
-     {
-      "name": "detail",
-      "type": "string",
-      "description": "Primeras diferencias: tabla vs partidos"
-     }
-    ],
-    "primaryKey": [
-     "stage_id",
-     "table_idx"
-    ],
-    "foreignKeys": [
-     {
-      "fields": "stage_id",
-      "reference": {
-       "resource": "stages",
-       "fields": "stage_id"
+       "fields": [
+        "tournament_id"
+       ]
       }
      }
     ]
@@ -1029,7 +1428,7 @@
    "name": "primera-sqlite",
    "path": "primera.sqlite",
    "format": "sqlite",
-   "description": "Las mismas tablas en una base SQLite, con claves foráneas y las vistas v_matches y v_standings (partidos y tablas con nombres y temporada)."
+   "description": "Las mismas tablas en SQLite (esquema v2): restricciones NOT NULL/CHECK/UNIQUE, claves foráneas (también compuestas), índices, disparadores y las vistas v_matches, v_standings, v_seasons, v_clubs, v_referees, v_players."
   }
  ]
 }

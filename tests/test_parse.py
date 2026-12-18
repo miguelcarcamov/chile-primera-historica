@@ -47,8 +47,8 @@ def test_mixed_formats():
 def test_build_and_validation(tmp_path):
     subprocess.run([sys.executable, "-m", "scraper.build", "--offline", "--raw", str(HERE / "raw"),
                     "--out", str(tmp_path)], check=True, cwd=HERE.parent)
-    val = list(csv.DictReader(open(tmp_path / "validation.csv")))
-    st = {v["stage_id"]: v["status"] for v in val}
+    val = list(csv.DictReader(open(tmp_path / "standing_tables.csv")))
+    st = {v["stage_id"]: v["validation_status"] for v in val if v["validation_status"]}
     print(st)
     assert st["1933-campeonato--main"] == "ok"                 # real 1933 data: matrix reproduces the table
     assert st["1999-apertura--torneo-apertura"] == "ok"

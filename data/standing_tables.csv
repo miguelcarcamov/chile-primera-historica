@@ -1,0 +1,247 @@
+stage_id,table_idx,table_kind,source_id,validation_status,scope,n_teams,n_matches,n_mismatched,validation_detail
+1933-campeonato--main,2,regular,1933-campeonato-nacional-primera-division,ok,section,8,28,0,
+1934-campeonato--main,2,regular,1934-campeonato-nacional-primera-division,ok,section,12,66,0,
+1935-campeonato--main,2,regular,1935-campeonato-nacional-primera-division,ok,section,6,30,0,
+1936-campeonato--main,2,regular,1936-campeonato-nacional-primera-division,ok,section,6,30,0,
+1937-campeonato--main,2,regular,1937-campeonato-nacional-primera-division,mismatch,section,7,42,6,"deportes-magallanes: table {'w': 7, 'd': 2, 'l': 3, 'gf': 38, 'ga': 32} vs matches {'w': 4, 'd': 4, 'l': 4, 'gf': 38, 'ga': 32} ; union-espanola: table {'w': 8, 'd': 0, 'l': 4, 'gf': 22, 'ga': 21} vs matches {'w': 6, 'd': 1, 'l': 5, 'gf': 22, 'ga': 21} ; santiago-morning: table {'w': 6, 'd': 1, 'l': 5, 'gf': 39, 'ga': 34} vs matches {'w': 6, 'd': 1, 'l': 5, 'gf': 38, 'ga': 33} ; audax-italiano: table {'w': 5, 'd': 2, 'l': 5, 'gf': 33, 'ga': 35} vs matches {'w': 6, 'd': 2, 'l': 4, 'gf': 33, 'ga': 34} ; badminton-f-c: table {'w': 2, 'd': 2, 'l': 8, 'gf': 31, 'ga': 49} vs matches {'w': 1, 'd': 3, 'l': 8, 'gf': 31, 'ga': 49} ; santiago-wanderers: table {'w': 0, 'd': 0, 'l': 12, 'gf': 18, 'ga': 37} vs matches {'w': 3, 'd': 0, 'l': 9, 'gf': 17, 'ga': 37}"
+1938-campeonato--main,2,regular,1938-campeonato-nacional-primera-division,ok,section,7,42,0,
+1939-campeonato--final-standings,7,regular,1939-campeonato-nacional-primera-division,no_matches,section,10,0,0,
+1939-campeonato--first-stage,2,regular,1939-campeonato-nacional-primera-division,ok,section,10,45,0,
+1939-campeonato--second-stage,4,regular,1939-campeonato-nacional-primera-division,ok,section,9,36,0,
+1939-campeonato--third-stage,6,regular,1939-campeonato-nacional-primera-division,mismatch,section,8,24,6,"audax-italiano: table {'w': 3, 'd': 2, 'l': 2, 'gf': 21, 'ga': 17} vs matches {'w': 3, 'd': 1, 'l': 2, 'gf': 20, 'ga': 16} ; santiago-morning: table {'w': 4, 'd': 0, 'l': 3, 'gf': 22, 'ga': 18} vs matches {'w': 2, 'd': 0, 'l': 3, 'gf': 11, 'ga': 12} ; club-de-deportes-green-cross: table {'w': 3, 'd': 2, 'l': 2, 'gf': 25, 'ga': 20} vs matches {'w': 2, 'd': 2, 'l': 1, 'gf': 17, 'ga': 12} ; club-deportivo-universidad-catolica: table {'w': 2, 'd': 3, 'l': 2, 'gf': 12, 'ga': 12} vs matches {'w': 2, 'd': 2, 'l': 2, 'gf': 11, 'ga': 11} ; badminton-f-c: table {'w': 2, 'd': 2, 'l': 3, 'gf': 15, 'ga': 24} vs matches {'w': 2, 'd': 2, 'l': 2, 'gf': 14, 'ga': 20} ; club-universidad-de-chile: table {'w': 1, 'd': 2, 'l': 4, 'gf': 14, 'ga': 20} vs matches {'w': 1, 'd': 2, 'l': 3, 'gf': 13, 'ga': 17}"
+1940-campeonato--schedule,2,regular,1940-campeonato-nacional-primera-division,ok,tournament,10,90,0,
+1941-campeonato--main,2,regular,1941-campeonato-nacional-primera-division,ok,section,10,88,0,
+1942-campeonato--main,2,regular,1942-campeonato-nacional-primera-division,ok,section,10,90,0,
+1943-campeonato--main,2,regular,1943-campeonato-nacional-primera-division,ok,section,10,90,0,
+1944-campeonato--main,2,regular,1944-campeonato-nacional-primera-division,goals_only,section,12,132,2,"santiago-national-f-c: table {'w': 10, 'd': 1, 'l': 11, 'gf': 60, 'ga': 57} vs matches {'w': 10, 'd': 1, 'l': 11, 'gf': 61, 'ga': 56} ; everton-de-vina-del-mar: table {'w': 4, 'd': 5, 'l': 13, 'gf': 41, 'ga': 65} vs matches {'w': 4, 'd': 5, 'l': 13, 'gf': 40, 'ga': 66}"
+1945-campeonato--main,2,regular,1945-campeonato-nacional-primera-division,ok,section,12,132,0,
+1946-campeonato--aggregate-standings,7,aggregate,1946-campeonato-nacional-primera-division,,,,,,
+1946-campeonato--championship-stage,4,regular,1946-campeonato-nacional-primera-division,mismatch,section,6,13,4,"audax-italiano: table {'w': 3, 'd': 2, 'l': 0, 'gf': 7, 'ga': 4} vs matches {'w': 3, 'd': 1, 'l': 0, 'gf': 6, 'ga': 3} ; santiago-wanderers: table {'w': 2, 'd': 2, 'l': 1, 'gf': 6, 'ga': 6} vs matches {'w': 2, 'd': 1, 'l': 1, 'gf': 5, 'ga': 5} ; club-universidad-de-chile: table {'w': 0, 'd': 5, 'l': 0, 'gf': 7, 'ga': 7} vs matches {'w': 0, 'd': 4, 'l': 0, 'gf': 5, 'ga': 5} ; colo-colo: table {'w': 0, 'd': 1, 'l': 4, 'gf': 3, 'ga': 9} vs matches {'w': 0, 'd': 0, 'l': 4, 'gf': 1, 'ga': 7}"
+1946-campeonato--first-stage,2,regular,1946-campeonato-nacional-primera-division,mismatch,section,13,156,2,"santiago-morning: table {'w': 8, 'd': 6, 'l': 10, 'gf': 50, 'ga': 52} vs matches {'w': 7, 'd': 6, 'l': 11, 'gf': 48, 'ga': 52} ; santiago-national-f-c: table {'w': 4, 'd': 6, 'l': 14, 'gf': 47, 'ga': 79} vs matches {'w': 5, 'd': 6, 'l': 13, 'gf': 47, 'ga': 77}"
+1946-campeonato--non-championship-stage,6,regular,1946-campeonato-nacional-primera-division,mismatch,section,7,20,2,"everton-de-vina-del-mar: table {'w': 3, 'd': 2, 'l': 1, 'gf': 15, 'ga': 12} vs matches {'w': 3, 'd': 1, 'l': 1, 'gf': 13, 'ga': 10} ; santiago-morning: table {'w': 0, 'd': 2, 'l': 4, 'gf': 10, 'ga': 17} vs matches {'w': 0, 'd': 1, 'l': 4, 'gf': 8, 'ga': 15}"
+1947-campeonato--main,2,regular,1947-campeonato-nacional-primera-division,goals_only,section,13,156,2,"club-deportivo-universidad-catolica: table {'w': 9, 'd': 8, 'l': 7, 'gf': 47, 'ga': 39} vs matches {'w': 9, 'd': 8, 'l': 7, 'gf': 45, 'ga': 39} ; club-de-deportes-green-cross: table {'w': 10, 'd': 3, 'l': 11, 'gf': 45, 'ga': 51} vs matches {'w': 10, 'd': 3, 'l': 11, 'gf': 45, 'ga': 49}"
+1948-campeonato--main,2,regular,1948-campeonato-nacional-primera-division,mismatch,section,13,156,2,"santiago-morning: table {'w': 11, 'd': 5, 'l': 8, 'gf': 46, 'ga': 40} vs matches {'w': 10, 'd': 6, 'l': 8, 'gf': 46, 'ga': 40} ; santiago-national-f-c: table {'w': 4, 'd': 0, 'l': 20, 'gf': 39, 'ga': 79} vs matches {'w': 4, 'd': 1, 'l': 19, 'gf': 39, 'ga': 79}"
+1949-campeonato--main,2,regular,1949-campeonato-nacional-primera-division,ok,section,12,132,0,
+1950-campeonato--main,2,regular,1950-campeonato-nacional-primera-division,ok,section,12,132,0,
+1951-campeonato--championship-stage,4,regular,1951-campeonato-nacional-primera-division,ok,section,6,15,0,
+1951-campeonato--championship-stage-aggregate-top-standings,5,aggregate,1951-campeonato-nacional-primera-division,,,,,,
+1951-campeonato--first-stage,2,regular,1951-campeonato-nacional-primera-division,goals_only,section,12,132,2,"colo-colo: table {'w': 11, 'd': 6, 'l': 5, 'gf': 45, 'ga': 35} vs matches {'w': 11, 'd': 6, 'l': 5, 'gf': 45, 'ga': 34} ; santiago-wanderers: table {'w': 6, 'd': 6, 'l': 10, 'gf': 35, 'ga': 39} vs matches {'w': 6, 'd': 6, 'l': 10, 'gf': 34, 'ga': 39}"
+1951-campeonato--relegation-stage,8,regular,1951-campeonato-nacional-primera-division,ok,section,6,15,0,
+1952-campeonato--main,3,regular,1952-campeonato-nacional-primera-division,no_matches,section,12,0,0,
+1953-campeonato--main,2,regular,1953-campeonato-nacional-primera-division,mismatch,section,14,182,1,"club-de-deportes-green-cross: table {'w': 11, 'd': 5, 'l': 10, 'gf': 49, 'ga': 49} vs matches {'w': 10, 'd': 7, 'l': 9, 'gf': 49, 'ga': 49}"
+1954-campeonato--aggregate-table,7,aggregate,1954-campeonato-nacional-primera-division,,,,,,
+1954-campeonato--championship-stage,4,regular,1954-campeonato-nacional-primera-division,mismatch,section,8,26,4,"audax-italiano: table {'w': 4, 'd': 3, 'l': 0, 'gf': 15, 'ga': 8} vs matches {'w': 4, 'd': 2, 'l': 0, 'gf': 14, 'ga': 7} ; badminton-f-c: table {'w': 2, 'd': 5, 'l': 0, 'gf': 16, 'ga': 13} vs matches {'w': 2, 'd': 4, 'l': 0, 'gf': 15, 'ga': 12} ; santiago-wanderers: table {'w': 2, 'd': 3, 'l': 2, 'gf': 10, 'ga': 10} vs matches {'w': 1, 'd': 3, 'l': 2, 'gf': 7, 'ga': 8} ; club-deportivo-palestino: table {'w': 0, 'd': 1, 'l': 6, 'gf': 12, 'ga': 23} vs matches {'w': 0, 'd': 1, 'l': 5, 'gf': 10, 'ga': 20}"
+1954-campeonato--first-stage,2,regular,1954-campeonato-nacional-primera-division,ok,section,14,182,0,
+1954-campeonato--relegation-stage,6,regular,1954-campeonato-nacional-primera-division,mismatch,section,6,14,2,"rangers-de-talca: table {'w': 2, 'd': 1, 'l': 2, 'gf': 13, 'ga': 10} vs matches {'w': 2, 'd': 0, 'l': 2, 'gf': 11, 'ga': 8} ; union-espanola: table {'w': 1, 'd': 1, 'l': 3, 'gf': 8, 'ga': 13} vs matches {'w': 1, 'd': 0, 'l': 3, 'gf': 6, 'ga': 11}"
+1955-campeonato--championship-stage,4,regular,1955-campeonato-nacional-primera-division,mismatch,section,8,27,2,"club-universidad-de-chile: table {'w': 4, 'd': 1, 'l': 2, 'gf': 19, 'ga': 17} vs matches {'w': 4, 'd': 0, 'l': 2, 'gf': 17, 'ga': 15} ; deportes-magallanes: table {'w': 2, 'd': 3, 'l': 2, 'gf': 12, 'ga': 11} vs matches {'w': 2, 'd': 2, 'l': 2, 'gf': 10, 'ga': 9}"
+1955-campeonato--championship-stage-aggregate-table,5,aggregate,1955-campeonato-nacional-primera-division,,,,,,
+1955-campeonato--first-stage,2,regular,1955-campeonato-nacional-primera-division,ok,section,14,182,0,
+1955-campeonato--relegation-stage,7,regular,1955-campeonato-nacional-primera-division,ok,section,6,15,0,
+1955-campeonato--relegation-stage-aggregate-table,8,aggregate,1955-campeonato-nacional-primera-division,,,,,,
+1956-campeonato--main,2,regular,1956-campeonato-nacional-primera-division,ok,section,14,182,0,
+1957-campeonato--main,2,regular,1957-campeonato-nacional-primera-division,ok,section,14,182,0,
+1957-campeonato--relegation-play-off,3,regular,1957-campeonato-nacional-primera-division,no_matches,section,3,0,0,
+1958-campeonato--main,1,regular,1958-campeonato-nacional-primera-division,ok,section,14,182,0,
+1959-campeonato--main,1,regular,1959-campeonato-nacional-primera-division,ok,section,14,182,0,
+1960-campeonato--main,1,regular,1960-campeonato-nacional-primera-division,ok,section,14,182,0,
+1961-campeonato--main,1,regular,1961-campeonato-nacional-primera-division,goals_only,section,14,182,3,"club-deportivo-palestino: table {'w': 11, 'd': 3, 'l': 12, 'gf': 47, 'ga': 60} vs matches {'w': 11, 'd': 3, 'l': 12, 'gf': 49, 'ga': 60} ; badminton-f-c: table {'w': 7, 'd': 8, 'l': 11, 'gf': 38, 'ga': 52} vs matches {'w': 7, 'd': 8, 'l': 11, 'gf': 38, 'ga': 53} ; san-luis-de-quillota: table {'w': 5, 'd': 5, 'l': 16, 'gf': 36, 'ga': 58} vs matches {'w': 5, 'd': 5, 'l': 16, 'gf': 36, 'ga': 59}"
+1962-campeonato--main,1,regular,1962-campeonato-nacional-primera-division,ok,section,18,306,0,
+1963-campeonato--main,1,regular,1963-campeonato-nacional-primera-division,goals_only,section,18,306,2,"deportes-la-serena: table {'w': 18, 'd': 7, 'l': 9, 'gf': 64, 'ga': 54} vs matches {'w': 18, 'd': 7, 'l': 9, 'gf': 63, 'ga': 53} ; o-higgins-f-c: table {'w': 10, 'd': 4, 'l': 20, 'gf': 41, 'ga': 58} vs matches {'w': 10, 'd': 4, 'l': 20, 'gf': 40, 'ga': 57}"
+1964-campeonato--main,1,regular,1964-campeonato-nacional-primera-division,goals_only,section,18,306,2,"colo-colo: table {'w': 18, 'd': 4, 'l': 12, 'gf': 75, 'ga': 52} vs matches {'w': 18, 'd': 4, 'l': 12, 'gf': 75, 'ga': 51} ; union-san-felipe: table {'w': 8, 'd': 10, 'l': 16, 'gf': 51, 'ga': 70} vs matches {'w': 8, 'd': 10, 'l': 16, 'gf': 50, 'ga': 70}"
+1965-campeonato--main,1,regular,1965-campeonato-nacional-primera-division,ok,section,18,306,0,
+1966-campeonato--main,1,regular,1966-campeonato-nacional-primera-division,ok,section,18,306,0,
+1967-campeonato--main,1,regular,1967-campeonato-nacional-primera-division,ok,section,18,306,0,
+1968-campeonato--final-stage-serie-a,13,regular,1968-campeonato-nacional-primera-division,ok,section,4,12,0,
+1968-campeonato--final-stage-serie-b,15,regular,1968-campeonato-nacional-primera-division,ok,section,4,12,0,
+1968-campeonato--final-stage-torneo-nacional,11,regular,1968-campeonato-nacional-primera-division,goals_only,section,10,90,4,"club-deportivo-palestino: table {'w': 7, 'd': 6, 'l': 5, 'gf': 37, 'ga': 34} vs matches {'w': 7, 'd': 6, 'l': 5, 'gf': 34, 'ga': 33} ; audax-italiano: table {'w': 5, 'd': 5, 'l': 8, 'gf': 20, 'ga': 26} vs matches {'w': 5, 'd': 5, 'l': 8, 'gf': 29, 'ga': 36} ; deportes-temuco: table {'w': 5, 'd': 5, 'l': 8, 'gf': 29, 'ga': 36} vs matches {'w': 5, 'd': 5, 'l': 8, 'gf': 20, 'ga': 26} ; santiago-morning: table {'w': 5, 'd': 4, 'l': 9, 'gf': 32, 'ga': 46} vs matches {'w': 5, 'd': 4, 'l': 9, 'gf': 31, 'ga': 43}"
+1968-campeonato--first-stage-5th-place-play-off,3,regular,1968-campeonato-nacional-primera-division,ok,section,3,9,0,
+1968-campeonato--first-stage-5th-place-play-off,7,regular,1968-campeonato-nacional-primera-division,ok,section,4,9,0,
+1968-campeonato--second-stage-torneo-promocional,9,regular,1968-campeonato-nacional-primera-division,mismatch,section,8,56,3,"deportes-magallanes: table {'w': 5, 'd': 6, 'l': 3, 'gf': 29, 'ga': 24} vs matches {'w': 5, 'd': 6, 'l': 3, 'gf': 29, 'ga': 25} ; union-la-calera: table {'w': 4, 'd': 4, 'l': 6, 'gf': 27, 'ga': 22} vs matches {'w': 5, 'd': 2, 'l': 7, 'gf': 27, 'ga': 22} ; union-san-felipe: table {'w': 2, 'd': 4, 'l': 8, 'gf': 18, 'ga': 26} vs matches {'w': 2, 'd': 4, 'l': 8, 'gf': 17, 'ga': 24}"
+1968-metropolitano--first-stage-torneo-metropolitano,1,regular,1968-campeonato-nacional-primera-division,ok,section,8,56,0,
+1968-provincial--first-stage-torneo-provincial,5,regular,1968-campeonato-nacional-primera-division,ok,section,10,90,0,
+1969-campeonato--final-stage-liguilla-final,11,regular,1969-campeonato-nacional-primera-division,ok,section,6,15,0,
+1969-campeonato--final-stage-relegation-play-off,13,regular,1969-campeonato-nacional-primera-division,no_matches,section,2,0,0,
+1969-campeonato--torneo-nacional-zona-a,5,regular,1969-campeonato-nacional-primera-division,ok,tournament,9,162,0,
+1969-campeonato--torneo-nacional-zona-b,8,regular,1969-campeonato-nacional-primera-division,ok,tournament,9,162,0,
+1969-metropolitano--first-stage-torneo-metropolitano,1,regular,1969-campeonato-nacional-primera-division,ok,section,8,56,0,
+1969-provincial--first-stage-torneo-provincial,3,regular,1969-campeonato-nacional-primera-division,ok,section,10,90,0,
+1970-campeonato--championship-stage,10,regular,1970-campeonato-nacional-primera-division,mismatch,section,8,27,2,"deportes-concepcion: table {'w': 3, 'd': 1, 'l': 3, 'gf': 13, 'ga': 13} vs matches {'w': 3, 'd': 0, 'l': 3, 'gf': 12, 'ga': 12} ; lota-schwager: table {'w': 1, 'd': 1, 'l': 5, 'gf': 8, 'ga': 17} vs matches {'w': 1, 'd': 0, 'l': 5, 'gf': 7, 'ga': 16}"
+1970-campeonato--championship-stage-relegation-play-off,13,regular,1970-campeonato-nacional-primera-division,no_matches,section,2,0,0,
+1970-campeonato--national-tournament-zona-a,5,regular,1970-campeonato-nacional-primera-division,mismatch,tournament,9,189,5,"club-deportivo-universidad-catolica: table {'w': 10, 'd': 2, 'l': 6, 'gf': 35, 'ga': 27} vs matches {'w': 14, 'd': 2, 'l': 9, 'gf': 48, 'ga': 43} ; lota-schwager: table {'w': 9, 'd': 6, 'l': 3, 'gf': 21, 'ga': 13} vs matches {'w': 10, 'd': 6, 'l': 8, 'gf': 28, 'ga': 29} ; deportes-concepcion: table {'w': 6, 'd': 7, 'l': 5, 'gf': 23, 'ga': 20} vs matches {'w': 9, 'd': 7, 'l': 8, 'gf': 35, 'ga': 32} ; club-universidad-de-chile: table {'w': 8, 'd': 5, 'l': 5, 'gf': 18, 'ga': 12} vs matches {'w': 12, 'd': 5, 'l': 8, 'gf': 29, 'ga': 20} ; audax-italiano: table {'w': 7, 'd': 2, 'l': 9, 'gf': 18, 'ga': 21} vs matches {'w': 6, 'd': 4, 'l': 8, 'gf': 18, 'ga': 21}"
+1970-campeonato--national-tournament-zona-b,8,regular,1970-campeonato-nacional-primera-division,mismatch,tournament,9,189,5,"union-espanola: table {'w': 10, 'd': 7, 'l': 1, 'gf': 35, 'ga': 18} vs matches {'w': 16, 'd': 7, 'l': 2, 'gf': 52, 'ga': 23} ; everton-de-vina-del-mar: table {'w': 11, 'd': 3, 'l': 4, 'gf': 34, 'ga': 22} vs matches {'w': 14, 'd': 3, 'l': 8, 'gf': 44, 'ga': 30} ; colo-colo: table {'w': 7, 'd': 6, 'l': 5, 'gf': 26, 'ga': 23} vs matches {'w': 13, 'd': 6, 'l': 6, 'gf': 45, 'ga': 32} ; deportes-temuco: table {'w': 6, 'd': 6, 'l': 6, 'gf': 24, 'ga': 21} vs matches {'w': 6, 'd': 6, 'l': 13, 'gf': 27, 'ga': 39} ; deportes-magallanes: table {'w': 6, 'd': 5, 'l': 7, 'gf': 29, 'ga': 30} vs matches {'w': 6, 'd': 5, 'l': 7, 'gf': 28, 'ga': 29}"
+1970-metropolitano--first-stage-torneo-metropolitano,1,regular,1970-campeonato-nacional-primera-division,ok,section,8,56,0,
+1970-provincial--first-stage-torneo-provincial,3,regular,1970-campeonato-nacional-primera-division,ok,section,10,90,0,
+1971-campeonato--main,1,regular,1971-campeonato-nacional-primera-division,ok,section,18,306,0,
+1971-campeonato--relegation-play-off,3,regular,1971-campeonato-nacional-primera-division,no_matches,section,2,0,0,
+1972-campeonato--main,1,regular,1972-campeonato-nacional-primera-division,goals_only,section,18,306,2,"deportes-magallanes: table {'w': 13, 'd': 11, 'l': 10, 'gf': 62, 'ga': 54} vs matches {'w': 13, 'd': 11, 'l': 10, 'gf': 62, 'ga': 55} ; deportes-antofagasta: table {'w': 10, 'd': 4, 'l': 20, 'gf': 42, 'ga': 66} vs matches {'w': 10, 'd': 4, 'l': 20, 'gf': 43, 'ga': 66}"
+1973-campeonato--main,1,regular,1973-campeonato-nacional-primera-division,goals_only,section,18,306,2,"club-deportivo-palestino: table {'w': 8, 'd': 10, 'l': 16, 'gf': 37, 'ga': 58} vs matches {'w': 8, 'd': 10, 'l': 16, 'gf': 38, 'ga': 58} ; club-deportivo-universidad-catolica: table {'w': 5, 'd': 11, 'l': 18, 'gf': 43, 'ga': 62} vs matches {'w': 5, 'd': 11, 'l': 18, 'gf': 43, 'ga': 63}"
+1974-campeonato--standing,1,regular,1974-campeonato-nacional-primera-division,ok,tournament,18,306,0,
+1975-campeonato--liguilla-pre-copa-libertadores,11,regular,1975-campeonato-nacional-primera-division,ok,section,4,6,0,
+1975-campeonato--main,1,regular,1975-campeonato-nacional-primera-division,goals_only,section,18,306,3,"club-deportivo-palestino: table {'w': 13, 'd': 13, 'l': 8, 'gf': 66, 'ga': 49} vs matches {'w': 13, 'd': 13, 'l': 8, 'gf': 66, 'ga': 50} ; rangers-de-talca: table {'w': 9, 'd': 9, 'l': 16, 'gf': 50, 'ga': 66} vs matches {'w': 9, 'd': 9, 'l': 16, 'gf': 51, 'ga': 65} ; o-higgins-f-c: table {'w': 8, 'd': 9, 'l': 17, 'gf': 46, 'ga': 59} vs matches {'w': 8, 'd': 9, 'l': 17, 'gf': 46, 'ga': 60}"
+1976-campeonato--liguilla-pre-copa-libertadores,11,regular,1976-campeonato-nacional-primera-division,ok,section,4,6,0,
+1976-campeonato--main,1,regular,1976-campeonato-nacional-primera-division,mismatch,section,18,305,2,"club-universidad-de-chile: table {'w': 17, 'd': 11, 'l': 6, 'gf': 70, 'ga': 41} vs matches {'w': 17, 'd': 10, 'l': 6, 'gf': 68, 'ga': 39} ; club-deportivo-palestino: table {'w': 16, 'd': 10, 'l': 8, 'gf': 67, 'ga': 53} vs matches {'w': 16, 'd': 9, 'l': 8, 'gf': 65, 'ga': 51}"
+1976-campeonato--promotion-relegation-liguilla,13,regular,1976-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+1977-campeonato--liguilla-pre-copa-libertadores,11,regular,1977-campeonato-nacional-primera-division,ok,section,4,6,0,
+1977-campeonato--main,1,regular,1977-campeonato-nacional-primera-division,mismatch,section,18,306,3,"deportes-temuco: table {'w': 10, 'd': 10, 'l': 14, 'gf': 46, 'ga': 62} vs matches {'w': 9, 'd': 12, 'l': 13, 'gf': 46, 'ga': 62} ; deportes-ovalle: table {'w': 6, 'd': 15, 'l': 13, 'gf': 42, 'ga': 52} vs matches {'w': 9, 'd': 9, 'l': 16, 'gf': 42, 'ga': 52} ; santiago-morning: table {'w': 9, 'd': 9, 'l': 16, 'gf': 37, 'ga': 50} vs matches {'w': 6, 'd': 15, 'l': 13, 'gf': 37, 'ga': 50}"
+1977-campeonato--promotion-relegation-liguilla,12,regular,1977-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+1978-campeonato--liguilla-pre-copa-libertadores,10,regular,1978-campeonato-nacional-primera-division,ok,section,4,6,0,
+1978-campeonato--main,1,regular,1978-campeonato-nacional-primera-division,mismatch,section,18,302,6,"cobreloa: table {'w': 22, 'd': 5, 'l': 7, 'gf': 69, 'ga': 37} vs matches {'w': 22, 'd': 4, 'l': 6, 'gf': 67, 'ga': 34} ; o-higgins-f-c: table {'w': 17, 'd': 8, 'l': 9, 'gf': 64, 'ga': 39} vs matches {'w': 16, 'd': 8, 'l': 8, 'gf': 62, 'ga': 37} ; union-espanola: table {'w': 17, 'd': 7, 'l': 10, 'gf': 52, 'ga': 41} vs matches {'w': 16, 'd': 7, 'l': 10, 'gf': 51, 'ga': 42} ; everton-de-vina-del-mar: table {'w': 14, 'd': 12, 'l': 8, 'gf': 55, 'ga': 40} vs matches {'w': 13, 'd': 11, 'l': 7, 'gf': 54, 'ga': 37} ; club-deportivo-universidad-catolica: table {'w': 11, 'd': 11, 'l': 12, 'gf': 43, 'ga': 37} vs matches {'w': 11, 'd': 11, 'l': 12, 'gf': 44, 'ga': 38} ; santiago-morning: table {'w': 10, 'd': 12, 'l': 12, 'gf': 43, 'ga': 49} vs matches {'w': 10, 'd': 12, 'l': 12, 'gf': 43, 'ga': 50}"
+1978-campeonato--promotion-relegation-liguilla,12,regular,1978-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+1979-campeonato--liguilla-pre-copa-libertadores,10,regular,1979-campeonato-nacional-primera-division,goals_only,section,4,6,2,"o-higgins-f-c: table {'w': 2, 'd': 1, 'l': 0, 'gf': 6, 'ga': 3} vs matches {'w': 2, 'd': 1, 'l': 0, 'gf': 7, 'ga': 4} ; cobreloa: table {'w': 0, 'd': 0, 'l': 3, 'gf': 0, 'ga': 3} vs matches {'w': 0, 'd': 0, 'l': 3, 'gf': 1, 'ga': 4}"
+1979-campeonato--main,1,regular,1979-campeonato-nacional-primera-division,mismatch,section,18,305,2,"club-universidad-de-chile: table {'w': 17, 'd': 8, 'l': 9, 'gf': 37, 'ga': 25} vs matches {'w': 17, 'd': 7, 'l': 9, 'gf': 36, 'ga': 24} ; o-higgins-f-c: table {'w': 18, 'd': 7, 'l': 9, 'gf': 47, 'ga': 40} vs matches {'w': 18, 'd': 6, 'l': 9, 'gf': 46, 'ga': 39}"
+1979-campeonato--promotion-relegation-liguilla,12,regular,1979-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+1980-campeonato--liguilla-pre-copa-libertadores,16,regular,1980-campeonato-nacional-primera-division,ok,section,4,12,0,
+1980-campeonato--main,1,regular,1980-campeonato-nacional-primera-division,mismatch,section,18,304,4,"club-universidad-de-chile: table {'w': 16, 'd': 12, 'l': 6, 'gf': 38, 'ga': 21} vs matches {'w': 15, 'd': 12, 'l': 6, 'gf': 36, 'ga': 20} ; colo-colo: table {'w': 16, 'd': 10, 'l': 8, 'gf': 76, 'ga': 40} vs matches {'w': 16, 'd': 10, 'l': 7, 'gf': 75, 'ga': 38} ; deportes-concepcion: table {'w': 15, 'd': 11, 'l': 8, 'gf': 64, 'ga': 49} vs matches {'w': 15, 'd': 11, 'l': 7, 'gf': 63, 'ga': 47} ; o-higgins-f-c: table {'w': 15, 'd': 10, 'l': 9, 'gf': 47, 'ga': 32} vs matches {'w': 14, 'd': 10, 'l': 9, 'gf': 45, 'ga': 31}"
+1980-campeonato--promotion-relegation-liguilla,18,regular,1980-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+1981-campeonato--liguilla-pre-copa-libertadores,10,regular,1981-campeonato-nacional-primera-division,ok,section,4,6,0,
+1981-campeonato--main,1,regular,1981-campeonato-nacional-primera-division,ok,section,16,240,0,
+1981-campeonato--promotion-relegation-liguilla,11,regular,1981-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+1982-campeonato--liguilla-pre-copa-libertadores,10,regular,1982-campeonato-nacional-primera-division,mismatch,section,4,6,2,"deportes-magallanes: table {'w': 1, 'd': 1, 'l': 1, 'gf': 2, 'ga': 4} vs matches {'w': 0, 'd': 1, 'l': 2, 'gf': 1, 'ga': 5} ; naval-de-talcahuano: table {'w': 0, 'd': 0, 'l': 3, 'gf': 1, 'ga': 6} vs matches {'w': 1, 'd': 0, 'l': 2, 'gf': 2, 'ga': 5}"
+1982-campeonato--main,1,regular,1982-campeonato-nacional-primera-division,ok,section,16,240,0,
+1982-campeonato--promotion-relegation-liguilla,11,regular,1982-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+1983-campeonato--liguilla-pre-copa-libertadores,10,regular,1983-campeonato-nacional-primera-division,ok,section,4,6,0,
+1983-campeonato--main,1,regular,1983-campeonato-nacional-primera-division,mismatch,section,22,460,4,"club-universidad-de-chile: table {'w': 21, 'd': 11, 'l': 10, 'gf': 58, 'ga': 41} vs matches {'w': 21, 'd': 10, 'l': 9, 'gf': 58, 'ga': 40} ; deportes-magallanes: table {'w': 19, 'd': 12, 'l': 11, 'gf': 85, 'ga': 62} vs matches {'w': 18, 'd': 12, 'l': 11, 'gf': 84, 'ga': 62} ; club-deportivo-universidad-catolica: table {'w': 15, 'd': 16, 'l': 11, 'gf': 80, 'ga': 64} vs matches {'w': 15, 'd': 15, 'l': 11, 'gf': 79, 'ga': 63} ; union-espanola: table {'w': 14, 'd': 5, 'l': 23, 'gf': 56, 'ga': 75} vs matches {'w': 14, 'd': 5, 'l': 23, 'gf': 57, 'ga': 76}"
+1984-campeonato--championship-liguilla,9,regular,1984-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+1984-campeonato--north-zone,1,regular,1984-campeonato-nacional-primera-division,goals_only,tournament,13,338,2,"colo-colo: table {'w': 14, 'd': 8, 'l': 4, 'gf': 52, 'ga': 21} vs matches {'w': 14, 'd': 8, 'l': 4, 'gf': 53, 'ga': 22} ; santiago-wanderers: table {'w': 6, 'd': 10, 'l': 10, 'gf': 21, 'ga': 29} vs matches {'w': 6, 'd': 10, 'l': 10, 'gf': 22, 'ga': 30}"
+1984-campeonato--relegation-play-off,7,regular,1984-campeonato-nacional-primera-division,no_matches,section,2,0,0,
+1984-campeonato--south-zone,5,regular,1984-campeonato-nacional-primera-division,mismatch,tournament,13,338,2,"union-espanola: table {'w': 13, 'd': 9, 'l': 4, 'gf': 34, 'ga': 16} vs matches {'w': 12, 'd': 10, 'l': 4, 'gf': 34, 'ga': 18} ; c-d-arturo-fernandez-vial: table {'w': 8, 'd': 6, 'l': 12, 'gf': 25, 'ga': 36} vs matches {'w': 8, 'd': 7, 'l': 11, 'gf': 27, 'ga': 36}"
+1985-campeonato--liguilla-pre-copa-libertadores,10,regular,1985-campeonato-nacional-primera-division,ok,section,4,6,0,
+1985-campeonato--main,1,regular,1985-campeonato-nacional-primera-division,mismatch,section,20,379,2,"cobreloa: table {'w': 21, 'd': 10, 'l': 7, 'gf': 65, 'ga': 24} vs matches {'w': 21, 'd': 10, 'l': 6, 'gf': 65, 'ga': 22} ; cobresal: table {'w': 18, 'd': 10, 'l': 10, 'gf': 66, 'ga': 40} vs matches {'w': 17, 'd': 10, 'l': 10, 'gf': 64, 'ga': 40}"
+1986-campeonato--liguilla-pre-copa-libertadores,11,regular,1986-campeonato-nacional-primera-division,goals_only,section,4,6,2,"cobreloa: table {'w': 2, 'd': 1, 'l': 0, 'gf': 5, 'ga': 3} vs matches {'w': 2, 'd': 1, 'l': 0, 'gf': 6, 'ga': 3} ; huachipato-fc: table {'w': 1, 'd': 0, 'l': 2, 'gf': 2, 'ga': 3} vs matches {'w': 1, 'd': 0, 'l': 2, 'gf': 2, 'ga': 4}"
+1986-campeonato--main,1,regular,1986-campeonato-nacional-primera-division,mismatch,section,18,306,6,"cobresal: table {'w': 13, 'd': 14, 'l': 7, 'gf': 53, 'ga': 35} vs matches {'w': 13, 'd': 15, 'l': 6, 'gf': 53, 'ga': 34} ; deportes-concepcion: table {'w': 10, 'd': 15, 'l': 9, 'gf': 40, 'ga': 44} vs matches {'w': 9, 'd': 16, 'l': 9, 'gf': 39, 'ga': 44} ; san-luis-de-quillota: table {'w': 7, 'd': 17, 'l': 10, 'gf': 39, 'ga': 43} vs matches {'w': 6, 'd': 18, 'l': 10, 'gf': 38, 'ga': 43} ; union-espanola: table {'w': 9, 'd': 12, 'l': 13, 'gf': 45, 'ga': 51} vs matches {'w': 9, 'd': 13, 'l': 12, 'gf': 45, 'ga': 50} ; rangers-de-talca: table {'w': 6, 'd': 17, 'l': 11, 'gf': 33, 'ga': 42} vs matches {'w': 5, 'd': 18, 'l': 11, 'gf': 33, 'ga': 43} ; union-san-felipe: table {'w': 8, 'd': 13, 'l': 13, 'gf': 37, 'ga': 50} vs matches {'w': 8, 'd': 14, 'l': 12, 'gf': 38, 'ga': 50}"
+1987-campeonato--liguilla-pre-copa-libertadores,10,regular,1987-campeonato-nacional-primera-division,ok,section,4,6,0,
+1987-campeonato--main,1,regular,1987-campeonato-nacional-primera-division,goals_only,section,16,240,3,"club-deportivo-universidad-catolica: table {'w': 21, 'd': 7, 'l': 2, 'gf': 51, 'ga': 16} vs matches {'w': 21, 'd': 7, 'l': 2, 'gf': 50, 'ga': 16} ; everton-de-vina-del-mar: table {'w': 9, 'd': 11, 'l': 10, 'gf': 33, 'ga': 32} vs matches {'w': 9, 'd': 11, 'l': 10, 'gf': 32, 'ga': 32} ; deportes-concepcion: table {'w': 7, 'd': 12, 'l': 11, 'gf': 31, 'ga': 40} vs matches {'w': 7, 'd': 12, 'l': 11, 'gf': 31, 'ga': 39}"
+1987-campeonato--promotion-relegation-liguilla,11,regular,1987-campeonato-nacional-primera-division,no_matches,section,3,0,0,
+1988-campeonato--main,1,regular,1988-campeonato-nacional-primera-division,ok,section,16,240,0,
+1988-campeonato--promotion-relegation-liguilla,12,regular,1988-campeonato-nacional-primera-division,ok,section,3,3,0,
+1989-campeonato--main,1,regular,1989-campeonato-nacional-primera-division,mismatch,section,16,239,2,"club-deportivo-universidad-catolica: table {'w': 17, 'd': 8, 'l': 5, 'gf': 59, 'ga': 22} vs matches {'w': 16, 'd': 8, 'l': 5, 'gf': 56, 'ga': 22} ; cobresal: table {'w': 13, 'd': 10, 'l': 7, 'gf': 50, 'ga': 31} vs matches {'w': 13, 'd': 10, 'l': 6, 'gf': 50, 'ga': 28}"
+1990-campeonato--main,1,regular,1990-campeonato-nacional-primera-division,goals_only,section,16,240,2,"deportes-la-serena: table {'w': 9, 'd': 12, 'l': 9, 'gf': 44, 'ga': 41} vs matches {'w': 9, 'd': 12, 'l': 9, 'gf': 43, 'ga': 41} ; club-universidad-de-chile: table {'w': 7, 'd': 12, 'l': 11, 'gf': 37, 'ga': 39} vs matches {'w': 7, 'd': 12, 'l': 11, 'gf': 37, 'ga': 38}"
+1991-campeonato--main,1,regular,1991-campeonato-nacional-primera-division,mismatch,section,16,239,5,"coquimbo-unido: table {'w': 15, 'd': 9, 'l': 6, 'gf': 41, 'ga': 31} vs matches {'w': 15, 'd': 9, 'l': 6, 'gf': 41, 'ga': 30} ; cobreloa: table {'w': 13, 'd': 5, 'l': 12, 'gf': 57, 'ga': 40} vs matches {'w': 13, 'd': 5, 'l': 12, 'gf': 56, 'ga': 40} ; deportes-antofagasta: table {'w': 8, 'd': 13, 'l': 11, 'gf': 22, 'ga': 24} vs matches {'w': 8, 'd': 13, 'l': 9, 'gf': 22, 'ga': 24} ; everton-de-vina-del-mar: table {'w': 10, 'd': 7, 'l': 13, 'gf': 35, 'ga': 39} vs matches {'w': 9, 'd': 7, 'l': 13, 'gf': 33, 'ga': 39} ; club-universidad-de-chile: table {'w': 7, 'd': 9, 'l': 14, 'gf': 36, 'ga': 39} vs matches {'w': 7, 'd': 9, 'l': 13, 'gf': 36, 'ga': 37}"
+1992-campeonato--main,1,regular,1992-campeonato-nacional-primera-division,ok,tournament,16,240,0,
+1993-campeonato--liguilla-pre-copa-libertadores-preliminary-round,13,regular,1993-campeonato-nacional-primera-division,mismatch,section,4,12,4,"union-espanola: table {'w': 2, 'd': 1, 'l': 0, 'gf': 2, 'ga': 0} vs matches {'w': 3, 'd': 1, 'l': 1, 'gf': 3, 'ga': 3} ; club-universidad-de-chile: table {'w': 1, 'd': 2, 'l': 0, 'gf': 3, 'ga': 2} vs matches {'w': 2, 'd': 2, 'l': 1, 'gf': 6, 'ga': 3} ; deportes-temuco: table {'w': 1, 'd': 1, 'l': 1, 'gf': 4, 'ga': 2} vs matches {'w': 2, 'd': 2, 'l': 1, 'gf': 6, 'ga': 3} ; cobreloa: table {'w': 0, 'd': 0, 'l': 3, 'gf': 1, 'ga': 6} vs matches {'w': 1, 'd': 0, 'l': 4, 'gf': 5, 'ga': 9}"
+1993-campeonato--main,1,regular,1993-campeonato-nacional-primera-division,goals_only,section,16,240,4,"deportes-la-serena: table {'w': 8, 'd': 11, 'l': 11, 'gf': 23, 'ga': 31} vs matches {'w': 8, 'd': 11, 'l': 11, 'gf': 24, 'ga': 32} ; provincial-osorno: table {'w': 9, 'd': 8, 'l': 13, 'gf': 23, 'ga': 33} vs matches {'w': 9, 'd': 8, 'l': 13, 'gf': 24, 'ga': 34} ; club-deportivo-palestino: table {'w': 10, 'd': 6, 'l': 14, 'gf': 28, 'ga': 42} vs matches {'w': 10, 'd': 6, 'l': 14, 'gf': 27, 'ga': 41} ; deportes-iquique: table {'w': 7, 'd': 5, 'l': 18, 'gf': 31, 'ga': 58} vs matches {'w': 7, 'd': 5, 'l': 18, 'gf': 31, 'ga': 57}"
+1993-campeonato--promotion-relegation-liguilla,22,regular,1993-campeonato-nacional-primera-division,ok,section,4,6,0,
+1994-campeonato--main,1,regular,1994-campeonato-nacional-primera-division,ok,tournament,16,240,0,
+1995-campeonato--main,1,regular,1995-campeonato-nacional-primera-division,ok,tournament,16,240,0,
+1996-campeonato--main,1,regular,1996-campeonato-nacional-primera-division,ok,section,16,240,0,
+1997-apertura--torneo-de-apertura,2,regular,1997-campeonato-nacional-primera-division,ok,section,16,120,0,
+1997-campeonato--overall-table,1,aggregate,1997-campeonato-nacional-primera-division,,,,,,
+1997-clausura--torneo-de-clausura,7,regular,1997-campeonato-nacional-primera-division,ok,section,16,120,0,
+1998-campeonato--main,1,regular,1998-campeonato-nacional-primera-division,goals_only,section,16,240,2,"deportes-concepcion: table {'w': 12, 'd': 9, 'l': 9, 'gf': 39, 'ga': 36} vs matches {'w': 12, 'd': 9, 'l': 9, 'gf': 40, 'ga': 36} ; deportes-temuco: table {'w': 6, 'd': 10, 'l': 14, 'gf': 28, 'ga': 59} vs matches {'w': 6, 'd': 10, 'l': 14, 'gf': 28, 'ga': 60}"
+1999-campeonato--championship-stage,5,regular,1999-campeonato-nacional-primera-division,mismatch,section,8,49,8,"club-universidad-de-chile: table {'w': 8, 'd': 4, 'l': 2, 'gf': 90, 'ga': 43} vs matches {'w': 8, 'd': 3, 'l': 2, 'gf': 23, 'ga': 15} ; club-deportivo-universidad-catolica: table {'w': 8, 'd': 4, 'l': 2, 'gf': 102, 'ga': 50} vs matches {'w': 8, 'd': 3, 'l': 2, 'gf': 34, 'ga': 18} ; cobreloa: table {'w': 8, 'd': 2, 'l': 4, 'gf': 94, 'ga': 49} vs matches {'w': 6, 'd': 2, 'l': 4, 'gf': 28, 'ga': 20} ; colo-colo: table {'w': 5, 'd': 3, 'l': 6, 'gf': 62, 'ga': 57} vs matches {'w': 5, 'd': 1, 'l': 6, 'gf': 13, 'ga': 16} ; santiago-morning: table {'w': 3, 'd': 6, 'l': 5, 'gf': 65, 'ga': 66} vs matches {'w': 3, 'd': 5, 'l': 4, 'gf': 20, 'ga': 20} ; club-deportivo-palestino: table {'w': 4, 'd': 3, 'l': 7, 'gf': 73, 'ga': 88} vs matches {'w': 3, 'd': 2, 'l': 6, 'gf': 20, 'ga': 30}"
+1999-campeonato--first-stage,1,regular,1999-campeonato-nacional-primera-division,ok,section,16,240,0,
+2000-campeonato--main,1,regular,2000-campeonato-nacional-primera-division,mismatch,section,16,240,8,"cobreloa: table {'w': 15, 'd': 7, 'l': 8, 'gf': 35, 'ga': 18} vs matches {'w': 15, 'd': 7, 'l': 8, 'gf': 53, 'ga': 36} ; colo-colo: table {'w': 13, 'd': 10, 'l': 7, 'gf': 58, 'ga': 46} vs matches {'w': 13, 'd': 10, 'l': 7, 'gf': 58, 'ga': 44} ; deportes-concepcion: table {'w': 11, 'd': 11, 'l': 8, 'gf': 51, 'ga': 42} vs matches {'w': 12, 'd': 9, 'l': 9, 'gf': 30, 'ga': 30} ; club-deportivo-universidad-catolica: table {'w': 11, 'd': 10, 'l': 9, 'gf': 28, 'ga': 30} vs matches {'w': 11, 'd': 11, 'l': 8, 'gf': 51, 'ga': 42} ; santiago-wanderers: table {'w': 10, 'd': 11, 'l': 9, 'gf': 47, 'ga': 46} vs matches {'w': 10, 'd': 10, 'l': 10, 'gf': 47, 'ga': 48} ; santiago-morning: table {'w': 10, 'd': 8, 'l': 12, 'gf': 47, 'ga': 54} vs matches {'w': 10, 'd': 8, 'l': 12, 'gf': 45, 'ga': 54}"
+2001-campeonato--main,1,regular,2001-campeonato-nacional-primera-division,mismatch,section,16,239,4,"club-universidad-de-chile: table {'w': 17, 'd': 6, 'l': 7, 'gf': 53, 'ga': 33} vs matches {'w': 16, 'd': 6, 'l': 7, 'gf': 50, 'ga': 32} ; club-deportivo-palestino: table {'w': 14, 'd': 6, 'l': 10, 'gf': 44, 'ga': 43} vs matches {'w': 14, 'd': 6, 'l': 9, 'gf': 43, 'ga': 40} ; o-higgins-f-c: table {'w': 7, 'd': 4, 'l': 19, 'gf': 39, 'ga': 64} vs matches {'w': 7, 'd': 4, 'l': 19, 'gf': 39, 'ga': 65} ; deportes-puerto-montt: table {'w': 4, 'd': 9, 'l': 17, 'gf': 31, 'ga': 66} vs matches {'w': 4, 'd': 9, 'l': 17, 'gf': 31, 'ga': 65}"
+2002-apertura--torneo-apertura-classification-stage-group-a,1,regular,2002-campeonato-nacional-primera-division,ok,tournament,4,120,0,
+2002-apertura--torneo-apertura-classification-stage-group-b,2,regular,2002-campeonato-nacional-primera-division,ok,tournament,4,120,0,
+2002-apertura--torneo-apertura-classification-stage-group-c,3,regular,2002-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+2002-apertura--torneo-apertura-classification-stage-group-d,4,regular,2002-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+2002-campeonato--relegation,24,regular,2002-campeonato-nacional-primera-division,no_matches,section,16,0,0,
+2002-clausura--torneo-clausura-classification-stage-group-a,11,regular,2002-campeonato-nacional-primera-division,ok,tournament,4,120,0,
+2002-clausura--torneo-clausura-classification-stage-group-b,12,regular,2002-campeonato-nacional-primera-division,ok,tournament,4,120,0,
+2002-clausura--torneo-clausura-classification-stage-group-c,13,regular,2002-campeonato-nacional-primera-division,ok,tournament,4,120,0,
+2002-clausura--torneo-clausura-classification-stage-group-d,14,regular,2002-campeonato-nacional-primera-division,ok,tournament,4,120,0,
+2003-apertura--torneo-apertura-aggregate-table,6,aggregate,2003-campeonato-nacional-primera-division,,,,,,
+2003-apertura--torneo-apertura-group-b,2,regular,2003-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+2003-apertura--torneo-apertura-group-c,3,regular,2003-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+2003-apertura--torneo-apertura-group-d,4,regular,2003-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+2003-apertura--torneo-apertura-group-standings,1,regular,2003-campeonato-nacional-primera-division,ok,tournament,4,121,0,
+2003-clausura--torneo-clausura-aggregate-table,22,aggregate,2003-campeonato-nacional-primera-division,,,,,,
+2003-clausura--torneo-clausura-group-a,17,regular,2003-campeonato-nacional-primera-division,ok,tournament,4,121,0,
+2003-clausura--torneo-clausura-group-b,18,regular,2003-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+2003-clausura--torneo-clausura-group-c,19,regular,2003-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+2003-clausura--torneo-clausura-group-d,20,regular,2003-campeonato-nacional-primera-division,no_matches,section,4,0,0,
+2004-apertura--qualifying-stage-aggregate-table,6,aggregate,2004-torneo-apertura,,,,,,
+2004-apertura--qualifying-stage-group-standings-group-a,2,regular,2004-torneo-apertura,no_matches,section,4,0,0,
+2004-apertura--qualifying-stage-group-standings-group-b,3,regular,2004-torneo-apertura,no_matches,section,5,0,0,
+2004-apertura--qualifying-stage-group-standings-group-c,4,regular,2004-torneo-apertura,no_matches,section,5,0,0,
+2004-apertura--qualifying-stage-group-standings-group-d,5,regular,2004-torneo-apertura,no_matches,section,4,0,0,
+2004-clausura--qualifying-stage-aggregate-table,6,aggregate,2004-torneo-clausura,,,,,,
+2004-clausura--qualifying-stage-group-standings-group-a,2,regular,2004-torneo-clausura,no_matches,section,4,0,0,
+2004-clausura--qualifying-stage-group-standings-group-b,3,regular,2004-torneo-clausura,no_matches,section,4,0,0,
+2004-clausura--qualifying-stage-group-standings-group-c,4,regular,2004-torneo-clausura,no_matches,section,5,0,0,
+2004-clausura--qualifying-stage-group-standings-group-d,5,regular,2004-torneo-clausura,no_matches,section,5,0,0,
+2005-apertura--qualifying-stage-aggregate-table,6,aggregate,2005-torneo-apertura,,,,,,
+2005-apertura--qualifying-stage-group-standings-group-a,2,regular,2005-torneo-apertura,no_matches,section,5,0,0,
+2005-apertura--qualifying-stage-group-standings-group-b,3,regular,2005-torneo-apertura,no_matches,section,5,0,0,
+2005-apertura--qualifying-stage-group-standings-group-c,4,regular,2005-torneo-apertura,no_matches,section,5,0,0,
+2005-apertura--qualifying-stage-group-standings-group-d,5,regular,2005-torneo-apertura,no_matches,section,5,0,0,
+2005-clausura--qualifying-stage-aggregate-table,6,aggregate,2005-torneo-clausura,,,,,,
+2005-clausura--qualifying-stage-group-standings-group-a,2,regular,2005-torneo-clausura,no_matches,section,5,0,0,
+2005-clausura--qualifying-stage-group-standings-group-b,3,regular,2005-torneo-clausura,ok,tournament,5,191,0,
+2005-clausura--qualifying-stage-group-standings-group-c,4,regular,2005-torneo-clausura,no_matches,section,5,0,0,
+2005-clausura--qualifying-stage-group-standings-group-d,5,regular,2005-torneo-clausura,ok,tournament,5,191,0,
+2006-apertura--qualifying-stage-aggregate-table,7,aggregate,2006-torneo-apertura,,,,,,
+2006-apertura--qualifying-stage-group-standings-group-a,2,regular,2006-torneo-apertura,no_matches,section,5,0,0,
+2006-apertura--qualifying-stage-group-standings-group-b,3,regular,2006-torneo-apertura,no_matches,section,5,0,0,
+2006-apertura--qualifying-stage-group-standings-group-c,4,regular,2006-torneo-apertura,no_matches,section,5,0,0,
+2006-apertura--qualifying-stage-group-standings-group-d,5,regular,2006-torneo-apertura,no_matches,section,4,0,0,
+2006-clausura--qualifying-stage-aggregate-table,6,aggregate,2006-torneo-clausura,,,,,,
+2006-clausura--qualifying-stage-group-standings-group-a,2,regular,2006-torneo-clausura,no_matches,section,5,0,0,
+2006-clausura--qualifying-stage-group-standings-group-b,3,regular,2006-torneo-clausura,ok,tournament,5,172,0,
+2006-clausura--qualifying-stage-group-standings-group-c,4,regular,2006-torneo-clausura,ok,tournament,5,172,0,
+2006-clausura--qualifying-stage-group-standings-group-d,5,regular,2006-torneo-clausura,no_matches,section,4,0,0,
+2006-clausura--relegation-table,8,aggregate,2006-torneo-clausura,,,,,,
+2007-apertura--main,2,regular,2007-torneo-apertura,ok,tournament,21,210,0,
+2007-clausura--first-stage-group-1,1,regular,2007-torneo-clausura,no_matches,section,5,0,0,
+2007-clausura--first-stage-group-2,2,regular,2007-torneo-clausura,no_matches,section,5,0,0,
+2007-clausura--first-stage-group-3,3,regular,2007-torneo-clausura,ok,tournament,5,210,0,
+2007-clausura--first-stage-group-4,4,regular,2007-torneo-clausura,ok,tournament,6,210,0,
+2007-clausura--relegation-relegation-promotion-playoffs,8,regular,2007-torneo-clausura,no_matches,section,3,0,0,
+2008-apertura--first-stage,2,regular,2008-torneo-apertura,mismatch,section,20,189,4,"audax-italiano: table {'w': 11, 'd': 1, 'l': 7, 'gf': 35, 'ga': 25} vs matches {'w': 11, 'd': 1, 'l': 6, 'gf': 35, 'ga': 24} ; santiago-morning: table {'w': 9, 'd': 3, 'l': 7, 'gf': 35, 'ga': 42} vs matches {'w': 8, 'd': 3, 'l': 8, 'gf': 33, 'ga': 44} ; deportes-concepcion: table {'w': 7, 'd': 3, 'l': 9, 'gf': 33, 'ga': 37} vs matches {'w': 8, 'd': 3, 'l': 8, 'gf': 35, 'ga': 35} ; deportes-melipilla: table {'w': 3, 'd': 1, 'l': 15, 'gf': 22, 'ga': 40} vs matches {'w': 2, 'd': 1, 'l': 15, 'gf': 21, 'ga': 40}"
+2008-apertura--group-standings-group-1,3,regular,2008-torneo-apertura,no_matches,section,5,0,0,
+2008-apertura--group-standings-group-2,4,regular,2008-torneo-apertura,no_matches,section,5,0,0,
+2008-apertura--group-standings-group-3,5,regular,2008-torneo-apertura,no_matches,section,5,0,0,
+2008-apertura--group-standings-group-4,6,regular,2008-torneo-apertura,no_matches,section,5,0,0,
+2008-campeonato--relegation-aggregate-table,1,aggregate,2008-campeonato-nacional-primera-division,,,,,,
+2008-clausura--first-stage,2,regular,2008-torneo-clausura,goals_only,section,19,171,2,"union-espanola: table {'w': 7, 'd': 4, 'l': 7, 'gf': 27, 'ga': 31} vs matches {'w': 7, 'd': 4, 'l': 7, 'gf': 28, 'ga': 32} ; provincial-osorno: table {'w': 3, 'd': 1, 'l': 14, 'gf': 20, 'ga': 40} vs matches {'w': 3, 'd': 1, 'l': 14, 'gf': 19, 'ga': 39}"
+2008-clausura--first-stage-group-standings-group-1,3,regular,2008-torneo-clausura,ok,tournament,4,171,0,
+2008-clausura--first-stage-group-standings-group-2,4,regular,2008-torneo-clausura,no_matches,section,5,0,0,
+2008-clausura--first-stage-group-standings-group-3,5,regular,2008-torneo-clausura,ok,tournament,5,171,0,
+2008-clausura--first-stage-group-standings-group-4,6,regular,2008-torneo-clausura,no_matches,section,5,0,0,
+2009-apertura--torneo-apertura-classification-stage,2,regular,2009-campeonato-nacional-primera-division,goals_only,section,18,153,1,"nublense: table {'w': 5, 'd': 5, 'l': 7, 'gf': 16, 'ga': 23} vs matches {'w': 5, 'd': 5, 'l': 7, 'gf': 18, 'ga': 26}"
+2009-clausura--torneo-clausura-classification-stage,6,regular,2009-campeonato-nacional-primera-division,goals_only,section,18,153,2,"club-universidad-de-chile: table {'w': 5, 'd': 6, 'l': 6, 'gf': 23, 'ga': 25} vs matches {'w': 5, 'd': 6, 'l': 6, 'gf': 23, 'ga': 24} ; huachipato-fc: table {'w': 5, 'd': 2, 'l': 10, 'gf': 21, 'ga': 29} vs matches {'w': 5, 'd': 2, 'l': 10, 'gf': 20, 'ga': 29}"
+2009-clausura--torneo-clausura-relegation,9,regular,2009-campeonato-nacional-primera-division,no_matches,section,18,0,0,
+2010-campeonato--internationals-qualification-pre-copa-libertadores-liguilla-finals,15,regular,2010-primera-division-of-chile,ok,section,2,2,0,
+2010-campeonato--internationals-qualification-pre-copa-libertadores-liguilla-first-round-tie-1,9,regular,2010-primera-division-of-chile,ok,section,2,2,0,
+2010-campeonato--internationals-qualification-pre-copa-libertadores-liguilla-first-round-tie-2,12,regular,2010-primera-division-of-chile,ok,section,2,2,0,
+2010-campeonato--internationals-qualification-pre-copa-sudamericana-playoff,6,regular,2010-primera-division-of-chile,ok,section,2,2,0,
+2010-campeonato--internationals-qualification-round-1-standings,5,regular,2010-primera-division-of-chile,no_matches,section,9,0,0,
+2010-campeonato--main,2,regular,2010-primera-division-of-chile,ok,section,18,306,0,
+2011-apertura--torneo-apertura-classification-stage,3,regular,2011-campeonato-nacional-primera-division,ok,tournament,18,153,0,
+2011-apertura--torneo-apertura-copa-sudamericana-playoff,20,regular,2011-campeonato-nacional-primera-division,ok,section,2,2,0,
+2011-campeonato--aggregate-table,47,aggregate,2011-campeonato-nacional-primera-division,,,,,,
+2011-clausura--torneo-clausura-classification-stage,23,regular,2011-campeonato-nacional-primera-division,ok,tournament,18,153,0,
+2011-clausura--torneo-clausura-playoff-stage-finals,43,regular,2011-campeonato-nacional-primera-division,ok,section,2,2,0,
+2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-a,25,regular,2011-campeonato-nacional-primera-division,ok,section,2,2,0,
+2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-b,28,regular,2011-campeonato-nacional-primera-division,ok,section,2,2,0,
+2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-c,31,regular,2011-campeonato-nacional-primera-division,ok,section,2,2,0,
+2011-clausura--torneo-clausura-playoff-stage-quarterfinals-quarterfinals-d,34,regular,2011-campeonato-nacional-primera-division,ok,section,2,2,0,
+2011-clausura--torneo-clausura-playoff-stage-semifinals-semifinals-a,37,regular,2011-campeonato-nacional-primera-division,ok,section,2,2,0,
+2011-clausura--torneo-clausura-playoff-stage-semifinals-semifinals-b,40,regular,2011-campeonato-nacional-primera-division,ok,section,2,2,0,
+2012-apertura--torneo-apertura-classification-stage,2,regular,2012-campeonato-nacional-primera-division,mismatch,section,18,154,2,"club-universidad-de-chile: table {'w': 13, 'd': 1, 'l': 3, 'gf': 44, 'ga': 14} vs matches {'w': 13, 'd': 2, 'l': 3, 'gf': 45, 'ga': 15} ; o-higgins-f-c: table {'w': 11, 'd': 2, 'l': 4, 'gf': 31, 'ga': 15} vs matches {'w': 11, 'd': 3, 'l': 4, 'gf': 32, 'ga': 16}"
+2012-campeonato--aggregate-table,36,aggregate,2012-campeonato-nacional-primera-division,,,,,,
+2012-clausura--torneo-clausura-classification-stage,20,regular,2012-campeonato-nacional-primera-division,mismatch,tournament,18,153,2,"union-espanola: table {'w': 7, 'd': 3, 'l': 7, 'gf': 28, 'ga': 27} vs matches {'w': 7, 'd': 4, 'l': 6, 'gf': 29, 'ga': 26} ; club-deportivo-universidad-catolica: table {'w': 6, 'd': 5, 'l': 6, 'gf': 24, 'ga': 23} vs matches {'w': 5, 'd': 6, 'l': 6, 'gf': 22, 'ga': 24}"
+2013-14-apertura--torneo-apertura,2,regular,201314-campeonato-nacional-primera-division,goals_only,tournament,18,153,1,"huachipato-fc: table {'w': 3, 'd': 4, 'l': 10, 'gf': 6, 'ga': 20} vs matches {'w': 3, 'd': 4, 'l': 10, 'gf': 9, 'ga': 20}"
+2013-14-campeonato--aggregate-table,19,aggregate,201314-campeonato-nacional-primera-division,,,,,,
+2013-14-clausura--torneo-clausura,11,regular,201314-campeonato-nacional-primera-division,ok,tournament,18,153,0,
+2013-transicion--torneo-de-transicion-classification-stage,2,regular,2013-campeonato-nacional-primera-division,ok,tournament,18,153,0,
+2014-15-apertura--torneo-apertura,3,regular,201415-campeonato-nacional-primera-division,ok,tournament,18,153,0,
+2014-15-campeonato--aggregate-table,19,aggregate,201415-campeonato-nacional-primera-division,,,,,,
+2014-15-clausura--torneo-clausura,11,regular,201415-campeonato-nacional-primera-division,ok,tournament,18,153,0,
+2015-16-apertura--torneo-apertura,3,regular,201516-campeonato-nacional-primera-division,no_matches,section,16,0,0,
+2015-16-campeonato--aggregate-table,17,aggregate,201516-campeonato-nacional-primera-division,,,,,,
+2015-16-clausura--torneo-clausura,10,regular,201516-campeonato-nacional-primera-division,ok,tournament,16,120,0,
+2016-17-apertura--torneo-apertura,3,regular,201617-campeonato-nacional-primera-division,ok,tournament,16,120,0,
+2016-17-campeonato--aggregate-table,10,aggregate,201617-campeonato-nacional-primera-division,,,,,,
+2016-17-clausura--torneo-clausura,7,regular,201617-campeonato-nacional-primera-division,ok,section,16,120,0,
+2017-campeonato--main,4,regular,2017-campeonato-nacional-primera-division,ok,section,16,120,0,
+2018-campeonato--main,4,regular,2018-campeonato-nacional-primera-division,goals_only,section,16,240,2,"c-d-universidad-de-concepcion: table {'w': 18, 'd': 4, 'l': 8, 'gf': 44, 'ga': 31} vs matches {'w': 18, 'd': 4, 'l': 8, 'gf': 45, 'ga': 31} ; club-universidad-de-chile: table {'w': 18, 'd': 3, 'l': 9, 'gf': 46, 'ga': 37} vs matches {'w': 18, 'd': 3, 'l': 9, 'gf': 45, 'ga': 37}"
+2019-campeonato--main,4,regular,2019-campeonato-nacional-primera-division,ok,section,16,194,0,
+2020-campeonato--main,4,regular,2020-campeonato-nacional-primera-division,ok,section,18,306,0,
+2021-campeonato--main,4,regular,2021-campeonato-nacional-primera-division,ok,section,17,272,0,
+2022-campeonato--main,4,regular,2022-campeonato-nacional-primera-division,ok,section,16,240,0,
+2023-campeonato--main,4,regular,2023-campeonato-nacional-primera-division,ok,section,16,240,0,
+2024-campeonato--main,4,regular,2024-campeonato-nacional-primera-division,ok,section,16,240,0,
+2025-campeonato--main,4,regular,2025-liga-de-primera,ok,section,16,240,0,
+2026-campeonato--main,4,regular,2026-liga-de-primera,ok,section,16,240,0,

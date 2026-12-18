@@ -389,7 +389,7 @@ def main():
         v.update(tournament=r["tournament"], phase=r["phase"], table_idx=r["table_idx"])
     pages_used = [p for p, _ in parsed]
     T = normalize(pages_used + es_pages, standings, matches, validation, reg, discrepancies, crosscheck)
-    write(T, out)
+    write(T, out, issues=issues)
     for m in matches:      # invariant: a club never plays itself
         if m["home_id"] == m["away_id"]:
             issues.append({"page": m["page"], "issue": f"{m['season_key']} {m['home_id']} plays itself ({m['home_goals']}-{m['away_goals']})"})

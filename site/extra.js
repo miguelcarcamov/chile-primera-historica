@@ -52,7 +52,7 @@ async function viewJugadores() {
   for (const g of inRange) {
     if (!g.player_id || g.own_goal) continue;
     const m = X.mById[g.match_id];
-    const r = A.get(g.player_id) || { id: g.player_id, name: X.players[g.player_id]?.name || g.player, n: 0, pen: 0, clubs: new Map(), y0: 9999, y1: 0 };
+    const r = A.get(g.player_id) || { id: g.player_id, name: X.players[g.player_id]?.name || g.player_name, n: 0, pen: 0, clubs: new Map(), y0: 9999, y1: 0 };
     r.n++; r.pen += g.penalty ? 1 : 0; r.y0 = Math.min(r.y0, m.year); r.y1 = Math.max(r.y1, m.year);
     r.clubs.set(g.club_id, (r.clubs.get(g.club_id) || 0) + 1);
     A.set(g.player_id, r);

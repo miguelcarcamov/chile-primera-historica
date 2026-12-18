@@ -1,4 +1,4 @@
-stage_id,tournament_id,name,phase,ord
+stage_id,tournament_id,name,phase,position
 1933-campeonato--main,1933-campeonato,,league,0
 1933-campeonato--championship-play-off,1933-campeonato,Championship play-off,playoff,1
 1934-campeonato--main,1934-campeonato,,league,2

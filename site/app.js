@@ -2,16 +2,16 @@
 "use strict";
 
 const S = { matches: [], standings: [], clubs: [], seasons: [], name: {}, eras: {}, raw: {}, base: "data/", current: {} };
-const TABLES = ["matches", "stages", "tournaments", "seasons", "clubs", "standings", "sources", "validation", "club_names", "club_eras",
-  "crosscheck", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote", "crosscheck_referees_cup"];
-const LAZY = ["referees", "goals", "players"];   // only for the SQL tab
+const TABLES = ["matches", "stages", "tournaments", "seasons", "clubs", "standings", "sources", "standing_tables", "club_names", "club_eras",
+  "crosschecks", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote", "crosscheck_referees_cup"];
+const LAZY = ["referees", "referee_names", "goals", "players", "stadiums"];   // only for the SQL tab
 const $ = (s) => document.querySelector(s);
 const NUM = new Set(["year", "home_goals", "away_goals", "leg", "pos", "pld", "w", "d", "l", "gf", "ga", "pts",
   "win_points", "adjust_points", "table_idx", "n_teams", "n_matches", "revid", "n_seasons", "n_tournaments",
   "ord", "pen_home", "pen_away", "attendance", "n_mismatched", "first_season", "last_season", "n_rows", "round",
   "ht_home", "ht_away", "n_en", "n_es", "agree", "score_conflict", "opponent_conflict", "venue_conflict",
   "en_duplicate_dropped", "es_internal_conflict", "only_en", "only_es", "only_es_no_en", "only_es_not_added",
-  "unresolved_club", "minute_int", "n", "n_goals", "n_rsssf", "n_db", "agree_other_venue", "score_differs", "only_rsssf",
+  "unresolved_club", "minute_int", "n", "n_goals", "position", "n_rsssf", "n_db", "agree_other_venue", "score_differs", "only_rsssf",
   "only_db_league", "unresolved"]);
 const BOOL = new Set(["venue_known", "aet", "has_note", "penalty", "own_goal"]);
 const fmt1 = (x) => (isFinite(x) ? x.toFixed(2) : "–");
@@ -186,7 +186,7 @@ const MATCH_COLS = [
   { k: "home_id", label: "Local", cls: "l", f: (v, r) => tn(v, r.year) + (r.venue_known ? "" : " *") },
   { k: "score", label: "", html: (r) => `<b>${r.home_goals}–${r.away_goals}</b>${r.extra ? ` <span class="muted">${esc(r.extra)}</span>` : ""}` },
   { k: "away_id", label: "Visita", cls: "l", f: (v, r) => tn(v, r.year) },
-  { k: "date", label: "Fecha", cls: "l" },
+  { k: "match_date", label: "Fecha", cls: "l", f: (v, r) => v || r.date_text || "" },
 ];
 
 function viewH2H() {
@@ -276,10 +276,11 @@ const EXAMPLES = {
   "Partidos por temporada": "SELECT season_id, count(*) AS partidos, round(avg(home_goals + away_goals), 2) AS goles_pj\nFROM v_matches GROUP BY 1 ORDER BY 1;",
   "Clásico Colo-Colo vs U. de Chile": "SELECT season_id, tournament, home, home_goals, away_goals, away\nFROM v_matches\nWHERE (home_club_id = 'colo-colo' AND away_club_id = 'club-universidad-de-chile')\n   OR (home_club_id = 'club-universidad-de-chile' AND away_club_id = 'colo-colo')\nORDER BY year;",
   "Primero en cada tabla de liga": "SELECT season_id, tournament, stage, club, pts\nFROM v_standings WHERE pos = 1 AND phase = 'league' AND table_kind = 'regular'\nORDER BY year, tournament;",
-  "Árbitros con más partidos": "SELECT referee_name, count(*) AS partidos, min(year) AS desde, max(year) AS hasta\nFROM v_matches WHERE referee_id IS NOT NULL GROUP BY 1 ORDER BY 2 DESC LIMIT 30;",
+  "Árbitros con más partidos": "SELECT name, n_matches AS partidos, first_year AS desde, last_year AS hasta\nFROM v_referees ORDER BY n_matches DESC LIMIT 30;",
   "Penales a favor por club (desde 2005)": "SELECT c.name AS club, count(*) AS penales, count(DISTINCT g.match_id) AS partidos_con_penal\nFROM goals g JOIN v_matches m USING (match_id) JOIN clubs c ON c.club_id = g.club_id\nWHERE g.penalty = 1 AND m.year >= 2005 GROUP BY 1 ORDER BY 2 DESC;",
+  "Asistencia media por estadio": "SELECT stadium, city, count(*) AS partidos, round(avg(attendance)) AS asistencia_media, max(attendance) AS maxima\nFROM v_matches WHERE attendance > 0 AND stadium IS NOT NULL GROUP BY 1, 2 HAVING count(*) >= 30 ORDER BY 4 DESC LIMIT 25;",
   "Diferencias en vs es": "SELECT d.match_id, m.home, d.en_score, d.es_score, m.away, d.kind, d.table_supports, d.published\nFROM discrepancies d JOIN v_matches m USING (match_id) ORDER BY 1;",
-  "Tablas que no cuadran": "SELECT v.stage_id, v.status, v.scope, v.n_mismatched, v.detail\nFROM validation v WHERE status IN ('mismatch', 'goals_only') ORDER BY stage_id;",
+  "Tablas que no cuadran": "SELECT stage_id, table_idx, validation_status, scope, n_mismatched, validation_detail\nFROM standing_tables WHERE validation_status IN ('mismatch', 'goals_only') ORDER BY stage_id;",
 };
 let DB = null;
 async function duck() {
@@ -296,17 +297,28 @@ async function duck() {
     await db.registerFileText(`${t}.csv`, S.raw[`${t}.csv`]);
     await conn.query(`CREATE TABLE ${t} AS SELECT * FROM read_csv_auto('${t}.csv', header=true, all_varchar=false)`);
   }
-  await conn.query(`CREATE VIEW v_matches AS SELECT m.*, s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage,
-    COALESCE(he.name, hc.name) AS home, COALESCE(ae.name, ac.name) AS away, r.name AS referee_name FROM matches m
+  await conn.query(`CREATE VIEW v_matches AS SELECT m.match_id, s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage,
+    m.home_club_id, COALESCE(he.name, hc.name) AS home, m.home_goals, m.away_goals, COALESCE(ae.name, ac.name) AS away, m.away_club_id,
+    m.leg, m.round, m.venue_known, m.awarded, m.ht_home, m.ht_away, m.aet, m.pen_home, m.pen_away, m.match_date, m.date_text,
+    sd.name AS stadium, sd.city, m.referee_id, r.name AS referee, m.attendance, m.crosscheck FROM matches m
     JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id)
     JOIN clubs hc ON hc.club_id = m.home_club_id JOIN clubs ac ON ac.club_id = m.away_club_id
     LEFT JOIN club_eras he ON he.club_id = m.home_club_id AND s.year BETWEEN he.first_season AND he.last_season
     LEFT JOIN club_eras ae ON ae.club_id = m.away_club_id AND s.year BETWEEN ae.first_season AND ae.last_season
-    LEFT JOIN referees r ON r.referee_id = m.referee_id`);
-  await conn.query(`CREATE VIEW v_standings AS SELECT x.*, s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage,
-    COALESCE(ce.name, c.name) AS club FROM standings x JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id)
-    JOIN seasons s USING (season_id) JOIN clubs c USING (club_id)
+    LEFT JOIN stadiums sd ON sd.stadium_id = m.stadium_id LEFT JOIN referees r ON r.referee_id = m.referee_id`);
+  await conn.query(`CREATE VIEW v_standings AS SELECT s.season_id, s.year, t.name AS tournament, st.phase, st.name AS stage, x.table_idx,
+    tb.table_kind, x.pos, x.club_id, COALESCE(ce.name, c.name) AS club, x.pld, x.w, x.d, x.l, x.gf, x.ga, x.pts, x.win_points, x.adjust_points,
+    x.status, tb.validation_status FROM standings x JOIN standing_tables tb USING (stage_id, table_idx)
+    JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id) JOIN clubs c USING (club_id)
     LEFT JOIN club_eras ce ON ce.club_id = x.club_id AND s.year BETWEEN ce.first_season AND ce.last_season`);
+  await conn.query(`CREATE VIEW v_clubs AS SELECT c.club_id, c.name, min(s.year) AS first_season, max(s.year) AS last_season,
+    count(DISTINCT s.year) AS n_seasons, count(*) AS n_matches FROM clubs c JOIN matches m ON c.club_id IN (m.home_club_id, m.away_club_id)
+    JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id) GROUP BY c.club_id, c.name`);
+  await conn.query(`CREATE VIEW v_referees AS SELECT r.referee_id, r.name, count(*) AS n_matches, min(s.year) AS first_year, max(s.year) AS last_year
+    FROM referees r JOIN matches m USING (referee_id) JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id)
+    JOIN seasons s USING (season_id) GROUP BY r.referee_id, r.name`);
+  await conn.query(`CREATE VIEW v_players AS SELECT p.player_id, p.name, count(*) FILTER (WHERE g.own_goal = 0) AS n_goals,
+    count(*) FILTER (WHERE g.penalty = 1 AND g.own_goal = 0) AS n_penalties FROM players p JOIN goals g USING (player_id) GROUP BY p.player_id, p.name`);
   DB = conn;
   return DB;
 }
@@ -356,15 +368,22 @@ async function init() {
       year: se.year, tournament: t.name, phase: st.phase, extra };
   });
   S.clubs = D.clubs; S.standings = D.standings;
+  // counts and validation are no longer columns of seasons: derived here exactly as the v_seasons view does
+  const nBySeason = {}, tabBySeason = {};
+  for (const m of S.matches) nBySeason[m.season_id] = (nBySeason[m.season_id] || 0) + 1;
+  for (const tb of D.standing_tables) if (tb.validation_status) (tabBySeason[tour[stage[tb.stage_id].tournament_id].season_id] ||= []).push(tb.validation_status);
+  const seasonValidation = (v = []) => (!v.filter((x) => x !== "no_matches").length ? "unverified" : v.includes("mismatch") ? "mismatch"
+    : v.includes("goals_only") ? "goals_only" : v.every((x) => x === "ok") ? "ok" : "partial");
   S.seasons = D.seasons.map((se) => {
     const ts = D.tournaments.filter((t) => t.season_id === se.season_id);
-    return { ...se, tournaments: ts.map((t) => t.name).join(", "),
+    return { ...se, n_matches: nBySeason[se.season_id] || 0, validation: seasonValidation(tabBySeason[se.season_id]),
+      tournaments: ts.map((t) => t.name).join(", "),
       sources: [...new Set(ts.map((t) => t.source_id))].map((id) => src[id]) };
   });
   S.clubs.forEach((t) => (S.name[t.club_id] = t.name));
   for (const e of D.club_eras) (S.eras[e.club_id] ||= []).push(e);
   S.eraRows = D.club_eras.map((e) => ({ ...e, club: S.name[e.club_id] || e.club_id }));
-  S.cross = D.crosscheck.map((c) => ({ ...c, conflicts: (c.score_conflict || 0) + (c.opponent_conflict || 0) + (c.venue_conflict || 0),
+  S.cross = D.crosschecks.map((c) => ({ ...c, conflicts: (c.score_conflict || 0) + (c.opponent_conflict || 0) + (c.venue_conflict || 0),
     added: (c.only_es || 0) + (c.only_es_no_en || 0) }));
   const mById = by(S.matches, "match_id");
   S.rsssf = D.crosscheck_rsssf_summary;

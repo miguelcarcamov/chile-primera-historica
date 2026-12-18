@@ -1,178 +1,177 @@
-referee_id,name,variants,n_matches
-eduardo-gamboa,Eduardo Gamboa,E. Gamboa | Eduardo Gamboa,491
-jorge-osorio,Jorge Osorio,J. Osorio | Jorge Osorio,350
-julio-bascunan,Julio Bascuñán,J. Bascuñán | Julio Bacuñán | Julio Bascuñan | Julio Bascuñán,345
-patricio-polic,Patricio Polic,Patricio Polic,275
-claudio-puga,Claudio Puga,C. Puga | Caudio Puga | Claudio Puga,272
-enrique-osses,Enrique Osses,E. Osses | Enrique Osses,268
-piero-maza,Piero Maza,Piero Maza,201
-roberto-tobar,Roberto Tobar,R. Tobar | Roberto Tobar | Roberto Tobár,198
-francisco-gilabert,Francisco Gilabert,Francisco Gilabert,195
-jose-cabero,José Cabero,José Cabero,192
-manuel-acosta,Manuel Acosta,M. Acosta | Manuel Acosta,178
-cristian-garay,Cristián Garay,Cristian Galaz | Cristian Garay | Cristián Galaz | Cristián Garay,171
-carlos-ulloa,Carlos Ulloa,Carlos Ulloa,170
-eduardo-ponce,Eduardo Ponce,E. Ponce | Eduardo Ponce,159
-claudio-fuenzalida,Claudio Fuenzalida,C. Fuenzalida | Claudio Fuenzalida,152
-carlos-chandia,Carlos Chandía,C. Chandía | Carlos Chandía,147
-pablo-pozo,Pablo Pozo,P. Pozo | Pablo Pozo,146
-hector-jona,Héctor Jona,Hector Jona | Héctor Jona,145
-christian-rojas,Christian Rojas,Christian Rojas | Cristhian Rojas,144
-felipe-gonzalez,Felipe González,Felipe Gonzalez | Felipe González | Felípe González,144
-angelo-hermosilla,Ángelo Hermosilla,Angelo Hermosilla | Ángelo Hermosilla,142
-cristian-andaur,Cristián Andaur,Christian Andaur | Cristian Andaur | Cristián Andaur,140
-guido-aros,Guido Aros,G. Aros | Guido Aros,137
-ruben-selman,Rubén Selmán,R. Selman | Rubén Selman | Rubén Selmán,137
-juan-lara,Juan Lara,Juan Ignacio Lara | Juan Lara,127
-fernando-vejar,Fernando Véjar,Fernando Vejar | Fernando Véjar,117
-cesar-deischler,César Deischler,Cesar Deischler | César Deischler,112
-nicolas-gamboa,Nicolás Gamboa,Nicolás Gamboa,112
-salvador-imperatore,Salvador Imperatore,S. Imperatore | Salvador Imperatore,99
-rodrigo-carvajal,Rodrigo Carvajal,Rodrigo Carvajal,90
-alvaro-garcia,Álvaro García,Álvaro García,89
-enrique-marin,Enrique Marín,E. Marin | E. Marín | Enrique Marín,88
-carlos-robles,Carlos Robles,C. Robles | Carlos Robles,84
-carlos-rumiano,Carlos Rumiano,C. Rumiano | Carlos Rumiano,83
-rene-de-la-rosa,René de la Rosa,R. De la Rosa | Rene De La Rosa | René De La Rosa | René De la Rosa | René de La Rosa | René de la Rosa,82
-rafael-troncoso,Rafael Troncoso,Rafael Troncoso,80
-claudio-aranda,Claudio Aranda,Claudio Aranda,76
-manuel-vergara,Manuel Vergara,Manuel Vergara,76
-hernan-silva,Hernán Silva,H. Silva | Hernán Silva,75
-mario-sanchez,Mario Sánchez,M. Sanchez | M. Sánchez | Mario Sánchez,75
-ivan-guerrero,Iván Guerrero,I. Guerrero | Iván Guerrero,73
-diego-flores,Diego Flores,Diego Flores,73
-nestor-mondria,Néstor Mondría,N. Mondria | N. Mondría | Néstor Mondría,66
-benjamin-saravia,Benjamín Saravia,Benjamin Saravia | Benjamín Saravia,66
-luis-mariano-pena,Luis Mariano Peña,Luis Mariano Peña,65
-rafael-hormazabal,Rafael Hormazábal,R. Hormazabal | R. Hormazábal | Rafael Hormazábal,59
-cristian-droguett,Cristian Droguett,Cristian Droguett | Cristián Droguett,57
-felipe-gonzalez-alveal,Felipe González Alveal,Felipe González Alveal,57
-mathias-riquelme,Mathias Riquelme,Mathias Riquelme | Mathías Riquelme,57
-cristian-lemus,Cristián Lemus,C. Lemus | Christian Lemus | Cristián Lemus,53
-miguel-araos,Miguel Araos,Miguel Araos,53
-franco-arrue,Franco Arrué,Franco Arrué,52
-patricio-blanca,Patricio Blanca,Patricio Blanca,51
-nicolas-millas,Nicolás Millas,Nicolás Millas,50
-gaston-philippe,Gastón Philippe,Gaston Philippe | Gastón Philippe | Gastón Phillippe,48
-francisco-caamano,Francisco Caamaño,Francisco Caamaño,44
-gustavo-ahumada,Gustavo Ahumada,Gustavo Ahumada,39
-franco-jimenez,Franco Jiménez,Franco Jimenez | Franco Jiménez,39
-jose-henriquez,José Henríquez,José Henríquez,38
-gaston-castro,G. Castro,G. Castro | Gastón Castro,36
-braulio-arenas,Braulio Arenas,B. Arenas | Braulio Arenas,36
-sergio-vasquez,S. Vásquez,S. Vasquez | S. Vásquez | Sergio Vásquez,33
-matias-quila,Matías Quila,Matías Quila,31
-alejandro-zelaya,Alejandro Zelaya,Alejandro Zelaya,30
-jose-campusano,José Campusano,José Campusano,29
-juan-sepulveda,Juan Sepúlveda,Juan Sepúlveda,29
-victor-ojeda,V. Ojeda,V. Ojeda | Víctor Ojeda,28
-juan-pablo-torrens,Juan Pablo Torrens,J. Torrens | Juan Pablo Torrens,27
-jorge-cruz,Jorge Cruz,Jorge Cruz,26
-luis-osorio,Luis Osorio,L. Osorio | Luis Osorio,25
-victor-abarzua,Víctor Abarzúa,Víctor Abarzúa,25
-mario-lira,M. Lira,M. Lira | Mario Lira,24
-reinerio-alvarado,Reinerio Alvarado,Reinerio Alvarado,24
-fabian-aracena,Fabián Aracena,Fabián Aracena,23
-claudio-diaz,Claudio Díaz,Claudio Díaz,22
-j-silvagno,J. Silvagno,J. Silvagno,19
-jorge-massardo,Jorge Massardo,J. Massardo | Jorge Massardo,19
-juan-carlos-lemus,Juan Carlos Lemus,Juan Carlos Lemus,17
-jaime-toro,Jaime Toro,Jaime Toro,17
-felipe-jara,Felipe Jara,Felipe Jara,16
-mario-salvo,Mario Salvo,Mario Salvo,14
-segundo-toledo,Segundo Toledo,S. Toledo | Segundo Toledo,12
-matias-assadi,Matías Assadi,Matías Assadi,12
-guillermo-jara,Guillermo Jara,Guillermo Jara,11
-dione-rissios,Dione Rissios,Dione Rissios,9
-g-budge,G. Budge,G. Budge,8
-claudio-cevasco,Claudio Cevasco,Claudio Cevasco,8
-alfredo-vargas,Alfredo Vargas,Alfredo Vargas,7
-pedro-j-malbran,Pedro J. Malbrán,Pedro J. Malbrán,7
-a-martinez,A. Martínez,A. Martínez,7
-roberto-aguirre,Roberto Aguirre,Roberto Aguirre,6
-l-cantillana,L. Cantillana,L. Cantillana,6
-maria-belen-carvajal,María Belén Carvajal,María Belén Carvajal,6
-francisco-soriano,Francisco Soriano,Francisco Soriano,6
-diego-flores-seguel,Diego Flores Seguel,Diego Flores Seguel,6
-fabian-reyes,Fabián Reyes,Fabián Reyes,6
-oscar-olivares,Óscar Olivares,Óscar Olivares,5
-baltazar-bustamante,Baltazar Bustamante,Baltazar Bustamante,5
-felipe-horta,Felipe Horta,Felipe Horta,5
-j-cruzat,J. Cruzat,J. Cruzat,5
-mariano-pena,M. Peña,M. Peña | Mariano Peña,5
-omar-oporto,Omar Oporto,Omar Oporto,5
-luis-navarrete,Luis Navarrete,L. Navarrete | Luis Navarrete,4
-jorge-oses,Jorge Oses,Jorge Oses,4
-erasmo-zapata,Erasmo Zapata,Erasmo Zapata,3
-s-bustamante,S. Bustamante,S. Bustamante,3
-d-massaro,D. Massaro,D. Massaro,3
-j-carvajal,J. Carvajal,J. Carvajal,3
-javier-campos,Javier Campos,Javier Campos,3
-juan-comas,Juan Comas,Juan Comas,3
-diego-yanez,Diego Yáñez,Diego Yañez | Diego Yáñez,3
-nicolas-pozo,Nicolás Pozo,Nicolás Pozo,3
-rodrigo-rivera,Rodrigo Rivera,Rodrigo Rivera,3
-rodrigo-farias,Rodrigo Farías,Rodrigo Farías,3
-humberto-sepulveda,Humberto Sepúlveda,Humberto Sepúlveda,2
-w-crawford,W. Crawford,W. Crawford,2
-j-silva,J. Silva,J. Silva,2
-d-santos,D. Santos,D. Santos,2
-p-andrade,P. Andrade,P. Andrade,2
-mario-maldonado,Mario Maldonado,Mario Maldonado,2
-f-lamolina,F. Lamolina,F. Lamolina,2
-j-bava,J. Bava,J. Bava,2
-j-toro,J. Toro,J. Toro,2
-emilio-bastias,Emilio Bastías,Emilio Bastías,2
-francisco-gaggero,Francisco Gaggero,Francisco Gaggero,2
-agustin-valenzuela,Agustín Valenzuela,Agustín Valenzuela,2
-yerko-montenegro,Yerko Montenegro,Yerko Montenegro,2
-esteban-molina,Esteban Molina,Esteban Molina,2
-victor-manzor,Víctor Manzor,Víctor Manzor,2
-brenda-cisternas,Brenda Cisternas,Brenda Cisternas,2
-ernesto-sepulveda,Ernesto Sepúlveda,Ernesto Sepúlveda,1
-c-fanta,C. Fanta,C. Fanta,1
-adolfo-pizarro,Adolfo Pizarro,Adolfo Pizarro,1
-macdonald,MacDonald,MacDonald,1
-sepulveda,Sepúlveda,Sepúlveda,1
-fidel-fortunatti,Fidel Fortunatti,Fidel Fortunatti,1
-luis-victoriano,Luis Victoriano,Luis Victoriano,1
-d-morales,D. Morales,D. Morales,1
-s-julio,S. Julio,S. Julio,1
-j-praddaude,J. Praddaude,J. Praddaude,1
-p-zarkadis,P. Zarkadis,P. Zarkadis,1
-a-tejada,A. Tejada,A. Tejada,1
-l-ventre,L. Ventre,L. Ventre,1
-m-gasc,M. Gasc,M. Gasc,1
-r-bulnes,R. Bulnes,R. Bulnes,1
-a-reginatto,A. Reginatto,A. Reginatto,1
-p-reyes,P. Reyes,P. Reyes,1
-e-rojas,E. Rojas,E. Rojas,1
-mario-castro,Mario Castro,Mario Castro,1
-r-barreto,R. Barreto,R. Barreto,1
-s-vazquez,S. Vázquez,S. Vázquez,1
-g-bugde,G. Bugde,G. Bugde,1
-c-robles-m,C. Robles M.,C. Robles M.,1
-saul-feldman,Saúl Feldman,Saúl Feldman,1
-francisco-heller,Francisco Heller,Francisco Heller,1
-a-sanchez,A. Sánchez,A. Sánchez,1
-j-castrilli,J. Castrilli,J. Castrilli,1
+referee_id,name
+eduardo-gamboa,Eduardo Gamboa
+jorge-osorio,Jorge Osorio
+julio-bascunan,Julio Bascuñán
+patricio-polic,Patricio Polic
+claudio-puga,Claudio Puga
+enrique-osses,Enrique Osses
+piero-maza,Piero Maza
+roberto-tobar,Roberto Tobar
+francisco-gilabert,Francisco Gilabert
+jose-cabero,José Cabero
+manuel-acosta,Manuel Acosta
+cristian-garay,Cristián Garay
+carlos-ulloa,Carlos Ulloa
+eduardo-ponce,Eduardo Ponce
+claudio-fuenzalida,Claudio Fuenzalida
+carlos-chandia,Carlos Chandía
+pablo-pozo,Pablo Pozo
+hector-jona,Héctor Jona
+christian-rojas,Christian Rojas
+felipe-gonzalez,Felipe González
+angelo-hermosilla,Ángelo Hermosilla
+cristian-andaur,Cristián Andaur
+guido-aros,Guido Aros
+ruben-selman,Rubén Selmán
+juan-lara,Juan Lara
+fernando-vejar,Fernando Véjar
+cesar-deischler,César Deischler
+nicolas-gamboa,Nicolás Gamboa
+salvador-imperatore,Salvador Imperatore
+rodrigo-carvajal,Rodrigo Carvajal
+alvaro-garcia,Álvaro García
+enrique-marin,Enrique Marín
+carlos-robles,Carlos Robles
+carlos-rumiano,Carlos Rumiano
+rene-de-la-rosa,René de la Rosa
+rafael-troncoso,Rafael Troncoso
+claudio-aranda,Claudio Aranda
+manuel-vergara,Manuel Vergara
+hernan-silva,Hernán Silva
+mario-sanchez,Mario Sánchez
+ivan-guerrero,Iván Guerrero
+diego-flores,Diego Flores
+nestor-mondria,Néstor Mondría
+benjamin-saravia,Benjamín Saravia
+luis-mariano-pena,Luis Mariano Peña
+rafael-hormazabal,Rafael Hormazábal
+cristian-droguett,Cristian Droguett
+felipe-gonzalez-alveal,Felipe González Alveal
+mathias-riquelme,Mathias Riquelme
+cristian-lemus,Cristián Lemus
+miguel-araos,Miguel Araos
+franco-arrue,Franco Arrué
+patricio-blanca,Patricio Blanca
+nicolas-millas,Nicolás Millas
+gaston-philippe,Gastón Philippe
+francisco-caamano,Francisco Caamaño
+gustavo-ahumada,Gustavo Ahumada
+franco-jimenez,Franco Jiménez
+jose-henriquez,José Henríquez
+gaston-castro,G. Castro
+braulio-arenas,Braulio Arenas
+sergio-vasquez,S. Vásquez
+matias-quila,Matías Quila
+alejandro-zelaya,Alejandro Zelaya
+jose-campusano,José Campusano
+juan-sepulveda,Juan Sepúlveda
+victor-ojeda,V. Ojeda
+juan-pablo-torrens,Juan Pablo Torrens
+jorge-cruz,Jorge Cruz
+luis-osorio,Luis Osorio
+victor-abarzua,Víctor Abarzúa
+mario-lira,M. Lira
+reinerio-alvarado,Reinerio Alvarado
+fabian-aracena,Fabián Aracena
+claudio-diaz,Claudio Díaz
+j-silvagno,J. Silvagno
+jorge-massardo,Jorge Massardo
+juan-carlos-lemus,Juan Carlos Lemus
+jaime-toro,Jaime Toro
+felipe-jara,Felipe Jara
+mario-salvo,Mario Salvo
+segundo-toledo,Segundo Toledo
+matias-assadi,Matías Assadi
+guillermo-jara,Guillermo Jara
+dione-rissios,Dione Rissios
+g-budge,G. Budge
+claudio-cevasco,Claudio Cevasco
+alfredo-vargas,Alfredo Vargas
+pedro-j-malbran,Pedro J. Malbrán
+a-martinez,A. Martínez
+roberto-aguirre,Roberto Aguirre
+l-cantillana,L. Cantillana
+maria-belen-carvajal,María Belén Carvajal
+francisco-soriano,Francisco Soriano
+diego-flores-seguel,Diego Flores Seguel
+fabian-reyes,Fabián Reyes
+oscar-olivares,Óscar Olivares
+baltazar-bustamante,Baltazar Bustamante
+felipe-horta,Felipe Horta
+j-cruzat,J. Cruzat
+mariano-pena,M. Peña
+omar-oporto,Omar Oporto
+luis-navarrete,Luis Navarrete
+jorge-oses,Jorge Oses
+erasmo-zapata,Erasmo Zapata
+s-bustamante,S. Bustamante
+d-massaro,D. Massaro
+j-carvajal,J. Carvajal
+javier-campos,Javier Campos
+juan-comas,Juan Comas
+diego-yanez,Diego Yáñez
+nicolas-pozo,Nicolás Pozo
+rodrigo-rivera,Rodrigo Rivera
+rodrigo-farias,Rodrigo Farías
+humberto-sepulveda,Humberto Sepúlveda
+w-crawford,W. Crawford
+j-silva,J. Silva
+d-santos,D. Santos
+p-andrade,P. Andrade
+mario-maldonado,Mario Maldonado
+f-lamolina,F. Lamolina
+j-bava,J. Bava
+j-toro,J. Toro
+emilio-bastias,Emilio Bastías
+francisco-gaggero,Francisco Gaggero
+agustin-valenzuela,Agustín Valenzuela
+yerko-montenegro,Yerko Montenegro
+esteban-molina,Esteban Molina
+victor-manzor,Víctor Manzor
+brenda-cisternas,Brenda Cisternas
+ernesto-sepulveda,Ernesto Sepúlveda
+c-fanta,C. Fanta
+adolfo-pizarro,Adolfo Pizarro
+macdonald,MacDonald
+sepulveda,Sepúlveda
+fidel-fortunatti,Fidel Fortunatti
+luis-victoriano,Luis Victoriano
+d-morales,D. Morales
+s-julio,S. Julio
+j-praddaude,J. Praddaude
+p-zarkadis,P. Zarkadis
+a-tejada,A. Tejada
+l-ventre,L. Ventre
+m-gasc,M. Gasc
+r-bulnes,R. Bulnes
+a-reginatto,A. Reginatto
+p-reyes,P. Reyes
+e-rojas,E. Rojas
+mario-castro,Mario Castro
+r-barreto,R. Barreto
+s-vazquez,S. Vázquez
+g-bugde,G. Bugde
+c-robles-m,C. Robles M.
+saul-feldman,Saúl Feldman
+francisco-heller,Francisco Heller
+a-sanchez,A. Sánchez
+j-castrilli,J. Castrilli
 luis-mariano-pena-asistencia-4-238,"Luis Mariano Peña
-asistencia = 4.238","Luis Mariano Peña
-asistencia = 4.238",1
-jorge-toro,Jorge Toro,Jorge Toro,1
-victor-fuentes,Víctor Fuentes,Víctor Fuentes,1
-cristian-andaur-bobadilla,Cristian Andaur Bobadilla,Cristian Andaur Bobadilla,1
-nicolas-diaz,Nicolás Díaz,Nicolás Díaz,1
-fabian-aedo,Fabián Aedo,Fabián Aedo,1
-nicolas-zamorano,Nicolás Zamorano,Nicolás Zamorano,1
-nicolas-medina,Nicolás Medina,Nicolás Medina,1
-diego-vidal,Diego Vidal,Diego Vidal,1
-felipe-gonzalez-o,Felipe González O.,Felipe González O.,1
-pedro-morales,Pedro Morales,Pedro Morales,1
-jose-vergara,José Vergara,José Vergara,1
-oscar-avila,Óscar Ávila,Óscar Ávila,1
-emerson-dominguez,Emerson Domínguez,Emerson Domínguez,1
-eliecer-ortega,Eliecer Ortega,Eliecer Ortega,1
-jose-farias,José Farías,José Farías,1
-hernan-banda,Hernán Banda,Hernán Banda,1
-bastian-pavez,Bastián Pavez,Bastián Pavez,1
+asistencia = 4.238"
+jorge-toro,Jorge Toro
+victor-fuentes,Víctor Fuentes
+cristian-andaur-bobadilla,Cristian Andaur Bobadilla
+nicolas-diaz,Nicolás Díaz
+fabian-aedo,Fabián Aedo
+nicolas-zamorano,Nicolás Zamorano
+nicolas-medina,Nicolás Medina
+diego-vidal,Diego Vidal
+felipe-gonzalez-o,Felipe González O.
+pedro-morales,Pedro Morales
+jose-vergara,José Vergara
+oscar-avila,Óscar Ávila
+emerson-dominguez,Emerson Domínguez
+eliecer-ortega,Eliecer Ortega
+jose-farias,José Farías
+hernan-banda,Hernán Banda
+bastian-pavez,Bastián Pavez

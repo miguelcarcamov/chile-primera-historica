@@ -476,42 +476,10 @@ def normalize(pages: list[dict], standings: list[dict], matches: list[dict], val
     return T
 
 
-def write(T: dict[str, list[dict]], out: Path, sqlite_name: str = "primera.sqlite"):
-    out.mkdir(parents=True, exist_ok=True)
-    for name, spec in SCHEMA.items():
-        cols = [c for c, _, _ in spec["cols"]]
-        with (out / f"{name}.csv").open("w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
-            w.writeheader()
-            for r in T[name]:
-                w.writerow({k: ("" if r.get(k) is None else r.get(k)) for k in cols})
-
-    db = out / sqlite_name
-    db.unlink(missing_ok=True)
-    con = sqlite3.connect(db)
-    con.execute("PRAGMA foreign_keys = ON")
-    for name, spec in SCHEMA.items():
-        pk = spec.get("pk") or [spec["cols"][0][0]]
-        cols = [f'"{c}" {t}' for c, t, _ in spec["cols"]]
-        fks = [f'FOREIGN KEY ("{c}") REFERENCES {rt}("{rc}")' for c, rt, rc in FKS.get(name, [])]
-        con.execute(f"CREATE TABLE {name} ({', '.join(cols + [f'PRIMARY KEY ({', '.join(pk)})'] + fks)})")
-    for name in ["sources", "seasons", "tournaments", "stages", "clubs", "club_names", "club_eras", "referees", "matches",
-                 "standings", "validation", "players", "goals", "discrepancies", "crosscheck"]:
-        cols = [c for c, _, _ in SCHEMA[name]["cols"]]
-        con.executemany(f"INSERT INTO {name} VALUES ({','.join('?' * len(cols))})",
-                        [[r.get(c) if r.get(c) != "" or c in ("date", "stadium", "referee", "name", "status", "detail")
-                          else None for c in cols] for r in T[name]])
-    for v, sql in VIEWS.items():
-        con.execute(f"CREATE VIEW {v} AS {sql}")
-    con.execute("CREATE INDEX ix_m_stage ON matches(stage_id)")
-    con.execute("CREATE INDEX ix_m_home ON matches(home_club_id)")
-    con.execute("CREATE INDEX ix_m_away ON matches(away_club_id)")
-    bad = con.execute("PRAGMA foreign_key_check").fetchall()
-    con.commit()
-    con.close()
-    if bad:
-        raise SystemExit(f"foreign key violations: {bad[:5]}")
-    (out / "datapackage.json").write_text(json.dumps(datapackage(), ensure_ascii=False, indent=1))
+def write(T: dict[str, list[dict]], out: Path, sqlite_name: str = "primera.sqlite", issues: list | None = None):
+    """CSV + SQLite in schema v2 (scraper/schema_v2.py). T is the v1-shaped output of build()."""
+    from . import schema_v2
+    schema_v2.write(schema_v2.transform(T, issues), out, sqlite_name)
 
 
 def datapackage() -> dict:

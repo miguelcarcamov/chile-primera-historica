@@ -165,7 +165,7 @@
 
   <section id="tab-sql" class="tab" hidden>
     <h2>Consulta SQL</h2>
-    <p class="muted">DuckDB en tu navegador. Tablas: <code>matches</code>, <code>stages</code>, <code>tournaments</code>, <code>seasons</code>, <code>clubs</code>, <code>club_names</code>, <code>club_eras</code>, <code>referees</code>, <code>goals</code>, <code>discrepancies</code>, <code>crosscheck</code>, <code>standings</code>, <code>validation</code>, <code>sources</code>; vistas con nombres: <code>v_matches</code>, <code>v_standings</code>. La primera consulta descarga el motor (~5 MB).</p>
+    <p class="muted">DuckDB en tu navegador. Tablas: <code>matches</code>, <code>stages</code>, <code>tournaments</code>, <code>seasons</code>, <code>clubs</code>, <code>club_names</code>, <code>club_eras</code>, <code>referees</code>, <code>goals</code>, <code>players</code>, <code>stadiums</code>, <code>referee_names</code>, <code>discrepancies</code>, <code>crosschecks</code>, <code>standing_tables</code>, <code>standings</code>, <code>sources</code>; vistas con nombres: <code>v_matches</code>, <code>v_standings</code>, <code>v_clubs</code>, <code>v_referees</code>, <code>v_players</code>. La primera consulta descarga el motor (~5 MB).</p>
     <select id="q-examples" aria-label="Ejemplos"></select>
     <textarea id="q-text" rows="8" spellcheck="false"></textarea>
     <div><button id="q-run">Ejecutar</button> <span id="q-status" class="muted"></span></div>
@@ -207,7 +207,7 @@
     <p class="muted">Un <code>club_id</code> se mantiene a través de los cambios de nombre; las vistas <code>v_matches</code> y <code>v_standings</code> muestran el nombre de la época (p. ej. Badminton hasta 1949, Ferrobádminton desde 1950). Solo están curados los clubes con cambios conocidos: <code>club_eras.csv</code>.</p>
     <div class="table-wrap"><table id="d-eras"></table></div>
     <h3>Validación por temporada</h3>
-    <p class="muted"><b>ok</b>: los partidos reproducen exactamente la tabla publicada · <b>mismatch</b>: hay diferencias (ver <code>validation.csv</code>) · <b>goals_only</b>: ganados/empatados/perdidos cuadran, los goles no · <b>partial</b>: algunas fases cuadran y otras no tienen partidos · <b>unverified</b>: no hay partidos con los que comparar.</p>
+    <p class="muted"><b>ok</b>: los partidos reproducen exactamente la tabla publicada · <b>mismatch</b>: hay diferencias (ver <code>standing_tables.csv</code>) · <b>goals_only</b>: ganados/empatados/perdidos cuadran, los goles no · <b>partial</b>: algunas fases cuadran y otras no tienen partidos · <b>unverified</b>: no hay partidos con los que comparar.</p>
     <div class="table-wrap"><table id="d-seasons"></table></div>
   </section>
 </main>

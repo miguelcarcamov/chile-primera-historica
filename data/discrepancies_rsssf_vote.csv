@@ -1,41 +1,41 @@
 match_id,kind,en_score,es_score,table_supports,published,rsssf_supports,rsssf_page,author
-1934-0021,score,4-2,3-4,en,en,en,chile34,Eduardo Espina
-1934-0065,score,2-3,4-2,en,en,en,chile34,Eduardo Espina
-1934-0064,score,2-0,5-0,en,en,en,chile34,Eduardo Espina
-1992-0165,score,1-0,0-1,es,es,none,,
-1995-0032,score,5-2,5-3,es,es,none,,
-1995-0122,score,4-3,5-4,es,es,none,,
-1997-0112,opponent,1-1,1-1,neither,es,es,chile97,Juan Pablo Andrés
-1997-0086,opponent,2-0,2-0,es,es,es,chile97,Juan Pablo Andrés
-1997-0005,opponent,1-0,1-0,neither,es,es,chile97,Juan Pablo Andrés
-1997-0033,opponent,1-0,1-0,es,es,es,chile97,Juan Pablo Andrés
-1997-0044,opponent,1-1,1-1,es,es,es,chile97,Juan Pablo Andrés
-1997-0234,score,0-2,1-2,es,es,es,chile97,Juan Pablo Andrés
-2002-0014,score,1-3,3-1,en,en,en,chile02,Juan Pablo Andrés
-2002-0016,score,1-1,3-3,neither,es,es,chile02,Juan Pablo Andrés
-2003-0216,score,0-3,2-2,neither,en,en,chile03,Juan Pablo Andrés
-2005-0052,score,1-0,0-0,es,es,es,chile05,Juan Pablo Andrés
-2005-0059,score,1-0,1-1,neither,es,es,chile05,Juan Pablo Andrés
-2005-0296,opponent,4-0,4-0,es,es,none,,
-2006-0045,score,0-1,1-0,es,es,es,chile06,Juan Pablo Andrés
-2006-0122,score,1-3,1-2,es,es,es,chile06,Juan Pablo Andrés
-2006-0267,opponent,2-4,2-4,es,es,es,chile06,Juan Pablo Andrés
-2008-0177,score,3-1,1-3,neither,es,es,chile08,Juan Pablo Andrés
-2008-0062,score,2-0,3-1,es,es,es,chile08,Juan Pablo Andrés
-2008-0089,opponent,2-4,2-4,es,es,es,chile08,Juan Pablo Andrés
-2008-0202,score,1-2,2-1,es,es,es,chile08,Juan Pablo Andrés
-2009-0091,score,1-1,1-0,es,es,es,chile09,Juan Pablo Andrés
-2009-0276,score,3-1,3-0,es,es,none,,
-2009-0214,score,2-0,1-0,en,es,none,,
-2010-0035,score,2-1,3-1,es,es,es,chile2010,Juan Pablo Andrés
-2011-0025,awarded,0-3,2-2,en,en,none,,
-2011-0067,score,3-3,3-0,es,es,es,chile2011,Juan Pablo Andrés
-2011-0022,score,2-2,1-2,es,es,es,chile2011,Juan Pablo Andrés
-2013-14-0105,awarded,0-3,2-2,en,en,none,,
-2014-15-0205,score,1-0,3-2,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
-2014-15-0164,score,0-0,2-2,es,es,none,,
-2014-15-0168,score,0-0,1-1,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
-2014-15-0271,score,0-0,2-2,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
-2020-0305,score,2-1,1-2,es,es,es,chile2020,Karel Stokkermans
-2026-0117,awarded,3-0,0-1,en,en,none,,
-2026-0182,awarded,0-3,3-1,en,en,none,,
+ef45456dd9f0,score,4-2,3-4,en,en,en,chile34,Eduardo Espina
+18a28491bf4a,score,2-3,4-2,en,en,en,chile34,Eduardo Espina
+9cb5d2ed1123,score,2-0,5-0,en,en,en,chile34,Eduardo Espina
+ac0190bcd05c,score,1-0,0-1,es,es,none,,
+1a201e81c60b,score,5-2,5-3,es,es,none,,
+13cddd08d4fa,score,4-3,5-4,es,es,none,,
+b195d0e38754,opponent,1-1,1-1,neither,es,es,chile97,Juan Pablo Andrés
+7532e27d228a,opponent,2-0,2-0,es,es,es,chile97,Juan Pablo Andrés
+02be85bdeb0f,opponent,1-0,1-0,neither,es,es,chile97,Juan Pablo Andrés
+ec9fcf52e6ad,opponent,1-0,1-0,es,es,es,chile97,Juan Pablo Andrés
+e13ad59074fa,opponent,1-1,1-1,es,es,es,chile97,Juan Pablo Andrés
+a5eac20bda1f,score,0-2,1-2,es,es,es,chile97,Juan Pablo Andrés
+3e6b2bb56c5f,score,1-3,3-1,en,en,en,chile02,Juan Pablo Andrés
+ab6a32c824b9,score,1-1,3-3,neither,es,es,chile02,Juan Pablo Andrés
+93198a988456,score,0-3,2-2,neither,en,en,chile03,Juan Pablo Andrés
+b99d0a1e6862,score,1-0,0-0,es,es,es,chile05,Juan Pablo Andrés
+3a46a464aac8,score,1-0,1-1,neither,es,es,chile05,Juan Pablo Andrés
+52a9e8a4a3c2,opponent,4-0,4-0,es,es,none,,
+c0e2c23e6423,score,0-1,1-0,es,es,es,chile06,Juan Pablo Andrés
+95a34366eeeb,score,1-3,1-2,es,es,es,chile06,Juan Pablo Andrés
+4c5c06118809,opponent,2-4,2-4,es,es,es,chile06,Juan Pablo Andrés
+c2b60264549b,score,3-1,1-3,neither,es,es,chile08,Juan Pablo Andrés
+e9df4e253039,score,2-0,3-1,es,es,es,chile08,Juan Pablo Andrés
+6719da032eca,opponent,2-4,2-4,es,es,es,chile08,Juan Pablo Andrés
+b8b0feb759a3,score,1-2,2-1,es,es,es,chile08,Juan Pablo Andrés
+870fd716daf3,score,1-1,1-0,es,es,es,chile09,Juan Pablo Andrés
+637f1ffd9aef,score,3-1,3-0,es,es,none,,
+303563ac1417,score,2-0,1-0,en,es,none,,
+09e0a350d232,score,2-1,3-1,es,es,es,chile2010,Juan Pablo Andrés
+e8cb39abc862,awarded,0-3,2-2,en,en,none,,
+f9db5201205c,score,3-3,3-0,es,es,es,chile2011,Juan Pablo Andrés
+7505b8f6e159,score,2-2,1-2,es,es,es,chile2011,Juan Pablo Andrés
+004052d2a421,awarded,0-3,2-2,en,en,none,,
+32a3d5b3f8cc,score,1-0,3-2,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
+4fa5f07902e6,score,0-0,2-2,es,es,none,,
+eeece886f886,score,0-0,1-1,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
+f02e1034e051,score,0-0,2-2,es,es,es,chile2015,Hans Schöggl and Karel Stokkermans
+03e2faeb73ec,score,2-1,1-2,es,es,es,chile2020,Karel Stokkermans
+1078032bd5b4,awarded,3-0,0-1,en,en,none,,
+8b382baa5d16,awarded,0-3,3-1,en,en,none,,

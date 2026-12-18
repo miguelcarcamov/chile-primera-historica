@@ -1,0 +1,38 @@
+# Canonical stadiums. `names` are the variants Wikipedia uses (compared without accents/case and without a leading
+# "Estadio"); `cities` optionally restricts the alias to rows whose city matches, which is how a generic name such as
+# "Municipal" or "Nacional" is told apart from other stadiums of the same name.  Anything not listed here keeps its own
+# name; generic names (the same name in several cities) get the city appended to their id.
+- {id: nacional-julio-martinez-pradanos, name: Estadio Nacional Julio Martínez Prádanos, city: Ñuñoa, names: [nacional, nacional santiago, nacional julio martinez pradanos]}
+- {id: monumental-david-arellano, name: Estadio Monumental David Arellano, city: Macul, names: [monumental, monumental david arellano]}
+- {id: san-carlos-de-apoquindo, name: Estadio San Carlos de Apoquindo, city: Las Condes, names: [san carlos, san carlos de apoquindo, san carlos de apoquindo santiago, claro arena]}
+- {id: santa-laura, name: Estadio Santa Laura, city: Independencia, names: [santa laura, santa laura santiago, santa laura universidad sek]}
+- {id: sausalito, name: Estadio Sausalito, city: Viña del Mar, names: [sausalito, sausalito vina del mar]}
+- {id: francisco-sanchez-rumoroso, name: Estadio Francisco Sánchez Rumoroso, city: Coquimbo, names: [francisco sanchez rumoroso, francisco sanchez, municipal francisco sanchez rumoroso]}
+- {id: nicolas-chahuan-nazar, name: Estadio Nicolás Chahuán Nazar, city: La Calera, names: [nicolas chahuan, municipal nicolas chahuan nazar, nicolas chahuan nazar]}
+- {id: lucio-farina-fernandez, name: Estadio Lucio Fariña Fernández, city: Quillota, names: [lucio farina, lucio farina fernandez, municipal lucio farina fernandez]}
+- {id: nelson-oyarzun-arenas, name: Estadio Nelson Oyarzún Arenas, city: Chillán, names: [nelson oyarzun, bicentenario nelson oyarzun, bicentenario municipal nelson oyarzun, nelson oyarzun arenas]}
+- {id: huachipato-cap-acero, name: Estadio CAP (Huachipato-CAP Acero), city: Talcahuano, names: [cap, huachipato cap, huachipato, huachipato cap acero]}
+- {id: alcaldesa-ester-roa-rebolledo, name: Estadio Alcaldesa Ester Roa Rebolledo, city: Concepción, names: [ester roa, municipal alcaldesa ester roa, municipal de concepcion, alcaldesa ester roa rebolledo]}
+- {id: elias-figueroa-brander, name: Estadio Elías Figueroa Brander, city: Valparaíso, names: [elias figueroa, elias figueroa brander, regional chiledeportes, playa ancha, regional de chiledeportes]}
+- {id: bicentenario-municipal-de-la-florida, name: Estadio Bicentenario Municipal de La Florida, city: La Florida, names: [bicentenario, bicentenario municipal de la florida, municipal de la florida], cities: [la florida, santiago]}
+- {id: fiscal-de-talca, name: Estadio Fiscal de Talca, city: Talca, names: [fiscal, fiscal de talca, bicentenario fiscal de talca]}
+- {id: regional-calvo-y-bascunan, name: Estadio Regional Calvo y Bascuñán, city: Antofagasta, names: [calvo y bascunan, regional], cities: [antofagasta]}
+- {id: municipal-de-la-cisterna, name: Estadio Municipal de La Cisterna, city: La Cisterna, names: [municipal, municipal de la cisterna], cities: [la cisterna, santiago]}
+- {id: municipal-de-calama, name: Estadio Municipal de Calama (Zorros del Desierto), city: Calama, names: [municipal de calama, zorros del desierto, municipal calama]}
+- {id: luis-valenzuela-hermosilla, name: Estadio Luis Valenzuela Hermosilla, city: Copiapó, names: [luis valenzuela, luis valenzuela hermosilla]}
+# generic "Municipal"/"Regional" restricted by city
+- {id: alcaldesa-ester-roa-rebolledo, name: Estadio Alcaldesa Ester Roa Rebolledo, city: Concepción, names: [municipal], cities: [concepcion, cocepcion]}
+- {id: municipal-de-calama, name: Estadio Municipal de Calama (Zorros del Desierto), city: Calama, names: [municipal], cities: [calama]}
+- {id: bicentenario-municipal-de-la-florida, name: Estadio Bicentenario Municipal de La Florida, city: La Florida, names: [municipal, bicentenario de la florida], cities: [la florida]}
+- {id: municipal-de-san-felipe, name: Estadio Municipal de San Felipe, city: San Felipe, names: [municipal, municipal de san felipe], cities: [san felipe]}
+- {id: municipal-de-la-pintana, name: Estadio Municipal de La Pintana, city: La Pintana, names: [municipal, municipal de la pintana], cities: [la pintana, santiago]}
+- {id: municipal-de-yumbel, name: Estadio Municipal de Yumbel, city: Yumbel, names: [municipal, municipal de yumbel], cities: [yumbel]}
+- {id: german-becker, name: Estadio Germán Becker, city: Temuco, names: [municipal, german becker, municipal german becker], cities: [temuco]}
+- {id: municipal-de-linares, name: Estadio Municipal de Linares, city: Linares, names: [municipal], cities: [linares]}
+- {id: elias-figueroa-brander, name: Estadio Elías Figueroa Brander, city: Valparaíso, names: [municipal, regional, bicentenario elias figueroa brander], cities: [valparaiso]}
+- {id: regional-calvo-y-bascunan, name: Estadio Regional Calvo y Bascuñán, city: Antofagasta, names: [regional de antofagasta]}
+- {id: chinquihue, name: Estadio Chinquihue, city: Puerto Montt, names: [chinquihue, regional de chinquihue]}
+- {id: francisco-sanchez-rumoroso, name: Estadio Francisco Sánchez Rumoroso, city: Coquimbo, names: [bicentenario francisco sanchez rumoroso]}
+- {id: campos-de-sports, name: Estadio Campos de Sports de Ñuñoa, city: Ñuñoa, names: [campos de sports]}
+- {id: de-carabineros, name: Estadio de Carabineros, city: Independencia, names: [de carabineros, carabineros]}
+- {id: municipal-luis-navarro-aviles, name: Estadio Municipal Luis Navarro Avilés, city: Cauquenes, names: [municipal luis navarro aviles, luis navarro aviles]}

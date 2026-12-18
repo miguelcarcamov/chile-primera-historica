@@ -20,10 +20,10 @@ def run() -> None:
     clubs = {r["club_id"]: r["name"] for r in csv.DictReader((ROOT / "data/clubs.csv").open(encoding="utf-8"))}
     stages = {r["stage_id"]: r for r in csv.DictReader((ROOT / "data/stages.csv").open(encoding="utf-8"))}
     db = [m for m in csv.DictReader((ROOT / "data/matches.csv").open(encoding="utf-8"))
-          if stages[m["stage_id"]]["phase"] == "cup" and m["date"]]
+          if stages[m["stage_id"]]["phase"] == "cup" and m["match_date"]]
     by = {}
     for m in db:
-        by.setdefault((m["date"], m["home_goals"], m["away_goals"]), []).append(m)
+        by.setdefault((m["match_date"], m["home_goals"], m["away_goals"]), []).append(m)
     rows, seen = [], set()
     for f in sorted((ROOT / "raw/es_cup/pages").glob("*.wiki")):
         for e in parse_es_page(f.stem, f.read_text(encoding="utf-8")):
@@ -35,7 +35,7 @@ def run() -> None:
             if len(cands) != 1 or cands[0]["match_id"] in seen:
                 continue
             m = cands[0]; seen.add(m["match_id"])
-            a, b = m["referee"], e.referee
+            a, b = m["referee_raw"], e.referee
             if not a or not b:
                 st = "solo_en" if a else "solo_es" if b else "ninguno"
             else:
@@ -43,7 +43,7 @@ def run() -> None:
                 ta, tb = set(fa.split()), set(fb.split())
                 same = fa == fb or ta <= tb or tb <= ta or (fa.split()[-1:] == fb.split()[-1:] and fa[:1] == fb[:1]) or refs.lev(fa, fb) <= 2
                 st = "coincide" if same else "difiere"
-            rows.append({"match_id": m["match_id"], "date": m["date"], "home": clubs.get(m["home_club_id"]),
+            rows.append({"match_id": m["match_id"], "date": m["match_date"], "home": clubs.get(m["home_club_id"]),
                          "away": clubs.get(m["away_club_id"]), "referee_en": a, "referee_es": b, "status": st,
                          "es_page": f.stem})
     out = ROOT / "data/crosscheck_referees_cup.csv"

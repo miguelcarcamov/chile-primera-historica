@@ -121,8 +121,15 @@ def iso_date(raw: str) -> str:
     return clean(raw).split(",")[0].strip()
 
 
+CLOSED_DOORS = re.compile(r"sin\s+(asistencia|p[uú]blico|espectadores|hinchas)|puertas\s+cerradas|closed\s+doors|behind\s+closed|no\s+spectators|empty\s+stadium", re.I)
+
+
 def attendance(raw: str) -> int | None:
-    m = re.search(r"\d[\d.\s]*", clean(raw))
+    """Attendance as an integer. 0 means the match was played without crowd; None means the source gives no figure."""
+    txt = clean(raw)
+    if CLOSED_DOORS.search(txt):
+        return 0
+    m = re.search(r"\d[\d.\s]*", txt)
     if not m:
         return None
     v = re.sub(r"\D", "", m.group(0))
@@ -532,7 +539,7 @@ def enrich(e: dict, m: EsMatch, h: str, a: str):
     for k, v in (("date", m.date), ("stadium", m.stadium), ("referee", m.referee)):
         if v and not e.get(k):
             e[k] = v
-    if m.attendance and not e.get("attendance"):
+    if m.attendance is not None and e.get("attendance") in (None, ""):
         e["attendance"] = m.attendance
     e.update(round=m.round, city=m.city, var=m.var, ht_home=m.ht_home, ht_away=m.ht_away,
              _goals=m.goals, es_page=m.page)
@@ -543,6 +550,6 @@ def es_row(m: EsMatch, h: str, a: str, tg, key) -> dict:
             "phase": "league", "source": m.block, "block_idx": 0, "home_id": h, "away_id": a,
             "home_label": m.home_label, "away_label": m.away_label, "home_goals": m.home_goals,
             "away_goals": m.away_goals, "venue_known": True, "leg": 1, "has_note": m.has_note,
-            "date": m.date, "stadium": m.stadium, "referee": m.referee, "attendance": m.attendance or "",
+            "date": m.date, "stadium": m.stadium, "referee": m.referee, "attendance": "" if m.attendance is None else m.attendance,
             "extra": "", "round": m.round, "city": m.city, "var": m.var, "ht_home": m.ht_home,
             "ht_away": m.ht_away, "_goals": m.goals, "es_page": m.page, "wiki": "es"}

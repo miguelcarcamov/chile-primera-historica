@@ -112,7 +112,7 @@
 
   <section id="tab-asistencia" class="tab" hidden>
     <div class="row-head"><h2>Asistencia</h2>
-      <span class="controls"><select id="as-team" aria-label="Equipo"></select> <select id="as-season" aria-label="Temporada"></select> <select id="as-comp" aria-label="Competición"><option value="liga">Liga nacional</option><option value="copa">Copa Chile</option><option value="ambas">Liga y copa</option></select></span></div>
+      <span class="controls"><select id="as-team" aria-label="Equipo"></select> <select id="as-season" aria-label="Temporada"></select> <select id="as-metric" aria-label="Medida"><option value="avg">Público promedio</option><option value="total">Público acumulado</option></select> <select id="as-comp" aria-label="Competición"><option value="liga">Liga nacional</option><option value="copa">Copa Chile</option><option value="ambas">Liga y copa</option></select></span></div>
     <details class="callout"><summary>Cómo leer estas cifras</summary>
       <p>La asistencia viene de las fichas de partido de Wikipedia: es una cifra declarada, no una auditoría de boletería. Los partidos a puertas cerradas (2020–21) figuran con 0 y no entran en los promedios. Desde 2010 casi todos los partidos tienen cifra; en los años 90 y 2000 solo un tercio, probablemente los más grandes, así que esos promedios están inflados; antes de 1990 casi no hay datos (ver la cobertura al final). La temporada elegida filtra todo salvo la serie histórica; los filtros de años de arriba también se respetan.</p></details>
     <div id="as-tiles" class="tiles"></div>
@@ -120,7 +120,7 @@
       <div class="card"><h3 id="as-h1"></h3><p class="sub" id="as-s1"></p><div id="as-bars" class="chart"></div></div>
       <div class="card"><h3 id="as-h2"></h3><p class="sub">Ordena haciendo clic en las columnas.</p><div class="table-wrap"><table id="as-clubs"></table></div></div>
     </div>
-    <div class="card" style="margin-top:22px"><h3>Público promedio por temporada</h3><p class="sub" id="as-s2"></p><div id="as-line" class="chart"></div></div>
+    <div class="card" style="margin-top:22px"><h3 id="as-h3">Público por temporada</h3><p class="sub" id="as-s2"></p><div id="as-line" class="chart"></div></div>
     <div class="grid2 asis" style="margin-top:22px">
       <div class="card"><h3>Mayores públicos</h3><div class="table-wrap"><table id="as-top"></table></div></div>
       <div class="card"><h3>Estadios</h3><div class="table-wrap"><table id="as-stad"></table></div></div>

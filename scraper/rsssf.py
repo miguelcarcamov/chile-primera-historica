@@ -180,10 +180,10 @@ def compare(con, offline: bool = False):
     names = Names(con)
     db = defaultdict(list)
     for r in con.execute("""SELECT m.match_id, s.year, s.season_id, m.home_club_id, m.away_club_id, m.home_goals,
-                                   m.away_goals, m.venue_known, st.phase
+                                   m.away_goals, m.venue_known, st.phase, m.played_home, m.played_away
                             FROM matches m JOIN stages st USING (stage_id) JOIN tournaments t USING (tournament_id)
                             JOIN seasons s USING (season_id)"""):
-        db[r[1]].append(dict(zip(["match_id", "year", "season_id", "h", "a", "hg", "ag", "vk", "phase"], r)))
+        db[r[1]].append(dict(zip(["match_id", "year", "season_id", "h", "a", "hg", "ag", "vk", "phase", "ph", "pa"], r)))
 
     rows_out, summary = [], []
     for page, years in P.items():
@@ -208,15 +208,17 @@ def compare(con, offline: bool = False):
             hit = None
             for i in idx.get((h, a), []):
                 m = cand[i]
-                if i not in used and (m["hg"], m["ag"]) == (r["hg"], r["ag"]):
-                    hit = i
+                if i not in used and ((m["hg"], m["ag"]) == (r["hg"], r["ag"])
+                                      or (m["ph"] is not None and (m["ph"], m["pa"]) == (r["hg"], r["ag"]))):
+                    hit = i               # RSSSF may carry the score played on the pitch of an awarded match
                     break
             if hit is None:
                 for i in idx.get(frozenset((h, a)), []):
                     m = cand[i]
                     if i in used:
                         continue
-                    if (m["h"], m["hg"], m["ag"]) == (a, r["ag"], r["hg"]):
+                    if (m["h"], m["hg"], m["ag"]) == (a, r["ag"], r["hg"]) or \
+                            (m["ph"] is not None and (m["h"], m["ph"], m["pa"]) == (a, r["ag"], r["hg"])):
                         hit = i                       # same result, other venue: agree on the score
                         c["agree_other_venue"] += 1
                         break
@@ -284,7 +286,7 @@ def main():
     con = sqlite3.connect(DATA / "primera.sqlite")
     rows, summary, names = compare(con, a.offline)
     # per-match verdicts: RSSSF's score is shown only where it differs (attributed to the page author)
-    cols = ["match_id", "status", "rsssf_home", "rsssf_score", "rsssf_away", "rsssf_page", "author"]
+    cols = ["match_id", "status", "rsssf_home", "rsssf_score", "rsssf_away", "rsssf_score_db_orientation", "rsssf_page", "author"]
     with (DATA / "crosscheck_rsssf.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()

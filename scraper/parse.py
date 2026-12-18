@@ -72,6 +72,7 @@ class MatchRow:
     referee: str = ""
     attendance: str = ""
     extra: str = ""       # aet / penalties / raw cell
+    note: str = ""        # footnote text from the source (module match_X_Y_note), e.g. "awarded ... originally ended 14-1"
 
 
 @dataclass
@@ -139,9 +140,14 @@ def sports_results(t, sec: str, idx: int) -> list[MatchRow]:
     cs = set(codes)
     names = {c: team_ref(_p(t, f"name_{c}", c)) for c in codes}
     out = []
+    notes = {}
     for prm in t.params:
         key = str(prm.name).strip()
-        if not key.startswith("match_"):
+        if key.startswith("match_") and key.endswith("_note"):
+            notes[key[6:-5]] = clean(str(prm.value))
+    for prm in t.params:
+        key = str(prm.name).strip()
+        if not key.startswith("match_") or key.endswith("_note"):
             continue
         rest = key[6:]
         pair = None
@@ -154,8 +160,9 @@ def sports_results(t, sec: str, idx: int) -> list[MatchRow]:
         val = str(prm.value)
         for leg, s in enumerate(parse_scores(val), 1):
             h, a = names[pair[0]], names[pair[1]]
+            nt = notes.get(rest, "")
             out.append(MatchRow(sec, "matrix_module", idx, h[0], h[1], a[0], a[1], s.home, s.away,
-                                True, leg, s.note))
+                                True, leg, s.note or bool(nt), note=nt))
     return out
 
 
@@ -371,6 +378,16 @@ def wikitable_matrix(tbl, sec: str, idx: int) -> tuple[list[MatchRow], str | Non
             else:
                 hit = (lt, clean(cols[j].text))
         col_team.append(hit)
+    if full and len(body) == n:
+        # the empty diagonal says which column belongs to which row. When the header links disagree with the row
+        # order (en.wikipedia 1945 lists the columns COL, BAD but the rows Bádminton, Colo-Colo) the body follows
+        # the row order, so trust the diagonal over the header.
+        def diag_bad(mapping):
+            return sum(1 for i, rt in enumerate(row_teams)
+                       for j, ct in enumerate(mapping) if ct[0] == rt[0] and ct[1] == rt[1] and (i, j) in filled)
+        if diag_bad(col_team) and not diag_bad(row_teams[:n]):
+            col_team = list(row_teams[:n])
+            issue = "matrix header order differs from row order; columns assigned by the empty diagonal"
     out = []
     for i, r in enumerate(body):
         for j, c in enumerate(r[1:n + 1]):

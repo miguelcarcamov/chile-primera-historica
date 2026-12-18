@@ -458,6 +458,11 @@
       "description": "1 si la celda tiene nota al pie (p. ej. partido adjudicado): revisar la fuente"
      },
      {
+      "name": "note",
+      "type": "string",
+      "description": "Texto de la nota al pie de la fuente, cuando la trae (p. ej. 'adjudicado ... terminó 14-1')"
+     },
+     {
       "name": "source_id",
       "type": "string",
       "description": "FK sources: página de la que sale el resultado"

@@ -121,6 +121,7 @@ SCHEMA: dict[str, dict] = {
             ("var", "TEXT", "Árbitro VAR (desde 2022)"),
             ("attendance", "INTEGER", "Público"),
             ("has_note", "INTEGER", "1 si la celda tiene nota al pie (p. ej. partido adjudicado): revisar la fuente"),
+            ("note", "TEXT", "Texto de la nota al pie de la fuente, cuando la trae (p. ej. 'adjudicado ... terminó 14-1')"),
             ("source_id", "TEXT", "FK sources: página de la que sale el resultado"),
             ("source_block", "TEXT", "matrix_module | matrix_wikitable | footballbox | leg_template | tie_wikitable | pair_wikitable | es_matchsheet | es_fixture_table"),
             ("crosscheck", "TEXT", "en_only (sin contraparte en es) | agree (en y es coinciden) | conflict (marcadores distintos: ver discrepancies) | es_only (falta en en, agregado desde es)"),
@@ -337,6 +338,7 @@ def normalize(pages: list[dict], standings: list[dict], matches: list[dict], val
             "date": m.get("date", ""), "stadium": m.get("stadium", ""), "city": m.get("city", ""),
             "referee": m.get("referee", ""), "var": m.get("var", ""),
             "attendance": to_int(m.get("attendance")), "has_note": int(bool(m.get("has_note"))),
+            "note": m.get("note", ""),
             "source_id": src_of[m["page"]], "source_block": m["source"], "crosscheck": xc,
             "detail_source_id": src_of.get(m.get("es_page"), "") if m.get("es_page") else "",
             "correction": m.get("correction", "")})

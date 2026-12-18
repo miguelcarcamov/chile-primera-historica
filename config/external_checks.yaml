@@ -42,3 +42,165 @@
    evidence: "Audax Italiano 1-2 Palestino, 1961-06-10"}
 - {season: "1961", home: club-deportivo-palestino, away: audax-italiano, en_score: 2-1, score: 2-4, by: cfdb,
    evidence: "Palestino 2-4 Audax Italiano, 1961-09-16"}
+
+# --- correcciones por tabla oficial + RSSSF: con el marcador de RSSSF las tablas de ambos equipos cuadran exactamente
+#     (la base, que viene de en.wikipedia, no cuadra). Verificadas además con CFDB: 1945 Everton-U. Española, 1974 Palestino-O'Higgins,
+#     1998 U. Católica-Audax, 2004 Huachipato-Audax (4 de 4 coinciden).
+- {season: "1941", home: santiago-morning, away: badminton-f-c, en_score: 5-4, score: 1-1, by: tabla+rsssf,
+   evidence: "Santiago Morning 1-1 Badminton (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1942", home: deportes-magallanes, away: club-de-deportes-green-cross, en_score: 0-2, score: 6-2, by: tabla+rsssf,
+   evidence: "Magallanes 6-2 Green Cross (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1944", home: santiago-morning, away: santiago-wanderers, en_score: 1-1, score: 3-1, by: tabla+rsssf,
+   evidence: "Santiago Morning 3-1 Santiago Wanderers (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1945", home: everton-de-vina-del-mar, away: union-espanola, en_score: 1-0, score: 0-3, by: tabla+rsssf+cfdb,
+   evidence: "Everton 0-3 Unión Española (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1966", home: deportes-magallanes, away: badminton-f-c, en_score: 1-0, score: 1-1, by: tabla+rsssf,
+   evidence: "Magallanes 1-1 Ferrobádminton (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1968", home: o-higgins-f-c, away: deportes-concepcion, en_score: 0-1, score: 1-0, by: tabla+rsssf,
+   evidence: "O'Higgins 1-0 Concepción (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1971", home: lota-schwager, away: deportes-magallanes, en_score: 3-2, score: 2-3, by: tabla+rsssf,
+   evidence: "Lota S. 2-3 Magallanes (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1973", home: naval-de-talcahuano, away: deportes-antofagasta, en_score: 1-2, score: 1-3, by: tabla+rsssf,
+   evidence: "Naval 1-3 Antofagasta (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1974", home: deportes-la-serena, away: colo-colo, en_score: 1-4, score: 1-2, by: tabla+rsssf,
+   evidence: "La Serena 1-2 Colo-Colo (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1974", home: deportes-magallanes, away: union-san-felipe, en_score: 2-4, score: 4-2, by: tabla+rsssf,
+   evidence: "Magallanes 4-2 San Felipe (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1974", home: club-deportivo-palestino, away: o-higgins-f-c, en_score: 5-1, score: 3-1, by: tabla+rsssf+cfdb,
+   evidence: "Palestino 3-1 O'Higgins (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1974", home: union-la-calera, away: deportes-concepcion, en_score: 2-4, score: 2-3, by: tabla+rsssf,
+   evidence: "Unión La Calera 2-3 Concepción (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1976", home: c-d-aviacion, away: santiago-wanderers, en_score: 1-3, score: 1-5, by: tabla+rsssf,
+   evidence: "Aviación 1-5 Santiago Wanderers (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1976", home: colo-colo, away: lota-schwager, en_score: 2-2, score: 2-0, by: tabla+rsssf,
+   evidence: "Colo-Colo 2-0 Lota S. (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1976", home: huachipato-fc, away: deportes-ovalle, en_score: 2-1, score: 3-2, by: tabla+rsssf,
+   evidence: "Huachipato 3-2 Ovalle (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1977", home: union-espanola, away: nublense, en_score: 1-0, score: 3-1, by: tabla+rsssf,
+   evidence: "Unión Española 3-1 Ñublense (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1981", home: union-espanola, away: o-higgins-f-c, en_score: 4-2, score: 2-0, by: tabla+rsssf,
+   evidence: "Unión Española 2-0 O'Higgins (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1983", home: audax-italiano, away: o-higgins-f-c, en_score: 1-2, score: 2-2, by: tabla+rsssf,
+   evidence: "Audax Italiano 2-2 O'Higgins (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1983", home: c-d-arturo-fernandez-vial, away: deportes-iquique, en_score: 4-2, score: 0-2, by: tabla+rsssf,
+   evidence: "F. Vial 0-2 Iquique (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1997", home: deportes-puerto-montt, away: coquimbo-unido, en_score: 1-0, score: 1-1, by: tabla+rsssf,
+   evidence: "P. Montt 1-1 Coquimbo (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1998", home: provincial-osorno, away: rangers-de-talca, en_score: 4-0, score: 4-1, by: tabla+rsssf,
+   evidence: "Osorno 4-1 Rangers (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "1998", home: club-deportivo-universidad-catolica, away: audax-italiano, en_score: 6-1, score: 4-1, by: tabla+rsssf+cfdb,
+   evidence: "Universidad Católica 4-1 Audax Italiano (RSSSF); con ese marcador cuadra la tabla oficial"}
+- {season: "2004", home: huachipato-fc, away: audax-italiano, en_score: 2-1, score: 2-0, by: tabla+rsssf+cfdb,
+   evidence: "Huachipato 2-0 Audax Italiano (RSSSF); con ese marcador cuadra la tabla oficial"}
+
+# --- revisión de las diferencias con RSSSF. Orden de confianza: CFDB > RSSSF > es.wikipedia > en.wikipedia.
+#     by: cfdb = consulta puntual a CFDB; rsssf = solo RSSSF (CFDB no tiene el partido o el club); +tabla = además mejora la tabla oficial.
+- {season: "1937", tournament: "Campeonato", home: santiago-morning, away: deportes-magallanes, en_score: 6-5, score: 0-4, by: cfdb+rsssf,
+   evidence: "Santiago Morning 0-4 Magallanes, 1937 (CFDB y RSSSF)"}
+- {season: "1941", tournament: "Campeonato", home: badminton-f-c, away: colo-colo, en_score: 0-1, score: 4-5, by: rsssf,
+   evidence: "Badminton 4-5 Colo-Colo (RSSSF); sin verificación de CFDB ni de la tabla"}
+- {season: "1941", tournament: "Campeonato", home: badminton-f-c, away: club-deportivo-universidad-catolica, en_score: 4-5, score: 0-1, by: cfdb+rsssf,
+   evidence: "Badminton 0-1 Universidad Católica, 1941 (CFDB y RSSSF)"}
+- {season: "1970", tournament: "Campeonato", home: santiago-wanderers, away: deportes-temuco, en_score: 1-1, score: 2-1, by: rsssf+tabla,
+   evidence: "Santiago Wanderers 2-1 Green Cross-Temuco (RSSSF); con ese marcador mejora la tabla oficial"}
+- {season: "1970", tournament: "Campeonato", home: deportes-temuco, away: everton-de-vina-del-mar, en_score: 2-3, score: 0-3, by: rsssf,
+   evidence: "Green Cross-Temuco 0-3 Everton (RSSSF); sin verificación de CFDB ni de la tabla"}
+- {season: "1972", tournament: "Campeonato", home: lota-schwager, away: deportes-concepcion, en_score: 3-3, score: 2-3, by: rsssf+tabla,
+   evidence: "Lota S. 2-3 Concepción (RSSSF); con ese marcador mejora la tabla oficial"}
+- {season: "1972", tournament: "Campeonato", home: o-higgins-f-c, away: lota-schwager, en_score: 3-2, score: 3-0, by: cfdb+rsssf,
+   evidence: "O'Higgins 3-0 Lota Schwager, 1972-03-19 (CFDB y RSSSF)"}
+- {season: "1972", tournament: "Campeonato", home: santiago-wanderers, away: deportes-magallanes, en_score: 4-1, score: 1-4, by: cfdb+rsssf,
+   evidence: "Magallanes 4-1 Santiago Wanderers, 1972-03-19 (CFDB y RSSSF; la localía difiere)"}
+- {season: "1975", tournament: "Campeonato", home: deportes-la-serena, away: deportes-temuco, en_score: 2-2, score: 2-3, by: rsssf+tabla,
+   evidence: "La Serena 2-3 Green Cross-Temuco (RSSSF); con ese marcador mejora la tabla oficial"}
+- {season: "1975", tournament: "Campeonato", home: deportes-la-serena, away: deportes-magallanes, en_score: 2-1, score: 1-1, by: cfdb+rsssf,
+   evidence: "La Serena 1-1 Magallanes, 1975-04-20 (CFDB y RSSSF)"}
+- {season: "1975", tournament: "Campeonato", home: naval-de-talcahuano, away: deportes-magallanes, en_score: 0-0, score: 1-1, by: rsssf+tabla,
+   evidence: "Naval 1-1 Magallanes (RSSSF); con ese marcador mejora la tabla oficial"}
+- {season: "1977", tournament: "Campeonato", home: deportes-concepcion, away: lota-schwager, en_score: 1-0, score: 1-1, by: rsssf+tabla,
+   evidence: "Concepción 1-1 Lota S. (RSSSF); con ese marcador mejora la tabla oficial"}
+- {season: "1977", tournament: "Campeonato", home: everton-de-vina-del-mar, away: deportes-temuco, en_score: 1-1, score: 1-0, by: rsssf,
+   evidence: "Everton 1-0 Green Cross-Temuco (RSSSF); sin verificación de CFDB ni de la tabla"}
+- {season: "1977", tournament: "Campeonato", home: deportes-ovalle, away: lota-schwager, en_score: 1-1, score: 3-1, by: rsssf,
+   evidence: "Ovalle 3-1 Lota S. (RSSSF); sin verificación de CFDB ni de la tabla"}
+- {season: "1977", tournament: "Campeonato", home: club-universidad-de-chile, away: everton-de-vina-del-mar, en_score: 0-2, score: 0-3, by: cfdb+rsssf,
+   evidence: "Universidad de Chile 0-3 Everton, 1977-12-17 (CFDB y RSSSF)"}
+- {season: "1978", tournament: "Campeonato", home: santiago-morning, away: colo-colo, en_score: 2-5, score: 3-5, by: cfdb+rsssf,
+   evidence: "Santiago Morning 3-5 Colo-Colo, 1978-03-19 (CFDB y RSSSF)"}
+- {season: "1978", tournament: "Campeonato", home: union-espanola, away: club-deportivo-universidad-catolica, en_score: 1-0, score: 1-1, by: cfdb+rsssf,
+   evidence: "Unión Española 1-1 Universidad Católica, 1978-07-29 (CFDB y RSSSF)"}
+- {season: "1982", tournament: "Campeonato", home: cobreloa, away: c-d-regional-atacama, en_score: 3-0, score: 3-1, by: rsssf+tabla,
+   evidence: "Cobreloa 3-1 Atacama (RSSSF); con ese marcador mejora la tabla oficial"}
+- {season: "1982", tournament: "Campeonato", home: cobreloa, away: deportes-magallanes, en_score: 5-1, score: 4-1, by: cfdb+rsssf,
+   evidence: "Cobreloa 4-1 Magallanes, 1982-08-08 (CFDB y RSSSF; el 5-1 de en.wikipedia es de la Copa Chile)"}
+- {season: "1983", tournament: "Campeonato", home: deportes-temuco, away: club-universidad-de-chile, en_score: 1-1, score: 1-2, by: rsssf+tabla,
+   evidence: "Green Cross-Temuco 1-2 Universidad de Chile (RSSSF); con ese marcador mejora la tabla oficial"}
+- {season: "1986", tournament: "Campeonato", home: club-deportivo-universidad-catolica, away: union-espanola, en_score: 1-0, score: 0-1, by: cfdb,
+   evidence: "Universidad Católica 0-1 Unión Española, 1986-11-12 (CFDB)"}
+- {season: "1998", tournament: "Campeonato", home: deportes-concepcion, away: coquimbo-unido, en_score: 3-1, score: 2-1, by: rsssf+tabla,
+   evidence: "Concepción 2-1 Coquimbo (RSSSF); con ese marcador mejora la tabla oficial"}
+- {season: "1999", tournament: "Campeonato", home: club-universidad-de-chile, away: club-deportivo-palestino, en_score: 1-0, score: 3-1, by: rsssf,
+   evidence: "Universidad de Chile 3-1 Palestino (RSSSF); sin verificación de CFDB ni de la tabla"}
+- {season: "2000", tournament: "Campeonato", home: huachipato-fc, away: santiago-morning, en_score: 1-2, score: 2-1, by: cfdb+rsssf,
+   evidence: "Huachipato 2-1 Santiago Morning (CFDB y RSSSF: Morning 1-2 Huachipato, 2000-08-05; la localía difiere)"}
+- {season: "2003", tournament: "Apertura", home: deportes-temuco, away: cobreloa, en_score: 2-3, score: 3-1, by: cfdb+rsssf,
+   evidence: "Deportes Temuco 3-1 Cobreloa, 2003-03-22 (CFDB y RSSSF)"}
+- {season: "2004", tournament: "Clausura", home: c-d-universidad-de-concepcion, away: club-universidad-de-chile, en_score: 0-0, score: 0-1, by: rsssf,
+   evidence: "Universidad de Concepción 0-1 Universidad de Chile (RSSSF); sin verificación de CFDB ni de la tabla"}
+
+# --- RSSSF difiere pero CFDB respalda el marcador de la base (sin cambio; queda registrado)
+- {season: "1944", tournament: "Campeonato", home: everton-de-vina-del-mar, away: santiago-national-f-c, en_score: 1-2, confirm: cfdb, evidence: "Everton 1-2 Santiago National"}
+- {season: "1972", tournament: "Campeonato", home: deportes-magallanes, away: deportes-antofagasta, en_score: 5-3, confirm: cfdb, evidence: "Magallanes 5-3 Antofagasta, 1972-05-20"}
+- {season: "1975", tournament: "Campeonato", home: deportes-magallanes, away: o-higgins-f-c, en_score: 1-2, confirm: cfdb, evidence: "Magallanes 1-2 O'Higgins, 1975-10-24"}
+- {season: "1975", tournament: "Campeonato", home: rangers-de-talca, away: deportes-magallanes, en_score: 3-1, confirm: cfdb, evidence: "Rangers 3-1 Magallanes, 1975-11-30"}
+- {season: "1975", tournament: "Campeonato", home: rangers-de-talca, away: club-deportivo-palestino, en_score: 1-3, confirm: cfdb, evidence: "Rangers 1-3 Palestino, 1975-08-24"}
+- {season: "1978", tournament: "Campeonato", home: everton-de-vina-del-mar, away: santiago-morning, en_score: 5-0, confirm: cfdb, evidence: "Everton 5-0 Santiago Morning, 1978-04-16"}
+- {season: "1978", tournament: "Campeonato", home: club-deportivo-universidad-catolica, away: union-espanola, en_score: 2-3, confirm: cfdb, evidence: "Universidad Católica 2-3 Unión Española, 1978-03-05"}
+- {season: "1983", tournament: "Campeonato", home: club-universidad-de-chile, away: union-espanola, en_score: 2-1, confirm: cfdb, evidence: "Universidad de Chile 2-1 Unión Española, 1983-10-05"}
+- {season: "1986", tournament: "Campeonato", home: rangers-de-talca, away: union-espanola, en_score: 0-2, confirm: cfdb, evidence: "Rangers 0-2 Unión Española, 1986-08-17"}
+- {season: "2002", tournament: "Apertura", home: cobreloa, away: rangers-de-talca, en_score: 3-3, confirm: cfdb, evidence: "CFDB no tiene un Cobreloa-Rangers 3-0 de liga: el 3-0 de RSSSF es la Liguilla Pre-Sudamericana (2002-08-20)"}
+- {season: "2004", tournament: "Clausura", home: huachipato-fc, away: colo-colo, en_score: 2-2, confirm: cfdb, evidence: "Huachipato 2-2 Colo-Colo, 2004-09-25"}
+- {season: "2005", tournament: "Clausura", home: coquimbo-unido, away: cobreloa, en_score: 2-2, confirm: cfdb, evidence: "Coquimbo 2-2 Cobreloa, 2005-09-16"}
+
+# --- RSSSF difiere, la base cuadra exactamente con la tabla oficial y CFDB no tiene el partido: no se aplica RSSSF
+# 1973-0004 Antofagasta 0-1 Huachipato  (RSSSF: 0-2)
+# 1973-0005 Antofagasta 2-1 La Serena  (RSSSF: 1-0)
+# 1973-0086 La Serena 1-0 Antofagasta  (RSSSF: 2-1)
+# 1973-0097 La Serena 3-0 San Felipe  (RSSSF: 2-0)   <- CFDB respalda la base: La Serena 3-0 Unión San Felipe, 1973-04-28
+# 1973-0214 San Felipe 2-5 O'Higgins  (RSSSF: 1-5)
+# 1973-0264 Universidad de Chile 5-2 Naval  (RSSSF: 3-1)
+# 1976-0093 Green Cross-Temuco 6-2 Lota S.  (RSSSF: 6-0)
+# 1976-0170 Naval 1-2 Santiago Wanderers  (RSSSF: 0-2)
+# 1977-0045 Aviación 1-3 Ovalle  (RSSSF: 0-3)
+# 1979-0190 O'Higgins 3-2 Cobreloa  (RSSSF: 1-0)
+# 1982-0155 Palestino 0-0 Colo-Colo  (RSSSF: 2-2)
+# 1982-0168 Rangers 2-2 Atacama  (RSSSF: 0-0)
+# 1986-0036 Cobresal 2-2 Cobreloa  (RSSSF: 2-0)   <- CFDB respalda la base: Cobresal 2-2 Cobreloa, 1986-12-14 (RSSSF mezcla la Copa Chile)
+# 1986-0097 Everton 3-0 Rangers  (RSSSF: 1-2)
+# 1986-0100 Everton 0-0 Universidad Católica  (RSSSF: 1-1)
+# 1986-0295 Unión Española 0-2 Everton  (RSSSF: 1-3)
+# 1990-0042 Colo-Colo 1-0 Universidad Católica  (RSSSF: 3-2)
+# 1992-0228 Unión Española 3-5 Colo-Colo  (RSSSF: 3-1)
+# 2004-0210 Cobreloa 2-0 Huachipato  (RSSSF: 3-2)
+# 2004-0291 Rangers 4-2 Santiago Wanderers  (RSSSF: 0-3)   <- CFDB respalda la base: Rangers 4-2 Santiago Wanderers, 2004-09-12 (RSSSF mezcla la ida del Apertura)
+# 2004-0301 Deportes Temuco 4-4 Cobreloa  (RSSSF: 1-1)
+# 2004-0317 Universidad de Chile 2-1 Cobreloa  (RSSSF: 0-0)
+# 2004-0325 Universidad de Chile 2-2 Unión Española  (RSSSF: 1-3)   <- CFDB respalda la base: Universidad de Chile 2-2 Unión Española, 2004-08-11
+# 2004-0348 Santiago Wanderers 1-2 Universidad de Chile  (RSSSF: 1-1)
+# 2004-0350 Santiago Wanderers 0-1 Unión Española  (RSSSF: 1-2)
+# 2005-0246 Coquimbo 0-1 Huachipato  (RSSSF: 2-1)
+# 2005-0256 Everton 3-1 San Felipe  (RSSSF: 2-0)
+# 2005-0260 Huachipato 2-2 Colo-Colo  (RSSSF: 4-0)
+# 2005-0337 Universidad Católica 0-0 Concepción  (RSSSF: 2-1)
+# 2005-0355 Universidad de Chile 5-3 Unión Española  (RSSSF: 2-1)
+# 2025-0008 Audax Italiano 4-3 Huachipato  (RSSSF: 1-0)
+# 2025-0051 Coquimbo 2-1 Deportes Limache  (RSSSF: 2-3)
+# 2025-0058 Coquimbo 2-0 Unión La Calera  (RSSSF: 2-1)   <- CFDB respalda la base: Coquimbo 2-0 Unión La Calera, 2025-11-02
+# 2025-0081 La Serena 1-1 Deportes Limache  (RSSSF: 1-6)
+# 2025-0094 Deportes Limache 1-2 Coquimbo  (RSSSF: 2-1)
+# 2025-0096 Deportes Limache 1-0 La Serena  (RSSSF: 2-0)
+# 2025-0121 Huachipato 2-1 Audax Italiano  (RSSSF: 4-2)
+# 2025-0127 Huachipato 4-0 Deportes Limache  (RSSSF: 1-1)   <- CFDB respalda la base: Huachipato 4-0 Deportes Limache, 2025-08-17
+# 2025-0129 Huachipato 0-1 Ñublense  (RSSSF: 2-1)
+# 2025-0144 Ñublense 0-1 Huachipato  (RSSSF: 2-2)
+# 2025-0199 Unión La Calera 0-1 Coquimbo  (RSSSF: 1-4)

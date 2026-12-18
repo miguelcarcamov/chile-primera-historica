@@ -260,17 +260,27 @@ def main():
         s["n_matches"] = per_season[s["season_id"]]
         s["n_teams"] = len({r["team_id"] for r in standings if r["season_id"] == s["season_id"]})
 
-    # ---- external checks (config/external_checks.yaml). Trust order: CFDB check > official table > es > en.
+    # ---- matches the source's own footnote says were awarded ("Game was awarded to X ... originally ended 14-1")
+    for m in matches:
+        nt = m.get("note") or ""
+        if re.search(r"awarded|walkover", nt, re.I):
+            m["awarded"] = 1
+            mo = re.search(r"originally (?:ended|finished|was|ended up)\D{0,12}(\d+)\s*[-–]\s*(\d+)", nt, re.I)
+            if mo:
+                m["played_home"], m["played_away"] = int(mo.group(1)), int(mo.group(2))
+
+    # ---- external checks (config/external_checks.yaml). Trust order: CFDB > RSSSF > es > en (the official table only breaks ties between es and en).
     ext_all = yaml.safe_load((ROOT / "config" / "external_checks.yaml").read_text()) or []
     key_of = lambda season, h, a, sc: (str(season), h, a, str(sc))
     external = {key_of(x["season"], x["home"], x["away"], x["en_score"]): x for x in ext_all if "supports" in x}
-    fixes = {key_of(x["season"], x["home"], x["away"], x["en_score"]): x for x in ext_all if "score" in x}
+    fixes = {key_of(x["season"], x["home"], x["away"], x["en_score"]) + (x.get("tournament"),): x
+             for x in ext_all if "score" in x}
     seen_keys = set()
     for m in matches:
         k = key_of(m["season_key"], m["home_id"], m["away_id"], f"{m['home_goals']}-{m['away_goals']}")
-        x = fixes.get(k)
+        x = fixes.get(k + (m["tournament"],)) or fixes.get(k + (None,))
         if x:
-            seen_keys.add(k)
+            seen_keys.add(k + (x.get("tournament"),))
             m["home_goals"], m["away_goals"] = (int(v) for v in str(x["score"]).split("-"))
             m["correction"] = f"{x['by']}: {x['evidence']}"
 
@@ -320,7 +330,7 @@ def main():
                 e.update(awarded=1, played_home=hg, played_away=ag)
         print("arbitration:", Counter((d["kind"], d["table_supports"], d.get("external_supports", ""), d.get("published", ""))
                                       for d in discrepancies))
-    for k in (set(external) | set(fixes)) - seen_keys:
+    for k in (set(external) | set(fixes)) - seen_keys - {k + (None,) for k in seen_keys}:
         print("WARNING: external_checks.yaml entry matches nothing:", k)
 
     # validation: each standings table vs the matches in the same page + section

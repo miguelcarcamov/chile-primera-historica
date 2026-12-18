@@ -23,6 +23,7 @@
   <button role="tab" data-tab="equipo">Equipo</button>
   <button role="tab" data-tab="h2h">Cara a cara</button>
   <button role="tab" data-tab="copa">Copa Chile</button>
+  <button role="tab" data-tab="asistencia">Asistencia</button>
   <button role="tab" data-tab="jugadores">Jugadores</button>
   <button role="tab" data-tab="arbitros">Árbitros</button>
   <button role="tab" data-tab="partidos">Partidos</button>
@@ -60,6 +61,10 @@
     <div class="card" style="margin-top:22px"><h3>Quién dominó cada época</h3>
       <p class="sub">Puntos por partido de los clubes con más partidos en la liga, por década (3 por victoria, 1 por empate). Más oscuro = más puntos; gris = no jugó esa década.</p>
       <div id="i-heat" class="chart"></div></div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card"><h3>Público promedio por temporada</h3><p class="sub">Partidos de liga con asistencia registrada (temporadas con al menos 50). Excluye los partidos a puertas cerradas.</p><div id="i-att" class="chart"></div></div>
+      <div class="card"><h3>Los mayores públicos</h3><p class="sub">Partidos de liga con más asistencia en la base.</p><div id="i-attmax" class="facts"></div></div>
+    </div>
     <h3>Récords y curiosidades</h3>
     <div id="i-facts" class="facts"></div>
     <div class="grid2" style="margin-top:22px">
@@ -103,6 +108,22 @@
     <div id="c-chart" class="chart"></div>
     <h3>Ediciones</h3>
     <div class="table-wrap"><table id="c-table"></table></div>
+  </section>
+
+  <section id="tab-asistencia" class="tab" hidden>
+    <div class="row-head"><h2>Asistencia</h2><span><select id="as-team" aria-label="Equipo"></select> <select id="as-comp" aria-label="Competición"><option value="liga">Liga nacional</option><option value="copa">Copa Chile</option><option value="ambas">Liga y copa</option></select></span></div>
+    <p class="callout">Cobertura: la asistencia viene de las fichas de partido de Wikipedia, así que existe sobre todo <b>desde los años 90</b> y es una cifra declarada, no una auditoría de boletería. Los partidos a puertas cerradas (2020–21) figuran con 0 y no entran en los promedios. Más abajo se ve qué parte de los partidos tiene cifra en cada década. Respeta los filtros de años de arriba.</p>
+    <div id="as-tiles" class="tiles"></div>
+    <h3 id="as-h1"></h3>
+    <div id="as-bars" class="chart"></div>
+    <h3>Público promedio por temporada</h3>
+    <div id="as-line" class="chart"></div>
+    <div class="cols">
+      <div><h3>Mayores públicos</h3><div class="table-wrap"><table id="as-top"></table></div></div>
+      <div><h3>Estadios</h3><div class="table-wrap"><table id="as-stad"></table></div></div>
+    </div>
+    <h3>Cobertura por década</h3>
+    <div class="table-wrap"><table id="as-cov"></table></div>
   </section>
 
   <section id="tab-jugadores" class="tab" hidden>

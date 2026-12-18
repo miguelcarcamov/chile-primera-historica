@@ -121,28 +121,31 @@ async function viewArbitros() {
   const pts = (m) => { const gf = m.home_id === team ? m.home_goals : m.away_goals, gc = m.home_id === team ? m.away_goals : m.home_goals; return gf > gc ? wp : gf === gc ? 1 : 0; };
   const home = (m) => m.home_id === team;
   const adj = (m) => pts(m) - 0;                              // points; home/away mix is balanced below by pairing venue
-  const byRef = new Map();
-  for (const m of tm) (byRef.get(m.referee_id) || byRef.set(m.referee_id, []).get(m.referee_id)).push(m);
-  const cells = [];
-  for (const [id, list] of byRef) {
-    if (list.length < 10) continue;
-    const rest = tm.filter((m) => m.referee_id !== id);
-    // compare within venue so that a referee who mostly whistled home games is not credited with the home advantage
-    let dSum = 0, wSum = 0, v = 0;
-    for (const side of [true, false]) {
-      const a = list.filter((m) => home(m) === side).map(adj), b = rest.filter((m) => home(m) === side).map(adj);
-      if (a.length < 3 || b.length < 3) continue;
-      const w = a.length, r = welch(a, b), se = r.z ? Math.abs(r.d / r.z) : 0;
-      dSum += w * r.d; wSum += w; v += (w * se) ** 2;
+  const compare = (rows, metric) => {
+    const byRef = new Map();
+    for (const m of rows) (byRef.get(m.referee_id) || byRef.set(m.referee_id, []).get(m.referee_id)).push(m);
+    const out = [];
+    for (const [id, list] of byRef) {
+      if (list.length < 10) continue;
+      const rest = rows.filter((m) => m.referee_id !== id);
+      // compare within venue so that a referee who mostly whistled home games is not credited with the home advantage
+      let dSum = 0, wSum = 0, v = 0;
+      for (const side of [true, false]) {
+        const a = list.filter((m) => home(m) === side).map(metric), b = rest.filter((m) => home(m) === side).map(metric);
+        if (a.length < 3 || b.length < 3) continue;
+        const w = a.length, r = welch(a, b), se = r.z ? Math.abs(r.d / r.z) : 0;
+        dSum += w * r.d; wSum += w; v += (w * se) ** 2;
+      }
+      if (!wSum) continue;
+      const d = dSum / wSum, se = Math.sqrt(v) / wSum, z = se ? d / se : 0;
+      out.push({ id, name: X.refs[id]?.name || id, n: list.length, d, z, p: pTwo(z), avg: sumBy(list, metric) / list.length, ppg: sumBy(list, metric) / list.length });
     }
-    if (!wSum) continue;
-    const d = dSum / wSum, se = Math.sqrt(v) / wSum, z = se ? d / se : 0;
-    cells.push({ id, name: X.refs[id]?.name || id, n: list.length, d, z, p: pTwo(z), ppg: sumBy(list, pts) / list.length });
-  }
-  // Benjamini–Hochberg
-  const sorted = [...cells].sort((a, b) => a.p - b.p);
-  let kmax = -1; sorted.forEach((c, i) => { if (c.p <= ((i + 1) / sorted.length) * 0.05) kmax = i; });
-  sorted.forEach((c, i) => (c.sig = i <= kmax));
+    const srt = [...out].sort((a, b) => a.p - b.p);                // Benjamini–Hochberg
+    let kmax = -1; srt.forEach((c, i) => { if (c.p <= ((i + 1) / srt.length) * 0.05) kmax = i; });
+    srt.forEach((c, i) => (c.sig = i <= kmax));
+    return { cells: out, sorted: srt };
+  };
+  const { cells, sorted } = compare(tm, adj);
   const nominal = cells.filter((c) => c.p < 0.05).length, real = sorted.filter((c) => c.sig);
   const teamPpg = tm.length ? sumBy(tm, pts) / tm.length : NaN, nm = esc(tn(team));
   const dir = (c) => (c.d > 0 ? "favorece" : "perjudica");
@@ -165,6 +168,26 @@ async function viewArbitros() {
     { k: "d", label: "Diferencia respecto a otros árbitros (puntos por partido)", f: (v) => (v > 0 ? "+" : "") + v.toFixed(2) },
     { k: "p", label: "Probabilidad de ver esto solo por azar", f: (v) => (v < 0.001 ? "<0,1 %" : (v * 100).toFixed(1).replace(".", ",") + " %") },
     { k: "sig", label: "¿Evidencia de favoritismo?", f: (v, r) => label(r) }], cells, { sort: "p", dir: 1, limit: 60 });
+
+  /* ---- penales convertidos a favor menos en contra (solo partidos con goleadores en la base) */
+  const covered = new Set(X.goals.map((g) => X.mById[g.match_id].season_id + "|" + X.mById[g.match_id].tournament));
+  const hasGoals = new Set(X.goals.map((g) => g.match_id));
+  const cov = tm.filter((m) => hasGoals.has(m.match_id) || (m.home_goals + m.away_goals === 0 && covered.has(m.season_id + "|" + m.tournament)));
+  const net = (m) => { const p = pens.get(m.match_id) || { h: 0, a: 0 }; return home(m) ? p.h - p.a : p.a - p.h; };
+  const pf = (m) => { const p = pens.get(m.match_id) || { h: 0, a: 0 }; return home(m) ? p.h : p.a; };
+  const pc = compare(cov, net), pAll = sumBy(cov, pf), pAg = sumBy(cov, (m) => pf(m) - net(m));
+  const preal = pc.sorted.filter((c) => c.sig), pnom = pc.cells.filter((c) => c.p < 0.05).length;
+  $("#a-pen-verdict").innerHTML = pc.cells.length
+    ? `<b class="vhead">${preal.length ? `Hay ${preal.length} árbitro${preal.length > 1 ? "s" : ""} con un saldo de penales de ${nm} fuera de lo esperable` : `No hay evidencia de que algún árbitro le dé más o menos penales a ${nm}`}</b><br>` +
+      `En ${cov.length} partidos con goles detallados, ${nm} convirtió <b>${pAll}</b> penales a favor y recibió <b>${pAg}</b> en contra (${(pAll / cov.length).toFixed(2)} y ${(pAg / cov.length).toFixed(2)} por partido). ` +
+      `De ${pc.cells.length} árbitros comparados, ${pnom} salen con p&lt;0,05 (el azar daría ≈${(pc.cells.length * 0.05).toFixed(1)}); tras la corrección quedan ${preal.length}. ` +
+      `<span class="muted">Un saldo favorable en total no prueba favoritismo: un equipo que ataca más provoca más penales. Por eso el test compara a cada árbitro con los demás árbitros <i>del mismo equipo</i>. Ojo: son penales <b>convertidos</b>, no cobrados. Un penal fallado o atajado no queda registrado, así que esto subestima los cobrados y supone que el equipo convierte más o menos igual con todos los árbitros.</span>`
+    : `Con goles detallados no hay árbitros con ≥10 partidos de ${nm} en el rango elegido.`;
+  table($("#a-pen-table"), [{ k: "name", label: "Árbitro", cls: "l" }, { k: "n", label: "Partidos de este equipo" },
+    { k: "avg", label: "Saldo de penales conv. por partido con él (a favor − en contra)", f: (v) => (v > 0 ? "+" : "") + v.toFixed(2) },
+    { k: "d", label: "Diferencia respecto a otros árbitros", f: (v) => (v > 0 ? "+" : "") + v.toFixed(2) },
+    { k: "p", label: "Probabilidad de ver esto solo por azar", f: (v) => (v < 0.001 ? "<0,1 %" : (v * 100).toFixed(1).replace(".", ",") + " %") },
+    { k: "sig", label: "¿Evidencia?", f: (v, r) => (r.sig ? `Sí: ${r.d > 0 ? "más a favor" : "más en contra"}` : r.p < 0.05 ? "No (probable azar)" : "No") }], pc.cells, { sort: "p", dir: 1, limit: 60 });
 }
 
 /* ------------------------------------------------------------------ Copa Chile */

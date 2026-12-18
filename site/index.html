@@ -175,6 +175,15 @@
       <label>Rival <select id="p-opp"><option value="">Todos</option></select></label>
       <label>Diferencia mínima de goles <input id="p-margin" type="number" min="0" value="0" style="width:4em"></label>
     </div>
+    <p class="muted" id="p-ref-hint">Elige un Equipo y un Rival para ver si algún árbitro favorece a uno de los dos en ese duelo.</p>
+    <div id="p-ref" class="card" style="margin:14px 0" hidden>
+      <h3 id="p-ref-h">Árbitros en este duelo</h3>
+      <p class="sub" id="p-ref-s"></p>
+      <div id="p-ref-verdict" class="callout"></div>
+      <div class="table-wrap"><table id="p-ref-t"></table></div>
+      <details style="margin-top:10px"><summary><b>Cómo se calcula</b></summary>
+        <p class="muted">Para cada árbitro con al menos 3 partidos de este duelo se mira cuántos puntos por partido sacó el Equipo. Luego se sortea 10.000 veces qué partidos habría dirigido ese árbitro, manteniendo cuántos eran de local y de visita (así no se le acredita la ventaja de local), y se cuenta cuántas veces el azar da una diferencia igual o mayor: eso es el valor p. Como se prueban varios árbitros a la vez, se corrige con Benjamini–Hochberg al 5%. «Diferencia» es lo que el Equipo sacó con ese árbitro menos lo que sacaría con un árbitro al azar. Con 3 a 7 partidos por árbitro casi nunca hay evidencia suficiente: es una exploración, no un veredicto. Solo cuentan los partidos con árbitro registrado.</p></details>
+    </div>
     <p class="muted" id="p-count"></p>
     <div class="table-wrap"><table id="p-list"></table></div>
   </section>

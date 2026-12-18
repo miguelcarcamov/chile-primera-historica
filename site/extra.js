@@ -397,6 +397,51 @@ async function viewAsistencia() {
     [...D].sort((a, b) => a[0] - b[0]).map(([d, r]) => ({ d: `${d}s`, n: r.n, c: r.c, p: r.c / r.n })), { sort: "d", dir: 1 });
 }
 
+
+/* ------------------------------------------------------------------ Partidos: árbitros en un duelo (Equipo vs Rival) */
+function rng(seed) { let x = seed >>> 0 || 1; return () => ((x = (Math.imul(x, 1664525) + 1013904223) >>> 0) / 4294967296); }   // deterministic: same page, same p-values
+async function matchupReferees() {
+  const box = $("#p-ref"), A = $("#p-team").value, B = $("#p-opp").value;
+  if (!A || !B || A === B) { box.hidden = true; $("#p-ref-hint").hidden = false; return; }
+  await loadExtra();
+  box.hidden = false; $("#p-ref-hint").hidden = true;
+  const wp = filters().wp, all = filtered().filter((m) => (m.home_id === A && m.away_id === B) || (m.home_id === B && m.away_id === A));
+  const ms = all.filter((m) => m.referee_id);
+  const ptsA = (m) => { const gf = m.home_id === A ? m.home_goals : m.away_goals, gc = m.home_id === A ? m.away_goals : m.home_goals; return gf > gc ? wp : gf === gc ? 1 : 0; };
+  const nA = esc(tn(A)), nB = esc(tn(B));
+  $("#p-ref-h").textContent = `Árbitros en ${tn(A)} vs ${tn(B)}`;
+  $("#p-ref-s").textContent = `${ms.length} de ${all.length} partidos del duelo tienen árbitro registrado.`;
+  const homeP = ms.filter((m) => m.home_id === A).map(ptsA), awayP = ms.filter((m) => m.home_id !== A).map(ptsA);
+  const rand = rng(12345), draw = (pool, k) => { let s = 0; const idx = pool.slice(); for (let i = 0; i < k; i++) { const j = i + Math.floor(rand() * (idx.length - i)); [idx[i], idx[j]] = [idx[j], idx[i]]; s += idx[i]; } return s; };
+  const by = new Map(); for (const m of ms) (by.get(m.referee_id) || by.set(m.referee_id, []).get(m.referee_id)).push(m);
+  const rows = [];
+  for (const [id, list] of by) {
+    if (list.length < 3) continue;
+    const kh = list.filter((m) => m.home_id === A).length, ka = list.length - kh, obs = sumBy(list, ptsA);
+    const expected = (kh ? (kh * sumBy(homeP, (v) => v)) / homeP.length : 0) + (ka ? (ka * sumBy(awayP, (v) => v)) / awayP.length : 0);
+    let ge = 0; const N = 10000;
+    for (let i = 0; i < N; i++) { const t = draw(homeP, kh) + draw(awayP, ka); if (Math.abs(t - expected) >= Math.abs(obs - expected) - 1e-9) ge++; }
+    const w = list.filter((m) => ptsA(m) === wp).length, d = list.filter((m) => m.home_goals === m.away_goals).length;
+    rows.push({ id, name: X.refs[id]?.name || id, n: list.length, w, d, l: list.length - w - d, ppgA: obs / list.length, diff: (obs - expected) / list.length, p: (ge + 1) / (N + 1), last: Math.max(...list.map((m) => m.year)) });
+  }
+  const srt = [...rows].sort((a, b) => a.p - b.p); let kmax = -1;
+  srt.forEach((c, i) => { if (c.p <= ((i + 1) / srt.length) * 0.05) kmax = i; }); srt.forEach((c, i) => (c.sig = i <= kmax));
+  const sig = srt.filter((c) => c.sig), nom = rows.filter((c) => c.p < 0.05);
+  const v = $("#p-ref-verdict");
+  if (!rows.length) v.innerHTML = `<b>Sin datos suficientes.</b> Ningún árbitro dirigió este duelo al menos 3 veces en el rango elegido (${ms.length} partidos con árbitro).`;
+  else if (!sig.length) v.innerHTML = `<b>No hay evidencia de que algún árbitro favorezca a ${nA} o a ${nB} en este duelo.</b> Se miraron ${rows.length} árbitros con 3 o más partidos. ` +
+    (nom.length ? `${nom.length} muestran una diferencia llamativa por sí sola (${nom.map((c) => esc(c.name)).join(", ")}), pero con tantos árbitros probados algunos así salen por puro azar y ninguno resiste la corrección.` : "Ninguno se aparta de lo que daría el azar.");
+  else v.innerHTML = `<b>Hay ${sig.length} árbitro${sig.length > 1 ? "s" : ""} cuya diferencia resiste la corrección por comparaciones múltiples:</b> ` + sig.map((c) => `${esc(c.name)} (${c.diff > 0 ? "a favor de " + nA : "a favor de " + nB}, ${c.n} partidos)`).join("; ") + ". Sigue siendo una muestra pequeña: es una pista, no una prueba de mala fe.";
+  const sign = (r) => (r.diff > 0 ? `+${r.diff.toFixed(2)}` : r.diff.toFixed(2));
+  table($("#p-ref-t"), [{ k: "name", label: "Árbitro", cls: "l" }, { k: "n", label: "Partidos" },
+    { k: "w", label: `Gana ${tn(A)}` }, { k: "d", label: "Empates" }, { k: "l", label: `Gana ${tn(B)}` },
+    { k: "ppgA", label: `Pts/PJ ${tn(A)}`, f: fmt1 }, { k: "diff", label: "Diferencia vs. azar", html: (r) => `<span class="${r.diff > 0 ? "pos" : r.diff < 0 ? "neg" : ""}">${sign(r)}</span>` },
+    { k: "p", label: "p", f: (x) => (x < 0.001 ? "<0,001" : x.toFixed(3).replace(".", ",")) },
+    { k: "sig", label: "Resiste corrección", cls: "l", html: (r) => (r.sig ? "sí" : "no") }], rows, { sort: "p", dir: 1 });
+}
+const basePartidos = VIEWS.partidos;
+VIEWS.partidos = () => { basePartidos(); matchupReferees(); };
+
 /* theme toggle (remembers the choice) */
 (() => {
   const root = document.documentElement, btn = $("#theme"), saved = localStorage.getItem("theme");

@@ -79,6 +79,15 @@ def _add_evidence(con, out: Path, rows: list[dict], meta: dict) -> None:
                 resolved.append((y, h, a, r))
                 break
     club_name = dict(con.execute("SELECT club_id, name FROM clubs"))
+    # a score RSSSF "only" lists may already be in our data under another stage (e.g. a playoff): that is not a gap
+    have = {(y, h, a, f"{hg}-{ag}") for y, h, a, hg, ag in con.execute(
+        """SELECT s.year, m.home_club_id, m.away_club_id, m.home_goals, m.away_goals FROM matches m
+           JOIN stages g USING (stage_id) JOIN tournaments t USING (tournament_id) JOIN seasons s USING (season_id)""")}
+    def flip(sc: str) -> str:
+        a, b = sc.split("-")
+        return f"{b}-{a}"
+    # same score in either orientation: RSSSF and Wikipedia sometimes disagree on who was the home side
+    resolved = [x for x in resolved if (x[0], x[1], x[2], x[3]["rsssf_score"]) not in have and (x[0], x[2], x[1], flip(x[3]["rsssf_score"])) not in have]
     for row in rows:
         year = int(row["season_id"][:4])
         short = {c.rsplit(" (-", 1)[0] for c in row["clubs_short"].split("; ")}

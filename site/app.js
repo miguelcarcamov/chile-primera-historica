@@ -266,7 +266,6 @@ function viewDatos() {
     { k: "season_id", label: "Temporada", cls: "l" }, { k: "tournament", label: "Torneo", cls: "l" }, { k: "stage", label: "Etapa", cls: "l" },
     { k: "missing_matches", label: "Faltan" }, { k: "clubs_short", label: "Clubes con menos partidos que su tabla", cls: "l" },
     { k: "probable_fixtures", label: "Candidatos", cls: "l" },
-    { k: "rsssf_evidence", label: "Evidencia RSSSF", cls: "l" },
   ], S.gaps, { sort: "season_id", dir: 1 });
   table($("#d-seasons"), [
     { k: "season_id", label: "Temporada", cls: "l" }, { k: "tournaments", label: "Torneos", cls: "l" },

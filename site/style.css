@@ -1,7 +1,7 @@
 :root {
   --surface-1: #ffffff; --surface-2: #f6f6f4; --border: #e2e2de;
   --text-primary: #191919; --text-secondary: #666666;
-  --series-1: #257de0; --grid: #ececec; --accent: #0039a6;
+  --series-1: #257de0; --grid: #ececec; --accent: #c8102e;
   --good: #008a17; --bad: #c62828;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--text-primary); background: var(--surface-1);
@@ -9,12 +9,12 @@
 @media (prefers-color-scheme: dark) {
   :root:where(:not([data-theme="light"])) { color-scheme: dark; --surface-1: #191919; --surface-2: #222222; --border: #383838;
     --text-primary: #efefef; --text-secondary: #9c9c9c; --series-1: #338ced; --series-2: #eb6263; --draw: #8c8c8c;
-    --grid: #2c2c2c; --accent: #6aabf1; --good: #0aac23; --bad: #eb6263; }
+    --grid: #2c2c2c; --accent: #ff8a80; --good: #0aac23; --bad: #eb6263; }
 }
 :root[data-theme="dark"] { color-scheme: dark; --surface-1: #191919; --surface-2: #222222; --border: #383838;
   --text-primary: #efefef; --text-secondary: #9c9c9c; --series-1: #338ced; --series-2: #eb6263; --draw: #8c8c8c;
-  --grid: #2c2c2c; --accent: #6aabf1; --good: #0aac23; --bad: #eb6263; }
-:root { --series-2: #ec4647; --draw: #9a9a9a; --cl-red: #d52b1e; --cl-blue: #0039a6; }
+  --grid: #2c2c2c; --accent: #ff8a80; --good: #0aac23; --bad: #eb6263; }
+:root { --series-2: #ec4647; --draw: #9a9a9a; --cl-red: #d52b1e; --cl-blue: #0a2a66; }
 body { margin: 0; background: var(--surface-1); line-height: 1.45; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
 header { border-bottom: 1px solid var(--border); padding: 18px 0 8px; }
@@ -143,3 +143,29 @@ header .star { display: inline-block; width: .9em; height: .9em; background: #ff
   .hero .tile .v { font-size: 1.5rem; }
   header h1 { font-size: 1.25rem; }
 }
+
+/* ---- La Roja: camiseta roja, cuello blanco, short azul ---- */
+header { background:
+    repeating-linear-gradient(115deg, rgba(255,255,255,.045) 0 14px, rgba(255,255,255,0) 14px 28px),
+    linear-gradient(135deg, #e0301e 0%, #c8102e 55%, #a30d26 100%);
+  border-bottom: 0; box-shadow: 0 4px 0 #fff, 0 9px 0 var(--cl-blue); margin-bottom: 10px; }
+header::after { display: none; }
+header .star { color: #fff; }
+.tabs { padding-top: 14px; }
+#theme { background: #fff; color: var(--cl-red); border-color: #fff; font-weight: 600; }
+.hero .tile { border-top-color: var(--cl-red); }
+.hero .tile:nth-child(even) { border-top-color: var(--cl-blue); }
+a { color: var(--accent); }
+.callout { border-left-color: var(--cl-red); }
+.tabs button[aria-selected="true"] { background: var(--cl-red); border-color: var(--cl-red); color: #fff; }
+:root[data-theme="dark"] .tabs button[aria-selected="true"] { background: #b3182c; border-color: #b3182c; color: #fff; }
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .tabs button[aria-selected="true"] { background: #b3182c; border-color: #b3182c; color: #fff; }
+  :root:where(:not([data-theme="light"])) header { background:
+    repeating-linear-gradient(115deg, rgba(255,255,255,.04) 0 14px, rgba(255,255,255,0) 14px 28px), linear-gradient(135deg, #a8171f 0%, #8f0e20 60%, #6e0a19 100%);
+    box-shadow: 0 4px 0 #e8e8e8, 0 9px 0 #1b3f93; }
+}
+:root[data-theme="dark"] header { background:
+    repeating-linear-gradient(115deg, rgba(255,255,255,.04) 0 14px, rgba(255,255,255,0) 14px 28px), linear-gradient(135deg, #a8171f 0%, #8f0e20 60%, #6e0a19 100%);
+    box-shadow: 0 4px 0 #e8e8e8, 0 9px 0 #1b3f93; }
+th[data-k]:hover { color: var(--accent); }

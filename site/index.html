@@ -54,7 +54,7 @@
   </section>
 
   <section id="tab-equipo" class="tab" hidden>
-    <div class="row-head"><h2>Equipo</h2><select id="e-team" aria-label="Equipo"></select></div>
+    <div class="row-head"><h2>Equipo</h2><span><select id="e-team" aria-label="Equipo"></select> <select id="e-comp" aria-label="Competición"><option value="liga">Liga nacional</option><option value="copa">Copa Chile</option><option value="ambas">Liga + Copa</option></select></span></div>
     <div id="e-tiles" class="tiles"></div>
     <h3>Puntos por partido, temporada a temporada</h3>
     <div id="e-chart" class="chart"></div>
@@ -68,7 +68,7 @@
 
   <section id="tab-h2h" class="tab" hidden>
     <div class="row-head"><h2>Cara a cara</h2>
-      <span><select id="h-a" aria-label="Equipo A"></select> vs <select id="h-b" aria-label="Equipo B"></select></span>
+      <span><select id="h-a" aria-label="Equipo A"></select> vs <select id="h-b" aria-label="Equipo B"></select> <select id="h-comp" aria-label="Competición"><option value="liga">Liga nacional</option><option value="copa">Copa Chile</option><option value="ambas">Liga + Copa</option></select></span>
     </div>
     <div id="h-tiles" class="tiles"></div>
     <div class="table-wrap"><table id="h-list"></table></div>

@@ -51,6 +51,12 @@ function filtered() {
   const f = filters();
   return S.matches.filter((m) => m.year >= f.from && m.year <= f.to && f.phases.has(m.phase) && (!f.venue || m.venue_known));
 }
+// per-tab competition selector: liga (the phases ticked above, without the cup) | copa (Copa Chile only) | ambas
+function filteredComp(comp) {
+  const f = filters();
+  return S.matches.filter((m) => m.year >= f.from && m.year <= f.to && (!f.venue || m.venue_known) &&
+    (comp === "copa" ? m.phase === "cup" : comp === "ambas" ? (f.phases.has(m.phase) || m.phase === "cup") : (f.phases.has(m.phase) && m.phase !== "cup")));
+}
 // club name in a given season (e.g. Badminton until 1949, Ferrobádminton from 1950); without a year, the short name
 const tn = (id, year) => (year && (S.eras[id] || []).find((e) => year >= e.first_season && year <= e.last_season)?.name) || S.name[id] || id;
 
@@ -157,7 +163,7 @@ function matchRowsFor(team, ms) {
 
 function viewEquipo() {
   const team = $("#e-team").value, f = filters();
-  const ms = matchRowsFor(team, filtered());
+  const ms = matchRowsFor(team, filteredComp($("#e-comp").value));
   const tot = aggregate(ms, f.wp, (m, t) => (t === team ? "t" : null))[0];
   $("#e-tiles").innerHTML = tot ? [["Temporadas", tot.temp], ["Partidos", tot.pj], ["Ganados", pct(tot.g / tot.pj)],
     ["Pts/PJ", fmt1(tot.ppg)], ["Goles a favor", tot.gf], ["Goles en contra", tot.gc]]
@@ -185,7 +191,7 @@ const MATCH_COLS = [
 
 function viewH2H() {
   const a = $("#h-a").value, b = $("#h-b").value, f = filters();
-  const ms = filtered().filter((m) => (m.home_id === a && m.away_id === b) || (m.home_id === b && m.away_id === a));
+  const ms = filteredComp($("#h-comp").value).filter((m) => (m.home_id === a && m.away_id === b) || (m.home_id === b && m.away_id === a));
   const ag = aggregate(ms, f.wp, (m, t) => (t === a ? "a" : null))[0] || { pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 };
   $("#h-tiles").innerHTML = [["Partidos", ag.pj], [`Gana ${tn(a)}`, ag.g], ["Empates", ag.e], [`Gana ${tn(b)}`, ag.p],
     ["Goles", `${ag.gf}–${ag.gc}`]].map(([k, v]) => `<div class="tile"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`).join("");
@@ -381,7 +387,7 @@ async function init() {
     render();
   });
   document.querySelectorAll(".filters select, .filters input").forEach((i) => i.addEventListener("change", render));
-  ["#e-team", "#h-a", "#h-b", "#a-team"].forEach((s) => $(s).addEventListener("change", render));
+  ["#e-team", "#h-a", "#h-b", "#a-team", "#e-comp", "#h-comp"].forEach((s) => $(s).addEventListener("change", render));
   $("#j-q").addEventListener("input", () => render());
   document.querySelectorAll(".dl").forEach((b) => b.onclick = () => download(b.dataset.dl));
   $("#q-examples").innerHTML = Object.keys(EXAMPLES).map((k) => `<option>${k}</option>`).join("");

@@ -459,6 +459,131 @@ async function matchupReferees() {
 const basePartidos = VIEWS.partidos;
 VIEWS.partidos = () => { basePartidos(); matchupReferees(); };
 
+
+/* ------------------------------------------------------------------ Localía y público, goles por minuto, competitividad */
+function wilson(k, n, z = 1.96) {
+  if (!n) return { p: NaN, lo: NaN, hi: NaN };
+  const p = k / n, d = 1 + (z * z) / n, c = (p + (z * z) / (2 * n)) / d, h = (z * Math.sqrt((p * (1 - p)) / n + (z * z) / (4 * n * n))) / d;
+  return { p, lo: c - h, hi: c + h };
+}
+const zProp = (k1, n1, k2, n2) => { const p = (k1 + k2) / (n1 + n2), se = Math.sqrt(p * (1 - p) * (1 / n1 + 1 / n2)); return se ? (k1 / n1 - k2 / n2) / se : 0; };
+
+// points with 95% interval, one per category (vertical)
+function dotCI(el, rows, { W = 560, H = 280, fmt = pct } = {}) {
+  rows = rows.filter((r) => r.n > 0);
+  if (!rows.length) { el.innerHTML = '<p class="muted">Sin datos para estos filtros.</p>'; return; }
+  const m = { l: 46, r: 12, t: 12, b: 46 };
+  let lo = Math.min(...rows.map((r) => r.lo)), hi = Math.max(...rows.map((r) => r.hi));
+  lo = Math.max(0, Math.floor(lo * 20) / 20 - 0.05); hi = Math.min(1, Math.ceil(hi * 20) / 20 + 0.02);
+  const sy = (v) => m.t + (H - m.t - m.b) * (1 - (v - lo) / (hi - lo)), band = (W - m.l - m.r) / rows.length;
+  const ticks = []; for (let v = Math.ceil(lo * 10) / 10; v <= hi + 1e-9; v += 0.1) ticks.push(v);
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Proporciones con intervalo de confianza"><g class="axis">${ticks.map((v) =>
+    `<line x1="${m.l}" x2="${W - m.r}" y1="${sy(v)}" y2="${sy(v)}" class="grid"/><text x="${m.l - 6}" y="${sy(v) + 4}" text-anchor="end">${fmt(v)}</text>`).join("")}</g>${rows.map((r, i) => {
+    const x = m.l + band * (i + 0.5);
+    return `<g tabindex="0"><title>${esc(r.label)}: ${fmt(r.p)} (IC 95%: ${fmt(r.lo)}–${fmt(r.hi)}) · ${r.n} partidos</title>
+      <line x1="${x}" x2="${x}" y1="${sy(r.lo)}" y2="${sy(r.hi)}" stroke="var(--series-1)" stroke-width="2"/>
+      <line x1="${x - 6}" x2="${x + 6}" y1="${sy(r.lo)}" y2="${sy(r.lo)}" stroke="var(--series-1)" stroke-width="2"/><line x1="${x - 6}" x2="${x + 6}" y1="${sy(r.hi)}" y2="${sy(r.hi)}" stroke="var(--series-1)" stroke-width="2"/>
+      <circle cx="${x}" cy="${sy(r.p)}" r="6" fill="var(--series-1)" stroke="var(--surface, #fff)" stroke-width="2"/>
+      <text x="${x + 11}" y="${sy(r.p) + 4}" class="val">${fmt(r.p)}</text>
+      <text x="${x}" y="${H - 26}" text-anchor="middle" class="lbl">${esc(r.label)}</text><text x="${x}" y="${H - 11}" text-anchor="middle" class="muted" font-size="11">n = ${r.n}</text></g>`;
+  }).join("")}</svg>`;
+}
+
+// vertical columns (share per bin) with an optional baseline dot per column
+function columnChart(el, cols, { W = 1000, H = 300, base = true } = {}) {
+  const m = { l: 44, r: 10, t: 14, b: 40 }, band = (W - m.l - m.r) / cols.length, bw = Math.min(band - 8, 70);
+  const max = Math.max(...cols.map((c) => Math.max(c.v, c.base || 0))) * 1.12 || 1, sy = (v) => m.t + (H - m.t - m.b) * (1 - v / max);
+  const step = max > 0.2 ? 0.05 : 0.02, ticks = []; for (let v = 0; v <= max; v += step) ticks.push(v);
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Distribución de goles por tramo del partido"><g class="axis">${ticks.map((v) =>
+    `<line x1="${m.l}" x2="${W - m.r}" y1="${sy(v)}" y2="${sy(v)}" class="grid"/><text x="${m.l - 6}" y="${sy(v) + 4}" text-anchor="end">${pct(v).replace(".0", "")}</text>`).join("")}</g>${cols.map((c, i) => {
+    const x = m.l + band * (i + 0.5);
+    return `<g tabindex="0"><title>${esc(c.label)}: ${pct(c.v)} (${c.k} goles)${base && c.base != null ? ` · liga: ${pct(c.base)}` : ""}</title>
+      <rect x="${x - bw / 2}" y="${sy(c.v)}" width="${bw}" height="${sy(0) - sy(c.v)}" rx="4" fill="var(--series-1)"/>
+      <text x="${x}" y="${sy(c.v) - 5}" text-anchor="middle" class="val">${pct(c.v)}</text>
+      ${base && c.base != null ? `<circle cx="${x}" cy="${sy(c.base)}" r="5" fill="var(--draw, #8a8f98)" stroke="var(--surface, #fff)" stroke-width="2"/>` : ""}
+      <text x="${x}" y="${H - 20}" text-anchor="middle" class="lbl">${esc(c.label)}</text></g>`;
+  }).join("")}</svg>`;
+}
+
+const AGE_BINS = [["1–15", 0, 15], ["16–30", 15, 30], ["31–45", 30, 45], ["45+", 45, 45.5], ["46–60", 45.5, 60], ["61–75", 60, 75], ["76–90", 75, 90], ["90+", 90, 91]];
+function goalBin(g) {                                     // -> bin index, or -1 (extra time / no minute)
+  const txt = String(g.minute ?? ""), mi = g.minute_int;
+  if (mi == null || mi === "") return -1;
+  if (txt.includes("+")) return mi <= 45 ? 3 : mi <= 90 ? 7 : -1;
+  if (mi < 1 || mi > 90) return -1;
+  return mi <= 15 ? 0 : mi <= 30 ? 1 : mi <= 45 ? 2 : mi <= 60 ? 4 : mi <= 75 ? 5 : 6;
+}
+
+async function viewLocaliaExtra() {
+  await loadExtra();
+  const lg = S.matches.filter((m) => m.phase === "league" && m.venue_known);
+  const f = filters(), grp = (list, label) => { const k = list.filter((m) => m.home_goals > m.away_goals).length; return { label, n: list.length, k, ...wilson(k, list.length) }; };
+  // 1. closed doors vs neighbouring seasons
+  const closed = lg.filter((m) => m.attendance === 0), open = (ys) => lg.filter((m) => ys.includes(m.year) && hasAtt(m));
+  const before = open([2018, 2019]), after = open([2022, 2023]), g1 = grp(before, "Con público 2018–19"), g2 = grp(closed, "A puertas cerradas"), g3 = grp(after, "Con público 2022–23");
+  dotCI($("#l-closed"), [g1, g2, g3]);
+  const z = zProp(g2.k, g2.n, g1.k + g3.k, g1.n + g3.n), pz = pTwo(z), ref = grp([...before, ...after], "");
+  $("#l-closed-note").innerHTML = g2.n ? `Local gana ${pct(g2.p)} sin público contra ${pct(ref.p)} con público en las temporadas vecinas (diferencia de ${((g2.p - ref.p) * 100).toFixed(1).replace(".", ",")} puntos, p = ${pz.toFixed(2).replace(".", ",")}). ` +
+    (pz < 0.05 ? "Es una diferencia poco compatible con el azar." : "Es una diferencia que el azar explica fácilmente: con estos datos no se puede decir que el público cambie quién gana.") : "No hay partidos a puertas cerradas en la base para estos filtros.";
+  // 2. home win by attendance band (+ without the big three)
+  const bigs = new Set(["colo-colo", "club-universidad-de-chile", "club-deportivo-universidad-catolica"]);
+  const noBig = $("#l-nobig").checked, base = lg.filter((m) => hasAtt(m) && m.year >= f.from && m.year <= f.to && (!noBig || (!bigs.has(m.home_id) && !bigs.has(m.away_id))));
+  const bands = [["< 2.000", 0, 2000], ["2.000–5.000", 2000, 5000], ["5.000–10.000", 5000, 10000], ["10.000–20.000", 10000, 20000], ["> 20.000", 20000, 1e9]];
+  dotCI($("#l-att"), bands.map(([l, a, b]) => grp(base.filter((m) => m.attendance >= a && m.attendance < b), l)).filter((g) => g.n >= 20));
+  const big = base.filter((m) => m.attendance >= 20000), small = base.filter((m) => m.attendance < 5000);
+  $("#l-att-note").textContent = `${base.length.toLocaleString("es-CL")} partidos con cifra (${f.from}–${f.to}). ` + (big.length >= 20 && small.length >= 20
+    ? `Con más de 20.000 personas el local gana ${pct(big.filter((m) => m.home_goals > m.away_goals).length / big.length)}; con menos de 5.000, ${pct(small.filter((m) => m.home_goals > m.away_goals).length / small.length)}. No prueba que el público cause la diferencia.` : "Pocos partidos en los tramos extremos con estos filtros.");
+
+  // 3. goals by minute
+  const sel = $("#g-team");
+  if (!sel.options.length) { sel.innerHTML = '<option value="">Todos los clubes</option>' + $("#e-team").innerHTML; sel.onchange = $("#g-mode").onchange = $("#l-nobig").onchange = render; }
+  const team = sel.value, mode = $("#g-mode").value, inRange = new Set(S.matches.filter((m) => m.year >= f.from && m.year <= f.to && f.phases.has(m.phase)).map((m) => m.match_id));
+  const gs = X.goals.filter((g) => inRange.has(g.match_id) && !g.own_goal && goalBin(g) >= 0);
+  const count = (list) => { const c = Array(AGE_BINS.length).fill(0); for (const g of list) c[goalBin(g)]++; return c; };
+  const leagueC = count(gs), tot = (c) => sumBy(c, (x) => x) || 1;
+  const mine = gs.filter((g) => !team || (mode === "both" ? (X.mById[g.match_id].home_id === team || X.mById[g.match_id].away_id === team)
+    : mode === "for" ? g.club_id === team : (g.club_id !== team && (X.mById[g.match_id].home_id === team || X.mById[g.match_id].away_id === team))));
+  const c = count(mine);
+  columnChart($("#g-chart"), AGE_BINS.map(([l], i) => ({ label: l, v: c[i] / tot(c), k: c[i], base: team ? leagueC[i] / tot(leagueC) : null })), { W: 720, H: 300, base: !!team });
+  const late = (cc) => (cc[6] + cc[7]) / tot(cc), first = (cc) => (cc[0] + cc[1] + cc[2] + cc[3]) / tot(cc);
+  $("#g-note").textContent = `${tot(c) === 1 && !c.some(Boolean) ? 0 : sumBy(c, (x) => x).toLocaleString("es-CL")} goles con minuto. ` + (c.some(Boolean) ? `${pct(late(c))} se marca de los 76′ en adelante y ${pct(first(c))} en el primer tiempo` +
+    (team ? ` (liga: ${pct(late(leagueC))} y ${pct(first(leagueC))}).` : ".") : "No hay goles con minuto para estos filtros.");
+}
+const baseLocalia = VIEWS.localia;
+VIEWS.localia = () => { baseLocalia(); viewLocaliaExtra(); };
+
+function viewCompetitividad() {
+  const f = filters();
+  // one row per season: the single-table Campeonato (no sub-stage, regular table)
+  const T = new Map();
+  for (const r of S.standings) {
+    const si = S.stageInfo[r.stage_id];
+    if (!si || si.phase !== "league" || si.tournament !== "Campeonato" || si.name || S.tableKind[r.stage_id + "|" + r.table_idx] !== "regular") continue;
+    if (!(r.pld > 0) || !(r.win_points > 0)) continue;
+    const y = si.season.year; if (y < f.from || y > f.to) continue;
+    const k = si.season.season_id, t = T.get(k) || { season: k, year: y, rows: [] };
+    t.rows.push({ ...r, share: r.pts / (r.pld * r.win_points) }); T.set(k, t);
+  }
+  const seasons = [...T.values()].filter((t) => t.rows.length >= 6).sort((a, b) => a.year - b.year || String(a.season).localeCompare(String(b.season)));
+  for (const t of seasons) {
+    t.rows.sort((a, b) => a.pos - b.pos); t.lead = t.rows[0]; t.second = t.rows[1];
+    const xs = t.rows.map((r) => r.share), mu = mean(xs); t.sd = Math.sqrt(sumBy(xs, (v) => (v - mu) ** 2) / xs.length);
+  }
+  const mk = (key) => seasons.map((t) => ({ x: t.season, y: key(t) }));
+  const lead = mk((t) => t.lead.share), sec = mk((t) => t.second.share);
+  const tip = (t) => `${tn(t.lead.club_id, t.year)} ${pct(t.lead.share)} (${t.lead.pts} pts en ${t.lead.pld} PJ) · segundo ${tn(t.second.club_id, t.year)} ${pct(t.second.share)}`;
+  lineChart($("#c-lead"), seasons.map((t) => ({ x: t.season, y: t.lead.share, tip: tip(t) })), { yFmt: pct, yMin: 0.4, W: 560, H: 300 });
+  lineChart($("#c-bal"), seasons.map((t) => ({ x: t.season, y: t.sd, tip: `Desviación ${t.sd.toFixed(3).replace(".", ",")} · ${t.rows.length} clubes` })), { yFmt: (v) => v.toFixed(2).replace(".", ","), yMin: 0, W: 560, H: 300 });
+  const D = new Map();
+  for (const t of seasons) { const d = Math.floor(t.year / 10) * 10, r = D.get(d) || { d, n: 0, leads: [], sd: [], gap: [], share: [] }; r.n++; r.leads.push(t.lead.club_id); r.sd.push(t.sd); r.gap.push(t.lead.share - t.second.share); r.share.push(t.lead.share); D.set(d, r); }
+  const rows = [...D.values()].map((r) => { const c = new Map(); r.leads.forEach((x) => c.set(x, (c.get(x) || 0) + 1)); const [top, k] = [...c].sort((a, b) => b[1] - a[1])[0];
+    return { dec: `${r.d}s`, n: r.n, distinct: c.size, top: `${tn(top)} (${k} de ${r.n})`, share: mean(r.share), gap: mean(r.gap), sd: mean(r.sd) }; });
+  table($("#c-dec"), [{ k: "dec", label: "Década", cls: "l" }, { k: "n", label: "Temporadas" }, { k: "distinct", label: "Líderes distintos" }, { k: "top", label: "Más veces líder", cls: "l" },
+    { k: "share", label: "% de puntos del líder", f: pct }, { k: "gap", label: "Ventaja sobre el 2.º (pts. %)", f: (v) => (v * 100).toFixed(1).replace(".", ",") }, { k: "sd", label: "Desigualdad", f: (v) => v.toFixed(3).replace(".", ",") }], rows, { sort: "dec", dir: 1 });
+}
+const baseTabla = VIEWS.tabla;
+VIEWS.tabla = () => { baseTabla(); viewCompetitividad(); };
+
 /* theme toggle (remembers the choice) */
 (() => {
   const root = document.documentElement, btn = $("#theme"), saved = localStorage.getItem("theme");

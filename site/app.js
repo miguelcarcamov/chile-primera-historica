@@ -368,6 +368,8 @@ async function init() {
       year: se.year, tournament: t.name, phase: st.phase, extra };
   });
   S.clubs = D.clubs; S.standings = D.standings;
+  S.tableKind = Object.fromEntries(D.standing_tables.map((t) => [t.stage_id + "|" + t.table_idx, t.table_kind]));
+  S.stageInfo = Object.fromEntries(D.stages.map((st) => { const t = tour[st.tournament_id]; return [st.stage_id, { tournament: t.name, season: season[t.season_id], phase: st.phase, name: st.name }]; }));
   // counts and validation are no longer columns of seasons: derived here exactly as the v_seasons view does
   const nBySeason = {}, tabBySeason = {};
   for (const m of S.matches) nBySeason[m.season_id] = (nBySeason[m.season_id] || 0) + 1;

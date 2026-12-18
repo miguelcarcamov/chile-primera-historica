@@ -77,6 +77,15 @@
     <div class="row-head"><h2>Tabla histórica</h2><button class="dl" data-dl="tabla">Descargar CSV</button></div>
     <p class="muted">Calculada partido a partido con los filtros de arriba. Las tablas oficiales de cada temporada están en <code>standings.csv</code>.</p>
     <div class="table-wrap"><table id="t-tabla"></table></div>
+
+    <h2 style="margin-top:32px">Competitividad de la liga</h2>
+    <p class="muted">Temporadas en que el Campeonato se decide por una sola tabla (las temporadas con Apertura y Clausura no cuentan aquí, por eso algunas décadas tienen pocas). Los puntos se expresan como porcentaje de los posibles, así un campeonato de 2 puntos por victoria es comparable con uno de 3. Respeta los filtros de años de arriba.</p>
+    <div class="grid2 asis">
+      <div class="card"><h3>Cuántos puntos hacen falta para liderar</h3><p class="sub">% de los puntos posibles que hizo el primero de la tabla; el detalle (segundo lugar) está en la tabla de abajo y al pasar el cursor.</p><div id="c-lead" class="chart"></div></div>
+      <div class="card"><h3>¿Liga pareja o desigual?</h3><p class="sub">Desviación estándar del % de puntos entre todos los clubes de la tabla: más alta = más distancia entre arriba y abajo.</p><div id="c-bal" class="chart"></div></div>
+    </div>
+    <h3>Líderes por década</h3>
+    <div class="table-wrap"><table id="c-dec"></table></div>
   </section>
 
   <section id="tab-equipo" class="tab" hidden>
@@ -193,6 +202,22 @@
     <p class="muted">Solo partidos con localía conocida (en las primeras temporadas a una rueda Wikipedia no indica quién fue local, y muchos equipos de Santiago compartían estadio).</p>
     <div id="l-chart" class="chart"></div>
     <div class="table-wrap"><table id="l-table"></table></div>
+
+    <h2 style="margin-top:32px">Localía y público</h2>
+    <div class="grid2 asis">
+      <div class="card"><h3>¿Ganó menos el local sin público?</h3>
+        <p class="sub">Partidos de liga a puertas cerradas (2020–21, asistencia 0) frente a los dos años anteriores y posteriores con público. Barras: intervalo de confianza del 95%.</p>
+        <div id="l-closed" class="chart"></div><div id="l-closed-note" class="muted"></div></div>
+      <div class="card"><h3>Ventaja de local según el público</h3>
+        <p class="sub">Partidos de liga con asistencia registrada, por tramo de público. Los partidos grandes llenan más el estadio, así que mira también la versión sin los tres grandes.</p>
+        <label><input type="checkbox" id="l-nobig"> Excluir partidos de Colo-Colo, U. de Chile y U. Católica</label>
+        <div id="l-att" class="chart"></div><div id="l-att-note" class="muted"></div></div>
+    </div>
+
+    <div class="card" style="margin-top:22px"><div class="row-head"><h3>¿Cuándo se hacen los goles?</h3>
+      <span class="controls"><select id="g-team" aria-label="Equipo"></select> <select id="g-mode" aria-label="Goles"><option value="for">Goles a favor</option><option value="against">Goles en contra</option><option value="both">Ambos</option></select></span></div>
+      <p class="sub">Porcentaje de los goles que cae en cada tramo del partido (goles con minuto registrado, desde 1992 sobre todo; sin autogoles ni alargues). «45+» y «90+» son los descuentos. Los puntos grises son el promedio de toda la liga en los mismos años.</p>
+      <div id="g-chart" class="chart"></div><div id="g-note" class="muted"></div></div>
   </section>
 
   <section id="tab-sql" class="tab" hidden>

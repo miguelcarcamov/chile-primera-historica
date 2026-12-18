@@ -143,16 +143,28 @@ async function viewArbitros() {
   const sorted = [...cells].sort((a, b) => a.p - b.p);
   let kmax = -1; sorted.forEach((c, i) => { if (c.p <= ((i + 1) / sorted.length) * 0.05) kmax = i; });
   sorted.forEach((c, i) => (c.sig = i <= kmax));
-  const nominal = cells.filter((c) => c.p < 0.05).length;
-  const teamPpg = tm.length ? sumBy(tm, pts) / tm.length : NaN;
-  $("#a-verdict").innerHTML = cells.length
-    ? `<b>${esc(tn(team))}</b>: ${tm.length} partidos con árbitro conocido, ${fmt1(teamPpg)} pts/PJ. Con ${cells.length} árbitros que lo dirigieron ≥10 veces, ` +
-      `<b>${nominal}</b> muestran una diferencia con p&lt;0,05 (por azar se esperarían ≈${(cells.length * 0.05).toFixed(1)}); ` +
-      `tras corregir por comparaciones múltiples (Benjamini–Hochberg al 5 %) quedan <b>${sorted.filter((c) => c.sig).length}</b>.`
-    : "No hay árbitros con ≥10 partidos de este equipo en el rango elegido.";
-  table($("#a-team-table"), [{ k: "name", label: "Árbitro", cls: "l" }, { k: "n", label: "Partidos" }, { k: "ppg", label: "Pts/PJ con él", f: fmt1 },
-    { k: "d", label: "Diferencia vs. otros árbitros", f: (v) => (v > 0 ? "+" : "") + v.toFixed(2) }, { k: "p", label: "p", f: (v) => (v < 0.001 ? "<0,001" : v.toFixed(3)) },
-    { k: "sig", label: "Sobrevive a la corrección", f: (v) => (v ? "sí" : "no") }], cells, { sort: "p", dir: 1, limit: 60 });
+  const nominal = cells.filter((c) => c.p < 0.05).length, real = sorted.filter((c) => c.sig);
+  const teamPpg = tm.length ? sumBy(tm, pts) / tm.length : NaN, nm = esc(tn(team));
+  const dir = (c) => (c.d > 0 ? "favorece" : "perjudica");
+  let head, body;
+  if (!cells.length) {
+    head = "Sin datos suficientes"; body = `Ningún árbitro dirigió a ${nm} al menos 10 veces en el rango elegido, así que no se puede comparar.`;
+  } else if (!real.length) {
+    head = `No hay evidencia de que algún árbitro favorezca o perjudique a ${nm}`;
+    body = `Se compararon ${cells.length} árbitros que dirigieron a ${nm} al menos 10 veces. ` + (nominal
+      ? `${nominal} salieron con una diferencia llamativa (${(() => { const n = cells.filter((c) => c.p < 0.05); const w = n.filter((c) => c.d > 0).length; return w === n.length ? "todos a favor del equipo" : w === 0 ? "todos en contra del equipo" : `${w} a favor y ${n.length - w} en contra`; })()}), pero con tantos árbitros comparados es normal que algunos lo parezcan por pura suerte (el azar produce ≈${(cells.length * 0.05).toFixed(1)} casos así). Ninguno resiste esa corrección.`
+      : "Ninguno muestra una diferencia que el azar no explique.");
+  } else {
+    head = `Hay ${real.length} árbitro${real.length > 1 ? "s" : ""} con resultados de ${nm} distintos a los esperables por azar`;
+    body = real.map((c) => `<b>${esc(c.name)}</b> (${c.n} partidos): ${nm} saca ${Math.abs(c.d).toFixed(2)} puntos por partido ${c.d > 0 ? "más" : "menos"} que con otros árbitros`).join("; ") +
+      `. Es una señal estadística, no una prueba de mala fe: no se midió qué cobró cada árbitro.`;
+  }
+  $("#a-verdict").innerHTML = `<b class="vhead">${head}</b><br>${body}<br><span class="muted">${nm}: ${tm.length} partidos con árbitro conocido, ${fmt1(teamPpg)} puntos por partido en promedio (3 por victoria, 1 por empate).</span>`;
+  const label = (c) => (c.sig ? `Sí: ${dir(c)}` : c.p < 0.05 ? "No (probable azar)" : "No");
+  table($("#a-team-table"), [{ k: "name", label: "Árbitro", cls: "l" }, { k: "n", label: "Partidos de este equipo" }, { k: "ppg", label: "Puntos por partido con él", f: fmt1 },
+    { k: "d", label: "Diferencia respecto a otros árbitros (puntos por partido)", f: (v) => (v > 0 ? "+" : "") + v.toFixed(2) },
+    { k: "p", label: "Probabilidad de ver esto solo por azar", f: (v) => (v < 0.001 ? "<0,1 %" : (v * 100).toFixed(1).replace(".", ",") + " %") },
+    { k: "sig", label: "¿Evidencia de favoritismo?", f: (v, r) => label(r) }], cells, { sort: "p", dir: 1, limit: 60 });
 }
 
 /* ------------------------------------------------------------------ Copa Chile */

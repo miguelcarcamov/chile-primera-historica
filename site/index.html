@@ -104,7 +104,17 @@
     <h3>Ranking (≥30 partidos)</h3>
     <div class="table-wrap"><table id="a-table"></table></div>
     <h3>¿Un árbitro favorece a un equipo?</h3>
-    <p class="muted">Para cada árbitro con ≥10 partidos de un equipo se compara el rendimiento del equipo con ese árbitro contra el mismo equipo con otros árbitros, separando local y visita. Con decenas de árbitros, algunos saldrán «significativos» por puro azar, por eso se muestra cuántos esperaría el azar y cuántos sobreviven a la corrección por comparaciones múltiples.</p>
+    <p class="muted">Elige un equipo. El resultado dice, en palabras, si algún árbitro muestra resultados distintos a los que el azar explicaría.</p>
+    <details class="how"><summary>Cómo se hace el test y qué significa cada columna</summary>
+      <ol>
+        <li><b>La pregunta.</b> ¿Le va mejor (o peor) a un equipo con cierto árbitro que con los demás? Se mide en puntos por partido (3 victoria, 1 empate, 0 derrota).</li>
+        <li><b>La comparación.</b> Para cada árbitro que dirigió al equipo al menos 10 veces, se compara el promedio de puntos del equipo <i>con ese árbitro</i> contra su promedio <i>con todos los otros árbitros</i>. Se hace por separado de local y de visita y luego se combinan, para que un árbitro que pitó sobre todo partidos de local no parezca favorecer al equipo solo por la ventaja de jugar en casa.</li>
+        <li><b>La probabilidad de azar (p).</b> Aunque ningún árbitro favorezca a nadie, los resultados varían de partido a partido. La p es la probabilidad de ver una diferencia tan grande o mayor <i>solo por esa variación</i> (test de Welch, aproximación normal). Una p de 3 % significa que sin favoritismo esto pasaría ~3 de cada 100 veces.</li>
+        <li><b>El problema de mirar muchos árbitros.</b> Si comparas 27 árbitros y llamas «sospechoso» a cada p menor a 5 %, casi seguro encontrarás 1 o 2 por pura suerte. Eso no es favoritismo, es estadística.</li>
+        <li><b>«Evidencia de favoritismo» y la corrección.</b> Por eso se aplica la corrección de Benjamini–Hochberg: ajusta el umbral según cuántos árbitros se comparan, de modo que, en promedio, no más de 1 de cada 20 casos marcados como «Sí» sea una falsa alarma. «Sí» significa que la diferencia es demasiado grande para atribuirla al azar incluso después de ese ajuste. «No (probable azar)» es un árbitro con p menor a 5 % que no pasa el ajuste.</li>
+        <li><b>Lo que no demuestra.</b> Una diferencia real no prueba intención: solo se ve el resultado, no las decisiones. Y «No» tampoco prueba que no haya favoritismo: con 10 a 40 partidos por árbitro solo se detectan diferencias grandes.</li>
+      </ol>
+    </details>
     <div class="row-head"><span></span><select id="a-team" aria-label="Equipo"></select></div>
     <p id="a-verdict" class="callout"></p>
     <div class="table-wrap"><table id="a-team-table"></table></div>

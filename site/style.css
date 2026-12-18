@@ -97,3 +97,7 @@ a[data-p] { text-decoration: none; }
 a[data-p]:hover { text-decoration: underline; }
 input[type=search] { min-width: 14em; }
 @media (max-width: 700px) { .tab { padding: 6px 12px 16px; } .filters { font-size: .85rem; } .tile { min-width: 90px; } }
+.vhead { font-size: 1.05rem; }
+details.how { background: var(--surface-2); border-radius: 8px; padding: 8px 14px; margin: 10px 0; font-size: .92rem; }
+details.how summary { cursor: pointer; font-weight: 600; }
+details.how li { margin: 6px 0; }

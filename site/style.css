@@ -169,3 +169,10 @@ a { color: var(--accent); }
     repeating-linear-gradient(115deg, rgba(255,255,255,.04) 0 14px, rgba(255,255,255,0) 14px 28px), linear-gradient(135deg, #a8171f 0%, #8f0e20 60%, #6e0a19 100%);
     box-shadow: 0 4px 0 #e8e8e8, 0 9px 0 #1b3f93; }
 th[data-k]:hover { color: var(--accent); }
+
+/* Asistencia: las columnas pueden encogerse (si no, una tabla ancha empuja el diseño fuera del centro) */
+.grid2 > *, .cols > * { min-width: 0; }
+.asis { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); align-items: start; }
+.asis .table-wrap { max-height: 420px; }
+.controls { display: flex; gap: 8px; flex-wrap: wrap; }
+details.callout { padding: 8px 14px; } details.callout summary { cursor: pointer; font-weight: 600; }

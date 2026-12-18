@@ -111,19 +111,21 @@
   </section>
 
   <section id="tab-asistencia" class="tab" hidden>
-    <div class="row-head"><h2>Asistencia</h2><span><select id="as-team" aria-label="Equipo"></select> <select id="as-comp" aria-label="Competición"><option value="liga">Liga nacional</option><option value="copa">Copa Chile</option><option value="ambas">Liga y copa</option></select></span></div>
-    <p class="callout">Cobertura: la asistencia viene de las fichas de partido de Wikipedia, así que existe sobre todo <b>desde los años 90</b> y es una cifra declarada, no una auditoría de boletería. Los partidos a puertas cerradas (2020–21) figuran con 0 y no entran en los promedios. En los años 90 y 2000 solo un tercio de los partidos tiene cifra y probablemente son los más grandes, así que esos promedios están inflados; desde 2010 la cobertura es casi total. Más abajo se ve la cobertura por década. Respeta los filtros de años de arriba.</p>
+    <div class="row-head"><h2>Asistencia</h2>
+      <span class="controls"><select id="as-team" aria-label="Equipo"></select> <select id="as-season" aria-label="Temporada"></select> <select id="as-comp" aria-label="Competición"><option value="liga">Liga nacional</option><option value="copa">Copa Chile</option><option value="ambas">Liga y copa</option></select></span></div>
+    <details class="callout"><summary>Cómo leer estas cifras</summary>
+      <p>La asistencia viene de las fichas de partido de Wikipedia: es una cifra declarada, no una auditoría de boletería. Los partidos a puertas cerradas (2020–21) figuran con 0 y no entran en los promedios. Desde 2010 casi todos los partidos tienen cifra; en los años 90 y 2000 solo un tercio, probablemente los más grandes, así que esos promedios están inflados; antes de 1990 casi no hay datos (ver la cobertura al final). La temporada elegida filtra todo salvo la serie histórica; los filtros de años de arriba también se respetan.</p></details>
     <div id="as-tiles" class="tiles"></div>
-    <h3 id="as-h1"></h3>
-    <div id="as-bars" class="chart"></div>
-    <h3>Público promedio por temporada</h3>
-    <div id="as-line" class="chart"></div>
-    <div class="cols">
-      <div><h3>Mayores públicos</h3><div class="table-wrap"><table id="as-top"></table></div></div>
-      <div><h3>Estadios</h3><div class="table-wrap"><table id="as-stad"></table></div></div>
+    <div class="grid2 asis">
+      <div class="card"><h3 id="as-h1"></h3><p class="sub" id="as-s1"></p><div id="as-bars" class="chart"></div></div>
+      <div class="card"><h3 id="as-h2"></h3><p class="sub">Ordena haciendo clic en las columnas.</p><div class="table-wrap"><table id="as-clubs"></table></div></div>
     </div>
-    <h3>Cobertura por década</h3>
-    <div class="table-wrap"><table id="as-cov"></table></div>
+    <div class="card" style="margin-top:22px"><h3>Público promedio por temporada</h3><p class="sub" id="as-s2"></p><div id="as-line" class="chart"></div></div>
+    <div class="grid2 asis" style="margin-top:22px">
+      <div class="card"><h3>Mayores públicos</h3><div class="table-wrap"><table id="as-top"></table></div></div>
+      <div class="card"><h3>Estadios</h3><div class="table-wrap"><table id="as-stad"></table></div></div>
+    </div>
+    <details style="margin-top:22px"><summary><b>Cobertura de la cifra por década</b></summary><div class="table-wrap"><table id="as-cov"></table></div></details>
   </section>
 
   <section id="tab-jugadores" class="tab" hidden>

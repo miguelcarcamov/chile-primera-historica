@@ -17,7 +17,7 @@ function loadExtra() {
 /* ------------------------------------------------------------------ horizontal bars (one series, value at the tip) */
 function barChart(el, rows, { fmt = (v) => v.toLocaleString("es-CL"), unit = "", W = 1000 } = {}) {
   if (!rows.length) { el.innerHTML = '<p class="muted">Sin datos para estos filtros.</p>'; return; }
-  const rowH = 30, bar = 18, m = { l: W < 700 ? 140 : 190, r: 60, t: 4, b: 4 }, H = m.t + m.b + rows.length * rowH;
+  const rowH = 30, bar = 18, m = { l: W < 700 ? 175 : 190, r: 60, t: 4, b: 4 }, H = m.t + m.b + rows.length * rowH;
   const max = Math.max(...rows.map((r) => r.v)) || 1;
   const sx = (v) => ((W - m.l - m.r) * v) / max;
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de barras"><g>${rows.map((r, i) => {
@@ -337,46 +337,57 @@ const matchLine = (m) => `${tn(m.home_id, m.year)} ${m.home_goals}–${m.away_go
 
 async function viewAsistencia() {
   await loadExtra();
-  const sel = $("#as-team");
+  const sel = $("#as-team"), ss = $("#as-season");
   if (!sel.options.length) {
     sel.innerHTML = '<option value="">Todos los clubes</option>' + $("#e-team").innerHTML;
-    sel.onchange = $("#as-comp").onchange = render;
+    sel.onchange = ss.onchange = $("#as-comp").onchange = render;
   }
   const team = sel.value, all = filteredComp($("#as-comp").value), withAtt = all.filter(hasAtt);
-  const closed = all.filter((m) => m.attendance === 0).length;
-  const scope = team ? withAtt.filter((m) => m.home_id === team || m.away_id === team) : withAtt;
+  // season selector: seasons that have figures, newest first; default = the latest season with a decent sample
+  const cnt = new Map(); for (const m of withAtt) cnt.set(m.season_label, (cnt.get(m.season_label) || 0) + 1);
+  const seasons = [...new Set(withAtt.map((m) => m.season_label))].sort((a, b) => String(b).localeCompare(String(a)));
+  const prev = ss.value;
+  ss.innerHTML = '<option value="">Todas las temporadas</option>' + seasons.map((x) => `<option value="${esc(x)}">Temporada ${esc(x)}</option>`).join("");
+  ss.value = prev === "__init" || !ss.dataset.init ? (seasons.find((x) => cnt.get(x) >= 50) || "") : (seasons.includes(prev) ? prev : "");
+  ss.dataset.init = "1";
+  const season = ss.value, inSeason = (m) => !season || m.season_label === season;
+  const closed = all.filter((m) => m.attendance === 0 && inSeason(m)).length;
+  const involved = (m) => !team || m.home_id === team || m.away_id === team;
+  const scope = withAtt.filter((m) => involved(m) && inSeason(m));
   const home = team ? scope.filter((m) => m.home_id === team) : scope, away = team ? scope.filter((m) => m.away_id === team) : [];
-  const covered = (team ? all.filter((m) => m.home_id === team || m.away_id === team) : all);
+  const covered = all.filter((m) => involved(m) && inSeason(m));
+  const when = season ? `temporada ${season}` : "todas las temporadas";
   tiles($("#as-tiles"), [["Partidos con cifra", scope.length.toLocaleString("es-CL")], ["Cobertura", pct(scope.length / Math.max(1, covered.length))],
     [team ? "Promedio como local" : "Promedio por partido", home.length ? nf(mean(home.map((m) => m.attendance))) : "–"],
     team ? ["Promedio de visita", away.length ? nf(mean(away.map((m) => m.attendance))) : "–"] : ["Mayor público", scope.length ? nf(Math.max(...scope.map((m) => m.attendance))) : "–"],
     ["A puertas cerradas", closed]]);
 
-  // bars: all clubs -> ranking by home average; one club -> its biggest rivals by crowd
-  const bars = new Map();
-  if (!team) {
-    for (const m of withAtt) { const r = bars.get(m.home_id) || []; r.push(m.attendance); bars.set(m.home_id, r); }
-    $("#as-h1").textContent = "Público promedio como local (clubes con al menos 15 partidos con cifra)";
-    barChart($("#as-bars"), [...bars].filter(([, v]) => v.length >= 15).map(([c, v]) => ({ label: tn(c), v: mean(v), tip: `${v.length} partidos como local` }))
-      .sort((a, b) => b.v - a.v).slice(0, 15), { fmt: nf });
-  } else {
-    for (const m of scope) { const o = m.home_id === team ? m.away_id : m.home_id; const r = bars.get(o) || []; r.push(m.attendance); bars.set(o, r); }
-    $("#as-h1").textContent = `Público promedio de ${tn(team)} según el rival (al menos 5 partidos con cifra)`;
-    barChart($("#as-bars"), [...bars].filter(([, v]) => v.length >= 5).map(([c, v]) => ({ label: tn(c), v: mean(v), tip: `${v.length} partidos, local o visita` }))
-      .sort((a, b) => b.v - a.v).slice(0, 15), { fmt: nf });
-  }
-  const pts = seasonAvg(team ? home : scope);
+  // per-club table + bars. No team: every club as host (the "who fills their stadium" view). One team: crowd by opponent.
+  const byClub = new Map();
+  const key = team ? (m) => (m.home_id === team ? m.away_id : m.home_id) : (m) => m.home_id;
+  for (const m of scope) { const k = key(m), r = byClub.get(k) || { v: [], hosts: 0 }; r.v.push(m.attendance); byClub.set(k, r); }
+  const minN = season ? 1 : team ? 3 : 10;
+  const rows = [...byClub].filter(([, r]) => r.v.length >= minN).map(([c, r]) => ({ c, club: tn(c), n: r.v.length, avg: mean(r.v), max: Math.max(...r.v), total: sumBy(r.v, (x) => x) }));
+  $("#as-h1").textContent = team ? `Público de ${tn(team)} según el rival` : "Público promedio como local";
+  $("#as-s1").textContent = `${when}${team ? " · local o visita" : ""}${minN > 1 ? ` · clubes con al menos ${minN} partidos con cifra` : ""}`;
+  $("#as-h2").textContent = team ? "Detalle por rival" : "Detalle por club (como local)";
+  barChart($("#as-bars"), [...rows].sort((a, b) => b.avg - a.avg).slice(0, 20).map((r) => ({ label: r.club, v: r.avg, tip: `${r.n} partidos · máximo ${nf(r.max)}` })), { fmt: nf, W: 560 });
+  table($("#as-clubs"), [{ k: "club", label: team ? "Rival" : "Club", cls: "l" }, { k: "n", label: "Partidos" }, { k: "avg", label: "Promedio", html: (r) => nf(r.avg) },
+    { k: "max", label: "Máximo", html: (r) => nf(r.max) }, { k: "total", label: "Total", html: (r) => nf(r.total) }], rows, { sort: "avg", dir: -1 });
+
+  const lineMs = withAtt.filter((m) => !team || m.home_id === team);
+  const pts = seasonAvg(lineMs);
+  $("#as-s2").textContent = team ? `Partidos de ${tn(team)} como local, temporadas con al menos 5 con cifra.` : "Todos los partidos con cifra, temporadas con al menos 5.";
   if (pts.length) lineChart($("#as-line"), pts, { yMin: 0, yFmt: nf }); else $("#as-line").innerHTML = '<p class="muted">Sin temporadas con cifras suficientes.</p>';
 
-  table($("#as-top"), [{ k: "season_id", label: "Temporada", cls: "l" }, { k: "line", label: "Partido", cls: "l" }, { k: "attendance", label: "Público", html: (r) => nf(r.attendance) },
-    { k: "stad", label: "Estadio", cls: "l" }],
-    [...scope].sort((a, b) => b.attendance - a.attendance).slice(0, 15).map((m) => ({ season_id: m.season_label, line: matchLine(m), attendance: m.attendance, stad: X.stadium[m.stadium_id]?.name || "" })), { sort: "attendance", dir: -1 });
+  table($("#as-top"), [{ k: "season_id", label: "Temporada", cls: "l" }, { k: "line", label: "Partido", cls: "l", html: (r) => `<span title="${esc(r.tip)}">${esc(r.line)}</span>` }, { k: "attendance", label: "Público", html: (r) => nf(r.attendance) }],
+    [...scope].sort((a, b) => b.attendance - a.attendance).slice(0, 15).map((m) => ({ season_id: m.season_label, line: matchLine(m), attendance: m.attendance, tip: X.stadium[m.stadium_id]?.name || "" })), { sort: "attendance", dir: -1 });
   const st = new Map();
   for (const m of scope) if (m.stadium_id) { const r = st.get(m.stadium_id) || []; r.push(m.attendance); st.set(m.stadium_id, r); }
   table($("#as-stad"), [{ k: "name", label: "Estadio", cls: "l" }, { k: "n", label: "Partidos" }, { k: "avg", label: "Promedio", html: (r) => nf(r.avg) }, { k: "max", label: "Máximo", html: (r) => nf(r.max) }],
-    [...st].filter(([, v]) => v.length >= (team ? 3 : 20)).map(([id, v]) => ({ name: X.stadium[id]?.name || id, n: v.length, avg: mean(v), max: Math.max(...v) })), { sort: "avg", dir: -1 });
+    [...st].filter(([, v]) => v.length >= (season || team ? 1 : 20)).map(([id, v]) => ({ name: (X.stadium[id]?.name || id).replace(/^Estadio /, ""), n: v.length, avg: mean(v), max: Math.max(...v) })), { sort: "avg", dir: -1 });
   const D = new Map();
-  for (const m of covered) { const d = Math.floor(m.year / 10) * 10, r = D.get(d) || { n: 0, c: 0 }; r.n++; if (hasAtt(m) || m.attendance === 0) r.c++; D.set(d, r); }
+  for (const m of all.filter(involved)) { const d = Math.floor(m.year / 10) * 10, r = D.get(d) || { n: 0, c: 0 }; r.n++; if (hasAtt(m) || m.attendance === 0) r.c++; D.set(d, r); }
   table($("#as-cov"), [{ k: "d", label: "Década", cls: "l" }, { k: "n", label: "Partidos" }, { k: "c", label: "Con cifra" }, { k: "p", label: "Cobertura", html: (r) => pct(r.p) }],
     [...D].sort((a, b) => a[0] - b[0]).map(([d, r]) => ({ d: `${d}s`, n: r.n, c: r.c, p: r.c / r.n })), { sort: "d", dir: 1 });
 }

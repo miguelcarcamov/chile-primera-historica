@@ -9,7 +9,7 @@ import sqlite3
 from collections import Counter, defaultdict
 from pathlib import Path
 
-COLS = ["stage_id", "season_id", "tournament", "stage", "missing_matches", "clubs_short", "probable_fixtures"]
+COLS = ["stage_id", "season_id", "tournament", "stage", "missing_matches", "clubs_short", "probable_fixtures", "rsssf_evidence"]
 
 
 def find(db: Path, out: Path) -> list[dict]:
@@ -49,9 +49,47 @@ def find(db: Path, out: Path) -> list[dict]:
                      "missing_matches": sum(m for _, m in lst) // 2 or 1,
                      "clubs_short": "; ".join(f"{name[c]} (-{m})" for c, m in sorted(lst, key=lambda x: name[x[0]])),
                      "probable_fixtures": "; ".join(probable)})
+    _add_evidence(con, out, rows, meta)
     rows.sort(key=lambda r: (r["season_id"], r["stage_id"]))
     with (out / "missing_matches.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLS)
         w.writeheader()
         w.writerows(rows)
     return rows
+
+
+def _add_evidence(con, out: Path, rows: list[dict], meta: dict) -> None:
+    """Attach RSSSF's own verdict: matches RSSSF lists that we lack, when they involve the clubs that are short in that stage.
+    Uses only the committed crosscheck_rsssf*.csv (RSSSF pages themselves are never stored), so it works in CI.
+    The score is shown as evidence with its author, the same way crosscheck_rsssf.csv shows scores that differ."""
+    from .rsssf import Names
+    cr, sm = out / "crosscheck_rsssf.csv", out / "crosscheck_rsssf_summary.csv"
+    if not (cr.exists() and sm.exists()):
+        for r in rows:
+            r["rsssf_evidence"] = ""
+        return
+    years = {r["rsssf_page"]: [int(y) for y in r["years"].split("/") if y.isdigit()] for r in csv.DictReader(sm.open(encoding="utf-8"))}
+    names = Names(con)
+    only = [r for r in csv.DictReader(cr.open(encoding="utf-8")) if r["status"] == "only_rsssf"]
+    resolved = []
+    for r in only:
+        for y in years.get(r["rsssf_page"], []):
+            h, a = names.club(r["rsssf_home"], y), names.club(r["rsssf_away"], y)
+            if h and a:
+                resolved.append((y, h, a, r))
+                break
+    club_name = dict(con.execute("SELECT club_id, name FROM clubs"))
+    for row in rows:
+        year = int(row["season_id"][:4])
+        short = {c.rsplit(" (-", 1)[0] for c in row["clubs_short"].split("; ")}
+        hits = []
+        for y, h, a, r in resolved:
+            if y != year or club_name[h] not in short or club_name[a] not in short:
+                continue
+            hits.append(f"{club_name[h]} {r['rsssf_score']} {club_name[a]}")
+        by = {r["author"] for y, h, a, r in resolved if y == year}
+        row["rsssf_evidence"] = ("RSSSF" + (f" ({'/'.join(sorted(by))})" if by else "") + " lists: " + "; ".join(hits)) if hits else ""
+    with (out / "missing_matches.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=COLS)
+        w.writeheader()
+        w.writerows(rows)

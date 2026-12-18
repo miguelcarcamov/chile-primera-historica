@@ -1,0 +1,214 @@
+{{AP|Copa Chile 2019}}
+En la '''Final de la [[Copa Chile 2019|Copa Chile MTS 2019]]''' participaron los 2 equipos ganadores de la Semifinales del torneo, siendo estos [[Club Universidad de Chile|Universidad de Chile]] y [[Club Social y Deportivo Colo-Colo|Colo-Colo]]. La final se jugó a partido único y el ganador de la final, se coronó como campeón del certamen. En este encuentro definitorio, en caso de igualdad, al término de los 90 minutos reglamentarios, se jugarían los 30 minutos suplementarios, divididos en 2 tiempos de 15 minutos y de mantenerse el empate al término del alargue, el campeón se definiría mediante los [[tiros desde el punto penal]]. Se utilizó el [[Árbitro asistente de video]] (VAR), que debutó en canchas chilenas durante la fase anterior, siendo la primera final en este país donde se aplica.
+
+[[Colo-Colo]] que venía de derrotar en las semifinales a [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] mediante una tanda de penaltis, se alzó con su duodécima Copa Chile, además de empatar a su máximo rival [[Universidad de Chile (fútbol)|Universidad de Chile]], que venía de derrotar a la [[Unión Española]] por [[Walkover|W.o.]] en semifinales y aspiraba a su sexta Copa Chile en triunfos en finales directas entre ambas escuadras.
+
+== Participantes ==
+<!-- https://es.wikipedia.org/wiki/Plantilla:Geodatos_Chile para muestra de banderas de las regiones de Chile -->
+{| class="wikitable" style="font-size:90%; text-align: left; width: 100%;"
+|- align=center
+!Equipo
+!Categoría
+!Participaciones
+!Última participación
+!Mejor registro
+|-
+| {{bandera|Región Metropolitana}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| align=center rowspan=4| [[Primera División de Chile|Primera División]]
+| align=center | 40
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile|1958, 1974, 1981, 1982, 1985, 1988, 1989, 1990, 1994, 1996, 2016: '''Campeón''']]
+|-
+| {{bandera|Región Metropolitana}} [[Club Universidad de Chile|Universidad de Chile]]
+| align=center | 40
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile|1979, 1998, 2000, 2012-13, 2015: '''Campeón''']]
+|}
+
+== Partidos ==
+
+=== Colo-Colo - Universidad de Chile ===
+{{Partido
+|fecha         = {{fecha|22|1|2020}}, 18:30
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|18px]]
+|resultado     = 2:1''' (2:0)
+|visita        = [[Archivo:Blu.png|18px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Marcos Bolados|Bolados]] {{gol|28}} <br/> [[Javier Parraguez|Parraguez]] {{gol|31}}
+|golesvisita   = {{gol|90+5}} [[Matías Nicolás Rodríguez|Rodríguez]] 
+|estadio       = [[Estadio Germán Becker|Germán Becker]]
+|ciudad        = [[Temuco]]
+|asistencia    = 12.259
+|refe          = [[Julio Bascuñán]]
+|reporte       = http://anfp.cl/noticia/34896/colo-colo-es-el-nuevo-monarca-de-la-copa-chile-mts-tras-derrotar-a-la-u
+|suceso        = 
+}}
+<br />
+
+{| width=100%
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50%|[[Archivo:Bianco e Nero.svg|80px]] <br />{{nowrap|{{tc|Club Social y Deportivo Colo-Colo|Colo-Colo}}}} <br /> 2
+!width=50%|[[Archivo:Blu.png|80px]]<br />{{tc|Club Universidad de Chile|Universidad de Chile}}<br /> 1
+|- bgcolor=#006699 style="color:white;"
+|colspan=2|22 de enero de 2020 18:30 (UTC-3)<br />{{tc|Estadio Germán Becker|Germán Becker}}, {{tc|Temuco|Temuco}} {{tc|Temuco|(Temuco)}}, {{tc|Chile}} — 12.259 espectadores.
+|-style="border-bottom:1px solid #aaa;"
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|- style="border-bottom:1px solid #006699;"
+|width=10%|1||width=10%|{{por}}||width=65%|{{Bandera|CHI}} [[Brayan Cortés]]||
+|-
+|16||{{def}}||{{Bandera|CHI}} [[Oscar Opazo]]||
+|-
+|5||{{def}}||{{Bandera|ARG}} [[Julio Barroso]]|| {{cap}}
+|- 
+|6||{{def}}||{{Bandera|ARG}} [[Juan Manuel Insaurralde]]||
+|- style="border-bottom:1px solid #006699;"
+|19||{{def}}||{{Bandera|CHI}} [[Ronald de la Fuente]]||
+|-
+|29||{{mdc}}||{{Bandera|CHI}} [[Carlos Carmona Tello|Carlos Carmona]]||
+|- 
+|27||{{mdc}}||{{Bandera|CHI}} [[Branco Provoste]]||
+|- style="border-bottom:1px solid #006699;"
+|10||{{mdc}}||{{Bandera|CHI}} [[Leonardo Valencia (futbolista)|Leonardo Valencia]]||{{salió|82}}
+|- 
+|11||{{del}}||{{Bandera|ARG}} [[Marcos Bolados]]||
+|- 
+|29||{{del}}||{{Bandera|CHI}} [[Javier Parraguez]]||{{salió|61}}
+|- style="border-bottom:1px solid #006699;"
+|7||{{del}}||{{Bandera|PER}} [[Gabriel Costa (futbolista)|Gabriel Costa]] ||{{salió|76}}
+|-
+!colspan=2|Entrenador
+|{{Bandera|CHI}} [[Mario Salas]]
+|}
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|- style="border-bottom:1px solid #006699;"
+|width=10%|1||width=10%|{{por}}||width=65%|{{Bandera|CHI}} [[Fernando de Paul]]||
+|-
+|6||{{def}}||{{Bandera|ARG}} [[Matías Nicolás Rodríguez|Matías Rodríguez]]|| {{cap}}
+|-
+|4||{{def}}||{{Bandera|CHI}} [[Osvaldo González]]|| 
+|- 
+|6||{{def}}||{{Bandera|VEN}} [[Luis Mago]]||
+|- style="border-bottom:1px solid #006699;"
+|15||{{def}}||{{Bandera|CHI}} [[Jean Beausejour]]||
+|-
+|21||{{mdc}}||{{Bandera|CHI}} [[Gonzalo Espinoza]]||
+|- 
+|23||{{mdc}}||{{Bandera|CHI}} [[Fernando Cornejo Miranda]]||{{salió|61}}
+|- style="border-bottom:1px solid #006699;"
+|30||{{mdc}}||{{Bandera|CHI}} [[Jimmy Martínez]]||
+|- 
+|10||{{del}}||{{Bandera|ARG}} [[Walter Montillo]]||
+|- 
+|9||{{del}}||{{Bandera|CHI}} [[Ángelo Henríquez]]||{{salió|72}}
+|- style="border-bottom:1px solid #006699;"
+|20||{{del}}||{{Bandera|ARG}} [[Joaquín Larrivey]] ||
+|-
+!colspan=2|Entrenador
+|{{Bandera|CHI}} [[Hernán Caputto]]
+|}
+|-
+!colspan=2|Sustituciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|20||{{del}}||width=65%|{{bandera|ARG}} [[Nicolás Blandi]]||width=15%|{{entró|61}}
+|-
+|width=10%|14||{{mdc}}||width=65%|{{bandera|CHI}} [[Matías Fernández]]||width=15%|{{entró|76}}
+|-
+|width=10%|32||{{def}}||width=65%|{{bandera|CHI}} [[Brayan Véjar]]||width=15%|{{entró|82}}
+|}
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|11||{{mdc}}||width=65%|{{bandera|ARG}} [[Jonathan Zacaría]]||width=15%|{{entró|61}}
+|-
+|width=10%|27||{{mdc}}||width=65%|{{bandera|CHI}} [[Luis Rojas Zamora|Luis Rojas]]||width=15%|{{entró|72}}
+|}
+|-
+!colspan=2|Goles
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{gol}}||width=10%|28'||Marcos Bolados||width=10%|1-0
+|-
+|width=10% align=center|{{gol}}||width=10%|31'||Javier Parraguez||width=10%|2-0
+|-
+|}
+|width=50%|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{gol}}||width=10%|90+5' ||Matías Rodríguez||width=10%|2-1
+|}
+|-
+|colspan=3 align=center|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=60%
+|-
+!Árbitro
+|align=left|{{Bandera|CHI}} [[Julio Bascuñán]]
+|- valign=top
+!rowspan=2|Árbitros asistentes
+|align=left|{{Bandera|CHI}} [[Claudio Ríos]]
+|-
+|align=left|{{Bandera|CHI}} [[José Retamal]]
+|-
+!Cuarto Árbitro
+|align=left|{{Bandera|CHI}} [[Felipe González]]
+|-
+!VAR
+|align=left|{{Bandera|CHI}} [[César Deischler]]
+|-
+!AVAR
+|align=left|{{Bandera|CHI}} [[Cristian Garay]]
+|-
+!AVAR 2
+|align=left|{{Bandera|CHI}} [[Víctor Lara]]
+|-
+|}
+|}
+<br />
+|}
+<br>
+{| cellspacing=0 width=100%
+|-
+|align=center|[[Archivo:Copa Chile.png|200x200px|Copa Chile]]
+|-
+|align=center|'''Campeón'''<br>'''[[Colo-Colo]]'''<br>'''{{Ord|12.|avo}} título'''
+
+|}
+
+== Véase también ==
+* [[Temporada 2019 del fútbol chileno]]
+* [[Primera División de Chile 2019]]
+* [[Primera B de Chile 2019]]
+* [[Segunda División Profesional de Chile 2019]]
+* [[Tercera División A de Chile 2019]]
+* [[Anexo:Primera Fase de la Copa Chile 2019|Primera Fase de la Copa Chile 2019]]
+* [[Anexo:Segunda Fase de la Copa Chile 2019|Segunda Fase de la Copa Chile 2019]]
+* [[Anexo:Octavos de Final de la Copa Chile 2019|Octavos de Final de la Copa Chile 2019]]
+* [[Anexo:Cuartos de Final de la Copa Chile 2019|Cuartos de Final de la Copa Chile 2019]]
+* [[Anexo:Semifinales de la Copa Chile 2019|Semifinal de la Copa Chile 2019]]
+* [[Supercopa de Chile 2019]]
+* [[Canal del Fútbol|CDF]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+== Referencias ==
+{{listaref}}
+
+{{sucesión
+| predecesor = [[Anexo:Final de la Copa Chile 2018|2018]]
+| título = Final de la [[Copa Chile]]
+| período = 2019
+| sucesor = [[Anexo:Final de la Copa Chile 2021|2021]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2019]]
+[[Categoría:Finales de la Copa Chile|2019]]
+[[Categoría:Deporte en Temuco]]

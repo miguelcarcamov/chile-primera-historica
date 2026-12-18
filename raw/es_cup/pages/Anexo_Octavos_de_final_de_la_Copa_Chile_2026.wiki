@@ -1,0 +1,318 @@
+{{AP|Copa Chile 2026}}
+En este anexo se muestran los '''octavos de final''' de la '''[[Copa Chile 2026]]'''. Participaron 16 equipos y se jugaron partidos de ida y vuelta, los 8 equipos clasificados avanzaron a los [[Anexo:Cuartos de final de la Copa Chile 2026|cuartos de final]].<ref>{{cita web|url=https://www.365scores.com/es/news/octavos-copa-chile-formato-fechas/|título=Octavos de final de la Copa Chile: clasificados, formato y fechas confirmadas|obra=365Scores|fechaacceso=5 de julio de 2026}}</ref> En estos encuentros no regió la [[regla del gol de visitante]] y en el caso de igualdad en el marcador global estos se definieron mediante los [[tiros desde el punto penal]].<ref>{{cita web|url=https://www.t13.cl/noticia/deportes13/copa-chile-2026-partidos-grupos-resultados-27-6-2|título=Copa Chile 2026: Partidos, grupos y resultados|obra=T13|fechaacceso=5 de julio de 2026}}</ref><ref>{{cita web|url=https://www.latercera.com/el-deportivo/noticia/en-vivo-una-uc-clasificada-recibe-a-deportes-copiapo-por-la-copa-chile/?outputType=base-amp-type|título=Repasa la victoria de la UC ante Deportes Copiapó en la Copa Chile|obra=[[La Tercera]]|fechaacceso=5 de julio de 2026}}</ref><ref>{{cita web|url=https://www.biobiochile.cl/noticias/deportes/futbol-internacional/chilenos-en-el-exterior/2026/05/28/copa-libertadores-todos-los-equipos-clasificados-a-octavos-de-final-coquimbo-catolica.shtml|título=Coquimbo y Católica entre ellos: estos son los clasificados a octavos de final de Copa Libertadores|obra=biobiochile|fechaacceso=5 de julio de 2026}}</ref>
+
+== Clasificados ==
+: {{small|'''#.°:''' ranking actual de la [https://www.anfp.cl/wp-content/uploads/2025/01/Ranking-CopaChile-2025-VF.pdf Copa Chile]}}
+{| class="wikitable" style="background:#f9f9f9; white-space:nowrap; font-size:90%;"
+|- style="vertical-align:top;"
+!style="min-width:18em; background:#CCDDCC; color:#000000;"|Liga de Primera
+!style="min-width:18em; background:#CCDDCC; color:#000000;"|Liga de Ascenso
+|- style="vertical-align:top;"
+|
+* {{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]] {{small|(1)}}
+* {{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]] {{small|(2)}}
+* {{flagbdr|600px Bianco con striscia Blu centrale.svg}} [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] {{small|(5)}}
+* {{flagbdr|600px horizontal Yellow HEX-FFD700 on Blue HEX-00008B.svg}} [[Everton de Viña del Mar|Everton]] {{small|(8)}}
+* {{flagbdr|600px solid HEX-FF0000.svg}} [[Club Deportivo Ñublense|Ñublense]] {{small|(10)}}
+* {{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]] {{small|(11)}}
+* {{flagbdr|Giallo e Nero.svg}} [[Coquimbo Unido]] {{small|(12)}}
+* {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]] {{small|(13)}}
+* {{flagbdr|600px solid HEX-FF0000.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]] {{small|(25)}}
+* {{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]] {{small|(33)}}
+|
+* {{flagbdr|600px solid HEX-FF8000.svg}} [[Club de Deportes Cobreloa|Cobreloa]] {{small|(7)}}
+* {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club de Deportes Iquique|Deportes Iquique]] {{small|(17)}}
+* {{flagbdr|600px bisection vertical White HEX-0033CC.svg}} [[Club de Deportes Antofagasta|Deportes Antofagasta]] {{small|(19)}}
+* {{flagbdr|Bianco e Verde2.svg}} [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] {{small|(20)}}
+* {{flagbdr|600px diagonal divided HEX-FF0000.svg}} [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] {{small|(22)}}
+* {{flagbdr|600px bisection vertical HEX-005CA9 White.svg}} [[Club de Deportes Santa Cruz|Deportes Santa Cruz]] {{small|(32)}}
+|}
+
+== Partidos ==
+:{{small|''Los horarios corresponden al [[huso horario]] de [[Chile]] ([[UTC−04:00|UTC-4]]).''}}
+=== Coquimbo Unido vs. Cobreloa ===
+{{Partido
+|fecha        = {{fecha|22|9|2026}}, 20:30
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18x18px]]
+|resultado    = 1:2 {{sin negrita|(0:0)}}
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Camilo Orellana|Orellana]] {{gol|70}}
+|golesvisita  = {{gol|64}} [[Sebastián Cabrera|Cabrera]]<br>{{gol|87}} [[Ythans Blanco|Blanco]]
+|estadio      = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad       = [[Calama]]
+|asistencia   = 3.235
+|refe         = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/cobreloa-coquimbo-unido-2026-09-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|7|10|2026}}, 19:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 2:1 {{sin negrita|(0:1)}}
+|global       = 4:2
+|visita       = [[Archivo:Arancio_Calama.png|18x18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal   = [[Luis Riveros Valenzuela|Riveros]] {{gol|56}}<br>[[Guido Vadalá|Vadalá]] {{gol|68}}
+|golesvisita  = {{gol|45+4}} [[Vicente Conelli|Conelli]]
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 3.082
+|refe         = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-cobreloa-2026-10-07/
+}}
+
+=== Universidad Católica vs. Unión La Calera ===
+{{Partido
+|fecha        = {{fecha|23|9|2026}}, 20:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 1:1 {{sin negrita|(0:0)}}
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Juan Pablo Salomoni|Salomoni]] {{gol|79}}
+|golesvisita  = {{gol|64}} [[Martín Alejandro Gómez|Gómez]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.869
+|refe         = Franco Jiménez
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-universidad-cat%c3%b3lica-2026-09-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|9|2026}}, 17:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 0:0
+|global       = 1:1
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = 
+|golesvisita  = 
+|penaltis1    = [[Fernando Zampedri|Zampedri]] {{pengol}}<br>[[Jhojan Valencia|Valencia]] {{pengol}}<br>[[Cristián Cuevas Jara|Cuevas]] {{penfallo}}<br>[[Justo Giani|Giani]] {{penfallo}}
+|resultado penalti = 2:4
+|penaltis2    = {{pengol}} [[Christopher Díaz|Díaz]]<br>{{pengol}} [[Camilo Moya|Moya]]<br>{{pengol}} [[Bayron Oyarzo|Oyarzo]]<br>{{pengol}} [[Nicolás Gastón Avellaneda|Avellaneda]]
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 10.436
+|refe         = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-uni%c3%b3n-la-calera-2026-09-26/
+}}
+
+=== Deportes Antofagasta vs. Deportes Iquique ===
+{{Partido
+|fecha        = {{fecha|23|9|2026}}, 20:30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro e Nero2.svg|18px]]
+|resultado    = 1:1 {{sin negrita|(1:0)}}
+|visita       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal   = [[Brayan Garrido|Garrido]] {{gol|3}}
+|golesvisita  = {{gol|65}} [[José Bandez|Bandez]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 4.209
+|refe         = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-deportes-antofagasta-2026-09-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|9|2026}}, 12:30
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]]
+|resultado    = 4:1 {{sin negrita|(1:1)}}
+|global       = 5:2
+|visita       = [[Archivo:Azzurro e Nero2.svg|18px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Brayan Hurtado|Hurtado]] {{gol|45+6}}<br>[[Sebastián Leyton|Leyton]] {{gol|52}}<br>[[José Bandez|Bandez]] {{gol|83}}<br>[[Bastián Tapia|Tapia]] {{gol|89}}
+|golesvisita  = {{gol|44}} [[Diego Orellana|Orellana]]
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad       = [[Antofagasta]]
+|asistencia   = 2.621
+|refe         = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/deportes-antofagasta-deportes-iquique-2026-09-27/
+}}
+
+=== Universidad de Chile vs. Everton ===
+{{Partido
+|fecha        = Suspendido{{refn|group=n.|Originalmente jugado el 24 de septiembre a las 20:30 hrs, fue suspendido al minuto 82 debido a que la hinchada de Universidad de Chile comenzó a lanzar bombas de ruido y pirotecnia, provocando un riesgo a los futbolistas. El partido se encontraba 1-0 a favor del club universitario.<ref>{{cita web|url=https://www.latercera.com/el-deportivo/noticia/escandalo-en-sausalito-barristas-de-everton-y-la-u-interrumpen-el-partido-por-la-copa-chile/|título=Escándalo en Sausalito: barristas de Everton y la U interrumpen el partido por la Copa Chile|obra=LA Tercera|fechaacceso=25 de septiembre de 2026}}</ref> Se jugaron los minutos restantes el 27 de septiembre, unas horas antes que el encuentro de vuelta en el mismo estadio.<ref>{{cita web|url=https://chile.as.com/futbol/everton-y-la-u-jugaron-los-7-minutos-restantes-y-este-fue-el-resultado-el-partido-mas-corto-ii-f202609-n/|título=Everton y la U jugaron los 7 minutos restantes y este fue el resultado final: “El partido más corto II”|obra=as.com|fechaacceso=27 de septiembre de 2026}}</ref>}}
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 0:1 {{sin negrita|(0:0)}}
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = 
+|golesvisita  = {{gol|62}} [[Juan Martín Lucero|Lucero]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 8.571
+|refe         = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/everton-universidad-de-chile-2026-09-24/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|9|2026}}, 17:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 1:1 {{sin negrita|(1:0)}}
+|global       = 2:1
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Eduardo Vargas|Vargas]] {{gol|45+3}}
+|golesvisita  = {{gol|56}} [[Nicolás Montiel|Montiel]]
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]]
+|asistencia   = 19.857
+|refe         = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-everton-2026-09-27/
+}}
+
+=== Colo-Colo vs. Audax Italiano ===
+{{Partido
+|fecha        = {{fecha|22|9|2026}}, 20:30
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 0:0
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]]
+|asistencia   = 7.407
+|refe         = José Cabero
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-colo-colo-2026-09-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|9|2026}}, 20:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 1:0 {{sin negrita|(1:0)}}
+|global       = 1:0
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Gedeón Díaz|Díaz]] {{gol|34}}
+|golesvisita  = 
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]]
+|asistencia   = 22.123
+|refe         = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-audax-italiano-2026-09-25/
+}}
+
+=== Ñublense vs. Deportes Puerto Montt ===
+{{Partido
+|fecha        = {{fecha|22|9|2026}}, 18:00
+|local        = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] [[Archivo:Bianco e Verde2.svg|18px]]
+|resultado    = 2:0 {{sin negrita|(0:0)}}
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Alexis Sabella|Sabella]] {{gol|63}} <br> [[Jason Flores|Flores]] {{gol|72}}
+|golesvisita  = 
+|estadio      = [[Estadio Regional de Chinquihue|Chinquihue]]
+|ciudad       = [[Puerto Montt]]
+|asistencia   = 2.025
+|refe         = Mario Salvo
+|reporte      = https://www.campeonatochileno.cl/match/deportes-puerto-montt-%c3%b1ublense-2026-09-22/
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|9|2026}}, 20:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 2:1 {{sin negrita|(1:1)}}
+|global       = 2:3
+|visita       = [[Archivo:Bianco e Verde2.svg|18px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|goleslocal   = [[Esteban Calderón González|Calderón]] {{gol|3||52}}
+|golesvisita  = {{gol|35|pen.}} [[Richard Paredes|Paredes]]
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 2.543
+|refe         = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-deportes-puerto-montt-2026-09-26/
+}}
+
+=== Deportes Santa Cruz vs. O'Higgins ===
+{{Partido
+|fecha        = {{fecha|24|9|2026}}, 18:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 2:1 {{sin negrita|(1:0)}}
+|visita       = [[Archivo:600px bisection vertical HEX-005CA9 White.svg|18px]] [[Club de Deportes Santa Cruz|Deportes Santa Cruz]]
+|goleslocal   = [[Arnaldo Castillo|Castillo]] {{gol|4}}<br>[[Bastián Yáñez|Yáñez]] {{gol|65}}
+|golesvisita  = {{gol|79}} [[Pablo Brito|Brito]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 3.069
+|refe         = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-club-deportes-santa-cruz-2026-09-24/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|9|2026}}, 20:00
+|local        = [[Club de Deportes Santa Cruz|Deportes Santa Cruz]] [[Archivo:600px bisection vertical HEX-005CA9 White.svg|18px]]
+|resultado    = 1:3 {{sin negrita|(0:1)}}
+|global       = 2:5
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Yashir Islame|Islame]] {{gol|66}}
+|golesvisita  = {{gol|17}} [[Thiago Vecino|Vecino]]<br>{{gol|73|a.g.}} [[Nicolás Guerrero|Guerrero]]<br>{{gol|75}} [[Arnaldo Castillo|Castillo]]
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Municipal Joaquín Muñoz García|Joaquín Muñoz]]
+|ciudad       = [[Santa Cruz (Chile)|Santa Cruz]]
+|asistencia   = 2.105
+|refe         = Héctor Jona
+|reporte      = https://www.campeonatochileno.cl/match/club-deportes-santa-cruz-ohiggins-2026-09-27/
+}}
+
+=== Deportes Concepción vs. Curicó Unido ===
+{{Partido
+|fecha        = {{fecha|23|9|2026}}, 18:00
+|local        = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rosso.png|18px]]
+|resultado    = 0:4 {{sin negrita|(0:3)}}
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal   = 
+|golesvisita  = {{gol|4|pen.|||84}} [[Joaquín Larrivey|Larrivey]]<br>{{gol|7}} [[Norman Rodríguez|Rodríguez]]<br>{{gol|45+3}} [[Misael Dávila|Dávila]]
+|estadio      = [[Estadio La Granja|La Granja]]
+|ciudad       = [[Curicó]]
+|asistencia   = 1.642
+|refe         = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/curic%c3%b3-unido-deportes-concepci%c3%b3n-2026-09-23/
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|9|2026}}, 15:00
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado    = 2:0 {{sin negrita|(0:0)}}
+|global       = 6:0
+|visita       = [[Archivo:600px Bianco con diagonale Rosso.png|18px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal   = [[Ethan Espinoza|Espinoza]] {{gol|75}}<br>[[Ariel Cáceres|Cáceres]] {{gol|88}}
+|golesvisita  = 
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Ester Roa]]
+|ciudad       = [[Concepción (Chile)|Concepción]]
+|asistencia   = 6.205
+|refe         = Claudio Díaz
+|reporte      = https://www.campeonatochileno.cl/match/deportes-concepci%c3%b3n-curic%c3%b3-unido-2026-09-27/
+}}
+
+== Véase también ==
+* [[Anexo:Temporada 2026 del fútbol chileno|Temporada 2026 - Chile]]
+* [[Liga de Primera 2026]]
+* [[Liga de Ascenso de Chile 2026|Liga de Ascenso 2026]]
+* [[Supercopa de Chile 2026|Supercopa 2026]]
+* [[Anexo:Fase Zonal de la Copa Chile 2026|Fase Zonal de la Copa Chile 2026]]
+* [[Anexo:Cuartos de final de la Copa Chile 2026|Cuartos de final de la Copa Chile 2026]]
+* [[Anexo:Semifinales de la Copa Chile 2026|Semifinales de la Copa Chile 2026]]
+* [[Anexo:Final de la Copa Chile 2026|Final de la Copa Chile 2026]]
+
+== Notas ==
+{{listaref|1|group="n."}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-zero-azucar/ Sitio oficial de la Copa Chile en anfp.cl].
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2026]]
+[[Categoría:Detalle de resultados de la Copa Chile]]

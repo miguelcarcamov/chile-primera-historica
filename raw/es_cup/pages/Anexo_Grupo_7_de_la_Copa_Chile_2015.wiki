@@ -1,0 +1,230 @@
+El '''Grupo 7 de la [[Copa Chile 2015]]''' está integrado por [[Club Social y Deportivo Colo-Colo|Colo-Colo]], [[Club Deportes Concepción|Deportes Concepción]], [[Club Deportivo Huachipato|Huachipato]] y [[Deportivo Ñublense|Ñublense]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[File:Blanco con franja vertical negra.png|60px]]  
+!width=25%|[[File:Viola.svg|60px]]
+!width=25%|[[File:Azul y Negro (a rayas).png|60px]]
+!width=25%|[[Archivo:Flag red HEX-FF0000.svg|60px]]
+|-
+![[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+![[Club Deportes Concepción|Deportes Concepción]]
+![[Club Deportivo Huachipato|Huachipato]]
+![[Deportivo Ñublense|Ñublense]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Clasificación ==
+{| style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" cellpadding="3" cellspacing="0" width="55%"
+|- style="color:white;" bgcolor="#006699"
+! width="34%" | Equipo
+! width="5%" | Pts
+! width="5%" | PJ
+! width="5%" | PG
+! width="5%" | PE
+! width="5%" | PP
+! width="5%" | GF
+! width="5%" | GC
+! width="5%" | Dif
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:Blanco con franja vertical negra.png|20px]] '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+|'''13'''||6||4||1||1||16||6||+10
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:Azul y Negro (a rayas).png|20px]] '''[[Club Deportivo Huachipato|Huachipato]]'''
+|'''13'''||6||4||1||1||8||4||+4
+|- align="center" 
+| style="text-align:left;" | [[File:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|'''7'''||6||2||1||3||6||9||-3
+|- align="center"
+| style="text-align:left;" | [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Deportivo Ñublense|Ñublense]]
+|'''1'''||6||0||1||5||2||13||-11
+|}
+
+== Partidos ==
+
+=== Fecha 1 ===
+{{partidos
+|local       = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 0:0
+|visita      = [[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|fecha       = 8 de julio de 2015, 19:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún Arenas]]
+|ciudad      = [[Chillán]]
+|asistencia  = 1403
+|refe        = Cristián Andaur
+|goleslocal  = 
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24173/el-monarca-debuto-con-un-triunfo-y-la-emocion-sigue-en-todo-el-pais
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[File:Blanco con franja vertical negra.png|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 8 de julio de 2015, 20:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|asistencia  = 3174
+|refe        = [[Patricio Polic]]
+|goleslocal  = [[Omar Merlo|Merlo]] {{gol|29}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24175/huachipato-fue-mas-efectivo-y-sorprendio-a-colo-colo
+}}
+
+=== Fecha 2 ===
+{{partidos
+|local       = [[File:Blanco con franja vertical negra.png|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = 4:2''' (1:2)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 11 de julio de 2015, 18:30
+|estadio     = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad      = [[Macul|Santiago (Macul)]]
+|asistencia  = 6511
+|refe        = Carlos Ulloa
+|goleslocal  = [[Jean Beausejour|Beausejour]] {{gol|33}} <br> [[Esteban Paredes|Paredes]] {{gol|54|pen.}}, {{gol|58|pen.}} <br> [[Humberto Suazo|Suazo]] {{gol|55}}
+|golesvisita = Ibañez {{gol|2}} <br> [[Osmán Huerta|Huerta]] {{gol|41}}
+|reporte     = http://anfp.cl/noticia/24186/colo-colo-desperto-a-tiempo-y-goleo-a-nublense-en-macul
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 12 de julio de 2015, 16:00
+|estadio     = [[Estadio Federico Schwager|Federico Schwager]]
+|ciudad      = [[Coronel (Chile)|Coronel]]
+|asistencia  = 562
+|refe        = Rafael Troncoso
+|goleslocal  = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|15}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24191/muchos-clasicos-regionales-destacaron-en-la-jornada-copera
+}}
+
+=== Fecha 3 ===
+{{partidos
+|local       = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = 2:0''' (0:0)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 15 de julio de 2015, 18:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|asistencia  = 771
+|refe        = Cristián Andaur
+|goleslocal  = [[Juan Ignacio Duma|Duma]] {{gol|51}} <br> [[John Santander|Santander]] {{gol|67}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24216/deportes-antofagasta-y-huachipato-quedan-a-la-cabeza-de-sus-grupos
+}}
+<hr>
+{{partidos
+|local       = [[File:Blanco con franja vertical negra.png|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = 3:1''' (3:1)
+|visita      = [[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|fecha       = 16 de julio de 2015, 20:00
+|estadio     = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad      = [[Macul|Santiago (Macul)]]
+|asistencia  = 9422
+|refe        = [[Julio Bascuñán]]
+|goleslocal  = [[Humberto Suazo|Suazo]] {{gol|22}} <br> [[Esteban Paredes|Paredes]] {{gol|36}}, {{gol|43}}
+|golesvisita = [[Francisco Ibáñez|Ibáñez]] {{gol|29}}
+|reporte     = http://anfp.cl/noticia/24218/colo-colo-necesito-de-un-tiempo-para-superar-a-deportes-concepcion
+}}
+
+=== Fecha 4 ===
+{{partidos
+|local       = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 19 de julio de 2015, 16:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún Arenas]]
+|ciudad      = [[Chillán]]
+|asistencia  = 1978
+|refe        = Rafael Troncoso
+|goleslocal  = 
+|golesvisita = Dávila {{gol|57}}
+|reporte     = http://anfp.cl/noticia/24228/audax-italiano-huachipato-y-union-espanola-vencen-en-sus-duelos-copero
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[File:Blanco con franja vertical negra.png|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 19 de julio de 2015, 16:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|asistencia  = 5124
+|refe        = [[Patricio Polic]]
+|goleslocal  = [[Francisco Ibáñez|Ibáñez]] {{gol|59}}
+|golesvisita = [[Emiliano Vecchio|Vecchio]] {{gol|25}} <br> [[Martín Rodríguez (futbolista chileno)|Rodríguez]] {{gol|55}} <br> [[Bryan Carvallo|Carvallo]] {{gol|66}}
+|reporte     = http://anfp.cl/noticia/24227/colo-colo-derroto-a-deportes-concepcion-y-se-acerca-a-octavos-de-final
+}}
+
+=== Fecha 5 ===
+{{partidos
+|local       = [[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]] 
+|fecha       = 29 de julio de 2015, 18:00
+|estadio     = Bernardino Luna
+|ciudad      = [[Coronel (Chile)|Coronel]]
+|asistencia  = 324
+|refe        = Cristián Andaur
+|goleslocal  = Muñoz {{gol|79}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24306/con-cuatro-encuentros-siguen-las-emociones-en-la-quinta-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[File:Blanco con franja vertical negra.png|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 30 de julio de 2015, 20:00
+|estadio     = [[Estadio Monumental David Arellano|Monumental]]
+|ciudad      = [[Macul|Santiago (Macul)]]
+|asistencia  = 7700
+|refe        = Carlos Ulloa
+|goleslocal  = [[Esteban Paredes|Paredes]] {{gol|30}}
+|golesvisita = [[Lucas Simón|Simón]] {{gol|43|pen.}}
+|reporte     = http://anfp.cl/noticia/24313/colo-colo-y-huachipato-repartieron-puntos-y-quedan-a-un-paso-de-la-clasificacion
+}}
+
+=== Fecha 6 ===
+{{partidos
+|local       = [[Archivo:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 0:5''' (0:2)
+|visita      = [[File:Blanco con franja vertical negra.png|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 2 de agosto de 2015, 16:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún Arenas]]
+|ciudad      = [[Chillán]]
+|asistencia  = 5907
+|refe        = [[Enrique Osses]]
+|goleslocal  = 
+|golesvisita = [[Juan Delgado|Delgado]] {{gol|22}}, {{gol|59}}<br>[[Andrés Vilches|Vilches]] {{gol|27}}, {{gol|81}}<br>[[Bryan Carvallo|Carvallo]] {{gol|50}}
+|reporte     = http://anfp.cl/noticia/24323/colo-colo-goleo-a-nublense-y-clasifico-a-octavos-de-final
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|resultado   = 3:2''' (3:1)
+|visita      = [[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|fecha       = 2 de agosto de 2015, 16:00
+|estadio     = [[Estadio CAP|CAP]]
+|ciudad      = [[Talcahuano]]
+|asistencia  = 1936
+|refe        = Rafael Troncoso
+|goleslocal  = [[Lucas Simón|Simón]] {{gol|5}} <br> [[Brayan Véjar|Véjar]] {{gol|8}} <br> Dávila {{gol|11}}
+|golesvisita = [[Javier Bustos (futbolista)|Bustos]] {{gol|20}} <br> Muñoz {{gol|79}}
+|reporte     = http://anfp.cl/noticia/24324/triunfos-de-audax-italiano-huachipato-y-ohiggins-destacan-en-la-jornada-copera
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2015|7]]

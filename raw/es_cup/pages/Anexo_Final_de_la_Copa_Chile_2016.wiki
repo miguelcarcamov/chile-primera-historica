@@ -1,0 +1,217 @@
+{{AP|Copa Chile 2016}}
+[[Archivo:Estadio Nacional de Chile 2.jpg|280px|thumb|El [[Estadio Nacional Julio Martínez Pradanos]] de [[Santiago de Chile|Santiago]], fue el escenario de la Final de la [[Copa Chile 2016|Copa Chile MTS 2016]], entre [[Club Social y Deportivo Colo-Colo|Colo-Colo]] y [[Everton de Viña del Mar]].]]
+En la '''Final de la [[Copa Chile 2016]]''', participarán los 2 equipos ganadores de la Semifinal, que son [[Club Social y Deportivo Colo-Colo|Colo-Colo]] y [[Everton de Viña del Mar|Everton]]. La final entre albos y ruleteros, se juega a partido único y el ganador de la final, se coronará como campeón del certamen. En este encuentro definitorio, no habrá 30 minutos de tiempo suplementario, pero en caso de igualdad, al término de los 90 minutos reglamentarios, se jugarán los 30 minutos suplementarios, divididos en 2 tiempos de 15 minutos y de mantenerse el empate al término del alargue, el campeón se definirá mediante los [[tiros desde el punto penal]].
+
+== Partido ==
+
+=== Colo-Colo - Everton ===
+
+{{Partidos
+|local       = [[File:Bianco e Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]] 
+|resultado   = 4:0''' (3:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 14 de diciembre de 2016, 20:00 
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa|Santiago]] ([[Nuñoa]])
+|asistencia  = 33.419
+|refe        = [[Julio Bascuñán]]
+|goleslocal  = [[Octavio Rivero|Rivero]] {{gol|25}} <br> [[Esteban Paredes|Paredes]] {{gol|36}}, {{gol|38}} <br> [[Ramón Ignacio Fernández|Fernández]] {{gol|71}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/27615/colo-colo-vencio-a-everton-y-se-corono-campeon-de-la-copa-chile-mts
+|suceso      = 
+}}
+
+{| width=100%
+|width=17%|{{Camisetas |pattern_la= |pattern_b=_colocolo2016h1|pattern_ra= 
+| pattern_sh=_colocolo2016h1|pattern_so=_colocolo2016h1
+| leftarm= FFFFFF |body=FFFFFF|rightarm= FFFFFF |shorts=000000|socks=FFFFFF
+| type_la=svg|type_b=svg|type_ra=svg|type_sh=svg|type_so=svg
+}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50%|[[File:Bianco e Nero.svg|50px]]<br />{{tc|Club Social y Deportivo Colo-Colo|Colo-Colo}}<br /> 4
+!width=50%|[[Archivo:600px_Blu_con_striscia_Gialla.png|50px]]<br />{{tc|Everton de Viña del Mar|Everton}}<br /> 0
+|- bgcolor=#006699 style="color:white;"
+|colspan=2|14 de diciembre de 2016 20:00 (UTC-3)<br />{{tc|Estadio Nacional de Chile|Estadio Nacional}}, {{tc|Santiago de Chile|Santiago}} {{tc|Ñuñoa|(Ñuñoa)}}, {{tc|Chile}} — 33.419 espectadores.
+|-style="border-bottom:1px solid #aaa;"
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|- style="border-bottom:1px solid #006699;"
+|width=10%|12||width=10%|{{por}}||width=65%|{{Bandera|CHI}} [[Paulo Garcés]]||
+|-
+|23||{{def}}||{{Bandera|CHI}} [[Claudio Baeza]]||
+|-
+|5||{{def}}||{{Bandera|ARG}} [[Julio Barroso]]||
+|- style="border-bottom:1px solid #006699;"
+|4||{{def}}||{{Bandera|ARG}} [[Matías Zaldivia]]||
+|-
+|14||{{mdc}}||{{Bandera|CHI}} [[Martín Rodríguez (futbolista chileno)|Martín Rodríguez]]||{{salió|75}}
+|-
+|17||{{mdc}}||{{Bandera|CHI}} [[Gabriel Suazo]]||
+|-
+|8||{{mdc}}||{{Bandera|CHI}} [[Esteban Pavez]]||
+|- style="border-bottom:1px solid #006699;"
+|11||{{mdc}}||{{Bandera|CHI}} [[Gonzalo Fierro]]||
+|- style="border-bottom:1px solid #006699;"
+|10||{{mdc}}||{{Bandera|ARG}} [[Ramón Ignacio Fernández|Ramón Fernández]]||{{salió|83}}
+|-
+|29||{{del}}||{{Bandera|URU}} [[Octavio Rivero]]||
+|- style="border-bottom:1px solid #006699;"
+|7||{{del}}||{{Bandera|CHI}} [[Esteban Paredes]] {{cap}}||{{salió|66}} [[Archivo:Star Ouro.svg|15px|Jugador del partido]]
+|-
+!colspan=2|Entrenador
+|{{Bandera|ARG}} [[Pablo Guede]]
+|}
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|31||width=10%|{{por}}||width=65%|{{Bandera|CHI}} [[Eduardo Lobos]]||
+|-
+|28||{{def}}||{{Bandera|CHI}} [[Dilan Zúñiga]]||{{salió|46}}
+|-
+|13||{{def}}||{{Bandera|CHI}} [[Cristián Suárez]]||
+|-
+|22||{{def}}||{{Bandera|CHI}} [[Marcos Velásquez (futbolista)|Marcos Velásquez]] {{cap}}||
+|- style="border-bottom:1px solid #006699;"
+|6||{{def}}||{{Bandera|CHI}} [[Gino Alucema]]||
+|-
+|20||{{mdc}}||{{Bandera|CHI}} [[Rodrigo Echeverría]]||
+|-
+|26||{{mdc}}||{{Bandera|CHI}} [[Kevin Medel]]||{{salió|74}}
+|- style="border-bottom:1px solid #006699;"
+|5||{{mdc}}||{{Bandera|MEX}} [[Iván Ochoa]]||
+|-
+|16||{{del}}||{{Bandera|CHI}} [[Nicolás Orellana]]||
+|-
+|17||{{del}}||{{Bandera|URU}} [[Braian Rodríguez]]||{{salió|79}}
+|- style="border-bottom:1px solid #006699;"
+|7||[[Delantero|DEL]]||{{Bandera|ARG}} [[Maximiliano Cerato]]||
+|-
+!colspan=2|Entrenador
+|{{Bandera|ARG}} [[Pablo Sánchez]]
+|}
+|-
+!colspan=2|Sustituciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|30||{{del}}||width=65%|{{bandera|CHI}} [[Iván Morales Bravo|Iván Morales]]||width=15%|{{entró|66}}
+|-
+|width=10%|9||{{mdc}}||width=65%|{{bandera|CHI}} [[Luis Pedro Figueroa]]||width=15%|{{entró|75}}
+|-
+|width=10%|32||{{mdc}}||width=65%|{{bandera|CHI}} [[Branco Provoste]]||width=15%|{{entró|83}}
+|}
+|width=50%|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|8||{{mdc}}||width=65%|{{bandera|CHI}} [[Sebastián Leyton]]||width=15%|{{entró|46}}
+|-
+|width=10%|30||{{mdc}}||width=65%|{{bandera|CHI}} [[Franco Ragusa]]||width=15%|{{entró|74}}
+|-
+|width=10%|15||{{del}}||width=65%|{{bandera|CHI}} [[Camilo Ponce Rojas|Camilo Ponce]]||width=15%|{{entró|79}}
+|}
+|-
+!colspan=2|Goles
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{gol}}||width=10%|25'||Octavio Rivero||width=10%|1-0
+|-
+|width=10% align=center|{{gol}}||width=10%|36'||Esteban Paredes||width=10%|2-0
+|-
+|width=10% align=center|{{gol}}||width=10%|38'||Esteban Paredes||width=10%|3-0
+|-
+|width=10% align=center|{{gol}}||width=10%|71'||Ramón Fernández||width=10%|4-0
+|}
+|width=50%|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center| ||width=10%| || ||width=10%| 
+|}
+|-
+!colspan=2|Amonestaciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{ama}}||width=10%|47'||Claudio Baeza||
+|-
+|width=10% align=center|{{ama}}||width=10%|57'||Gabriel Suazo||
+|}
+|width=50%|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{ama}}||width=10%|14'||Cristián Suárez||
+|-
+|width=10% align=center|{{ama}}||width=10%|21'||Rodrigo Echeverría||
+|-
+|width=10% align=center|{{ama}}||width=10%|39'||Braian Rodríguez||
+|-
+|width=10% align=center|{{ama}}||width=10%|39'||Kevin Medel||
+|-
+|width=10% align=center|{{ama}}||width=10%|80'||Iván Ochoa||
+|}
+|-
+!colspan=3|Expulsiones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50% colspan=1|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|}
+|width=50% colspan=2|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{expulsado}}||width=10%|85'||Cristián Suárez
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|}
+|-
+|colspan=3 align=center|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=60%
+|-
+!Árbitro
+|align=left|{{Bandera|CHI}} [[Julio Bascuñán]]
+|- valign=top
+!rowspan=2|Árbitros asistentes
+|align=left|{{Bandera|CHI}} [[Carlos Astroza]]
+|-
+|align=left|{{Bandera|CHI}} [[Raul Orellana]]
+|-
+!Cuarto Árbitro
+|align=left|{{Bandera|CHI}} [[Marcelo Barraza]]
+|-
+!Quinto Árbitro
+|align=left|{{Bandera|CHI}} [[Jorge Osorio]] (1) - [[Eduardo Gamboa]] (2)
+|}
+|}
+|width=17%|{{Camisetas|pattern_la=_everton2016a|pattern_b=_everton2016a|pattern_ra=_everton2016a|leftarm=FFED00|body=FFED00|
+rightarm=FFED00|shorts=FFED00|socks=FFED00|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_pan=svg|tipo_med=svg}}
+<br />
+|}
+{| cellspacing=0 width=100%
+|-
+|align=center|[[File:Bianco e Nero.svg|50px]]
+|-
+|align=center|'''Campeón<br />[[Club Social y Deportivo Colo-Colo|Colo Colo]]'''<br />11° título
+|}
+
+== Véase también ==
+
+* [[Temporada 2016-2017 del fútbol chileno]]
+* [[Torneo Apertura 2016 (Chile)|Torneo Apertura 2016]]
+* [[Torneo Clausura 2017 (Chile)|Torneo Clausura 2017]]
+* [[Primera B de Chile 2016-17|Primera División B 2016-17]]
+* [[Segunda División Profesional de Chile 2016-17|Segunda División Profesional 2016-17]]
+* [[Copa Chile 2016]]
+* [[Supercopa de Chile 2016]]
+* [[Supercopa de Chile 2017]]
+* [[Canal del Fútbol|CDF]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2016]]
+[[Categoría:Finales de la Copa Chile|2016]]

@@ -1,0 +1,247 @@
+El '''Grupo 3 de la [[Copa Chile 2012-2013]]''' está integrado por [[Colchagua Club de Deportes|Colchagua CD]], [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]], [[Club Social de Deportes Rangers|Rangers]] y [[Club Deportivo O'Higgins|O'Higgins]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:600px Bianco e Blu.svg|60px]]
+!width=25%|[[Archivo:600px Lilla.png|60px]]
+!width=25%|
+!width=25%|[[Archivo:600px Celeste.png|60px]]
+|-
+![[Colchagua Club de Deportes|Colchagua CD]]
+![[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+![[Club Social de Deportes Rangers|Rangers]]
+![[Club Deportivo O'Higgins|O'Higgins]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|[[Archivo:Estadio_Jorge_Silva_Valenzuela.jpg|200px|border]]
+|[[Archivo:Estadiosanantonio.jpg|200px|border]]
+|
+|[[Archivo:Estadio El Teniente 2009.jpg|200px|border]]
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Municipal Jorge Silva Valenzuela|Estadio Jorge Silva Valenzuela]]'''<br />
+Ciudad:  [[San Fernando (Chile)|San Fernando]]<br />
+Capacidad: '''5.900'''<br />
+Club:  [[Colchagua Club de Deportes|Colchagua CD]]
+|'''[[Estadio Municipal Doctor Olegario Henríquez Escalante|Estadio Dr. Olegario Henríquez]]'''<br />
+Ciudad:  [[San Antonio (Chile)|San Antonio]]<br />
+Capacidad: '''2.024'''<br />
+Club: [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+|'''[[Estadio Fiscal de Talca]]'''<br />
+Ciudad: [[Talca]]<br />
+Capacidad: '''8.200'''<br />
+Club: [[Club Social de Deportes Rangers|Rangers]]
+|'''[[Estadio El Teniente]]'''<br />
+Ciudad: [[Rancagua]]<br />
+Capacidad: '''14.500'''<br />
+Club: [[Club Deportivo O'Higgins|O'Higgins]]
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=50%
+|- bgcolor=#006699 style
+|- bgcolor=#006699 style="color:white;" align=center
+!width=50%|Equipo
+!width=6%|Pts
+!width=5%|PJ
+!width=5%|PG
+!width=5%|PE
+!width=6%|PP
+!width=6%|GF
+!width=6%|GC
+!width=6%|DG
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Celeste.png|20px]] '''[[Club Deportivo O'Higgins|O'Higgins]]'''
+|'''13'''||6||4||1||1||15||4||11
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px 600px pentasection vertical Black HEX-DE1100.svg|20px]] '''[[Club Social de Deportes Rangers|Rangers]]'''
+|'''10'''||6||3||1||2||8||7||1
+|- align=center
+|style="text-align:left;"|[[Archivo:600px Bianco e Blu.svg|20px]] [[Colchagua Club de Deportes|Colchagua CD]]
+|'''9'''||6||2||3||1||7||5||2
+|- align=center
+|style="text-align:left;"|[[Archivo:600px Lilla.png|20px]] [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+|'''1'''||6||0||1||5||3||17||-14
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{Partidos
+|local = [[Colchagua Club de Deportes|Colchagua CD]]
+|resultado = 2:0''' (0:0)|
+|visita = [[Club Social de Deportes Rangers|Rangers]]
+|fecha = 8 de agosto de 2012
+|estadio = [[Estadio Municipal Jorge Silva Valenzuela|Estadio Jorge Silva Valenzuela]]
+|ciudad = [[San Fernando (Chile)|San Fernando]]
+|asistencia = 4.200
+|refe = [[Marcelo Miranda (Árbitro)|Marcelo Miranda]]
+|goleslocal = [[Leandro Rubilar|Rubilar]] {{gol|47}} {{gol|90+2}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=541&id_club_local=100&id_club_visita=61&imagen_local=/imagenes/clubes/thumbnail/2cfeaa79ab276f631b706975975b86ac.jpg&imagen_visita=/imagenes/clubes/thumbnail/79c120b8be084fec8a4c404684bce719.jpg&local=Colchagua%20CD&visita=Rangers
+}}
+{{Partidos
+|local = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado = 7:0''' (4:0)|
+|visita = [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio El Teniente]]
+|ciudad = [[Rancagua]]
+|asistencia = 2.517
+|refe = Ángelo Hermosilla
+|goleslocal = [[Marco Pérez Murillo|Pérez]] {{gol|16}} {{gol|38}}<br />[[Boris Sagredo|Sagredo]] {{gol|17}} {{gol|30}}<br />[[José Luis Silva (futbolista)|Silva]] {{gol|50}}<br />[[Ramón Ignacio Fernández|Fernández]] {{gol|52}}<br />[[Carlos Ross|Ross]] {{gol|87}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=628&id_club_local=55&id_club_visita=97&imagen_local=/imagenes/clubes/thumbnail/007d52d249eb5b656da1d4ccdf4817a4.jpg&imagen_visita=/imagenes/clubes/thumbnail/1f27f1f5d0d4e3c8c4065296c111dbb2.jpg&local=O'Higgins&visita=San%20Antonio%20Unido
+}}
+<br />'''Fecha 2'''
+{{Partidos
+|local = [[Club Social de Deportes Rangers|Rangers]]
+|resultado = 3:1''' (1:0)|
+|visita = [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+|fecha = 29 de agosto de 2012
+|estadio = [[Estadio Fiscal de Talca]]
+|ciudad = [[Talca]]
+|asistencia = 1.645
+|refe = José Henríquez
+|goleslocal = [[Ángelo Sagal|Sagal]] {{gol|38}}<br />[[Cristian Retamal|Retamal]] {{gol|47}}<br />[[Mauricio Gómez|Gómez]] {{gol|52}}
+|golesvisita = [[Alejandro González Pareja|González]] {{gol|55|p}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=636&id_club_local=61&id_club_visita=97&imagen_local=/imagenes/clubes/thumbnail/79c120b8be084fec8a4c404684bce719.jpg&imagen_visita=/imagenes/clubes/thumbnail/1f27f1f5d0d4e3c8c4065296c111dbb2.jpg&local=Rangers&visita=San%20Antonio%20Unido
+}}
+{{Partidos
+|local = [[Colchagua Club de Deportes|Colchagua CD]]
+|resultado = 0:2''' (0.0)|
+|visita = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio Municipal Jorge Silva Valenzuela|Estadio Jorge Silva Valenzuela]]
+|ciudad = [[San Fernando (Chile)|San Fernando]]
+|asistencia = 4.967
+|refe = Francisco Caamaño
+|goleslocal = 
+|golesvisita = [[Marco Pérez Murillo|Pérez]] {{gol|46}}<br />[[Carlos Escobar Ortiz|Escobar]] {{gol|73}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=684&id_club_local=100&id_club_visita=55&imagen_local=/imagenes/clubes/thumbnail/2cfeaa79ab276f631b706975975b86ac.jpg&imagen_visita=/imagenes/clubes/thumbnail/007d52d249eb5b656da1d4ccdf4817a4.jpg&local=Colchagua%20CD&visita=O'Higgins
+}}
+<br />'''Fecha 3'''
+{{Partidos
+|local = [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+|resultado = 1:1''' (0:0)
+|visita = [[Colchagua Club de Deportes|Colchagua CD]]
+|fecha = 2 de septiembre de 2012
+|estadio = [[Estadio Municipal Doctor Olegario Henríquez Escalante|Estadio Olegario Henríquez]]
+|ciudad = [[San Antonio (Chile)|San Antonio]]
+|asistencia = 2.015
+|refe = Marcelo González
+|goleslocal = [[Davis Saavedra|Saavedra]] {{gol|85}}
+|golesvisita = [[Isaac Silva|Silva]] {{gol|86}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=676&id_club_local=97&id_club_visita=100&imagen_local=/imagenes/clubes/thumbnail/1f27f1f5d0d4e3c8c4065296c111dbb2.jpg&imagen_visita=/imagenes/clubes/thumbnail/2cfeaa79ab276f631b706975975b86ac.jpg&local=San%20Antonio%20Unido&visita=Colchagua%20CD
+}}
+{{Partidos
+|local = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado = 0:1''' (0:1)|
+|visita = [[Club Social de Deportes Rangers|Rangers]]
+|fecha = 9 de septiembre de 2012
+|estadio = [[Estadio El Teniente]]
+|ciudad = [[Rancagua]]
+|asistencia = 5.349
+|refe = [[Jorge Osorio]]
+|goleslocal = 
+|golesvisita = [[Lucas Ojeda|Ojeda]] {{gol|27}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=690&id_club_local=55&id_club_visita=61&imagen_local=/imagenes/clubes/thumbnail/007d52d249eb5b656da1d4ccdf4817a4.jpg&imagen_visita=/imagenes/clubes/thumbnail/79c120b8be084fec8a4c404684bce719.jpg&local=O'Higgins&visita=Rangers
+}}
+<br />'''Fecha 4'''
+{{Partidos
+|local = [[Club Social de Deportes Rangers|Rangers]]
+|resultado = 1:1''' (0:0)|
+|visita = [[Colchagua Club de Deportes|Colchagua CD]]
+|fecha = 20 de septiembre de 2012
+|estadio = [[Estadio Fiscal de Talca]]
+|ciudad = [[Talca]]
+|asistencia = 3.405
+|refe = [[Piero Maza]]
+|goleslocal = [[Mauricio Gómez|Gómez]] {{gol|81}}
+|golesvisita = [[Sebastián Bolívar|Bolívar]] {{gol|60}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=696&id_club_local=61&id_club_visita=100&imagen_local=/imagenes/clubes/thumbnail/79c120b8be084fec8a4c404684bce719.jpg&imagen_visita=/imagenes/clubes/thumbnail/2cfeaa79ab276f631b706975975b86ac.jpg&local=Rangers&visita=Colchagua%20CD
+}}
+{{Partidos
+|local = [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+|resultado = 1:2''' (1:0)|
+|visita = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha = 3 de octubre de 2012
+|estadio = [[Estadio Municipal de El Quisco]]
+|ciudad = [[El Quisco]]
+|asistencia = 1.006
+|refe = Marcelo Miranda
+|goleslocal = [[Rodrigo Tapia|Tapia]] {{gol|28}}
+|golesvisita = [[Boris Sagredo|Sagredo]] {{gol|83}}<br />[[Claudio Meneses|Meneses]] {{gol|88}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=739&id_club_local=97&id_club_visita=55&imagen_local=/imagenes/clubes/thumbnail/1f27f1f5d0d4e3c8c4065296c111dbb2.jpg&imagen_visita=/imagenes/clubes/thumbnail/007d52d249eb5b656da1d4ccdf4817a4.jpg&local=San%20Antonio%20Unido&visita=O'Higgins
+}}
+<br />'''Fecha 5'''
+{{Partidos
+|local = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado = 1:1''' (1:1)|
+|visita = [[Colchagua Club de Deportes|Colchagua CD]]
+|fecha = 12 de septiembre de 2012
+|estadio = [[Estadio El Teniente]]
+|ciudad = [[Rancagua]]
+|asistencia = 9.427
+|refe = Marcelo Miranda
+|goleslocal = [[Carlos Ross|Ross]] {{gol|34}}
+|golesvisita = [[Diego Muñoz Zúñiga|Muñoz]] {{gol|29}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=703&id_club_local=55&id_club_visita=100&imagen_local=/imagenes/clubes/thumbnail/007d52d249eb5b656da1d4ccdf4817a4.jpg&imagen_visita=/imagenes/clubes/thumbnail/2cfeaa79ab276f631b706975975b86ac.jpg&local=O'Higgins&visita=Colchagua%20CD
+}}
+{{Partidos
+|local = [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+|resultado = 0:2''' (0:1)
+|visita = [[Club Social de Deportes Rangers|Rangers]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Municipal de El Quisco]]
+|ciudad = [[El Quisco]]
+|asistencia = 985
+|refe = Álvaro Segueida
+|goleslocal = 
+|golesvisita = [[Mauricio Gómez|Gómez]] {{gol|16}}<br />[[Francisco Tapia|Tapia]] {{gol|54}}
+|reporte = 
+}}
+<br />'''Fecha 6'''
+{{Partidos
+|local = [[Colchagua Club de Deportes|Colchagua CD]]
+|resultado = 2:0''' (0:0)
+|visita = [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+|fecha = 23 de septiembre de 2012
+|estadio = [[Estadio Municipal Jorge Silva Valenzuela|Estadio Jorge Silva Valenzuela]]
+|ciudad = [[San Fernando (Chile)|San Fernando]]
+|asistencia = 4.210
+|refe = Héctor Arcos
+|goleslocal = [[Sebastián Bolívar|Bolívar]] {{gol|75}}<br />[[Manuel Flores Carvajal|Flores]] {{gol|90}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=702&id_club_local=100&id_club_visita=97&imagen_local=/imagenes/clubes/thumbnail/2cfeaa79ab276f631b706975975b86ac.jpg&imagen_visita=/imagenes/clubes/thumbnail/1f27f1f5d0d4e3c8c4065296c111dbb2.jpg&local=Colchagua%20CD&visita=San%20Antonio%20Unido
+}}
+{{Partidos
+|local = [[Club Social de Deportes Rangers|Rangers]]
+|resultado = 1:3''' (0:2)
+|visita = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha = 13 de octubre de 2012
+|estadio = [[Estadio Fiscal de Talca]]
+|ciudad = [[Talca]]
+|asistencia = 5.096
+|refe = Manuel Acosta
+|goleslocal = [[Juan Silva|Silva]] {{gol|64}}
+|golesvisita = [[Boris Sagredo|Sagredo]] {{gol|5}} {{gol|15}}<br />[[Ramón Ignacio Fernández|Fernández]] {{gol|76}}
+|reporte = 
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2012-2013]]

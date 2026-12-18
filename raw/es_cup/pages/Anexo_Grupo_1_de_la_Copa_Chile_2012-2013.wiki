@@ -1,0 +1,248 @@
+El '''Grupo 1 de la [[Copa Chile 2012-2013]]''' está integrado por [[Club de Deportes Puerto Montt|Deportes Puerto Montt]], [[Unión Temuco]], [[Club Deportivo Social y Cultural Iberia|Iberia]] y [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:600px Verde e Bianco.png|60px]]
+!width=25%|[[Archivo:600px Verde e Rosso.svg|60px]] 
+!width=25%|[[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|60px]]
+!width=25%|[[Archivo:600px Giallo e Blu.svg|60px]]
+|-
+![[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+![[Unión Temuco]] 
+![[Club Deportivo Social y Cultural Iberia|Iberia]]
+![[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|
+|[[Archivo:100OLYMP1.jpg|200px|border]]
+|[[Archivo:Estadio Mun L.A 1.jpg|200px|border]]
+|[[Archivo:Estadio Collao.jpg|200px|border]]
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Regional de Chinquihue]]'''<br />
+Ciudad:  [[Puerto Montt]]<br />
+Capacidad: '''5.000'''<br />
+Club:  [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|'''[[Estadio Germán Becker]]'''<br />
+Ciudad:  [[Temuco]]<br />
+Capacidad: '''18.500'''<br />
+Club: [[Unión Temuco]] 
+|'''[[Estadio Municipal de Los Ángeles]]'''<br />
+Ciudad: [[Los Ángeles (Chile)|Los Ángeles]]<br />
+Capacidad: '''4.150'''<br />
+Club: [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|'''[[Estadio Municipal de Concepción|Estadio Municipal Alcaldesa Ester Roa Rebolledo]]'''<br />
+Ciudad: [[Concepción (Chile)|Concepción]]<br />
+Capacidad: '''35.000'''<br />
+Club: [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=50%
+|- bgcolor=#006699 style
+|- bgcolor=#006699 style="color:white;" align=center
+!width=50%|Equipo
+!width=6%|Pts
+!width=5%|PJ
+!width=5%|PG
+!width=5%|PE
+!width=6%|PP
+!width=6%|GF
+!width=6%|GC
+!width=6%|DG
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Verde e Rosso.svg|20px]] '''[[Unión Temuco]]'''
+|'''11'''||6||3||2||1||14||8||6
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Giallo e Blu.svg|20px]] '''[[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]'''
+|'''11'''||6||3||2||1||10||7||3
+|- align=center 
+|style="text-align:left;"|[[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|'''8'''||6||2||2||2||9||9||0 
+|- align=center 
+|style="text-align:left;"|[[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|'''3'''||6||1||0||5||10||19||-9 
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{Partidos
+|local = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|resultado = 1:1''' (1:0)|
+|visita = [[Unión Temuco]]
+|fecha = 8 de agosto de 2012
+|estadio = [[Estadio Regional de Chinquihue]]
+|ciudad = [[Puerto Montt]]
+|asistencia = 1.234
+|refe = Nicolás Muñoz
+|goleslocal = [[Daniel Soto|Soto]] {{gol|45|a.g.}}
+|golesvisita = [[Matías Donoso|Donoso]] {{gol|50}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=537&id_club_local=63&id_club_visita=72&imagen_local=/imagenes/clubes/thumbnail/0bf56272c8fd81c689af111464fc9b02.jpg&imagen_visita=/imagenes/clubes/thumbnail/9dd4442cd53500c4182cb392e7479080.jpg&local=Puerto%20Montt&visita=Uni%C3%B3n%20Temuco
+}}
+{{Partidos
+|local = [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|resultado = 0:1''' (0:1)|
+|visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha = 15 de agosto de 2012
+|estadio = [[Estadio Municipal de Los Ángeles]]
+|ciudad = [[Los Ángeles (Chile)|Los Ángeles]]
+|asistencia = 3.250
+|refe = Rafael Troncoso
+|goleslocal = 
+|golesvisita = [[Aníbal Carvallo|Carvallo]] {{gol|20}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=538&id_club_local=85&id_club_visita=57&imagen_local=/imagenes/clubes/thumbnail/ada4b011d9a1fba61a2b1f073c48b736.jpg&imagen_visita=/imagenes/clubes/thumbnail/3d39d487b07cb28525d83c256ea51ba9.jpg&local=Iberia&visita=U%20Concepci%C3%B3n
+}}
+<br />'''Fecha 2'''
+{{Partidos
+|local = [[Unión Temuco]]
+|resultado = 1:1''' (1:0)|
+|visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha = 29 de agosto de 2012
+|estadio = [[Estadio Germán Becker]]
+|ciudad = [[Temuco]]
+|asistencia = 534
+|refe = Christian Rojas
+|goleslocal = [[Matías Donoso|Donoso]] {{gol|36}}
+|golesvisita = [[Pedro Muñoz Zúñiga|Muñoz]] {{gol|81|p}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=632&id_club_local=72&id_club_visita=57&imagen_local=/imagenes/clubes/thumbnail/9dd4442cd53500c4182cb392e7479080.jpg&imagen_visita=/imagenes/clubes/thumbnail/3d39d487b07cb28525d83c256ea51ba9.jpg&local=Uni%C3%B3n%20Temuco&visita=U%20Concepci%C3%B3n
+}}
+{{Partidos
+|local = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|resultado = 2:1''' (1:1)|
+|visita = [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|fecha = 29 de agosto de 2012
+|estadio = [[Estadio Regional de Chinquihue]]
+|ciudad = [[Puerto Montt]]
+|asistencia = 1.527
+|refe = Rafael Troncoso
+|goleslocal = [[Josimar Quiñónez|Quiñonez]] {{gol|38}}<br />[[Jimmy Quiroz|Quiroz]] {{gol|77}}
+|golesvisita = [[Abrahám Moral|Moral]] {{gol|27}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=633&id_club_local=63&id_club_visita=85&imagen_local=/imagenes/clubes/thumbnail/0bf56272c8fd81c689af111464fc9b02.jpg&imagen_visita=/imagenes/clubes/thumbnail/ada4b011d9a1fba61a2b1f073c48b736.jpg&local=Puerto%20Montt&visita=Iberia
+}}
+<br />'''Fecha 3'''
+{{Partidos
+|local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|resultado = 1:2''' (1:1)|
+|visita = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio Municipal de Concepción|Estadio Municipal Alcaldesa Ester Roa]]
+|ciudad = [[Concepción (Chile)|Concepción]]
+|asistencia = 241
+|refe = Nicolás Muñoz
+|goleslocal = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|30|p}}
+|golesvisita = [[Paul Araya|Araya]] {{gol|26}}<br />[[Jimmy Quiroz|Quiroz]] {{gol|75}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=678&id_club_local=57&id_club_visita=63&imagen_local=/imagenes/clubes/thumbnail/3d39d487b07cb28525d83c256ea51ba9.jpg&imagen_visita=/imagenes/clubes/thumbnail/0bf56272c8fd81c689af111464fc9b02.jpg&local=U%20Concepci%C3%B3n&visita=Puerto%20Montt
+}}
+{{Partidos
+|local = [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|resultado = 1:5''' (0:0)|
+|visita = [[Unión Temuco]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio Municipal de Los Ángeles]]
+|ciudad = [[Los Ángeles (Chile)|Los Ángeles]]
+|asistencia = 4.003
+|refe = Carlos Poblete
+|goleslocal = [[Gabriel Pardo|Pardo]] {{gol|83}}
+|golesvisita = [[Hernán Peirone|Peirone]] {{gol|46}} {{gol|65}}<br />[[Juan Matías Fischer|Fischer]] {{gol|49}} {{gol|86}}<br />[[Felipe Manosalva|Manosalva]] {{gol|82}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=677&id_club_local=85&id_club_visita=72&imagen_local=/imagenes/clubes/thumbnail/ada4b011d9a1fba61a2b1f073c48b736.jpg&imagen_visita=/imagenes/clubes/thumbnail/9dd4442cd53500c4182cb392e7479080.jpg&local=Iberia&visita=Uni%C3%B3n%20Temuco
+}}
+<br />'''Fecha 4'''
+{{Partidos
+|local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|resultado = 4:3''' (1:1)|
+|visita = [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|fecha = 12 de septiembre de 2012
+|estadio = [[Estadio El Morro|Estadio Ramón Unzaga Asla]]
+|ciudad = [[Talcahuano]]
+|asistencia = 2.340
+|refe = Cristián Andaur
+|goleslocal = [[Andrés Imperiale|Imperiale]] {{gol|5}}<br />[[Gabriel Vargas (futbolista)|Vargas]] {{gol|50}} {{gol|72}} {{gol|77}}
+|golesvisita = [[Gabriel Pardo|Pardo]] {{gol|26}} {{gol|57}} {{gol|59}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=695&id_club_local=57&id_club_visita=85&imagen_local=/imagenes/clubes/thumbnail/3d39d487b07cb28525d83c256ea51ba9.jpg&imagen_visita=/imagenes/clubes/thumbnail/ada4b011d9a1fba61a2b1f073c48b736.jpg&local=U%20Concepci%C3%B3n&visita=Iberia
+}}
+{{Partidos
+|local = [[Unión Temuco]]
+|resultado = 2:1''' (0:0)|
+|visita = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|fecha = 26 de septiembre de 2012
+|estadio = [[Estadio Germán Becker]]
+|ciudad = [[Temuco]]
+|asistencia = 352
+|refe = Rafael Troncoso
+|goleslocal = [[Sebastián Diana|Diana]] {{gol|65}}<br />[[Matías Donoso|Donoso]] {{gol|79}}
+|golesvisita = [[Ányelo Alvarado|Alvarado]] {{gol|59}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=699&id_club_local=72&id_club_visita=63&imagen_local=/imagenes/clubes/thumbnail/9dd4442cd53500c4182cb392e7479080.jpg&imagen_visita=/imagenes/clubes/thumbnail/0bf56272c8fd81c689af111464fc9b02.jpg&local=Uni%C3%B3n%20Temuco&visita=Puerto%20Montt
+}}
+<br />'''Fecha 5'''
+{{Partidos
+|local = [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|resultado = 3:2''' (3:1)|
+|visita = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio Municipal de Los Ángeles]]
+|ciudad = [[Los Ángeles (Chile)|Los Ángeles]]
+|asistencia = 3.951
+|refe = Marcelo Sáez
+|goleslocal = [[Javier Ortega|Ortega]] {{gol|15}}<br />[[Nicolás Bernal|Bernal]] {{gol|34}}<br />[[Ignacio Orostegui|Orostegui]] {{gol|42}}
+|golesvisita = [[Johann Gudenschwager|Gudenschwager]] {{gol|39}}<br />[[Jorge Guerrero|Guerrero]] {{gol|55}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=730&id_club_local=85&id_club_visita=63&imagen_local=/imagenes/clubes/thumbnail/ada4b011d9a1fba61a2b1f073c48b736.jpg&imagen_visita=/imagenes/clubes/thumbnail/0bf56272c8fd81c689af111464fc9b02.jpg&local=Iberia&visita=Puerto%20Montt
+}}
+{{Partidos
+|local = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|resultado = 2:0''' (0:0)|
+|visita = [[Unión Temuco]] 
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio El Morro|Estadio Ramón Unzaga Asla]]
+|ciudad = [[Talcahuano]]
+|asistencia = 576
+|refe = Carlos Poblete
+|goleslocal = [[Michael Lepe|Lepe]] {{gol|51}}<br />[[Gabriel Vargas (futbolista)|Vargas]] {{gol|68}}
+|golesvisita =
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=731&id_club_local=57&id_club_visita=72&imagen_local=/imagenes/clubes/thumbnail/3d39d487b07cb28525d83c256ea51ba9.jpg&imagen_visita=/imagenes/clubes/thumbnail/9dd4442cd53500c4182cb392e7479080.jpg&local=U%20Concepci%C3%B3n&visita=Uni%C3%B3n%20Temuco
+}}
+<br />'''Fecha 6'''
+{{Partidos
+|local = [[Unión Temuco]]
+|resultado = 5:2''' (2:1)
+|visita = [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Germán Becker]]
+|ciudad = [[Temuco]]
+|asistencia = 958
+|refe = Franco Arrué
+|goleslocal = [[Matías Donoso|Donoso]] {{gol|11}} {{gol|30}}<br />[[Esteban Pavez|Pavez]] {{gol|52}}<br />[[Mariano Berriex|Berriex]] {{gol|60}}<br />[[Hernán Peirone|Peirone]] {{gol|84}}
+|golesvisita = [[Alex Pinar|Pinar]] {{gol|17}}<br />[[Nicolás Bernal|Bernal]] {{gol|86}}
+|reporte = 
+}}
+{{Partidos
+|local = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|resultado = 1:1''' (1:1)
+|visita = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Regional de Chinquihue]]
+|ciudad = [[Puerto Montt]]
+|asistencia = 3.160
+|refe = Cristián Andaur
+|goleslocal = [[Jorge Guerrero|Guerrero]] {{gol|45}}
+|golesvisita = [[Renato Ramos|Ramos]] {{gol|11}}
+|reporte = 
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2012-2013]]

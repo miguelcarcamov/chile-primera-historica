@@ -1,0 +1,261 @@
+El '''Grupo 4 de la [[Copa Chile 2014-15|Copa Chile 2014-2015]]''' está integrado por [[Everton de Viña del Mar|Everton]], [[Club Unión Española|Unión Española]], [[Deportes Unión La Calera|Unión La Calera]] y [[Club Deportivo Unión San Felipe|Unión San Felipe]]. 
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:600px Blu con striscia Gialla.png|60px]]  
+!width=25%|[[Archivo:Rosso e Giallo.png|60px]]
+!width=25%|[[Archivo:Calera.png|60px]]
+!width=25%|[[Archivo:600px Bianco e Rosso (biline).png|60px]]
+|-
+![[Everton de Viña del Mar|Everton]]
+![[Club Unión Española|Unión Española]]
+![[Deportes Unión La Calera|Unión La Calera]]
+![[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|
+| 
+|
+|[[File:Estadio Municipal de San Felipe.JPG|200px|border]]
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]'''<br />
+Ciudad: [[Valparaíso]]<br />
+Capacidad: '''25.000'''<br />
+Club: [[Everton de Viña del Mar|Everton]]
+|'''[[Estadio Santa Laura]]'''<br />
+Ciudad: [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''22.000'''<br />
+Club: [[Club Unión Española|Unión Española]]
+|'''[[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]'''<br />
+Ciudad:  [[La Calera (Chile)|La Calera]]<br />
+Capacidad: '''12.000'''<br />
+Club: [[Deportes Unión La Calera|Unión La Calera]]
+|'''[[Estadio Municipal de San Felipe]]'''<br />
+Ciudad:  [[San Felipe (Chile)|San Felipe]]<br />
+Capacidad: '''10.000'''<br />
+Club: [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=55%
+|- bgcolor=#006699 style="color:white;"
+!width=34% | Equipo
+!width=5% | Pts
+!width=5% | PJ
+!width=5% | PG
+!width=5% | PE
+!width=5% | PP
+!width=5% | GF
+!width=5% | GC
+!width=5% | Dif
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[File:Rosso e Giallo.png|20px]] '''[[Club Unión Española|Unión Española]]'''
+|'''10'''||6||3||1||2||9||6||+3
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Bianco con strisce diagonali Rosse.png|20px]] '''[[Club Deportivo Unión San Felipe|Unión San Felipe]]'''
+|'''10'''||6||3||1||2||12||10||+2
+|- align="center" 
+|style="text-align:left;"|[[File:600px Blu con striscia Gialla.png|20px]] ''[[Everton de Viña del Mar|Everton]]''
+|'''9'''||6||3||0||3||9||11||-2
+|- align="center" 
+|style="text-align:left;"|[[Archivo:Calera.png|20px]] ''[[Deportes Unión La Calera|Unión La Calera]]''
+|'''6'''||6||2||0||4||8||11||-3
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{partidos
+|local       = [[Archivo:600px Bianco con strisce diagonali Rosse.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|resultado   = 2:3''' (2:1)
+|visita      = [[File:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 17 de mayo de 2014, 15:30
+|estadio     = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]
+|ciudad      = [[San Felipe]]
+|asistencia  = 600
+|refe        = Felipe González
+|goleslocal  = [[Kevin Harbottle|Harbottle]] {{gol|17}} <br> [[Gastón Sirino|Sirino]] {{gol|20}}
+|golesvisita = [[Alfonso Urbina|Urbina]] {{gol|22}} <br> [[Nicolás Peñailillo|Peñailillo]] {{gol|64}} <br> [[Matías Blásquez|Blázquez]] {{gol|72}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8534
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = 0:3''' (0:2)
+|visita      = [[File:Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 17 de mayo de 2014, 18:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|asistencia  = 1.324
+|refe        = Claudio Aranda
+|goleslocal  = 
+|golesvisita = D. Martínez {{gol|26}} <br> [[Carlos Salom|Salom]] {{gol|35}} {{gol|51|pen.}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8537
+}}
+<hr>
+
+'''Fecha 2'''
+{{partidos
+|local       = [[File:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|resultado   = 2:1''' (0:1)
+|visita      = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 20 de mayo de 2014, 20:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]
+|ciudad      = [[Valparaíso]]
+|asistencia  = 1.201
+|refe        = René De la Rosa
+|goleslocal  = [[Camilo Ponce Rojas|Ponce]] {{gol|58}} <br> [[Álvaro Madrid|Madrid]] {{gol|71}}
+|golesvisita = [[Paulo Rosales|Rosales]] {{gol|15|pen.}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8574
+}}
+<hr>
+{{partidos
+|local       = [[File:Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|resultado   = 1:2''' (0:0)
+|visita      = [[Archivo:600px Bianco con strisce diagonali Rosse.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|fecha       = 21 de mayo de 2014, 15:30
+|estadio     = [[Estadio Santa Laura|Santa Laura SEK]]
+|ciudad      = [[Independencia (Chile)|Santiago (Indep.)]]
+|asistencia  = 593
+|refe        = Nicolás Muñoz
+|goleslocal  = [[Carlos Salom|Salom]] {{gol|88}}
+|golesvisita = [[Kevin Harbottle|Harbottle]] {{gol|50}} <br> [[Gastón Sirino|Sirino]] {{gol|59}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8576
+}}
+<hr>
+
+'''Fecha 3'''
+{{partidos
+|local       = [[File:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[File:Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 24 de mayo de 2014, 18:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]
+|ciudad      = [[Valparaíso]]
+|asistencia  = 1.350
+|refe        = Manuel Acosta
+|goleslocal  = 
+|golesvisita = R. Bustos {{gol|85}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8593
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Bianco con strisce diagonali Rosse.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|resultado   = 3:1''' (2:1)
+|visita      = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 25 de mayo de 2014, 15:30
+|estadio     = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]
+|ciudad      = [[San Felipe]]
+|asistencia  = 500
+|refe        = Cristián Pavez
+|goleslocal  = [[Sebastián Zúñiga|Zúñiga]] {{gol|26}} <br> [[Juan Toloza|Toloza]] {{gol|40}} <br> [[Claudio Latorre|Latorre]] {{gol|69}}
+|golesvisita = [[Leandro Benegas|Benegas]] {{gol|2}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8599
+}}
+<hr>
+
+'''Fecha 4'''
+{{partidos
+|local       = [[File:Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[File:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 27 de mayo de 2014, 19:00
+|estadio     = [[Estadio Santa Laura|Santa Laura SEK]]
+|ciudad      = [[Independencia (Chile)|Santiago (Indep.)]]
+|asistencia  = 748
+|refe        = José Campusano
+|goleslocal  = [[Nicolás Berardo|Berardo]] {{gol|28}} <br> [[Fabián Saavedra|Saavedra]] {{gol|73}}
+|golesvisita = [[Camilo Ponce Rojas|Ponce]] {{gol|63}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8603
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:600px Bianco con strisce diagonali Rosse.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|fecha       = 28 de mayo de 2014, 19:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|asistencia  = 403
+|refe        = Héctor Arcos
+|goleslocal  = [[Leandro Benegas|Benegas]] {{gol|71}}
+|golesvisita = [[Kevin Harbottle|Harbottle]] {{gol|45}} <br> [[Claudio Latorre|Latorre]] {{gol|89}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8606
+}}
+<hr>
+'''Fecha 5'''
+{{partidos
+|local       = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = 4:1''' (1:0)
+|visita      = [[File:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 31 de mayo de 2014, 18:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|asistencia  = 506
+|refe        = [[Julio Bascuñán]]
+|goleslocal  = [[Leandro Benegas|Benegas]] {{gol|3}} {{gol|76}} <br> [[Jean Paul Pineda|Pineda]] {{gol|63}} {{gol|81}}
+|golesvisita = [[Camilo Ponce Rojas|Ponce]] {{gol|68}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8627
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Bianco con strisce diagonali Rosse.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|resultado   = 2:2''' (0:2)
+|visita      = [[File:Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|fecha       = 1 de junio de 2014, 15:30
+|estadio     = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]
+|ciudad      = [[San Felipe]]
+|asistencia  = 887
+|refe        = José Cabero
+|goleslocal  = J. Sotomayor {{gol|85}} <br> [[Claudio Latorre|Latorre]] {{gol|90+2}}
+|golesvisita = [[Matías Campos Toro|Campos Toro]] {{gol|20}} <br> [[Carlos Salom|Salom]] {{gol|22}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8633
+}}
+<hr>
+'''Fecha 6'''
+{{partidos
+|local       = [[File:Rosso e Giallo.png|20px]] [[Club Unión Española|Unión Española]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 6 de junio de 2014, 19:00
+|estadio     = [[Estadio Santa Laura|Santa Laura SEK]]
+|ciudad      = [[Independencia (Chile)|Santiago (Indep.)]]
+|asistencia  = 500
+|refe        = [[Jorge Osorio]]
+|goleslocal  = 
+|golesvisita = [[Joao Ortiz|Ortiz]] {{gol|20}}
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/8653
+}}
+<hr>
+{{partidos
+|local       = [[File:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|resultado   = 2:1''' (1:1)
+|visita      = [[Archivo:600px Bianco con strisce diagonali Rosse.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|fecha       = 6 de junio de 2014, 19:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]
+|ciudad      = [[Valparaíso]]
+|asistencia  = 310
+|refe        = Franco Arrué
+|goleslocal  = [[Camilo Ponce Rojas|Ponce]] {{gol|8}} <br> [[Nicolás Peñailillo|Peñailillo]] {{gol|56}}
+|golesvisita = [[Sebastián Zúñiga|Zúñiga]] {{gol|5}}
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/8654
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2014-15|4]]

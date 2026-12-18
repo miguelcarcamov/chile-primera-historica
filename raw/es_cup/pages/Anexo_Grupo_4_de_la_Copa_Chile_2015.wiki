@@ -1,0 +1,233 @@
+El '''Grupo 4 de la [[Copa Chile 2015]]''' estuvo integrado por [[Audax Italiano La Florida|Audax Italiano]], [[Barnechea Fútbol Club|Barnechea]], [[Deportes Magallanes|Magallanes]] y [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]. Audax Italiano y Universidad Católica lograron clasificar a octavos de final.
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[File:Verde con franjas verticales roja y blanca.png|60px]]
+!width=25%|[[Archivo:Bfc2013.png|60px]]
+!width=25%|[[File:600px Bianco e Celeste (Strisce).png|60px]]
+!width=25%|[[Archivo:Partial_view_of_Universidad_Católica_logo.jpg|60px]]
+|-
+![[Audax Italiano La Florida|Audax Italiano]]
+![[Barnechea Fútbol Club|Barnechea]]
+![[Deportes Magallanes|Magallanes]]
+![[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Clasificación ==
+{| style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" cellpadding="3" cellspacing="0" width="55%"
+|- style="color:white;" bgcolor="#006699"
+! width="34%" | Equipo
+! width="5%" | Pts
+! width="5%" | PJ
+! width="5%" | PG
+! width="5%" | PE
+! width="5%" | PP
+! width="5%" | GF
+! width="5%" | GC
+! width="5%" | Dif
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:Verde con franjas verticales roja y blanca.png|20px]] '''[[Audax Italiano La Florida|Audax Italiano]]'''
+|'''13'''||6||4||1||1||12||3||+9
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:600px Bianco Con Striscia Blu.png|20px]] '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|'''12'''||6||4||0||2||16||9||+7
+|- align="center"
+| style="text-align:left;" | [[File:600px Bianco e Celeste (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|'''7'''||6||2||1||3||8||9||-1
+|- align="center"
+| style="text-align:left;" | [[Archivo:Bfc2013.png|20px]] [[Barnechea Fútbol Club|Barnechea]]
+|'''2'''||6||0||2||4||5||20||-15
+|}
+
+== Partidos ==
+
+=== Fecha 1 ===
+{{partidos
+|local       = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|resultado   = 1:6 '''(0:3)
+|visita      = [[Archivo:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 8 de julio de 2015, 17:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes|Santiago (Las Condes)]]
+|asistencia  = 1988
+|refe        = [[Claudio Puga]]
+|goleslocal  = Arancibia {{gol|69}}
+|golesvisita = [[David Llanos|Llanos]] {{gol|14}} {{gol|32}} {{gol|59}} {{gol|67}} <br> [[Erick Pulgar|Pulgar]] {{gol|35}} <br /> [[Fabián Manzano|Manzano]] {{gol|54}}
+|reporte     = http://anfp.cl/noticia/24172/la-uc-goleo-a-barnechea-en-su-debut-copero
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = 1:0 '''(0:0)
+|visita      = [[Archivo:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|fecha       = 9 de julio de 2015, 19:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|Santiago (La Florida)]]
+|asistencia  = 857
+|refe        = Cristián Pavez
+|goleslocal  = [[Felipe Mora|Mora]] {{gol|89}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24181/rangers-y-audax-italiano-logran-ajustados-triunfos
+}}
+
+=== Fecha 2 ===
+{{partidos
+|local       = [[Archivo:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|resultado   = 2:2 '''(0:0)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 12 de julio de 2015, 11:30
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|Santiago (La Florida)]]
+|asistencia  = 276
+|refe        = Nicolás Gamboa
+|goleslocal  = Ruiz {{gol|90}} <br /> Henríquez {{gol|90+4}}
+|golesvisita = Durán {{gol|47}} <br /> Contreras {{gol|81|pen.}}
+|reporte     = http://anfp.cl/noticia/24190/pese-a-la-lluvia-mas-clasicos-se-tomaron-la-jornada-dominical
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = 3:0 '''(0:0) 
+|visita      = [[Archivo:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 12 de julio de 2015, 18:30
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|Santiago (La Florida)]]
+|asistencia  = 2030
+|refe        = [[Julio Bascuñán]]
+|goleslocal  = [[Sebastián Pol|Pol]] {{gol|53}} {{gol|58}} <br /> [[Felipe Mora|Mora]] {{gol|74}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24193/audax-italiano-pasa-adelante-en-el-grupo-6-luego-de-vencer-a-la-uc
+}}
+
+=== Fecha 3 ===
+{{partidos
+|local       = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|resultado   = 1:1 '''(0:1)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]] 
+|fecha       = 15 de julio de 2015, 16:00
+|estadio     = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|Santiago (La Florida)]]
+|asistencia  = 443
+|refe        = Felipe González
+|goleslocal  = Durán {{gol|47}}
+|golesvisita = [[Felipe Mora|Mora]] {{gol|27}}
+|reporte     = http://anfp.cl/noticia/24211/santiago-morning-y-deportes-temuco-festejan-en-inicio-de-la-tercera-fecha
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = 1:2 '''(0:1)
+|visita      = [[Archivo:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|fecha       = 15 de julio de 2015, 20:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes|Santiago (Las Condes)]]
+|asistencia  = 2526
+|refe        = Franco Arrué
+|goleslocal  = Sierralta {{gol|90+2}}
+|golesvisita = [[Carlos Keosseian|Keosseian]] {{gol|30}} <br /> [[Gary Tello|Tello]] {{gol|73}}
+|reporte     = http://anfp.cl/noticia/24215/magallanes-vencio-a-universidad-catolica-en-san-carlos-de-apoquindo
+}}
+
+=== Fecha 4 ===
+{{partidos
+|local       = [[Archivo:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|resultado   = 1:2 '''(1:1)
+|visita      = [[Archivo:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 18 de julio de 2015, 15:30
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Santiago (Independencia)]]
+|asistencia  = 2263
+|refe        = Angelo Hermosilla
+|goleslocal  = [[Gastón Caprari|Caprari]] {{gol|37}}
+|golesvisita = [[David Llanos|Llanos]] {{gol|31}} <br> [[Michael Ríos|Ríos]] {{gol|90+3|pen.}}
+|reporte     = http://anfp.cl/noticia/24222/la-uc-vencio-con-lo-justo-a-magallanes-y-se-mete-en-la-pelea
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = 3:0 '''(0:0)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 19 de julio de 2015, 16:00
+|estadio     = [[Estadio Bicentenario Municipal de La Florida|Municipal]]
+|ciudad      = [[La Florida (Chile)|Santiago (La Florida)]]
+|asistencia  = 727
+|refe        = Christian Rojas
+|goleslocal  = [[Sebastián Pol|Pol]] {{gol|61}} <br> [[Felipe Mora|Mora]] {{gol|66}} <br> [[Diego Valdés|Valdés]] {{gol|87}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24228/audax-italiano-huachipato-y-union-espanola-vencen-en-sus-duelos-copero
+}}
+
+=== Fecha 5 ===
+{{partidos
+|local       = [[Archivo:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = 2:1 '''(1:1)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 30 de julio de 2015, 17:45
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes|Santiago (Las Condes)]]
+|asistencia  = 2465
+|refe        = [[Jorge Osorio]]
+|goleslocal  = [[Roberto Gutiérrez|Gutiérrez]] {{gol|6}} <br> [[Diego Rojas Orellana|Rojas]] {{gol|79}}
+|golesvisita = [[Juan Cornejo|Cornejo]] {{gol|38}}
+|reporte     = http://anfp.cl/noticia/24311/universidad-catolica-vencio-a-audax-italiano-en-san-carlos-de-apoquindo
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|resultado   = 0:3''' (0:1)
+|visita      = [[Archivo:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|fecha       = 12 de agosto de 2015, 18:15
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 15<ref>Asistencia más baja en la historia del fútbol chileno. </ref>
+|refe        = Nicolás Muñoz
+|goleslocal  = 
+|golesvisita = Geraldo {{gol|36}} <br> Cortés {{gol|54}} <br> Abrigo {{gol|88}}
+|reporte     = http://anfp.cl/noticia/24398/ohiggins-es-el-ultimo-clasificado-a-los-octavos-de-final-tras-triunfo-de-curico-unido
+}}
+
+=== Fecha 6 ===
+{{partidos
+|local       = [[Archivo:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|resultado   = 0:3''' (0:2)
+|visita      = [[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|fecha       = 2 de agosto de 2015, 16:00
+|estadio     = [[Estadio Santiago Bueras|Santiago Bueras]]
+|ciudad      = [[Maipú (Chile)|Santiago (Maipú)]]
+|asistencia  = 
+|refe        = José Cabero
+|goleslocal  = 
+|golesvisita = [[Felipe Mora|Mora]] {{gol|4}}, {{gol|72}}<br>[[Diego Valdés|Valdés]] {{gol|23}}
+|reporte     = http://anfp.cl/noticia/24324/triunfos-de-audax-italiano-huachipato-y-ohiggins-destacan-en-la-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = 5:1''' (3:1)
+|visita      = [[Archivo:Bfc2013.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha       = 2 de agosto de 2015, 18:15
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes|Santiago (Las Condes)]]
+|asistencia  = 5392
+|refe        = [[Roberto Tobar]]
+|goleslocal  = [[Michael Ríos|Ríos]] {{gol|16}}, {{gol|18|pen.}} {{gol|30}}<br>[[Jeisson Vargas|Vargas]] {{gol|76}}<br>[[Diego Rojas Orellana|Rojas]] {{gol|87}}
+|golesvisita = [[Claudio Latorre|Latorre]] {{gol|32}}
+|reporte     = http://anfp.cl/noticia/24326/la-uc-sello-su-clasificacion-con-goleada-ante-barnechea
+}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2015|4]]

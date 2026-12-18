@@ -1,0 +1,248 @@
+El '''Grupo 6 de la [[Copa Chile 2012-2013]]''' está integrado por [[Santiago Morning]], [[Deportes Unión La Calera|Unión La Calera]], [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] y [[Club Universidad de Chile|Universidad de Chile]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:600px Bianco e Nero (V sul petto).png|60px]]
+!width=25%|[[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|60px]]
+!width=25%|[[Archivo:Verde e Bianco.png|60px]]
+!width=25%|[[File:UdeChileLogo.png|62px|Universidad de Chile]]
+|-
+![[Santiago Morning]]  
+![[Deportes Unión La Calera|Unión La Calera]] 
+![[Club de Deportes Santiago Wanderers|Santiago Wanderers]] 
+![[Club Universidad de Chile|Universidad de Chile]]  
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|[[File:Santiago en invierno.jpg|200px|border]]
+|[[File:Estadio Nicolás Chahuán Nazar.JPG|200px|border]]
+|[[File:Wanderers - Coquimbo 2009 Regional Chiledeportes.jpg|200px|border]]
+|[[File:Estadio Nacional de Chile 2.jpg|200px|border]] 
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Municipal de La Pintana]]'''<br />
+Ciudad:  [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''6.000'''<br />
+Club:  [[Santiago Morning]]  
+|'''[[Estadio Municipal Nicolás Chahuán Nazar|Estadio Nicolás Chahuán]]'''<br />
+Ciudad:  [[La Calera (Chile)|La Calera]]<br />
+Capacidad: '''10.000'''<br />
+Club: [[Deportes Unión La Calera|Unión La Calera]] 
+|'''[[Estadio Regional Chiledeportes|Estadio Playa Ancha]]'''<br />
+Ciudad: [[Valparaíso]]<br />
+Capacidad: '''19.000'''<br />
+Club: [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|'''[[Estadio Nacional de Chile]]'''<br />
+Ciudad: [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''50.000'''<br />
+Club: [[Club Universidad de Chile|Universidad de Chile]] 
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=50%
+|- bgcolor=#006699 style
+|- bgcolor=#006699 style="color:white;" align=center
+!width=50%|Equipo
+!width=6%|Pts
+!width=5%|PJ
+!width=5%|PG
+!width=5%|PE
+!width=6%|PP
+!width=6%|GF
+!width=6%|GC
+!width=6%|DG
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Bianco e Nero (V sul petto).png|20px]] '''[[Santiago Morning]]''' 
+|'''11'''||6||3||2||1||10||11||-1
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[File:UdeChileLogo.png|20px|Universidad de Chile]] '''[[Club Universidad de Chile|Universidad de Chile]]'''
+|'''9'''||6||2||3||1||15||8||7
+|- align=center 
+|style="text-align:left;"|[[Archivo:600px vertical stripes Red HEX-FF0000 White.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]] 
+|'''8'''||6||2||2||2||6||8||-2
+|- align=center 
+|style="text-align:left;"|[[Archivo:Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] 
+|'''4'''||6||1||1||4||8||12||-4
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{Partidos
+|local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]  
+|resultado = 1:2''' (1:2)|
+|visita = [[Santiago Morning]]  
+|fecha = 8 de agosto de 2012
+|estadio = [[Estadio Elías Figueroa Brander|Estadio Elías Figueroa]]
+|ciudad = [[Valparaíso]]
+|asistencia = 1.329
+|refe = Patricio Blanca
+|goleslocal = [[Luis Salmerón|Salmerón]] {{gol|7}}
+|golesvisita = [[Leonardo Espinoza|Espinoza]] {{gol|33}}<br> [[Pablo Vranjicán|Vranjicán]] {{gol|45|pen.}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=547&id_club_local=54&id_club_visita=49&imagen_local=/imagenes/clubes/thumbnail/359bde547a3e678332332062c051939a.jpg&imagen_visita=/imagenes/clubes/thumbnail/ab4ac8e98345fcadedd4eb0410590be2.jpg&local=S%20Wanderers&visita=S%20Morning
+}}
+{{Partidos
+|local = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado = 0:0|
+|visita = [[Club Universidad de Chile|Universidad de Chile]] 
+|fecha = 15 de agosto de 2012
+|estadio = [[Estadio Municipal Lucio Fariña Fernández|Estadio Bicentenario Lucio Fariña Fernández]]
+|ciudad = [[Quillota]]
+|asistencia = 6.451
+|refe = Carlos Ulloa
+|goleslocal = 
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=548&id_club_local=52&id_club_visita=35&imagen_local=/imagenes/clubes/thumbnail/780aee7225ebbc6cbee5b9e499a9b147.jpg&imagen_visita=/imagenes/clubes/thumbnail/0511d80627ade089b2864c214809ccf2.jpg&local=Uni%C3%B3n%20La%20Calera&visita=U%20de%20Chile
+}}
+<br />'''Fecha 2'''
+{{Partidos
+|local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado = 3:0''' (2:0)|
+|visita = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha = 29 de agosto de 2012
+|estadio = [[Estadio Elías Figueroa Brander|Estadio Elías Figueroa]]
+|ciudad = [[Valparaíso]]
+|asistencia = 5.637
+|refe = [[Enrique Osses]]
+|goleslocal = [[Héctor Núñez Segovia|Núñez]] {{gol|20}}<br>[[Pablo Calandria|Calandria]] {{gol|45}}<br>[[Luis Salmerón|Salmerón]] {{gol|90+2}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=640&id_club_local=54&id_club_visita=52&imagen_local=/imagenes/clubes/thumbnail/359bde547a3e678332332062c051939a.jpg&imagen_visita=/imagenes/clubes/thumbnail/780aee7225ebbc6cbee5b9e499a9b147.jpg&local=S%20Wanderers&visita=Uni%C3%B3n%20La%20Calera
+}}
+{{Partidos
+|local = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado = 3:3 ''' (0:2)
+|visita = [[Santiago Morning]] 
+|fecha = 12 de septiembre de 2012
+|estadio = [[Estadio Santa Laura|Estadio Santa Laura-Universidad SEK]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 4.055 espectadores. 
+|refe = René de la Rosa
+|goleslocal = [[Francisco Castro|Castro]] {{gol|59}}<br>[[Benjamín Inostroza|Inostroza]] {{gol|81}}<br>[[Eduardo Morante|Morante]] {{gol|87}}
+|golesvisita = [[David Escalante|Escalante]] {{gol|17}}<br>[[Fabián Núñez|Núñez]] {{gol|36}}<br>[[Fernando Solís Núñez|Solís]] {{gol|85}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=724&id_club_local=35&id_club_visita=49&imagen_local=/imagenes/clubes/thumbnail/0511d80627ade089b2864c214809ccf2.jpg&imagen_visita=/imagenes/clubes/thumbnail/ab4ac8e98345fcadedd4eb0410590be2.jpg&local=U%20de%20Chile&visita=S%20Morning
+}}
+<br />'''Fecha 3'''
+{{Partidos
+|local = [[Santiago Morning]] 
+|resultado = 2:1''' (0:1)|
+|visita = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio Municipal de La Pintana]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 134
+|refe = Marcelo Miranda
+|goleslocal = [[David Escalante|Escalante]] {{gol|52}} {{gol|80}}
+|golesvisita = [[Fernando Lazcano Barros|Lazcano]] {{gol|41}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=680&id_club_local=49&id_club_visita=52&imagen_local=/imagenes/clubes/thumbnail/ab4ac8e98345fcadedd4eb0410590be2.jpg&imagen_visita=/imagenes/clubes/thumbnail/780aee7225ebbc6cbee5b9e499a9b147.jpg&local=S%20Morning&visita=Uni%C3%B3n%20La%20Calera
+}}
+{{Partidos
+|local = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado = 2:2''' (2:1)|
+|visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha = 9 de septiembre de 2012
+|estadio = [[Estadio Nacional de Chile|Estadio Nacional]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 14.832
+|refe = [[Patricio Polic]]
+|goleslocal = [[Fabián Carmona| Carmona]] {{gol|14}}<br>[[Sebastián Leyton|Leyton]] {{gol|45+4}}
+|golesvisita = [[Luis Salmerón|Salmerón]] {{gol|15}} {{gol|74}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=692&id_club_local=35&id_club_visita=54&imagen_local=/imagenes/clubes/thumbnail/0511d80627ade089b2864c214809ccf2.jpg&imagen_visita=/imagenes/clubes/thumbnail/359bde547a3e678332332062c051939a.jpg&local=U%20de%20Chile&visita=S%20Wanderers
+}}
+<br />'''Fecha 4'''
+{{Partidos
+|local = [[Santiago Morning]]
+|resultado = 2:0''' (1:0)|
+|visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio Municipal de La Pintana]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 389
+|refe = Francisco Caamaño
+|goleslocal = [[Jonathan Núñez|Núñez]] {{gol|40}}<br>[[Pablo Vranjicán|Vranjicán]] {{gol|90}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=751&id_club_local=49&id_club_visita=54&imagen_local=/imagenes/clubes/thumbnail/ab4ac8e98345fcadedd4eb0410590be2.jpg&imagen_visita=/imagenes/clubes/thumbnail/359bde547a3e678332332062c051939a.jpg&local=S%20Morning&visita=S%20Wanderers
+}}
+{{Partidos
+|local = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado = 1:2''' (1:2)|
+|visita = [[Deportes Unión La Calera|Unión La Calera]]
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio Santa Laura|Estadio Santa Laura-Universidad SEK]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 5.038
+|refe = Manuel Acosta
+|goleslocal = [[Juan Ignacio Duma|Duma]] {{gol|5}}
+|golesvisita = [[Leandro Benegas|Benegas]] {{gol|38}}<br>[[Sebastián González (futbolista)|González]] {{gol|45}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=752&id_club_local=35&id_club_visita=52&imagen_local=/imagenes/clubes/thumbnail/0511d80627ade089b2864c214809ccf2.jpg&imagen_visita=/imagenes/clubes/thumbnail/780aee7225ebbc6cbee5b9e499a9b147.jpg&local=U%20de%20Chile&visita=Uni%C3%B3n%20La%20Calera
+}}
+<br />'''Fecha 5'''
+{{Partidos
+|local = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado = 2:1''' (2:0)
+|visita = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Nicolás Chahuán]]
+|ciudad = [[La Calera (Chile)|La Calera]]
+|asistencia = 1.905
+|refe = 
+|goleslocal = [[Mario Berríos|Berríos]] {{gol|6}}<br>[[Leonardo Valencia (futbolista)|Valencia]] {{gol|40}}
+|golesvisita = [[Héctor Nuñez|Núñez]] {{gol|53}}
+|reporte = 
+}}
+{{Partidos
+|local = [[Santiago Morning]]
+|resultado = 0:5''' (0:3)
+|visita = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Santa Laura|Estadio Santa Laura-Universidad SEK]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 4.137
+|refe = [[Enrique Osses]]
+|goleslocal = 
+|golesvisita = [[Francisco Castro|Castro]] {{gol|25}}<br>[[Juan Ignacio Duma|Duma]] {{gol|39}}<br>[[Pedro Morales|Morales]] {{gol|45}} {{gol|63}}<br>[[Matías Rodríguez|Rodríguez]] {{gol|86}}
+|reporte = 
+}}
+<br />'''Fecha 6'''
+{{Partidos
+|local = [[Deportes Unión La Calera|Unión La Calera]]
+|resultado = 1:1''' (1:1)
+|visita = [[Santiago Morning]]
+|fecha = 3 de octubre de 2012
+|estadio = [[Estadio Nicolás Chahuán]]
+|ciudad = [[La Calera (Chile)|La Calera]]
+|asistencia = 682
+|refe = Álvaro García
+|goleslocal = [[Luis Ignacio Quinteros|Quinteros]] {{gol|5}}
+|golesvisita = [[Pablo Vranjicán|Vranjicán]] {{gol|41}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=755&id_club_local=52&id_club_visita=49&imagen_local=/imagenes/clubes/thumbnail/780aee7225ebbc6cbee5b9e499a9b147.jpg&imagen_visita=/imagenes/clubes/thumbnail/ab4ac8e98345fcadedd4eb0410590be2.jpg&local=Uni%C3%B3n%20La%20Calera&visita=S%20Morning
+}}
+{{Partidos
+|local = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado = 1:4''' (1:1)
+|visita = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha = 13 de octubre de 2012
+|estadio = [[Estadio Elías Figueroa Brander|Estadio Elías Figueroa]]
+|ciudad = [[Valparaíso]]
+|asistencia = 3.536
+|refe = [[Roberto Tobar]]
+|goleslocal = [[Ariel Cólzera|Cólzera]] {{gol|40}}
+|golesvisita = [[Francisco Castro|Castro]] {{gol|36}}<br>[[Guillermo Marino|Marino]] {{gol|51}}<br>[[Sebastián Ubilla|Ubilla]] {{gol|53}}<br>[[Gustavo Lorenzetti|Lorenzetti]] {{gol|64}}<br>
+|reporte = http://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/u-de-chile-goleo-a-wanderers-y-se-mantuvo-con-vida-en-la-copa-chile/2012-10-13/175850.html
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2012-2013]]

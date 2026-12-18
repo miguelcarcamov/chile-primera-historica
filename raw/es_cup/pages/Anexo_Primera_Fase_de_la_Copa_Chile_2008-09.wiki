@@ -1,0 +1,273 @@
+En la '''Primera fase de la [[Copa Chile 2008-09]]''', participarán los 12 equipos amateur clasificados de la '''fase preliminar''', quienes se enfrentarán a los 12 clubes de '''[[Primera B de Chile|Primera B]]''', emparejandose las parejas según criterio geográfico-económico y de acuerdo a lo preceptuado en el art. 5 de las bases del campeonato.<ref name="BasesCCh2008">{{cita web| editor = ANFP|urlarchivo= https://web.archive.org/web/20081010012027/http://www.anfp.cl/descargas/6.pdf|título= Bases de Campeonato Copa Chile 2008/Verano 2009|formato = PDF|páginas = 3-4|url = http://www.anfp.cl/descargas/6.pdf | fechaarchivo = 10 de octubre de 2008 | fechaacceso = 8 de septiembre de 2022 }}</ref> Luego, los ganadores, más el mejor perdedor, se enfrentarán con los equipos de '''[[Primera División de Chile|Primera A]]''', formando así 16 parejas, que seguirán eliminándose hasta llegar a la definición. El día lunes 28 de julio de 2008 a las 11:00 horas, se sortearon las parejas para la primera fase.<ref>''[https://web.archive.org/web/20080526075138/http://www.anfp.cl/index.php?option=com_content Gran interés deportivo y económico ofrece nuevo torneo a los clubes]'' Anfp.cl, Noticias ANFP</ref>
+
+Desde esta ronda, todos los partidos serán a partido único, siendo local el Club Amateur proveniente de la '''Fase Preliminar''', en caso de terminar igualados los 90 minutos, se definirá al que clasifica en [[tiros desde el punto penal]].<ref name="BasesCCh2008"/>
+
+== Partidos ==
+* Programación - Fuente: [https://web.archive.org/web/20080921110929/http://www.anfp.cl/fixturesyprogramacion.php ANFP]
+
+{{Partidos
+|local       = [[Unión Temuco]]
+|resultado   = 2:4''' (0:1)
+|visita      = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|fecha       = 13 de agosto de 2008, 15:00
+|estadio     = Estadio Municipal
+|ciudad      = [[Lautaro (Chile)|Lautaro]]
+|asistencia  = 150
+|refe        = Rafael Troncoso
+|goleslocal  = [[Matías Donoso|Donoso]] {{gol|68||80}}
+|golesvisita = Campos {{gol|41|pen.}} <br> Figueroa {{gol|70}} <br> Retamal {{gol|77}} <br> [[Sebastián Aset|Aset]] {{gol|90}}
+|reporte     = http://web.archive.org/web/20080829191542/http://www.anfp.cl/noticia.php?id_noticia=197
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Malleco Unido|Malleco Unido]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|fecha       = 13 de agosto de 2008, 20:00
+|estadio     = [[Estadio Municipal Alberto Larraguibel Morales|Estadio Alberto Larraguibel]]
+|ciudad      = [[Angol]]
+|asistencia  = 2.000 aprox.
+|refe        = Cristián Andaur
+|goleslocal  = Ojeda {{gol|50}}
+|golesvisita = Ramírez {{gol|55}}
+|reporte     = https://web.archive.org/web/20080829191545/http://www.anfp.cl/noticia.php?id_noticia=203
+|suceso      = 
+}}
+
+{| cellspacing=0 width=100% style=background:#EBF5FF
+|- style=font-size:90%
+|colspan=5 align=center width=59%|'''[[Tiros desde el punto penal|Definición por penales]]''' (No se jugó [[Prórroga (deporte)|tiempo extra]])
+|width=41%|
+|- style=font-size:85% align=center
+|width=18% align=right|Emilio Altamirano
+|width=4%|[[Archivo:X mark.svg|10px]]
+!width=15%|0:1
+|width=4%|[[Archivo:Yes check.svg|10px]]
+|width=18% align=left|Alejandro Vrsalovic
+|- style=font-size:85% align=center
+|align=right|[[Sebastián Rivera]]
+|[[Archivo:Yes check.svg|10px]]
+!1:2
+![[Archivo:Yes check.svg|10px]]
+|align=left|[[Luis Peña Sanhueza|Luis Peña]]
+|- style=font-size:85% align=center
+|align=right|Luis Ojeda
+|[[Archivo:Yes check.svg|10px]]
+!2:3
+![[Archivo:Yes check.svg|10px]]
+|align=left|[[Eric Olivares]]
+|- style=font-size:85% align=center
+|align=right|Danilo Ojeda
+![[Archivo:X mark.svg|10px]]
+!2:4
+![[Archivo:Yes check.svg|10px]]
+|align=left|[[Wladimir Herrera]]
+|}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Revisora Ormazábal
+|resultado   = 2:1''' (1:0)
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos]]
+|fecha       = 26 de agosto de 2008, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Estadio Regional]]
+|ciudad      = [[Antofagasta]]
+|asistencia  = 500
+|refe        = Hugo Palma
+|goleslocal  = Maldonado {{gol|21|pen.|51}}
+|golesvisita = Pulgar {{gol|59|pen.}}
+|reporte     = http://web.archive.org/web/20080829061854/http://anfp.cl/noticia.php?id_noticia=352
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Unión Quilpué
+|resultado   = 0:2''' (0:0)
+|visita      = [[San Luis de Quillota|San Luis]]
+|fecha       = 27 de agosto de 2008, 15:30
+|estadio     = [[Estadio Municipal Arturo Longton Guerrero|Estadio Villa Olímpica]]
+|ciudad      = [[Quilpué]]
+|asistencia  = Sin datos sobre
+|refe        = Salvador Barea
+|goleslocal  = 
+|golesvisita = [[Paulo Pérez|Pérez]] {{gol|49|pen.|50}}
+|reporte     = http://web.archive.org/web/20080828055345/http://anfp.cl/noticia.php?id_noticia=370
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Provincial Talagante
+|resultado   = 1:1''' (0:0)
+|visita      = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|fecha       = 27 de agosto de 2008, 19:00
+|estadio     = [[Estadio Municipal Lucas Pacheco Toro|Estadio Lucas Pacheco Toro]]
+|ciudad      = [[Talagante]]
+|asistencia  = Sin datos sobre
+|refe        = Cristián Basso
+|goleslocal  = Castillo {{gol|63}}
+|golesvisita = [[:en:Franco Hita|Hita]] {{gol|49}}
+|reporte     = http://web.archive.org/web/20080829091859/http://www.anfp.cl/noticia.php?id_noticia=372
+|suceso      = A pesar de ser eliminado en penales, U. San Felipe clasificó a segunda fase como el "mejor perdedor" de la primera ronda por sorteo.<ref>{{Cita web|url=https://m.alairelibre.cl/noticias/deportes/futbol/copa-chile/u-san-felipe-sera-el-mejor-perdedor-de-la-copa-chile-tras-comedia-de/2008-09-26/193022.html|título= U. San Felipe será el "mejor perdedor" de la Copa Chile tras comedia de errores}}</ref>
+}}
+
+{| cellspacing=0 width=100% style=background:#EBF5FF
+|- style=font-size:90%
+|colspan=5 align=center width=59%|'''[[Tiros desde el punto penal|Definición por penales]]''' (No se jugó [[Prórroga (deporte)|tiempo extra]])
+|width=41%|
+|- style=font-size:85% align=center
+|width=18% align=right|
+|width=4%|[[Archivo:Yes check.svg|10px]]
+!width=15%|6:5
+|width=4%|[[Archivo:X mark.svg|10px]]
+|width=18% align=left|
+|}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Linares|Linares Unido]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|fecha       = 27 de agosto de 2008, 20:00
+|estadio     = [[Estadio Fiscal Tucapel Bustamante Lastra|Estadio Municipal]]
+|ciudad      = [[Linares (Chile)|Linares]]
+|asistencia  = Sin datos sobre
+|refe        = Carlos Ulloa
+|goleslocal  = Jiménez {{gol|65}}
+|golesvisita = [[Juan Carlos Muñoz (futbolista chileno)|Muñoz]] {{gol|70}}
+|reporte     = http://web.archive.org/web/20080829091905/http://www.anfp.cl/noticia.php?id_noticia=373
+|suceso      = 
+}}
+
+{| cellspacing=0 width=100% style=background:#EBF5FF
+|- style=font-size:90%
+|colspan=5 align=center width=59%|'''[[Tiros desde el punto penal|Definición por penales]]''' (No se jugó [[Prórroga (deporte)|tiempo extra]])
+|width=41%|
+|- style=font-size:85% align=center
+|width=18% align=right|
+|width=4%|[[Archivo:X mark.svg|10px]]
+!width=15%|5:6
+|width=4%|[[Archivo:Yes check.svg|10px]]
+|width=18% align=left|
+|}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Deportes Tocopilla
+|resultado   = 1:1''' (0:1)
+|visita      = [[Club de Deportes Iquique|Municipal Iquique]]
+|fecha       = 27 de agosto de 2008, 21:00
+|estadio     = [[Estadio Municipal Ascanio Cortés Torres|Estadio Ascanio Cortés Torres]]
+|ciudad      = [[Tocopilla]]
+|asistencia  = Sin datos sobre
+|refe        = Mario Vásquez Cruz
+|goleslocal  = Vásquez {{gol|71|pen.}}
+|golesvisita = [[Pedro Velázquez|Velázquez]] {{gol|13}}
+|reporte     = http://web.archive.org/web/20080829153243/http://www.anfp.cl/noticia.php?id_noticia=374
+|suceso      = 
+}}
+
+{| cellspacing=0 width=100% style=background:#EBF5FF
+|- style=font-size:90%
+|colspan=5 align=center width=59%|'''[[Tiros desde el punto penal|Definición por penales]]''' (No se jugó [[Prórroga (deporte)|tiempo extra]])
+|width=41%|
+|- style=font-size:85% align=center
+|width=18% align=right|
+|width=4%|[[Archivo:Yes check.svg|10px]]
+!width=15%|8:7
+|width=4%|[[Archivo:X mark.svg|10px]]
+|width=18% align=left|
+|}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Ovalle|Deportes Ovalle]]
+|resultado   = 3:1''' (0:0)
+|visita      = [[Coquimbo Unido]]
+|fecha       = 11 de septiembre de 2008, 19:00
+|estadio     = [[Estadio Diaguita|Estadio Municipal]]
+|ciudad      = [[Ovalle]]
+|asistencia  = Sin
+|refe        = Carlos Rumiano
+|goleslocal  = Tapia {{gol|55}} <br> Chaura {{gol|62}} <br> [[Pedro Cortés|Cortés]] {{gol|85}}
+|golesvisita = González {{gol|89}}
+|reporte     = http://web.archive.org/web/20080913000059/http://www.anfp.cl/noticia.php?id_noticia=534
+|suceso      = El partido fue programado para el 12 de agosto, pero decidió postergarse debido a que el Estadio Municipal de Ovalle no cumplía con las condiciones para recibir el partido. Por la misma razón, se jugó sin espectadores.
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Santa Cruz|Deportes Santa Cruz]]
+|resultado   = 1:3''' (1:1)
+|visita      = [[Club de Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 11 de septiembre de 2008, 20:00
+|estadio     = [[Estadio Municipal Joaquín Muñoz García|Estadio Joaquín Muñoz García]]
+|ciudad      = [[Santa Cruz (Chile)|Santa Cruz]]
+|asistencia  = Sin datos sobre
+|refe        = [[Roberto Tobar]]
+|goleslocal  = Yáñez {{gol|18|pen.}}
+|golesvisita = Quiroz {{gol|6}} <br> Reinoso {{gol|59}} <br> [[Marco Antonio Plaza|Plaza]] {{gol|89}}
+|reporte     = http://web.archive.org/web/20080913000124/http://www.anfp.cl/noticia.php?id_noticia=535
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Valdivia|Deportes Valdivia]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|fecha       = 14 de septiembre de 2008, 16:00
+|estadio     = [[Estadio Parque Municipal]]
+|ciudad      = [[Valdivia]]
+|asistencia  = 1.500
+|refe        = Cristián Andaur
+|goleslocal  = Muñoz {{gol|64}}
+|golesvisita = 
+|reporte     = http://web.archive.org/web/20080917211132/http://www.anfp.cl/noticia.php?id_noticia=564
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Deportes Magallanes|Magallanes]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Club de Deportes Copiapó|Deportes Copiapó]]
+|fecha       = 17 de septiembre de 2008, 15:30
+|estadio     = [[Estadio Santiago Bueras]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Maipú (Chile)|Maipú]])
+|asistencia  = Sin datos sobre
+|refe        = Sergio Erices
+|goleslocal  = [[Guillermo Corominas|Corominas]] {{gol|32}}
+|golesvisita = 
+|reporte     = http://web.archive.org/web/20080920051637/http://www.anfp.cl/noticia.php?id_noticia=599
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Selección de [[Coyhaique]]
+|resultado   = 0:6''' (0:1)
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 18 de septiembre de 2008, 11:00
+|estadio     = Estadio Regional
+|ciudad      = [[Coyhaique]]
+|asistencia  = 2.000 aprox.
+|refe        = John Jara Garrido
+|goleslocal  = 
+|golesvisita = [[José Soto Délano|José Soto]] {{gol|24}} <br> [[Pablo Darío López|P. López]] {{gol|66}} <br> [[José Contreras Cortés|Contreras Cortés]] {{gol|79}} <br> [[Joel Soto]] {{gol|84||85||88}}
+|reporte     = http://web.archive.org/web/20080921000401/http://www.anfp.cl/noticia.php?id_noticia=598
+|suceso      = 
+}}
+
+<small>
+* '''Nota''': los horarios corresponden a la hora de [[Chile]] ([[UTC|UTC-4]])
+</small>
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+
+* [[Temporada 2008 del fútbol chileno]]
+* [[Torneo Clausura 2008 (Chile)|Torneo Clausura 2008]]
+* [[Primera B de Chile 2008|Primera B 2008]]
+* [[Tercera División de Chile 2008|Tercera División 2008]]
+* [[Anexo:Segunda Fase de la Copa Chile 2008-09]]
+* [[CDF (canal de televisión)|CDF]]
+* [[Asociación Nacional de Fútbol Profesional|ANFP]]
+
+{{Control de autoridades}}
+[[Categoría:Detalle de resultados de la Copa Chile]]
+[[Categoría:Temporada 2008 de fútbol en Chile]]

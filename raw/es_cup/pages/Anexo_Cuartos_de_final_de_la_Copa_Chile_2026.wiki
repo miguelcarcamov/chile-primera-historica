@@ -1,0 +1,178 @@
+{{AP|Copa Chile 2026}}
+En este anexo se muestran los '''cuartos de final''' de la '''[[Copa Chile 2026]]'''. Participaron 8 equipos y se jugaron partidos de ida y vuelta, los 4 equipos clasificados avanzaron a las [[Anexo:Semifinales de la Copa Chile 2026|semifinales]]. En estos encuentros no regirá la [[regla del gol de visitante]] y en el caso de igualdad en el marcador global estos se hubiesen definido mediante los [[tiros desde el punto penal]].<ref>{{cita web|url=https://www.emol.com/noticias/Deportes/2026/09/25/1212483/colocolo-gedeon-diaz-audax-copachile.html|título=Colo Colo vence a Audax con un gol del joven Gedeón Díaz y se instala en los cuartos de final de la Copa Chile|obra=Emol|fechaacceso=2026-09-26|nombre=Felipe|apellido=Santibáñez|fecha=2026-09-25}}</ref><ref>{{cita web|url=https://www.latercera.com/el-deportivo/noticia/el-novel-gedeon-diaz-le-da-la-clasificacion-a-colo-colo-para-los-cuartos-de-final-de-la-copa-chile/|título=El novel Gedeón Díaz le da la clasificación a Colo Colo para los cuartos de final de la Copa Chile|obra=La Tercera|fechaacceso=2026-09-26|nombre=Carlos|apellido=Tapia|fecha=2026-09-25}}</ref><ref>{{cita web|url=https://www.espn.cl/futbol/chile/nota/_/id/17297695/cuando-juegan-colo-colo-vs-audax-italiano-por-la-vuelta-de-octavos-de-final-de-la-copa-chile|título=Colo-Colo superó a Audax Italiano y clasificó a cuartos de final de la Copa Chile|obra=ESPN Chile|fechaacceso=2026-09-26|fecha=2026-09-25}}</ref>
+
+== Clasificados ==
+: {{small|'''#.°:''' ranking actual de la [https://www.anfp.cl/wp-content/uploads/2025/01/Ranking-CopaChile-2025-VF.pdf Copa Chile]}}
+{| class="wikitable" style="background:#f9f9f9; white-space:nowrap; font-size:90%;"
+|- style="vertical-align:top;"
+!style="min-width:18em; background:#CCDDCC; color:#000000;"|Liga de Primera
+!style="min-width:18em; background:#CCDDCC; color:#000000;"|Liga de Ascenso
+|- style="vertical-align:top;"
+|
+* {{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]] {{small|(1)}}
+* {{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]] {{small|(2)}}
+* {{flagbdr|Giallo e Nero.svg}} [[Coquimbo Unido]] {{small|(12)}}
+* {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]] {{small|(13)}}
+* {{flagbdr|600px solid HEX-FF0000.svg}} [[Club de Deportes Unión La Calera|Unión La Calera]] {{small|(25)}}
+* {{flagbdr|Viola.svg}} [[Club Social y de Deportes Concepción|Deportes Concepción]] {{small|(33)}}
+|
+* {{flagbdr|600px bisection vertical White HEX-0033CC.svg}} [[Club de Deportes Antofagasta|Deportes Antofagasta]] {{small|(19)}}
+* {{flagbdr|Bianco e Verde2.svg}} [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] {{small|(20)}}
+|}
+
+== Partidos ==
+:{{small|''Los horarios corresponden al [[huso horario]] de [[Chile]] ([[UTC-04:00|UTC-4]]).''}}
+=== Coquimbo Unido vs. Unión La Calera ===
+{{Partido
+|fecha        = {{fecha|4|11|2026}}, 19:00{{refn|group="n."|name=COQCAL|El encuentro fue programado originalmente para el 20 de octubre a las 20:00 horas, pero fue suspendido por alerta climática y siendo reprogramado para el 4 de noviembre a las 19:00 horas.<ref name="COQCAL">{{cita web|url=https://redgol.cl/chile/a-horas-de-jugarse-temporal-obliga-a-suspender-el-union-la-calera-vs-coquimbo-de-hoy-en-copa-chile|título=A horas de jugarse: temporal obliga a suspender el Unión La Calera vs Coquimbo de hoy en Copa Chile|obra=Redgol|fechaacceso=2026-10-20|fecha=2026-10-20|nombre=Nelson|apellido=Martínez}}</ref>}}
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 0:2 {{sin negrita|(0:1)}}
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|27}} [[Elvis Hernández|Hernández]]<br>{{gol|53}} [[Alejandro Camargo|Camargo]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 1.000
+|refe         = José Cabero
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-coquimbo-unido-2026-10-20/
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|11|2026}}, 19:00{{refn|group="n."|name=COQCAL2|El encuentro fue programado originalmente para el 4 de noviembre a las 19:00 horas. Como el encuentro por la ida fue suspendido por alerta climática, este se modificó y ocupó la fecha de la vuelta, mientras que este se debió mover para el 24 de noviembre a las 19:00 horas.<ref name="COQCAL" />}}
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 1:1 {{sin negrita|(0:1)}}
+|global       = 3:1
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Facundo Pons|Pons]] {{gol|71|pen.}}
+|golesvisita  = {{gol|40}} [[Matías Campos López|Campos]]
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 3.163
+|refe         = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-uni%c3%b3n-la-calera-2026-11-04/
+}}
+
+=== Universidad de Chile vs. Deportes Antofagasta ===
+{{Partido
+|fecha        = {{fecha|7|10|2026}}, 19:00
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]]
+|resultado    = 2:0 {{sin negrita|(0:0)}}
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Bastián Tapia|Tapia]] {{gol|53}} <br> [[José Bandez|Bandez]] {{gol|57}}
+|golesvisita  = 
+|estadio      = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad       = [[Antofagasta]]
+|asistencia   = 10.000
+|refe         = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/deportes-antofagasta-universidad-de-chile-2026-10-07/
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|11|2026}}, 19:00{{refn|group="n."|name=UCHANT|El encuentro fue programado originalmente para el 21 de octubre a las 19:00 horas, pero fue suspendido por alerta climática y reprogramado para el 5 de noviembre a las 19:00 horas.<ref>{{cita web|url=https://redgol.cl/udechile/programan-el-partido-de-u-de-chile-vs-deportes-antofagasta-donde-se-juega|título=Programan el partido de U de Chile vs Deportes Antofagasta: ¿Dónde se juega?|obra=redgol|fechaacceso=2026-10-24|nombre=Cristian|apellido=Fajardo C.|fecha=2026-10-23}}</ref><ref>{{cita web|url=https://www.prensafutbol.cl/u-de-chile-nueva-fecha-antofagasta-copa-chile/|título=Universidad de Chile dio a conocer la nueva reprogramación ante Antofagasta por la Copa Chile|obra=Prensa Fútbol|fechaacceso=2026-10-24|fecha=2026-10-23|nombre=Diego|apellido=González}}</ref>}}
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 4:0 {{sin negrita|(1:0)}}
+|global       = 4:2
+|visita       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal   = [[Octavio Rivero|Rivero]] {{gol|45+2||57}}<br>[[Agustín Arce|Arce]] {{gol|77}}<br>[[Eduardo Vargas|Vargas]] {{gol|80}}
+|golesvisita  = 
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 8.592
+|refe         = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-deportes-antofagasta-2026-10-21/
+}}
+
+=== Colo-Colo vs. Deportes Puerto Montt ===
+{{Partido
+|fecha        = {{fecha|29|9|2026}}, 18:00
+|local        = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] [[Archivo:Bianco e Verde2.svg|18px]]
+|resultado    = 0:1 {{sin negrita|(0:0)}}
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = 
+|golesvisita  = {{gol|90+4}} [[Lautaro Pastrán|Pastrán]]
+|estadio      = [[Estadio Regional de Chinquihue|Chinquihue]]
+|ciudad       = [[Puerto Montt]]
+|asistencia   = 9.000
+|refe         = Franco Jiménez
+|reporte      = https://www.campeonatochileno.cl/match/deportes-puerto-montt-colo-colo-2026-09-29/
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|11|2026}}, 19:00{{refn|group="n."|name=COLPUE|El encuentro fue programado originalmente para el 6 de octubre a las 20:30 horas, pero fue suspendido al terminar el primer tiempo debido a las fuertes lluvias que dejaron el campo de juego en malas condiciones. El árbitro Francisco Soriano decidió no iniciar el segundo tiempo debido a la gran acumulación de agua que impedia el bote normal del balón. Los 45 minutos restantes fueron reprogramados para el 20 de octubre a las 18:00 horas, aunque debió ser cancelado nuevamente por alerta climática, llegando a ser reprogramado por última vez para el 2 de noviembre a las 19:00 horas.<ref>{{cita web|url=https://www.adnradio.cl/2026/10/19/oficial-partido-de-colo-colo-vs-puerto-montt-por-copa-chile-vuelve-a-ser-suspendido/|título=Oficial: partido de Colo Colo vs. Puerto Montt por Copa Chile vuelve a ser suspendido|obra=Radio ADN|fechaacceso=2026-10-20|nombre=Javier|apellido=Catalán|fecha=2026-10-19}}</ref>}}
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 3:0 {{sin negrita|(1:0)}}
+|global       = 4:0
+|visita       = [[Archivo:Bianco e Verde2.svg|18px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|goleslocal   = [[Javier Correa|Correa]] {{gol|11}}<br>[[Maximiliano Romero|Romero]] {{gol|63||89}}
+|golesvisita  = 
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 9.090
+|refe         = Francisco Soriano
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-deportes-puerto-montt-2026-10-06/
+}}
+
+=== O'Higgins vs. Deportes Concepción ===
+{{Partido
+|fecha        = {{fecha|30|9|2026}}, 20:00
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]] 
+|resultado    = 0:1 {{sin negrita|(0:0)}}
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = 
+|golesvisita  = {{gol|90+3}} [[Arnaldo Castillo|Castillo]]
+|estadio      = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Ester Roa]]
+|ciudad       = [[Concepción (Chile)|Concepción]]
+|asistencia   = 6.371
+|refe         = [[Cristián Garay]]
+|reporte      = https://www.campeonatochileno.cl/match/deportes-concepci%c3%b3n-ohiggins-2026-09-30/ 
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|10|2026}}, 15:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 2:0 {{sin negrita|(0:0)}}
+|global       = 3:0
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal   = [[Arnaldo Castillo|Castillo]] {{gol|76}}<br>[[Ignacio Schor|Schor]] {{gol|86}}
+|golesvisita  = 
+|penaltis1    = 
+|resultado penalti =
+|penaltis2    = 
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 6.416
+|refe         = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-deportes-concepci%c3%b3n-2026-10-04/
+}}
+
+== Véase también ==
+* [[Anexo:Temporada 2026 del fútbol chileno|Temporada 2026 - Chile]]
+* [[Liga de Primera 2026]]
+* [[Liga de Ascenso de Chile 2026|Liga de Ascenso 2026]]
+* [[Supercopa de Chile 2026|Supercopa 2026]]
+* [[Anexo:Fase Zonal de la Copa Chile 2026|Fase Zonal de la Copa Chile 2026]]
+* [[Anexo:Octavos de final de la Copa Chile 2026|Octavos de final de la Copa Chile 2026]]
+* [[Anexo:Semifinales de la Copa Chile 2026|Semifinales de la Copa Chile 2026]]
+* [[Anexo:Final de la Copa Chile 2026|Final de la Copa Chile 2026]]
+
+== Notas ==
+{{listaref|1|group="n."}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-zero-azucar/ Sitio oficial de la Copa Chile en anfp.cl].
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2026]]
+[[Categoría:Detalle de resultados de la Copa Chile]]

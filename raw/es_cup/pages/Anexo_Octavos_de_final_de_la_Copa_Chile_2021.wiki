@@ -1,0 +1,284 @@
+{{AP|Copa Chile 2021}}
+En este anexo se muestran los '''octavos de final''' de la '''[[Copa Chile 2021|Copa Chile Easy 2021]]'''.<ref>{{cita web|url=https://campeonatochileno.cl/noticias/43/1/copachile|título=COPA CHILE EASY|obra=Campeonato Chileno|fechaacceso=24 de junio de 2021|idioma=}}</ref> Participaron 16 equipos y se jugó partidos de ida y vuelta, los 8 equipos clasificados avanzaron a los [[Anexo:Cuartos de Final de la Copa Chile 2021|cuartos de final]]. En estos encuentros no rigió la [[regla del gol de visitante]] y en el caso de igualdad en el marcador global estos se definieron mediante los [[tiros desde el punto penal]].
+
+En el sorteo realizado el 15 de junio de 2021, se le asignó un número a cada equipo. Los equipos que obtuvieron, por sorteo, el número más alto en cada llave, cerraron la llave como local.<ref>{{cita web|url=https://campeonatochileno.cl/noticia/4985/asi-quedo-el-cuadro-de-la-etapa-final-de-la-copa-chile-easy|título=Sorteo Segunda Fase|obra=Campeonato Chileno|fechaacceso=15 de junio de 2021}}</ref>
+
+== Partidos ==
+*''Los horarios corresponden al [[huso horario]] de [[Chile]] ([[UTC-04:00|UTC-4]])''.
+=== Universidad de Chile vs. Fernández Vial ===
+{{Partido
+|fecha        = {{fecha|1|07|2021}}, 20:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]]
+|resultado    = 1:1 {{sin negrita|(1:1)}}
+|visita       = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|goleslocal   = [[Joaquín Larrivey|Larrivey]] {{gol|41}}
+|golesvisita  = {{gol|15}} [[:en:Bastián Solano|Solano]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 0
+|refe         = Francisco Gilabert
+|reporte      = https://campeonatochileno.cl/noticia/5058/la-u-se-enreda-ante-vial
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|07|2021}}, 15:00
+|local        = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|18px]]
+|resultado    = 1:1 {{sin negrita|(1:1)}}
+|global       = 2:2
+|visita       = [[Club Universidad de Chile|Universidad de Chile]] 
+|goleslocal   = [[Fabián Espinoza|Espinoza]] {{gol|16}}
+|golesvisita  = {{gol|21|pen.}} [[Joaquín Larrivey|Larrivey]]
+|estadio      = [[Estadio Municipal Ester Roa Rebolledo|Ester Roa]]  <!-- NO MODIFICAR -->
+|ciudad       = [[Concepción (Chile)|Concepción]]
+|asistencia   = 0
+|refe         = Rodrigo Carvajal<ref name=arbitro1>{{Cita web|url=https://campeonatochileno.cl/noticia/5059/conoce-los-arbitros-que-impartiran-justicia|título=Designación de árbitros para los octavos de final vuelta de la Copa Chile Easy}}</ref>
+|reporte      = https://campeonatochileno.cl/noticia/5075/fernandez-vial-se-instala-dentro-de-los-ocho-mejores
+|penaltis1    = [[Felipe Loyola|Loyola]] {{penfallo}} <br> [[Luciano Díaz|Díaz]] {{pengol}} <br> [[Kevin Harbottle|Harbottle]] {{pengol}} <br> [[Sergio Riffo|Riffo]] {{pengol}} <br> [[Jeremy Silva|Silva]] {{pengol}} <br> [[Carlos Sepúlveda|Sepúlveda]] {{pengol}}
+|resultado penalti = 5:4
+|penaltis2    = {{pengol}} [[Joaquín Larrivey|Larrivey]] <br> {{penfallo}} [[Mario Sandoval|Sandoval]] <br> {{pengol}} [[Ramón Arias|Arias]] <br> {{pengol}} [[Sebastián Galani|Galani]] <br> {{pengol}} [[Gonzalo Espinoza|Espinoza]] <br> {{penfallo}} [[Luis Casanova|Casanova]] 
+}}
+
+=== Coquimbo Unido vs. Rangers ===
+{{Partido
+|fecha        = {{fecha|30|06|2021}}, 18:00
+|local        = [[Club Social de Deportes Rangers|Rangers]]  [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px bisection vertical Black HEX-FFFF00.svg|18px]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|26|pen.}} [[Federico Hernán Pereyra|Pereyra]]
+|estadio      = [[Estadio Fiscal de Talca|Fiscal]]
+|ciudad       = [[Talca]]
+|asistencia   = 0
+|refe         = Benjamín Saravia
+|reporte      = https://campeonatochileno.cl/noticia/5053/coquimbo-sale-victorioso-desde-talca
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|07|2021}}, 12:30
+|local        = [[Coquimbo Unido]] [[Archivo:600px bisection vertical Black HEX-FFFF00.svg|18px]]
+|resultado    = 0:0
+|global       = 1:0
+|visita       = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|18px]] [[Club Social de Deportes Rangers|Rangers]] 
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]  <!-- NO MODIFICAR -->
+|ciudad       = [[Coquimbo]]
+|asistencia   = 0
+|refe         = César Deischler<ref name=arbitro1/>
+|reporte      = https://campeonatochileno.cl/noticia/5073/coquimbo-unido-se-instalo-en-cuartos-de-final
+}}
+
+=== Ñublense vs. O'Higgins ===
+{{Partido
+|fecha        = {{fecha|1|07|2021}}, 18:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|18px]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:Flag blue HEX-99CBFF.svg|18px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Nicolás Guerra (futbolista)|Guerra]] {{gol|80}}
+|golesvisita  = {{gol|33}} [[Facundo Ismael Castro|Castro]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 0
+|refe         = Fernando Véjar
+|reporte      = https://campeonatochileno.cl/noticia/5057/nublense-y-ohiggins-dejan-la-llave-abierta
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|7|2021}}, 17:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Flag blue HEX-99CBFF.svg|18px]]
+|resultado    = 2:2 {{sin negrita|(2:1)}}
+|global       = 3:3
+|visita       = [[Archivo:Flag red HEX-FF0000.svg|18px]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Marcelo Larrondo|Larrondo]] {{gol|37|pen.}} <br> [[Brian Torrealba|Torrealba]] {{gol|44}}
+|golesvisita  = {{gol|34|pen.}} [[Nicolás Vargas Romero|Vargas]] <br> {{gol|67}} [[Federico Mateos|Mateos]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 0
+|refe         = Juan Lara<ref name=arbitro1/>
+|reporte      = https://campeonatochileno.cl/noticia/5078/nublense-tambien-se-mete-en-cuartos-de-final
+|penaltis1    = [[Augusto Batalla|Batalla]] {{penfallo}} <br> [[Facundo Ismael Castro|Castro]] {{penfallo}} <br> [[Albert Acevedo|Acevedo]] {{pengol}} <br> [[Brian Torrealba|Torrealba]] {{pengol}} <br> [[Moisés González Torres|González]] {{penfallo}} 
+|resultado penalti = 2:3
+|penaltis2    = {{pengol}} [[Nicolás Vargas Romero|Vargas]] <br> {{pengol}} [[Federico Mateos|Mateos]] <br> {{penfallo}} [[Mathías Pinto|Pinto]] <br> {{pengol}} [[Nicolás Guerra (futbolista)|Guerra]] <br> {{penfallo}} [[Luis Valenzuela Toledo|Valenzuela]]
+}}
+
+=== Everton vs. Universidad Católica ===
+{{Partido
+|fecha        = {{fecha|30|06|2021}}, 20:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|18px]]
+|resultado    = 0:0''
+|visita       = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 0
+|refe         = José Cabero
+|reporte      = https://campeonatochileno.cl/noticia/5054/everton-y-la-uc-quedan-en-blanco
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|07|2021}}, 15:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado    = 0:2 {{sin negrita|(0:2)}}
+|global       = 0:2
+|visita       = [[Archivo:600px Blu con striscia Gialla.png|18px]] [[Everton de Viña del Mar|Everton]] 
+|goleslocal   = 
+|golesvisita  = {{gol|5}} [[Maximiliano Ceratto|Ceratto]] <br> {{gol|32}} [[Rodrigo Echeverría|Echeverría]]
+|estadio      = [[Estadio San Carlos de Apoquindo|San Carlos]]  <!-- NO MODIFICAR -->
+|ciudad       = [[Las Condes]]
+|asistencia   = 0
+|refe         = Eduardo Gamboa<ref name=arbitro1/>
+|reporte      = https://campeonatochileno.cl/noticia/5067/everton-se-quedo-con-el-boleto-a-cuartos-de-final
+}}
+
+=== Palestino vs. Deportes Concepción ===
+{{Partido
+|fecha        = {{fecha|30|06|2021}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|18px]]
+|resultado    = 4:0 {{sin negrita|(2:0)}}
+|visita       = [[Archivo:Viola.svg|20x20px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal   = [[Bruno Barticciotto|Barticciotto]] {{gol|31}} <br> [[Luis Antonio Jiménez|Jiménez]] {{gol|41}} <br> [[Juan Sánchez Sotelo|Sánchez Sotelo]] {{gol|61}} <br> [[:en:Nicolás Zedán|Zedán]] {{gol|90+3}} 
+|golesvisita  = 
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]] 
+|ciudad       = [[La Cisterna]]
+|asistencia   = 0
+|refe         = Angelo Hermosilla 
+|reporte      = https://campeonatochileno.cl/noticia/5052/palestino-goleo-y-se-ilusiona-con-la-clasificacion 
+}}
+----
+{{Partido
+|fecha        = {{fecha|3|07|2021}}, 15:00
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|20x20px]]
+|resultado    = 0:4 {{sin negrita|(0:2)}}
+|global       = 0:8
+|visita       = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|18px]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = 
+|golesvisita  = {{gol|18}} [[Juan Sánchez Sotelo|Sánchez Sotelo]] <br> {{gol|42}} [[Bruno Barticciotto|Barticciotto]] <br> {{gol|81}} [[Misael Dávila|Dávila]] <br> {{gol|90+1}} [[:en:Nicolás Zedán|Zedán]]
+|estadio      = [[Estadio Municipal de Concepción|Ester Roa]]  <!-- NO MODIFICAR -->
+|ciudad       = [[Concepción (Chile)|Concepción]]
+|asistencia   = 0
+|refe         = Manuel Vergara<ref name=arbitro1/>
+|reporte      = https://campeonatochileno.cl/noticia/5066/palestino-avanzo-con-una-nueva-goleada
+}}
+
+=== Colo-Colo vs. Deportes La Serena ===
+{{Partido
+|fecha        = {{fecha|1|07|2021}}, 15:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px]] 
+|resultado    = 1:3''' (1:1)
+|visita       = [[Archivo:Bianco e Nero.svg|18px]]  [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Matías Fernández|Fernández]] {{gol|17}}
+|golesvisita  = {{gol|4}} [[Iván Morales Bravo|Morales]] <br> {{gol|57}} [[Gabriel Costa Heredia|Costa]] <br> {{gol|59}} [[Pablo Solari|Solari]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 0
+|refe         = Eduardo Gamboa
+|reporte      = https://campeonatochileno.cl/noticia/5056/colo-colo-encuentra-el-norte
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|07|2021}}, 20:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|18px]]
+|resultado    = 4:0 {{sin negrita|(1:0)}}
+|global       = 7:1
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Iván Morales Bravo|Morales]] {{gol|30||55}} <br> [[Lucas Fasson|Fasson]] {{gol|66|a.g.}} <br> [[Gabriel Costa Heredia|Costa]] {{gol|90+3}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]  <!-- NO MODIFICAR -->
+|ciudad       = [[Macul]]
+|asistencia   = 0
+|refe         = Felipe González Alveal<ref name=arbitro1/>
+|reporte      = https://campeonatochileno.cl/noticia/5079/morales-lidero-la-clasificacion-de-colo-colo
+}}
+
+=== Deportes Temuco vs. Huachipato ===
+{{Partido
+|fecha        = {{fecha|1|07|2021}}, 15:00
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado    = 2:2''' (2:1)
+|visita       = [[Archivo:600px Nero e Azzurro (Strisce)2.png|18px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Reiner Castro|R. Castro]] {{gol|7}} <br> [[Facundo Alfredo Castro|F. Castro]] {{gol|36}}
+|golesvisita  = {{gol|45+1||90+5}} [[Benjamín Gazzolo|Gazzolo]]
+|estadio      = [[Estadio Germán Becker|Germán Becker]]
+|ciudad       = [[Temuco]]
+|asistencia   = 0
+|refe         = César Deischler
+|reporte      = https://campeonatochileno.cl/noticia/5055/gazzolo-guio-el-repunte-de-huachipato
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|07|2021}}, 15:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|18px]]
+|resultado    = 2:0 {{sin negrita|(1:0)}}
+|global       = 4:2
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal   = [[Claudio Torres|Torres]] {{gol|16}} <br> [[Maximiliano Rodríguez Vejar|Rodríguez]] {{gol|90+3}}
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 0
+|refe         = Christian Rojas<ref name=arbitro1/>
+|reporte      = https://campeonatochileno.cl/noticia/5081/huachipato-clasifica-haciendo-valer-su-localia
+}}
+
+=== Unión Española vs. Magallanes ===
+{{Partido
+|fecha        = {{fecha|9|7|2021}}, 12:00
+|local        = [[Deportes Magallanes|Magallanes]] [[Archivo:600px Celeste e Bianco (Strisce).png|18px]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:Rosso e Giallo.png|18px]] [[Unión Española]]
+|goleslocal   = 
+|golesvisita  = {{gol|67}} [[:en:Bastián Yañez|Yáñez]]
+|estadio      = [[Estadio Municipal de San Bernardo|Municipal]]
+|ciudad       = [[San Bernardo (Chile)|San Bernardo]]
+|asistencia   = 0
+|refe         = Rodrigo Carvajal<ref name=arbitro2>{{Cita web|url=https://campeonatochileno.cl/noticia/5092/revisa-los-arbitros-para-los-duelos-del-futbol-chileno|título=Designación de árbitros para los cuartos de final ida y vuelta de la Copa Chile Easy}}</ref>
+|reporte      = https://campeonatochileno.cl/noticia/5097/union-espanola-se-acerca-a-los-cuartos
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|7|2021}}, 15:00
+|local        = [[Unión Española]] [[Archivo:Rosso e Giallo.png|18px]]
+|resultado    = 1:0 {{sin negrita|(1:0)}}
+|global       = 2:0 
+|visita       = [[Archivo:600px Celeste e Bianco (Strisce).png|18px]] [[Deportes Magallanes|Magallanes]]
+|goleslocal   = [[Cristian Palacios|Palacios]] {{gol|8}}
+|golesvisita  = 
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 0
+|refe         = César Deischler<ref name=arbitro2/>
+|reporte      = https://campeonatochileno.cl/noticia/5119/union-espanola-se-suma-a-los-cuartos
+}}
+
+== Véase también ==
+* [[Temporada 2021 del fútbol chileno]]
+* [[Primera División de Chile 2021|Primera División 2021]]
+* [[Primera B de Chile 2021|Primera B 2021]]
+* [[Segunda División Profesional de Chile 2021|Segunda División Profesional 2021]]
+* [[Anexo:Primera Fase de la Copa Chile 2021|Primera Fase de la Copa Chile 2021]]
+* [[Anexo:Segunda Fase de la Copa Chile 2021|Segunda Fase de la Copa Chile 2021]]
+* [[Anexo:Cuartos de Final de la Copa Chile 2021|Cuartos de Final de la Copa Chile 2021]]
+* [[Anexo:Semifinales de la Copa Chile 2021|Semifinales de la Copa Chile 2021]]
+* [[Anexo:Final de la Copa Chile 2021|Final de la Copa Chile 2021]]
+* [[Supercopa de Chile 2021]]
+* [[TNT Sports (Chile)|TNT Sports Chile]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+== Notas ==
+{{Listaref|group="n."}}
+
+== Referencias ==
+{{listaref|2}}
+
+{{sucesión
+|predecesor = [[Anexo:Octavos de Final de la Copa Chile 2019|Detalle de resultados 2019]]<br /> 2019
+|título = Octavos de Final Copa Chile<br />Detalle de resultados 2021
+|período = junio de 2021- agosto de 2021
+|sucesor = [[Anexo:Octavos de Final de la Copa Chile 2022|Detalle de resultados 2022]]<br /> 2022
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2021]]
+[[Categoría:Detalle de resultados de la Copa Chile]]
+[[Categoría:Temporada 2021 de fútbol en Chile]]

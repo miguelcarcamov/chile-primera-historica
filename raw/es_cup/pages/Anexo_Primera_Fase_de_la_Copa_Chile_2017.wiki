@@ -1,0 +1,495 @@
+{{AP|Copa Chile 2017}}
+En la '''Primera fase de la [[Copa Chile 2017]]''', participaron los 16 equipos de la [[Primera B de Chile|Primera División B]] que se enfrentaron a los 16 clubes de [[Primera División de Chile|Primera División]].<ref>{{cita web|url=http://www.cdf.cl/cdf/site/edic/base/port/estadistica.html?competition=639&season=2017&fecha=1|título=COPA CHILE MTS 2017 - FASE GRUPAL, FECHA 1|editorial=[[Canal del Fútbol|CDF]]|fechaacceso=22 de julio de 2017}}</ref><ref>{{cita web|url=http://www.cdf.cl/cdf/site/edic/base/port/estadistica.html?competition=639&season=2017&fecha=2|título=COPA CHILE MTS 2017 - FASE GRUPAL, FECHA 2|editorial=[[Canal del Fútbol|CDF]]|fechaacceso=22 de julio de 2017}}</ref> Se jugaron partidos de ida y vuelta, y los 16 clasificados avanzaron a la ronda de los octavos de final. En estos encuentros no rigió la [[regla del gol de visitante]]; en caso de igualdad en el marcador global, se definiría mediante [[tiros desde el punto penal]].
+
+== Partidos ==
+
+=== Rangers - Universidad Católica ===
+{{Partidos
+|local = [[File:600px_Rosso_e_Nero_(Strisce_Orizzontali).png|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|resultado = 0:1''' (0:1)
+|visita = [[File:600px_Bianco_Con_Striscia_Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|refe = [[Piero Maza]]
+|fecha = 9 de julio de 2017, 12:00
+|estadio = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad = [[Talca]]
+|asistencia = 4.556
+|goleslocal = 
+|golesvisita = [[Germán Lanaro|Lanaro]] {{gol|4}}
+|reporte = http://www.anfp.cl/noticia/28788/universidad-catolica-supero-con-lo-justo-a-rangers-en-el-inicio-de-la-copa-chile-mts
+}}
+{{Partidos
+|local = [[File:600px_Bianco_Con_Striscia_Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|resultado = 3:1''' (2:1)
+|visita = [[File:600px_Rosso_e_Nero_(Strisce_Orizzontali).png|20px]] [[Club Social de Deportes Rangers|Rangers]] 
+|refe = César Deischler
+|fecha = 9 de agosto de 2017, 20:00{{refn|group=nota|name=nieve|Partidos que inicialmente se disputarían el día de 15 de julio, pero que por las dificultades que ocasionó la insólita caída de nieve dicho día en [[Santiago de Chile|Santiago]] y [[Rancagua]] fueron suspendidos y reprogramados.<ref>{{citaweb|url=http://www.t13.cl/noticia/deportes13/futbol-nacional/digan-verdad-web/nevazon-obliga-suspender-partidos-ohiggins-uc-colo-colo-y-magallanes-copa-chile|título=Nevazón suspende duelos de O’Higgins, la UC, Colo Colo y Magallanes en Copa Chile|autor=T13.cl|fechaacceso=28 de julio de 2017}}</ref>}}
+|estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[Las Condes]])
+|asistencia = 4.083
+|goleslocal = [[Carlos Espinosa|Espinosa]] {{gol|36}}<br />[[Diego Buonanotte|Buonanotte]] {{gol|39}}<br />[[Carlos Espinosa|Espinosa]]{{gol|51}}
+|golesvisita = [[Diego García Medina|García]] {{gol|26}}
+|reporte = http://www.anfp.cl/noticia/29005/la-uc-vuelve-a-vencer-a-rangers-y-accede-a-octavos-de-final
+}}
+* ''Universidad Católica ganó 4-1 en el marcador global''
+
+=== Deportes La Serena - Colo Colo ===
+{{Partidos
+|local = [[File:Flag maroon HEX-7B1C20.svg|20px]] [[Deportes La Serena]] 
+|resultado = 4:1''' (1:0)
+|visita = [[File:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]] 
+|refe = [[Jorge Osorio]]
+|fecha = 9 de julio de 2017, 15:30
+|estadio = [[Estadio La Portada|La Portada]]
+|ciudad = [[La Serena (Chile)|La Serena]]
+|asistencia = 9.174
+|goleslocal = [[John Jairo Mosquera|Mosquera]] {{gol|21}} {{gol|90+2}}<br/>[[Jonathan Suazo|Suazo]] {{gol|57}}<br/>[[Albano Becica|Becica]] {{gol|88|pen.}}
+|golesvisita = [[Esteban Paredes|Paredes]] {{gol|83}}
+|reporte = http://www.anfp.cl/noticia/28789/deportes-la-serena-goleo-a-colo-colo-y-dio-la-sorpresa-en-la-copa-chile-mts
+}}
+{{Partidos
+|local = [[File:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]  
+|resultado = 4:0''' (1:0)
+|visita = [[File:Flag maroon HEX-7B1C20.svg|20px]] [[Deportes La Serena]] 
+|refe = [[Patricio Polic]]
+|fecha = 2 de agosto de 2017, 20:00{{refn|group=nota|name=nieve}}
+|estadio = [[Estadio Monumental (Chile)|Monumental David Arellano]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[Macul]])
+|asistencia = 15.274
+|goleslocal = [[Gabriel Suazo|Suazo]] {{gol|45+2}}<br />[[Esteban Paredes|Paredes]] {{gol|50}} {{gol|80}}<br />[[Jaime Valdés|Valdés]] {{gol|70}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/noticia/28943/colo-colo-dio-vuelta-la-llave-ante-deportes-la-serena-y-avanza-a-octavos-de-final
+}}
+* ''Colo-Colo ganó 5-4 en el marcador global''
+
+=== Deportes Valdivia - Huachipato ===
+{{Partidos
+|local = [[File:600px Bianco e Rosso.png|20px]] [[Club Deportivo Deportes Valdivia|Deportes Valdivia]]
+|resultado = 1:2''' (1:2)
+|visita = [[File:Azul y Negro (a rayas).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|refe = Cristián Andaur
+|fecha = 9 de julio de 2017, 15:30
+|estadio = [[Estadio Parque Municipal|Parque Municipal]]
+|ciudad = [[Valdivia]]
+|asistencia = 1.557
+|goleslocal = [[Danilo Catalán Córdova|Catalán]] {{gol|11}} 
+|golesvisita = [[Joaquín Jaime Verdugo Salazar|Verdugo]] {{gol|18}}<br/>[[José Bizama|Bizama]] {{gol|39}}
+|reporte = http://www.anfp.cl/noticia/28790/huachipato-remo-desde-atras-para-vencer-a-deportes-valdivia-por-la-copa-chile-mts
+}}
+{{Partidos
+|local = [[File:Azul y Negro (a rayas).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|resultado = 4:0''' (2:0)
+|visita = [[File:600px Bianco e Rosso.png|20px]] [[Club Deportivo Deportes Valdivia|Deportes Valdivia]] 
+|refe = Rafael Troncoso
+|fecha = 22 de julio de 2017, 15:00
+|estadio = [[Estadio Huachipato-CAP Acero|Huachipato-CAP Acero]]
+|ciudad = [[Talcahuano]]
+|asistencia = 851
+|goleslocal = [[César Valenzuela|Valenzuela]] {{gol|18}}<br >[[Javier Parraguez|Parraguez]] {{gol|33}}<br />[[Yeferson Soteldo|Soteldo]] {{gol|82}}<br />[[Jorge Miguel Ortega|Ortega]] {{gol|85}}
+|golesvisita = 
+|reporte = http://anfp.cl/noticia/28861/huachipato-goleo-a-deportes-valdivia-y-avanza-a-la-siguiente-fase
+}}
+* ''Huachipato ganó 6-1 en el marcador global''
+
+=== Barnechea - Audax Italiano ===
+{{Partidos
+|local = [[File:600px Blu Giallo e Blu (Strisce Orizzontali) 2.png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|resultado = 1:2''' (1:0)
+|visita = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|refe = Felipe Jara
+|fecha = 14 de julio de 2017, 19:00
+|estadio = [[Estadio Municipal de Lo Barnechea|Municipal]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[Lo Barnechea]])
+|asistencia = 810
+|goleslocal = [[Allan Luttecke|Luttecke]] {{gol|14}}
+|golesvisita = [[Sergio Santos Gomes|Santos]] {{gol|54}} <br/>[[Bryan Carrasco|Carrasco]] {{gol|79|pen.}}
+|reporte = http://www.anfp.cl/noticia/28818/audax-italiano-da-el-primer-golpe-y-vence-con-lo-justo-a-barnechea
+}}
+{{Partidos
+|local = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|resultado = 4:1''' (2:0)
+|visita = [[File:600px Blu Giallo e Blu (Strisce Orizzontali) 2.png|20px]] [[Athletic Club Barnechea|Barnechea]] 
+|refe = Claudio Aranda
+|fecha = 22 de julio de 2017, 20:00
+|estadio = [[Estadio Municipal de La Florida|Municipal]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[La Florida (Chile)|La Florida]])
+|asistencia = 925
+|goleslocal = [[Bryan Carrasco|Carrasco]] {{gol|23}} <br> [[Juan Leiva|Leiva]] {{gol|45}}, {{gol|77}}, {{gol|90+4}} 
+|golesvisita = [[Robinson Manuel Rivera Zúñiga|Rivera]] {{gol|69}}
+|reporte = http://anfp.cl/noticia/28869/audax-italiano-aseguro-la-llave-frente-a-barnechea-y-es-rival-de-la-u
+}}
+* ''Audax Italiano ganó 6-2 en el marcador global''
+
+=== Cobresal - Santiago Wanderers ===
+{{Partidos
+|local = [[File:600px_Bianco_Arancio_e_Bianco.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|resultado = 2:0''' (1:0)
+|visita = [[File:600px bisection vertical striped HEX-0B6238 White.svg|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|refe = Christian Rojas
+|fecha = 15 de julio de 2017, 15:30
+|estadio = [[Estadio El Cobre|El Cobre]]
+|ciudad = [[El Salvador (Chile)|El Salvador]]
+|asistencia = 438
+|goleslocal = [[Ever Cantero|Cantero]] {{gol|5}}<br/>[[Jorge Romo (futbolista chileno)|Romo]] {{gol|90+2}} 
+|golesvisita =
+|reporte = http://www.anfp.cl/noticia/28821/cobresal-impuso-su-localia-y-saca-ventaja-sobre-santiago-wanderers
+}}
+{{Partidos
+|local = [[File:600px bisection vertical striped HEX-0B6238 White.svg|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado = 3:0''' (1:0)
+|visita = [[File:600px_Bianco_Arancio_e_Bianco.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|refe = [[Eduardo Gamboa]]
+|fecha = 21 de julio de 2017, 19:30
+|estadio = [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]
+|ciudad = [[Valparaíso]]
+|asistencia = 5.445
+|goleslocal = [[Francisco Piña|Piña]] {{gol|22}}<br/>[[Bernardo Cerezo|Cerezo]] {{gol|83}}<br/>[[Enzo Gutiérrez|Gutiérrez]] {{gol|90+2}}
+|golesvisita =
+|reporte = http://www.anfp.cl/noticia/28858/santiago-wanderers-logro-agonica-clasificacion-superando-a-cobresal
+}}
+* ''Santiago Wanderers ganó 3-2 en el marcador global''
+
+=== Deportes Puerto Montt - Deportes Temuco ===
+{{Partidos
+|local = [[File:Bianco e Verde2.svg|20px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|resultado = 0:0
+|visita = [[File:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|refe = [[Piero Maza]] 
+|fecha = 15 de julio de 2017, 18:00
+|estadio = [[Estadio Regional de Chinquihue|Chinquihue]]
+|ciudad = [[Puerto Montt]]
+|asistencia = 5.187
+|goleslocal = 
+|golesvisita =
+|reporte = http://anfp.cl/noticia/28822/deportes-puerto-montt-y-deportes-temuco-dejan-la-llave-abierta-tras-igualar-sin-goles
+}}
+{{Partidos
+|local = [[File:Bianco e Verde (Strisce Orizzontali).png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|resultado = 2:0''' (1:0)
+|visita = [[File:Bianco e Verde2.svg|20px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|refe = César Deischler
+|fecha = 22 de julio de 2017, 15:00
+|estadio = [[Estadio Germán Becker|Germán Becker]]
+|ciudad = [[Temuco]]
+|asistencia = 4.438
+|goleslocal = [[Matías Donoso|Donoso]] {{gol|34}} <br> [[Rubén Farfán|Farfán]] {{gol|85}}
+|golesvisita =
+|reporte = http://anfp.cl/noticia/28862/deportes-temuco-aseguro-su-clasificacion-al-derrotar-a-deportes-puerto-montt
+}}
+* ''Deportes Temuco ganó 2-0 en el marcador global''
+
+=== Unión La Calera - Palestino ===
+{{Partidos
+|local = [[File:Rosso_e_Blu3.png|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|resultado = 1:1''' (1:0)
+|visita = [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|refe = Felipe González
+|fecha = 15 de julio de 2017, 20:45
+|estadio = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad = [[Quillota]]
+|asistencia = 531
+|goleslocal = [[Rafael Viotti|Viotti]] {{gol|6|pen.}}
+|golesvisita = [[Yerko Rojas|Rojas]] {{gol|46}}
+|reporte = http://www.anfp.cl/noticia/28823/union-la-calera-y-palestino-dejan-la-llave-igualada-en-quillota
+}}
+{{Partidos
+|local = [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|resultado = 2:1''' (1:1)
+|visita = [[File:Rosso_e_Blu3.png|20px]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|refe = [[Roberto Tobar]]
+|fecha = 23 de julio de 2017, 15:30
+|estadio = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[La Cisterna (Chile)|La Cisterna]])
+|asistencia = 
+|goleslocal = [[Roberto Gutiérrez|Gutiérrez]] {{gol|20}}<br />[[Fabián Carmona|Carmona]] {{gol|87}}
+|golesvisita = [[Gonzalo Abán|Abán]] {{gol|5}}
+|reporte = http://anfp.cl/noticia/28872/palestino-vencio-en-la-agonia-a-union-la-calera-y-avanzo-hasta-la-siguiente-ronda
+}}
+* ''Palestino ganó 3-2 en el marcador global''
+
+=== Coquimbo Unido - Everton ===
+{{Partidos
+|local = [[File:Sports flag icons - Gold black bars.svg|20px]] [[Coquimbo Unido]]
+|resultado = 3:2''' (2:2)
+|visita = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|refe = Julio Bascuñan
+|fecha = 16 de julio de 2017, 12:00
+|estadio = [[Estadio Bicentenario Francisco Sánchez Rumoroso|F. Sánchez Rumoroso]]
+|ciudad = [[Coquimbo]]
+|asistencia = 2.046
+|goleslocal = [[Leandro Reymúndez|Reymúndez]] {{gol|9}}<br/>[[Iván Ledezma|Ledezma]] {{gol|23|pen.}} {{gol|75|pen.}}
+|golesvisita = [[Raúl Becerra (futbolista)|Becerra]] {{gol|10}}<br/>[[Juan Cuevas|Cuevas]] {{gol|32}}
+|reporte = http://www.anfp.cl/noticia/28824/coquimbo-unido-da-el-primer-golpe-y-derrota-a-everton-en-el-puerto
+}}
+{{Partidos
+|local = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|resultado = 1:1''' (1:1)
+|visita = [[File:Sports flag icons - Gold black bars.svg|20px]] [[Coquimbo Unido]]
+|refe = Francisco Gilabert
+|fecha = 22 de julio de 2017, 12:00
+|estadio = [[Estadio Sausalito|Sausalito]]
+|ciudad = [[Viña del Mar]]
+|asistencia = 3.050
+|goleslocal = [[Lucas Mugni|Mugni]] {{gol|40}}
+|golesvisita = [[Iván Ledezma|Ledezma]] {{gol|32}}
+|reporte = http://www.anfp.cl/noticia/28860/coquimbo-unido-empato-con-everton-en-vina-del-mar-y-asegura-su-paso-a-los-octavos-de-final
+}}
+* ''Coquimbo Unido ganó 4-3 en el marcador global''
+
+=== Ñublense - Universidad de Chile ===
+{{Partidos
+|local       = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 0:2''' (0:1)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|refe        = Héctor Jona
+|fecha       = 16 de julio de 2017, 15:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún Arenas]]
+|ciudad      = [[Chillán]]
+|asistencia  = 7.758
+|goleslocal  = 
+|golesvisita = [[Francisco Arancibia Silva|Arancibia]] {{gol|35}} <br/>[[Fabián Monzón|Monzón]] {{gol|79}}
+|reporte     = http://www.anfp.cl/noticia/28827/universidad-de-chile-se-impone-a-nublense-en-chillan-y-toma-ventaja-en-su-llave
+}}
+{{Partidos
+|local       = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|refe        = [[Piero Maza]] 
+|fecha       = 22 de julio de 2017, 18:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|asistencia  = 31.879
+|goleslocal  = [[Yerko Leiva Lazo|Leiva]] {{gol|4}}<br />[[Leandro Benegas|Benegas]] {{gol|74}}
+|golesvisita =
+|reporte     = http://anfp.cl/noticia/28866/universidad-de-chile-avanzo-a-octavos-de-final-tras-superar-a-nublense
+}}
+* ''Universidad de Chile ganó 4-0 en el marcador global''
+
+=== Iberia - Universidad de Concepción ===
+{{Partidos
+|local = [[File:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Deportes Iberia|Iberia]]
+|resultado = 2:0''' (0:0)
+|visita = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|refe = [[Patricio Polic]]
+|fecha = 16 de julio de 2017, 15:30
+|estadio = [[Estadio Municipal de Los Ángeles|Municipal]]
+|ciudad = [[Los Ángeles (Chile)|Los Ángeles]]
+|asistencia = 829
+|goleslocal = [[Giovanni Asken Riquelme|Asken]] {{gol|56}}<br>[[Diego González Fuentes|González]] {{gol|88}}
+|golesvisita =
+|reporte = http://www.anfp.cl/noticia/28826/deportes-iberia-se-hizo-fuerte-de-local-venciendo-a-universidad-de-concepcion
+}}
+{{Partidos
+|local = [[Archivo:600px Giallo e Blu.svg|20px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|resultado = 0:2''' (0:1)
+|visita = [[File:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Deportes Iberia|Iberia]]
+|refe = Christian Rojas 
+|fecha = 22 de julio de 2017, 18:30
+|estadio = [[Estadio Municipal de Concepción|Ester Roa Rebolledo]]
+|ciudad = [[Concepción (Chile)|Concepción]]
+|asistencia = 1.057
+|goleslocal = 
+|golesvisita = [[Braulio Baeza|Baeza]] {{gol|30}} <br> [[Alejandro Camargo|Camargo]] {{gol|69|a.g.}}
+|reporte = http://anfp.cl/noticia/28868/deportes-iberia-repitio-la-dosis-superando-a-universidad-de-concepcion
+}}
+* ''Iberia ganó 4-0 en el marcador global''
+
+=== San Marcos de Arica - Deportes Iquique ===
+{{Partidos
+|local = [[Archivo:600px diagonal divided right HEX-00559E White.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado = 2:0''' (1:0)
+|visita = [[File:Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|refe = [[Eduardo Gamboa]]
+|fecha = 16 de julio de 2017, 16:00
+|estadio = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad = [[Arica]]
+|asistencia = 2.256
+|goleslocal = [[Leonardo Olivera Troncoso|Olivera]] {{gol|30}}<br>[[Sebastián Emanuel González|González]] {{gol|53}}
+|golesvisita =
+|reporte = http://www.anfp.cl/noticia/28828/san-marcos-toma-la-delantera-tras-vencer-a-deportes-iquique-en-el-clasico-nortino
+}}
+{{Partidos
+|local = [[File:Azzurro e Nero.svg|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado = 1:0''' (0:0)
+|visita = [[Archivo:600px diagonal divided right HEX-00559E White.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|refe = [[Patricio Polic]]
+|fecha = 23 de julio de 2017, 12:00
+|estadio = [[Estadio Municipal de Cavancha|Cavancha]]
+|ciudad = [[Iquique]]
+|asistencia = 1.985
+|goleslocal = [[Hans Salinas|Salinas]] {{gol|47}}
+|golesvisita =
+|reporte = http://anfp.cl/noticia/28871/pese-a-caer-ante-deportes-iquique-por-la-cuenta-minima-san-marcos-se-instala-la-siguiente-fase
+}}
+* ''San Marcos de Arica ganó 2-1 en el marcador global''
+
+=== Cobreloa - Deportes Antofagasta ===
+{{Partidos
+|local = [[File:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado =  0:1''' (0:0)
+|visita = [[File:600px Azzurro e Bianco (Strisce).png|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|refe = Francisco Gilabert
+|fecha = 16 de julio de 2017, 16:00
+|estadio = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad = [[Calama]]
+|asistencia = 3.495
+|goleslocal =
+|golesvisita = [[Mario Briceño|Briceño]] {{gol|52}}
+|reporte = http://www.anfp.cl/noticia/28830/deportes-antofagasta-logra-ajustado-triunfo-ante-cobreloa-en-calama
+}}
+{{Partidos
+|local = [[File:600px Azzurro e Bianco (Strisce).png|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado = 1:1''' (1:1)
+|visita = [[File:600px Arancio.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|refe = Felipe González
+|fecha = 23 de julio de 2017, 16:00
+|estadio = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad = [[Antofagasta]]
+|asistencia = 3.000
+|goleslocal = [[Flavio Ciampichetti|Ciampichetti]] {{gol|37}}
+|golesvisita = [[Lucas Simón|L. Simón]] {{gol|40}}
+|reporte = http://anfp.cl/noticia/28874/deportes-antofagasta-iguala-con-cobreloa-y-avanza-en-copa-chile
+}}
+* ''Deportes Antofagasta ganó 2-1 en el marcador global''
+
+=== Deportes Copiapó - San Luis ===
+{{Partidos
+|local = [[File:Blanco y Rojo.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|resultado = 2:1''' (1:1)
+|visita = [[File:Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|refe = Omar Oporto
+|fecha = 16 de julio de 2017, 16:00
+|estadio = [[Estadio Municipal Nelson Rojas|Nelson Rojas]]
+|ciudad = [[Vallenar]]
+|asistencia = 430
+|goleslocal = [[Nicolás Millán|Millán]] {{gol|26}}<br>[[Juan Manuel Gómez|Gómez]] {{gol|84}}
+|golesvisita = [[Mauro Andrés Caballero|Caballero]] {{gol|23}}
+|reporte = http://www.anfp.cl/noticia/28829/deportes-copiapo-logro-agonico-triunfo-ante-san-luis-en-vallenar
+}}
+{{Partidos
+|local = [[File:Giallo e Nero.png|20px]] [[San Luis de Quillota|San Luis]]
+|resultado = 2:0''' (1:0)
+|visita = [[File:Blanco y Rojo.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|refe = Ángelo Hermosilla  
+|fecha = 22 de julio de 2017, 17:00
+|estadio = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad = [[Quillota]]
+|asistencia = 1.740
+|goleslocal = [[Felipe Saavedra|Saavedra]] {{gol|29}} <br> [[Álvaro Césped|Césped]] {{gol|90+2|pen.}}
+|golesvisita =
+|reporte = http://anfp.cl/noticia/28864/san-luis-logra-un-agonico-triunfo-ante-deportes-copiapo-y-clasifica-a-octavos-de-final
+}}
+* ''San Luis ganó 3-2 en el marcador global''
+
+=== Unión San Felipe - Unión Española ===
+{{Partidos
+|local = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|resultado = 1:2''' (1:2)
+|visita = [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|refe = Rafael Troncoso
+|fecha = 16 de julio de 2017, 18:00
+|estadio = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad = [[Quillota]]
+|asistencia = 
+|goleslocal = [[Miguel Orellana|Orellana]] {{gol|22|pen.}}
+|golesvisita = [[César Pinares|Pinares]] {{gol|4}}<br>[[Carlos Muñoz Rojas|Muñoz]] {{gol|18}}
+|reporte = http://www.anfp.cl/noticia/28831/union-espanola-vence-a-union-san-felipe-y-tiene-la-primera-opcion-de-avanzar
+}}
+{{Partidos
+|local = [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|resultado = 0:1''' (0:0)
+|visita = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|refe = Cristián Andaur
+|resultado penalti = 4:5
+|penaltis1 = [[César Pinares|Pinares]] {{pengol}}<br />[[Carlos Muñoz Rojas|Muñoz]] {{pengol}}<br />[[Mario Larenas|Larenas]] {{pengol}}<br />[[Nicolás Mancilla|Mancilla]] {{penfallo}}<br />[[Sebastián Jaime|S. Jaime]] {{pengol}}
+|penaltis2 = {{pengol}} [[Juan Méndez (futbolista)|Méndez]]<br />{{pengol}} [[Ricardo Alfonso Gonzalez|González]]<br />{{pengol}} [[Emmanuel Pío|Pío]]<br />{{pengol}} [[Félix Cortés|Cortés]]<br />{{pengol}} [[Miguel Orellana|Orellana]]
+|fecha = 22 de julio de 2017, 15:00
+|estadio = [[Estadio Santa Laura|Santa Laura]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[Independencia (Chile)|Independencia]])
+|asistencia = 1.801
+|goleslocal = 
+|golesvisita = [[Emmanuel Pío|Pío]] {{gol|70}}
+|reporte = http://anfp.cl/noticia/28863/union-san-felipe-sorprendio-a-union-espanola-en-independencia-y-se-instala-en-octavos-de-final
+}}
+* ''Unión San Felipe empató 2-2 en el marcador global pero ganó después de disputar una [[Tiros desde el punto penal|tanda de penaltis]]''
+
+=== Magallanes - Curicó Unido ===
+{{Partidos
+|local = [[File:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|resultado = 1:1''' (0:1)
+|visita = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|refe = Benjamín Saravia
+|fecha = 18 de julio de 2017, 15:00{{refn|group=nota|name=nieve}}
+|estadio = [[Estadio Municipal de San Bernardo|Municipal]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[San Bernardo (Chile)|San Bernardo]])
+|asistencia = 740
+|goleslocal = [[Álvaro López Ojeda|López]] {{gol|59}}
+|golesvisita = [[Gabriel Vargas (futbolista)|Vargas]] {{gol|31}}
+|reporte = http://www.anfp.cl/noticia/28840/magallanes-y-curico-unido-llegan-igualados-de-cara-a-la-revancha
+}}
+{{Partidos
+|local = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|resultado = 1:0''' (0:0)
+|visita = [[File:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|refe = Fabián Aracena
+|fecha = 22 de julio de 2017, 18:00
+|estadio = [[Estadio La Granja|La Granja]]
+|ciudad = [[Curicó]]
+|asistencia = 2.263
+|goleslocal = [[Nelson Rebolledo|Rebolledo]] {{gol|89|pen.}}
+|golesvisita =
+|reporte = http://anfp.cl/noticia/28867/curico-unido-se-hace-fuerte-en-casa-frente-a-magallanes-y-avanza-la-siguiente-fase
+}}
+* ''Curicó Unido ganó 2-1 en el marcador global''
+
+=== O'Higgins - Santiago Morning ===
+{{Partidos
+|local       = [[File:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Archivo:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|refe        = [[Jorge Osorio]]
+|fecha       = 22 de julio de 2017, 16:00{{refn|group=nota|name=nieve}}
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|asistencia  = 3.214
+|goleslocal  = [[Pablo Calandria|Calandria]] {{gol|56}}
+|golesvisita = [[Diego Cerón|Cerón]] {{gol|18}}, {{gol|80}} <br> [[Jorge Paul Gática Loyola|Gatica]] {{gol|90}}
+|reporte     = http://anfp.cl/noticia/28865/santiago-morning-dio-el-primer-golpe-ante-ohiggins-en-rancagua
+}}
+{{Partidos
+|local = [[Archivo:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|resultado = 0:3''' (0:3)
+|visita = [[File:Azzurro.png|20px]] [[Club Deportivo O'Higgins|O'Higgins]] 
+|refe = [[Eduardo Gamboa]]
+|fecha = 2 de agosto de 2017, 15:30
+|estadio = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[La Pintana|La Pintana]])
+|asistencia = 552
+|goleslocal = 
+|golesvisita = [[Martín Rolle|Rolle]] {{gol|14}}<br>[[Fabricio Fontanini|Fontanini]] {{gol|38}}<br>[[Pablo Calandria|Calandria]] {{gol|41}}
+|reporte = http://www.anfp.cl/noticia/28940/ohiggins-remonto-la-serie-ante-santiago-morning-y-avanzo-en-copa-chile
+}}
+* ''O'Higgins ganó 4-3 en el marcador global''
+
+== Véase también ==
+
+* [[Temporada 2017 del fútbol chileno]]
+* [[Torneo de Transición 2017 (Chile)|Torneo Transición 2017]]
+* [[Torneo de Transición Primera B de Chile 2017|Primera División B 2017]]
+* [[Torneo de Transición Segunda División Profesional de Chile 2017|Segunda División Profesional 2017]]
+* [[Copa Chile 2017]]
+* [[Anexo:Octavos de Final de la Copa Chile 2017]]
+* [[Anexo:Cuartos de Final de la Copa Chile 2017]]
+* [[Anexo:Semifinales de la Copa Chile 2017]]
+* [[Anexo:Final de la Copa Chile 2017]]
+* [[Supercopa de Chile 2017]]
+* [[Canal del Fútbol|CDF]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+== Notas ==
+{{Listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2017]]

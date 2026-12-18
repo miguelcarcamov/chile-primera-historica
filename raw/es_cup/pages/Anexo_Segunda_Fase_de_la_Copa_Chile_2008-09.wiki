@@ -1,0 +1,283 @@
+En la '''Segunda fase de la [[Copa Chile 2008-09]]''', participarán los 12 ganadores de la primera fase, el mejor perdedor de esa fase, y los 19 equipos de [[Primera División de Chile|Primera División]] ([[Deportes Concepción]] fue excluido de esta versión de Copa Chile por problemas económicos). Hay que aclarar que el sorteo de Mejor Perdedor se disputó entre Municipal Iquique y Unión San Felipe, luego que ambos equipos fueran eliminados por penales después de empatar a 1 gol en calidad de visitante, según consta en las bases del torneo.<ref name="BasesCCh2008">{{cita web| editor = ANFP|urlarchivo= https://web.archive.org/web/20081010012027/http://www.anfp.cl/descargas/6.pdf|título= Bases de Campeonato Copa Chile 2008/Verano 2009|formato = PDF|páginas = 4-5|url = http://www.anfp.cl/descargas/6.pdf | fechaarchivo = 10 de octubre de 2008 | fechaacceso = 8 de septiembre de 2022 }}</ref> El sorteo favoreció finalmente a Unión San Felipe. El sorteo de las parejas de primera división y los ganadores más el mejor perdedor de la primera fase fue sorteado el día viernes 19 de septiembre, a las 12:00, en la ANFP.<ref>{{Cita web|url=https://m.alairelibre.cl/noticias/deportes/futbol/copa-chile/colo-colo-y-la-u-jugaran-con-rivales-de-primera-b-en-copa-chile/2008-09-19/135133.html|título= Colo Colo y la U jugarán con rivales de Primera B en Copa Chile|fecha= 19 de septiembre de 2008}}</ref>
+
+Todos los partidos serán a partido único, siendo local el equipo proveniente de la primera fase, los restantes 7 equipos de Primera A, más el mejor perdedor de la primera fase, formarán cuatro parejas, siendo la ANFP quien determine la localía. En caso de terminar igualados los 90 minutos, se definirá al que clasifica a tercera fase en [[tiros desde el punto penal]].<ref name="BasesCCh2008"/>
+
+== Partidos ==
+* Programación - Fuente: [https://web.archive.org/web/20081009195608/http://www.anfp.cl:80/fixturesyprogramacion.php ANFP]
+
+{{Partidos
+|local       = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|resultado   = 2:4''' (1:2)
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 25 de septiembre de 2008, 22:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|asistencia  = 10.000
+|refe        = [[Eduardo Gamboa]]
+|goleslocal  = Campos {{gol|28|pen.}} <br> Reyes {{gol|78}}
+|golesvisita = [[Jorge Carrasco|Carrasco]] {{gol|14}} <br> [[Lucas Barrios|Barrios]] {{gol|40}} <br> [[Yashir Islame|Pinto]] {{gol|55}} <br> [[Cristóbal Jorquera|Jorquera]] {{gol|90+3}}
+|reporte     = http://web.archive.org/web/20080929001000/http://www.anfp.cl/noticia.php?id_noticia=663
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Unión La Calera|Unión La Calera]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Everton de Viña del Mar|Everton]]
+|fecha       = 1 de octubre de 2008, 20:00
+|estadio     = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán Nazar]]
+|ciudad      = [[La Calera (Chile)|La Calera]]
+|asistencia  = 1.500
+|refe        = Claudio Fuenzalida
+|goleslocal  = [[Ariel Roberto Pereyra|Pereyra]] {{gol|83}}
+|golesvisita = [[Sebastián Tagliabúe|Tagliabúe]] {{gol|39}}
+|resultado penalti = 4:3
+|penaltis1 = [[Ariel Roberto Pereyra|Pereyra]] {{pengoal}}<br />[[Mauricio Tampe|Tampe]] {{pengoal}}<br />Silva {{pengoal}}<br />[[Joel Estay|Estay]] {{pengoal}}
+|penaltis2 = {{penfallo}} [[Cristián Canío|Canío]]<br />{{pengoal}} [[Cristián Uribe|Uribe]]<br />{{pengoal}} [[Sebastián Tagliabúe|Tagliabúe]]<br />{{pengoal}} [[Roberto Reyes Loyola|Reyes]]<br />{{penfallo}} [[Leandro Delgado Plenkovich|Delgado]]
+|reporte     = http://web.archive.org/web/20081005003844/http://www.anfp.cl/noticia.php?id_noticia=739
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Revisora Ormazábal
+|resultado   = 0:1''' (0:0)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 2 de octubre de 2008, 20:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Regional]]
+|ciudad      = [[Antofagasta]]
+|asistencia  = 1.500
+|refe        = Carlos Rumiano
+|goleslocal  = 
+|golesvisita = [[Gerson Acevedo|Acevedo]] {{gol|70|pen.}}
+|reporte     = http://web.archive.org/web/20081006003057/http://www.anfp.cl/noticia.php?id_noticia=753
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Deportes Tocopilla
+|resultado   = 1:3''' (0:0)
+|visita      = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 2 de octubre de 2008, 21:00
+|estadio     = [[Estadio Municipal Ascanio Cortés Torres|Ascanio Cortés Torres]]
+|ciudad      = [[Tocopilla]]
+|asistencia  = 2.500
+|refe        = Alejandro Zelaya
+|goleslocal  = Cáceres {{gol|89}}
+|golesvisita = [[Luis Fuentes (futbolista nacido en 1971)|Fuentes]] {{gol|48}} <br> [[Junior Fernandes|Fernandes]] {{gol|52}} <br> [[Jesús Silva (futbolista)|Silva]] {{gol|70}}
+|reporte     = http://web.archive.org/web/20081006003102/http://www.anfp.cl/noticia.php?id_noticia=754
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 2 de octubre de 2008, 22:00
+|estadio     = [[Estadio Elías Figueroa Brander|Regional]]
+|ciudad      = [[Valparaíso]]
+|asistencia  = 6.603
+|refe        = [[Rubén Selmán]]
+|goleslocal  = [[Pablo Darío López|P. López]] {{gol|46}}
+|golesvisita = 
+|reporte     = http://web.archive.org/web/20081006003119/http://www.anfp.cl/noticia.php?id_noticia=757
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Deportes Magallanes|Magallanes]]
+|resultado   = 0:2''' (0:0)
+|visita      = [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 7 de octubre de 2008, 17:00
+|estadio     = [[Estadio Santiago Bueras|Santiago Bueras]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Maipú (Chile)|Maipú]])
+|asistencia  = 600
+|refe        = Sergio Erices
+|goleslocal  = 
+|golesvisita = [[Marco Olea|Olea]] {{gol|65}} <br> [[:en:Carlos Perlaza|Perlaza]] {{gol|74}}
+|reporte     = https://web.archive.org/web/20081008033618/http://www.anfp.cl:80/noticia.php?id_noticia=735
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|resultado   = 0:0
+|visita      = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 8 de octubre de 2008, 16:00
+|estadio     = [[Estadio Municipal Federico Schwager|Federico Schwager]]
+|ciudad      = [[Coronel (Chile)|Coronel]]
+|asistencia  = 1.000
+|refe        = Claudio Fuenzalida
+|goleslocal  = 
+|golesvisita = 
+|resultado penalti = 3:4
+|penaltis1 = [[Patricio Morales|Morales]] {{pengoal}}<br />[[Wladimir Herrera|Herrera]] {{penfallo}}<br />[[Eric Olivares|Olivares]] {{pengoal}}<br />López {{pengoal}}<br />Belaúnde {{penfallo}}
+|penaltis2 = {{pengoal}} [[Mauricio Aros|Aros]]<br />{{pengoal}} [[José Luis Jiménez (futbolista chileno)|Jiménez]]<br />{{pengoal}} [[Ricardo Viveros Kilman|Viveros]]<br />{{penfallo}} [[Leonel Mena|Mena]]<br />{{pengoal}} [[Federico Elduayen|Elduayen]]
+|reporte     = http://web.archive.org/web/20081009143844/http://www.anfp.cl/noticia.php?id_noticia=820
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[San Luis de Quillota|San Luis]]
+|resultado   = 0:2''' (0:0)
+|visita      = [[Unión Española]]
+|fecha       = 8 de octubre de 2008, 19:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 1.200
+|refe        = Carlos Ulloa
+|goleslocal  = 
+|golesvisita = [[Jaime Rubilar|Rubilar]] {{gol|90}} <br> [[Manuel Neira|Neira]] {{gol|90+2}}
+|reporte     = https://web.archive.org/web/20081012022552/http://www.anfp.cl/noticia.php?id_noticia=840
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Provincial Talagante
+|resultado   = 0:1''' (0:0)
+|visita      = [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 8 de octubre de 2008, 19:30
+|estadio     = [[Estadio Municipal Lucas Pacheco Toro|Lucas Pacheco Toro]]
+|ciudad      = [[Talagante]]
+|asistencia  = 2.500
+|refe        = Eduardo Rojas
+|goleslocal  = 
+|golesvisita = [[Carlos Espinosa|Espinosa]] {{gol|84}}
+|reporte     = http://web.archive.org/web/20081011173627/http://www.anfp.cl/noticia.php?id_noticia=838
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Ovalle|Deportes Ovalle]]
+|resultado   = 0:0
+|visita      = [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 8 de octubre de 2008, 19:30
+|estadio     = [[Estadio Diaguita|Municipal]]
+|ciudad      = [[Ovalle]]
+|asistencia  = 1.500
+|refe        = Claudio Aranda
+|goleslocal  = 
+|golesvisita = 
+|resultado penalti = 4:3
+|penaltis1 = [[Jorge Canales|Canales]] {{pengoal}}<br />[[Alejandro Gaete|Gaete]] {{pengoal}}<br />[[Pedro Cortés|Cortés]] {{penfallo|desviado}}<br />[[Diego Armando González|D. González]] {{pengoal}}<br />Tapia {{pengoal}}
+|penaltis2 = {{pengoal}} [[Martín Gianfelice|Gianfelice]]<br />{{pengoal}} [[Pablo Bolados|Bolados]]<br />{{penfallo|Atajado por Carlos Lemus}} [[Ángel Carreño|Carreño]]<br />{{pengoal}} Peña<br />{{penfallo|Atajado por Carlos Lemus}} [[Gastón Losa|Losa]]
+|reporte     = http://web.archive.org/web/20081011173636/http://www.anfp.cl/noticia.php?id_noticia=843
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Valdivia|Deportes Valdivia]]
+|resultado   = 0:6''' (0:3)
+|visita      = [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 8 de octubre de 2008, 20:00
+|estadio     = [[Estadio Parque Municipal|Parque Municipal]]
+|ciudad      = [[Valdivia]]
+|asistencia  = 4.200
+|refe        = Rafael Troncoso
+|goleslocal  = 
+|golesvisita = [[Ricardo Parada|Parada]] {{gol|19||29}} <br> [[Claudio Muñoz|Muñoz]] {{gol|24}} <br> [[Mario Antonio Núñez|Núñez]] {{gol|47||61}} <br> [[Santiago Gentiletti|Gentiletti]] {{gol|70}}
+|reporte     = http://web.archive.org/web/20081011173631/http://www.anfp.cl/noticia.php?id_noticia=839
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|resultado   = 2:2''' (1:2)
+|visita      = [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 8 de octubre de 2008, 20:30
+|estadio     = [[Estadio Municipal Javier Muñoz Delgado|Municipal]]
+|ciudad      = [[San Felipe (Chile)|San Felipe]]
+|asistencia  = 1.111
+|refe        = Ricardo Zúñiga
+|goleslocal  = [[Patricio Pérez Díaz|Pérez]] {{gol|32}} <br> [[Daniel Aráoz (futbolista)|Aráoz]] {{gol|57}}
+|golesvisita = [[Esteban González Herrera|González]] {{gol|36}} <br> [[Rodrigo Pereira|Pereira]] {{gol|45+2}}
+|resultado penalti = 4:5
+|penaltis1 = [[Patricio Pérez Díaz|Pérez]] {{pengoal}}<br />Fortunatti {{pengoal}}<br />[[Cristián Olivares|Olivares]] {{pengoal}}<br />S. Fernández {{pengoal}}<br />[[Jonathan Domínguez|Domínguez]] {{penfallo|atajado por Juan Martínez}}
+|penaltis2 = {{pengoal}} [[Rodrigo Barra|Barra]]<br />{{pengoal}} [[Cristián Gómez|Gómez]]<br />{{pengoal}} [[Esteban González Herrera|González]]<br />{{pengoal}} [[Álvaro Sarabia|Sarabia]]<br />{{pengoal}} [[Mariano Celasco|Celasco]]
+|reporte     = http://web.archive.org/web/20081014001258/http://www.anfp.cl/noticia.php?id_noticia=842
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|resultado   = 1:2''' (0:2)
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 8 de octubre de 2008, 21:00
+|estadio     = [[Estadio La Granja|La Granja]]
+|ciudad      = [[Curicó]]
+|asistencia  = 3.000
+|refe        = José Henríquez
+|goleslocal  = [[Víctor González Cortés|González]] {{gol|75|pen.}}
+|golesvisita = [[Federico Martorell|Martorell]] {{gol|10}} <br> [[Néstor Bareiro|Bareiro]] {{gol|39}}
+|reporte     = http://web.archive.org/web/20081010215827/http://www.anfp.cl/noticia.php?id_noticia=841
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado   = 3:0''' (2:0)
+|visita      = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 9 de octubre de 2008, 22:00
+|estadio     = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Macul]])
+|asistencia  = 5.000
+|refe        = [[Carlos Chandía]]
+|goleslocal  = [[Rubén Darío Gigena|Gigena]] {{gol|8}} <br> [[Omar Mallea|Mallea]] {{gol|45}} <br> [[Boris Rieloff|Rieloff]] {{gol|66}}
+|golesvisita = 
+|reporte     = https://web.archive.org/web/20081011151043/http://www.anfp.cl/noticia.php?id_noticia=853
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club Deportivo Palestino|Palestino]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 11 de octubre de 2008, 16:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Cisterna]])
+|asistencia  = Sin datos sobre
+|refe        = [[Pablo Pozo]]
+|goleslocal  = 
+|golesvisita = [[Alejandro Kruchowski|Kruchowski]] {{gol|63}}
+|reporte     = http://web.archive.org/web/20081014235359/http://www.anfp.cl/noticia.php?id_noticia=878
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Club Deportivo Huachipato|Huachipato]]
+|fecha       = 11 de octubre de 2008, 16:00
+|estadio     = [[Estadio Monumental Arístides Bahamondes|Arístides Bahamondes]]
+|ciudad      = [[Chillán Viejo]]
+|asistencia  = 1.573
+|refe        = [[Enrique Osses]]
+|goleslocal  = [[Ever Cantero|Cantero]] {{gol|90+1}}
+|golesvisita = [[César Cortés|Cortés]] {{gol|55}}
+|resultado penalti = 3:5
+|penaltis1 = [[Fernando Martel|Martel]] {{pengoal}}<br />[[Pedro Rivera|Rivera]] {{pengoal}}<br />[[Ever Cantero|Cantero]] {{pengoal}}<br />[[Luis Flores Abarca|Flores Abarca]] {{penfallo}}
+|penaltis2 = {{pengoal}} [[Dagoberto Currimilla|Currimilla]]<br />{{pengoal}} [[Víctor Hugo Sarabia|Sarabia]]<br />{{pengoal}} [[Hernán Madrid|Madrid]]<br />{{pengoal}} [[Patricio Ormazábal|Ormazábal]]<br />{{pengoal}} [[Miguel Aceval|Aceval]]
+|reporte     = http://web.archive.org/web/20081014235354/http://www.anfp.cl/noticia.php?id_noticia=877
+|suceso      = 
+}}
+
+<small>
+* '''Nota''': los horarios corresponden a la hora de [[Chile]] ([[UTC|UTC-4]])
+</small>
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+* [[Temporada 2008 del fútbol chileno]]
+* [[Torneo Clausura 2008 (Chile)|Torneo Clausura 2008]]
+* [[Primera B de Chile 2008|Primera B 2008]]
+* [[Tercera División de Chile 2008|Tercera División 2008]]
+* [[Anexo:Primera Fase de la Copa Chile 2008-09]]
+* [[Anexo:Tercera Fase de la Copa Chile 2008-09]]
+* [[CDF (canal de televisión)|CDF]]
+* [[Canal 13 (Chile)|Canal 13]]
+* [[Asociación Nacional de Fútbol Profesional|ANFP]]
+
+{{Control de autoridades}}
+[[Categoría:Detalle de resultados de la Copa Chile]]
+[[Categoría:Temporada 2008 de fútbol en Chile]]

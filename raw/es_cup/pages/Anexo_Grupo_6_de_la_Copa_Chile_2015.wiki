@@ -1,0 +1,233 @@
+El '''Grupo 6 de la [[Copa Chile 2015]]''' estuvo integrado por [[Club de Deportes Provincial Curicó Unido|Curicó Unido]], [[Club Deportivo O'Higgins|O'Higgins]], [[Club Social de Deportes Rangers|Rangers]] y [[Club Universidad de Chile|Universidad de Chile]]. Universidad de Chile y O'Higgins lograron clasificar a octavos de final.
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[File:600px Bianco con diagonale Rossa.png|60px]]
+!width=25%| 
+!width=25%|[[File:600px Nero e Rosso (Strisce).png|60px]]
+!width=25%|[[File:UdeChileLogo.png|60px]]
+|-
+![[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+![[Club Deportivo O'Higgins|O'Higgins]]
+![[Club Social de Deportes Rangers|Rangers]]
+![[Club Universidad de Chile|Universidad de Chile]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Clasificación ==
+{| style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" cellpadding="3" cellspacing="0" width="55%"
+|- style="color:white;" bgcolor="#006699"
+! width="34%" | Equipo
+! width="5%" | Pts
+! width="5%" | PJ
+! width="5%" | PG
+! width="5%" | PE
+! width="5%" | PP
+! width="5%" | GF
+! width="5%" | GC
+! width="5%" | Dif
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:600px Blu.png|20px]] '''[[Club Universidad de Chile|Universidad de Chile]]'''
+|'''14'''||6||4||2||0||15||9||+6
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | '''[[Club Deportivo O'Higgins|O'Higgins]]'''
+|'''7'''||6||2||1||3||11||12||-1
+|- align="center"
+| style="text-align:left;" | [[File:600px Nero e Rosso (Strisce).png|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|'''7'''||6||2||1||3||7||10||-3
+|- align="center" 
+| style="text-align:left;" | [[File:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|'''6'''||6||2||0||4||9||11||-2
+|}
+
+== Partidos ==
+
+=== Fecha 1 ===
+{{partidos
+|local       = [[File:600px Nero e Rosso (Strisce).png|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 9 de julio de 2015, 17:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|asistencia  = 1.019
+|refe        = Rafael Troncoso
+|goleslocal  = [[Miguel Orellana|Orellana]] {{gol|29}} <br> [[Santiago Malano|Malano]] {{gol|90+2|pen.}}
+|golesvisita = [[Pablo Calandria|Calandria]] {{gol|80|pen.}}
+|reporte     = http://anfp.cl/noticia/24181/rangers-y-audax-italiano-logran-ajustados-triunfos
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|fecha       = 9 de julio de 2015, 20:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa|Santiago (Ñuñoa)]]
+|asistencia  = 9.549
+|refe        = [[Eduardo Gamboa]]
+|goleslocal  = [[Fabián Carmona|Carmona]] {{gol|90+1}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24182/universidad-de-chile-arranco-con-un-ajustado-triunfo-sobre-curico-unido
+}}
+
+=== Fecha 2 ===
+{{partidos
+|local       = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[File:600px Nero e Rosso (Strisce).png|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 12 de julio de 2015, 15:30
+|estadio     = [[Estadio La Granja|La Granja]]
+|ciudad      = [[Curicó]]
+|asistencia  = 1.183
+|refe        = Marcelo Jeria
+|goleslocal  = [[Pablo Vranjicán|Vranjicán]] {{gol|64}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24190/pese-a-la-lluvia-mas-clasicos-se-tomaron-la-jornada-dominical
+}}
+<hr>
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = 2:3''' (1:0)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 12 de julio de 2015, 15:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|asistencia  = 5.075
+|refe        = [[Patricio Polic]]
+|goleslocal  = [[Gastón Lezcano|Lezcano]] {{gol|45+2}} <br> [[Pablo Calandria|Calandria]] {{gol|90+5|pen.}}
+|golesvisita = [[Fabián Carmona|Carmona]] {{gol|51}}, {{gol|61}} <br> [[Rubén Farfán|Farfán]] {{gol|88}}
+|reporte     = http://anfp.cl/noticia/24189/universidad-de-chile-supero-a-ohiggins-en-una-lluviosa-tarde-en-rancagua
+}}
+
+=== Fecha 3 ===
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = 2:1''' (1:1)
+|visita      = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|fecha       = 15 de julio de 2015, 17:30
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|asistencia  = 3.338<ref name="mas3">Partido jugado sin público visitante por los hechos ocurridos durante la Copa Chile MTS 2013-14 entre la barra de Curicó Unido y la de O'Higgins.</ref>
+|refe        = [[Claudio Puga]]
+|goleslocal  = [[Fabián Hormazábal|Hormazábal]] {{gol|19}} <br> [[Braulio Leal|Leal]] {{gol|78}}
+|golesvisita = [[René Bugueño|Bugueño]] {{gol|28}}
+|reporte     = http://anfp.cl/noticia/24212/con-cuatro-encuentros-continuo-la-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[File:600px Nero e Rosso (Strisce).png|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = 0:3''' (0:2)<ref name="mas2">Partido suspendido durante el descanso por disturbios en la barra de Universidad de Chile. El marcador favorecía a la visita por 2 goles a 0. Se terminó de jugar el 5 de agosto a las 12:00, sin público.</ref>
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 16 de julio de 2015, 17:30
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|asistencia  = Sin
+|refe        = [[Jorge Osorio]]
+|goleslocal  = 
+|golesvisita = [[Gustavo Canales|Canales]] {{gol|25}}, {{gol|34|pen.}} <br> [[Leandro Benegas|Benegas]] {{gol|78}}
+|reporte     = http://anfp.cl/noticia/24335/universidad-de-chile-vence-a-rangers-gana-y-el-casico-de-la-cuarta-region-termian-en-igualdad
+}}
+
+=== Fecha 4 ===
+{{partidos
+|local       = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 19 de julio de 2015, 18:30
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa|Santiago (Ñuñoa)]]
+|asistencia  = 8.015
+|refe        = [[Roberto Tobar]]
+|goleslocal  = [[Rubén Farfán|Farfán]] {{gol|40}} <br> [[Mathías Corujo|Corujo]] {{gol|83}}
+|golesvisita = [[Gastón Lezcano|Lezcano]] {{gol|11}} <br> [[Hugo Droguett|Droguett]] {{gol|80}}
+|reporte     = http://anfp.cl/noticia/24230/universidad-de-chile-y-ohiggins-repartieron-puntos-en-el-estadio-nacional
+}}
+<hr>
+{{partidos
+|local       = [[File:600px Nero e Rosso (Strisce).png|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|resultado   = 1:2''' (1:1)
+|visita      = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|fecha       = 12 de agosto de 2015, 15:00
+|estadio     = [[Estadio Fiscal de Talca|Fiscal de Talca]]
+|ciudad      = [[Talca]]
+|asistencia  = 1.296
+|refe        = René de La Rosa
+|goleslocal  = [[Mariano Berriex|Berriex]] {{gol|13}}
+|golesvisita = [[Yashir Pinto|Pinto]] {{gol|20}}<br>[[Juan Silva|Silva]] {{gol|49}}
+|reporte     = http://anfp.cl/noticia/24398/ohiggins-es-el-ultimo-clasificado-a-los-octavos-de-final-tras-triunfo-de-curico-unido
+}}
+
+=== Fecha 5 ===
+{{partidos
+|local       = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|resultado   = 3:4''' (1:2)
+|visita      = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|fecha       = 29 de julio de 2015, 17:30
+|estadio     = [[Estadio La Granja|La Granja]]
+|ciudad      = [[Curicó]]
+|asistencia  = 1.945<ref>Partido jugado sin público visitante.</ref>
+|refe        = [[Julio Bascuñán]]
+|goleslocal  = [[Pablo Vranjicán|Vranjicán]] {{gol|7}}, {{gol|50}} <br> [[Eric Godoy|Godoy]] {{gol|54}}
+|golesvisita = [[Gustavo Canales|Canales]] {{gol|10}}, {{gol|90}} <br> [[Renato González de la Hoz|González]] {{gol|42}} <br> [[Mathías Corujo|Corujo]] {{gol|61}}
+|reporte     = http://anfp.cl/noticia/24304/la-u-se-acerca-la-clasificacion-tras-vencer-a-curico-unido
+}}
+<hr>
+{{partidos
+|local       = [[Club Deportivo O'Higgins|O'Higgins]]
+|resultado   = 1:2''' (0:0)
+|visita      = [[File:600px Nero e Rosso (Strisce).png|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 29 de julio de 2015, 19:00
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|asistencia  = 3.354
+|refe        = Patricio Blanca
+|goleslocal  = [[Gastón Lezcano|Lezcano]] {{gol|83}}
+|golesvisita = [[Santiago Malano|Malano]] {{gol|50}} <br> Iturra {{gol|90+1}}
+|reporte     = http://anfp.cl/noticia/24307/con-dos-triunfos-y-un-empate-se-baja-el-telon-de-la-jornada-copera-de-dia-miercoles
+}}
+
+=== Fecha 6 ===
+{{partidos
+|local       = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[File:600px Nero e Rosso (Strisce).png|20px]] [[Club Social de Deportes Rangers|Rangers]]
+|fecha       = 1 de agosto de 2015, 18:00
+|estadio     = [[Estadio Nacional de Chile|Nacional]]
+|ciudad      = [[Ñuñoa|Santiago (Ñuñoa)]]
+|asistencia  = 6.141
+|refe        = [[Claudio Puga]]
+|goleslocal  = [[Gustavo Lorenzetti|Lorenzetti]] {{gol|34}} <br> [[Marcelo Jorquera|Jorquera]] {{gol|66|a.g.}}
+|golesvisita = [[Miguel Orellana|Orellana]] {{gol|2}} <br> [[Diego Opazo|Opazo]] {{gol|85}}
+|reporte     = http://anfp.cl/noticia/24319/rangers-rescata-un-punto-de-oro-frente-a-universidad-de-chile
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|resultado   = 2:3''' (1:3)
+|visita      = [[Club Deportivo O'Higgins|O'Higgins]]
+|fecha       = 2 de agosto de 2015, 16:00
+|estadio     = [[Estadio La Granja|La Granja]]
+|ciudad      = [[Curicó]]
+|asistencia  = 1.001
+|refe        = Claudio Aranda
+|goleslocal  = [[Nelson Rebolledo|Rebolledo]] {{gol|30}} <br> [[Pablo Vranjicán|Vranjicán]] {{gol|50}}
+|golesvisita = [[Pablo Calandria|Calandria]] {{gol|4}} <br> [[Gastón Lezcano|Lezcano]] {{gol|6}}, {{gol|43}}
+|reporte     = http://anfp.cl/noticia/24324/triunfos-de-audax-italiano-huachipato-y-ohiggins-destacan-en-la-jornada-copera
+}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2015|6]]

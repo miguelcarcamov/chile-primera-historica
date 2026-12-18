@@ -1,0 +1,281 @@
+{{AP|Copa Chile 2018}}
+En los '''Octavos de Final de la [[Copa Chile 2018]]''', participaron los 16 equipos ganadores de la [[Anexo:Segunda Fase de la Copa Chile 2018|Segunda Fase]]. Se jugaron partidos de ida y vuelta, y los 8 clasificados avanzaron a la ronda de [[Anexo:Cuartos de Final de la Copa Chile 2018|cuartos de final]]. En estos encuentros no rigió la [[regla del gol de visitante]], pero en caso de igualdad en el marcador global, se definiría mediante [[tiros desde el punto penal]].
+
+==Partidos==
+
+=== [[Deportes Unión La Calera|Unión La Calera]] - [[Club Deportivo Palestino|Palestino]]===
+{{Partidos
+|local = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]]
+|resultado = 1:1''' (1:0)
+|visita = [[Archivo:600px solid HEX-FF0000.svg|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|refe = 
+|fecha = {{fecha|24|6|2018}}, 12:00
+|estadio = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad = [[La Pintana]]
+|asistencia = 704
+|árbitro = {{Bandera|CHI}} Cristián Andaur
+|goleslocal = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|31}}
+|golesvisita = [[Matías Contreras|Contreras]] {{gol|55}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990660
+}}
+{{Partidos
+|local = [[Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px solid HEX-FF0000.svg|20px]]
+|resultado = 0:2''' (0:1)
+|visita = [[Archivo:600px Verdibianco e Rosso (Strisce 5V).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|global = 1:3
+|refe = 
+|fecha = {{fecha|30|6|2018}}, 19:00
+|estadio = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad = [[Quillota (ciudad)|Quillota]]
+|asistencia = 1.571
+|árbitro = {{Bandera|CHI}} Eduardo Gamboa
+|goleslocal = 
+|golesvisita = [[José Luis Muñoz Muñoz|Muñoz]] {{gol|16}} <br> [[Santiago Lizana|Lizana]] {{gol|86}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990673
+}}
+
+=== [[Club Deportivo Ñublense|Ñublense]] - [[Cobresal]] ===
+{{Partidos
+|local = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:Bianco2 Arancio Salvador.png|20px]]
+|resultado = 3:0''' (3:0)
+|visita = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|refe = 
+|fecha = {{fecha|24|6|2018}}, 15:30
+|estadio = [[Estadio El Cobre|El Cobre]]
+|ciudad = [[El Salvador (Chile)|El Salvador]]
+|asistencia =344
+|árbitro = {{Bandera|CHI}} Ángelo Hermosilla
+|goleslocal = [[Carlos Oyaneder|Oyaneder]] {{gol|15}} <br> [[Iván Sandoval|Sandoval]] {{gol|20}} <br> [[Juan Carlos Gaete|Gaete]] {{gol|39}}
+|golesvisita = 
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990661
+}}
+{{Partidos
+|local = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|20px]] 
+|resultado = 0:1''' (0:0)
+|visita = [[Archivo:Bianco2 Arancio Salvador.png|20px]] [[Club de Deportes Cobresal|Cobresal]] 
+|global = 0:4
+|refe = 
+|fecha = {{fecha|1|7|2018}}, 15:30
+|estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad = [[Chillán]]
+|asistencia = 2.036
+|árbitro = {{Bandera|CHI}} Benjamín Saravia
+|goleslocal = 
+|golesvisita = [[Iván Sandoval|Sandoval]] {{gol|67}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990672
+}}
+
+=== [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] - [[Club de Deportes Cobreloa|Cobreloa]]===
+{{Partidos
+|local = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|20px]]
+|resultado = 6:0''' (2:0)
+|visita = [[Archivo:600px HEX-1372AC White.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|refe = 
+|fecha = {{fecha|23|6|2018}}, 16:30
+|estadio = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad = [[Calama]]
+|asistencia = 1.896
+|árbitro = {{Bandera|CHI}} Cristián Droguett
+|goleslocal = [[Jorge Luna|Luna]] {{gol|9}} <br> [[Mario Parra|M. Parra]] {{gol|31}} <br> [[Sebastián Romero Fernández|Romero]] {{gol|47}} <br> [[Lucas Simón|Simón]] {{gol|49}} <br> [[Pablo Parra|P. Parra]] {{gol|54}} {{gol|61}}
+|golesvisita = 
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990663
+}}
+{{Partidos
+|local = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px HEX-1372AC White.svg|20px]]
+|resultado = 0:1''' (0:0)
+|visita = [[Archivo:Arancio Calama.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|global = 0:7
+|refe = 
+|fecha = {{fecha|1|7|2018}}, 16:00
+|estadio = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad = [[Arica]]
+|asistencia = 588
+|árbitro = {{Bandera|CHI}} Patricio Blanca
+|goleslocal = 
+|golesvisita = [[Lucas Simón|Simón]] {{gol|51}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990669
+}}
+
+=== [[Colchagua Club de Deportes|Colchagua]] - [[Club Universidad de Chile|Universidad de Chile]]===
+{{Partidos
+|local = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|20px]]
+|resultado = 2:1''' (1:0)
+|visita = [[Archivo:600 px Bianco Azzurroe Blu.png|20px]] [[Colchagua Club de Deportes|Colchagua]]
+|refe = 
+|fecha = {{fecha|24|6|2018}}, 19:00
+|estadio = [[Estadio Nacional de Chile|Nacional]]
+|ciudad = [[Ñuñoa (Chile)|Ñuñoa]]
+|asistencia = 15.260
+|árbitro = {{Bandera|CHI}} Francisco Gilabert
+|goleslocal = [[Mauricio Pinilla|Pinilla]] {{gol|38|p.}} <br> [[Nicolás Guerra (futbolista)|Guerra]] {{gol|80}}
+|golesvisita = [[Sergio Catalán Duque|Catalán]] {{gol|64}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990662
+}}
+{{Partidos
+|local = [[Colchagua Club de Deportes|Colchagua]] [[Archivo:600 px Bianco Azzurroe Blu.png|20px]]
+|resultado = 0:4''' (0:1)
+|visita = [[Archivo:600px Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|global = 1:6
+|refe = 
+|fecha = {{fecha|30|6|2018}}, 16:30
+|estadio = [[Estadio El Teniente|El Teniente]]
+|ciudad = [[Rancagua (Chile)|Rancagua]]
+|asistencia = 6.667
+|árbitro = {{Bandera|CHI}} César Deischler
+|goleslocal = 
+|golesvisita = [[Isaac Díaz|Díaz]] {{gol|21|p.}}, {{gol|74}} <br> [[Yerko Leiva Lazo|Leiva]] {{gol|83}} <br> [[Leandro Benegas|Benegas]] {{gol|88}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990675
+}}
+
+=== [[Deportes Puerto Montt]] - [[Club de Deportes Valdivia|Deportes Valdivia]]===
+{{Partidos
+|local = [[Deportes Valdivia]] [[Archivo:Bianco e Rosso.png|20px]]
+|resultado = 4:0''' (1:0)
+|visita = [[Archivo:Bianco e Verde2.svg|20px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|refe =
+|fecha = {{fecha|24|6|2018}}, 16:30
+|estadio = [[Estadio Parque Municipal|Parque Municipal]]
+|ciudad = [[Valdivia (Chile)|Valdivia]]
+|asistencia = 2.634
+|árbitro = {{Bandera|CHI}} Felipe Jara
+|goleslocal = [[Jorge Aquino|Aquino]] {{gol|42|a.g.}} <br> [[Gastón Poncet|Poncet]] {{gol|48}} <br> [[Antonio Castillo (futbolista)|Castillo]] {{gol|72}} <br> [[Gustavo Lanaro|Lanaro]] {{gol|86}}
+|golesvisita = 
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990664
+}}
+{{Partidos
+|local = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] [[Archivo:Bianco e Verde2.svg|20px]]
+|resultado = 3:0''' (2:0)
+|visita = [[Archivo:Bianco e Rosso.png|20px]] [[Club de Deportes Valdivia|Deportes Valdivia]]
+|global = 3:4
+|refe = 
+|fecha = {{fecha|30|6|2018}}, 18:00
+|estadio = [[Estadio Regional de Chinquihue|Chinquihue]]
+|ciudad = [[Puerto Montt]]
+|asistencia = 1.779
+|árbitro = {{Bandera|CHI}} Cristián Droguett
+|goleslocal = [[Leandro Delgado|Delgado]] {{gol|17}} <br> [[Albano Becica|Becica]] {{gol|38}} <br> [[Jaime Grondona|Grondona]] {{gol|69}}
+|golesvisita =
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990674
+}}
+
+=== [[Athletic Club Barnechea|Barnechea]] - [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]===
+{{Partidos
+|local = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rossa.png|20px]]
+|resultado = 0:1''' (0:0)
+|visita = [[Archivo:Azurrimarine (colore).png|20px]] [[Athletic Club Barnechea|Barnechea]]
+|fecha = {{fecha|22|6|2018}}, 20:00
+|estadio = [[Estadio La Granja|La Granja]]
+|ciudad = [[Curicó (ciudad)|Curicó]]
+|asistencia = 1.405
+|árbitro = {{Bandera|CHI}} Felipe González
+|goleslocal = 
+|golesvisita = [[John Jorquera|Jorquera]] {{gol|56}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990665
+}}
+{{Partidos
+|local = [[Athletic Club Barnechea|Barnechea]] [[Archivo:Azurrimarine (colore).png|20px]] 
+|resultado = 1:2''' (1:1)
+|visita = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|global = 2:2
+|fecha = {{fecha|29|6|2018}}, 20:00
+|estadio = [[Estadio Municipal de Lo Barnechea|Municipal]]
+|ciudad = [[Lo Barnechea]]
+|asistencia = 705
+|árbitro = {{Bandera|CHI}} Cristián Garay
+|goleslocal = [[Diego Urquieta|Urquieta]] {{gol|18}}
+|golesvisita = [[Yashir Pinto|Pinto]] {{gol|19}} <br> [[Gabriel Vargas (futbolista)|Vargas]] {{gol|55}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990668
+|penaltis1 = [[Miguel Orellana|Orellana]] {{pengol}} <br /> [[Jorge Herníquez|Henríquez]] {{pengol}} <br /> [[Byron Nieto|Nieto]] {{pengol}}
+|resultado penalti = 3:0
+|penaltis2 = {{penfallo}} [[Sebastián Zúñiga|Zúñiga]] <br /> {{penfallo}} [[Ricardo Blanco|Blanco]] <br /> {{penfallo}} [[Gabriel Vargas (futbolista)|Vargas]]
+}}
+
+=== [[Unión Española]] - [[Audax Italiano La Florida|Audax Italiano]] ===
+{{Partidos
+|local = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde con franjas verticales roja y blanca.png|20px]]
+|resultado = 2:0''' (1:0)
+|visita = [[Archivo:Rosso e Giallo.png|20px]] [[Unión Española]]
+|refe = 
+|fecha = {{fecha|23|6|2018}}, 19:00
+|estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario]]
+|ciudad = [[La Florida (Chile)|La Florida]]
+|asistencia = 1.448
+|árbitro = {{Bandera|CHI}} Christian Rojas
+|goleslocal = [[Osvaldo Bosso|Bosso]] {{gol|33}} <br> [[Sergio Santos Gomes|Santos]] {{gol|88}}
+|golesvisita = 
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990666
+}}
+{{Partidos
+|local = [[Unión Española]] [[Archivo:Rosso e Giallo.png|20px]]
+|resultado = 0:1''' (0:0) 
+|visita = [[Archivo:Verde con franjas verticales roja y blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]
+|global = 0:3
+|refe = 
+|fecha = {{fecha|30|6|2018}}, 12:00
+|estadio = [[Estadio Santa Laura|Santa Laura U-SEK]]
+|ciudad = [[Independencia (Chile)|Independencia]]
+|asistencia = 900
+|árbitro = {{Bandera|CHI}} Franco Arrué
+|goleslocal = 
+|golesvisita = [[Sergio Santos Gomes|Santos]] {{gol|75}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990670
+}}
+
+=== [[Club Deportivo Huachipato|Huachipato]] - [[Club de Deportes Copiapó|Deportes Copiapó]]===
+{{Partidos
+|local =  [[Club de Deportes Copiapó|Deportes Copiapó]] [[Archivo:600px Bianco e Grigio (Strisce Orizzontali).png|20px]]
+|resultado = 1:2''' (0:2)
+|visita = [[Archivo:Nero e Azzurro (Strisce).svg|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|refe = 
+|fecha = {{fecha|23|6|2018}}, 20:00
+|estadio = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela]]
+|ciudad = [[Copiapó]]
+|asistencia = 2.852
+|árbitro = {{Bandera|CHI}} Nicolás Gamboa
+|goleslocal = [[Rodrigo Jara|Jara]] {{gol|70}}
+|golesvisita = [[Claudio Sepúlveda|Sepúlveda]] {{gol|13}} <br> [[Sergio Bareiro|Bareiro]] {{gol|33}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990667
+}}
+{{Partidos
+|local = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:Nero e Azzurro (Strisce).svg|20px]] 
+|resultado = 1:1''' (1:1)
+|visita = [[Archivo:600px Bianco e Grigio (Strisce Orizzontali).png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|global = 3:2
+|refe = 
+|fecha = {{fecha|2|7|2018}}, 12:30
+|estadio = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad = [[Talcahuano (Chile)|Talcahuano]]
+|asistencia = 1.071
+|árbitro = {{Bandera|CHI}} Carlos Ulloa
+|goleslocal = [[José Bizama|Bizama]] {{gol|44}}
+|golesvisita = [[Jefferson Castillo|Castillo]] {{gol|45+3}}
+|reporte = https://www.cdf.cl/cdf/site/edic/base/port/widget.html?season=2018&competition=639&match=990671
+}}
+
+== Notas ==
+{{Listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+
+* [[Temporada 2018 del fútbol chileno]]
+* [[Primera División de Chile 2018]]
+* [[Primera B de Chile 2018]]
+* [[Segunda División Profesional de Chile 2018]]
+* [[Tercera División A de Chile 2018]]
+* [[Tercera División B de Chile 2018]]
+* [[Anexo:Primera Fase de la Copa Chile 2018|Primera Fase de la Copa Chile 2018]]
+* [[Anexo:Segunda Fase de la Copa Chile 2018|Segunda Fase de la Copa Chile 2018]]
+* [[Anexo:Cuartos de Final de la Copa Chile 2018|Cuartos de Final de la Copa Chile 2018]]
+* [[Anexo:Semifinales de la Copa Chile 2018|Semifinales de la Copa Chile 2018]]
+* [[Anexo:Finales de la Copa Chile 2018|Finales de la Copa Chile 2018]]
+
+* [[Supercopa de Chile 2018]]
+* [[Canal del Fútbol|CDF]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2018]]
+[[Categoría:Detalle de resultados de la Copa Chile]]

@@ -1,0 +1,276 @@
+En la '''Cuarta fase de la [[Copa Chile 2009]]''' (desde aquí, también denominada '''Fase Nacional''') participarán los 14 equipos ganadores provenientes de la tercera fase previa ([[Tercera A de Chile 2009|Tercera A]], [[Tercera B de Chile 2009|Tercera B]], y los campeones del sector ''amateur'' que clasificaron en la ronda inicial), quienes se enfrentarán a los 14 equipos de '''[[Primera B de Chile|Primera B]]''', emparejándose las parejas según criterio geográfico-económico y de acuerdo a lo preceptuado en el art. 8 de las bases del campeonato.<ref name="BasesCCh2009">{{cita web| editor = ANFP|urlarchivo=https://web.archive.org/web/20090206084901/http://anfp.cl/descargas/6.pdf |título= Bases Copa Chile 2009|formato = PDF|páginas = 4|url = http://anfp.cl/descargas/6.pdf | fechaarchivo = 6 de febrero de 2009 | fechaacceso = 22 de septiembre de 2022 }}</ref> Además se agregó un partido extra, entre la [[Selección de fútbol de Rapa Nui|Selección de Rapa Nui]] y [[Club Social y Deportivo Colo-Colo|Colo-Colo]], el cual fue llamado '''Juego del Siglo''' por la [[FIFA]].<ref>[https://www.bbc.com/mundo/ciencia_tecnologia/2009/08/090806_1425_futbol_rapanui_gtg El "partido del siglo" de la Isla de Pascua]</ref>
+
+Luego, los ganadores se enfrentarán con los equipos de '''[[Primera División de Chile|Primera A]]''', formando así 16 parejas, que seguirán eliminándose hasta llegar a la definición. El día viernes 31 de julio de 2009 a las 16:00 horas, se sortearon las parejas para la cuarta fase.<ref>''[https://web.archive.org/web/20090803075701/http://www.anfp.cl/noticia.php?id_noticia=4213 OVALLE-COQUIMBO UNIDO, UN CLÁSICO EN LA COPA CHILE]'' Anfp.cl</ref>
+
+Desde esta ronda, todos los partidos serán a partido único, siendo local el equipo proveniente de la '''Fase Preliminar''', en caso de terminar igualados los 90 minutos, se definirá al que clasifica en [[tiros desde el punto penal]].<ref name="BasesCCh2009"/>
+
+== Partidos ==
+
+{{Partidos
+|local       = [[Unión Temuco]]
+|resultado   = 4:1''' (3:0)
+|visita      = [[Club de Deportes Naval de Talcahuano|Naval]]
+|fecha       = 5 de agosto de 2009, 15:00
+|estadio     = El Alto
+|ciudad      = [[Padre Las Casas]]
+|asistencia  = 500
+|refe        = Rafael Troncoso
+|goleslocal  = Céspedes {{gol|11||30||60}} <br> Álvarez {{gol|21}}
+|golesvisita = Moreno {{gol|89}}
+|reporte     = http://web.archive.org/web/20090809091011/http://www.anfp.cl/noticia.php?id_noticia=4274
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Selección de fútbol de Rapa Nui|Rapa Nui]]
+|resultado   = 0:4''' (0:2)
+|visita      = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|fecha       = 5 de agosto de 2009, 16:15<ref>Horario [[Isla de Pascua]] (UTC-6) equivale a 18:15 en  horario de [[Chile|Chile Continental]] (UTC-4)</ref>
+|estadio     = [[Estadio de Hanga Roa|Hanga Roa]]
+|ciudad      = [[Isla de Pascua]]
+|asistencia  = 3.000
+|refe        = [[Carlos Chandía]]
+|goleslocal  = 
+|golesvisita = Pérez {{gol|31}} ([[Autogol|a.g.]]) <br> [[Cristian Bogado|Bogado]] {{gol|33||59}} <br> [[Phillip Araos|Araos]] {{gol|70|pen.}}
+|reporte     = http://web.archive.org/web/20090809091015/http://www.anfp.cl/noticia.php?id_noticia=4275
+|suceso      = Primer partido profesional jugado en [[Isla de Pascua]].
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Temuco|Deportes Temuco]]
+|resultado   = 3:1''' (2:0)
+|visita      = [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|fecha       = 5 de agosto de 2009, 20:00
+|estadio     = [[Estadio Germán Becker|Germán Becker]]
+|ciudad      = [[Temuco]]
+|asistencia  = 2.000
+|refe        = Carlos Rumiano
+|goleslocal  = Gutiérrez {{gol|1}} <br> [[Nino Rojas|Rojas]] {{gol|45||77}}
+|golesvisita = [[Francisco Román|Román]] {{gol|83}}
+|reporte     = http://web.archive.org/web/20090809091036/http://www.anfp.cl/noticia.php?id_noticia=4277
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Athletic Club Barnechea|Barnechea]]
+|resultado   = 2:2''' (0:1)
+|visita      = [[Club de Deportes Melipilla|Deportes Melipilla]]
+|fecha       = 12 de agosto de 2009, 12:00
+|estadio     = [[Estadio Municipal de Lo Barnechea|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Lo Barnechea]])
+|asistencia  = 100
+|refe        = Jesús Grandón
+|goleslocal  = Valencia {{gol|53||90+1|pen.}}
+|golesvisita = [[Claudio Videla|Videla]] {{gol|43||86}}
+|resultado penalti = 2:3
+|penaltis1 = Valencia {{pengoal}}<br />Viveros {{pengoal}}<br />[[Gonzalo Espinoza|G. Espinoza]] {{penfallo|atajado}}<br />Galaz {{penfallo|atajado}}<br />García {{penfallo|travesaño}}
+|penaltis2 = {{pengoal}} [[Claudio Videla|Videla]]<br />{{pengoal}} [[Néstor Contreras|Contreras]]<br />{{penfallo|atajado}} [[Cristián Olivares|Olivares]]<br />{{pengoal}} [[Rodrigo Celsi|Celsi]]
+|reporte     = http://web.archive.org/web/20090815114956/http://www.anfp.cl/noticia.php?id_noticia=4362
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Peñalolén
+|resultado   = 2:3''' (1:1)
+|visita      = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|fecha       = 12 de agosto de 2009, 20:00
+|estadio     = Municipal
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Peñalolén]])
+|asistencia  = 76
+|refe        = Cristián Basso
+|goleslocal  = Acosta {{gol|19}} <br> Silva {{gol|56|pen.}}
+|golesvisita = [[Felipe Miranda Reyes|Miranda]] {{gol|11}} <br> [[Ángel Vildozo|Vildozo]] {{gol|75}} <br> [[Daniel Briceño Jalabert|Briceño]] {{gol|82}}
+|reporte     = http://web.archive.org/web/20090826113011/http://www.anfp.cl/noticia.php?id_noticia=3652
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Ovalle|Deportes Ovalle]]
+|resultado   = 0:0
+|visita      = [[Coquimbo Unido]]
+|fecha       = 12 de agosto de 2009, 20:00
+|estadio     = [[Estadio Diaguita|Municipal]]
+|ciudad      = [[Ovalle]]
+|asistencia  = 1.500
+|refe        = Ángelo Hermosilla
+|goleslocal  = 
+|golesvisita = 
+|resultado penalti = 2:3
+|penaltis1 = [[Jorge Canales|Canales]] {{penfallo}}<br />Cádiz {{pengoal}}<br />Yáñez {{penfallo}}<br />[[Pedro Cortés|Cortés]] {{penfallo}}<br />Vera {{pengoal}}
+|penaltis2 = {{pengoal}} [[Cristian Febre|Febre]]<br />{{pengoal}} [[Enzo Guerrero|Guerrero]]<br />{{penfallo}} [[Roberto Figueroa Luna|Figueroa]]<br />{{penfallo}} [[Manuel Alejandro García García|García]]<br />{{pengoal}} Gullace
+|reporte     = https://web.archive.org/web/20090826113011/http://www.anfp.cl/noticia.php?id_noticia=3652
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Deportes Magallanes|Magallanes]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 12 de agosto de 2009, 20:30
+|estadio     = [[Estadio Santiago Bueras|Santiago Bueras]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Maipú (Chile)|Maipú]])
+|asistencia  = 4.000
+|refe        = Eduardo Rojas
+|goleslocal  = Rodríguez {{gol|57}}
+|golesvisita = [[Luciano Cipriani|Cipriani]] {{gol|90+2}}
+|resultado penalti = 3:5
+|penaltis1 = Rojas {{pengoal}}<br />Cortéz {{pengoal}}<br />[[Gonzalo Abascal|Abascal]] {{pengoal}}<br />Durán {{penfallo|desviado}}
+|penaltis2 = {{pengoal}} [[Rodrigo Barra|Barra]]<br />{{pengoal}} [[Eric Godoy|Godoy]]<br />{{pengoal}} [[Luciano Cipriani|Cipriani]]<br />{{pengoal}} [[Agustín Parra|Parra]]<br />{{pengoal}} [[Franco Asencio|Asencio]]
+|reporte     = http://web.archive.org/web/20090826113011/http://www.anfp.cl/noticia.php?id_noticia=3652
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Atlético Balmaceda
+|resultado   = 0:0
+|visita      = [[Club de Deportes Copiapó|Deportes Copiapó]]
+|fecha       = 13 de agosto de 2009, 19:30
+|estadio     = [[Estadio Municipal Doctor Olegario Henríquez Escalante|Dr. Olegario Henríquez Escalante]]
+|ciudad      = [[San Antonio (Chile)|San Antonio]]
+|asistencia  = 1.200
+|refe        = Ricardo Zúñiga
+|goleslocal  = 
+|golesvisita = 
+|resultado penalti = 1:3
+|penaltis1 = Espinoza {{penfallo}}<br />Pizarro {{penfallo}}<br />Santa María {{pengoal}}<br />Álvarez {{penfallo}}
+|penaltis2 = {{pengoal}} [[Juan José Ossandón|Ossandón]]<br />{{pengoal}} [[Jonathan Jacquet|Jacquet]]<br />{{penfallo}} [[Francisco Michea|Michea]]<br />{{pengoal}} [[Wladimir Herrera|Herrera]]
+|reporte     = http://web.archive.org/web/20090817123410/http://www.anfp.cl/noticia.php?id_noticia=4381
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]]
+|resultado   = 1:2''' (0:0)
+|visita      = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|fecha       = 13 de agosto de 2009, 20:00
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|asistencia  = 1.000
+|refe        = Christian Rojas
+|goleslocal  = Illanes {{gol|73}}
+|golesvisita = Véliz {{gol|62}} <br> [[:en:Julio César Estigarribia|Estigarribia]] {{gol|82}}
+|reporte     = https://aguantelota.blogspot.com/2009/08/con-poco-se-avanza-vial-1-lota-2.html?m=1
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Colchagua Club de Deportes|Colchagua]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Club de Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 19 de agosto de 2009, 16:00
+|estadio     = Complejo Deportivo Quilín
+|ciudad      = [[Santiago de Chile|Santiago]] ([[Peñalolén]])
+|asistencia  = Sin
+|refe        = José Campusano
+|goleslocal  = Núñez {{gol|62}}
+|golesvisita = [[Joel Estay|Estay]] {{gol|89}}
+|resultado penalti = 4:5
+|penaltis1 = Torres Blanco {{pengoal}}<br />Rivera {{penfallo}}<br />Núñez {{pengoal}}<br />Cepeda {{pengoal}}<br />[[Leonardo Espinoza|Espinoza]] {{pengoal}}
+|penaltis2 = {{pengoal}} J. C. Díaz<br />{{pengoal}} Tapia<br />{{pengoal}} [[Matías Sánchez Herrera|Sánchez]]<br />{{pengoal}} [[Gabriel Vilches|Vilches]]<br />{{pengoal}} [[Joel Estay|Estay]]
+|reporte     = http://web.archive.org/web/20090826103223/http://www.anfp.cl/noticia.php?id_noticia=3573
+|suceso      = La primera parte del partido se jugó el 12 de agosto de 2009 en el Estadio Valderrama de [[San Fernando (Chile)|San Fernando]], y debió ser suspendido a los 76 minutos por desperfectos en el sistema de iluminación del terreno de juego. El resto del partido se disputó a puertas cerradas en las canchas de propiedad de la [[Asociación Nacional de Fútbol Profesional|ANFP]] en Quilín.
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Provincial Talagante
+|resultado   = 1:1''' (1:0)
+|visita      = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 19 de agosto de 2009, 19:00
+|estadio     = [[Estadio Municipal Lucas Pacheco Toro|Lucas Pacheco Toro]]
+|ciudad      = [[Talagante]]
+|asistencia  = 1.200
+|refe        = 
+|goleslocal  = Villarroel {{gol|15}}
+|golesvisita = Silva {{gol|79}}
+|resultado penalti = 3:4
+|penaltis1 = Jofré {{pengoal}}<br />Jara {{pengoal}}<br />Ampuero {{penfallo|atajado}}<br />Fierro {{pengoal}}<br />Villarroel {{penfallo|travesaño}}<br />Ormeño {{penfallo|atajado}}
+|penaltis2 = {{penfallo|atajado}} Guerrero<br />{{penfallo|elevado}} [[Omar Riquelme|Riquelme]]<br />{{pengoal}} Silva<br />{{pengoal}} [[Francisco Huaiquipán|Huaiquipán]]<br />{{pengoal}} [[Rodrigo Núñez|Núñez]]<br />{{pengoal}} Figueroa
+|reporte     = https://www.elnortero.cl/admin/render/noticia/20591
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Lord Cochrane
+|resultado   = 0:0
+|visita      = [[San Luis de Quillota|San Luis]]
+|fecha       = 19 de agosto de 2009, 19:30
+|estadio     = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Municipal]]
+|ciudad      = [[Concepción (Chile)|Concepción]]
+|asistencia  = 300
+|refe        = Cristián Andaur
+|goleslocal  = 
+|golesvisita = 
+|resultado penalti = 3:5
+|penaltis1 = Otárola {{pengoal}}<br />Inostroza {{penfallo}}<br />Leal {{pengoal}}<br />Muñoz {{pengoal}}
+|penaltis2 = {{pengoal}} [[Gerson Martínez|Martínez]]<br />{{pengoal}} [[Fernando Alves Machado|Alves Machado]]<br />{{pengoal}} [[Eusebio Díaz|Díaz]]<br />{{pengoal}} Tapia<br />{{pengoal}} [[Mauricio Rojas Ortega|Rojas]]
+|reporte     = https://www.biobiochile.cl/noticias/2009/08/19/san-luis-elimino-a-lord-cochrane-de-la-copa-chile.shtml
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Luchador de [[Coñaripe]]
+|resultado   = 1:2''' (1:0)
+|visita      = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|fecha       = 19 de agosto de 2009, 20:00
+|estadio     = [[Estadio Municipal Matías Vidal Pérez|Municipal]]
+|ciudad      = [[Villarrica (Chile)|Villarrica]]
+|asistencia  = 1.500
+|refe        = 
+|goleslocal  = [[Felipe Hernández|F. Hernández]] {{gol|18}} ([[Autogol|a.g.]])
+|golesvisita = [[Éver Amarilla|Amarilla]] {{gol|50}} <br> [[Rodrigo Pereira|Pereira]] {{gol|85}}
+|reporte     = http://web.archive.org/web/20090907051407/http://www.anfp.cl/noticia.php?id_noticia=3727
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = [[Club de Deportes Pintana|Municipal La Pintana]]
+|resultado   = 1:2''' (0:0)
+|visita      = [[Club Deportivo San Marcos de Arica|San Marcos]]
+|fecha       = 19 de agosto de 2009, 20:00
+|estadio     = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad      = [[Santiago de Chile|Santiago]] ([[La Pintana]])
+|asistencia  = Sin datos sobre
+|refe        = Claudio Aranda
+|goleslocal  = Castillo {{gol|52}}
+|golesvisita = Núñez {{gol|72}} <br> [[Víctor González Cortés|V. González]] {{gol|90+1}}
+|reporte     = https://www.deportesarica.cl/en-infartante-partido-san-marcos-avanza%C2%B3-en-la-copa-chile/
+|suceso      = 
+}}
+<hr style="border:1px dotted" />
+{{Partidos
+|local       = Deportivo Prat
+|resultado   = 1:2''' (0:2)
+|visita      = [[Club Deportivo Provincial Osorno|Provincial Osorno]]
+|fecha       = 19 de agosto de 2009, 21:00
+|estadio     = [[Estadio Fiscal Antonio Ríspoli Díaz|Antonio Ríspoli Díaz]]
+|ciudad      = [[Punta Arenas]]
+|asistencia  = 3.000
+|refe        = José Henríquez
+|goleslocal  = Tagnol {{gol|88|pen.}}
+|golesvisita = M. Ojeda {{gol|26}} <br> [[Miguel Orellana|Orellana]] {{gol|38|pen.}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/copa-chile/provincial-osorno-acabo-con-el-sueno-del-perseverante-deportivo-prat/2009-08-19/234230.html
+|suceso      = 
+}}
+
+<small>
+* '''Nota''': los horarios corresponden a la hora de [[Chile]] ([[UTC|UTC-4]]), excepto el Rapa Nui-Colo Colo
+</small>
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+
+* [[Temporada 2009 del fútbol chileno]]
+* [[Torneo Clausura 2009 (Chile)|Torneo Clausura 2009]]
+* [[Primera B de Chile 2009|Primera B 2009]]
+* [[Tercera A de Chile 2009|Tercera A 2009]]
+* [[Tercera B de Chile 2009|Tercera B 2009]]
+* [[Anexo:Quinta Fase de la Copa Chile 2009]]
+* [[CDF (canal de televisión)|CDF]]
+* [[Canal 13 (Chile)|Canal 13]]
+* [[Asociación Nacional de Fútbol Profesional|ANFP]]
+
+{{Control de autoridades}}
+[[Categoría:Detalle de resultados de la Copa Chile]]
+[[Categoría:Temporada 2009 de fútbol en Chile]]

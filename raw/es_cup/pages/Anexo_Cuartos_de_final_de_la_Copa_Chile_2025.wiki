@@ -1,0 +1,166 @@
+{{AP|Copa Chile 2025}}
+En este anexo se muestra los '''cuartos de final''' de la '''[[Copa Chile 2025]]'''. Participaron 8 equipos y se jugaron partidos de ida y vuelta, los 4 equipos clasificados avanzaron a las [[Anexo:Semifinales de la Copa Chile 2025|semifinales]]. En estos encuentros no rigió la [[regla del gol de visitante]] y en el caso de igualdad en el marcador global estos se hubiesen definido mediante los [[tiros desde el punto penal]].<ref>{{cita web|url=https://www.cnnchile.com/deportes/curico-unido-elimina-universidad-chile-copa-chile-nacional_20250611/|título=Curicó Unido sorprende y elimina a Universidad de Chile de la Copa Chile en el Nacional|obra=[[CNN Chile]]|fechaacceso=25 de junio de 2025}}</ref><ref>{{cita web|url=https://www.alairelibre.cl/noticias/deportes/futbol/universidad-de-chile/el-campeon-fue-eliminado-curico-da-el-golpe-y-deja-fuera-a-la-u-en-la/2025-06-11/195105.html|título=El campeón fue eliminado: Curicó da el golpe y deja fuera a la U en la Copa Chile|obra=[[Radio Cooperativa (Chile)|Radio Cooperativa]]|fechaacceso=25 de junio de 2025}}</ref><ref>{{cita web|url=https://www.alairelibre.cl/noticias/deportes/futbol/copa-chile/cuartos-de-final-de-la-copa-chile-2025-llaves-resultados-fechas-y/2025-06-06/140828.html|título=Cuartos de final de la Copa Chile 2025: llaves, resultados, fechas y equipos clasificados|obra=Al aire libre|fechaacceso=2 de julio de 2025}}</ref>
+
+== Clasificados ==
+: {{small|'''#.°:''' ranking actual de la [https://www.anfp.cl/wp-content/uploads/2025/01/Ranking-CopaChile-2025-VF.pdf Copa Chile]}}
+{| class="wikitable" style="background:#f9f9f9; white-space:nowrap; font-size:90%;"
+|- style="vertical-align:top;"
+!style="min-width:18em; background:#CCDDCC; color:#000000;"|Primera División
+!style="min-width:18em; background:#CCDDCC; color:#000000;"|Primera B
+|- style="vertical-align:top;"
+|
+* {{flagbdr|600px pentasection vertical Black HEX-0753CB.svg}} [[Club Deportivo Huachipato|Huachipato]] {{small|(9)}}
+* {{flagbdr|600px solid HEX-FF0000.svg}} [[Club Deportivo Ñublense|Ñublense]] {{small|(10)}}<ref>{{cita web|url=https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/nublense-derroto-a-magallanes-y-se-cuadro-en-los-cuartos-de-final-de-la/2025-07-01/205039.html|título=Ñublense derrotó a Magallanes y se cuadró en los cuartos de final de la Copa Chile 2025|obra=Cooperativa|fechaacceso=2 de julio de 2025}}</ref>
+* {{flagbdr|600px Verde e Bianco.svg}} [[Audax Italiano]] {{small|(11)}}<ref>{{cita web|url=https://www.emol.com/noticias/Deportes/2025/07/01/1170952/copa-chile-cuadro-octavos.html|título=Ya hay cinco clasificados a cuartos: Cómo va el cuadro de Copa Chile y las llaves que faltan por definir|obra=Emol|fechaacceso=2 de julio de 2025}}</ref>
+* {{flagbdr|Giallo e Nero.svg}} [[Coquimbo Unido]] {{small|(12)}}
+* {{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]] {{small|(21)}}
+* {{flagbdr|600px solid HEX-FF0000.svg}} [[Club de Deportes Limache|Deportes Limache]] {{small|(41)}}<ref>{{cita web|url=https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2025/07/01/tres-equipos-de-primera-avanzan-con-autoridad-a-cuartos-de-copa-chile-asi-esta-quedando-el-cuadro.shtml|título=Tres equipos de Primera avanzan con autoridad a cuartos de Copa Chile: así está quedando el cuadro|obra=biobiochile.cl|fechaacceso=2 de julio de 2025}}</ref>
+|
+* {{flagbdr|600px bisection vertical striped HEX-0B6238 White.svg}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] {{small|(16)}}
+* {{flagbdr|600px diagonal divided HEX-FF0000.svg}} [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] {{small|(22)}}
+* 
+* 
+|}
+
+== Partidos ==
+:{{small|''Los horarios corresponden al [[huso horario]] de [[Chile]] ([[UTC-04:00|UTC-4]]).''}}
+
+=== Santiago Wanderers vs. Deportes La Serena ===
+{{Partido
+|fecha       = {{fecha|9|7|2025}}, 19:00
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1018.svg|18px]]
+|resultado   = 4:2''' (1:0)
+|visita      = [[Archivo:600px Verde e Bianco2.svg|18px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|goleslocal  = [[Matías Pinto|Pinto]] {{gol|31}}<br>[[Gonzalo Jara González|Jara]] {{gol|58}}<br>[[Felipe Chamorro|Chamorro]] {{gol|69}}<br>[[Jeisson Vargas|Vargas]] {{gol|87|pen.}}
+|golesvisita = {{gol|79}} [[Maximiliano Cuadra|Cuadra]]<br>{{gol|90+2}} [[Ethan Espinoza|Espinoza]]
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|asistencia  = 3.096
+|refe        = [[Cristián Garay]]
+|reporte     = https://www.campeonatochileno.cl/match/deportes-la-serena-santiago-wanderers-2025-07-09/
+}}
+----
+{{Partido
+|fecha       = {{fecha|16|7|2025}}, 12:30
+|local       = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco2.svg|18px]]
+|resultado   = 1:5 {{sin negrita|(1:3)}}
+|global      = 3:9
+|visita      = [[Archivo:Flag maroon HEX-7B1018.svg|18px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal  = [[Ethan Espinoza|Espinoza]] {{gol|15}}
+|golesvisita = {{gol|14|pen.}} [[Jeisson Vargas|Vargas]]<br>{{gol|33}} [[Felipe Chamorro|Chamorro]]<br>{{gol|36}} [[Gonzalo Jara González|Jara]]<br>{{gol|56}} [[Matías Pinto|Pinto]]<br>{{gol|88}} [[Sebastián Gallegos|Gallegos]]
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|asistencia  = 2.934
+|refe        = Nicolás Gamboa
+|reporte     = https://www.campeonatochileno.cl/match/santiago-wanderers-deportes-la-serena-2025-07-16/
+}}
+
+=== Coquimbo Unido vs. Deportes Limache ===
+{{Partido
+|fecha       = {{fecha|10|7|2025}}, 20:30
+|local       = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px]]
+|resultado   = 2:1''' (2:1)
+|visita      = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px]] [[Coquimbo Unido]]
+|goleslocal  = [[Nicolás Peñailillo|Peñailillo]] {{gol|4}}<br>[[Abel Francisco Romero|Romero]] {{gol|6}}
+|golesvisita = {{gol|23}} [[Francisco Salinas Concha|Salinas]]
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|asistencia  = 1.213<ref>{{cita web|url=https://www.espn.cl/futbol/partido/_/juegoId/751357/coquimbo-unido-deportes-limache|título=Limache 2-1 Coquimbo (10 de Jul., 2025) Resultado Final|obra=ESPN|fechaacceso=15 de julio de 2025}}</ref>
+|refe        = Francisco Gilabert
+|reporte     = https://www.campeonatochileno.cl/match/deportes-limache-coquimbo-unido-2025-07-10/
+}}
+----
+{{Partido
+|fecha       = {{fecha|13|7|2025}}, 15:00
+|local       = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px]]
+|resultado   = 2:3 {{sin negrita|(0:1)}}
+|global      = 3:5
+|visita      = [[Archivo:600px solid HEX-FF0000.svg|18px]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal  = [[Cecilio Waterman|Waterman]] {{gol|69}}<br>[[Nicolás Johansen|Johansen]] {{gol|85|pen.}}
+|golesvisita = {{gol|28}} [[Dylan Portilla|Portilla]]<br>{{gol|57}} [[Nelson Da Silva|Da Silva]]<br>{{gol|90+4}} [[Daniel Castro Santibáñez|Castro]]
+|estadio     = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 4.068
+|refe        = Reinero Alvarado
+|reporte     = https://www.campeonatochileno.cl/match/coquimbo-unido-deportes-limache-2025-07-13/
+}}
+
+=== Audax Italiano vs. Curicó Unido ===
+{{Partido
+|fecha       = {{fecha|9|7|2025}}, 15:00
+|local       = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rosso.png|18px]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:Verde_e_Bianco.png|18x18px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal  = 
+|golesvisita = {{gol|77}} [[Leonardo Valencia (futbolista)|Valencia]]
+|estadio     = [[Estadio Municipal de Molina|Municipal]]
+|ciudad      = [[Molina (Chile)|Molina]]
+|asistencia  = 691
+|refe        = Hector Jona
+|reporte     = https://www.campeonatochileno.cl/match/curic%c3%b3-unido-audax-italiano-2025-07-09/
+}}
+----
+{{Partido
+|fecha       = {{fecha|16|7|2025}}, 18:00
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px]]
+|resultado   = 1:0 {{sin negrita|(0:0)}}
+|global      = 2:0
+|visita      = [[Archivo:600px Bianco con diagonale Rosso.png|18px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal  = [[Leonardo Valencia (futbolista)|Valencia]] {{gol|67}}
+|golesvisita = 
+|estadio     = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|asistencia  = 2.698
+|refe        = Diego Flores
+|reporte     = https://www.campeonatochileno.cl/match/audax-italiano-curic%c3%b3-unido-2025-07-16/
+}}
+
+=== Huachipato vs. Ñublense ===
+{{Partido
+|fecha       = {{fecha|13|7|2025}}, 17:30
+|local       = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px solid HEX-FF0000.svg|20px|borde]]
+|resultado   = 2:2''' (2:0)
+|visita      = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal  = [[Giovanny Ávalos|Ávalos]] {{gol|9}}<br>[[Martín Rodríguez Torrejón|Rodríguez]] {{gol|34}}
+|golesvisita = {{gol|58}} [[Lionel Altamirano|Altamirano]]<br>{{gol|64}} [[Maximiliano Gutiérrez|Gutiérrez]]
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|asistencia  = 4.983
+|refe        = Felipe González Alveal
+|reporte     = https://www.campeonatochileno.cl/match/%c3%b1ublense-huachipato-2025-07-13/
+}}
+----
+{{Partido
+|fecha       = {{fecha|16|7|2025}}, 15:00
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px]]
+|resultado   = 2:1 {{sin negrita|(2:0)}}
+|global      = 4:3
+|visita      = [[Archivo:600px solid HEX-FF0000.svg|20px|borde]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal  = [[Lionel Altamirano|Altamirano]] {{gol|14}}<br>[[Maximiliano Gutiérrez|Gutiérrez]] {{gol|26}}
+|golesvisita = {{gol|90+7}} [[Gonzalo Sosa|Sosa]]
+|estadio     = [[Estadio Huachipato-CAP Acero|Huachipato-CAP Acero]]
+|ciudad      = [[Talcahuano]]
+|asistencia  = 4.644
+|refe        = [[Cristián Garay]]
+|reporte     = https://www.campeonatochileno.cl/match/huachipato-%c3%b1ublense-2025-07-16-2/
+}}
+
+== Véase también ==
+
+* [[Temporada 2025 del fútbol chileno|Temporada 2025 - Chile]]
+* [[Liga de Primera 2025]]
+* [[Liga de Ascenso 2025]]
+* [[Supercopa de Chile 2025|Supercopa 2025]]
+* [[Anexo:Octavos de final de la Copa Chile 2025|Octavos de final de la Copa Chile 2025]]
+* [[Anexo:Semifinales de la Copa Chile 2025|Semifinales de la Copa Chile 2025]]
+* [[Anexo:Final de la Copa Chile 2025|Final de la Copa Chile 2025]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-sin-azucar/ Sitio oficial de la Copa Chile en anfp.cl].
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2025]]
+[[Categoría:Detalle de resultados de la Copa Chile]]

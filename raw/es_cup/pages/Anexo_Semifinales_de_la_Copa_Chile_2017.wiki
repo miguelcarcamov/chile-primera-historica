@@ -1,0 +1,83 @@
+{{AP|Copa Chile 2017}}
+En las '''Semifinales de la [[Copa Chile 2017]]''', participaron los 4 equipos ganadores de los [[Anexo:Cuartos de Final de la Copa Chile 2017|cuartos de final]]. Se jugaron partidos de ida y '''no había vuelta''', y los 2 clasificados avanzaron a la Final. En estos encuentros no rigió la [[regla del gol de visitante]], pero en caso de igualdad en el marcador global, se definiría mediante [[tiros desde el punto penal]].
+
+== Partidos ==
+=== Universidad de Chile - Deportes Antofagasta ===
+{{Partidos
+|local = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|resultado = 2:0''' (2:0)
+|visita = [[Archivo:600px Azzurro e Bianco (Strisce).png|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|refe = [[Patricio Polic]]
+|fecha = 18 de octubre de 2017, 21:00
+|estadio = [[Estadio Nacional de Chile|Nacional]]
+|ciudad = [[Santiago de Chile|Santiago]] ([[Ñuñoa]])
+|asistencia = 22.207
+|goleslocal = [[Matías Nicolás Rodríguez|Rodríguez]] {{gol|14}}<br />[[Nicolás Guerra (futbolista)|Guerra]] {{gol|45+4}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/noticia/29543/la-u-supera-a-deportes-antofagasta-dando-el-primer-paso-a-la-final
+}}
+{{Partidos
+|local = [[Archivo:600px Azzurro e Bianco (Strisce).png|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado = 1:0''' (0:0)
+|visita = [[Archivo:Blu.png|20px]] [[Club Universidad de Chile|Universidad de Chile]]
+|refe = [[Julio Bascuñán]]
+|fecha = 25 de octubre de 2017, 21:15
+|estadio = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad = [[Antofagasta]]
+|asistencia = 7.000
+|goleslocal = [[Pablo Corral|Corral]] {{gol|87|pen.}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/noticia/29598/la-u-accede-a-la-gran-final-pese-a-caer-frente-a-deportes-antofagasta
+}}
+* ''Universidad de Chile ganó 2-1 en el marcador global''
+
+=== Santiago Wanderers - Huachipato ===
+{{Partidos
+|local = [[Archivo:600px bisection vertical striped HEX-0B6238 White.svg|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado = 1:1''' (1:0)
+|visita = [[Archivo:Azul y Negro (a rayas).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|fecha = 18 de octubre de 2017, 18:00
+|estadio = [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]
+|ciudad = [[Valparaíso]]
+|asistencia = 4.595
+|refe = [[Eduardo Gamboa]]
+|goleslocal = [[Mario López Quintana|López]] {{gol|28}}
+|golesvisita = [[Jorge Miguel Ortega|Ortega]] {{gol|50}}
+|reporte = http://www.anfp.cl/noticia/29537/santiago-wanderers-y-huachipato-dejan-la-llave-abierta-tras-igualar-en-valparaiso
+}}
+{{Partidos
+|local = [[Archivo:Azul y Negro (a rayas).png|20px]] [[Club Deportivo Huachipato|Huachipato]]
+|resultado = 0:0
+|visita = [[Archivo:600px bisection vertical striped HEX-0B6238 White.svg|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha = 25 de octubre de 2017, 18:00
+|estadio = [[Estadio Huachipato-CAP Acero|Huachipato-CAP Acero]]
+|ciudad = [[Talcahuano]]
+|asistencia = 
+|refe = [[Jorge Osorio]]
+|goleslocal = 
+|golesvisita = 
+|reporte = http://www.anfp.cl/noticia/29597/santiago-wanderers-es-el-primer-finalista-tras-vencer-a-huachipato-por-lanzamientos-penales
+|resultado penalti = 3:5
+|penaltis1 = [[Leonardo Povea|Povea]] {{pengol}}<br>[[Jorge Miguel Ortega|Ortega]] {{pengol}}<br>[[Claudio Sepúlveda|Sepúlveda]] {{pengol}}<br>[[Matheo Zoch|Zoch]] {{penfallo}}
+|penaltis2 = {{pengol}} [[Enzo Gutiérrez|Gutiérrez]]<br>{{pengol}} [[Jean Paul Pineda|Pineda]]<br>{{pengol}} [[Marco Medel|Medel]]<br>{{pengol}} [[Gabriel Castellón|Castellón]]<br>{{pengol}} [[César Cortés|Cortés]]
+}}
+* ''Santiago Wanderers empató 1-1 en el marcador global pero ganó después de disputar una [[Tiros desde el punto penal|tanda de penaltis]]''
+
+== Véase también ==
+
+* [[Temporada 2017 del fútbol chileno]]
+* [[Torneo de Transición 2017 (Chile)|Torneo de Transición 2017]]
+* [[Torneo de Transición Primera B de Chile 2017|Torneo de Transición B 2017]]
+* [[Torneo de Transición Segunda División Profesional de Chile 2017|Transición Segunda División 2017]]
+* [[Copa Chile 2017]]
+* [[Anexo:Primera Fase de la Copa Chile 2017]]
+* [[Anexo:Octavos de Final de la Copa Chile 2017]]
+* [[Anexo:Cuartos de Final de la Copa Chile 2017]]
+* [[Anexo:Final de la Copa Chile 2017]]
+* [[Supercopa de Chile 2017]]
+* [[Supercopa de Chile 2018]]
+* [[Canal del Fútbol|CDF]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2017]]

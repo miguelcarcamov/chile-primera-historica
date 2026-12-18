@@ -1,0 +1,1522 @@
+{{AP|Copa Chile 2023}}
+La '''Fase Nacional''' de la Copa Chile 2023, es la cuarta y última instancia de la copa nacional. En esta instancia, los ganadores de las 4 zonas regionales, disputarán las Semifinales y la Final, para definir al equipo, que se coronará campeón de esta edición.<ref>{{cita web
+|url=https://tntsports.cl/copachile/Asi-quedo-el-sorteo-de-la-Copa-Chile-Easy-2023-20230323-0024.html/
+|título=Así quedó el sorteo de la Copa Chile Easy 2023
+|sitioweb=tntsports.cl}}</ref>
+
+Todos los encuentros de la semifinal, serán en partidos de ida y vuelta, con una tanda de penales, si es que en el marcador global, finaliza en empate y la Final será a partido único, con una tanda de penales, si es que los 90 minutos de la Final, también finaliza en empate.
+
+== Participantes ==
+
+<!-- PRIMERA PRESENTACIÓN -->
+{| width=100%
+|- align=center <!-- {{Bandera|Región de ?|tamaño=60px}} -->
+!width=16,66%|{{Bandera|Antofagasta|tamaño=60px}}
+!width=16,66%|{{Bandera|Metropolitana|tamaño=60px}}
+!width=16,66%|{{Bandera|Metropolitana|tamaño=60px}}
+!width=16,66%|{{Bandera|Biobío|tamaño=60px}}
+|- align=center
+! [[Club de Deportes Cobreloa|Cobreloa]] (Zona Norte)
+! [[Club Social y Deportivo Colo-Colo|Colo-Colo]] (Zona Centro Norte)
+! [[Deportes Magallanes|Magallanes]] (Zona Centro Sur)
+! [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] (Zona Sur)
+|- align=center <!-- Rellenar con {{creciente}} {{estable}} , según sea el caso -->
+! {{estable}}
+! {{estable}}
+! {{estable}}
+! {{estable}}
+|-
+!
+{{Camiseta
+|pattern_la  =
+|pattern_b   =
+|pattern_ra  =
+|pattern_sh  =
+|pattern_so  =
+|leftarm         =  FF6600
+|body            =  FF6600
+|rightarm       =  FF6600
+|shorts          =  FF6600
+|socks           =  FF6600
+|type_la = svg
+|type_b =  svg
+|type_ra = svg
+|type_sh = svg
+|type_so = svg
+}}
+!
+{{Camiseta
+|pattern_la  =  _colocolo23h
+|pattern_b   =  _colocolo23h
+|pattern_ra  = _colocolo23h
+|pattern_sh  = _colocolo23h
+|pattern_so  = _3_stripes_black
+|leftarm       = FFFFFF
+|body          = FFFFFF
+|rightarm     = FFFFFF
+|shorts         = 000000
+|socks         = FFFFFF
+}}
+!
+{{Camiseta
+|pattern_la   = _whiteborder
+|pattern_b    = _magallanes2023h
+|pattern_ra   = _whiteborder
+|pattern_sh  = _magallanes2023h
+|pattern_so  = 
+|leftarm        = 66CCEE
+|body           = 66CCEE
+|rightarm      = 66CCEE
+|shorts          = FFFFFF
+|socks           = FFFFFF
+|type_la = svg
+|type_b =  svg
+|type_ra = svg
+|type_sh = svg
+|type_so = svg
+}}
+!
+{{Camiseta
+|pattern_la =
+|pattern_b =
+|pattern_ra =
+|pattern_sh =
+|pattern_so =
+|leftarm       =  FFF100
+|body          =  FFF100
+|rightarm     =  FFF100
+|shorts        =  FFF100
+|socks         =  FFF100
+|type_la = svg
+|type_b =  svg
+|type_ra = svg
+|type_sh = svg
+|type_so = svg
+}}
+|}
+
+== Cuadro ==
+
+El equipo que se corona campeón de este torneo, clasificaba automáticamente como «Chile 4» a la [[Copa Libertadores de América|Copa Libertadores 2024]], como señala la base del torneo, pero debido a que [[Club Social y Deportivo Colo-Colo|Colo-Colo]] clasificó al torneo de La Gloria Eterna, mediante el torneo de la Primera División (3° lugar) y que [[Deportes Magallanes|Magallanes]] descendió de categoría, la tabla se movió una plaza, quedando el cupo para [[Club Deportivo Palestino|Palestino]], que terminó en el 4° lugar del torneo de la Primera División.
+
+{| style="white-space:nowrap;"
+|valign=top|
+{{Copa
+| seed-width = 40
+| team-width = 200
+| score-width= 40
+| seeds = <!-- "no" si no se quieren mostrar los "seeds" -->
+
+| RD1= Semifinal
+| RD1-seed1=12
+| RD1-team1={{Bandera|Antofagasta|tamaño=18px}} [[Club de Deportes Cobreloa|Cobreloa]]
+| RD1-score1-1=2
+| RD1-score1-2=0
+| RD1-score1-3=2
+| RD1-seed2=1
+| RD1-team2={{Bandera|Metropolitana|tamaño=18px}} '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+| RD1-score2-1='''2'''
+| RD1-score2-2='''1'''
+| RD1-score2-3='''3'''
+
+| RD1-seed3=5
+| RD1-team3={{Bandera|Metropolitana|tamaño=18px}} '''[[Deportes Magallanes|Magallanes]]'''
+| RD1-score3-1='''3'''
+| RD1-score3-2='''1'''
+| RD1-score3-3='''4'''
+| RD1-seed4=17
+| RD1-team4={{Bandera|Biobío|tamaño=18px}} [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+| RD1-score4-1=1
+| RD1-score4-2=2
+| RD1-score4-3=3
+
+| RD2= Final
+| RD2-seed1=1
+| RD2-team1={{Bandera|Metropolitana|tamaño=18px}} '''[[Club Social y Deportivo Colo-Colo|Colo-Colo]]'''
+| RD2-score1= '''3'''
+| RD2-seed2=5
+| RD2-team2={{Bandera|Metropolitana|tamaño=18px}} [[Deportes Magallanes|Magallanes]]
+| RD2-score2= 1
+}}
+|}
+{{clear}}
+
+== Semifinales ==
+=== Cobreloa vs. Colo-Colo ===
+
+{{Partido
+|fecha        = {{fecha|27|9|2023}}, 18:00
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado    = 2:2''' (1:1)
+|visita       = [[Archivo:Bianco e Nero.svg|18px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[David Escalante|Escalante]] {{gol|18}} <br> [[Cristian Insaurralde|Insaurralde]] {{gol|72|pen.}}
+|golesvisita  = {{gol|31}} [[Carlos Palacios|Palacios]] <br> {{gol|65|pen.}} [[Leonardo Gil|Gil]]
+|estadio      = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad       = [[Calama]]
+|asistencia   = 8.975
+|refe         = [[Héctor Jona]]
+|var           = Rodrigo Carvajal
+|reporte      = https://campeonatochileno.cl/noticia/9822/igualdad-entre-cobreloa-y-colo-colo-en-calama
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|10|2023}}, 19:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|18px]]
+|resultado    = 1:0''' (0:0)
+|global       = 3:2
+|visita       = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal   = [[Maximiliano Falcón|Falcón]] {{gol|81}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 39.092
+|refe         = José Cabero
+|var           = Juan Lara
+|reporte      = https://campeonatochileno.cl/noticia/9872/colo-colo-gano-a-cobreloa-y-paso-a-la-final
+|resultado penalti = 
+|penaltis1    =
+|penaltis2    = 
+}}
+
+:'''[[Club Social y Deportivo Colo-Colo|Colo-Colo]] ganó por 3-2 en el marcador global y clasificó a la Final de la [[Copa Chile 2023]].
+
+==== Partido de ida ====
+
+{{Ficha partido de fútbol
+| NOMBRE LOCAL = [[Club de Deportes Cobreloa|Cobreloa]]
+| NOMBRE VISITA =  [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| RESULTADO LOCAL = 2
+| RESULTADO VISITA  = 2
+| BANDERA LOCAL     = Arancio Calama.png
+| BANDERA VISITA      = Bianco e Nero.svg
+| JORNADA = Semifinal de ida de la [[Copa Chile 2023|Copa Chile Easy 2023]]
+| LUGAR = [[Estadio Zorros del Desierto]], [[Calama]]
+| FECHA = Miércoles 27 de septiembre de 2023, 18:00 ([[UTC-03:00|UTC-3]])
+| ASISTENTES = 8.975
+| ARBITRO CENTRAL = {{Bandera|CHI}} Héctor Jona
+| ARBITRO ASISTENTE 1 = {{Bandera|CHI}} Claudio Urrutia
+| ARBITRO ASISTENTE 2 = {{Bandera|CHI}} Manuel Marín
+| CUARTO ARBITRO = {{Bandera|CHI}} Víctor Abarzúa
+| QUINTO ARBITRO = 
+| ARBITRO VAR = {{bandera|CHI}} Rodrigo Carvajal
+| ARBITRO VARASISTENTE 1 = {{bandera|CHI}} Sebastián Pérez
+
+| REPORTE = 
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM LOCAL 1 = 1
+| POS LOCAL 1 = {{POR}}
+| JUGADOR LOCAL 1 = {{Bandera|CHI}} [[Hugo Araya]] {{cap|12px}}
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = 4
+| POS LOCAL 2 = {{DEF}}
+| JUGADOR LOCAL 2 = {{Bandera|CHI}} [[Bastián San Juan]]
+| MIN CAMBIO LOCAL 2 = 
+
+| NUM LOCAL 3 = 45
+| POS LOCAL 3 = {{DEF}}
+| JUGADOR LOCAL 3 = {{Bandera|CHI}} [[Bastián Tapia]]
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 24
+| POS LOCAL 4 = {{DEF}}
+| JUGADOR LOCAL 4 = {{Bandera|CHI}} [[Luis García Varas|Luis García]]
+| MIN CAMBIO LOCAL 4 = 61'
+
+| NUM LOCAL 5 = 6
+| POS LOCAL 5 = {{DEF}}
+| JUGADOR LOCAL 5 = {{Bandera|CHI}} [[Nicolás Palma]]
+| MIN CAMBIO LOCAL 5 = 
+
+| NUM LOCAL 6 = 21
+| POS LOCAL 6 = {{DEF}}
+| JUGADOR LOCAL 6 = {{Bandera|CHI}} [[Rivaldo Hernández]]
+| MIN CAMBIO LOCAL 6 = 
+
+| NUM LOCAL 7 = 20
+| POS LOCAL 7 = {{MED}}
+| JUGADOR LOCAL 7 = {{Bandera|CHI}} [[Felipe Villagrán]]
+| MIN CAMBIO LOCAL 7 =
+
+| NUM LOCAL 8 = 37
+| POS LOCAL 8 = {{MED}}
+| JUGADOR LOCAL 8 = {{Bandera|CHI}} [[Bastián Valdés]]
+| MIN CAMBIO LOCAL 8 = 66'
+
+| NUM LOCAL 9 = 10
+| POS LOCAL 9 = {{MED}}
+| JUGADOR LOCAL 9 = {{Bandera|CHI}} [[Ignacio Jara]]
+| MIN CAMBIO LOCAL 9 = 61'
+
+| NUM LOCAL 10 = 11
+| POS LOCAL 10 = {{DEL}}
+| JUGADOR LOCAL 10 = {{Bandera|ARG}} [[Nicolás Gauna]]
+| MIN CAMBIO LOCAL 10 = 61'
+
+| NUM LOCAL 11 = 9
+| POS LOCAL 11 = {{DEL}}
+| JUGADOR LOCAL 11 = {{Bandera|ARG}} [[David Escalante]]
+| MIN CAMBIO LOCAL 11 = 66'
+| D.T. LOCAL = {{Bandera|CHI}} [[Emiliano Astorga]]
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM VISITA 1 = 30
+| POS VISITA 1 = {{POR}}
+| JUGADOR VISITA 1 = {{Bandera|CHI}} [[Fernando de Paul]]
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 13
+| POS VISITA 2 = {{DEF}}
+| JUGADOR VISITA 2 = {{Bandera|CHI}} [[Bruno Gutiérrez]]
+| MIN CAMBIO VISITA 2 = 
+
+| NUM VISITA 3 = 37
+| POS VISITA 3 = {{DEF}}
+| JUGADOR VISITA 3 = {{Bandera|URU}} [[Maximiliano Falcón]]
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = 4
+| POS VISITA 4 = {{DEF}}
+| JUGADOR VISITA 4 = {{Bandera|URU}} [[Alan Saldivia]]
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = 21
+| POS VISITA 5 = {{DEF}}
+| JUGADOR VISITA 5 = {{Bandera|CHI}} [[Erick Wiemberg]]
+| MIN CAMBIO VISITA 5 = 
+
+| NUM VISITA 6 = 6
+| POS VISITA 6 = {{MED}}
+| JUGADOR VISITA 6 = {{Bandera|CHI}} [[César Fuentes]]
+| MIN CAMBIO VISITA 6 = 
+
+| NUM VISITA 7 = 8
+| POS VISITA 7 = {{MED}}
+| JUGADOR VISITA 7 = {{Bandera|CHI}} [[Esteban Pavez]] {{cap|12px}}
+| MIN CAMBIO VISITA 7 = 
+
+| NUM VISITA 8 = 5
+| POS VISITA 8 = {{MED}}
+| JUGADOR VISITA 8 = {{Bandera|CHI}} [[Leonardo Gil]]
+| MIN CAMBIO VISITA 8 = 86'
+
+| NUM VISITA 9 = 7
+| POS VISITA 9 = {{DEL}}
+| JUGADOR VISITA 9 = {{Bandera|CHI}} [[Carlos Palacios Núñez|Carlos Palacios]]
+| MIN CAMBIO VISITA 9 = 59'
+
+| NUM VISITA 10 = 11
+| POS VISITA 10 = {{DEL}}
+| JUGADOR VISITA 10 = {{Bandera|CHI}} [[Marcos Bolados]]
+| MIN CAMBIO VISITA 10 = 55'
+
+| NUM VISITA 11 = 9
+| POS VISITA 11 = {{DEL}}
+| JUGADOR VISITA 11 = {{Bandera|CHI}} [[Damián Pizarro]]
+| MIN CAMBIO VISITA 11 = 
+| D.T. VISITA = {{Bandera|BOL}} [[Gustavo Quinteros]]
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = 23
+| POS SUPL LOCAL 1 = {{mdc}}
+| SUPLENTE LOCAL 1 = {{Bandera|ARG}} [[Matías Ballini]]
+| MIN CAMBIO SUPL LOCAL 1 = 61'
+
+| NUM SUPL LOCAL 2 = 15
+| POS SUPL LOCAL 2 = {{mdc}}
+| SUPLENTE LOCAL 2 = {{Bandera|CHI}} [[Martín Villarroel]]
+| MIN CAMBIO SUPL LOCAL 2 = 61'
+
+| NUM SUPL LOCAL 3 = 46
+| POS SUPL LOCAL 3 = {{del}}
+| SUPLENTE LOCAL 3 = {{Bandera|CHI}} [[Sergio Vergara Sáez|Sergio Vergara]]
+| MIN CAMBIO SUPL LOCAL 3 = 61'
+
+| NUM SUPL LOCAL 4 = 29
+| POS SUPL LOCAL 4 = {{del}}
+| SUPLENTE LOCAL 4 = {{Bandera|ARG}} [[Gustavo Gotti]]
+| MIN CAMBIO SUPL LOCAL 4 = 66'
+
+| NUM SUPL LOCAL 5 = 7
+| POS SUPL LOCAL 5 = {{del}}
+| SUPLENTE LOCAL 5 = {{Bandera|ARG}} [[Cristian Insaurralde]]
+| MIN CAMBIO SUPL LOCAL 5 = 66'
+
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = 24
+| POS SUPL VISITA 1 = {{del}}
+| SUPLENTE VISITA 1 = {{Bandera|CHI}} [[Jordhy Thompson]]
+| MIN CAMBIO SUPL VISITA 1= 55'
+
+| NUM SUPL VISITA 2 = 18
+| POS SUPL VISITA 2 = {{del}}
+| SUPLENTE VISITA 2 = {{Bandera|ARG}} [[Agustín Bouzat]]
+| MIN CAMBIO SUPL VISITA 2 = 59'
+
+| NUM SUPL VISITA 3 = 22
+| POS SUPL VISITA 3 = {{del}}
+| SUPLENTE VISITA 3 = {{Bandera|CHI}} [[Leandro Benegas]]
+| MIN CAMBIO SUPL VISITA 3 = 86'
+
+| NUM SUPL VISITA 4 = 
+| POS SUPL VISITA 4 = {{mdc}}
+| SUPLENTE VISITA 4 = {{Bandera|}}
+| MIN CAMBIO SUPL VISITA 4 = 
+| NUM SUPL VISITA 5 = 
+| POS SUPL VISITA 5 = {{mdc}}
+| SUPLENTE VISITA 5 = {{Bandera|}}
+| MIN CAMBIO SUPL VISITA 5 = 
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|18}} <br> {{gol|71}}
+| GOLES LOCAL = {{Bandera|ARG}} [[David Escalante]]<br>{{Bandera|ARG}} [[Cristian Insaurralde]] (De Penal)
+| RESULTADO GOLES LOCAL = 1:0<br>2:2
+| MIN TARJETAS AMARILLAS LOCAL = {{yel|9}}<br>{{yel|63}}<br>{{yel|90+5}}  
+| TARJETAS AMARILLAS LOCAL = {{Bandera|ARG}} [[David Escalante]]<br>{{Bandera|ARG}} [[Matías Ballini]]<br>{{Bandera|ARG}} [[Cristian Insaurralde]] 
+| MIN TARJETAS ROJAS LOCAL = 
+| TARJETAS ROJAS LOCAL =
+| PENALES LOCAL = 
+| RESULTADO PENALES LOCAL = 
+| TIRADORES LOCAL = 
+
+| MIN GOLES VISITA = {{gol|30}} <br> {{gol|65}}
+| GOLES VISITA = {{Bandera|CHI}} [[Carlos Palacios Núñez|Carlos Palacios]]<br>{{Bandera|CHI}} [[Leonardo Gil]] (De Penal)
+| RESULTADO GOLES VISITA = 1:1<br>1:2
+| MIN TARJETAS AMARILLAS VISITA = {{yel|33}}<br>{{yel|39}}<br>{{yel|79}}<br>{{yel|89}}   
+| TARJETAS AMARILLAS VISITA = {{Bandera|CHI}} [[Erick Wiemberg]]<br>{{Bandera|CHI}} [[Leonardo Gil]]<br>{{Bandera|CHI}} [[Esteban Pavez]]<br>{{Bandera|CHI}} [[Bruno Gutiérrez]] 
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+| PENALES VISITA                 = 
+| RESULTADO PENALES VISITA       = 
+| TIRADORES VISITA               = 
+<!-- Uniforme Equipo Local -->
+| LOCAL patrón_izq     = 
+| LOCAL patrón_cuerpo  = 
+| LOCAL patrón_der     = 
+| LOCAL patrón_pan     = 
+| LOCAL patrón_med     = 
+| LOCAL izquierdo      = 
+| LOCAL cuerpo         = 
+| LOCAL derecho        = 
+| LOCAL shorts         = 
+| LOCAL medias         = 
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq    = 
+| VISITA patrón_cuerpo = 
+| VISITA patrón_der    = 
+| VISITA patrón_pan    = 
+| VISITA patrón_med    = 
+| VISITA izquierdo     = 
+| VISITA cuerpo        = 
+| VISITA derecho       = 
+| VISITA shorts        = 
+| VISITA medias        = 
+<!-- Formación -->
+| GRAFICO FORMACION       = Soccer Field Transparant.svg
+<!-- Estadísticas -->
+| POSESION LOCAL          = 
+| POSESION VISITA         = 
+| TIROS LOCAL             = 
+| TIROS VISITA            = 
+| TIROS AL ARCO LOCAL     = 
+| TIROS AL ARCO VISITA    = 
+| FALTAS LOCAL            = 
+| FALTAS VISITA           = 
+| ESQUINA LOCAL           = 
+| ESQUINA VISITA          = 
+| LIBRES LOCAL            = 
+| LIBRES VISITA           = 
+| PENAL LOCAL             = 
+| PENAL VISITA            = 
+| FUERAS LOCAL            = 
+| FUERAS VISITA           = 
+}}
+
+==== Partido de vuelta ====
+
+{{Ficha partido de fútbol
+| NOMBRE LOCAL = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| NOMBRE VISITA = [[Club de Deportes Cobreloa|Cobreloa]]
+| RESULTADO LOCAL = 1
+| RESULTADO VISITA  = 0
+| BANDERA LOCAL     = Bianco e Nero.svg
+| BANDERA VISITA      = Arancio Calama.png
+| JORNADA = Semifinal de vuelta de la [[Copa Chile 2023|Copa Chile Easy 2023]]
+| LUGAR = [[Estadio Monumental (Chile)|Estadio Monumental David Arellano]], [[Macul]], [[Santiago de Chile|Santiago]]
+| FECHA = Miércoles 4 de octubre de 2023, 19:00 ([[UTC-03:00|UTC-3]])
+| ASISTENTES = 39.092
+| ARBITRO CENTRAL = {{Bandera|CHI}} José Cabero
+| ARBITRO ASISTENTE 1 = {{Bandera|CHI}} Miguel Rocha
+| ARBITRO ASISTENTE 2 = {{Bandera|CHI}} Wladimir Muñoz
+| CUARTO ARBITRO = {{Bandera|CHI}} Miguel Araos
+| QUINTO ARBITRO = 
+| ARBITRO VAR = {{bandera|CHI}} Juan Lara
+| ARBITRO VARASISTENTE 1 = {{bandera|CHI}} Carlos Venegas
+
+| REPORTE = 
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM LOCAL 1 = 30
+| POS LOCAL 1 = {{POR}}
+| JUGADOR LOCAL 1 = {{Bandera|CHI}} [[Fernando de Paul]]
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = 13
+| POS LOCAL 2 = {{DEF}}
+| JUGADOR LOCAL 2 = {{Bandera|CHI}} [[Bruno Gutiérrez]]
+| MIN CAMBIO LOCAL 2 = 46'
+
+| NUM LOCAL 3 = 37
+| POS LOCAL 3 = {{DEF}}
+| JUGADOR LOCAL 3 = {{Bandera|URU}} [[Maximiliano Falcón]]
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 4
+| POS LOCAL 4 = {{DEF}}
+| JUGADOR LOCAL 4 = {{Bandera|URU}} [[Alan Saldivia]]
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = 21
+| POS LOCAL 5 = {{DEF}}
+| JUGADOR LOCAL 5 = {{Bandera|CHI}} [[Erick Wiemberg]]
+| MIN CAMBIO LOCAL 5 = 
+
+| NUM LOCAL 6 = 6
+| POS LOCAL 6 = {{MED}}
+| JUGADOR LOCAL 6 = {{Bandera|CHI}} [[César Fuentes]]
+| MIN CAMBIO LOCAL 6 = 72'
+
+| NUM LOCAL 7 = 34
+| POS LOCAL 7 = {{MED}}
+| JUGADOR LOCAL 7 = {{Bandera|CHI}} [[Vicente Pizarro]] {{cap|12px}}
+| MIN CAMBIO LOCAL 7 =
+
+| NUM LOCAL 8 = 10
+| POS LOCAL 8 = {{MED}}
+| JUGADOR LOCAL 8 = {{Bandera|CHI}} [[Pablo Parra]]
+| MIN CAMBIO LOCAL 8 = 84'
+
+| NUM LOCAL 9 = 18
+| POS LOCAL 9 = {{DEL}}
+| JUGADOR LOCAL 9 = {{Bandera|ARG}} [[Agustín Bouzat]]
+| MIN CAMBIO LOCAL 9 = 46'
+
+| NUM LOCAL 10 = 24
+| POS LOCAL 10 = {{DEL}}
+| JUGADOR LOCAL 10 = {{Bandera|CHI}} [[Jordhy Thompson]]
+| MIN CAMBIO LOCAL 10 = 72'
+
+| NUM LOCAL 11 = 9
+| POS LOCAL 11 = {{DEL}}
+| JUGADOR LOCAL 11 = {{Bandera|CHI}} [[Damián Pizarro]]
+| MIN CAMBIO LOCAL 11 = 
+| D.T. LOCAL = {{Bandera|BOL}} [[Gustavo Quinteros]]
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM VISITA 1 = 1
+| POS VISITA 1 = {{POR}}
+| JUGADOR VISITA 1 = {{Bandera|CHI}} [[Hugo Araya]] {{cap|12px}}
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 4
+| POS VISITA 2 = {{DEF}}
+| JUGADOR VISITA 2 = {{Bandera|CHI}} [[Bastián San Juan]]
+| MIN CAMBIO VISITA 2 = 
+
+| NUM VISITA 3 = 45
+| POS VISITA 3 = {{DEF}}
+| JUGADOR VISITA 3 = {{Bandera|CHI}} [[Bastián Tapia]]
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = 6
+| POS VISITA 4 = {{DEF}}
+| JUGADOR VISITA 4 = {{Bandera|CHI}} [[Nicolás Palma]]
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = 21
+| POS VISITA 5 = {{DEF}}
+| JUGADOR VISITA 5 = {{Bandera|CHI}} [[Rivaldo Hernández]]
+| MIN CAMBIO VISITA 5 = 
+
+| NUM VISITA 6 = 15
+| POS VISITA 6 = {{MED}}
+| JUGADOR VISITA 6 = {{Bandera|CHI}} [[Martín Villarroel]]
+| MIN CAMBIO VISITA 6 = 
+
+| NUM VISITA 7 = 20
+| POS VISITA 7 = {{MED}}
+| JUGADOR VISITA 7 = {{Bandera|CHI}} [[Felipe Villagrán]]
+| MIN CAMBIO VISITA 7 = 84'
+
+| NUM VISITA 8 = 10
+| POS VISITA 8 = {{MED}}
+| JUGADOR VISITA 8 = {{Bandera|CHI}} [[Ignacio Jara]]
+| MIN CAMBIO VISITA 8 = 69'
+
+| NUM VISITA 9 = 11
+| POS VISITA 9 = {{DEL}}
+| JUGADOR VISITA 9 = {{Bandera|ARG}} [[Nicolás Gauna]]
+| MIN CAMBIO VISITA 9 = 84'
+
+| NUM VISITA 10 = 46
+| POS VISITA 10 = {{DEL}}
+| JUGADOR VISITA 10 = {{Bandera|CHI}} [[Sergio Vergara Sáez|Sergio Vergara]]
+| MIN CAMBIO VISITA 10 = 69'
+
+| NUM VISITA 11 = 9
+| POS VISITA 11 = {{DEL}}
+| JUGADOR VISITA 11 = {{Bandera|ARG}} [[David Escalante]]
+| MIN CAMBIO VISITA 11 = 76'
+| D.T. VISITA = {{Bandera|CHI}} [[Emiliano Astorga]]
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = 5
+| POS SUPL LOCAL 1 = {{mdc}}
+| SUPLENTE LOCAL 1 = {{Bandera|CHI}} [[Leonardo Gil]]
+| MIN CAMBIO SUPL LOCAL 1 = 46'
+
+| NUM SUPL LOCAL 2 = 32
+| POS SUPL LOCAL 2 = {{mdc}}
+| SUPLENTE LOCAL 2 = {{Bandera|CHI}} [[Óscar Opazo]]
+| MIN CAMBIO SUPL LOCAL 2 = 46'
+
+| NUM SUPL LOCAL 3 = 22
+| POS SUPL LOCAL 3 = {{del}}
+| SUPLENTE LOCAL 3 = {{Bandera|CHI}} [[Leandro Benegas]]
+| MIN CAMBIO SUPL LOCAL 3 = 72'
+
+| NUM SUPL LOCAL 4 = 17
+| POS SUPL LOCAL 4 = {{mdc}}
+| SUPLENTE LOCAL 4 = {{Bandera|COL}} [[Fabián Castillo]]
+| MIN CAMBIO SUPL LOCAL 4 = 72'
+
+| NUM SUPL LOCAL 5 = 3
+| POS SUPL LOCAL 5 = {{def}}
+| SUPLENTE LOCAL 5 = {{Bandera|CHI}} [[Daniel Gutiérrez]]
+| MIN CAMBIO SUPL LOCAL 5 = 84'
+
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = 19
+| POS SUPL VISITA 1 = {{del}}
+| SUPLENTE VISITA 1 = {{Bandera|CHI}} [[Joaquín Agüero]]
+| MIN CAMBIO SUPL VISITA 1= 69'
+
+| NUM SUPL VISITA 2 = 22
+| POS SUPL VISITA 2 = {{mdc}}
+| SUPLENTE VISITA 2 = {{Bandera|CHI}} [[Bryan Ogaz]]
+| MIN CAMBIO SUPL VISITA 2 = 69'
+
+| NUM SUPL VISITA 3 = 29
+| POS SUPL VISITA 3 = {{del}}
+| SUPLENTE VISITA 3 = {{Bandera|ARG}} [[Gustavo Gotti]]
+| MIN CAMBIO SUPL VISITA 3 = 76'
+
+| NUM SUPL VISITA 4 = 17
+| POS SUPL VISITA 4 = {{mdc}}
+| SUPLENTE VISITA 4 = {{Bandera|CHI}} [[Kevin Harbottle]]
+| MIN CAMBIO SUPL VISITA 4 = 84'
+| NUM SUPL VISITA 5 = 3
+| POS SUPL VISITA 5 = {{def}}
+| SUPLENTE VISITA 5 = {{Bandera|CHI}} [[Yerko Águila]]
+| MIN CAMBIO SUPL VISITA 5 = 84'
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|81}}
+| GOLES LOCAL = {{Bandera|URU}} [[Maximiliano Falcón]]
+| RESULTADO GOLES LOCAL = 1:0
+| MIN TARJETAS AMARILLAS LOCAL = {{yel|45+2}}
+| TARJETAS AMARILLAS LOCAL = {{Bandera|URU}} [[Maximiliano Falcón]]
+| MIN TARJETAS ROJAS LOCAL = {{exp|85}}
+| TARJETAS ROJAS LOCAL = {{Bandera|URU}} [[Alan Saldivia]]
+| PENALES LOCAL = 
+| RESULTADO PENALES LOCAL = 
+| TIRADORES LOCAL = 
+
+| MIN GOLES VISITA =
+| GOLES VISITA = 
+| RESULTADO GOLES VISITA = 
+| MIN TARJETAS AMARILLAS VISITA = {{yel|23}}<br>{{yel|89}}
+| TARJETAS AMARILLAS VISITA = {{Bandera|CHI}} [[Bastián San Juan]]<br>{{Bandera|CHI}} [[Bastián Tapia]]
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+| PENALES VISITA                 = 
+| RESULTADO PENALES VISITA       = 
+| TIRADORES VISITA               = 
+<!-- Uniforme Equipo Local -->
+| LOCAL patrón_izq     = 
+| LOCAL patrón_cuerpo  = 
+| LOCAL patrón_der     = 
+| LOCAL patrón_pan     = 
+| LOCAL patrón_med     = 
+| LOCAL izquierdo      = 
+| LOCAL cuerpo         = 
+| LOCAL derecho        = 
+| LOCAL shorts         = 
+| LOCAL medias         = 
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq    = 
+| VISITA patrón_cuerpo = 
+| VISITA patrón_der    = 
+| VISITA patrón_pan    = 
+| VISITA patrón_med    = 
+| VISITA izquierdo     = 
+| VISITA cuerpo        = 
+| VISITA derecho       = 
+| VISITA shorts        = 
+| VISITA medias        = 
+<!-- Formación -->
+| GRAFICO FORMACION       = Soccer Field Transparant.svg
+<!-- Estadísticas -->
+| POSESION LOCAL          = 
+| POSESION VISITA         = 
+| TIROS LOCAL             = 
+| TIROS VISITA            = 
+| TIROS AL ARCO LOCAL     = 
+| TIROS AL ARCO VISITA    = 
+| FALTAS LOCAL            = 
+| FALTAS VISITA           = 
+| ESQUINA LOCAL           = 
+| ESQUINA VISITA          = 
+| LIBRES LOCAL            = 
+| LIBRES VISITA           = 
+| PENAL LOCAL             = 
+| PENAL VISITA            = 
+| FUERAS LOCAL            = 
+| FUERAS VISITA           = 
+}}
+
+=== Magallanes vs. Universidad de Concepción ===
+
+{{Partido
+|fecha        = {{fecha|27|9|2023}}, 20:30
+|local        = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu3-Flag.svg|18px]]
+|resultado    = 1:3''' (0:2)
+|visita       = [[Archivo:600px H Stripes Blue HEX-83D2F3 White.svg|18px]] [[Deportes Magallanes|Magallanes]]
+|goleslocal   = [[Eric Ahumada|Ahumada]] {{gol|58}}
+|golesvisita  = {{gol|35}} [[Manuel Vicuña Martínez|Vicuña]]<br>{{gol|44|pen.}} [[Thomas Jones|Jones]]<br>{{gol|90+4}} [[Javier Quiroz|Quiroz]]
+|estadio      = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Ester Roa]]
+|ciudad       = [[Concepción (Chile)|Concepción]]
+|asistencia   = 
+|refe         = Fernando Véjar
+|var           = Juan Sepúlveda
+|reporte      = https://campeonatochileno.cl/noticia/9823/magallanes-saco-ventaja-ante-universidad-de-concepcion
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|10|2023}}, 15:30
+|local        = [[Deportes Magallanes|Magallanes]] [[Archivo:600px H Stripes Blue HEX-83D2F3 White.svg|18px]]
+|resultado    = 1:2''' (1:1)
+|global       = 4:3
+|visita       = [[Archivo:600px Giallo e Blu3-Flag.svg|18px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal   = [[Alonso Barría|Barría]] {{gol|21}}
+|golesvisita  = {{gol|13}} [[Rodrigo Olivares Álvarez|Olivares]]<br>{{gol|74}} [[Job Bogmis|Bogmis]]
+|estadio      = [[Estadio Municipal Luis Navarro Avilés|Luis Navarro]]
+|ciudad       = [[San Bernardo (Chile)|San Bernardo]]
+|asistencia   = 
+|refe         = [[Cristián Garay]]
+|var           = Diego Flores
+|reporte      = https://campeonatochileno.cl/noticia/9871/magallanes-es-el-primer-finalista-de-la-copa-chile-easy-2023
+|resultado penalti = 
+|penaltis1    =
+|penaltis2    = 
+}}
+
+:'''[[Deportes Magallanes|Magallanes]] ganó por 4-3 en el marcador global y clasificó a la Final de la [[Copa Chile 2023]].
+
+==== Partido de ida ====
+
+{{Ficha partido de fútbol
+| NOMBRE LOCAL = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+| NOMBRE VISITA = [[Deportes Magallanes|Magallanes]]
+| RESULTADO LOCAL = 1
+| RESULTADO VISITA  = 3
+| BANDERA LOCAL     = 600px Giallo e Blu3-Flag.svg
+| BANDERA VISITA      = 600px H Stripes Blue HEX-83D2F3 White.svg
+| JORNADA = Semifinal de ida de la [[Copa Chile 2023|Copa Chile Easy 2023]]
+| LUGAR = [[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Estadio Ester Roa Rebolledo]], [[Concepción (Chile)|Concepción]]
+| FECHA = Miércoles 27 de septiembre de 2023, 20:30 ([[UTC-03:00|UTC-3]])
+| ASISTENTES = 
+| ARBITRO CENTRAL = {{Bandera|CHI}} Fernando Véjar
+| ARBITRO ASISTENTE 1 = {{Bandera|CHI}} Gabriel Ureta
+| ARBITRO ASISTENTE 2 = {{Bandera|CHI}} Alan Sandoval
+| CUARTO ARBITRO = {{Bandera|CHI}} Nicolás Millas
+| QUINTO ARBITRO = 
+| ARBITRO VAR = {{bandera|CHI}} Juan Sepúlveda
+| ARBITRO VARASISTENTE 1 = {{bandera|CHI}} Juan Serrano
+
+| REPORTE = 
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM LOCAL 1 = 13
+| POS LOCAL 1 = {{POR}}
+| JUGADOR LOCAL 1 = {{Bandera|CHI}} [[José Sanhueza]]
+| MIN CAMBIO LOCAL 1 = 53'
+
+| NUM LOCAL 2 = 2
+| POS LOCAL 2 = {{DEF}}
+| JUGADOR LOCAL 2 = {{Bandera|CHI}} [[Javier Saldías]]
+| MIN CAMBIO LOCAL 2 = 
+
+| NUM LOCAL 3 = 3
+| POS LOCAL 3 = {{DEF}}
+| JUGADOR LOCAL 3 = {{Bandera|CHI}} [[Eric Ahumada]]
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 4
+| POS LOCAL 4 = {{DEF}}
+| JUGADOR LOCAL 4 = {{Bandera|CHI}} [[Gonzalo Lauler]] {{cap|12px}}
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = 27
+| POS LOCAL 5 = {{DEF}}
+| JUGADOR LOCAL 5 = {{Bandera|CHI}} Lucas Molina
+| MIN CAMBIO LOCAL 5 = 60'
+
+| NUM LOCAL 6 = 21
+| POS LOCAL 6 = {{MED}}
+| JUGADOR LOCAL 6 = {{Bandera|CHI}} [[Pablo Sanhueza]]
+| MIN CAMBIO LOCAL 6 = 
+
+| NUM LOCAL 7 = 14
+| POS LOCAL 7 = {{MED}}
+| JUGADOR LOCAL 7 = {{Bandera|CHI}} [[Felipe Orellana]]
+| MIN CAMBIO LOCAL 7 =
+
+| NUM LOCAL 8 = 34
+| POS LOCAL 8 = {{MED}}
+| JUGADOR LOCAL 8 = {{Bandera|URU}} [[Sebastián Gallegos]]
+| MIN CAMBIO LOCAL 8 = 60'
+
+| NUM LOCAL 9 = 10
+| POS LOCAL 9 = {{DEL}}
+| JUGADOR LOCAL 9 = {{Bandera|URU}} [[Elbio Maximiliano Pérez|Maxi Pérez]]
+| MIN CAMBIO LOCAL 9 = 
+
+| NUM LOCAL 10 = 11
+| POS LOCAL 10 = {{DEL}}
+| JUGADOR LOCAL 10 = {{Bandera|CHI}} [[Ignacio Ibáñez Santana|Ignacio Ibáñez]]
+| MIN CAMBIO LOCAL 10 = 60'
+
+| NUM LOCAL 11 = 15
+| POS LOCAL 11 = {{DEL}}
+| JUGADOR LOCAL 11 = {{Bandera|CHI}} [[Hernán Astudillo]]
+| MIN CAMBIO LOCAL 11 = 73'
+| D.T. LOCAL = {{Bandera|CHI}} [[Miguel Ramírez]]
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 4-4-2 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM VISITA 1 = 41
+| POS VISITA 1 = {{POR}}
+| JUGADOR VISITA 1 = {{Bandera|CHI}} [[Jorge Deschamps]]
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 2
+| POS VISITA 2 = {{DEF}}
+| JUGADOR VISITA 2 = {{Bandera|ARG}} [[Fernando Piñero]]
+| MIN CAMBIO VISITA 2 = 
+
+| NUM VISITA 3 = 3
+| POS VISITA 3 = {{DEF}}
+| JUGADOR VISITA 3 = {{Bandera|CHI}} [[Albert Acevedo]]
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = 6
+| POS VISITA 4 = {{DEF}}
+| JUGADOR VISITA 4 = {{Bandera|CHI}} [[Matías Poblete]]
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = 15
+| POS VISITA 5 = {{DEF}}
+| JUGADOR VISITA 5 = {{Bandera|CHI}} [[Nicolás Crovetto]]
+| MIN CAMBIO VISITA 5 = 89'
+
+| NUM VISITA 6 = 19
+| POS VISITA 6 = {{MED}}
+| JUGADOR VISITA 6 = {{Bandera|CHI}} [[Iván Vásquez]] {{cap|12px}}
+| MIN CAMBIO VISITA 6 = 
+
+| NUM VISITA 7 = 24
+| POS VISITA 7 = {{MED}}
+| JUGADOR VISITA 7 = {{Bandera|CHI}} [[Andrés Souper]]
+| MIN CAMBIO VISITA 7 = 78'
+
+| NUM VISITA 8 = 21
+| POS VISITA 8 = {{MED}}
+| JUGADOR VISITA 8 = {{Bandera|CHI}} [[Carlos Villanueva Rolland|Carlos Villanueva]]
+| MIN CAMBIO VISITA 8 = 68'
+
+| NUM VISITA 9 = 22
+| POS VISITA 9 = {{MED}}
+| JUGADOR VISITA 9 = {{Bandera|CHI}} [[Thomas Jones]]
+| MIN CAMBIO VISITA 9 = 89'
+
+| NUM VISITA 10 = 9
+| POS VISITA 10 = {{DEL}}
+| JUGADOR VISITA 10 = {{Bandera|CHI}} [[Manuel Vicuña Martínez|Manuel Vicuña]]
+| MIN CAMBIO VISITA 10 = 68'
+
+| NUM VISITA 11 = 36
+| POS VISITA 11 = {{DEL}}
+| JUGADOR VISITA 11 = {{Bandera|CHI}} [[Simón Contreras]]
+| MIN CAMBIO VISITA 11 = 
+| D.T. VISITA = {{Bandera|CHI}} [[Mario Salas]]
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = 1
+| POS SUPL LOCAL 1 = {{por}}
+| SUPLENTE LOCAL 1 = {{Bandera|ARG}} [[Manuel García (futbolista)|Manuel García]]
+| MIN CAMBIO SUPL LOCAL 1 = 
+
+| NUM SUPL LOCAL 2 = 24
+| POS SUPL LOCAL 2 = {{del}}
+| SUPLENTE LOCAL 2 = {{Bandera|CHI}} [[Matías Donoso]]
+| MIN CAMBIO SUPL LOCAL 2 = 60'
+
+| NUM SUPL LOCAL 3 = 33
+| POS SUPL LOCAL 3 = {{def}}
+| SUPLENTE LOCAL 3 = {{Bandera|CHI}} [[Osvaldo González]]
+| MIN CAMBIO SUPL LOCAL 3 = 60'
+
+| NUM SUPL LOCAL 4 = 37
+| POS SUPL LOCAL 4 = {{del}}
+| SUPLENTE LOCAL 4 = {{Bandera|CHI}} [[Rodrigo Olivares Álvarez|Rodrigo Olivares]]
+| MIN CAMBIO SUPL LOCAL 4 = 60'
+
+| NUM SUPL LOCAL 5 = 9
+| POS SUPL LOCAL 5 = {{del}}
+| SUPLENTE LOCAL 5 = {{Bandera|CMR}} [[Job Bogmis]]
+| MIN CAMBIO SUPL LOCAL 5 = 73'
+
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = 28
+| POS SUPL VISITA 1 = {{del}}
+| SUPLENTE VISITA 1 = {{Bandera|CHI}} [[Alonso Barría]]
+| MIN CAMBIO SUPL VISITA 1= 68'
+
+| NUM SUPL VISITA 2 = 18
+| POS SUPL VISITA 2 = {{mdc}}
+| SUPLENTE VISITA 2 = {{Bandera|CHI}} [[Javier Quiroz]]
+| MIN CAMBIO SUPL VISITA 2 = 68'
+
+| NUM SUPL VISITA 3 = 7
+| POS SUPL VISITA 3 = {{del}}
+| SUPLENTE VISITA 3 = {{Bandera|CHI}} [[Julián Alfaro Gaete|Julián Alfaro]]
+| MIN CAMBIO SUPL VISITA 3 = 78'
+
+| NUM SUPL VISITA 4 = 10
+| POS SUPL VISITA 4 = {{mdc}}
+| SUPLENTE VISITA 4 = {{Bandera|CHI}} [[Tomás Aránguiz]]
+| MIN CAMBIO SUPL VISITA 4 = 89'
+| NUM SUPL VISITA 5 = 26
+| POS SUPL VISITA 5 = {{mdc}}
+| SUPLENTE VISITA 5 = {{Bandera|CHI}} [[Nicolás Núñez Marambio|Nicolás Núñez]]
+| MIN CAMBIO SUPL VISITA 5 = 89'
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|59}}
+| GOLES LOCAL = {{Bandera|CHI}} [[Eric Ahumada]]
+| RESULTADO GOLES LOCAL = 1:2
+| MIN TARJETAS AMARILLAS LOCAL = {{yel|56}}<br>{{yel|65}}  
+| TARJETAS AMARILLAS LOCAL = {{Bandera|CHI}} [[Gonzalo Lauler]]<br>{{Bandera|CHI}} [[Pablo Sanhueza]]
+| MIN TARJETAS ROJAS LOCAL = 
+| TARJETAS ROJAS LOCAL =
+| PENALES LOCAL = 
+| RESULTADO PENALES LOCAL = 
+| TIRADORES LOCAL = 
+
+| MIN GOLES VISITA = {{gol|34}}<br>{{gol|44}}<br>{{gol|90+3}}
+| GOLES VISITA = {{Bandera|CHI}} [[Manuel Vicuña Martínez|Manuel Vicuña]]<br>{{Bandera|CHI}} [[Thomas Jones]] (De Penal)<br>{{Bandera|CHI}} [[Javier Quiroz]]
+| RESULTADO GOLES VISITA = 0:1<br>0:2<br>1:3
+| MIN TARJETAS AMARILLAS VISITA = {{yel|66}}<br>{{yel|79}}  
+| TARJETAS AMARILLAS VISITA = {{Bandera|CHI}} [[Simón Contreras]]<br>{{Bandera|CHI}} [[Nicolás Crovetto]]
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+| PENALES VISITA                 = 
+| RESULTADO PENALES VISITA       = 
+| TIRADORES VISITA               = 
+<!-- Uniforme Equipo Local -->
+| LOCAL patrón_izq     = 
+| LOCAL patrón_cuerpo  = 
+| LOCAL patrón_der     = 
+| LOCAL patrón_pan     = 
+| LOCAL patrón_med     = 
+| LOCAL izquierdo      = 
+| LOCAL cuerpo         = 
+| LOCAL derecho        = 
+| LOCAL shorts         = 
+| LOCAL medias         = 
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq    = 
+| VISITA patrón_cuerpo =
+| VISITA patrón_der    =
+| VISITA patrón_pan    =
+| VISITA patrón_med    = 
+| VISITA izquierdo     =
+| VISITA cuerpo        = 
+| VISITA derecho       = 
+| VISITA shorts        = 
+| VISITA medias        = 
+<!-- Formación -->
+| GRAFICO FORMACION       = Soccer Field Transparant.svg
+<!-- Estadísticas -->
+| POSESION LOCAL          = 
+| POSESION VISITA         = 
+| TIROS LOCAL             = 
+| TIROS VISITA            = 
+| TIROS AL ARCO LOCAL     = 
+| TIROS AL ARCO VISITA    = 
+| FALTAS LOCAL            = 
+| FALTAS VISITA           = 
+| ESQUINA LOCAL           = 
+| ESQUINA VISITA          = 
+| LIBRES LOCAL            = 
+| LIBRES VISITA           = 
+| PENAL LOCAL             = 
+| PENAL VISITA            = 
+| FUERAS LOCAL            = 
+| FUERAS VISITA           = 
+}}
+
+==== Partido de vuelta ====
+
+{{Ficha partido de fútbol
+| NOMBRE LOCAL = [[Deportes Magallanes|Magallanes]]
+| NOMBRE VISITA = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+| RESULTADO LOCAL = 1
+| RESULTADO VISITA  = 2
+| BANDERA LOCAL     = 600px H Stripes Blue HEX-83D2F3 White.svg
+| BANDERA VISITA      = 600px Giallo e Blu3-Flag.svg
+| JORNADA = Semifinal de vuelta de la [[Copa Chile 2023|Copa Chile Easy 2023]]
+| LUGAR =  [[Estadio Municipal Luis Navarro Avilés]], [[San Bernardo (Chile)|San Bernardo]], [[Santiago de Chile|Santiago]]
+| FECHA = Miércoles 4 de octubre de 2023, 15:30 ([[UTC-03:00|UTC-3]])
+| ASISTENTES = 
+| ARBITRO CENTRAL = {{Bandera|CHI}} [[Cristián Garay]]
+| ARBITRO ASISTENTE 1 = {{Bandera|CHI}} Claudio Urrutia
+| ARBITRO ASISTENTE 2 = {{Bandera|CHI}} Manuel Marín
+| CUARTO ARBITRO = {{Bandera|CHI}} Víctor Abarzúa
+| QUINTO ARBITRO = 
+| ARBITRO VAR = {{bandera|CHI}} Diego Flores
+| ARBITRO VARASISTENTE 1 = {{bandera|CHI}} Juan Serrano
+
+| REPORTE = 
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL = 3-4-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM LOCAL 1 = 1
+| POS LOCAL 1 = {{POR}}
+| JUGADOR LOCAL 1 = {{Bandera|URU}} [[Gastón Rodríguez Olivera|Gastón Rodríguez]]
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = 2
+| POS LOCAL 2 = {{DEF}}
+| JUGADOR LOCAL 2 = {{Bandera|ARG}} [[Fernando Piñero]]
+| MIN CAMBIO LOCAL 2 = 
+
+| NUM LOCAL 3 = 5
+| POS LOCAL 3 = {{DEF}}
+| JUGADOR LOCAL 3 = {{Bandera|CHI}} [[Christian Vilches]] {{cap|12px}}
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 15
+| POS LOCAL 4 = {{DEF}}
+| JUGADOR LOCAL 4 = {{Bandera|CHI}} [[Nicolás Crovetto]]
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = 18
+| POS LOCAL 5 = {{MED}}
+| JUGADOR LOCAL 5 = {{Bandera|CHI}} [[Javier Quiroz]]
+| MIN CAMBIO LOCAL 5 = 72'
+
+| NUM LOCAL 6 = 24
+| POS LOCAL 6 = {{MED}}
+| JUGADOR LOCAL 6 = {{Bandera|CHI}} [[Andrés Souper]]
+| MIN CAMBIO LOCAL 6 = 72'
+
+| NUM LOCAL 7 = 22
+| POS LOCAL 7 = {{MED}}
+| JUGADOR LOCAL 7 = {{Bandera|CHI}} [[Thomas Jones]]
+| MIN CAMBIO LOCAL 7 = 46'
+
+| NUM LOCAL 8 = 10
+| POS LOCAL 8 = {{MED}}
+| JUGADOR LOCAL 8 = {{Bandera|CHI}} [[Tomás Aránguiz]]
+| MIN CAMBIO LOCAL 8 = 
+
+| NUM LOCAL 9 = 28
+| POS LOCAL 9 = {{DEL}}
+| JUGADOR LOCAL 9 = {{Bandera|CHI}} [[Alonso Barría]]
+| MIN CAMBIO LOCAL 9 = 55'
+
+| NUM LOCAL 10 = 7
+| POS LOCAL 10 = {{DEL}}
+| JUGADOR LOCAL 10 = {{Bandera|CHI}}  [[Julián Alfaro Gaete|Julián Alfaro]]
+| MIN CAMBIO LOCAL 10 = 67'
+
+| NUM LOCAL 11 = 36
+| POS LOCAL 11 = {{DEL}}
+| JUGADOR LOCAL 11 = {{Bandera|CHI}} [[Simón Contreras]]
+| MIN CAMBIO LOCAL 11 = 
+| D.T. LOCAL = {{Bandera|CHI}} [[Mario Salas]]
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM VISITA 1 = 1
+| POS VISITA 1 = {{POR}}
+| JUGADOR VISITA 1 = {{Bandera|ARG}} [[Manuel García (futbolista)|Manuel García]] {{cap|12px}}
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 3
+| POS VISITA 2 = {{DEF}}
+| JUGADOR VISITA 2 = {{Bandera|CHI}}  [[Eric Ahumada]]
+| MIN CAMBIO VISITA 2 = 
+
+| NUM VISITA 3 = 5
+| POS VISITA 3 = {{DEF}}
+| JUGADOR VISITA 3 = {{Bandera|CHI}} [[Francisco Morales Forero|Francisco Morales]]
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = 31
+| POS VISITA 4 = {{DEF}}
+| JUGADOR VISITA 4 = {{Bandera|CHI}} [[Mateo Toro Álvarez|Mateo Toro]]
+| MIN CAMBIO VISITA 4 = 46'
+
+| NUM VISITA 5 = 27
+| POS VISITA 5 = {{DEF}}
+| JUGADOR VISITA 5 = {{Bandera|CHI}} Lucas Molina
+| MIN CAMBIO VISITA 5 = 
+
+| NUM VISITA 6 = 6
+| POS VISITA 6 = {{MED}}
+| JUGADOR VISITA 6 = {{Bandera|CHI}} [[Kevin Medel]]
+| MIN CAMBIO VISITA 6 = 58'
+
+| NUM VISITA 7 = 20
+| POS VISITA 7 = {{MED}}
+| JUGADOR VISITA 7 = {{Bandera|CHI}} [[Rodrigo Riquelme Orellana|Rodrigo Riquelme]]
+| MIN CAMBIO VISITA 7 = 46'
+
+| NUM VISITA 8 = 37
+| POS VISITA 8 = {{MED}}
+| JUGADOR VISITA 8 = {{Bandera|CHI}} [[Rodrigo Olivares Álvarez|Rodrigo Olivares]]
+| MIN CAMBIO VISITA 8 = 58'
+
+| NUM VISITA 9 = 15
+| POS VISITA 9 = {{DEL}}
+| JUGADOR VISITA 9 = {{Bandera|CHI}} [[Hernán Astudillo]]
+| MIN CAMBIO VISITA 9 = 
+
+| NUM VISITA 10 = 7
+| POS VISITA 10 = {{DEL}}
+| JUGADOR VISITA 10 = {{Bandera|CHI}} [[Sebastián Molina Molina|Sebastián Molina]]
+| MIN CAMBIO VISITA 10 = 58'
+
+| NUM VISITA 11 = 9
+| POS VISITA 11 = {{DEL}}
+| JUGADOR VISITA 11 = {{Bandera|CMR}} [[Job Bogmis]]
+| MIN CAMBIO VISITA 11 = 
+| D.T. VISITA = {{Bandera|CHI}} [[Miguel Ramírez]]
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = 4
+| POS SUPL LOCAL 1 = {{def}}
+| SUPLENTE LOCAL 1 = {{Bandera|CHI}} [[Matías Vásquez]]
+| MIN CAMBIO SUPL LOCAL 1 = 46'
+
+| NUM SUPL LOCAL 2 = 17
+| POS SUPL LOCAL 2 = {{del}}
+| SUPLENTE LOCAL 2 = {{Bandera|CHI}} [[Felipe Flores Chandía|Felipe Flores]]
+| MIN CAMBIO SUPL LOCAL 2 = 55'
+
+| NUM SUPL LOCAL 3 = 23
+| POS SUPL LOCAL 3 = {{mdc}}
+| SUPLENTE LOCAL 3 = {{Bandera|CHI}} [[Cristóbal Jorquera]]
+| MIN CAMBIO SUPL LOCAL 3 = 67'
+
+| NUM SUPL LOCAL 4 = 27
+| POS SUPL LOCAL 4 = {{mdc}}
+| SUPLENTE LOCAL 4 = {{Bandera|CHI}} [[Alfred Canales]]
+| MIN CAMBIO SUPL LOCAL 4 = 72'
+
+| NUM SUPL LOCAL 5 = 31
+| POS SUPL LOCAL 5 = {{del}}
+| SUPLENTE LOCAL 5 = {{Bandera|CHI}} Rodrigo Díaz
+| MIN CAMBIO SUPL LOCAL 5 = 72'
+
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = 2
+| POS SUPL VISITA 1 = {{def}}
+| SUPLENTE VISITA 1 = {{Bandera|CHI}} [[Javier Saldías]]
+| MIN CAMBIO SUPL VISITA 1= 46'
+
+| NUM SUPL VISITA 2 = 14
+| POS SUPL VISITA 2 = {{mdc}}
+| SUPLENTE VISITA 2 = {{Bandera|CHI}} [[Felipe Orellana]]
+| MIN CAMBIO SUPL VISITA 2 = 46'
+
+| NUM SUPL VISITA 3 = 34
+| POS SUPL VISITA 3 = {{mdc}}
+| SUPLENTE VISITA 3 = {{Bandera|URU}} [[Sebastián Gallegos]]
+| MIN CAMBIO SUPL VISITA 3 = 58'
+
+| NUM SUPL VISITA 4 = 11
+| POS SUPL VISITA 4 = {{del}}
+| SUPLENTE VISITA 4 = {{Bandera|CHI}} [[Ignacio Ibáñez Santana|Ignacio Ibáñez]]
+| MIN CAMBIO SUPL VISITA 4 = 58'
+| NUM SUPL VISITA 5 = 24
+| POS SUPL VISITA 5 = {{del}}
+| SUPLENTE VISITA 5 = {{Bandera|CHI}} [[Matías Donoso]]
+| MIN CAMBIO SUPL VISITA 5 = 58'
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|21}}
+| GOLES LOCAL = {{Bandera|CHI}} [[Alonso Barría]]
+| RESULTADO GOLES LOCAL = 1:1
+| MIN TARJETAS AMARILLAS LOCAL = 
+| TARJETAS AMARILLAS LOCAL = 
+| MIN TARJETAS ROJAS LOCAL = 
+| TARJETAS ROJAS LOCAL =
+| PENALES LOCAL = 
+| RESULTADO PENALES LOCAL = 
+| TIRADORES LOCAL = 
+
+| MIN GOLES VISITA = {{gol|13}}<br>{{gol|74}}
+| GOLES VISITA = {{Bandera|CHI}} [[Rodrigo Olivares Álvarez|Rodrigo Olivares]]<br>{{Bandera|CMR}} [[Job Bogmis]]
+| RESULTADO GOLES VISITA = 0:1<br>1:2
+| MIN TARJETAS AMARILLAS VISITA = {{yel|38}}<br>{{yel|62}}
+| TARJETAS AMARILLAS VISITA = {{Bandera|CHI}} [[Rodrigo Riquelme Orellana|Rodrigo Riquelme]]<br>{{Bandera|CHI}} [[Francisco Morales Forero|Francisco Morales]]
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+| PENALES VISITA                 = 
+| RESULTADO PENALES VISITA       = 
+| TIRADORES VISITA               = 
+<!-- Uniforme Equipo Local -->
+| LOCAL patrón_izq     = 
+| LOCAL patrón_cuerpo  = 
+| LOCAL patrón_der     = 
+| LOCAL patrón_pan     = 
+| LOCAL patrón_med     = 
+| LOCAL izquierdo      = 
+| LOCAL cuerpo         = 
+| LOCAL derecho        = 
+| LOCAL shorts         = 
+| LOCAL medias         = 
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq    = 
+| VISITA patrón_cuerpo = 
+| VISITA patrón_der    = 
+| VISITA patrón_pan    = 
+| VISITA patrón_med    = 
+| VISITA izquierdo     = 
+| VISITA cuerpo        = 
+| VISITA derecho       = 
+| VISITA shorts        = 
+| VISITA medias        = 
+<!-- Formación -->
+| GRAFICO FORMACION       = Soccer Field Transparant.svg
+<!-- Estadísticas -->
+| POSESION LOCAL          = 
+| POSESION VISITA         = 
+| TIROS LOCAL             = 
+| TIROS VISITA            = 
+| TIROS AL ARCO LOCAL     = 
+| TIROS AL ARCO VISITA    = 
+| FALTAS LOCAL            = 
+| FALTAS VISITA           = 
+| ESQUINA LOCAL           = 
+| ESQUINA VISITA          = 
+| LIBRES LOCAL            = 
+| LIBRES VISITA           = 
+| PENAL LOCAL             = 
+| PENAL VISITA            = 
+| FUERAS LOCAL            = 
+| FUERAS VISITA           = 
+}}
+
+== Final ==
+
+=== Colo-Colo vs. Magallanes ===
+{{Partido
+|fecha        = {{fecha|13|12|2023}}, 19:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|18px]]
+|resultado    = 3:1''' (2:1)
+|visita       = [[Archivo:600px H Stripes Blue HEX-83D2F3 White.svg|18px]] [[Deportes Magallanes|Magallanes]]
+|goleslocal   = [[Emiliano Amor|Amor]] {{gol|17}} <br> [[Erick Wiemberg|Wiemberg]] {{gol|38}} <br> [[Vicente Pizarro|Pizarro]] {{gol|58}}
+|golesvisita  = {{gol|13|pen.}} [[Joaquín Larrivey|Larrivey]]
+|estadio      = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad       = [[Iquique]] 
+|asistencia   = 13.000
+|refe         = [[Cristián Garay]]
+|var          = Rodrigo Carvajal
+|reporte      = https://campeonatochileno.cl/noticia/10127/colo-colo-se-quedo-con-la-copa-chile-easy-2023
+}}
+
+:'''.
+
+==== Partido Final ====
+
+{{Ficha partido de fútbol
+| NOMBRE LOCAL = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| NOMBRE VISITA = [[Deportes Magallanes|Magallanes]]
+| RESULTADO LOCAL = 3
+| RESULTADO VISITA  = 1
+| BANDERA LOCAL     = Bianco e Nero.svg
+| BANDERA VISITA      = 600px H Stripes Blue HEX-83D2F3 White.svg
+| JORNADA = Final de la [[Copa Chile 2023|Copa Chile Easy 2023]]
+| LUGAR = [[Estadio Tierra de Campeones (Chile)|Estadio Tierra de Campeones]], [[Iquique]] 
+| FECHA = Miércoles 13 de diciembre de 2023 - 19:00
+| ASISTENTES = 13.000
+
+| ARBITRO CENTRAL = {{Bandera|CHI}} [[Cristián Garay]]
+| ARBITRO ASISTENTE 1 = {{Bandera|CHI}} Alejandro Molina (8' José Retamal)
+| ARBITRO ASISTENTE 2 = {{Bandera|CHI}} Claudio Urrutia
+| CUARTO ARBITRO = {{Bandera|CHI}} Felipe González Alveal
+| QUINTO ARBITRO = 
+| ARBITRO VAR = {{bandera|CHI}} Rodrigo Carvajal
+| ARBITRO VARASISTENTE 1 = {{bandera|CHI}} Juan Serrano
+| ARBITRO VARASISTENTE 2 = {{bandera|CHI}} José Retamal
+
+| REPORTE = 
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM LOCAL 1 = 1
+| POS LOCAL 1 = {{POR}}
+| JUGADOR LOCAL 1 = {{Bandera|CHI}} [[Brayan Cortés]]
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = 32
+| POS LOCAL 2 = {{DEF}}
+| JUGADOR LOCAL 2 = {{Bandera|CHI}} [[Óscar Opazo]]
+| MIN CAMBIO LOCAL 2 = 
+
+| NUM LOCAL 3 = 15
+| POS LOCAL 3 = {{DEF}}
+| JUGADOR LOCAL 3 = {{Bandera|ARG}} [[Emiliano Amor]] {{gol}}
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 23
+| POS LOCAL 4 = {{DEF}}
+| JUGADOR LOCAL 4 = {{Bandera|CHI}} [[Ramiro González Hernández|Ramiro González]]
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = 21
+| POS LOCAL 5 = {{DEF}}
+| JUGADOR LOCAL 5 = {{Bandera|CHI}} [[Erick Wiemberg]] {{gol}} {{yel}}
+| MIN CAMBIO LOCAL 5 = 
+
+| NUM LOCAL 6 = 8
+| POS LOCAL 6 = {{MED}}
+| JUGADOR LOCAL 6 = {{Bandera|CHI}} [[Esteban Pavez]] {{cap|12px}}
+| MIN CAMBIO LOCAL 6 = 
+
+| NUM LOCAL 7 = 34
+| POS LOCAL 7 = {{MED}}
+| JUGADOR LOCAL 7 = {{Bandera|CHI}} [[Vicente Pizarro]] {{gol}} {{yel}}
+| MIN CAMBIO LOCAL 7 =90+2
+
+| NUM LOCAL 8 = 5
+| POS LOCAL 8 = {{MED}}
+| JUGADOR LOCAL 8 = {{Bandera|CHI}} [[Leonardo Gil]] {{yel}}
+| MIN CAMBIO LOCAL 8 = 82
+
+| NUM LOCAL 9 = 10
+| POS LOCAL 9 = {{DEL}}
+| JUGADOR LOCAL 9 = {{Bandera|CHI}} [[Pablo Parra]]
+| MIN CAMBIO LOCAL 9 = 90+2
+
+| NUM LOCAL 10 = 7
+| POS LOCAL 10 = {{DEL}}
+| JUGADOR LOCAL 10 = {{Bandera|CHI}} [[Carlos Palacios Núñez|Carlos Palacios]]
+| MIN CAMBIO LOCAL 10 = 82
+
+| NUM LOCAL 11 = 9
+| POS LOCAL 11 = {{DEL}}
+| JUGADOR LOCAL 11 = {{Bandera|CHI}} [[Damián Pizarro]]
+| MIN CAMBIO LOCAL 11 = 82
+| D.T. LOCAL = {{Bandera|BOL}} [[Gustavo Quinteros]]
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM VISITA 1 = 30
+| POS VISITA 1 = {{POR}}
+| JUGADOR VISITA 1 = {{Bandera|CHI}} [[Diego Tapia]]
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 2
+| POS VISITA 2 = {{DEF}}
+| JUGADOR VISITA 2 = {{Bandera|ARG}} [[Fernando Piñero]]
+| MIN CAMBIO VISITA 2 = 
+
+| NUM VISITA 3 = 6
+| POS VISITA 3 = {{DEF}}
+| JUGADOR VISITA 3 = {{Bandera|CHI}} [[Nicolás Berardo]] 
+| MIN CAMBIO VISITA 3 = 83
+
+| NUM VISITA 4 = 4
+| POS VISITA 4 = {{DEF}}
+| JUGADOR VISITA 4 = {{Bandera|CHI}} [[Matías Vásquez]]
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = 36
+| POS VISITA 5 = {{DEF}}
+| JUGADOR VISITA 5 = {{Bandera|CHI}} [[Simón Contreras]]
+| MIN CAMBIO VISITA 5 = 73
+
+| NUM VISITA 6 = 19
+| POS VISITA 6 = {{MED}}
+| JUGADOR VISITA 6 = {{Bandera|CHI}} [[Iván Vásquez]] {{cap|12px}}
+| MIN CAMBIO VISITA 6 = 64
+
+| NUM VISITA 7 = 27
+| POS VISITA 7 = {{MED}}
+| JUGADOR VISITA 7 = {{Bandera|CHI}} [[Alfred Canales]]
+| MIN CAMBIO VISITA 7 = 
+
+| NUM VISITA 8 = 23
+| POS VISITA 8 = {{MED}}
+| JUGADOR VISITA 8 = {{Bandera|CHI}} [[Cristóbal Jorquera]]
+| MIN CAMBIO VISITA 8 = 64
+
+| NUM VISITA 9 = 7
+| POS VISITA 9 = {{DEL}}
+| JUGADOR VISITA 9 = {{Bandera|CHI}}  [[Julián Alfaro Gaete|Julián Alfaro]] {{yel}}
+| MIN CAMBIO VISITA 9 = 
+
+| NUM VISITA 10 = 11
+| POS VISITA 10 = {{DEL}}
+| JUGADOR VISITA 10 = {{Bandera|COL}}  [[Yorman Zapata]] {{yel}}
+| MIN CAMBIO VISITA 10 = 
+
+| NUM VISITA 11 = 9
+| POS VISITA 11 = {{DEL}}
+| JUGADOR VISITA 11 = {{Bandera|ARG}} [[Joaquín Larrivey]] {{gol}}
+| MIN CAMBIO VISITA 11 = 
+| D.T. VISITA = {{Bandera|CHI}} [[Mario Salas]]
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = 18
+| POS SUPL LOCAL 1 = {{mdc}}
+| SUPLENTE LOCAL 1 = {{Bandera|ARG}} [[Agustín Bouzat]]
+| MIN CAMBIO SUPL LOCAL 1 = 82
+
+| NUM SUPL LOCAL 2 = 22
+| POS SUPL LOCAL 2 = {{del}}
+| SUPLENTE LOCAL 2 = {{Bandera|CHI}} [[Leandro Benegas]]
+| MIN CAMBIO SUPL LOCAL 2 = 82
+
+| NUM SUPL LOCAL 3 = 45
+| POS SUPL LOCAL 3 = {{del}}
+| SUPLENTE LOCAL 3 = {{Bandera|CHI}} [[Leandro Hernández]]
+| MIN CAMBIO SUPL LOCAL 3 = 82
+
+| NUM SUPL LOCAL 4 = 6
+| POS SUPL LOCAL 4 = {{mdc}}
+| SUPLENTE LOCAL 4 = {{Bandera|CHI}} [[César Fuentes]]
+| MIN CAMBIO SUPL LOCAL 4 = 90+2
+
+| NUM SUPL LOCAL 5 = 11
+| POS SUPL LOCAL 5 = {{del}}
+| SUPLENTE LOCAL 5 = {{Bandera|CHI}} [[Marcos Bolados]]
+| MIN CAMBIO SUPL LOCAL 5 = 90+2
+
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = 21
+| POS SUPL VISITA 1 = {{mdc}}
+| SUPLENTE VISITA 1 = {{Bandera|CHI}} [[Carlos Villanueva Rolland|Carlos Villanueva]]
+| MIN CAMBIO SUPL VISITA 1= 64
+
+| NUM SUPL VISITA 2 = 17
+| POS SUPL VISITA 2 = {{del}}
+| SUPLENTE VISITA 2 = {{Bandera|CHI}} [[Felipe Flores Chandía|Felipe Flores]]
+| MIN CAMBIO SUPL VISITA 2 = 64
+
+| NUM SUPL VISITA 3 = 15
+| POS SUPL VISITA 3 = {{def}}
+| SUPLENTE VISITA 3 = {{Bandera|CHI}} [[Nicolás Crovetto]]
+| MIN CAMBIO SUPL VISITA 3 = 73
+
+| NUM SUPL VISITA 4 = 3
+| POS SUPL VISITA 4 = {{def}}
+| SUPLENTE VISITA 4 = {{Bandera|CHI}} [[Albert Acevedo]]
+| MIN CAMBIO SUPL VISITA 4 = 83
+
+| NUM SUPL VISITA 5 = 
+| POS SUPL VISITA 5 = {{mdc}}
+| SUPLENTE VISITA 5 = {{Bandera|}}
+| MIN CAMBIO SUPL VISITA 5 = 
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|17}}<br>{{gol|39}}<br>{{gol|60}}
+| GOLES LOCAL = {{Bandera|ARG}} [[Emiliano Amor]]<br>{{Bandera|CHI}} [[Erick Wiemberg]]<br>{{Bandera|CHI}} [[Vicente Pizarro]] 
+| RESULTADO GOLES LOCAL = 1:1<br>2:1<br>3:1
+| MIN TARJETAS AMARILLAS LOCAL = {{yel|42}}<br>{{yel|68}}<br>{{yel|90+1}}
+| TARJETAS AMARILLAS LOCAL = {{Bandera|CHI}} [[Vicente Pizarro]]<br>{{Bandera|ARG}} [[Leonardo Gil]]<br>{{Bandera|CHI}} [[Erick Wiemberg]]
+| MIN TARJETAS ROJAS LOCAL = 
+| TARJETAS ROJAS LOCAL =
+| PENALES LOCAL = 
+| RESULTADO PENALES LOCAL = 
+| TIRADORES LOCAL = 
+
+| MIN GOLES VISITA = {{gol|13}}
+| GOLES VISITA = {{Bandera|ARG}} [[Joaquín Larrivey]] (De Penal)
+| RESULTADO GOLES VISITA = 0:1
+| MIN TARJETAS AMARILLAS VISITA = {{yel|66}}<br>{{yel|86}}
+| TARJETAS AMARILLAS VISITA = {{Bandera|COL}}  [[Yorman Zapata]]<br>{{Bandera|CHI}}  [[Julián Alfaro Gaete|Julián Alfaro]] 
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+| PENALES VISITA                 = 
+| RESULTADO PENALES VISITA       = 
+| TIRADORES VISITA               = 
+<!-- Uniforme Equipo Local -->
+| LOCAL patrón_izq     = 
+| LOCAL patrón_cuerpo  = 
+| LOCAL patrón_der     = 
+| LOCAL patrón_pan     = 
+| LOCAL patrón_med     = 
+| LOCAL izquierdo      = 
+| LOCAL cuerpo         = 
+| LOCAL derecho        = 
+| LOCAL shorts         = 
+| LOCAL medias         = 
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq    = 
+| VISITA patrón_cuerpo = 
+| VISITA patrón_der    = 
+| VISITA patrón_pan    = 
+| VISITA patrón_med    = 
+| VISITA izquierdo     = 
+| VISITA cuerpo        = 
+| VISITA derecho       = 
+| VISITA shorts        = 
+| VISITA medias        = 
+<!-- Formación -->
+| GRAFICO FORMACION       = Soccer Field Transparant.svg
+<!-- Estadísticas -->
+| POSESION LOCAL          = 
+| POSESION VISITA         = 
+| TIROS LOCAL             = 
+| TIROS VISITA            = 
+| TIROS AL ARCO LOCAL     = 
+| TIROS AL ARCO VISITA    = 
+| FALTAS LOCAL            = 
+| FALTAS VISITA           = 
+| ESQUINA LOCAL           = 
+| ESQUINA VISITA          = 
+| LIBRES LOCAL            = 
+| LIBRES VISITA           = 
+| PENAL LOCAL             = 
+| PENAL VISITA            = 
+| FUERAS LOCAL            = 
+| FUERAS VISITA           = 
+}}
+
+== Campeón ==
+
+{| style="margin: auto; font-size: 90%; text-align: left;" width=100%
+|-
+|align=center|[[Archivo:Copa Chile.png|100px|Copa Chile]]
+|-
+|align=center|'''Campeón'''
+|-
+|align=center|[[Archivo:600px Bianco e Nero.svg|100px]]
+|-
+|align=center|[[Club Social y Deportivo Colo-Colo|'''Colo-Colo''']]'''<br />'''14.º título'''
+|-
+|align=center|[[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]] <br> [[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]][[Archivo:Cscr-featured.png|18px]]
+|-
+|}
+
+==Notas==
+{{listaref|group="n."}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2023]]

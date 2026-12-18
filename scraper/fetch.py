@@ -151,8 +151,29 @@ def fetch_cups(pin: bool):
     print("cups ok:", len(pages), "pages")
 
 
+def fetch_es_cups():
+    """es.wikipedia 'Anexo' pages with per-match sheets for Copa Chile -> raw/es_cup/ (used only to cross-check referees)."""
+    base = RAW / "es_cup"
+    (base / "pages").mkdir(parents=True, exist_ok=True)
+    cats = ["Categoría:Detalle de resultados de la Copa Chile"]
+    cats += [m["title"] for m in category_members("Categoría:Temporadas de la Copa Chile", API_ES) if m["ns"] == 14]
+    titles = set()
+    for c in cats:
+        titles |= {m["title"] for m in category_members(c, API_ES) if m["title"].startswith("Anexo:")
+                   and re.search(r"Copa (Chile|Polla|Apertura)", m["title"]) and "Estad" not in m["title"] and "Participantes" not in m["title"]}
+    print(f"es cups: {len(titles)} annex pages")
+    pages = fetch_contents(titles=sorted(titles), url=API_ES)
+    for p in pages:
+        (base / "pages" / f"{safe(p['title'])}.wiki").write_text(p["content"])
+    (base / "manifest.json").write_text(json.dumps({"source": "es.wikipedia.org", "license": "CC BY-SA 4.0",
+        "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "pages": [{k: v for k, v in x.items() if k != "content"} for x in pages]}, ensure_ascii=False, indent=1))
+    print("es cups ok:", len(pages))
+
+
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--es-cups", action="store_true", help="fetch es.wikipedia Copa Chile annexes (referee cross-check)")
     ap.add_argument("--cups", action="store_true", help="only (re)fetch the Copa Chile pages")
     ap.add_argument("--wiki", choices=["en", "es", "all"], default="all")
     ap.add_argument("--pin", action="store_true", help="fetch the revids stored in raw/manifest.json")
@@ -160,6 +181,9 @@ def main():
     a = ap.parse_args()
     if a.cups:
         fetch_cups(a.pin)
+        return
+    if a.es_cups:
+        fetch_es_cups()
         return
     if a.wiki in ("es", "all"):
         fetch_es(a.pin)

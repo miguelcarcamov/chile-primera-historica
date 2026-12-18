@@ -1,0 +1,205 @@
+{{AP|Copa Chile 2022}}
+Las Semifinales de la Copa Chile 2022 correspondieron a la penúltima instancia del torneo. Participaron cuatro equipos y se jugaron cotejos de ida y vuelta con localías previamente designadas por sorteo. Los dos equipos clasificados avanzaron a la Gran Final. Además, se utilizó en esta fase el [[árbitro asistente de video|VAR]].
+
+Cabe señalar que en cada partido disputado de Copa Chile, cada equipo debió incluir en cancha, en cualquier momento del encuentro, al menos tres jugadores chilenos nacidos desde el 1 de enero de 2001, los que debieron disputar, en conjunto, un mínimo de 180 minutos de juego.<ref name=basescopachile>{{Cita web|url=https://www.anfp.cl/documentos/53dd334e0460e8400b79a8a963c37726.pdf|título=Bases Campeonato Copa Chile Easy Temporada 2022}}</ref>
+
+== Enfrentamientos ==
+
+=== Magallanes vs. Huachipato ===
+{{Partido
+|fecha         = {{fecha|12|10|2022}}, 20:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|18px]]
+|resultado     = 0:1''' (0:1)
+|visita        = [[Archivo:600px Celeste e Bianco (Strisce).png|18px]] [[Deportes Magallanes|Magallanes]]
+|goleslocal    = 
+|golesvisita   = {{gol|26}} [[Yorman Zapata|Zapata]]
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 3.117
+|refe          = Juan Ignacio Lara<ref name=arbitrosemis1>{{Cita web|url=https://campeonatochileno.cl/noticia/7866/los-arbitros-para-duelos-del-campeonato-chileno|título=Designación de árbitros para el Campeonato PlanVital, la Copa Chile Easy y el Ascenso Betsson}}</ref>
+|var           = Héctor Jona<ref name=arbitrosemis1/>
+|reporte       = https://campeonatochileno.cl/noticia/7867/magallanes-dio-el-primer-paso-superando-a-huachipato
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_huachipato22h
+|pattern_b =_huachipato22h
+|pattern_ra=_huachipato22h
+|pattern_sh=
+|pattern_so=
+|leftarm=0000FF
+|body=0000FF
+|rightarm=0000FF
+|shorts=000000
+|socks=0000FF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_whitestripes
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm= 99CCEE
+|body= 99CCEE
+|rightarm= 99CCEE
+|shorts=FFFFFF
+|socks=FFFFFF
+}}
+|}
+{{Partido
+|fecha         = {{fecha|16|10|2022}}, 12:00
+|local         = [[Deportes Magallanes|Magallanes]] [[Archivo:600px Celeste e Bianco (Strisce).png|18px]]
+|resultado     = 1:1 {{sin negrita|(0:0)}}
+|global        = 2:1
+|visita        = [[Archivo:600px Nero e Azzurro (Strisce)2.png|18px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Felipe Flores Chandía|Flores]] {{gol|76}}
+|golesvisita   = {{gol|82}} [[Nicolás Baeza|Baeza]]
+|estadio       = [[Estadio Municipal Luis Navarro Avilés|Luis Navarro]]
+|ciudad        = [[San Bernardo (Chile)|San Bernardo]]
+|asistencia    = 2.213
+|refe          = Felipe González<ref name=arbitrosemis2>{{Cita web|url=https://campeonatochileno.cl/noticia/7871/designacion-de-arbitros-para-la-copa-chile-easy|título=Designación de árbitros para la Copa Chile Easy}}</ref>
+|var           = Ángelo Hermosilla<ref name=arbitrosemis2/>
+|reporte       = https://campeonatochileno.cl/noticia/7880/magallanes-es-el-primer-finalista-de-la-copa-chile-easy
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_whitestripes
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm= 99CCEE
+|body= 99CCEE
+|rightarm= 99CCEE
+|shorts=FFFFFF
+|socks=FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_huachipato22h
+|pattern_b =_huachipato22h
+|pattern_ra=_huachipato22h
+|pattern_sh=
+|pattern_so=
+|leftarm=0000FF
+|body=0000FF
+|rightarm=0000FF
+|shorts=000000
+|socks=0000FF
+}}
+|}
+
+=== Unión Española vs. Universidad de Chile ===
+{{Partido
+|fecha         = {{fecha|26|10|2022}}, 18:00
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|18px]]
+|resultado     = 0:0
+|visita        = [[Archivo:Rosso e Giallo.png|18px]] [[Unión Española]]
+|goleslocal    = 
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 6.453
+|refe          = José Cabero<ref name=arbitrosemis2/>
+|var           = Benjamín Saravia<ref name=arbitrosemis2/>
+|reporte       = https://campeonatochileno.cl/noticia/7934/la-u-y-union-espanola-igualaron-en-talcahuano
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la= _udechile22h
+|pattern_b = _udechile22h
+|pattern_ra= _udechile22h
+|pattern_sh= _udechile22h
+|pattern_so= _3_stripes_white
+|leftarm  = 0000FF
+|body     = 0000FF
+|rightarm = 0000FF
+|shorts   = 0000FF
+|socks    = 0000FF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_uespanola22a
+|pattern_b=_uespanola22a
+|pattern_ra=_uespanola22a
+|pattern_sh=_mainz2021h
+|pattern_so=_uespanola22a
+|leftarm=FFFFFF
+|body=FFFFFF
+|rightarm=FFFFFF
+|shorts=FFFFFF
+|socks=FFFFFF
+}}
+|}
+{{Partido
+|fecha         = {{fecha|2|11|2022}}, 19:30
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|18px]]
+|resultado     = 1:0 {{sin negrita|(0:0)}}
+|global        = 1:0
+|visita        = [[Archivo:600px Blu.png|18px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Manuel Fernández (futbolista uruguayo)|Fernández]] {{gol|86}}
+|golesvisita   = 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 3.591
+|refe          = Julio Bascuñán<ref name=arbitrosemis3>{{Cita web|url=https://campeonatochileno.cl/noticia/7929/los-arbitros-para-el-fin-de-semana|título=Designación de árbitros para el Campeonato PlanVital, el Ascenso Betsson y la Copa Chile Easy}}</ref>
+|var           = Juan Ignacio Lara<ref name=arbitrosemis3/>
+|reporte       = https://campeonatochileno.cl/noticia/7966/union-espanola-supero-a-la-u-y-saco-pasajes-a-la-final
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_uespanola22h
+|pattern_b=_uespanola22h
+|pattern_ra=_uespanola22h
+|pattern_sh=_uespanola22h
+|pattern_so=_uespanola22h
+|leftarm=FFFFFF
+|body=FFFFFF
+|rightarm=FFFFFF
+|shorts=FFFFFF
+|socks=FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la= _udechile22a
+|pattern_b =_udechile22a
+|pattern_ra= _udechile22a
+|pattern_sh= _udechile22a
+|pattern_so= _3_stripes_blue
+|leftarm  = FAF4EB
+|body     = FAF4EB
+|rightarm = FAF4EB
+|shorts   = FAF4EB
+|socks    = FAF4EB
+}}
+|}
+
+== Notas ==
+{{Listaref|group="n."}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2022]]

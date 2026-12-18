@@ -1,0 +1,230 @@
+El '''Grupo 5 de la [[Copa Chile 2015]]''' está integrado por [[Club Deportivo Palestino|Palestino]], [[Club de Deportes Santiago Morning|Santiago Morning]], [[Unión Española]] y [[Club Deportivo Unión San Felipe|Unión San Felipe]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[File:600px Verde Rosso e Bianco (Strisce).png|60px]]
+!width=25%|[[File:600px Bianco e Nero (V sul petto).png|60px]]
+!width=25%|[[File:Rosso e Giallo.png|60px]]
+!width=25%|[[File:600px Blanco Detalle Rojo.png|60px]]
+|-
+![[Club Deportivo Palestino|Palestino]]
+![[Club de Deportes Santiago Morning|Santiago Morning]]
+![[Unión Española]]
+![[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Clasificación ==
+{| style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" cellpadding="3" cellspacing="0" width="55%"
+|- style="color:white;" bgcolor="#006699"
+! width="34%" | Equipo
+! width="5%" | Pts
+! width="5%" | PJ
+! width="5%" | PG
+! width="5%" | PE
+! width="5%" | PP
+! width="5%" | GF
+! width="5%" | GC
+! width="5%" | Dif
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|'''11'''||5||3||2||0||11||5||+6
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|'''10'''||6||3||1||2||16||10||+6
+|- align="center"
+| style="text-align:left;" | [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]] 
+|'''6'''||6||2||0||4||8||13||-5
+|- align="center"
+| style="text-align:left;" | [[File:600px Blanco Detalle Rojo.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|'''4'''||5||1||1||3||5||12||-7
+|}
+
+== Partidos ==
+
+=== Fecha 1 ===
+{{partidos
+|local       = [[File:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|resultado   = 3:1''' (2:1)
+|visita      = [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 8 de julio de 2015, 15:30
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna (Chile)|Santiago (La Cisterna)]]
+|asistencia  = 120
+|refe        = Christian Rojas
+|goleslocal  = Fernández {{gol|18}}, {{gol|20}} <br> [[Christian Sepúlveda|Sepúlveda]] {{gol|60}}
+|golesvisita = Cantillana {{gol|33}}
+|reporte     = http://anfp.cl/noticia/24171/cuatro-encuentros-le-dieron-el-vamos-a-la-copa-chile-mts-2015
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|resultado   = 1:1''' (0:0)
+|visita      = [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 8 de julio de 2015, 20:00
+|estadio     = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]
+|ciudad      = [[San Felipe (Chile)|San Felipe]]
+|asistencia  = 783
+|refe        = Francisco Gilabert
+|goleslocal  = [[Martín Giménez|Giménez]] {{gol|86}}
+|golesvisita = [[Juan Carlos Ferreyra|Ferreyra]] {{gol|79}}
+|reporte     = http://anfp.cl/noticia/24176/deportes-iberia-suma-de-a-tres-y-reparten-puntos-en-san-felipe-e-iquique
+}}
+
+=== Fecha 2 ===
+{{partidos
+|local       = [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|resultado   = 2:1''' (2:0)
+|visita      = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|fecha       = 11 de julio de 2015, 16:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna (Chile)|Santiago (La Cisterna)]]
+|asistencia  = 362
+|refe        = Patricio Blanca
+|goleslocal  = Saavedra {{gol|41}} <br> [[Jonathan Cisternas|Cisternas]] {{gol|43}}
+|golesvisita = [[Patricio Schwob|Schwob]] {{gol|64}}
+|reporte     = http://anfp.cl/noticia/24185/los-locales-mandaron-en-el-inicio-de-una-nueva-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[File:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 11 de julio de 2015, 18:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Santiago (Independencia)]]
+|asistencia  = 734
+|refe        = Claudio Aranda
+|goleslocal  = [[Kevin Harbottle|Harbottle]] {{gol|31}} <br> [[Juan Carlos Ferreyra|Ferreyra]] {{gol|67}}
+|golesvisita = [[David Escalante|Escalante]] {{gol|45+2}} <br> [[Oscar Ortega|Ortega]] {{gol|87}}
+|reporte     = http://anfp.cl/noticia/24187/con-dos-emocionantes-encuentros-se-cerro-la-jornada-sabatina
+}}
+
+=== Fecha 3 ===
+{{partidos
+|local       = [[File:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|resultado   = 6:1''' (1:0)
+|visita      = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|fecha       = 15 de julio de 2015, 15:30
+|estadio     = [[Estadio Santiago Bueras|Santiago Bueras]]
+|ciudad      = [[Maipú (Chile)|Santiago (Maipú)]]
+|asistencia  = 150
+|refe        = Marcelo González
+|goleslocal  = [[Oscar Ortega|Ortega]] {{gol|39}} <br> [[Fabián Núñez|Núñez]] {{gol|51}} <br> Fernández {{gol|72}}, {{gol|77}} <br> [[David Escalante|Escalante]] {{gol|82}} <br> [[Gerardo Cortés|Cortés]] {{gol|88}}
+|golesvisita = [[Camilo Melivilú|Melivilú]] {{gol|85|pen.}}
+|reporte     = http://anfp.cl/noticia/24211/santiago-morning-y-deportes-temuco-festejan-en-inicio-de-la-tercera-fecha
+}}
+<hr>
+{{partidos
+|local       = [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|resultado   = 0:2''' (0:2)
+|visita      = [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 16 de julio de 2015, 16:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna (Chile)|Santiago (La Cisterna)]]
+|asistencia  = 1271
+|refe        = Carlos Ulloa
+|goleslocal  = 
+|golesvisita = [[Sergio López (futbolista)|López]] {{gol|19}} <br> [[Kevin Harbottle|Harbottle]] {{gol|32}}
+|reporte     = http://anfp.cl/noticia/24217/siguen-las-emociones-y-sorpresas-en-la-tercera-jornada-copera
+}}
+
+=== Fecha 4 ===
+{{partidos
+|local       = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|resultado   = 1:3''' (0:1)
+|visita      = [[File:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 18 de julio de 2015, 16:00
+|estadio     = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]
+|ciudad      = [[San Felipe (Chile)|San Felipe]]
+|asistencia  = 400
+|refe        = Marcelo Jeria
+|goleslocal  = [[Camilo Melivilú|Melivilú]] {{gol|90+2}}
+|golesvisita = [[David Escalante|Escalante]] {{gol|33|pen.}}, {{gol|75}} <br> [[Oscar Ortega|Ortega]] {{gol|82}}
+|reporte     = http://anfp.cl/noticia/24223/triunfos-de-universidad-de-concepcion-y-santiago-morning-marcan-la-cuarta-jornada
+}}
+<hr>
+{{partidos
+|local       = [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|resultado   = 4:2''' (0:1)
+|visita      = [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 19 de julio de 2015, 18:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Santiago (Independencia)]]
+|asistencia  = 904 
+|refe        = [[Eduardo Gamboa]]
+|goleslocal  = [[Juan Carlos Ferreyra|Ferreyra]] {{gol|54}}, {{gol|90+2}} <br> [[Nicolás Berardo|Berardo]] {{gol|67}} <br> [[Fabián Saavedra|Saavedra]] {{gol|81}}
+|golesvisita = Cantillana {{gol|13}} <br> [[Enzo Gutiérrez|Gutiérrez]] {{gol|87|pen.}}
+|reporte     = http://anfp.cl/noticia/24228/audax-italiano-huachipato-y-union-espanola-vencen-en-sus-duelos-copero
+}}
+
+=== Fecha 5 ===
+{{partidos
+|local       = [[File:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|resultado   = 0:2''' (0:2)
+|visita      = [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|fecha       = 30 de julio de 2015, 15:30
+|estadio     = [[Estadio Santiago Bueras|Santiago Bueras]]
+|ciudad      = [[Maipú (Chile)|Santiago (Maipú)]]
+|asistencia  = 200
+|refe        = Francisco Gilabert
+|goleslocal  = 
+|golesvisita = [[Pablo Galdames|Galdames]] {{gol|10}} <br> [[Milovan Mirosevic|Mirosevic]] {{gol|18}} 
+|reporte     = http://anfp.cl/noticia/24312/union-espanola-y-coquimbo-unido-timbran-su-paso-a-octavos-de-final
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|resultado   = 1:0''' (0:0)
+|visita      = [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|fecha       = 30 de julio de 2015, 20:00
+|estadio     = [[Estadio Municipal de San Felipe|Municipal de San Felipe]]
+|ciudad      = [[San Felipe (Chile)|San Felipe]]
+|asistencia  = 263
+|refe        = Marcelo González
+|goleslocal  = [[Miguel Ángel González (futbolista)|González]] {{gol|81|pen.}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24312/union-espanola-y-coquimbo-unido-timbran-su-paso-a-octavos-de-final
+}}
+
+=== Fecha 6 ===
+{{partidos
+|local       = [[File:600px Verde Rosso e Bianco (Strisce).png|20px]] [[Club Deportivo Palestino|Palestino]]
+|resultado   = 3:2''' (1:2)
+|visita      = [[File:600px Bianco e Nero (V sul petto).png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 2 de agosto de 2015, 11:00
+|estadio     = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad      = [[La Cisterna (Chile)|Santiago (La Cisterna)]]
+|asistencia  = 150
+|refe        = Carlos Rumiano
+|goleslocal  = [[Diego Gutiérrez|Gutiérrez]] {{gol|40}}<br>[[Jonathan Zacaría|Zacaría]] {{gol|52}}<br>[[Matías Escudero|Escudero]] {{gol|76}}
+|golesvisita = Gatica {{gol|10}}<br> Reyes {{gol|22}}
+|reporte     = http://anfp.cl/noticia/24322/con-tres-triunfos-se-dio-el-vamos-a-la-jornada-dominical
+}}
+<hr>
+{{partidos
+|local       = [[File:Rosso e Giallo.png|20px]] [[Unión Española]]
+|resultado   = 2:1''' (2:1)
+|visita      = [[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|fecha       = 2 de agosto de 2015, 16:00
+|estadio     = [[Estadio Santa Laura|Santa Laura]]
+|ciudad      = [[Independencia (Chile)|Santiago (Independencia)]]
+|asistencia  = 725
+|refe        = César Deischler
+|goleslocal  = [[Óscar Hernández Polanco|Hernández]] {{gol|17}} <br> [[Carlos Salom|Salom]] {{gol|18}}
+|golesvisita = Córdova {{gol|23}}
+|reporte     = http://anfp.cl/noticia/24325/varios-clasicos-se-tomaron-la-jornada-dominical
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2015|5]]

@@ -1,0 +1,262 @@
+El '''Grupo 3 de la [[Copa Chile 2013-14|Copa Chile 2013-2014]]''' está integrado por [[Club de Deportes Cobreloa|Cobreloa]], [[Club de Deportes Antofagasta|Deportes Antofagasta]], [[Club de Deportes Iquique|Deportes Iquique]] y [[Club Deportivo San Marcos de Arica|San Marcos de Arica]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:COBRELOALOGO2.png|60px]]
+!width=25%|[[Archivo:600px bisection vertical White HEX-0033CC.svg|60px]]
+!width=25%|[[Archivo:600px Celeste e Nero.png|60px]]
+!width=25%|[[File:600px Blu e Azzurro.svg|60px]]
+
+|-
+![[Club de Deportes Cobreloa|Cobreloa]]
+![[Club de Deportes Antofagasta|Deportes Antofagasta]]
+![[Club de Deportes Iquique|Deportes Iquique]]
+![[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|
+| 
+|
+|
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Luis Becerra Constanzo]]'''<br />
+Ciudad:  [[Calama]]<br />
+Capacidad: '''4.000'''<br />
+Club:  [[Club de Deportes Cobreloa|Cobreloa]]  
+|'''[[Estadio Regional Calvo y Bascuñán]]'''<br />
+Ciudad: [[Antofagasta]]<br />
+Capacidad: '''21.178'''<br />
+Club: [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|'''[[Estadio Tierra de Campeones (Chile)|Estadio Tierra de Campeones]]'''<br />
+Ciudad:  [[Iquique]]<br />
+Capacidad: '''12.000'''<br />
+Club: [[Club de Deportes Iquique|Deportes Iquique]]
+|'''[[Estadio Carlos Dittborn]]'''<br />
+Ciudad:  [[Arica]]<br />
+Capacidad: '''14.373'''<br />
+Club:  [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=55%
+|- bgcolor=#006699 style="color:white;"
+!width=34% | Equipo
+!width=5% | Pts
+!width=5% | PJ
+!width=5% | PG
+!width=5% | PE
+!width=5% | PP
+!width=5% | GF
+!width=5% | GC
+!width=5% | Dif
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] '''[[Club de Deportes Antofagasta|Deportes Antofagasta]]'''
+|'''10'''||6||2||4||0||11||5||+6
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Blu e Azzurro.svg|20px]] '''[[Club Deportivo San Marcos de Arica|San Marcos de Arica]]'''
+|'''10'''||6||3||1||2||8||9||-1
+|- align="center" 
+|style="text-align:left;"|[[Archivo:COBRELOALOGO2.png|20px]] ''[[Club de Deportes Cobreloa|Cobreloa]]''
+|'''9'''||6||2||3||1||9||6||+3
+|- align="center" 
+|style="text-align:left;"|[[Archivo:600px Celeste e Nero.png|20px]] ''[[Club de Deportes Iquique|Deportes Iquique]]''
+|'''2'''||6||0||2||4||4||12||-8
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{partidos
+|local       = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 17 de mayo de 2014, 15:30
+|estadio     = [[Estadio Luis Becerra Constanzo|Luis Becerra Constanzo]]
+|ciudad      = [[Calama]]
+|asistencia  = 600
+|refe        = Angelo Hermosilla
+|goleslocal  = [[Rodolfo González Aránguiz|González]] {{gol|90+3}}
+|golesvisita = [[Carlos Escudero|Escudero]] {{gol|11}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8535
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = 3:0''' (1:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 23 de julio de 2014, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|asistencia  = 2.000
+|refe        = Nicolás Muñoz
+|goleslocal  = [[Renato González de la Hoz|R. González]] {{gol|31}} <br> [[Emilio Rentería|Rentería]] {{gol|55}} <br> [[Leonardo Javier Ramos|Ramos]] {{gol|65}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/21530/san-marcos-clasifica-a-la-siguiente-fase-tras-vencer-a-deportes-iquique
+}}
+<hr>
+
+'''Fecha 2'''
+{{partidos
+|local       = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 20 de mayo de 2014, 21:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|asistencia  = 721
+|refe        = Christian Rojas
+|goleslocal  = [[Manuel Villalobos|Villalobos]] {{gol|61}}
+|golesvisita =  V. Oyarzún {{gol|82}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8575
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = 4:1''' (4:0)
+|visita      = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] 
+|fecha       = 6 de agosto de 2014, 15:30
+|estadio     = [[Estadio Luis Becerra Constanzo|Luis Becerra Constanzo]]
+|ciudad      = [[Calama]]
+|asistencia  = 467
+|refe        = Patricio Blanca
+|goleslocal  = [[Álvaro López Ojeda|A. Lopez]] {{gol|13}} {{gol|24}}<br>[[Rodrigo Gattas|R. Gattas]] {{gol|15}}<br>[[Iván Ledezma|I. Ledezma]] {{gol|41}}
+|golesvisita = M. González {{gol|61|a.g.}}
+|reporte     = http://www.enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/9161
+}}
+<hr>
+
+'''Fecha 3'''
+{{partidos
+|local       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 4:0''' (0:0)
+|visita      = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 20 de agosto de 2014, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|asistencia  = 100
+|refe        = José Cabero
+|goleslocal  = [[Gerson Martínez|Martínez]] {{gol|54}} <br> [[Javier Elizondo|Elizondo]] {{gol|60}}, {{gol|88}} <br> S. Fernández {{gol|67|a.g.}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/9169
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = 1:2''' (0:1)
+|visita      = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 24 de mayo de 2014, 19:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|asistencia  = 962
+|refe        = Angelo Hermosilla
+|goleslocal  = [[Manuel Villalobos|Villalobos]] {{gol|52|pen.}}
+|golesvisita = [[Sebastián Ariel Romero|Romero]] {{gol|13}} <br> [[Rodolfo González Aránguiz|González]] {{gol|61}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8594
+}}
+<hr>
+
+'''Fecha 4'''
+{{partidos
+|local       = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 28 de mayo de 2014, 15:30
+|estadio     = [[Estadio Luis Becerra Constanzo|Luis Becerra Constanzo]]
+|ciudad      = [[Calama]]
+|asistencia  = 562
+|refe        = Felipe González
+|goleslocal  = [[Vildan Alfaro|Alfaro]] {{gol|39}} 
+|golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|78}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8605
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 28 de mayo de 2014, 21:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|asistencia  = 772
+|refe        = [[Piero Maza]]
+|goleslocal  = [[Nicolás Medina Ríos|Medina]] {{gol|56}}
+|golesvisita = Dinko Araya {{gol|82}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8608
+}}
+<hr>
+'''Fecha 5'''
+{{partidos
+|local       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 3:1''' (1:0)
+|visita      = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 31 de mayo de 2014, 18:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|asistencia  = 250
+|refe        = [[Jorge Osorio]]
+|goleslocal  = [[Javier Aníbal Elizondo|Elizondo]] {{gol|29}} <br> [[Felipe Muñoz Flores|Muñoz]] {{gol|65}} {{gol|72}}
+|golesvisita = A. Delgado {{gol|89}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8626
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 31 de mayo de 2014, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|asistencia  = 909
+|refe        = Claudio Aranda
+|goleslocal  = J. Durán {{gol|55}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8628
+}}
+<hr>
+'''Fecha 6'''
+{{partidos
+|local       = [[Archivo:600px Celeste e Nero.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = 0:2''' (0:0)
+|visita      = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 8 de junio de 2014, 15:30
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierras de Campeones]]
+|ciudad      = [[Iquique]]
+|asistencia  = 1.647
+|refe        = [[Roberto Tobar]]
+|goleslocal  = 
+|golesvisita = J. Durán {{gol|77}} <br> J. Oviedo {{gol|80}}
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/8660
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 6 de junio de 2014, 22:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|asistencia  = 250
+|refe        = [[Julio Bascuñán]]
+|goleslocal  = [[Javier Aníbal Elizondo|Elizondo]] {{gol|27}}
+|golesvisita = M. Fernández {{gol|60}}
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/8655
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2014-15|3]]

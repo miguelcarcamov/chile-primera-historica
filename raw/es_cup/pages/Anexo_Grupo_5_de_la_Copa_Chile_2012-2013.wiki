@@ -1,0 +1,247 @@
+El '''Grupo 5 de la [[Copa Chile 2012-2013]]''' está integrado por [[Barnechea Fútbol Club|Barnechea]], [[Club Deportivo Unión San Felipe|Unión San Felipe]], [[Club Deportivo Palestino|Palestino]] y [[CSD Colo-Colo|Colo-Colo]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[File:Bfc.png|60 px]]
+!width=25%|[[Archivo:600px Bianco e Rosso (biline).png|60px]]
+!width=25%|[[Archivo:600px Bianco e Verde e Rosso.png|60px]]
+!width=25%|[[Archivo:Bianco e Nero.svg|60px]]
+|-
+![[Barnechea Fútbol Club|Barnechea]] 
+![[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+![[Club Deportivo Palestino|Palestino]] 
+![[CSD Colo-Colo|Colo-Colo]]  
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|[[File:Vitacura at night.jpg|200px|border]]
+|[[File:Estadio Municipal de San Felipe.JPG|200px|border]]
+|[[File:EstadioMunicipaldeLaCisterna.jpg|200px|border]]
+|[[File:Estadio Monumental 2009.jpg|200px|border]] 
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Municipal de La Pintana]]'''<br />
+Ciudad:  [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''6.000'''<br />
+Club:  [[Barnechea Fútbol Club|Barnechea]] 
+|'''[[Estadio Municipal de San Felipe]]'''<br />
+Ciudad:  [[San Felipe (Chile)|San Felipe]]<br />
+Capacidad: '''10.000'''<br />
+Club: [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|'''[[Estadio Municipal de La Cisterna]]'''<br />
+Ciudad: [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''12.000'''<br />
+Club: [[Club Deportivo Palestino|Palestino]]
+|'''[[Estadio Monumental (Chile)|Estadio Monumental David Arellano]]'''<br />
+Ciudad: [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''47.017'''<br />
+Club: [[CSD Colo-Colo|Colo-Colo]]
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=50%
+|- bgcolor=#006699 style
+|- bgcolor=#006699 style="color:white;" align=center
+!width=33%|Equipo
+!width=6%|Pts
+!width=5%|PJ
+!width=5%|PG
+!width=5%|PE
+!width=5%|PP
+!width=5%|GF
+!width=5%|GC
+!width=5%|DG
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:Bianco e Nero.svg|20px]] '''[[CSD Colo-Colo|Colo-Colo]]'''
+|'''10'''||6||3||1||2||17||8||9
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Bianco e Verde e Rosso.png|20px]] '''[[Club Deportivo Palestino|Palestino]]''' 
+|'''10'''||6||3||1||2||11||12||-1 
+|- align=center 
+|style="text-align:left;"|[[File:Bfc.png|20 px]] [[Barnechea Fútbol Club|Barnechea]]  
+|'''8'''||6||2||2||2||17||16||1
+|- align=center 
+|style="text-align:left;"|[[Archivo:600px Bianco e Rosso (biline).png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|'''5'''||6||1||2||3||8||17||-9
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{Partidos
+|local = [[Club Deportivo Unión San Felipe|Unión San Felipe]] 
+|resultado = 2:1''' (2:1)|
+|visita = [[Barnechea Fútbol Club|Barnechea]] 
+|fecha = 15 de agosto de 2012
+|estadio = [[Estadio Municipal de San Felipe]]
+|ciudad = [[San Felipe (Chile)|San Felipe]]
+|asistencia = 324
+|refe = Cesar Deischler
+|goleslocal = [[Moisés Vásquez|Vásquez]] {{gol|2|a.g.}}<br>[[Manuel Neira|Neira]] {{gol|11}}
+|golesvisita = [[Franco Segovia|Segovia]] {{gol|43}} 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=545&id_club_local=59&id_club_visita=73&imagen_local=/imagenes/clubes/thumbnail/08a444ca50279bfca4abdf5c45c60b1c.jpg&imagen_visita=/imagenes/clubes/thumbnail/3656e67c56029f2f56d40843fb9479e8.jpg&local=San%20Felipe&visita=Barnechea
+}}
+{{Partidos
+|local = [[CSD Colo-Colo|Colo-Colo]]
+|resultado = 3:0''' (1:0)|
+|visita = [[Club Deportivo Palestino|Palestino]]
+|fecha = 26 de septiembre de 2012
+|estadio = [[Estadio Monumental (Chile)|Estadio Monumental David Arellano]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 10.426
+|refe = René de la Rosa
+|goleslocal = [[Mauro Olivi|Olivi]] {{gol|13}}<br>[[Jean Paul Pineda|Pineda]] {{gol|55}}<br>[[Bruno Romo|Romo]] {{gol|62}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=546&id_club_local=32&id_club_visita=58&imagen_local=/imagenes/clubes/thumbnail/04331fe9ff4e3caecd72877a6e9669dd.jpg&imagen_visita=/imagenes/clubes/thumbnail/4516c8541f6a7887ea1445434ed93ad0.jpg&local=Colo%20Colo&visita=Palestino
+}}
+<br />'''Fecha 2'''
+{{Partidos
+|local = [[Barnechea Fútbol Club|Barnechea]]
+|resultado = 2:3''' (0:0)|
+|visita = [[Club Deportivo Palestino|Palestino]]
+|fecha = 29 de agosto de 2012
+|estadio = [[Estadio Municipal de La Pintana]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 862
+|refe = José Campusano
+|goleslocal = [[Diego de Gregorio|de Gregorio]] {{gol|60}} {{gol|72}}
+|golesvisita = [[Samuel Teuber|Teuber]] {{gol|60}}<br>[[Jeferson Viveros|Viveros]] {{gol|80}}<br>[[Alejandro Carrasco|Carrasco]] {{gol|90+2}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=638&id_club_local=73&id_club_visita=58&imagen_local=/imagenes/clubes/thumbnail/3656e67c56029f2f56d40843fb9479e8.jpg&imagen_visita=/imagenes/clubes/thumbnail/4516c8541f6a7887ea1445434ed93ad0.jpg&local=Barnechea%20&visita=Palestino
+}}
+{{Partidos
+|local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|resultado = 0:4''' (0:2)|
+|visita = [[CSD Colo-Colo|Colo-Colo]]
+|fecha = 29 de agosto de 2012
+|estadio = [[Estadio Municipal de San Felipe]]
+|ciudad = [[San Felipe (Chile)|San Felipe]]
+|asistencia = 8.329
+|refe = [[Eduardo Gamboa]]
+|goleslocal = 
+|golesvisita = [[Jean Paul Pineda|Pineda]] {{gol|7}}<br>[[Roberto Gutiérrez|Gutiérrez]] {{gol|35}}<br>[[Luca Pontigo|Pontigo]] {{gol|87}} {{gol|89}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=639&id_club_local=59&id_club_visita=32&imagen_local=/imagenes/clubes/thumbnail/08a444ca50279bfca4abdf5c45c60b1c.jpg&imagen_visita=/imagenes/clubes/thumbnail/04331fe9ff4e3caecd72877a6e9669dd.jpg&local=San%20Felipe&visita=Colo%20Colo
+}}
+<br />'''Fecha 3'''
+{{Partidos
+|local = [[Club Deportivo Palestino|Palestino]]
+|resultado = 4:2''' (3:0)|
+|visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|fecha = 8 de septiembre de 2012
+|estadio = [[Estadio Municipal de La Cisterna]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 1.014
+|refe = [[Roberto Tobar]]
+|goleslocal = [[Roberto Bishara|Bishara]] {{gol|8}}<br>[[Alejandro Carrasco|Carrasco]] {{gol|25}}<br>[[Jeferson Viveros|Viveros]] {{gol|33}}<br>[[Samuel Teuber|Teuber]] {{gol|56}}
+|golesvisita = [[Diego Silva|Silva]] {{gol|83}}<br>[[Esteban Carvajal|Carvajal]] {{gol|90+1}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=681&id_club_local=58&id_club_visita=59&imagen_local=/imagenes/clubes/thumbnail/4516c8541f6a7887ea1445434ed93ad0.jpg&imagen_visita=/imagenes/clubes/thumbnail/08a444ca50279bfca4abdf5c45c60b1c.jpg&local=Palestino&visita=San%20Felipe
+}}
+{{Partidos
+|local = [[CSD Colo-Colo|Colo-Colo]]
+|resultado = 5:5''' (2:1)
+|visita = [[Barnechea Fútbol Club|Barnechea]]
+|fecha = 3 de octubre de 2012
+|estadio = [[Estadio Monumental (Chile)|Estadio Monumental David Arellano]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 9.827
+|refe = Manuel Acosta
+|goleslocal = [[Rafael Caroca|R. Caroca]] {{gol|11}}<br/>[[José Pedro Fuenzalida|Fuenzalida]] {{gol|35}} {{gol|63}}<br/>[[Jean Paul Pineda|Pineda]] {{gol|48}}<br/>[[Facundo Coria|Coria]] {{gol|50}}
+|golesvisita = [[Franco Segovia|Segovia]] {{gol|25}}<br/>[[Ignacio Caroca|I. Caroca]] {{gol|47}}<br/>[[Sebastián Torres|Torres]] {{gol|52}}<br/>[[Diego de Gregorio|de Gregorio]] {{gol|54}} {{gol|75}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=747&id_club_local=32&id_club_visita=73&imagen_local=/imagenes/clubes/thumbnail/04331fe9ff4e3caecd72877a6e9669dd.jpg&imagen_visita=/imagenes/clubes/thumbnail/3656e67c56029f2f56d40843fb9479e8.jpg&local=Colo%20Colo&visita=Barnechea
+}}
+<br />'''Fecha 4'''
+{{Partidos
+|local = [[Barnechea Fútbol Club|Barnechea]]
+|resultado = 3:3''' (2:1)|
+|visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|fecha = 26 de septiembre de 2012
+|estadio = [[Estadio Municipal de La Pintana]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 509
+|refe = Álvaro Segueida
+|goleslocal = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|10}} {{gol|50}}<br>[[Nicolás Maturana|Maturana]] {{gol|22}}
+|golesvisita = [[Jorge Sotomayor|Sotomayor]] {{gol|15}}<br>[[Matías Banco|Banco]] {{gol|55}}<br>[[Ignacio Jiraldino|Jiraldino]] {{gol|75}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=698&id_club_local=73&id_club_visita=59&imagen_local=/imagenes/clubes/thumbnail/3656e67c56029f2f56d40843fb9479e8.jpg&imagen_visita=/imagenes/clubes/thumbnail/08a444ca50279bfca4abdf5c45c60b1c.jpg&local=Barnechea%20&visita=San%20Felipe
+}}
+{{Partidos
+|local = [[Club Deportivo Palestino|Palestino]]
+|resultado = 1:0''' (1:0)|
+|visita = [[CSD Colo-Colo|Colo-Colo]]
+|fecha = 11 de octubre de 2012
+|estadio = [[Estadio Monumental (Chile)|Estadio Monumental David Arellano]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 4.165
+|refe = 
+|goleslocal = [[Hugo Lusardi|Lusardi]] {{gol|32}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=693&id_club_local=58&id_club_visita=32&imagen_local=/imagenes/clubes/thumbnail/4516c8541f6a7887ea1445434ed93ad0.jpg&imagen_visita=/imagenes/clubes/thumbnail/04331fe9ff4e3caecd72877a6e9669dd.jpg&local=Palestino&visita=Colo%20Colo
+}}
+<br />'''Fecha 5'''
+{{Partidos
+|local = [[Club Deportivo Palestino|Palestino]]
+|resultado = 2:4''' (2:1)|
+|visita = [[Barnechea Fútbol Club|Barnechea]]
+|fecha = 12 de septiembre de 2012
+|estadio = [[Estadio Municipal de La Cisterna]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 934
+|refe = Álvaro Segueida
+|goleslocal = [[Samuel Teuber|Teuber]] {{gol|25}}<br>[[Felipe Campos|Campos]] {{gol|41}}
+|golesvisita = [[Diego de Gregorio|de Gregorio]] {{gol|42}}<br>[[Jorge Martínez|Martínez]] {{gol|50}}<br>[[Ramsés Bustos|Bustos]] {{gol|79}}<br>[[Moisés Vásquez|Vásquez]] {{gol|81}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=729&id_club_local=58&id_club_visita=73&imagen_local=/imagenes/clubes/thumbnail/4516c8541f6a7887ea1445434ed93ad0.jpg&imagen_visita=/imagenes/clubes/thumbnail/3656e67c56029f2f56d40843fb9479e8.jpg&local=Palestino&visita=Barnechea
+}}
+{{Partidos
+|local = [[CSD Colo-Colo|Colo-Colo]]
+|resultado = 4:0''' (1:0)
+|visita = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|fecha = 18 de octubre de 2012
+|estadio = [[Estadio Monumental (Chile)|Estadio Monumental David Arellano]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 20.657
+|refe = Manuel Acosta
+|goleslocal = [[Facundo Coria|Coria]] {{gol|34}}<br>[[Mauro Olivi|Olivi]] {{gol|61}}<br>[[Roberto Gutiérrez|Gutiérrez]] {{gol|73}}<br>[[Luca Pontigo|Pontigo]] {{gol|78}}
+|reporte = 
+}}
+<br />'''Fecha 6'''
+{{Partidos
+|local = [[Barnechea Fútbol Club|Barnechea]]
+|resultado = 2:1''' (2:0)
+|visita = [[CSD Colo-Colo|Colo-Colo]]
+|fecha = 14 de octubre de 2012
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 10.429
+|refe = Claudio Aranda
+|goleslocal = [[Moisés Vásquez|Vásquez]] {{gol|10}}<br>[[Jorge Martínez Ramos (futbolista uruguayo)|Martínez]] {{gol|18}}
+|golesvisita = [[Gonzalo Fierro|Fierro]] {{gol|58|p}}
+|reporte = 
+}}
+{{Partidos
+|local = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|resultado = 1:1''' (1:1)
+|visita = [[Club Deportivo Palestino|Palestino]]
+|fecha = 14 de octubre de 2012
+|estadio = [[Estadio Municipal de San Felipe]]
+|ciudad = [[San Felipe (Chile)|San Felipe]]
+|asistencia = 673
+|refe = René de la Rosa
+|goleslocal = [[Cristián González|González]] {{gol|26}}
+|golesvisita = [[Jefferson Viveros|Viveros]] {{gol|23}}
+|reporte = 
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2012-2013]]

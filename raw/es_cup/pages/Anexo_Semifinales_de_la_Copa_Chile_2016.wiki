@@ -1,0 +1,679 @@
+{{AP|Copa Chile 2016}}
+En las '''Semifinales de la [[Copa Chile 2016]]''', participarán los 4 equipos ganadores de los cuartos de final. Se juegan partidos de ida y vuelta, y los 2 clasificados avanzarán a la Final. En estos encuentros no regirá la [[regla del gol de visitante]], pero en caso de igualdad en el marcador global, se define mediante [[tiros desde el punto penal]].
+
+== Llaves ==
+
+{| align=center cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=80%
+|- align=center
+|width=12%|[[Archivo:Verde_con_franjas_verticales_roja_y_blanca.png|30px]]
+!rowspan=2 width=1%|vs.
+|style="border-right:1px solid #aaa;" width=12%|[[Archivo:600px_Blu_con_striscia_Gialla.png|30px]]
+|width=12%|[[Archivo:Bianco e Nero.svg|30px]]
+!rowspan=2 width=1%|vs.
+|style="border-right:1px solid #aaa;" width=12%|[[Archivo:600px_Bianco_Con_Striscia_Blu.png|30px]]
+|- align=center style="border-bottom:1px solid #aaa;"
+|                                    |'''[[Audax Italiano La Florida|Audax Italiano]]'''<br />'''2'''<br />2<br />0
+|style="border-right:1px solid #aaa;"|'''[[Everton de Viña del Mar|Everton]]'''<br />'''4'''<br />3<br />1
+|                                    |'''[[Club Social y Deportivo Colo Colo|Colo Colo]]'''<br /><big>'''3'''</big><br />1<br />2
+|style="border-right:1px solid #aaa;"|'''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''<br /><big>'''0'''</big><br />0<br />0
+|}
+
+== Partidos ==
+
+=== Everton - Audax Italiano ===
+{{Partidos
+|local = [[Archivo:600px_Blu_con_striscia_Gialla.png|20px]] [[Everton de Viña del Mar|Everton]] 
+|resultado = 3:2''' (2:0)
+|visita = [[Archivo:Verde_con_franjas_verticales_roja_y_blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]]   
+|fecha = 23 de noviembre de 2016, 20:30
+|estadio = [[Estadio Sausalito|Sausalito]]
+|ciudad = [[Viña del Mar]]
+|asistencia = 7.529
+|refe = Angelo Hermosilla
+|goleslocal = [[Cristián Suárez|Suárez]] {{gol|7}} <br> [[Braian Rodríguez|Rodríguez]] {{gol|36|pen.}}, {{gol|74}}
+|golesvisita = [[Jorge Faúndez|Faúndez]] {{gol|83}} <br> [[Camilo Melivilú|Melivilú]] {{gol|90+4}}
+|reporte = http://www.anfp.cl/noticia/27447/everton-se-quedo-con-una-exigua-ventaja-sobre-audax-italiano-en-sausalito
+}}
+{{Partidos
+|local = [[Archivo:Verde_con_franjas_verticales_roja_y_blanca.png|20px]] [[Audax Italiano La Florida|Audax Italiano]] 
+|resultado = 0:1''' (0:0)
+|visita = [[Archivo:600px_Blu_con_striscia_Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha = 30 de noviembre de 2016, 20:30
+|estadio = [[Estadio Bicentenario Municipal de La Florida|Bicentenario de La Florida]]
+|ciudad = [[La Florida (Chile)|Santiago (La Florida)]] 
+|asistencia = 5.182
+|refe = [[Patricio Polic]]
+|goleslocal = 
+|golesvisita = [[Braian Rodríguez|Rodríguez]] {{gol|67}}
+|reporte = http://www.anfp.cl/noticia/27498/everton-derrota-a-audax-italiano-en-la-florida-y-es-finalista
+}}
+
+==== Ida ====
+
+{| width=100%
+|width=17%|
+{{Camisetas|pattern_la=_everton2016a|pattern_b=_everton2016a|pattern_ra=_everton2016a|leftarm=FFED00|body=FFED00|
+rightarm=FFED00|shorts=FFED00|socks=FFED00|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_pan=svg|tipo_med=svg|título=Everton}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse:collapse;font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50%|[[Archivo:600px_Blu_con_striscia_Gialla.png|40px]]<br /><big>Everton<br /><big>3</big>
+!width=50%|[[Archivo:Verde_con_franjas_verticales_roja_y_blanca.png|40px]]<br /><big>Audax Italiano<br /><big>2</big>
+|- bgcolor=#006699 style="color:white;"
+|colspan=2|23 de noviembre de 2016, 20:30 <br />{{tc|Estadio Sausalito}}, {{tc|Viña del Mar}} - 7.529 espectadores</span>
+|- style="border-bottom:1px solid #aaa;"
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|25||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|CHI}} [[Sebastián Pérez Kirby|Sebastián Pérez]]||width=15%|
+|-
+|28||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Dilan Zúñiga]]||
+|-
+|13||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Cristián Suárez]]||
+|-
+|22||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Marcos Velásquez (futbolista)|Marcos Velásquez]] [[Archivo:Captain sports.svg|10px|Capitán]]
+|- style="border-bottom:1px solid #006699;"
+|6||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Gino Alucema]]|| 
+|-
+|20||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Rodrigo Echeverría]]||
+|-
+|26||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Kevin Medel]]||
+|- style="border-bottom:1px solid #006699;"
+|8||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Sebastián Leyton]]||{{salió|70}}
+|-
+|16||[[Delantero|DEL]]||{{Bandera|CHI}} [[Nicolás Orellana]]||{{salió|65}}
+|-
+|17||[[Delantero|DEL]]||{{Bandera|URU}} [[Braian Rodríguez]]||
+|- style="border-bottom:1px solid #006699;"
+|7||[[Delantero|DEL]]||{{Bandera|ARG}} [[Maximiliano Cerato]]||{{salió|78}}
+|-
+!colspan=2|D. T.
+|{{Bandera|ARG}} [[Pablo Sánchez]]
+|}
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|22||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|CHI}} [[Nicolás Peric]] [[Archivo:Captain sports.svg|10px|Capitán]]||width=15%|
+|-
+|23||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Juan Cornejo]]||
+|-
+|5||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Sebastián Silva Pérez|Sebastián Silva]]||
+|-
+|2||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Carlos Labrín]]||
+|- style="border-bottom:1px solid #006699;"
+|24||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Jorge Faúndez]]||
+|-
+|6||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Matías Campos Toro]]||{{salió|76}}
+|-
+|11||[[Centrocampista|MED]]||{{Bandera|ARG}} [[David Drocco]]||{{salió|77}}
+|-
+|4||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Osvaldo Bosso]]||
+|- style="border-bottom:1px solid #006699;"
+|7||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Bryan Carrasco]]||
+|- 
+|9||[[Delantero|DEL]]||{{Bandera|ARG}} [[Marcos Riquelme]]||{{salió|80}}
+|- style="border-bottom:1px solid #006699;"
+|18||[[Delantero|DEL]]||{{Bandera|CHI}} [[Diego Vallejos]]||
+|-
+!colspan=2|D. T.
+|{{Bandera|CHI}} [[Hugo Vilches]]
+|}
+|-
+!colspan=2|Sustituciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|5||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Nicolás Peñailillo]]||width=15%|{{entró|65}}
+|-
+|30||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Franco Ragusa]]||width=15%|{{entró|70}}
+|-
+|10||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Diego Rojas Orellana|Diego Rojas]]||width=15%|{{entró|78}}
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|8||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Iván Vásquez]]||width=15%|{{entró|76}}
+|-
+|17||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|BRA}} [[Sergio Santos Gomes|Sergio Santos]]||width=15%|{{entró|77}}
+|-
+|12||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|CHI}} [[Camilo Melivilu]]||width=15%|{{entró|80}}
+|}
+|-
+!colspan=2 colspan=2|Anotaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|7'||Cristián Suárez
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]<span style="position:relative; left:-5px;">[[Archivo:Penal.svg|10px|Penal]]</span>||width=10%|35'||Braian Rodríguez 
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|74'||Braian Rodríguez
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|83'||Jorge Faúndez
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|90+4'||Camilo Melivilu
+|}
+|-
+!colspan=2|Amonestaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|65'||Maximiliano Cerato
+|-
+|width=10% align=center|{{yel}}||width=10%|72'||Kevin Medel
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|9'||Carlos Labrín
+|-
+|width=10% align=center|{{yel}}||width=10%|37'||Marcos Riquelme
+|-
+|width=10% align=center|{{yel}}||width=10%|88'||Juan Cornejo
+|-
+|width=10% align=center|{{yel}}||width=10%|90+1'||Nicolás Peric
+|}
+|-
+!colspan=2|Expulsiones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{sent off}}||width=11%|32'||Sebastián Silva
+|}
+|-
+|colspan=2 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=50%
+|-
+!Árbitro
+|[[Angelo Hermosilla]]
+|- valign=top
+|}
+<small>[http://www.anfp.cl/noticia/27447/everton-se-quedo-con-una-exigua-ventaja-sobre-audax-italiano-en-sausalito Reporte ANFP.cl]</small>
+|}
+|width=17%|
+{{Uniforme|color camiseta=1C9E1C|color pantalón=FFFFFF|color medias=FFFFFF|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_pan=svg|trama=_audax2016h1|título=Audax Italiano}}
+|-
+| ||
+|}
+{{clear}}
+
+==== Vuelta ====
+
+{| width=100%
+|width=17%|
+{{Uniforme|color completo=FFFFFF|color pantalón=FFFFFF|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_pan=svg|trama=_audax2016a1|título=Audax Italiano}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse:collapse;font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50%|[[Archivo:Verde_con_franjas_verticales_roja_y_blanca.png|40px]]<br /><big>Audax Italiano<br /><big>0</big>
+!width=50%|[[Archivo:600px_Blu_con_striscia_Gialla.png|40px]]<br /><big>Everton<br /><big>1</big>
+|- bgcolor=#006699 style="color:white;"
+|colspan=2|30 de noviembre de 2016, 20:30 <br />{{tc|Estadio Bicentenario Municipal de La Florida|Estadio Bicentenario de La Florida}}, {{tc|La Florida (Chile)|Santiago (La Florida)}} - 5.182 espectadores</span>
+|- style="border-bottom:1px solid #aaa;"
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|22||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|CHI}} [[Nicolás Peric]] [[Archivo:Captain sports.svg|10px|Capitán]]||width=15%|
+|-
+|23||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Juan Cornejo]]||
+|-
+|24||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Jorge Faúndez]]||
+|-
+|2||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Carlos Labrín]]||
+|- style="border-bottom:1px solid #006699;"
+|4||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Osvaldo Bosso]]||
+|-
+|6||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Matías Campos Toro]]||{{salió|60}}
+|-
+|11||[[Centrocampista|MED]]||{{Bandera|ARG}} [[David Drocco]]||{{salió|80}}
+|-
+|14||[[Centrocampista|MED]]||{{Bandera|ARG}} [[Juan Pablo Miño]]||{{salió|70}}
+|- style="border-bottom:1px solid #006699;"
+|7||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Bryan Carrasco]]||
+|- 
+|9||[[Delantero|DEL]]||{{Bandera|ARG}} [[Marcos Riquelme]]||
+|- style="border-bottom:1px solid #006699;"
+|18||[[Delantero|DEL]]||{{Bandera|CHI}} [[Diego Vallejos]]||
+|-
+!colspan=2|D. T.
+|{{Bandera|CHI}} [[Hugo Vilches]]
+|}
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|31||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|CHI}} [[Eduardo Lobos]]||width=15%|
+|-
+|28||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Dilan Zúñiga]]||
+|-
+|13||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Cristián Suárez]]||
+|-
+|22||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Marcos Velásquez (futbolista)|Marcos Velásquez]] [[Archivo:Captain sports.svg|10px|Capitán]]
+|- style="border-bottom:1px solid #006699;"
+|6||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Gino Alucema]]||
+|-
+|20||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Rodrigo Echeverría]]||
+|-
+|26||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Kevin Medel]]||{{salió|74}}
+|- style="border-bottom:1px solid #006699;"
+|5||[[Centrocampista|MED]]||{{Bandera|MEX}} [[Iván Ochoa]]||{{salió|89}}
+|-
+|16||[[Delantero|DEL]]||{{Bandera|CHI}} [[Nicolás Orellana]]||{{salió|86}}
+|-
+|17||[[Delantero|DEL]]||{{Bandera|URU}} [[Braian Rodríguez]]||
+|- style="border-bottom:1px solid #006699;"
+|7||[[Delantero|DEL]]||{{Bandera|ARG}} [[Maximiliano Cerato]]||
+|-
+!colspan=2|D. T.
+|{{Bandera|ARG}} [[Pablo Sánchez]]
+|}
+|-
+!colspan=2|Sustituciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|17||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|BRA}} [[Sergio Santos Gomes|Sergio Santos]]||width=15%|{{entró|60}}
+|-
+|12||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|CHI}} [[Camilo Melivilu]]||width=15%|{{entró|70}}
+|-
+|10||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[René Meléndez Plaza|René Meléndez]]||width=15%|{{entró|80}}
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|32||width=10%|[[Defensa (fútbol)|DEF]]||width=65%|{{Bandera|CHI}} [[Matías Blásquez]]||width=15%|{{entró|76}}
+|-
+|15||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|CHI}} [[Camilo Ponce Rojas|Camilo Ponce]]||width=15%|{{entró| 84}}
+|-
+|8||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Sebastián Leyton]]||width=15%|{{entró|89}}
+|}
+|-
+!colspan=2 colspan=2|Anotaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|66'||Braian Rodríguez
+|}
+|-
+!colspan=2|Amonestaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|62'||Osvaldo Bosso
+|-
+|width=10% align=center|{{yel}}||width=10%|90+3'||Marcos Riquelme
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|68'||Rodrigo Echeverría
+|-
+|width=10% align=center|{{yel}}||width=10%|70'||Kevin Medel
+|-
+|width=10% align=center|{{yel}}||width=10%|79'||Eduardo Lobos
+|}
+|-
+!colspan=2|Expulsiones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{sent off}}||width=11%|90+2'||Carlos Labrín
+|}
+|-
+|colspan=2 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=50%
+|-
+!Árbitro
+|[[Patricio Polic]]
+|- valign=top
+|}
+<small>[http://www.anfp.cl/noticia/27498/everton-derrota-a-audax-italiano-en-la-florida-y-es-finalista Reporte ANFP.cl]</small>
+|}
+|width=17%|
+{{Camisetas|pattern_la=_everton2016a|pattern_b=_everton2016a|pattern_ra=_everton2016a|leftarm=FFED00|body=FFED00|
+rightarm=FFED00|shorts=FFED00|socks=FFED00|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_pan=svg|tipo_med=svg|título=Everton}}
+|-
+| ||
+|}
+{{clear}}
+
+=== Universidad Católica - Colo Colo ===
+{{Partidos
+|local = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]  
+|resultado = 0:1''' (0:0)
+|visita = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]] 
+|fecha = 23 de noviembre de 2016, 20:00
+|estadio = [[Estadio San Carlos de Apoquindo|San Carlos de Apoquindo]]
+|ciudad = [[Las Condes|Santiago (Las Condes)]]
+|asistencia = 9.877
+|refe = [[Roberto Tobar]]
+|goleslocal = 
+|golesvisita = [[Claudio Baeza|Baeza]] {{gol|72}}
+|reporte = http://www.anfp.cl/noticia/27446/colo-colo-dio-el-primer-golpe-y-derroto-a-universidad-catolica-en-san-carlos
+}}
+{{Partidos
+|local = [[Archivo:Bianco_e_Nero.svg|20px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]] 
+|resultado = 2:0''' (1:0)
+|visita = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|fecha = 30 de noviembre de 2016, 20:00
+|estadio = [[Estadio Monumental (Chile)|Monumental David Arellano]]
+|ciudad = [[Macul|Santiago (Macul)]] 
+|asistencia = 38.980
+|refe = [[Jorge Osorio]]
+|goleslocal = [[Martín Rodríguez (futbolista chileno)|Rodríguez]] {{gol|36}} <br> [[Esteban Paredes|Paredes]] {{gol|57}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/noticia/27497/en-emotivo-partido-colo-colo-derroto-a-universidad-catolica-y-clasifico-a-la-final
+}}
+
+==== Ida ====
+
+{| width=100%
+|width=17%|
+{{Uniforme|color brazos=125DAF|color completo=FFFFFF|color pantalón=125DAF|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_pan=svg|tipo_med=svg|trama cuerpo=_católica2016h|trama brazos=_borderonwhite|trama medias=_católica2015h|título=Universidad Católica}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse:collapse;font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50%|[[Archivo:600px_Bianco_Con_Striscia_Blu.png|40px]]<br /><big>Universidad Católica<br /><big>0</big>
+!width=50%|[[Archivo:Bianco e Nero.svg|40px]]<br /><big>Colo Colo<br /><big>1</big>
+|- bgcolor=#006699 style="color:white;"
+|colspan=2|23 de noviembre de 2016, 20:00 <br />{{tc|Estadio San Carlos de Apoquindo}}, {{tc|Las Condes|Santiago (Las Condes)}} - 9.877 espectadores</span>
+|- style="border-bottom:1px solid #aaa;"
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|21||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|ARG}} [[Franco Costanzo]]||width=15%|
+|-
+|24||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Alfonso Parot]]||
+|-
+|3||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Guillermo Maripán]]||
+|-
+|2||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Germán Lanaro]]||
+|- style="border-bottom:1px solid #006699;"
+|29||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Stefano Magnasco]]||{{salió|83}}
+|-
+|23||[[Centrocampista|MED]]||{{Bandera|ARG}} [[Enzo Kalinski]]||
+|- style="border-bottom:1px solid #006699;"
+|8||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Jaime Carreño Lee Chong|Jaime Carreño]]||{{salió|67}}
+|-
+|11||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Fernando Cordero Fonseca|Fernando Cordero]]||{{salió|73}}
+|-
+|18||[[Centrocampista|MED]]||{{Bandera|ARG}} [[Diego Buonanotte]]||
+|- style="border-bottom:1px solid #006699;"
+|19||[[Centrocampista|MED]]||{{Bandera|CHI}} [[José Pedro Fuenzalida]]||
+|- style="border-bottom:1px solid #006699;"
+|30||[[Delantero|DEL]]||{{Bandera|CHI}} [[Nicolás Castillo]]||[[Archivo:Captain sports.svg|10px|Capitán]]
+|-
+!colspan=2|D. T.
+|{{Bandera|CHI}} [[Mario Salas]]
+|}
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|12||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|CHI}} [[Paulo Garcés]]
+|-
+|23||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Claudio Baeza]]||
+|-
+|5||[[Defensa (fútbol)|DEF]]||{{Bandera|ARG}} [[Julio Barroso]]||
+|- style="border-bottom:1px solid #006699;"
+|4||[[Defensa (fútbol)|DEF]]||{{Bandera|ARG}} [[Matías Zaldivia]]||
+|-
+|14||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Martín Rodríguez (futbolista chileno)|Martín Rodríguez]]||{{salió|89}}
+|-
+|17||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Gabriel Suazo]]||{{salió|53}}
+|-
+|8||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Esteban Pavez]]||
+|- style="border-bottom:1px solid #006699;"
+|9||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Luis Pedro Figueroa]]||
+|- style="border-bottom:1px solid #006699;"
+|20||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Jaime Valdés]]||
+|-
+|7||[[Delantero|DEL]]||{{Bandera|CHI}} [[Esteban Paredes]] [[Archivo:Captain sports.svg|10px|Capitán]]||
+|- style="border-bottom:1px solid #006699;"
+|29||[[Delantero|DEL]]||{{Bandera|URU}} [[Octavio Rivero]]||{{salió|69}}
+|-
+!colspan=2|D. T.
+|{{Bandera|ARG}} [[Pablo Guede]]
+|}
+|-
+!colspan=2|Sustituciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|5||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Fabián Manzano]]||width=15%|{{entró|67}}
+|-
+|16||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|ARG}} [[Ricardo Noir]]||width=15%|{{entró|73}}
+|-
+|17||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Carlos Espinosa]]||width=15%|{{entró|83}}
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|10||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|ARG}} [[Ramón Ignacio Fernández|Ramón Fernández]]||width=15%|{{entró|53}}
+|-
+|15||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Michael Ríos]]||width=15%|{{entró|66}}
+|-
+|11||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Gonzalo Fierro]]||width=15%|{{entró|89}}
+|}
+|-
+!colspan=2 colspan=2|Anotaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|71'||Claudio Baeza
+|}
+|-
+!colspan=2|Amonestaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|14'||Diego Buonanotte
+|-
+|width=10% align=center|{{yel}}||width=10%|90'||Germán Lanaro
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|5'||Esteban Paredes
+|-
+|width=10% align=center|{{yel}}||width=10%|61'||Esteban Pavez
+|-
+|width=10% align=center|{{yel}}||width=10%|69'||Matías Zaldivia
+|}
+|-
+|colspan=2 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=50%
+|-
+!Árbitro
+|[[Roberto Tobar]]
+|- valign=top
+|}
+<small>[http://www.anfp.cl/noticia/27446/colo-colo-dio-el-primer-golpe-y-derroto-a-universidad-catolica-en-san-carlos Reporte ANFP.cl]</small>
+|}
+|width=17%|
+{{Uniforme|color completo=000000|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_pan=svg|tipo_med=svg|trama completa=_colocolo2016h|trama pantalón=_colocolo2016h|título=Colo Colo}}
+|-
+| ||
+|}
+{{clear}}
+
+==== Vuelta ====
+
+{| width=100%
+|width=17%|
+{{Uniforme|color completo=FFFFFF|color pantalón=000000|tipo_cuerpo=svg|tipo_pan=svg|tipo_med=svg|trama completa=_colocolo2016h1|trama brazos=|título=Colo Colo}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse:collapse;font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50%|[[Archivo:Bianco e Nero.svg|40px]]<br /><big>Colo Colo<br /><big>2</big>
+!width=50%|[[Archivo:600px_Bianco_Con_Striscia_Blu.png|40px]]<br /><big>Universidad Católica<br /><big>0</big>
+|- bgcolor=#006699 style="color:white;"
+|colspan=2|30 de noviembre de 2016, 20:00 <br />{{tc|Estadio Monumental (Chile)|Estadio Monumental David Arellano}}, {{tc|Macul|Santiago (Macul)}} - 38.980 espectadores</span>
+|- style="border-bottom:1px solid #aaa;"
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|12||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|CHI}} [[Paulo Garcés]]
+|-
+|23||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Claudio Baeza]]||
+|-
+|5||[[Defensa (fútbol)|DEF]]||{{Bandera|ARG}} [[Julio Barroso]]||
+|- style="border-bottom:1px solid #006699;"
+|4||[[Defensa (fútbol)|DEF]]||{{Bandera|ARG}} [[Matías Zaldivia]]||
+|-
+|14||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Martín Rodríguez (futbolista chileno)|Martín Rodríguez]]||{{salió|65}}
+|-
+|17||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Gabriel Suazo]]||
+|-
+|8||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Esteban Pavez]]||
+|- style="border-bottom:1px solid #006699;"
+|9||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Luis Pedro Figueroa]]||{{salió|83}}
+|- style="border-bottom:1px solid #006699;"
+|20||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Jaime Valdés]]||
+|-
+|7||[[Delantero|DEL]]||{{Bandera|CHI}} [[Esteban Paredes]] [[Archivo:Captain sports.svg|10px|Capitán]]||
+|- style="border-bottom:1px solid #006699;"
+|29||[[Delantero|DEL]]||{{Bandera|URU}} [[Octavio Rivero]]||{{salió|82}}
+|-
+!colspan=2|D. T.
+|{{Bandera|ARG}} [[Pablo Guede]]
+|}
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|21||width=10%|[[Guardameta (fútbol)|POR]]||width=65%|{{Bandera|ARG}} [[Franco Costanzo]]||width=15%|
+|-
+|11||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Fernando Cordero Fonseca|Fernando Cordero]]||
+|-
+|13||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Benjamín Kuscevic]]||
+|-
+|2||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Germán Lanaro]]||
+|- style="border-bottom:1px solid #006699;"
+|29||[[Defensa (fútbol)|DEF]]||{{Bandera|CHI}} [[Stefano Magnasco]] [[Archivo:Captain sports.svg|10px|Capitán]]||{{salió|83}}
+|-
+|5||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Fabián Manzano]]||
+|- style="border-bottom:1px solid #006699;"
+|8||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Jaime Carreño Lee Chong|Jaime Carreño]]||{{salió|64}}
+|-
+|26||[[Centrocampista|MED]]||{{Bandera|CHI}} [[José Luis Muñoz Muñoz|José Luis Muñoz]]||{{salió|59}}
+|-
+|17||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Carlos Espinosa]]||{{salió|73}}
+|- style="border-bottom:1px solid #006699;"
+|7||[[Centrocampista|MED]]||{{Bandera|CHI}} [[Christian Bravo]]||
+|- style="border-bottom:1px solid #006699;"
+|9||[[Delantero|DEL]]||{{Bandera|ARG}} [[Sebastián Jaime]]||
+|-
+!colspan=2|D. T.
+|{{Bandera|CHI}} [[Mario Salas]]
+|}
+|-
+!colspan=2|Sustituciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|24||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Jorge Araya]]||width=15%|{{entró|65}}
+|-
+|10||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|ARG}} [[Ramón Ignacio Fernández|Ramón Fernández]]||width=15%|{{entró|82}}
+|-
+|11||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Gonzalo Fierro]]||width=15%|{{entró|83}}
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|16||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|ARG}} [[Ricardo Noir]]||width=15%|{{entró|59}}
+|-
+|20||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|CHI}} [[Carlos Lobos Ubilla|Carlos Lobos]]||width=15%|{{entró|64}}
+|-
+|30||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|CHI}} [[Nicolás Castillo]]||width=15%|{{entró|73}}
+|}
+|-
+!colspan=2 colspan=2|Anotaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|35'||Martín Rodríguez
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|57'||Esteban Paredes
+|}
+|-
+!colspan=2|Amonestaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|63'||Matías Zaldivia
+|-
+|width=10% align=center|{{yel}}||width=10%|87'||Paulo Garcés
+|-
+|width=10% align=center|{{yel}}||width=10%|90+1'||Esteban Paredes
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|55'||José Luis Muñoz
+|-
+|width=10% align=center|{{yel}}||width=10%|62'||Fabián Manzano
+|-
+|width=10% align=center|{{yel}}||width=10%|69'||Jaime Carreño
+|-
+|width=10% align=center|{{yel}}||width=10%|69'||Ricardo Noir
+|-
+|width=10% align=center|{{yel}}||width=10%|77'||Fernando Cordero
+|}
+|-
+!colspan=2|Expulsiones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{sent off}}||width=11%|70'||Jaime Valdés
+|}
+|-
+|colspan=2 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=50%
+|-
+!Árbitro
+|[[Jorge Osorio]]
+|- valign=top
+|}
+<small>[http://www.anfp.cl/noticia/27497/en-emotivo-partido-colo-colo-derroto-a-universidad-catolica-y-clasifico-a-la-final Reporte ANFP.cl]</small>
+|}
+|width=17%|
+{{Uniforme|color camiseta=EE0000|color pantalón=FFFFFF|color completo=26345C|tipo_cuerpo=svg|tipo_med=svg|trama cuerpo=_católica2016a|trama medias=_católica2015a|título=Universidad Católica}}
+|-
+| ||
+|}
+{{clear}}
+
+== Véase también ==
+
+* [[Temporada 2016-2017 del fútbol chileno]]
+* [[Torneo Apertura 2016 (Chile)|Torneo Apertura 2016]]
+* [[Torneo Clausura 2017 (Chile)|Torneo Clausura 2017]]
+* [[Primera B de Chile 2016-17|Primera División B 2016-17]]
+* [[Segunda División Profesional de Chile 2016-17|Segunda División Profesional 2016-17]]
+* [[Copa Chile 2016]]
+* [[Supercopa de Chile 2016]]
+* [[Supercopa de Chile 2017]]
+* [[Canal del Fútbol|CDF]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2016]]

@@ -1,0 +1,248 @@
+El '''Grupo 8 de la [[Copa Chile 2012-2013]]''' está integrado por [[Club Deportivo San Marcos de Arica|San Marcos de Arica]], [[Club de Deportes Iquique|Deportes Iquique]], [[Club de Deportes Antofagasta|Deportes Antofagasta]] y [[Club de Deportes Cobreloa|Cobreloa]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[File:600px Blu e Azzurro.svg|60px]]
+!width=25%|[[File:Celeste e Bianco.svg|60px]]
+!width=25%|
+!width=25%
+|-
+![[Club Deportivo San Marcos de Arica|San Marcos de Arica]] 
+![[Club de Deportes Iquique|Deportes Iquique]]
+![[Club de Deportes Antofagasta|Deportes Antofagasta]] 
+![[Club de Deportes Cobreloa|Cobreloa]]  
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|
+|
+|[[File:Entrada parque juan lopez.jpg|215px|border]]
+|[[File:CobreloaAficion.jpg|215px|border]] 
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Carlos Dittborn]]'''<br />
+Ciudad:  [[Arica]]<br />
+Capacidad: '''14.373'''<br />
+Club:  [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]  
+|'''[[Estadio Tierra de Campeones (Chile)|Estadio Tierra de Campeones]]'''<br />
+Ciudad:  [[Iquique]]<br />
+Capacidad: '''12.000'''<br />
+Club: [[Club de Deportes Iquique|Deportes Iquique]]  
+|'''[[Estadio Parque Juan López]]'''<br />
+Ciudad: [[Antofagasta]]<br />
+Capacidad: '''4.000'''<br />
+Club: [[Club de Deportes Antofagasta|Deportes Antofagasta]] 
+|'''[[Estadio Municipal de Calama]]'''<br />
+Ciudad: [[Calama]]<br />
+Capacidad: '''13.000'''<br />
+Club: [[Club de Deportes Cobreloa|Cobreloa]]
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=50%
+|- bgcolor=#006699 style
+|- bgcolor=#006699 style="color:white;" align=center
+!width=50%|Equipo
+!width=6%|Pts
+!width=5%|PJ
+!width=5%|PG
+!width=5%|PE
+!width=6%|PP
+!width=6%|GF
+!width=6%|GC
+!width=6%|DG
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px 600px solid HEX-FFA500.svg|20px]] '''[[Club de Deportes Cobreloa|Cobreloa]]''' 
+|'''11'''||6||3||2||1||10||5||5
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Blu e Azzurro.svg|20px]] '''[[Club Deportivo San Marcos de Arica|San Marcos Arica]]'''
+|'''11'''||6||3||2||1||14||11||3
+|- align=center 
+|style="text-align:left;"| [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|'''8'''||6||2||2||2||10||11||-1
+|- align=center 
+|style="text-align:left;"|[[Archivo:600px Celeste.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|'''2'''||6||0||2||4||9||16||-7
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{Partidos
+|local = [[Club de Deportes Cobreloa|Cobreloa]]  
+|resultado = 3:1''' (2:1)
+|visita = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]    
+|fecha = 15 de agosto de 2012
+|estadio = [[Estadio Municipal de Calama]]
+|ciudad = [[Calama]]
+|asistencia = 3.627
+|refe = Christian Rojas
+|goleslocal = [[Sebastián Pol|Pol]] {{gol|12}} <br> [[José Luis Díaz (futbolista)|Díaz]] {{gol|33}} <br> [[Sergio Comba|Comba]] {{gol|85}}
+|golesvisita = [[Fabián Muñoz Hormazábal|Muñoz]] {{gol|36}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=581&id_club_local=43&id_club_visita=69&imagen_local=/imagenes/clubes/thumbnail/3a087f8bfc5a54b309665277671f16f3.jpg&imagen_visita=/imagenes/clubes/thumbnail/2b31282b596bc666d96768ed25ddcdea.jpg&local=Cobreloa&visita=SM%20Arica
+}}
+{{Partidos
+|local = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado = 4:1''' (1:1)|
+|visita = [[Club de Deportes Iquique|Deportes Iquique]]  
+|fecha = 12 de septiembre de 2012
+|estadio = [[Estadio Parque Juan López]]
+|ciudad = [[Antofagasta]]
+|asistencia = 4.000
+|refe = Claudio Fuenzalida
+|goleslocal = [[Fernando Martel|Martel]] {{gol|44}}<br>[[Rodrigo Brito|Brito]] {{gol|62|a.g.}}<br>[[Ronald González Tabilo|González]] {{gol|63}}<br>[[Ignacio Rivera|Rivera]] {{gol|85}}
+|golesvisita = [[Cristian Bogado|Bogado]] {{gol|29}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=631&id_club_local=60&id_club_visita=53&imagen_local=/imagenes/clubes/thumbnail/167caa38a15251dddf11185385fb9e65.jpg&imagen_visita=/imagenes/clubes/thumbnail/b3c4cf4f53d5078ec3e37b40135784ca.jpg&local=Antofagasta&visita=Iquique
+}}
+<br />'''Fecha 2'''
+{{Partidos
+|local = [[Club de Deportes Cobreloa|Cobreloa]] 
+|resultado = 0:0
+|visita = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha = 22 de agosto de 2012
+|estadio = [[Estadio Municipal de Calama]]
+|ciudad = [[Calama]]
+|asistencia = 4.581
+|refe = [[Roberto Tobar]]
+|goleslocal = 
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=629&id_club_local=43&id_club_visita=60&imagen_local=/imagenes/clubes/thumbnail/3a087f8bfc5a54b309665277671f16f3.jpg&imagen_visita=/imagenes/clubes/thumbnail/167caa38a15251dddf11185385fb9e65.jpg&local=Cobreloa&visita=Antofagasta
+}}
+{{Partidos
+|local = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado = 2:1''' (1:0)
+|visita = [[Club de Deportes Iquique|Deportes Iquique]] 
+|fecha = 22 de agosto de 2012
+|estadio = [[Estadio Carlos Dittborn]]
+|ciudad = [[Arica]]
+|asistencia = 13.968
+|refe = [[Claudio Puga]]
+|goleslocal = [[Augusto Barrios|Barrios]] {{gol|42}} <br> [[Néstor Contreras|Contreras]] {{gol|86}}
+|golesvisita = [[Leonardo Monje|Monje]] {{gol|89}} 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=630&id_club_local=69&id_club_visita=53&imagen_local=/imagenes/clubes/thumbnail/2b31282b596bc666d96768ed25ddcdea.jpg&imagen_visita=/imagenes/clubes/thumbnail/b3c4cf4f53d5078ec3e37b40135784ca.jpg&local=SM%20Arica&visita=Iquique
+}}
+<br />'''Fecha 3'''
+{{Partidos
+|local = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado = 2:2''' (1:1)|
+|visita = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio Carlos Dittborn]]
+|ciudad = [[Arica]]
+|asistencia = 9.437
+|refe = René de la Rosa
+|goleslocal = [[Pablo Frances|Francés]] {{gol|18}}<br>[[Francisco Piña|Piña]] {{gol|88}}
+|golesvisita = [[David Portillo|Portillo]] {{gol|27}}<br>[[Víctor Oyarzún|Oyarzún]] {{gol|89}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=688&id_club_local=69&id_club_visita=60&imagen_local=/imagenes/clubes/thumbnail/2b31282b596bc666d96768ed25ddcdea.jpg&imagen_visita=/imagenes/clubes/thumbnail/167caa38a15251dddf11185385fb9e65.jpg&local=SM%20Arica&visita=Antofagasta
+}}
+{{Partidos
+|local = [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado = 2:0''' (0:0)|
+|visita = [[Club de Deportes Iquique|Deportes Iquique]] 
+|fecha = 8 de septiembre de 2012
+|estadio = [[Estadio Municipal de Calama]]
+|ciudad = [[Calama]]
+|asistencia = 4.873
+|refe = [[Claudio Puga]]
+|goleslocal = [[Cristián Canío|Canío]] {{gol|70}} {{gol|89}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=689&id_club_local=43&id_club_visita=53&imagen_local=/imagenes/clubes/thumbnail/3a087f8bfc5a54b309665277671f16f3.jpg&imagen_visita=/imagenes/clubes/thumbnail/b3c4cf4f53d5078ec3e37b40135784ca.jpg&local=Cobreloa&visita=Iquique
+}}
+<br />'''Fecha 4'''
+{{Partidos
+|local = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado = 2:1''' (1:1)|
+|visita = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha = 12 de septiembre de 2012
+|estadio = [[Estadio Carlos Dittborn]]
+|ciudad = [[Arica]]
+|asistencia = 11.509
+|refe = Carlos Rumiano
+|goleslocal = [[Fernando Méndez|Méndez]] {{gol|15}}<br>[[José Félix Pedrozo|Pedrozo]] {{gol|77}}
+|golesvisita = [[Sergio Comba|Comba]] {{gol|45}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=697&id_club_local=69&id_club_visita=43&imagen_local=/imagenes/clubes/thumbnail/2b31282b596bc666d96768ed25ddcdea.jpg&imagen_visita=/imagenes/clubes/thumbnail/3a087f8bfc5a54b309665277671f16f3.jpg&local=SM%20Arica&visita=Cobreloa
+}}
+{{Partidos
+|local = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado = 2:3''' (1:1)
+|visita = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha = 14 de octubre de 2012
+|estadio = [[Estadio Tierra de Campeones (Chile)|Estadio Tierra de Campeones]]
+|ciudad = [[Iquique]]
+|asistencia = 8.429
+|refe = [[Claudio Puga]]
+|goleslocal = [[Marco Contreras|Contreras]] {{gol|43}}<br>[[Misael Dávila|Dávila]] {{gol|66}}
+|golesvisita = [[Daniel Arismendi|Arismendi]] {{gol|20}}<br>[[Eric Pino|Pino]] {{gol|84}} {{gol|89}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=763&id_club_local=53&id_club_visita=60&imagen_local=/imagenes/clubes/thumbnail/b3c4cf4f53d5078ec3e37b40135784ca.jpg&imagen_visita=/imagenes/clubes/thumbnail/167caa38a15251dddf11185385fb9e65.jpg&local=Iquique&visita=Antofagasta
+}}
+<br />'''Fecha 5'''
+{{Partidos
+|local = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado = 0:2''' (0:1)|
+|visita = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio Parque Juan López]]
+|ciudad = [[Antofagasta]]
+|asistencia = 4.000
+|refe = Claudio Aranda
+|goleslocal = 
+|golesvisita = [[José Luis Díaz (futbolista)|Díaz]] {{gol|33}}<br>[[Sebastián Pol|Pol]] {{gol|90+2}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=764&id_club_local=60&id_club_visita=43&imagen_local=/imagenes/clubes/thumbnail/167caa38a15251dddf11185385fb9e65.jpg&imagen_visita=/imagenes/clubes/thumbnail/3a087f8bfc5a54b309665277671f16f3.jpg&local=Antofagasta&visita=Cobreloa
+}}
+{{Partidos
+|local = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado = 3:3''' (3:1)|
+|visita = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio Tierra de Campeones (Chile)|Estadio Tierra de Campeones]]
+|ciudad = [[Iquique]]
+|asistencia = 11.547
+|refe = Álvaro García
+|goleslocal = [[Jaime Grondona|Grondona]] {{gol|13}} {{gol|30}}<br>[[Rodrigo Díaz (futbolista)|Díaz]] {{gol|23}}
+|golesvisita = [[Fabián Muñoz Hormazábal|Muñoz]] {{gol|9}}<br>[[Rafael Celedón|Celedón]] {{gol|50}}<br>[[Alejandro Flores|Flores]] {{gol|89}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=765&id_club_local=53&id_club_visita=69&imagen_local=/imagenes/clubes/thumbnail/b3c4cf4f53d5078ec3e37b40135784ca.jpg&imagen_visita=/imagenes/clubes/thumbnail/2b31282b596bc666d96768ed25ddcdea.jpg&local=Iquique&visita=SM%20Arica
+}}
+<br />'''Fecha 6'''
+{{Partidos
+|local = [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado = 1:4''' (0:1)|
+|visita = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Parque Juan López]]
+|ciudad = [[Antofagasta]]
+|asistencia = 4.000
+|refe = Christian Rojas
+|goleslocal = [[Fernando Martel|Martel]] {{gol|79}}
+|golesvisita = [[Pablo Frances|Frances]] {{gol|4}} {{gol|85}}<br>[[Renato González de la Hoz|González]] {{gol|77}}<br>[[Daniel Briceño|Briceño]] {{gol|83}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=767&id_club_local=60&id_club_visita=69&imagen_local=/imagenes/clubes/thumbnail/167caa38a15251dddf11185385fb9e65.jpg&imagen_visita=/imagenes/clubes/thumbnail/2b31282b596bc666d96768ed25ddcdea.jpg&local=Antofagasta&visita=SM%20Arica
+}}
+{{Partidos
+|local = [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado = 2:2''' (2:2)
+|visita = [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Tierra de Campeones (Chile)|Estadio Tierra de Campeones]]
+|ciudad = [[Iquique]]
+|asistencia = 3.529
+|refe = René de la Rosa
+|goleslocal = [[Rodrigo Gaete|Gaete]] {{gol|21}} {{gol|28}}
+|golesvisita = [[Sergio Comba|Comba]] {{gol|14}} {{gol|26}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=766&id_club_local=53&id_club_visita=43&imagen_local=/imagenes/clubes/thumbnail/b3c4cf4f53d5078ec3e37b40135784ca.jpg&imagen_visita=/imagenes/clubes/thumbnail/3a087f8bfc5a54b309665277671f16f3.jpg&local=Iquique&visita=Cobreloa
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2012-2013]]

@@ -1,0 +1,520 @@
+match_id,date,home,away,referee_en,referee_es,status,es_page
+2016-0048,2016-11-10,Unión Española,Everton,Cristián Andaur,Cristián Andaur,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2016
+2016-0052,2016-11-14,Everton,Unión Española,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2016
+2016-0045,2016-10-18,San Luis,Audax Italiano,Jorge Osorio,Jorge Osorio,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2016
+2016-0050,2016-10-25,Audax Italiano,San Luis,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2016
+2016-0046,2016-10-19,Universidad Católica,Universidad de Chile,Patricio Polic,Patricio Polic,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2016
+2016-0049,2016-10-24,Universidad de Chile,Universidad Católica,Roberto Tobar,Roberto Tobar,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2016
+2016-0047,2016-10-20,Cobreloa,Colo-Colo,Julio Bascuñán,Julio Bascuñán,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2016
+2016-0051,2016-10-26,Colo-Colo,Cobreloa,Carlos Ulloa,Carlos Ulloa,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2016
+2018-0323,2018-07-08,Cobresal,Palestino,Nicolás Gamboa,,solo_en,Anexo_Cuartos_de_final_de_la_Copa_Chile_2018
+2018-0328,2018-07-14,Palestino,Cobresal,Cristián Garay,,solo_en,Anexo_Cuartos_de_final_de_la_Copa_Chile_2018
+2018-0321,2018-07-07,Universidad de Chile,Cobreloa,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2018
+2018-0327,2018-07-14,Cobreloa,Universidad de Chile,Eduardo Gamboa,,solo_en,Anexo_Cuartos_de_final_de_la_Copa_Chile_2018
+2018-0322,2018-07-08,Valdivia,Barnechea,Felipe Jara,,solo_en,Anexo_Cuartos_de_final_de_la_Copa_Chile_2018
+2018-0325,2018-07-13,Barnechea,Valdivia,Carlos Ulloa,,solo_en,Anexo_Cuartos_de_final_de_la_Copa_Chile_2018
+2018-0324,2018-07-08,Audax Italiano,Huachipato,Roberto Tobar,,solo_en,Anexo_Cuartos_de_final_de_la_Copa_Chile_2018
+2018-0326,2018-07-14,Huachipato,Audax Italiano,Felipe González,,solo_en,Anexo_Cuartos_de_final_de_la_Copa_Chile_2018
+2019-0259,2019-09-07,Cobresal,Universidad de Chile,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2019
+2019-0263,2019-10-11,Universidad de Chile,Cobresal,Juan Lara,Juan Lara,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2019
+2019-0262,2019-09-08,Audax Italiano,Unión Española,Christian Rojas,Christian Rojas,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2019
+2019-0265,2019-10-12,Unión Española,Audax Italiano,Julio Bascuñán,Julio Bascuñán,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2019
+2019-0260,2019-09-07,Colo-Colo,Everton,Felipe González,Felipe González,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2019
+2019-0264,2019-10-12,Everton,Colo-Colo,Christian Rojas,Christian Rojas,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2019
+2019-0261,2019-09-08,Unión La Calera,Universidad Católica,César Deischler,César Deischler,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2019
+2019-0266,2019-10-12,Universidad Católica,Unión La Calera,Roberto Tobar,Roberto Tobar,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2019
+2021-0337,2021-07-10,F. Vial,Coquimbo,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2021
+2021-0341,2021-08-05,Coquimbo,F. Vial,Christian Rojas,Christian Rojas,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2021
+2021-0336,2021-07-08,Everton,Ñublense,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2021
+2021-0339,2021-07-11,Ñublense,Everton,Manuel Vergara,Felipe González Alveal,difiere,Anexo_Cuartos_de_final_de_la_Copa_Chile_2021
+2021-0335,2021-07-08,Palestino,Colo-Colo,José Cabero,José Cabero,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2021
+2021-0340,2021-07-11,Colo-Colo,Palestino,Christian Rojas,Eduardo Gamboa,difiere,Anexo_Cuartos_de_final_de_la_Copa_Chile_2021
+2021-0338,2021-08-04,Unión Española,Huachipato,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2021
+2021-0342,2021-08-11,Huachipato,Unión Española,Roberto Tobar,Roberto Tobar,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2021
+2022-0322,2022-09-24,Huachipato,Ñublense,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2022
+2022-0325,2022-09-27,Ñublense,Huachipato,Piero Maza,Piero Maza,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2022
+2022-0320,2022-09-23,Magallanes,Cobreloa,Héctor Jona,Héctor Jona,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2022
+2022-0327,2022-09-29,Cobreloa,Magallanes,José Cabero,José Cabero,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2022
+2022-0321,2022-09-23,Antofagasta,Unión Española,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2022
+2022-0324,2022-09-27,Unión Española,Antofagasta,Julio Bascuñán,Julio Bascuñán,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2022
+2022-0323,2022-09-25,Universidad de Chile,Universidad Católica,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2022
+2025-0018,2025-07-09,La Serena,Santiago Wanderers,Cristián Garay,Cristián Garay,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2025
+2025-0022,2025-07-16,Santiago Wanderers,La Serena,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2025
+2025-0019,2025-07-10,Deportes Limache,Coquimbo,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2025
+2025-0021,2025-07-13,Coquimbo,Deportes Limache,Reinerio Alvarado,Reinero Alvarado,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2025
+2025-0017,2025-07-09,Curicó Unido,Audax Italiano,Héctor Jona,Hector Jona,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2025
+2025-0024,2025-07-16,Audax Italiano,Curicó Unido,Diego Flores,Diego Flores,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2025
+2025-0020,2025-07-13,Ñublense,Huachipato,Felipe González,Felipe González Alveal,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2025
+2025-0023,2025-07-16,Huachipato,Ñublense,Cristián Garay,Cristián Garay,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2025
+2026-0020,2026-11-04,Unión La Calera,Coquimbo,José Cabero,José Cabero,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2026
+2026-0024,2026-11-24,Coquimbo,Unión La Calera,Fernando Véjar,Fernando Vejar,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2026
+2026-0019,2026-10-07,Antofagasta,Universidad de Chile,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2026
+2026-0023,2026-11-05,Universidad de Chile,Antofagasta,Mathías Riquelme,Mathias Riquelme,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2026
+2026-0017,2026-09-29,P. Montt,Colo-Colo,Franco Jiménez,Franco Jiménez,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2026
+2026-0018,2026-09-30,Concepción,O'Higgins,Cristián Garay,Cristián Garay,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2026
+2026-0021,2026-10-04,O'Higgins,Concepción,Mathías Riquelme,Mathias Riquelme,coincide,Anexo_Cuartos_de_final_de_la_Copa_Chile_2026
+2023-0324,2023-09-27,Cobreloa,Colo-Colo,Héctor Jona,José Cabero,difiere,Anexo_Fase_Nacional_de_la_Copa_Chile_2023
+2023-0325,2023-09-27,Universidad de Concepción,Magallanes,Fernando Véjar,Cristián Garay,difiere,Anexo_Fase_Nacional_de_la_Copa_Chile_2023
+2024-0330,2024-10-09,Coquimbo,Universidad de Chile,Felipe González,Felipe González,coincide,Anexo_Fase_Nacional_de_la_Copa_Chile_2024
+2024-0332,2024-10-13,Universidad de Chile,Coquimbo,Mathías Riquelme,Mathías Riquelme,coincide,Anexo_Fase_Nacional_de_la_Copa_Chile_2024
+2024-0331,2024-11-13,Ñublense,Magallanes,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Fase_Nacional_de_la_Copa_Chile_2024
+2024-0333,2024-11-17,Magallanes,Ñublense,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Fase_Nacional_de_la_Copa_Chile_2024
+2024-0334,2024-11-20,Universidad de Chile,Ñublense,José Cabero,José Cabero,coincide,Anexo_Fase_Nacional_de_la_Copa_Chile_2024
+2023-0260,2023-04-01,Unión Compañías (4),La Serena,Claudio Cevasco,Claudio Cevasco,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0261,2023-04-07,Unión Iquique,Iquique,Juan Comas,Juan Comas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0262,2023-04-07,Ojanco,Cobreloa,Gastón Philippe,Gastón Philippe,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0263,2023-04-08,Provincial Ovalle,Deportes Copiapó,Cristián Galaz,Cristian Galaz,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0264,2023-04-08,Trasandino (Socoroma),Arica,Cristián Droguett,Cristian Droguett,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0265,2023-04-08,Quintero Unido,Coquimbo,Franco Jiménez,Franco Jiménez,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0266,2023-04-09,Unión Bellavista,Cobresal,Felipe Jara,Felipe Jara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0267,2023-04-09,Eléctrico Refinería,Antofagasta,Francisco Soriano,Francisco Soriano,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0268,2023-06-22,Cobresal,Deportes Copiapó,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0269,2023-06-24,Coquimbo,La Serena,Diego Flores,Diego Flores,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0270,2023-06-25,Cobreloa,Antofagasta,Juan Sepúlveda,Juan Sepúlveda,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0271,2023-06-26,Iquique,Arica,Miguel Araos,Miguel Araos,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0272,2023-07-01,Cobreloa,Arica,Diego Flores,Diego Flores,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0273,2023-08-16,Coquimbo,Cobresal,Juan Lara,Juan Lara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0274,2023-08-20,Cobresal,Cobreloa,Manuel Vergara,Manuel Vergara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0275,2023-08-23,Cobreloa,Cobresal,Diego Flores,Diego Flores,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0276,2023-04-07,Real San Joaquín,Santiago Wanderers,Víctor Abarzúa,Víctor Abarzúa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0277,2023-04-07,Población Nogales,Everton,Diego Flores,Diego Flores Seguel,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0278,2023-04-08,San Antonio Unido,S. Morning,Manuel Vergara,Manuel Vergara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0279,2023-04-08,Deportes Colina,Universidad Católica,Nicolás Millas,Nicolás Millas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0280,2023-04-09,Deportes Limache,Palestino,Juan Lara,Juan Lara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0281,2023-04-09,San Felipe,San Luis,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0282,2023-04-09,Santiago City,Colo-Colo,Miguel Araos,Miguel Araos,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0283,2023-04-10,Trasandino,Unión La Calera,Cristián Droguett,Manuel Vergara,difiere,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0284,2023-06-22,Palestino,S. Morning,Ángelo Hermosilla,Angelo Hermosilla,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0285,2023-07-01,Everton,San Felipe,Héctor Jona,Héctor Jona,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0286,2023-07-02,Universidad Católica,Santiago Wanderers,Juan Lara,Juan Lara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0287,2023-07-04,Colo-Colo,Unión La Calera,Víctor Abarzúa,Víctor Abarzúa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0288,2023-08-02,Colo-Colo,Palestino,Juan Sepúlveda,Juan Sepúlveda,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0289,2023-08-09,Universidad Católica,Everton,Diego Flores,Diego Flores,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0290,2023-08-16,Universidad Católica,Colo-Colo,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0291,2023-08-20,Colo-Colo,Universidad Católica,José Cabero,José Cabero,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0292,2023-04-08,Deportes Melipilla,Deportes Santa Cruz,Jorge Oses,Jorge Oses,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0293,2023-04-08,General Velásquez,O'Higgins,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0294,2023-04-09,Ferroviario Comercial,Magallanes,Óscar Ávila,Óscar Ávila,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0295,2023-04-09,Deportes Recoleta,Audax Italiano,Piero Maza,Piero Maza,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0296,2023-04-09,Chimbarongo,Universidad de Chile,Matías Quila,Matías Quila,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0297,2023-04-09,Colchagua,Unión Española,José Cabero,José Cabero,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0298,2023-04-10,Deportes Rengo,Curicó Unido,Matías Assadi,Matías Assadi,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0299,2023-04-12,Lautaro de Buin,Barnechea,Nicolás Pozo,Nicolás Pozo,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0300,2023-06-21,Universidad de Chile,O'Higgins,Nicolás Millas,Nicolás Millas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0301,2023-06-22,Audax Italiano,Deportes Rengo,Cristian Droguett,Cristian Droguett,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0302,2023-06-30,Unión Española,Barnechea,Reinerio Alvarado,Reinerio Alvarado,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0303,2023-07-12,Magallanes,Deportes Santa Cruz,Felipe Jara,Felipe Jara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0304,2023-07-03,Audax Italiano,O'Higgins,Piero Maza,Piero Maza,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0305,2023-08-02,Unión Española,Magallanes,Nicolás Millas,Nicolás Millas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0306,2023-08-15,O'Higgins,Magallanes,Felipe González,Felipe González,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0307,2023-08-19,Magallanes,O'Higgins,Piero Maza,Piero Maza,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0308,2023-04-07,Bories,P. Montt,Héctor Jona,Héctor Jona,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0309,2023-04-07,F. Vial,Concepción,Cristian Garay,Cristián Garay,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0310,2023-04-08,Valdivia,Osorno,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0311,2023-04-08,Deportes Linares,Rangers,Juan Sepúlveda,Juan Sepúlveda,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0312,2023-04-08,Iberia,Universidad de Concepción,Emerson Domínguez,Emerson Domínguez,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0314,2023-04-09,Teniente Merino,Huachipato,Fernando Véjar,Fernando Véjar,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0313,2023-04-09,Comunal Cabrero,Ñublense,Fabián Reyes,Fabián Reyes,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0315,2023-04-09,Gol y Gol,Green Cross T.,Mathías Riquelme,Mathías Riquelme,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0316,2023-06-25,P. Montt,Osorno,Jorge Oses,Jorge Oses,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0317,2023-06-28,Huachipato,Green Cross T.,Matías Quila,Matías Quila,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0318,2023-07-02,Universidad de Concepción,F. Vial,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0319,2023-07-04,Rangers,Comunal Cabrero,Francisco Gaggero,Francisco Gaggero,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0320,2023-07-02,Green Cross T.,P. Montt,Cristian Garay,Cristián Garay,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0321,2023-07-18,Universidad de Concepción,Rangers,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0322,2023-07-27,Green Cross T.,Universidad de Concepción,Juan Sepúlveda,Juan Sepúlveda,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2023-0323,2023-08-15,Universidad de Concepción,Green Cross T.,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2023
+2024-0242,2024-06-15,Municipal Mejillones,Deportes Copiapó,Miguel Araos,Miguel Araos,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0243,2024-06-15,Barcelona,Cobreloa,Víctor Abarzúa,Víctor Abarzúa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0244,2024-06-15,11 de Septiembre,Arica,Héctor Jona,Felipe González Alveal,difiere,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0245,2024-06-15,Norte Unido,Iquique,Felipe González,Héctor Jona,difiere,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0246,2024-06-16,Trasandino,La Serena,Agustín Valenzuela,Agustín Valenzuela,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0247,2024-06-17,Provincial Ovalle,Cobresal,José Cabero,José Cabero,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0248,2024-06-17,Central Norte,Antofagasta,Rodrigo Rivera,Rodrigo Rivera,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0249,2024-06-20,Brujas de Salamanca,Coquimbo,Manuel Vergara,Manuel Vergara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0250,2024-06-22,Deportes Copiapó,Cobresal,Diego Flores,Diego Flores,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0257,2024-06-29,Cobresal,Deportes Copiapó,Mario Salvo,Mario Salvo,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0251,2024-06-22,Arica,Cobreloa,Fernando Véjar,Fernando Vejar,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0254,2024-06-28,Cobreloa,Arica,Felipe González,Felipe Gonzalez,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0255,2024-06-28,Iquique,Antofagasta,Diego Flores,Diego Flores,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0253,2024-06-23,Trasandino,Coquimbo,Yerko Montenegro,Yerko Montenegro,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0256,2024-06-29,Coquimbo,Trasandino,Francisco Soriano,Francisco Soriano,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0258,2024-07-06,Coquimbo,Cobresal,Reinerio Alvarado,Reinerio Alvarado,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0261,2024-07-14,Cobresal,Coquimbo,Juan Sepúlveda,Juan Sepúlveda,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0259,2024-07-06,Iquique,Cobreloa,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0260,2024-07-12,Cobreloa,Iquique,Fernando Véjar,Fernando Vejar,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0262,2024-09-04,Iquique,Coquimbo,Nicolás Millas,Nicolás Millas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0263,2024-09-08,Coquimbo,Iquique,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0264,2024-06-15,Deportes Melipilla,San Felipe,Eliecer Ortega,Eliecer Ortega,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0265,2024-06-16,Santiago City,Palestino,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0267,2024-06-17,Barnechea,Deportes Limache,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0266,2024-06-17,Municipal Puente Alto,Universidad de Chile,Reinerio Alvarado,Reinerio Alvarado,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0268,2024-06-18,San Antonio Unido,Unión La Calera,José Farías,Jose Farías,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0269,2024-06-19,Concón National,Santiago Wanderers,Francisco Gaggero,Francisco Gaggero,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0270,2024-06-19,San Luis,Everton,Fernando Véjar,Fernando Véjar,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0271,2024-06-20,Unión Glorias Navales,Universidad Católica,Dione Rissios,Dione Rissios,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0275,2024-06-28,San Antonio Unido,Universidad de Chile,Rodrigo Rivera,Rodrigo Rivera,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0279,2024-07-01,Universidad de Chile,San Antonio Unido,Franco Jiménez,Rodrigo Rivera,difiere,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0273,2024-06-23,Deportes Melipilla,Everton,Rodrigo Farías,Rodrigo Farias,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0277,2024-06-30,Everton,Deportes Melipilla,Fabián Reyes,Fabián Reyes,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0272,2024-06-23,Barnechea,Palestino,Nicolás Gamboa,Nicolas Gamboa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0278,2024-06-30,Palestino,Barnechea,Nicolás Pozo,Nicolás Pozo,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0274,2024-06-23,Santiago Wanderers,Universidad Católica,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0276,2024-06-29,Universidad Católica,Santiago Wanderers,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0281,2024-07-07,Everton,Universidad de Chile,Emilio Bastías,Emilio Bastías,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0283,2024-07-14,Universidad de Chile,Everton,Diego Flores,Diego Flores,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0280,2024-07-06,Santiago Wanderers,Palestino,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0282,2024-07-12,Palestino,Santiago Wanderers,Héctor Jona,Héctor Jona,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0284,2024-09-05,Palestino,Universidad de Chile,Rodrigo Carvajal,Mathías Riquelme,difiere,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0285,2024-09-09,Universidad de Chile,Palestino,José Cabero,José Cabero,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0286,2024-06-15,Deportes Recoleta,Audax Italiano,Esteban Molina,Franco Jiménez,difiere,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0287,2024-06-15,Real San Joaquín,S. Morning,Hernán Banda,Hernán Banda,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0289,2024-06-16,Deportes Rengo,Deportes Santa Cruz,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0288,2024-06-16,Lautaro de Buin,O'Higgins,Esteban Molina,Esteban Molina,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0290,2024-06-16,General Velásquez,Curicó Unido,Nicolás Pozo,Nicolás Pozo,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0291,2024-06-18,Juvenil Seminario,Magallanes,Mathías Riquelme,Mathías Riquelme,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0292,2024-06-20,Deportes Quillón,Colo-Colo,Gastón Philippe,Gastón Philippe,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0293,2024-06-20,Marcos Trincado,Unión Española,Francisco Soriano,Francisco Soriano,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0301,2024-06-30,Colo-Colo,O'Higgins,Héctor Jona,Héctor Jona,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0294,2024-06-23,Deportes Santa Cruz,Audax Italiano,Francisco Soriano,Francisco Soriano,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0300,2024-06-30,Audax Italiano,Deportes Santa Cruz,Claudio Díaz,Claudio Díaz,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0299,2024-06-29,Unión Española,Real San Joaquín,Rodrigo Farías,Rodrigo Farías,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0296,2024-06-23,Curicó Unido,Magallanes,Agustín Valenzuela,Agustín Valenzuela,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0298,2024-06-27,Magallanes,Curicó Unido,Reinerio Alvarado,Reinerio Alvarado,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0303,2024-07-07,Deportes Santa Cruz,Colo-Colo,José Cabero,José Cabero,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0305,2024-07-13,Colo-Colo,Deportes Santa Cruz,Felipe González,Felipe González,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0302,2024-07-07,Magallanes,Unión Española,Manuel Vergara,Manuel Vergara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0304,2024-07-13,Unión Española,Magallanes,José Cabero,José Cabero,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0306,2024-09-07,Magallanes,Colo-Colo,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0307,2024-10-29,Colo-Colo,Magallanes,Diego Flores,Diego Flores,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0308,2024-06-15,Vicente Pérez,Universidad de Concepción,Diego Yañez,Diego Yáñez,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0309,2024-06-15,Imperial Unido,F. Vial,Brenda Cisternas,Brenda Cisternas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0310,2024-06-15,Osorno,Green Cross T.,Víctor Manzor,Víctor Manzor,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0311,2024-06-16,Alas Portuarias,P. Montt,Claudio Díaz,Claudio Díaz,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0312,2024-06-16,San Antonio Unido,Ñublense,Bastián Pavez,Bastián Pavez,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0313,2024-06-23,Comunal Cabrero,Rangers,Franco Jiménez,Franco Jimenez,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0314,2024-06-26,Concepción,Deportes Linares,Yerko Montenegro,Yerko Montenegro,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0315,2024-09-01,Presidente Ibáñez,Huachipato,Diego Flores,Óscar Ávila,difiere,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0316,2024-06-22,P. Montt,Green Cross T.,Felipe González,Felipe González,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0320,2024-06-29,Green Cross T.,P. Montt,Víctor Abarzúa,Víctor Abarzúa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0317,2024-06-26,Rangers,Ñublense,Nicolás Millas,Nicolás Millas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0321,2024-06-30,Ñublense,Rangers,Miguel Araos,Miguel Araos,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0318,2024-06-30,Deportes Linares,Universidad de Concepción,Brenda Cisternas,Brenda Cisternas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0322,2024-07-03,Universidad de Concepción,Deportes Linares,Cristian Droguett,Cristian Droguett,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0319,2024-09-04,Imperial Unido,Huachipato,Fabián Reyes,Fabián Reyes,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0323,2024-09-08,Huachipato,Imperial Unido,Manuel Vergara,Manuel Vergara,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0324,2024-07-08,Deportes Linares,Ñublense,Nicolás Millas,Nicolás Millas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0326,2024-07-11,Ñublense,Deportes Linares,Víctor Abarzúa,Victor Abarzúa,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0325,2024-10-09,P. Montt,Huachipato,Nicolás Millas,Nicolás Millas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0327,2024-10-16,Huachipato,P. Montt,Gastón Philippe,Gastón Philippe,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0328,2024-10-23,P. Montt,Ñublense,Nicolás Millas,Nicolás Millas,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2024-0329,2024-10-29,Ñublense,P. Montt,Mathías Riquelme,Mathías Riquelme,coincide,Anexo_Fase_Regional_de_la_Copa_Chile_2024
+2016-0057,2016-12-14,Colo-Colo,Everton,Julio Bascuñán,Julio Bascuñán,coincide,Anexo_Final_de_la_Copa_Chile_2016
+2017-0187,2017-11-11,Universidad de Chile,Santiago Wanderers,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Final_de_la_Copa_Chile_2017
+2022-0332,2022-11-13,Unión Española,Magallanes,Roberto Tobar,Roberto Tobar,coincide,Anexo_Final_de_la_Copa_Chile_2022
+2025-0029,2025-12-10,Huachipato,Deportes Limache,Piero Maza,Piero Maza,coincide,Anexo_Final_de_la_Copa_Chile_2025
+2026-0029,2026-12-13,Colo-Colo,Universidad de Chile,Cristián Garay,Cristián Garay,coincide,Anexo_Final_de_la_Copa_Chile_2026
+2018-0333,2018-11-10,Audax Italiano,Palestino,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Finales_de_la_Copa_Chile_2018
+2018-0334,2018-11-17,Palestino,Audax Italiano,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Finales_de_la_Copa_Chile_2018
+2018-0309,2018-06-24,Palestino,Unión La Calera,Cristián Andaur,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0317,2018-06-30,Unión La Calera,Palestino,Eduardo Gamboa,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0310,2018-06-24,Cobresal,Ñublense,Ángelo Hermosilla,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0318,2018-07-01,Ñublense,Cobresal,Benjamín Saravia,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0306,2018-06-23,Cobreloa,Arica,Cristián Droguett,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0319,2018-07-01,Arica,Cobreloa,Patricio Blanca,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0312,2018-06-24,Universidad de Chile,Colchagua,Francisco Gilabert,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0315,2018-06-30,Colchagua,Universidad de Chile,César Deischler,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0311,2018-06-24,Valdivia,P. Montt,Felipe Jara,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0316,2018-06-30,P. Montt,Valdivia,Cristián Droguett,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0305,2018-06-22,Curicó Unido,Barnechea,Felipe González,Felipe González,coincide,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0313,2018-06-29,Barnechea,Curicó Unido,Cristián Garay,Cristián Garay,coincide,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0307,2018-06-23,Audax Italiano,Unión Española,Christian Rojas,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0314,2018-06-30,Unión Española,Audax Italiano,Franco Arrué,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0308,2018-06-23,Deportes Copiapó,Huachipato,Nicolás Gamboa,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2018-0320,2018-07-02,Huachipato,Deportes Copiapó,Carlos Ulloa,,solo_en,Anexo_Octavos_de_Final_de_la_Copa_Chile_2018
+2017-0171,2017-09-03,Colo-Colo,Iberia,Patricio Polic,César Deischler,difiere,Anexo_Octavos_de_final_de_la_Copa_Chile_2017
+2017-0159,2017-08-23,Green Cross T.,San Felipe,Cristián Andaur,Cristián Andaur,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2017
+2019-0243,2019-07-13,Everton,O'Higgins,Cristian Garay,Cristian Garay,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0254,2019-07-20,O'Higgins,Everton,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0244,2019-07-13,Unión Española,Valdivia,Cristian Andaur,Cristian Andaur,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0258,2019-09-04,Valdivia,Unión Española,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0245,2019-07-13,Audax Italiano,San Felipe,Fabián Aracena,Fabián Aracena,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0251,2019-07-20,San Felipe,Audax Italiano,Juan Lara,Juan Lara,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0246,2019-07-14,Iquique,Cobresal,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0247,2019-07-14,Green Cross T.,Universidad de Chile,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0252,2019-07-20,Universidad de Chile,Green Cross T.,Cristián Garay,Cristian Garay,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0248,2019-07-14,Unión La Calera,Ñublense,Felipe González,Felipe González,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0256,2019-07-21,Ñublense,Unión La Calera,Roberto Tobar,Roberto Tobar,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0249,2019-07-14,Colo-Colo,Barnechea,Julio Bascuñán,Julio Bascuñán,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0255,2019-07-21,Barnechea,Colo-Colo,José Cabero,José Cabero,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0250,2019-07-16,S. Morning,Universidad Católica,Piero Maza,Piero Maza,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2019-0257,2019-08-07,Universidad Católica,S. Morning,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2019
+2021-0325,2021-07-01,Universidad de Chile,F. Vial,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0330,2021-07-04,F. Vial,Universidad de Chile,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0320,2021-06-30,Rangers,Coquimbo,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0329,2021-07-04,Coquimbo,Rangers,César Deischler,César Deischler,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0324,2021-07-01,Ñublense,O'Higgins,Fernando Véjar,Fernando Véjar,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0331,2021-07-04,O'Higgins,Ñublense,Juan Lara,Juan Lara,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0321,2021-06-30,Everton,Universidad Católica,José Cabero,José Cabero,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0328,2021-07-03,Universidad Católica,Everton,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0319,2021-06-30,Palestino,Concepción,Ángelo Hermosilla,Angelo Hermosilla,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0327,2021-07-03,Concepción,Palestino,Manuel Vergara,Manuel Vergara,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0323,2021-07-01,La Serena,Colo-Colo,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0332,2021-07-04,Colo-Colo,La Serena,Felipe González,Felipe González Alveal,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0322,2021-07-01,Green Cross T.,Huachipato,César Deischler,César Deischler,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0333,2021-07-05,Huachipato,Green Cross T.,Christian Rojas,Christian Rojas,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0326,2021-07-09,Magallanes,Unión Española,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2021-0334,2021-07-12,Unión Española,Magallanes,Benjamín Saravia,César Deischler,difiere,Anexo_Octavos_de_final_de_la_Copa_Chile_2021
+2022-0308,2022-08-17,Ñublense,Colo-Colo,Julio Bascuñán,Julio Bascuñán,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0316,2022-08-21,Colo-Colo,Ñublense,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0310,2022-08-18,Huachipato,Coquimbo,Matías Quila,Matías Quila,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0319,2022-08-22,Coquimbo,Huachipato,Fernando Véjar,Fernando Véjar,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0304,2022-08-16,S. Morning,Cobreloa,Juan Sepúlveda,Juan Sepúlveda,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0313,2022-08-20,Cobreloa,S. Morning,Felipe González,Felipe González,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0306,2022-08-16,Universidad de Concepción,Magallanes,Miguel Araos,Miguel Araos,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0312,2022-08-20,Magallanes,Universidad de Concepción,Héctor Jona,Héctor Jona,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0309,2022-08-17,O'Higgins,Unión Española,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0317,2022-08-21,Unión Española,O'Higgins,Manuel Vergara,Manuel Vergara,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0307,2022-08-17,Antofagasta,Curicó Unido,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0315,2022-08-21,Curicó Unido,Antofagasta,Juan Lara,Juan Ignacio Lara,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0305,2022-08-16,Audax Italiano,Universidad Católica,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0314,2022-08-20,Universidad Católica,Audax Italiano,Cristián Garay,Cristián Garay,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0311,2022-08-18,Cobresal,Universidad de Chile,José Cabero,José Cabero,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2022-0318,2022-08-22,Universidad de Chile,Cobresal,Piero Maza,Piero Maza,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2022
+2025-0004,2025-06-08,Santiago Wanderers,Antofagasta,Cristián Droguett,Cristian Droguett,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0010,2025-06-30,Antofagasta,Santiago Wanderers,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0001,2025-06-06,San Luis,La Serena,Víctor Abarzúa,Víctor Abarzúa,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0015,2025-07-02,La Serena,San Luis,Gastón Philippe,Gaston Philippe,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0006,2025-06-08,Cobreloa,Deportes Limache,Matías Assadi,Matías Assadi,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0013,2025-07-01,Deportes Limache,Cobreloa,Piero Maza,Piero Maza,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0007,2025-06-08,Coquimbo,Unión La Calera,Miguel Araos,Miguel Araos,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0014,2025-07-02,Unión La Calera,Coquimbo,Franco Jiménez,Franco Jimenez,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0003,2025-06-07,Green Cross T.,Audax Italiano,Héctor Jona,Héctor Jona,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0011,2025-07-01,Audax Italiano,Green Cross T.,Benjamín Saravia,Benjamin Saravia,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0005,2025-06-08,Curicó Unido,Universidad de Chile,Cristián Galaz,Cristian Galaz,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0009,2025-06-11,Universidad de Chile,Curicó Unido,Mario Salvo,Mario Salvo,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0008,2025-07-02,Concepción,Huachipato,Rodrigo Rivera,Rodrigo Rivera,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0016,2025-07-10,Huachipato,Concepción,Manuel Vergara,Manuel Vergara,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0002,2025-06-07,Magallanes,Ñublense,Fernando Véjar,Fernando Véjar,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2025-0012,2025-07-01,Ñublense,Magallanes,Reinerio Alvarado,Reinerio Alvarado,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2025
+2026-0002,2026-09-22,Cobreloa,Coquimbo,Nicolás Millas,Nicolás Millas,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0016,2026-10-07,Coquimbo,Cobreloa,Gastón Philippe,Gastón Philippe,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0005,2026-09-23,Unión La Calera,Universidad Católica,Franco Jiménez,Franco Jiménez,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0011,2026-09-26,Universidad Católica,Unión La Calera,Diego Flores,Diego Flores,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0006,2026-09-23,Iquique,Antofagasta,Miguel Araos,Miguel Araos,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0012,2026-09-27,Antofagasta,Iquique,Gastón Philippe,Gastón Philippe,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0014,2026-09-27,Universidad de Chile,Everton,Nicolás Millas,Nicolás Millas,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0003,2026-09-22,Audax Italiano,Colo-Colo,José Cabero,José Cabero,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0009,2026-09-25,Colo-Colo,Audax Italiano,Mathías Riquelme,Mathias Riquelme,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0001,2026-09-22,P. Montt,Ñublense,Mario Salvo,Mario Salvo,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0010,2026-09-26,Ñublense,P. Montt,Matías Assadi,Matías Assadi,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0007,2026-09-24,O'Higgins,Deportes Santa Cruz,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0015,2026-09-27,Deportes Santa Cruz,O'Higgins,Héctor Jona,Héctor Jona,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0004,2026-09-23,Curicó Unido,Concepción,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2026-0013,2026-09-27,Concepción,Curicó Unido,Claudio Díaz,Claudio Díaz,coincide,Anexo_Octavos_de_final_de_la_Copa_Chile_2026
+2017-0132,2017-07-15,P. Montt,Green Cross T.,Piero Maza,Piero Maza,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2017
+2017-0155,2017-07-23,Antofagasta,Cobreloa,Felipe González,Roberto Tobar,difiere,Anexo_Primera_Fase_de_la_Copa_Chile_2017
+2017-0151,2017-07-22,Universidad de Concepción,Iberia,Christian Rojas,Piero Maza,difiere,Anexo_Primera_Fase_de_la_Copa_Chile_2017
+2017-0144,2017-07-22,Everton,Coquimbo,Francisco Gilabert,Fabián Aracena,difiere,Anexo_Primera_Fase_de_la_Copa_Chile_2017
+2018-0241,2018-04-25,Lautaro de Buin,La Serena,Patricio Blanca,Patricio Blanca,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0242,2018-04-25,Municipal Santiago,Santiago Wanderers,Claudio Aranda,Claudio Aranda,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0243,2018-04-25,Deportes Linares,Valdivia,Claudio Cevasco,Claudio Cevasco,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0244,2018-04-25,Deportes Limache,Deportes Copiapó,Matías Quila,Matías Quila,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0245,2018-04-25,Tomás Greig,Magallanes,Nicolás Millas,Nicolás Millas,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0246,2018-04-28,San Antonio Unido,Cobresal,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0247,2018-04-28,Provincial Ovalle,Cobreloa,Fernando Vejar,Fernando Vejar,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0248,2018-04-28,Malleco Unido,P. Montt,Manuel Vergara,Manuel Vergara,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0249,2018-04-28,Deportes Vallenar,Arica,Franco Arrué,Franco Arrué,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0250,2018-04-28,Iberia,Rangers,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0251,2018-04-29,Colchagua,San Felipe,Omar Oporto,Omar Oporto,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0252,2018-04-29,General Velásquez,Deportes Melipilla,Felipe Jara,Felipe Jara,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0253,2018-04-29,F. Vial,Ñublense,Cristián Droguett,Cristián Droguett,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0254,2018-04-30,Deportes Recoleta,Coquimbo,Miguel Araos,Miguel Araos,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0255,2018-05-02,Deportes Santa Cruz,Barnechea,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0256,2018-05-06,Independiente (Cauquenes),S. Morning,Fernando Vejar,Fernando Vejar,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0257,2018-05-02,Valdivia,Deportes Linares,Patricio Blanca,Patricio Blanca,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0258,2018-05-02,Deportes Copiapó,Deportes Limache,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0259,2018-05-03,Cobreloa,Provincial Ovalle,Cristián Droguett,Cristián Droguett,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0260,2018-05-05,San Felipe,Colchagua,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0261,2018-05-05,Deportes Melipilla,General Velásquez,Nicolás Díaz,Nicolás Díaz,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0262,2018-05-05,Santiago Wanderers,Municipal Santiago,Patricio Blanca,Patricio Blanca,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0263,2018-05-05,Rangers,Iberia,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0264,2018-05-05,P. Montt,Malleco Unido,Víctor Abarzúa,Víctor Abarzúa,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0265,2018-05-06,Barnechea,Deportes Santa Cruz,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0266,2018-05-06,Magallanes,Tomás Greig,Matías Quila,Matías Quila,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0267,2018-05-06,Ñublense,F. Vial,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0268,2018-05-06,Cobresal,San Antonio Unido,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0269,2018-05-06,Arica,Deportes Vallenar,Fabián Aedo,Fabián Aedo,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0270,2018-05-06,Coquimbo,Deportes Recoleta,Felipe Jara,Felipe Jara,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0271,2018-05-16,S. Morning,Independiente (Cauquenes),Omar Oporto,Omar Oporto,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2018-0272,2018-05-16,La Serena,Lautaro de Buin,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2018
+2019-0195,2019-03-23,Deportes Colina,S. Morning,Cristian Droguett,Cristián Droguett,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0196,2019-03-23,Deportes Rengo,Barnechea,Nicolás Zamorano,Nicolás Zamorano,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0197,2019-03-23,Trasandino,San Luis,Claudio Cevasco,Claudio Cevasco,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0198,2019-03-23,San Antonio Unido,La Serena,Felipe Jara,Felipe Jara,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0199,2019-03-23,Iberia,Ñublense,Fernando Vejar,Fernando Vejar,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0200,2019-03-23,Deportes Vallenar,Deportes Copiapó,Nicolás Medina,Nicolás Medina,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0201,2019-03-23,F. Vial,Green Cross T.,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0202,2019-03-24,Osorno,P. Montt,Patricio Blanca,Patricio Blanca,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0203,2019-03-24,Deportes Recoleta,San Felipe,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0204,2019-03-24,Arica,Cobreloa,Miguel Araos,Miguel Araos,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0205,2019-03-24,Lautaro de Buin,Deportes Melipilla,Diego Vidal,Diego Vidal,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0206,2019-03-24,General Velásquez,Magallanes,Cristian Galaz,Cristian Galaz,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0207,2019-03-24,Colchagua,Deportes Santa Cruz,Víctor Abarzúa,Víctor Abarzua,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0208,2019-03-24,Independiente (Cauquenes),Rangers,Manuel Vergara,Manuel Vergara,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0209,2019-03-24,Pilmahue,Valdivia,Cristián Andaur,Cristián Andaur,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2019-0210,2019-03-24,Concepción,Santiago Wanderers,Juan Lara,Juan Lara,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2019
+2021-0284,2021-06-15,Deportes Colina,S. Morning,Felipe Jara,Felipe Jara,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0275,2021-06-15,Deportes Recoleta,San Luis,Fabián Aracena,Fabián Aracena,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0276,2021-06-15,Deportes Limache,Barnechea,Juan Sepúlveda,Juan Sepúlveda,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0277,2021-06-15,Valdivia,P. Montt,Rafael Troncoso,Rafael Troncoso,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0278,2021-06-15,Rodelindo Román (3),Coquimbo,Omar Oporto,Omar Oporto,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0280,2021-06-15,Iberia,Green Cross T.,Cristián Andaur,Cristián Andaur,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0279,2021-06-15,Cobreloa,Deportes Copiapó,María Belén Carvajal,María Belén Carvajal,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0282,2021-06-15,Independiente (Cauquenes),F. Vial,Reinerio Alvarado,Reinerio Alvarado,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0281,2021-06-15,Colchagua,Deportes Santa Cruz,Miguel Araos,Miguel Araos,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0283,2021-06-15,General Velásquez,Rangers,Patricio Blanca,Patricio Blanca,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0286,2021-06-15,Iquique,Arica,Franco Arrué,Franco Arrué,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0288,2021-06-16,Lautaro de Buin,Magallanes,Claudio Cevasco,Claudio Cevasco,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2021-0287,2021-06-16,San Antonio Unido,San Felipe,Cristian Galaz,Cristian Galaz,coincide,Anexo_Primera_Fase_de_la_Copa_Chile_2021
+2018-0273,2018-06-09,Santiago Wanderers,Palestino,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0274,2018-06-09,Ñublense,Colo-Colo,Cristián Garay,Cristián Garay,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0275,2018-06-09,P. Montt,Universidad de Concepción,Cristián Andaur,Cristián Andaur,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0276,2018-06-09,Deportes Copiapó,Antofagasta,Patricio Blanca,Patricio Blanca,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0277,2018-06-10,La Serena,Universidad de Chile,José Cabero,José Cabero,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0279,2018-06-10,Cobresal,Everton,César Deischler,César Deischler,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0278,2018-06-10,Valdivia,Green Cross T.,Cristián Droguett,Cristián Droguett,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0281,2018-06-10,Arica,Iquique,Felipe Jara,Felipe Jara,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0280,2018-06-10,General Velásquez,Unión Española,Franco Arrué,Franco Arrué,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0282,2018-06-10,Cobreloa,Universidad Católica,Fabián Aracena,Fabián Aracena,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0283,2018-06-12,Independiente (Cauquenes),Curicó Unido,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0284,2018-06-12,Coquimbo,Audax Italiano,Felipe González,Felipe González,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0285,2018-06-13,Rangers,Huachipato,Fernando Vejar,Fernando Vejar,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0286,2018-06-13,Barnechea,San Luis,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0287,2018-06-17,Magallanes,Unión La Calera,Felipe Jara,Felipe Jara,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0288,2018-06-17,Colchagua,O'Higgins,Fabián Aracena,Fabián Aracena,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0289,2018-06-14,Unión Española,General Velásquez,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0290,2018-06-15,Everton,Cobresal,Roberto Tobar,Roberto Tobar,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0291,2018-06-16,Palestino,Santiago Wanderers,César Deischler,César Deischler,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0292,2018-06-16,Green Cross T.,Valdivia,Cristián Andaur,Cristián Andaur,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0293,2018-06-16,Universidad de Concepción,P. Montt,Felipe González,Felipe González,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0294,2018-06-16,Antofagasta,Deportes Copiapó,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0295,2018-06-16,Universidad de Chile,La Serena,Cristián Garay,Cristián Garay,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0296,2018-06-16,Curicó Unido,Independiente (Cauquenes),Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0297,2018-06-17,Huachipato,Rangers,José Cabero,José Cabero,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0298,2018-06-17,Iquique,Arica,Cristián Droguett,Cristián Droguett,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0299,2018-06-17,Universidad Católica,Cobreloa,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0300,2018-06-17,San Luis,Barnechea,Christian Rojas,Christian Rojas,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0301,2018-06-17,Audax Italiano,Coquimbo,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0302,2018-06-20,O'Higgins,Colchagua,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0303,2018-06-20,Unión La Calera,Magallanes,Franco Arrué,Franco Arrué,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2018-0304,2018-06-21,Colo-Colo,Ñublense,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2018
+2019-0211,2019-05-30,Arica,Iquique,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0227,2019-06-05,Iquique,Arica,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0212,2019-06-05,Palestino,S. Morning,José Cabero,José Cabero,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0228,2019-06-09,S. Morning,Palestino,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0214,2019-06-08,Trasandino,Everton,Fernando Vejar,Fernando Véjar,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0238,2019-07-06,Everton,Trasandino,Christian Rojas,Christian Rojas,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0213,2019-06-08,Rangers,Universidad de Chile,César Deischler,César Deischler,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0215,2019-06-08,Magallanes,Unión La Calera,Rafael Troncoso,Rafael Troncoso,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0235,2019-06-13,Unión La Calera,Magallanes,Patricio Blanca,Patricio Blanca,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0216,2019-06-08,Deportes Melipilla,Unión Española,Claudio Aranda,Claudio Aranda,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0242,2019-07-10,Unión Española,Deportes Melipilla,Cristian Droguett,Cristián Droguett,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0217,2019-06-08,Santiago Wanderers,Audax Italiano,Fabián Aracena,Fabián Aracena,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0229,2019-06-11,Audax Italiano,Santiago Wanderers,José Cabero,José Cabero,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0219,2019-06-08,Deportes Vallenar,Cobresal,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0240,2019-07-09,Cobresal,Deportes Vallenar,Claudio Aranda,Claudio Aranda,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0218,2019-06-08,Deportes Santa Cruz,O'Higgins,Felipe Jara,Felipe Jara,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0232,2019-06-12,O'Higgins,Deportes Santa Cruz,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0241,2019-07-09,Universidad Católica,La Serena,Felipe González,Felipe González,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0221,2019-06-09,Barnechea,Antofagasta,Cristián Andaur,Cristián Andaur,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0234,2019-06-13,Antofagasta,Barnechea,Felipe Jara,Felipe Jara,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0222,2019-06-09,Green Cross T.,Huachipato,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0239,2019-07-07,Huachipato,Green Cross T.,Rafael Troncoso,Rafael Troncoso,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0224,2019-06-09,San Felipe,Coquimbo,José Cabero,José Cabero,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0236,2019-06-13,Coquimbo,San Felipe,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0223,2019-06-09,P. Montt,Colo-Colo,Juan Lara,Juan Lara,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0237,2019-06-13,Colo-Colo,P. Montt,César Deischler,César Deischler,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0225,2019-06-09,Ñublense,Curicó Unido,Cristián Droguett,Cristián Droguett,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0233,2019-06-12,Curicó Unido,Ñublense,Cristián Andaur,Cristián Andaur,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2019-0226,2019-06-09,Valdivia,Universidad de Concepción,Patricio Blanca,Patricio Blanca,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2019
+2021-0302,2021-06-24,Universidad de Chile,San Luis,Cristian Droguett,Cristián Droguett,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0317,2021-06-27,San Luis,Universidad de Chile,César Deischler,César Deischler,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0292,2021-06-22,F. Vial,Cobresal,Rafael Troncoso,Rafael Troncoso,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0305,2021-06-26,Cobresal,F. Vial,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0306,2021-06-26,Coquimbo,Antofagasta,Felipe González,Felipe González Alveal,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0289,2021-06-21,Curicó Unido,Rangers,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0304,2021-06-25,Rangers,Curicó Unido,José Cabero,José Cabero,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0296,2021-06-23,Deportes Melipilla,Ñublense,Héctor Jona,Héctor Jona,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0314,2021-06-27,Ñublense,Deportes Melipilla,Christian Rojas,Christian Rojas,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0299,2021-06-23,O'Higgins,Cobreloa,César Deischler,César Deischler,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0312,2021-06-27,Cobreloa,O'Higgins,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0300,2021-06-23,Everton,Deportes Santa Cruz,Nicolás Gamboa,Nicolás Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0308,2021-06-26,Deportes Santa Cruz,Everton,Juan Lara,Juan Lara,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0293,2021-06-22,Iquique,Universidad Católica,Felipe González,Felipe González,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0310,2021-06-26,Universidad Católica,Iquique,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0290,2021-06-22,Barnechea,Palestino,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0313,2021-06-27,Palestino,Barnechea,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0301,2021-06-24,Santiago Wanderers,Concepción,José Cabero,José Cabero,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0316,2021-06-27,Concepción,Santiago Wanderers,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0298,2021-06-23,Deportes Colina,La Serena,Gustavo Ahumada,Gustavo Ahumada,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0315,2021-06-27,La Serena,Deportes Colina,Héctor Jona,Héctor Jona,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0309,2021-06-26,Unión La Calera,Green Cross T.,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0297,2021-06-23,San Antonio Unido,Huachipato,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0307,2021-06-26,Huachipato,San Antonio Unido,Manuel Vergara,Manuel Vergara,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0295,2021-06-23,P. Montt,Unión Española,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0311,2021-06-27,Unión Española,P. Montt,Eduardo Gamboa,Eduardo Gamboa,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0303,2021-06-30,Magallanes,Audax Italiano,Matías Quila,Matías Quila,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2021-0318,2021-07-05,Audax Italiano,Magallanes,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Segunda_Fase_de_la_Copa_Chile_2021
+2016-0054,2016-11-23,Everton,Audax Italiano,Ángelo Hermosilla,Angelo Hermosilla,coincide,Anexo_Semifinales_de_la_Copa_Chile_2016
+2016-0056,2016-11-30,Audax Italiano,Everton,Patricio Polic,Patricio Polic,coincide,Anexo_Semifinales_de_la_Copa_Chile_2016
+2016-0053,2016-11-23,Universidad Católica,Colo-Colo,Roberto Tobar,Roberto Tobar,coincide,Anexo_Semifinales_de_la_Copa_Chile_2016
+2016-0055,2016-11-30,Colo-Colo,Universidad Católica,Jorge Osorio,Jorge Osorio,coincide,Anexo_Semifinales_de_la_Copa_Chile_2016
+2019-0267,2020-01-18,Universidad Católica,Colo-Colo,Roberto Tobar,Roberto Tobar,coincide,Anexo_Semifinales_de_la_Copa_Chile_2019
+2021-0344,2021-08-18,Everton,Coquimbo,Héctor Jona,Héctor Jona,coincide,Anexo_Semifinales_de_la_Copa_Chile_2021
+2021-0345,2021-09-01,Coquimbo,Everton,Christian Rojas,Christian Rojas,coincide,Anexo_Semifinales_de_la_Copa_Chile_2021
+2021-0343,2021-08-18,Colo-Colo,Unión Española,José Cabero,José Cabero,coincide,Anexo_Semifinales_de_la_Copa_Chile_2021
+2021-0346,2021-09-01,Unión Española,Colo-Colo,Héctor Jona,Héctor Jona,coincide,Anexo_Semifinales_de_la_Copa_Chile_2021
+2022-0328,2022-10-12,Huachipato,Magallanes,Juan Lara,Juan Ignacio Lara,coincide,Anexo_Semifinales_de_la_Copa_Chile_2022
+2022-0330,2022-10-16,Magallanes,Huachipato,Felipe González,Felipe González,coincide,Anexo_Semifinales_de_la_Copa_Chile_2022
+2022-0329,2022-10-26,Universidad de Chile,Unión Española,José Cabero,José Cabero,coincide,Anexo_Semifinales_de_la_Copa_Chile_2022
+2022-0331,2022-11-02,Unión Española,Universidad de Chile,Julio Bascuñán,Julio Bascuñán,coincide,Anexo_Semifinales_de_la_Copa_Chile_2022
+2025-0025,2025-09-07,Deportes Limache,La Serena,Claudio Díaz,Claudio Díaz,coincide,Anexo_Semifinales_de_la_Copa_Chile_2025
+2025-0028,2025-10-12,La Serena,Deportes Limache,Juan Lara,Juan Lara,coincide,Anexo_Semifinales_de_la_Copa_Chile_2025
+2025-0026,2025-09-29,Audax Italiano,Huachipato,Miguel Araos,Miguel Araos,coincide,Anexo_Semifinales_de_la_Copa_Chile_2025
+2025-0027,2025-10-05,Huachipato,Audax Italiano,Gastón Philippe,Gastón Philippe,coincide,Anexo_Semifinales_de_la_Copa_Chile_2025
+2026-0026,2026-12-03,Coquimbo,Universidad de Chile,Gastón Philippe,Gastón Philippe,coincide,Anexo_Semifinales_de_la_Copa_Chile_2026
+2026-0027,2026-12-10,Universidad de Chile,Coquimbo,Franco Jiménez,Franco Jiménez,coincide,Anexo_Semifinales_de_la_Copa_Chile_2026
+2026-0025,2026-12-02,O'Higgins,Colo-Colo,Francisco Gilabert,Francisco Gilabert,coincide,Anexo_Semifinales_de_la_Copa_Chile_2026
+2026-0028,2026-12-10,Colo-Colo,O'Higgins,Piero Maza,Piero Maza,coincide,Anexo_Semifinales_de_la_Copa_Chile_2026
+2022-0281,2022-06-18,Colo-Colo,Green Cross T.,Rodrigo Carvajal,Rodrigo Carvajal,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0288,2022-06-23,Green Cross T.,Colo-Colo,Julio Bascuñán,Julio Bascuñán,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0292,2022-06-25,Independiente (Cauquenes),Ñublense,Nicolás Millas,Nicolás Millas,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0283,2022-06-19,Deportes Melipilla,Coquimbo,Patricio Blanca,Patricio Blanca,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0301,2022-06-26,Coquimbo,Deportes Melipilla,Miguel Araos,Miguel Araos,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0280,2022-06-18,P. Montt,Huachipato,Juan Lara,Juan Ignacio Lara,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0300,2022-06-26,Huachipato,P. Montt,Fernando Véjar,Nicolás Gamboa,difiere,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0284,2022-06-19,Cobreloa,Palestino,José Cabero,José Cabero,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0298,2022-06-26,Palestino,Cobreloa,Manuel Vergara,Manuel Vergara,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0275,2022-06-18,S. Morning,Unión La Calera,Claudio Aranda,Claudio Aranda,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0302,2022-06-26,Unión La Calera,S. Morning,Diego Flores,Diego Flores,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0279,2022-06-18,Universidad de Concepción,La Serena,Cristian Galaz,Cristián Galaz,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0290,2022-06-25,La Serena,Universidad de Concepción,Claudio Cevasco,Claudio Cevasco,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0274,2022-06-18,Magallanes,Everton,María Belén Carvajal,María Belén Carvajal,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0293,2022-06-25,Everton,Magallanes,Héctor Jona,Héctor Jona,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0287,2022-06-19,Unión Española,Provincial Ovalle,Rafael Troncoso,Rafael Troncoso,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0294,2022-06-25,Provincial Ovalle,Unión Española,Víctor Abarzúa,Víctor Abarzúa,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0286,2022-06-19,F. Vial,O'Higgins,Felipe Jara,Felipe Jara,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0296,2022-06-25,O'Higgins,F. Vial,Matías Quila,Matías Quila,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0282,2022-06-19,Deportes Limache,Antofagasta,Dione Rissios,Dione Rissios,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0297,2022-06-26,Antofagasta,Deportes Limache,Felipe Jara,Felipe Jara,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0273,2022-06-17,Curicó Unido,Santiago Wanderers,Ángelo Hermosilla,Ángelo Hermosilla,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0299,2022-06-26,Santiago Wanderers,Curicó Unido,Juan Lara,Felipe González,difiere,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0272,2022-06-16,Audax Italiano,San Antonio Unido,Víctor Abarzúa,Víctor Abarzúa,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0289,2022-06-24,San Antonio Unido,Audax Italiano,Cristian Garay,Cristián Garay,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0277,2022-06-18,San Felipe,Universidad Católica,Fernando Véjar,Fernando Véjar,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0295,2022-06-25,Universidad Católica,San Felipe,Piero Maza,Piero Maza,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0276,2022-06-18,Cobresal,Barnechea,Omar Oporto,Omar Oporto,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0291,2022-06-25,Barnechea,Cobresal,Juan Sepúlveda,Juan Sepúlveda,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0285,2022-06-19,General Velásquez,Universidad de Chile,Héctor Jona,Héctor Jona,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022
+2022-0303,2022-06-27,Universidad de Chile,General Velásquez,Benjamín Saravia,Benjamín Saravia,coincide,Anexo_Tercera_fase_de_la_Copa_Chile_2022

@@ -1,0 +1,788 @@
+{{AP|Copa Chile 2022}}
+La '''Fase 2''' de la Copa Chile 2022 fue la segunda instancia de la copa nacional, en donde se enfrentaron equipos provenientes de la [[Anexo:Fase 1 de la Copa Chile 2022|fase anterior]] contra los equipos de la [[Primera B de Chile|Primera B]], en partidos únicos.<ref>{{cita web
+|url=https://campeonatochileno.cl/programacion/74/copa-chile-easy
+|título=Programación Fase 2
+|sitioweb=campeonatochileno.cl}}</ref><ref>{{cita web
+|url=https://redgol.cl/amp/chile/Copa-Chile-ya-tiene-15-clasificados-y-anuncia-fixture-con-tres-clasicos-historicos-en-Fase-II-20220321-0001.html
+|título=Copa Chile ya tiene 15 Clasificados
+|sitioweb=redgol.cl}}</ref>
+
+Los clasificados avanzaron a la [[Anexo:Fase 3 de la Copa Chile 2022|Fase 3]], donde se enfrentaron a los 16 equipos de la [[Primera División de Chile|Primera División]].
+
+== Enfrentamientos ==
+
+=== Partido 1 ===
+{{Football box collapsible
+|date      =26/03/2022
+|time      =20:00
+|score     =0:4''' (0:2)
+|report    = 
+|team1     =La Higuera
+|goals1    =
+|team2     =Santiago Wanderers
+|goals2    ={{gol|27}} [[Gabriel Rojas|Rojas]]<br>{{gol|43}} [[Damián Arce|Arce]]<br>{{gol|64}} [[Miguel Sanhueza|Sanhueza]]<br>{{gol|79}} [[Thomas Amilivia|Amilivia]]
+|stadium   =[[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|location  =[[Quillota]]
+|attendance=
+|referee   =Miguel Araos
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_greenborder
+|pattern_b =_body
+|pattern_ra=_greenborder
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 204040
+|body      = 204040
+|rightarm  = 204040
+|shorts    = 204040
+|socks     = 204040
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_greentop
+|leftarm   = fafafa
+|body      = fafafa
+|rightarm  = fafafa
+|shorts    = fafafa
+|socks     = fafafa
+}}
+|}
+
+=== Partido 2 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =17:00
+|score     =3:0''' (1:0)
+|report    = 
+|team1     =General Velásquez
+|goals1    =[[Patricio Troncoso|Troncoso]] {{gol|40}}<br>[[Matías Villablanca|Villablanca]] {{gol|60}}<br>[[Hugo Herrera Gaete|Herrera]] {{gol|81}}
+|team2     =Deportes Santa Cruz
+|goals2    =
+|stadium   =[[Estadio Municipal Augusto Rodríguez|Augusto Rodríguez]]
+|location  =[[San Vicente de Tagua Tagua|San Vicente]]
+|attendance=
+|referee   =Claudio Cevasco
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_whiteborder
+|pattern_b =_chevron_white
+|pattern_ra=_whiteborder
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 004030
+|body      = 004030
+|rightarm  = 004030
+|shorts    = 004030
+|socks     = 004030
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 3 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =17:00
+|score     =0:2''' (0:0)
+|report    = 
+|team1     =Iberia
+|goals1    =
+|team2     =Deportes Temuco
+|goals2    ={{gol|63}} [[Yerko Águila|Águila]]<br>{{gol|80}} [[Claudio Villagra|Villagra]]
+|stadium   =[[Estadio Municipal de Los Ángeles|Municipal]]
+|location  =[[Los Ángeles (Chile)|Los Ángeles]]
+|attendance=
+|referee   =Rafael Troncoso
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_redborder
+|pattern_b =_redstripes2
+|pattern_ra=_redborder
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 02216a
+|body      = 02216a
+|rightarm  = 02216a
+|shorts    = 02216a
+|socks     = 02216a
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_greenborder
+|pattern_b =_whitehoops
+|pattern_ra=_greenborder
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = 94d1ab
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 4 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =17:00
+|score     =1:4''' (1:2)
+|report    = 
+|team1     =Provincial Ranco
+|goals1    = [[Fabián Pacheco|Pacheco]] {{gol|5}}
+|team2     =Deportes Puerto Montt
+|goals2    ={{gol|11||73}} [[Sebastián Varas|Varas]]<br>{{gol|21}} [[Ignacio Lemmo|Lemmo]]<br>{{gol|91}} [[Miguel Orellana|Orellana]]
+|stadium   =[[Estadio Municipal Carlos Vogel Meyer|Carlos Vogel]]
+|location  =[[La Unión (Chile)|La Unión]]
+|attendance=
+|referee   =Jorge Oses
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_ranco2022h
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_ranco2022h
+|leftarm   = 0033AA
+|body      = FFEE00
+|rightarm  = 0033AA
+|shorts    = 0033AA
+|socks     = FFEE00
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_greenshoulders
+|pattern_b =_greenshoulders
+|pattern_ra=_greenshoulders
+|pattern_sh=_whitebottom
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = 009242
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 5 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =17:30
+|score     =0:6''' (0:1)
+|report    = 
+|team1     =San Bernardo Unido
+|goals1    =
+|team2     =Magallanes
+|goals2    ={{gol|20}} [[Camilo Gaínza|Gaínza]]<br>{{gol|50||74||76}} [[David Salazar Bustamante|Salazar]]<br>{{gol|65}} [[Matías Osorio|Osorio]]<br>{{gol|81}} [[Nicolás Crovetto|Crovetto]]
+|stadium   =[[Estadio Municipal Luis Navarro Avilés|Luis Navarro]]
+|location  =[[San Bernardo (Chile)|San Bernardo]]
+|attendance=
+|referee   =Francisco Soriano
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_twowhitestripes
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 000000
+|body      = 000000
+|rightarm  = 000000
+|shorts    = 000000
+|socks     = 000000
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_whitestripes
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 99CCEE
+|body      = 99CCEE
+|rightarm  = 99CCEE
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 6 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =17:30
+|score     =0:0''' (0:0)
+|penaltyscore= 6:5
+|report    = 
+|team1     =San Antonio Unido
+|goals1    =
+|team2     =San Luis
+|goals2    =
+|stadium   =[[Estadio Municipal Manuel Rojas del Río|Manuel Rojas del Río]]
+|location  =[[Colina (Chile)|Colina]]
+|attendance=
+|referee   =Claudio Díaz
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = 9966AE
+|rightarm  = FFFFFF
+|shorts    = 9966AE
+|socks     = FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFDB00
+|body      = FFDB00
+|rightarm  = FFDB00
+|shorts    = 000000
+|socks     = 000000
+}}
+|}
+
+=== Partido 7 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =18:00
+|score     =2:0''' (0:0)
+|report    = 
+|team1     =Cobreloa
+|goals1    =[[Roberto Gutiérrez|Gutiérrez]] {{gol|66}}<br>[[Carlos Sepúlveda|Sepúlveda]] {{gol|89}}
+|team2     =Deportes Iquique
+|goals2    =
+|stadium   =[[Estadio Zorros del Desierto|Zorros del Desierto]]
+|location  =[[Calama]]
+|attendance= 4.480
+|referee   =Nicolás Millas
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_whiteborder
+|pattern_b =_whitecollar
+|pattern_ra=_whiteborder
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FF8000
+|body      = FF8000
+|rightarm  = FF8000
+|shorts    = FF8000
+|socks     = FF8000
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 60BBFF
+|body      = 60BBFF
+|rightarm  = 60BBFF
+|shorts    = 60BBFF
+|socks     = 60BBFF
+}}
+|}
+
+=== Partido 8 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =18:00
+|score     =2:2''' (1:0)
+|penaltyscore= 4:3
+|report    = 
+|team1     =Independiente
+|goals1    =Á. Díaz{{gol|40||76}}
+|team2     =Rangers
+|goals2    ={{gol|80}} [[Lionel Altamirano|Altamirano]]<br>{{gol|90+5}} [[Sergio Felipe|Felipe]]
+|stadium   =[[Estadio Fiscal de Talca|Fiscal]]
+|location  =[[Talca]]
+|attendance=
+|referee   =Gustavo Ahumada
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = EE0000
+|body      = EE0000
+|rightarm  = EE0000
+|shorts    = EE0000
+|socks     = EE0000
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 9 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =18:00
+|score     =0:1''' (0:0)
+|report    = 
+|team1     =Lautaro de Buin
+|goals1    =
+|team2     =Santiago Morning
+|goals2    ={{gol|61}} [[Álex Valdés|Valdés]]
+|stadium   =[[Estadio El Teniente|El Teniente]]
+|location  =[[Rancagua]]
+|attendance=
+|referee   =Juan Comas
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFEE00
+|body      = FFEE00
+|rightarm  = FFEE00
+|shorts    = FFEE00
+|socks     = 000000
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 10 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =18:00
+|score     =3:2''' (3:0)
+|report    = 
+|team1     =Provincial Ovalle
+|goals1    =Cifuentes {{gol|22||36}}<br>Davis {{gol|34}}
+|team2     =Deportes Copiapó
+|goals2    ={{gol|54}} [[Maximiliano Quinteros|Quinteros]]<br>{{gol|87}} [[Luca Pontigo|Pontigo]]
+|stadium   =[[Estadio Diaguita|Diaguita]]
+|location  =[[Ovalle]]
+|attendance=
+|referee   =Pedro Morales
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 000060
+|body      = 000060
+|rightarm  = 000060
+|shorts    = 000060
+|socks     = 000060
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 11 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =18:15
+|score     =0:2''' (0:0)
+|report    = 
+|team1     =Deportes Concepción
+|goals1    =
+|team2     =Fernández Vial
+|goals2    ={{gol|52}} [[Jeriberth Carrasco|Carrasco]]<br>{{gol|90+2}} [[Óscar Hernández Polanco|Hernández]]
+|stadium   =[[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Ester Roa]]
+|location  =[[Concepción (Chile)|Concepción]]
+|attendance= 12.436<ref>{{Cita web|url=https://deportesconcepcionsadp.cl/2022/03/28/12-436-hinchas-asistieron-a-nuestro-primer-partido-oficial-2022/|título=12.436 hinchas asistieron al primer partido oficial 2022}}</ref>
+|referee   =Felipe González
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 8A64A7
+|body      = 8A64A7
+|rightarm  = 8A64A7
+|shorts    = 8A64A7
+|socks     = 8A64A7
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 12 ===
+{{Football box collapsible
+|date      =27/03/2022
+|time      =21:00
+|score     =1:3''' (0:0)
+|report    = 
+|team1     =Trasandino
+|goals1    =[[Bastián Araya|Araya]] {{gol|51}}
+|team2     =Unión San Felipe
+|goals2    ={{gol|69||90+3}} [[Julio Castro Gutiérrez|Castro]]<br>{{gol|85}} [[Sebastián Gallegos|Gallegos]]
+|stadium   =[[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|location  =[[Quillota]]
+|attendance=
+|referee   =Gastón Phillippe
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 00A040
+|body      = 00A040
+|rightarm  = 00A040
+|shorts    = FFFFFF
+|socks     = 00A040
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = EE0000
+}}
+|}
+
+=== Partido 13 ===
+{{Football box collapsible
+|date      =28/03/2022
+|time      =17:30
+|score     = 0:2''' (0:1)
+|report    = 
+|team1     =Rodelindo Román
+|goals1    =
+|team2     =Deportes Melipilla
+|goals2    = {{gol|11||60}} Arenas
+|stadium   =[[Estadio Municipal Manuel Rojas del Río|Manuel Rojas del Río]]
+|location  =[[Colina (Chile)|Colina]]
+|attendance=
+|referee   =José Vergara
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 005E6C
+|body      = 005E6C
+|rightarm  = 005E6C
+|shorts    = 005E6C
+|socks     = 005E6C
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 14 ===
+{{Football box collapsible
+|date      =28/03/2022
+|time      =18:00
+|score     = 0:3''' (0:0)
+|report    = 
+|team1     =Real San Joaquín
+|goals1    =
+|team2     =Barnechea
+|goals2    = {{gol|48}} [[Mikel Arguinarena|Arguinarena]]<br>{{gol|60}} [[Wladimir Cid|Cid]]<br>{{gol|90+6}} [[Pablo Araya|Araya]]
+|stadium   =[[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|location  =[[Valparaíso]]
+|attendance=
+|referee   =Emilio Bastías
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_whiteredblackwhitehorizontal
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 003399
+|body      = 003399
+|rightarm  = 003399
+|shorts    = 003399
+|socks     = 003399
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 15 ===
+{{Football box collapsible
+|date      =28/03/2022
+|time      =18:00
+|score     = 2:1''' (1:1)
+|report    = 
+|team1     =Deportes Limache
+|goals1    =[[Elías Borrego|Borrego]] {{gol|29}}<br>[[Víctor Morales Reyes|Morales]] {{gol|76}}
+|team2     =Deportes Recoleta
+|goals2    ={{gol|28}} [[René González|González]]
+|stadium   =[[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|location  =[[Quillota]]
+|attendance=
+|referee   =Diego Yáñez
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 000000
+|body      = DD4040
+|rightarm  = 000000
+|shorts    = 000000
+|socks     = 000000
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 16 ===
+{{Football box collapsible
+|date      =28/03/2022
+|time      =18:00
+|score     =0:9''' (0:4)
+|report    = 
+|team1     =Colo-Colito
+|goals1    =
+|team2     =Universidad de Concepción
+|goals2    ={{gol|15||39}} [[Gustavo Guerreño|Guerreño]]<br>{{gol|36}} [[Franco Ragusa|Ragusa]]<br>{{gol|45||51||58}} [[Arnaldo Castillo|Castillo]]<br>{{gol|72}} [[Job Bogmis|Bogmis]]<br>{{gol|85}} [[Lucas Molina|Molina]]<br>{{gol|90}} [[Gonzalo Lauler|Lauler]]
+|stadium   =[[Estadio Municipal Alcaldesa Ester Roa Rebolledo|Ester Roa]]
+|location  =[[Concepción (Chile)|Concepción]]
+|attendance=2.000 espectadores.
+|referee   =[[Dione Rissios]]
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 000000
+|body      = 000000
+|rightarm  = 000000
+|shorts    = 000000
+|socks     = 000000
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFEE00
+|body      = FFEE00
+|rightarm  = FFEE00
+|shorts    = FFEE00
+|socks     = FFEE00
+}}
+|}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2022]]

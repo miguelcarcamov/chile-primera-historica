@@ -1,0 +1,339 @@
+{{AP|Copa Chile 2025}}
+La '''Final''' de la '''[[Copa Chile 2025]]''' correspondió a la última instancia del torneo. Este duelo se desarrolló el 10 de diciembre a partido único.<ref>{{cita web|url=https://www.elrancaguino.cl/2025/11/19/oficializan-dia-y-hora-para-una-nueva-final-de-copa-chile-en-rancagua/|título=Oficializan día y hora para una nueva final de Copa Chile en Rancagua|obra=El Rancagüino|fechaacceso=20 de noviembre de 2025}}</ref>. En caso de igualdad en el marcador al término de los 90 minutos, el campeón se definió mediante los [[Tiros desde el punto penal|tiros desde el punto penal]].
+
+El primer club en clasificar a la final fue [[Club Deportivo Huachipato|Huachipato]], que superó a [[Audax Italiano La Florida|Audax Italiano]] en una semifinal muy disputada, con un marcador global de 4-3.<ref>{{cita web|url=https://www.emol.com/noticias/Deportes/2025/10/05/1179613/huachipato-audax-semifinales-copachile-cuadro.html|título=Huachipato elimina a Audax en emotivo duelo y es el primer finalista de la Copa Chile|obra=Emol|fechaacceso=12 de octubre de 2025}}</ref><ref>{{cita web|url=https://www.latercera.com/el-deportivo/noticia/huachipato-borra-a-audax-italiano-en-un-partido-plagado-de-emociones-y-va-por-su-primera-copa-chile/|título=Emoción, peleas y polémica: Huachipato avanza a la final de la Copa Chile tras eliminar a Audax Italiano en un partidazo|obra=La Tercera|fechaacceso=12 de octubre de 2025}}</ref> Por su parte, [[Club de Deportes Limache|Deportes Limache]] venció con autoridad a [[Club de Deportes La Serena|Deportes La Serena]], imponiéndose por un contundente 8-1 en el global.<ref>{{cita web|url=https://www.emol.com/noticias/Deportes/2025/10/12/1180246/limache-laserena-semifinales-copa-chile.html|título=Limache humilla a La Serena y se mete en la final de la Copa Chile ante Huachipato|obra=Emol|fechaacceso=12 de octubre de 2025}}</ref><ref>{{cita web|url=https://www.latercera.com/el-deportivo/noticia/habra-un-campeon-inedito-limache-aplasta-a-la-serena-y-definira-al-campeon-de-la-copa-chile-con-huachipato/|título=Habrá un campeón inédito: un sorprendente Limache aplasta a La Serena y definirá la Copa Chile con Huachipato|obra=La Tercera|fechaacceso=12 de octubre de 2025}}</ref>
+
+El equipo ganador fue [[Club Deportivo Huachipato|Huachipato]], que se consagró como campeón por vez primera del torneo, tras igualar 1-1 de manera agónica en el tiempo agregado, y luego derrotar por lanzamientos penales a [[Club de Deportes Limache|Deportes Limache]]. El cuadro acerero obtuvo el cupo de '''Chile 4''' en la '''[[Copa Libertadores 2026|Conmebol Libertadores 2026]]'''; además, ambos finalistas disputaran la '''[[Supercopa de Chile 2026|Supercopa 2026]]''' ante el campeón [[Coquimbo Unido]] y el subcampeón, [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]], ambos de la [[Liga de Primera 2025|Primera División 2025]].
+
+== Participantes ==
+{| style="background:#f9f9f9; margin:auto; border-collapse:collapse; border:1px #aaa solid; white-space:nowrap; font-size:90%; width:600px;"
+|- style="background:#336699; color:#FFFFFF; text-align:center;
+!Equipo
+!Categoría
+!Última participación
+!Mejor registro
+|- style="background:#def;"
+| [[Archivo:600px solid HEX-FF0000.svg|15px]] [[Club de Deportes Limache|Deportes Limache]]
+| [[Liga de Primera]]
+| {{center|[[Copa Chile 2024|2024]]}}
+| [[Copa Chile|2022: {{ord|16.|vos}} de Final]]
+|- style="background:#eef;"
+| [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|15px]] [[Club Deportivo Huachipato|Huachipato]]
+| [[Liga de Primera]]
+| {{center|[[Copa Chile 2024|2024]]}}
+| [[Copa Chile 2013-14|2014: Finalista]]
+|}
+
+== Partido ==
+=== Deportes Limache vs. Huachipato ===
+
+{{Partido
+|fecha         = {{fecha|10|12|2025}}, 20:00
+|local         =  Huachipato [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px]]
+|resultado     = 1:1 {{sin negrita|(0:0)}}
+|visita        =  [[Archivo:600px solid HEX-FF0000.svg|18px]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal    = [[Carlo Villanueva Fuentes|Villanueva]] {{goal|90+6}}
+|golesvisita   = {{goal|53}} [[Facundo Pons|Pons]] 
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|resultado penalti = 4:3
+|penaltis1     = [[Maximiliano Gutiérrez|M. Gutiérrez]] {{pengol}}<br>[[Carlo Villanueva Fuentes|Villanueva]]{{pengol}} <br> [[Lionel Altamirano|Altamirano]]{{pengol}} <br> [[Cris Martínez|Martínez]]{{penfallo}} <br> [[Claudio Sepúlveda|Sepúlveda]] {{pengol}}
+|penaltis2     = {{penfallo}} [[Agustín Arce|Arce]] <br>{{pengol}} [[Luis Guerra|Guerra]] <br>{{pengol}} [[Alfonso Parot|Parot]] <br>{{pengol}} [[Guillermo Pacheco|Pacheco]]<br>{{penfallo}} [[Facundo Pons|Pons]] 
+|asistencia    = 9.000
+|refe          = [[Piero Maza]]
+|reporte       = https://www.campeonatochileno.cl/match/huachipato-deportes-limache-2025-12-10/
+}}
+
+==== Detalles ====
+
+{{Ficha partido de fútbol
+| NOMBRE LOCAL = [[Club Deportivo Huachipato|Huachipato]]
+| NOMBRE VISITA = [[Club de Deportes Limache|Deportes Limache]]
+| RESULTADO LOCAL = 1 (4)
+| RESULTADO VISITA  = 1 (3)
+| BANDERA LOCAL     = 600px_Nero_e_Azzurro_(Strisce)2.png
+| BANDERA VISITA      = 600px solid HEX-FF0000.svg
+| JORNADA = Final de la [[Copa Chile 2025|Copa Chile Coca-Cola Sin Azúcar 2025]]
+| LUGAR = [[Estadio El Teniente|El Teniente]], [[Rancagua]]
+| FECHA = Miércoles 10 de diciembre de 2025 - 20:00
+| ASISTENTES = 9.000
+| ARBITRO CENTRAL = {{Bandera|CHI}} [[Piero Maza]]
+| ARBITRO ASISTENTE 1 = {{Bandera|CHI}} Miguel Rocha
+| ARBITRO ASISTENTE 2 = {{Bandera|CHI}} Alejandro Molina
+| CUARTO ARBITRO = {{Bandera|CHI}} Felipe González
+| QUINTO ARBITRO = 
+| ARBITRO VAR = {{bandera|CHI}} Juan Lara
+| ARBITRO VARASISTENTE 1 = {{bandera|CHI}} Carlos Venegas
+
+| REPORTE = 
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM LOCAL 1 = 25
+| POS LOCAL 1 = {{POR}}
+| JUGADOR LOCAL 1 = {{Bandera|URU}} [[Rodrigo Odriozola]] {{jugador del partido}}
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = 36
+| POS LOCAL 2 = {{DEF}}
+| JUGADOR LOCAL 2 = {{Bandera|CHI}} [[Maicol León]]
+| MIN CAMBIO LOCAL 2 = 73
+
+| NUM LOCAL 3 = 2
+| POS LOCAL 3 = {{DEF}}
+| JUGADOR LOCAL 3 = {{Bandera|ARG}} [[Renzo Malanca]]
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 22
+| POS LOCAL 4 = {{DEF}}
+| JUGADOR LOCAL 4 = {{Bandera|CHI}} [[Rafael Caroca]]
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = 16
+| POS LOCAL 5 = {{DEF}}
+| JUGADOR LOCAL 5 = {{Bandera|CHI}} [[Leandro Díaz Parra|Leandro Díaz]]
+| MIN CAMBIO LOCAL 5 = 73
+
+| NUM LOCAL 6 = 8
+| POS LOCAL 6 = {{MED}}
+| JUGADOR LOCAL 6 = {{Bandera|URU}} [[Santiago Silva Silva|Santiago Silva]]
+| MIN CAMBIO LOCAL 6 = 58
+
+| NUM LOCAL 7 = 44
+| POS LOCAL 7 = {{MED}}
+| JUGADOR LOCAL 7 = {{Bandera|CHI}} [[Nicolás Vargas]]
+| MIN CAMBIO LOCAL 7 = 58
+
+| NUM LOCAL 8 = 20
+| POS LOCAL 8 = {{MED}}
+| JUGADOR LOCAL 8 = {{Bandera|CHI}} [[Jimmy Martínez]]
+| MIN CAMBIO LOCAL 8 = 63
+
+| NUM LOCAL 9 = 28
+| POS LOCAL 9 = {{DEL}}
+| JUGADOR LOCAL 9 = {{Bandera|CHI}} [[Maximiliano Gutiérrez]] 
+| MIN CAMBIO LOCAL 9 =
+
+| NUM LOCAL 10 = 9
+| POS LOCAL 10 = {{DEL}}
+| JUGADOR LOCAL 10 = {{Bandera|ARG}} [[Lionel Altamirano]]
+| MIN CAMBIO LOCAL 10 =
+
+| NUM LOCAL 11 = 23
+| POS LOCAL 11 = {{DEL}}
+| JUGADOR LOCAL 11 = {{Bandera|CHI}} [[Cris Martínez]] {{cap}}
+| MIN CAMBIO LOCAL 11 =
+
+| D.T. LOCAL = {{Bandera|CHI}} [[Jaime García Arévalo|Jaime García]]
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 3-4-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM VISITA 1 = 1
+| POS VISITA 1 = {{POR}}
+| JUGADOR VISITA 1 = {{Bandera|CHI}} [[Matías Bórquez]]
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 32
+| POS VISITA 2 = {{DEF}}
+| JUGADOR VISITA 2 = {{Bandera|CHI}} [[Alfonso Parot]]
+| MIN CAMBIO VISITA 2 = 
+
+| NUM VISITA 3 = 3
+| POS VISITA 3 = {{DEF}}
+| JUGADOR VISITA 3 = {{Bandera|ARG}} [[Gonzalo Paz]]
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = 2
+| POS VISITA 4 = {{DEF}}
+| JUGADOR VISITA 4 = {{Bandera|ARG}} [[Augusto Aguirre]]
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = 11
+| POS VISITA 5 = {{MED}}
+| JUGADOR VISITA 5 = {{Bandera|CHI}} [[Felipe Fritz]]
+| MIN CAMBIO VISITA 5 = 64
+
+| NUM VISITA 6 = 34
+| POS VISITA 6 = {{MED}}
+| JUGADOR VISITA 6 = {{Bandera|CHI}} [[César Pinares]] {{cap}}
+| MIN CAMBIO VISITA 6 = 86
+
+| NUM VISITA 7 = 13
+| POS VISITA 7 = {{MED}}
+| JUGADOR VISITA 7 = {{Bandera|ARG}} [[Abel Francisco Romero|Francisco Romero]]
+| MIN CAMBIO VISITA 7 = 78
+
+| NUM VISITA 8 = 31
+| POS VISITA 8 = {{MED}}
+| JUGADOR VISITA 8 = {{Bandera|CHI}} [[Bastián Silva]]
+| MIN CAMBIO VISITA 8 = 86
+
+| NUM VISITA 9 = 19
+| POS VISITA 9 = {{DEL}}
+| JUGADOR VISITA 9 = {{Bandera|CHI}} [[Daniel Castro Santibáñez|Daniel Castro]]
+| MIN CAMBIO VISITA 9 = 86
+
+| NUM VISITA 10 = 29
+| POS VISITA 10 = {{DEL}}
+| JUGADOR VISITA 10 = {{Bandera|ARG}} [[Facundo Pons]]
+| MIN CAMBIO VISITA 10 = 
+
+| NUM VISITA 11 = 12
+| POS VISITA 11 = {{DEL}}
+| JUGADOR VISITA 11 = {{Bandera|VEN}} [[Luis Guerra]]
+| MIN CAMBIO VISITA 11 = 
+| D.T. VISITA = {{Bandera|CHI}} [[Víctor Rivero]]
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = 6
+| POS SUPL LOCAL 1 = {{mdc}}
+| SUPLENTE LOCAL 1 = {{Bandera|CHI}} [[Claudio Sepúlveda]]
+| MIN CAMBIO SUPL LOCAL 1= 58
+
+
+| NUM SUPL LOCAL 2 = 14
+| POS SUPL LOCAL 2 = {{mdc}}
+| SUPLENTE LOCAL 2 = {{Bandera|CHI}} [[Carlo Villanueva Fuentes|Carlo Villanueva]]
+| MIN CAMBIO SUPL LOCAL 2= 58
+
+
+| NUM SUPL LOCAL 3 = 29
+| POS SUPL LOCAL 3 = {{del}}
+| SUPLENTE LOCAL 3 = {{Bandera|CHI}} [[Claudio Torres]]
+| MIN CAMBIO SUPL LOCAL 3= 63
+
+
+| NUM SUPL LOCAL 4 = 7
+| POS SUPL LOCAL 4 = {{del}}
+| SUPLENTE LOCAL 4 = {{Bandera|CHI}} [[Mario Briceño]]
+| MIN CAMBIO SUPL LOCAL 4= 73
+
+| NUM SUPL LOCAL 5 = 4
+| POS SUPL LOCAL 5 = {{def}}
+| SUPLENTE LOCAL 5 = {{Bandera|CHI}} [[Benjamín Gazzolo]]
+| MIN CAMBIO SUPL LOCAL 5= 73
+
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = 20
+| POS SUPL VISITA 1 = {{mdc}}
+| SUPLENTE VISITA 1 = {{Bandera|CHI}} [[Agustín Arce]]
+| MIN CAMBIO SUPL VISITA 1= 64
+
+
+| NUM SUPL VISITA 2 = 32
+| POS SUPL VISITA 2 = {{mdc}}
+| SUPLENTE VISITA 2 = {{Bandera|CHI}} [[Dylan Portilla]]
+| MIN CAMBIO SUPL VISITA 2= 78
+
+
+| NUM SUPL VISITA 3 = 22
+| POS SUPL VISITA 3 = {{del}}
+| SUPLENTE VISITA 3 = {{Bandera|CHI}} [[Luis Hernández Maluenda]]
+| MIN CAMBIO SUPL VISITA 3= 86
+
+
+| NUM SUPL VISITA 4 = 6
+| POS SUPL VISITA 4 = {{def}}
+| SUPLENTE VISITA 4 = {{Bandera|CHI}} [[Yonathan Andía]]
+| MIN CAMBIO SUPL VISITA 4= 86
+
+| NUM SUPL VISITA 5 = 23
+| POS SUPL VISITA 5 = {{def}}
+| SUPLENTE VISITA 5 = {{Bandera|CHI}} [[Guillermo Pacheco]]
+| MIN CAMBIO SUPL VISITA 5= 86
+
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|90+6}}
+| GOLES LOCAL = {{bandera|CHI}} [[Carlo Villanueva Fuentes|Carlo Villanueva]]
+| RESULTADO GOLES LOCAL = 1:1
+| MIN TARJETAS AMARILLAS LOCAL = {{yel|31}}<br>{{yel|40}}<br>{{yel|68}}<br>
+| TARJETAS AMARILLAS LOCAL = {{Bandera|CHI}} [[Cris Martínez]]<br>{{Bandera|CHI}} [[Nicolás Vargas]]<br>{{Bandera|ARG}} [[Renzo Malanca]]<br>
+| MIN TARJETAS ROJAS LOCAL = 
+| TARJETAS ROJAS LOCAL =
+| PENALES LOCAL = {{pengol}} <br> {{pengol}} <br> {{pengol}} <br> {{penfallo}} <br> {{pengol}}
+| RESULTADO PENALES LOCAL = 1:0 <br> 2:1 <br> 3:2 <br> 3:3 <br> 4:3 <br>
+| TIRADORES LOCAL = [[Maximiliano Gutiérrez]] <br> [[Carlo Villanueva Fuentes|Carlo Villanueva]] <br> [[Lionel Altamirano]] <br> [[Cris Martínez]] <br> [[Claudio Sepúlveda]]
+
+| MIN GOLES VISITA = {{gol|53}}
+| GOLES VISITA = {{bandera|ARG}} [[Facundo Pons]]
+| RESULTADO GOLES VISITA = 1:1
+| MIN TARJETAS AMARILLAS VISITA = {{yel|78}}<br>{{yel|90+3}}
+| TARJETAS AMARILLAS VISITA = {{Bandera|CHI}} [[Matías Bórquez]]<br>{{Bandera|ARG}} [[Augusto Aguirre]]<br>
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+| PENALES VISITA = {{penfallo}} <br> {{pengol}} <br> {{pengol}} <br> {{pengol}} <br> {{penfallo}}
+| RESULTADO PENALES VISITA       = 1:0 <br> 2:1 <br> 3:2 <br> 3:3 <br> 4:3 
+| TIRADORES VISITA               = [[Agustín Arce]] <br> [[Luis Guerra]] <br> [[Alfonso Parot]] <br> [[Guillermo Pacheco]] <br> [[Facundo Pons]]
+<!-- Uniforme Equipo Local -->
+| LOCAL patrón_izq     = 
+| LOCAL patrón_cuerpo  = 
+| LOCAL patrón_der     = 
+| LOCAL patrón_pan     = 
+| LOCAL patrón_med     = 
+| LOCAL izquierdo      = 
+| LOCAL cuerpo         = 
+| LOCAL derecho        = 
+| LOCAL shorts         = 
+| LOCAL medias         = 
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq    = 
+| VISITA patrón_cuerpo = 
+| VISITA patrón_der    = 
+| VISITA patrón_pan    = 
+| VISITA patrón_med    = 
+| VISITA izquierdo     = 
+| VISITA cuerpo        = 
+| VISITA derecho       = 
+| VISITA shorts        = 
+| VISITA medias        = 
+<!-- Formación -->
+| GRAFICO FORMACION       = Soccer Field Transparant.svg
+<!-- Estadísticas -->
+| POSESION LOCAL          = 
+| POSESION VISITA         = 
+| TIROS LOCAL               = 
+| TIROS VISITA                =
+| TIROS AL ARCO LOCAL     = 
+| TIROS AL ARCO VISITA      = 
+| FALTAS LOCAL            = 
+| FALTAS VISITA             = 
+| ESQUINA LOCAL         = 
+| ESQUINA VISITA          = 
+| LIBRES LOCAL            = 
+| LIBRES VISITA             = 
+| PENAL LOCAL             = 
+| PENAL VISITA              = 
+| FUERAS LOCAL          = 
+| FUERAS VISITA           = 
+}}
+
+== Campeón ==
+
+{| style="margin: auto; font-size: 90%; text-align: left;" width=100%
+|-
+|align=center|[[Archivo:Copa Chile.png|220x220px|Copa Chile]]
+|-
+|align=center|[[Archivo:LogoHFC.png|50px]]
+|-
+|align=center|'''[[Club Deportivo Huachipato|Huachipato]]'''<br />'''1.º título'''
+|}
+
+
+== Véase también ==
+
+* [[Anexo:Temporada 2025 del fútbol chileno|Temporada 2025 - Chile]]
+* [[Liga de Primera 2025]]
+* [[Liga de Ascenso de Chile 2025|Liga de Ascenso 2025]]
+* [[Supercopa de Chile 2025|Supercopa 2025]]
+* [[Anexo:Octavos de final de la Copa Chile 2025|Octavos de final de la Copa Chile 2025]]
+* [[Anexo:Cuartos de final de la Copa Chile 2025|Cuartos de final de la Copa Chile 2025]]
+* [[Anexo:Semifinales de la Copa Chile 2025|Semifinales de la Copa Chile 2025]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-sin-azucar/ Sitio oficial de la Copa Chile en anfp.cl].
+
+{{Control de autoridades}}
+[[Categoría:Finales de la Copa Chile|2025]]
+[[Categoría:Copa Chile 2025]]
+[[Categoría:Detalle de resultados de la Copa Chile]]
+[[Categoría:Deporte en Rancagua]]

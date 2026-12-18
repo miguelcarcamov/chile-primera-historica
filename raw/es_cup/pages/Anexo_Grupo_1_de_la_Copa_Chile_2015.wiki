@@ -1,0 +1,231 @@
+El '''Grupo 1 de la [[Copa Chile 2015]]''' estuvo integrado por [[Club de Deportes Cobreloa|Cobreloa]], [[Club de Deportes Antofagasta|Deportes Antofagasta]], [[Club de Deportes Iquique|Deportes Iquique]] y [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]. Deportes Iquique y Cobreloa lograron clasificarse a los octavos de final.
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:COBRELOALOGO2.png|60px]]
+!width=25%|[[Archivo:600px bisection vertical White HEX-0033CC.svg|60px]]
+!width=25%|[[File:Celeste con franja Negra.png|60px]]
+!width=25%|[[File:600px Blu e Azzurro.svg|60px]]
+|-
+![[Club de Deportes Cobreloa|Cobreloa]]
+![[Club de Deportes Antofagasta|Deportes Antofagasta]]
+![[Club de Deportes Iquique|Deportes Iquique]]
+![[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Clasificación ==
+{| style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" cellpadding="3" cellspacing="0" width="55%"
+|- style="color:white;" bgcolor="#006699"
+! width="34%" | Equipo
+! width="5%" | Pts
+! width="5%" | PJ
+! width="5%" | PG
+! width="5%" | PE
+! width="5%" | PP
+! width="5%" | GF
+! width="5%" | GC
+! width="5%" | Dif
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:Celeste con franja Negra.png|20px]] '''[[Club de Deportes Iquique|Deportes Iquique]]'''
+|'''10'''||5||3||1||1||7||4||+3
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[Archivo:COBRELOALOGO2.png|20px]] '''[[Club de Deportes Cobreloa|Cobreloa]]'''
+|'''9'''||6||3||0||3||6||5||+1
+|- align="center"
+| style="text-align:left;" | [[File:600px Azzurro e Blu.png|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|'''9'''||6||3||0||3||5||5||0
+|- align="center"
+| style="text-align:left;" | [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|'''7'''||6||2||1||3||6||8||-2
+|}
+
+== Partidos ==
+
+=== Fecha 1 ===
+{{partidos
+|local       = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 8 de julio de 2015, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad      = [[Calama]]
+|asistencia  = 2.168
+|refe        = [[Roberto Tobar]]
+|goleslocal  = [[Sebastían Romero Fernández|Romero]] {{gol|39}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24171/cuatro-encuentros-le-dieron-el-vamos-a-la-copa-chile-mts-2015
+}}
+<hr>
+{{partidos
+|local       = [[File:Celeste con franja Negra.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = 3:3''' (1:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 8 de julio de 2015, 21:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|asistencia  = 1.165
+|refe        = [[Piero Maza]]
+|goleslocal  = [[Manuel Villalobos|Villalobos]] {{gol|29}}, {{gol|58}} <br> [[Mathías Riquero|Riquero]] {{gol|51}}
+|golesvisita = [[Renato Ramos|Ramos]] {{gol|69}}, {{gol|90+2|pen.}} <br> [[Marcos Aguirre|Aguirre]] {{gol|75}}
+|reporte     = http://anfp.cl/noticia/24176/deportes-iberia-suma-de-a-tres-y-reparten-puntos-en-san-felipe-e-iquique
+}}
+
+=== Fecha 2 ===
+{{partidos
+|local       = [[File:Celeste con franja Negra.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = 0:1''' (0:0) 
+|visita      = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 12 de julio de 2015, 16:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|asistencia  = 1.863
+|refe        = Felipe González
+|goleslocal  = 
+|golesvisita = [[Augusto Barrios|Barrios]] {{gol|59}}
+|reporte     = http://anfp.cl/noticia/24191/muchos-clasicos-regionales-destacaron-en-la-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 12 de julio de 2015, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|asistencia  = 1.200
+|refe        = César Deischler
+|goleslocal  = [[Gonzalo Villagra|Villagra]] {{gol|45+2}} <br> [[Marcos Bolados|Bolados]] {{gol|70}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24191/muchos-clasicos-regionales-destacaron-en-la-jornada-copera
+}}
+
+=== Fecha 3 ===
+{{partidos
+|local       = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = 0:1''' (0:1)
+|visita      = [[File:Celeste con franja Negra.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 15 de julio de 2015, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad      = [[Calama]]
+|asistencia  = 1.981
+|refe        = René de la Rosa
+|goleslocal  = 
+|golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|25}}
+|reporte     = http://anfp.cl/noticia/24212/con-cuatro-encuentros-continuo-la-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 15 de julio de 2015, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|asistencia  = 1.500
+|refe        = Francisco Gilabert
+|goleslocal  = 
+|golesvisita = [[Branco Ampuero|Ampuero]] {{gol|66}}
+|reporte     = http://anfp.cl/noticia/24216/deportes-antofagasta-y-huachipato-quedan-a-la-cabeza-de-sus-grupos
+}}
+
+=== Fecha 4 ===
+{{partidos
+|local       = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = 0:3''' (0:1)
+|visita      = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 18 de julio de 2015, 22:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|asistencia  = 600
+|refe        = Claudio Aranda
+|goleslocal  = 
+|golesvisita = [[Carlos Santibáñez|Santibáñez]] {{gol|6}} <br> [[José Barrera|Barrera]] {{gol|90+2}} <br> [[Manuel Simpertegui|Simpertegui]] {{gol|90+7}}
+|reporte     = http://anfp.cl/noticia/24225/cobreloa-y-deportes-temuco-ganan-de-visita-y-siguen-en-carrera
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[File:Celeste con franja Negra.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 19 de julio de 2015, 16:00
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|asistencia  = 1.200
+|refe        = [[Piero Maza]]
+|goleslocal  = 
+|golesvisita = [[Manuel Villalobos|Villalobos]] {{gol|65|pen.}}
+|reporte     = http://anfp.cl/noticia/24229/san-luis-y-deportes-iquique-celebraron-triunfos-en-la-jornada-dominical
+}}
+
+=== Fecha 5 ===
+{{partidos
+|local       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|resultado   = 0:2''' (0:0)
+|visita      = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|fecha       = 29 de julio de 2015, 17:45
+|estadio     = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad      = [[Antofagasta]]
+|asistencia  = 400
+|refe        = Angelo Hermosilla
+|goleslocal  = 
+|golesvisita = [[Nicolás Orellana|Orellana]] {{gol|50}} <br> Gularte {{gol|89}}
+|reporte     = http://anfp.cl/noticia/24306/con-cuatro-encuentros-siguen-las-emociones-en-la-quinta-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[File:Celeste con franja Negra.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|fecha       = 29 de julio de 2015, 21:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|asistencia  = 1.165
+|refe        = Carlos Rumiano
+|goleslocal  = [[Mathías Riquero|Riquero]] {{gol|41}}<br>[[Rafael Caroca|Caroca]] {{gol|79}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24307/con-dos-triunfos-y-un-empate-se-baja-el-telon-de-la-jornada-copera-de-dia-miercoles
+}}
+
+=== Fecha 6 ===
+{{partidos
+|local       = [[archivo:COBRELOALOGO2.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px bisection vertical White HEX-0033CC.svg|20px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|fecha       = 2 de agosto de 2015, 16:00
+|estadio     = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad      = [[Calama]]
+|asistencia  = 2.923
+|refe        = Felipe González
+|goleslocal  = [[Nahuel Pansardi|Pansardi]] {{gol|11}}<br>[[Carlos Gómez|Gómez]] {{gol|90+4}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24325/varios-clasicos-se-tomaron-la-jornada-dominical
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu e Azzurro.svg|20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|resultado   = 2:0''' (2:0)
+|visita      = [[File:Celeste con franja Negra.png|20px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|fecha       = 2 de agosto de 2015, 16:00
+|estadio     = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad      = [[Arica]]
+|asistencia  = 2.000
+|refe        = [[Jorge Osorio]]
+|goleslocal  = [[Augusto Barrios|Barrios]] {{gol|7}}<br>[[Pablo Corral|Corral]] {{gol|38|pen.}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24325/varios-clasicos-se-tomaron-la-jornada-dominical
+}}
+
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2015|1]]

@@ -1,0 +1,233 @@
+El '''Grupo 2 de la [[Copa Chile 2015]]''' estuvo integrado por [[Club de Deportes Cobresal|Cobresal]], [[Coquimbo Unido]], [[Club de Deportes Copiapó|Deportes Copiapó]] y [[Club de Deportes La Serena|Deportes La Serena]]. Coquimbo Unido y Deportes Copiapó lograron clasificarse a octavos de final.
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[File:Bianco e Arancione con striscia Verde.png|60px]]
+!width=25%|[[File:Giallo e Nero.png|60px]]
+!width=25%|[[File:Blanco con franja vertical roja.png|60px]]
+!width=25%|[[File:Flag red HEX-CE2931.svg|60px]]
+|-
+![[Club de Deportes Cobresal|Cobresal]]
+![[Coquimbo Unido]]
+![[Club de Deportes Copiapó|Deportes Copiapó]]
+![[Club de Deportes La Serena|Deportes La Serena]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Clasificación ==
+{| style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" cellpadding="3" cellspacing="0" width="55%"
+|- style="color:white;" bgcolor="#006699"
+! width="34%" | Equipo
+! width="5%" | Pts
+! width="5%" | PJ
+! width="5%" | PG
+! width="5%" | PE
+! width="5%" | PP
+! width="5%" | GF
+! width="5%" | GC
+! width="5%" | Dif
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:Giallo e Nero.png|20px]] [[Coquimbo Unido]]
+|'''14'''||6||4||2||0||10||6||+4
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:Blanco con franja vertical roja.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|'''10'''||6||3||1||2||9||6||+3
+|- align="center"
+| style="text-align:left;" | [[File:Bianco e Arancione con striscia Verde.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|'''5'''||6||1||2||3||9||14||-5
+|- align="center"
+| style="text-align:left;" | [[File:Flag red HEX-CE2931.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|'''4'''||6||1||1||4||6||8||-2
+|}
+
+== Partidos ==
+
+=== Fecha 1 ===
+{{partidos
+|local       = [[File:Bianco e Arancione con striscia Verde.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = 3:2''' (2:2)
+|visita      = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 8 de julio de 2015, 15:30
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|asistencia  = 150
+|refe        = Héctor Jona
+|goleslocal  = [[Carlos Oyaneder|Oyaneder]] {{gol|5}} <br> [[Ever Cantero|Cantero]] {{gol|45+2}} <br> Villagra {{gol|87}}
+|golesvisita = [[Anibal Domeneghini|Domeneghini]] {{gol|17}} <br> [[Mauricio Salazar|Salazar]] {{gol|42}}
+|reporte     = http://anfp.cl/noticia/24171/cuatro-encuentros-le-dieron-el-vamos-a-la-copa-chile-mts-2015
+}}
+<hr>
+{{partidos
+|local       = [[File:Giallo e Nero.png|20px]] [[Coquimbo Unido]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[File:Blanco con franja vertical roja.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|fecha       = 8 de julio de 2015, 16:00
+|estadio     = [[Estadio La Pampilla|La Pampilla]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 1.066
+|refe        = René de la Rosa
+|goleslocal  = [[Mario Salgado|Salgado]] {{gol|57|pen.}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24171/cuatro-encuentros-le-dieron-el-vamos-a-la-copa-chile-mts-2015
+}}
+
+=== Fecha 2 ===
+{{partidos
+|local       = [[File:Blanco con franja vertical roja.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|resultado   = 4:1''' (3:1)
+|visita      = [[File:Bianco e Arancione con striscia Verde.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 11 de julio de 2015, 16:00
+|estadio     = [[Estadio La Caldera|La Caldera]]
+|ciudad      = [[Caldera (Chile)|Caldera]]
+|asistencia  = 497
+|refe        = Omar Oporto
+|goleslocal  = Piñones {{gol|3}}, {{gol|20}}, {{gol|26}} <br> [[Muriel Orlando|Orlando]] {{gol|49}}
+|golesvisita = [[Carlos Oyaneder|Oyaneder]] {{gol|32}}
+|reporte     = http://anfp.cl/noticia/24185/los-locales-mandaron-en-el-inicio-de-una-nueva-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|resultado   = 1:2''' (0:0)
+|visita      = [[File:Giallo e Nero.png|20px]] [[Coquimbo Unido]]
+|fecha       = 12 de julio de 2015, 12:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena (Chile)|La Serena]]
+|asistencia  = 4.275
+|refe        = [[Roberto Tobar]]
+|goleslocal  = Marín {{gol|84}}
+|golesvisita = [[Mario Salgado|Salgado]] {{gol|60|pen.}}, {{gol|71|pen.}}
+|reporte     = http://anfp.cl/noticia/24190/pese-a-la-lluvia-mas-clasicos-se-tomaron-la-jornada-dominical
+}}
+
+=== Fecha 3 ===
+{{partidos
+|local       = [[File:Blanco con franja vertical roja.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 15 de julio de 2015, 16:00
+|estadio     = [[Estadio La Caldera|La Caldera]]
+|ciudad      = [[Caldera (Chile)|Caldera]]
+|asistencia  = 400
+|refe        = Patricio Blanca
+|goleslocal  = [[Muriel Orlando|Orlando]] {{gol|56}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24212/con-cuatro-encuentros-continuo-la-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[File:Bianco e Arancione con striscia Verde.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[File:Giallo e Nero.png|20px]] [[Coquimbo Unido]]
+|fecha       = 16 de julio de 2015, 15:30
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|asistencia  = 150
+|refe        = Nicolás Muñoz
+|goleslocal  = [[Carlos Oyaneder|Oyaneder]] {{gol|23}} <br> [[Ever Cantero|Cantero]] {{gol|48}}
+|golesvisita = [[Michael López|López]] {{gol|22}} <br> Cortés {{gol|46}}
+|reporte     = http://anfp.cl/noticia/24217/siguen-las-emociones-y-sorpresas-en-la-tercera-jornada-copera
+}}
+
+=== Fecha 4 ===
+{{partidos
+|local       = [[File:Bianco e Arancione con striscia Verde.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = 2:2''' (1:1)
+|visita      = [[File:Blanco con franja vertical roja.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|fecha       = 19 de julio de 2015, 15:30
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|asistencia  = 350
+|refe        = Nicolás Gamboa
+|goleslocal  = Villagra {{gol|39}} <br> [[Alexis Salazar|Salazar]] {{gol|53}}
+|golesvisita = [[Luis Bevacqua|Bevacqua]] {{gol|2}} <br> [[Muriel Orlando|Orlando]] {{gol|83}}
+|reporte     = http://anfp.cl/noticia/24229/san-luis-y-deportes-iquique-celebraron-triunfos-en-la-jornada-dominical
+}}
+<hr>
+{{partidos
+|local       = [[File:Giallo e Nero.png|20px]] [[Coquimbo Unido]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 5 de agosto de 2015, 14:00
+|estadio     = [[Estadio Bicentenario Francisco Sánchez Rumoroso|F. Sánchez Rumoroso]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 1.458
+|refe        = [[Piero Maza]]
+|goleslocal  = [[Ismael Fuentes|Fuentes]] {{gol|42}}
+|golesvisita = [[Mauricio Salazar|Salazar]] {{gol|25}}
+|reporte     = http://www.anfp.cl/noticia/24335/universidad-de-chile-vence-a-rangers-gana-y-el-casico-de-la-cuarta-region-termian-en-igualdad
+}}
+
+=== Fecha 5 ===
+{{partidos
+|local       = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[File:Blanco con franja vertical roja.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|fecha       = 29 de julio de 2015, 16:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena (Chile)|La Serena]]
+|asistencia  = 518
+|refe        = Héctor Jona
+|goleslocal  = 
+|golesvisita = [[Luis Bevacqua|Bevacqua]] {{gol|60|pen.}}
+|reporte     = http://anfp.cl/noticia/24306/con-cuatro-encuentros-siguen-las-emociones-en-la-quinta-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[File:Giallo e Nero.png|20px]] [[Coquimbo Unido]]
+|resultado   = 2:1''' (1:0)
+|visita      = [[File:Bianco e Arancione con striscia Verde.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 30 de julio de 2015, 16:00
+|estadio     = [[Estadio La Pampilla|La Pampilla]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 1.240
+|refe        = Cristián Pavez
+|goleslocal  = [[Ángel Rojas Ortega|Rojas]] {{gol|5|pen.}} <br> [[Guillermo Suárez (futbolista)|Suárez]] {{gol|50}}
+|golesvisita = [[Johan Fuentes|Fuentes]] {{gol|62}}
+|reporte     = http://anfp.cl/noticia/24312/union-espanola-y-coquimbo-unido-timbran-su-paso-a-octavos-de-final
+}}
+
+=== Fecha 6 ===
+{{partidos
+|local       = [[File:Blanco con franja vertical roja.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|resultado   = 1:2''' (1:0)
+|visita      = [[File:Giallo e Nero.png|20px]] [[Coquimbo Unido]]
+|fecha       = 2 de agosto de 2015, 12:00
+|estadio     = [[Estadio La Caldera|La Caldera]]
+|ciudad      = [[Caldera (Chile)|Caldera]]
+|asistencia  = 334
+|refe        = Omar Oporto
+|goleslocal  = Mansilla {{gol|37}}
+|golesvisita = [[Lucas Farías|Farías]] {{gol|53}}<br>[[Emilio Hernández|Hernández]] {{gol|83}}
+|reporte     = http://anfp.cl/noticia/24322/con-tres-triunfos-se-dio-el-vamos-a-la-jornada-dominical
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|resultado   = 2:0''' (0:0)
+|visita      = [[File:Bianco e Arancione con striscia Verde.png|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 2 de agosto de 2015, 12:00
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena (Chile)|La Serena]]
+|asistencia  = 657
+|refe        = René De la Rosa
+|goleslocal  = [[Mauricio Salazar|Salazar]] {{gol|75}}<br>[[Lucas Campana|Campana]] {{gol|80}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24322/con-tres-triunfos-se-dio-el-vamos-a-la-jornada-dominical
+}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2015|2]]

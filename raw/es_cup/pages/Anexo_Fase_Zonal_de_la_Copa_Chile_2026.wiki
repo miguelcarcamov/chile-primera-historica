@@ -1,0 +1,1481 @@
+{{AP|Copa Chile 2026}}
+La Fase Zonal fue la primera instancia de disputa de la Copa Chile 2026, en la cual los 32 equipos participantes se dividieron en 8 grupos de 4 equipos.<ref>{{cita web|url=https://www.emol.com/noticias/Deportes/2026/01/29/1190000/copa-chile-formato-grupos.html|título=Este viernes arranca la Copa Chile: El formato, los grupos, los partidos de la primera fecha y la gran novedad con el Chile 4|obra=emol|fechaacceso=1 de febrero de 2026}}</ref><ref>{{cita web|url=https://www.latercera.com/el-deportivo/noticia/conoce-los-grupos-de-la-copa-chile-2026-colo-colo-la-u-y-la-uc-ya-tienen-definidos-sus-rivales-en-el-torneo/|título=Conoce los grupos de la Copa Chile 2026: Colo Colo, la U y la UC tienen definidos sus rivales en el tradicional torneo|obra=emol|fechaacceso=1 de febrero de 2026}}</ref>
+
+== Grupo A ==
+{{#section-h:Copa Chile 2026|Grupo A}}
+===Partidos===
+{{Partido
+|fecha        = {{fecha|31|1|2026}}, 20:30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro e Nero2.svg|18px]]
+|resultado    = 4:0''' (1:0)
+|visita       = [[Archivo:600px Blu e Azzurro.png|20x20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|goleslocal   = [[Franco Ledesma|Ledesma]] {{gol|30}}<br>[[Bayron Barrera|Barrera]] {{gol|61}}<br>[[Edson Puch|Puch]] {{gol|69}}<br>[[Álvaro Ramos (futbolista)|Ramos]] {{gol|82|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 5.204
+|refe         = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-san-marcos-de-arica-2026-01-31/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|6|2026}}, 15:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Juan Cornejo|Cornejo]] {{gol|74}}
+|golesvisita  = {{gol|35}} [[Flavio Moya|Moya]]
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 3.704
+|refe         = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-deportes-limache-2026-06-23/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|7|2|2026}}, 20:30
+|local        = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px Blu e Azzurro.png|20x20px]]
+|resultado    = 0:0
+|visita       = [[Archivo:Azzurro e Nero2.svg|18px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad       = [[Arica]]
+|asistencia   = 2.702
+|refe         = Reinerio Alvarado
+|reporte      = https://www.campeonatochileno.cl/match/san-marcos-de-arica-deportes-iquique-2026-02-07/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|7|2026}}, 18:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Manuel Fernández (futbolista uruguayo)|Fernández]] {{gol|90+1|a.g.}}
+|golesvisita  = {{gol|45}} [[Guido Vadalá|Vadalá]]
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 962
+|refe         = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-coquimbo-unido-2026-07-01/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|6|2026}}, 20:00
+|local        = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px Blu e Azzurro.png|20x20px]]
+|resultado    = 1:3''' (1:1)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Agustín Maidana|Maidana]] {{gol|18}}
+|golesvisita  = {{gol|6}} [[Joaquín Montecinos|Montecinos]]<br>{{gol|49}} [[Vicente Álvarez Ulloa|Álvarez]]<br>{{gol|90+7}} [[Jean Meneses|Meneses]]
+|estadio      = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad       = [[Arica]]
+|asistencia   = 1.953
+|refe         = Claudio Díaz
+|reporte      = https://www.campeonatochileno.cl/match/san-marcos-de-arica-deportes-limache-2026-06-19/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|6|2026}}, 20:00
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 3:0''' (1:0)
+|visita       = [[Archivo:Azzurro e Nero2.svg|18px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Gino Alfaro|Alfaro]] {{gol|18}}<br>[[Pablo Rodríguez Salgado|Rodríguez]] {{gol|49}}<br>[[Lucas Pratto|Pratto]] {{gol|58}}
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 2.875
+|refe         = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-deportes-iquique-2026-06-20/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|6|2026}}, 17:00
+|local        = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:600px Blu e Azzurro.png|20x20px]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = 
+|golesvisita  = {{gol|69}} [[Luis Riveros Valenzuela|Riveros]]
+|estadio      = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad       = [[Arica]]
+|asistencia   = 1.727
+|refe         = Cristián Droguett
+|reporte      = https://www.campeonatochileno.cl/match/san-marcos-de-arica-coquimbo-unido-2026-06-27/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|6|2026}}, 17:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 1:4''' (0:2)
+|visita       = [[Archivo:Azzurro e Nero2.svg|18px]] [[Club de Deportes Iquique|Deportes Iquique]]
+|goleslocal   = [[Augusto Aguirre|Aguirre]] {{gol|82}}
+|golesvisita  = {{gol|26}} [[Franco Ledesma|Ledesma]]<br>{{gol|40}} [[Álvaro Ramos (futbolista)|Ramos]]<br>{{gol|87}} [[Simón Contreras|Contreras]]<br>{{gol|90+3}} [[Isaac Díaz|Díaz]]
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 1.006
+|refe         = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-deportes-iquique-2026-06-27/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|7|2026}}, 18:00
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro e Nero2.svg|18px]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal   = [[Agustín Venezia|Venezia]] {{gol|76|pen.}}
+|golesvisita  = {{gol|87}} [[Luis Riveros Valenzuela|Riveros]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 4.074
+|refe         = José Cabero
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-coquimbo-unido-2026-07-04/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 20:00
+|local        = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px|border]]
+|resultado    = 4:1''' (1:1)
+|visita       = [[Archivo:600px Blu e Azzurro.png|20x20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|goleslocal   = [[Marcos Arturia|Arturia]] {{gol|32}}<br>[[Augusto Aguirre|Aguirre]] {{gol|50}}<br>[[Daniel Castro Santibáñez|Castro]] {{gol|57||81}}
+|golesvisita  = {{gol|25}} [[Matías Moya Godoy|Moya]]
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 813
+|refe         = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/deportes-limache-san-marcos-de-arica-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|8|2026}}, 20:30
+|local        = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:600px Blu e Azzurro.png|20x20px]] [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+|goleslocal   = [[Joaquín Rojas|Rojas]] {{gol|18}}
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad       = [[Coquimbo]]
+|asistencia   = 2.681
+|refe         = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/coquimbo-unido-san-marcos-de-arica-2026-08-05/
+|competición  = Fecha 6
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|8|2026}}, 20:30
+|local        = [[Club de Deportes Iquique|Deportes Iquique]] [[Archivo:Azzurro e Nero2.svg|18px]]
+|resultado    = 3:1''' (0:0)
+|visita       = [[Archivo:600px solid HEX-FF0000.svg|18px|border]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal   = [[Bayron Barrera|Barrera]] {{gol|46||80}}<br>[[Agustín Venezia|Venezia]] {{gol|62}}
+|golesvisita  = {{gol|66}} [[Marcos Arturia|Arturia]]
+|estadio      = [[Estadio Tierra de Campeones|Tierra de Campeones]]
+|ciudad       = [[Iquique]]
+|asistencia   = 4.362
+|refe         = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-iquique-deportes-limache-2026-08-05/
+|competición  = Fecha 6
+}}
+
+== Grupo B ==
+{{#section-h:Copa Chile 2026|Grupo B}}
+===Partidos===
+{{Partido
+|fecha        = {{fecha|31|1|2026}}, 20:00
+|local        = [[Club de Deportes Copiapó|Deportes Copiapó]] [[Archivo:Bisection_vertical_White_HEX-FF0000.svg|18x18px]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:Giallo e Nero.svg|18px]] [[San Luis de Quillota|San Luis]]
+|goleslocal   = [[Fabián Tabilo|Tabilo]] {{gol|54}}
+|golesvisita  = 
+|estadio      = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela]]
+|ciudad       = [[Copiapó]]
+|asistencia   = 1.686
+|refe         = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/deportes-copiap%c3%b3-san-luis-2026-01-31/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|6|2026}}, 20:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 1:3''' (0:3)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Hugo Magallanes|Magallanes]] {{gol|57}}
+|golesvisita  = {{gol|7}} [[Sebastián Arancibia|Arancibia]]<br>{{gol|26}} [[Diego Corral|Corral]]<br>{{gol|31}} [[Fernando Zampedri|Zampedri]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 5.065
+|refe         = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/everton-universidad-cat%c3%b3lica-2026-06-23/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|7|2|2026}}, 20:00
+|local        = [[San Luis de Quillota|San Luis]] [[Archivo:Giallo e Nero.svg|18px]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:Bisection_vertical_White_HEX-FF0000.svg|18x18px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|goleslocal   = [[Sebastián Parada|Parada]] {{gol|55|pen.}}
+|golesvisita  = {{gol|76}} [[Lautaro Palacios|Palacios]]
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 2.758
+|refe         = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/san-luis-deportes-copiap%c3%b3-2026-02-07/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|6|2026}}, 20:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 2:1''' (1:1)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Justo Giani|Giani]] {{gol|35||58}}
+|golesvisita  = {{gol|39}} [[Alan Medina Silva|Medina]]
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 7.596
+|refe         = Mathias Riquelme
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-everton-2026-06-30/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|6|2026}}, 15:00
+|local        = [[Club de Deportes Copiapó|Deportes Copiapó]] [[Archivo:Bisection_vertical_White_HEX-FF0000.svg|18x18px]]
+|resultado    = 0:3''' (0:1)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = 
+|golesvisita  = {{gol|21}} [[Matías Palavecino|Palavecino]]<br>{{gol|52}} [[Fernando Zampedri|Zampedri]]<br>{{gol|79}} [[Clemente Montes|Montes]]
+|estadio      = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela]]
+|ciudad       = [[Copiapó]]
+|asistencia   = 2.346
+|refe         = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/deportes-copiap%c3%b3-universidad-cat%c3%b3lica-2026-06-20/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|6|2026}}, 18:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 2:2''' (2:0)
+|visita       = [[Archivo:Giallo e Nero.svg|18px]] [[San Luis de Quillota|San Luis]]
+|goleslocal   = [[Nicolás Montiel|Montiel]] {{gol|14}}<br>[[Julián Alfaro Gaete|Alfaro]] {{gol|43}}
+|golesvisita  = {{gol|74}} [[Fabián Pastenes|Pastenes]]<br>{{gol|90+2}} [[Luis Muñoz Álvarez|Muñoz]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 2.393
+|refe         = Dione Rissios
+|reporte      = https://www.campeonatochileno.cl/match/everton-san-luis-2026-06-20/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|6|2026}}, 19:00
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]]
+|resultado    = 3:0''' (0:0)
+|visita       = [[Archivo:Bisection_vertical_White_HEX-FF0000.svg|18x18px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|goleslocal   = [[Nicolás Montiel|Montiel]] {{gol|48}}<br>[[Braian Martínez|Martínez]] {{gol|62||90+1|pen.}}
+|golesvisita  = 
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 2.019
+|refe         = Rodrigo Rivera
+|reporte      = https://www.campeonatochileno.cl/match/everton-deportes-copiap%c3%b3-2026-06-26/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|6|2026}}, 20:00
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 4:2''' (2:1)
+|visita       = [[Archivo:Giallo e Nero.svg|18px]] [[San Luis de Quillota|San Luis]]
+|goleslocal   = [[Fernando Zampedri|Zampedri]] {{gol|29}}<br>[[Diego Corral|Corral]] {{gol|33}}<br>[[Bernardo Cerezo|Cerezo]] {{gol|52}}<br>[[Branco Ampuero|Ampuero]] {{gol|82}}
+|golesvisita  = {{gol|3}} [[Luis Muñoz Álvarez|Muñoz]]<br>{{gol|90+4|a.g.}} [[Bernardo Cerezo|Cerezo]]
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 8.594
+|refe         = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-san-luis-2026-06-27/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|7|2026}}, 16:00
+|local        = [[San Luis de Quillota|San Luis]] [[Archivo:Giallo e Nero.svg|18px]]
+|resultado    = 2:2''' (1:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = [[Luis Madrigal|Madrigal]] {{gol|30||73}}
+|golesvisita  = {{gol|48||67}} [[Julián Alfaro Gaete|Alfaro]]
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 2.378
+|refe         = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/san-luis-everton-2026-07-04/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|7|2026}}, 20:30
+|local        = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:Bisection_vertical_White_HEX-FF0000.svg|18x18px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+|goleslocal   = [[Jhojan Valencia|Valencia]] {{gol|61}}<br>[[Martín Alejandro Gómez|Gómez]] {{gol|70}}
+|golesvisita  = {{gol|40}} [[Fabián Tabilo|Tabilo]]
+|estadio      = [[Claro Arena]]
+|ciudad       = [[Las Condes]]
+|asistencia   = 9.470
+|refe         = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/universidad-cat%c3%b3lica-deportes-copiap%c3%b3-2026-07-04/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|11|7|2026}}, 17:30
+|local        = [[Club de Deportes Copiapó|Deportes Copiapó]] [[Archivo:Bisection_vertical_White_HEX-FF0000.svg|18x18px]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Blu_con_striscia_Gialla.png|18x18px|border]] [[Everton de Viña del Mar|Everton]]
+|goleslocal   = 
+|golesvisita  = {{gol|64}} [[Hugo Magallanes|Magallanes]]
+|estadio      = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela]]
+|ciudad       = [[Copiapó]]
+|asistencia   = 660
+|refe         = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/deportes-copiap%c3%b3-everton-2026-07-11/
+|competición  = Fecha 6
+}}
+----
+{{Partido
+|fecha        = {{fecha|11|7|2026}}, 17:30
+|local        = [[San Luis de Quillota|San Luis]] [[Archivo:Giallo e Nero.svg|18px]]
+|resultado    = 4:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Con_Striscia_Blu.png|18x18px|border]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal   = [[Diego González Miranda|González]] {{gol|12}}<br>[[Sergio Vergara Sáez|Vergara]] {{gol|58}}<br>[[Sebastián Parada|Parada]] {{gol|87}}<br>[[Danilo Catalán|Catalán]] {{gol|90+4}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad       = [[Quillota]]
+|asistencia   = 4.123
+|refe         = Manuel Vergara
+|reporte      = https://www.campeonatochileno.cl/match/san-luis-universidad-cat%c3%b3lica-2026-07-11/
+|competición  = Fecha 6
+}}
+
+== Grupo C ==
+{{#section-h:Copa Chile 2026|Grupo C}}
+===Partidos===
+{{Partido
+|fecha        = {{fecha|30|1|2026}}, 19:00
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:Arancio_Calama.png|18x18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal   = [[Brayan Hurtado|Hurtado]] {{gol|52||90+6}}
+|golesvisita  = {{gol|52|pen.}} [[Gustavo Gotti|Gotti]]
+|estadio      = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad       = [[Antofagasta]]
+|asistencia   = 3.989
+|refe         = Cristian Galaz
+|reporte      = https://www.campeonatochileno.cl/match/deportes-antofagasta-cobreloa-2026-01-30/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|6|2026}}, 16:00
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 0:0
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 1.216
+|refe         = Claudio Díaz
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-cobresal-2026-06-24/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|2|2026}}, 19:00
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18x18px]]
+|resultado    = 0:0
+|visita       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad       = [[Calama]]
+|asistencia   = 3.253
+|refe         = Benjamin Saravia
+|reporte      = https://www.campeonatochileno.cl/match/cobreloa-deportes-antofagasta-2026-02-08/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|7|2026}}, 18:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = 
+|golesvisita  = {{gol|90+1}} [[Jeisson Vargas|Vargas]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 80
+|refe         = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-deportes-la-serena-2026-07-01/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|6|2026}}, 15:00
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18x18px]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Gustavo Gotti|Gotti]] {{gol|63}}<br>[[Esteban Gallardo|Gallardo]] {{gol|76}}
+|golesvisita  = 
+|estadio      = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad       = [[Calama]]
+|asistencia   = 2.636
+|refe         = Héctor Jona
+|reporte      = https://www.campeonatochileno.cl/match/cobreloa-cobresal-2026-06-20/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2026}}, 12:30
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]]
+|resultado    = 4:2''' (2:1)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Brayan Hurtado|Hurtado]] {{gol|9||46||77}}<br>[[Josepablo Monreal|Monreal]] {{gol|21|pen.}}
+|golesvisita  = {{gol|7}} [[Joaquín Gutiérrez Jara|Gutiérrez]]<br>{{gol|55}} [[Bastián Sandoval|Sandoval]]
+|estadio      = [[Estadio Municipal Rolando Cortés Dubó|Municipal]]
+|ciudad       = [[Mejillones]]
+|asistencia   = 389
+|refe         = Reinerio Alvarado
+|reporte      = https://www.campeonatochileno.cl/match/deportes-antofagasta-deportes-la-serena-2026-06-21/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 12:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 2:1''' (2:0)
+|visita       = [[Archivo:Arancio_Calama.png|18x18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal   = [[Felipe Chamorro|Chamorro]] {{gol|24}}<br>[[Matías Marín|Marín]] {{gol|43}}
+|golesvisita  = {{gol|56}} [[Sebastián Zúñiga|Zúñiga]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 2.319
+|refe         = Francisco Soriano
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-cobreloa-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 12:30
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal   = 
+|golesvisita  = {{gol|15|pen.}} [[Matías Gallegos|Gallegos]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 103
+|refe         = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-deportes-antofagasta-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 12:30
+|local        = [[Club de Deportes La Serena|Deportes La Serena]] [[File:Flag maroon HEX-7B1018.svg|18px|border]]
+|resultado    = 2:4''' (1:2)
+|visita       = [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal   = [[Jeisson Vargas|Vargas]] {{gol|42|pen.}}<br>[[Gonzalo Escalante|Escalante]] {{gol|90+2}}
+|golesvisita  = {{gol|16}} [[Matías Gallegos|Gallegos]]<br>{{gol|35}} [[Diego Rojas Orellana|Rojas]]<br>{{gol|75}} [[Brayan Hurtado|Hurtado]]<br>{{gol|77}} [[Josepablo Monreal|Monreal]]
+|estadio      = [[Estadio La Portada|La Portada]]
+|ciudad       = [[La Serena]]
+|asistencia   = 1.634
+|refe         = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/deportes-la-serena-deportes-antofagasta-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 15:00
+|local        = [[Club de Deportes Cobresal|Cobresal]] [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]]
+|resultado    = 2:2''' (2:1)
+|visita       = [[Archivo:Arancio_Calama.png|18x18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal   = [[Julián Brea|Brea]] {{gol|16}}<br>[[Benjamín Valenzuela González|Valenzuela]] {{gol|40}}
+|golesvisita  = {{gol|24}} [[Gustavo Gotti|Gotti]]<br>{{gol|73}} [[Cristian Muga|Muga]]
+|estadio      = [[Estadio El Cobre|El Cobre]]
+|ciudad       = [[El Salvador (Chile)|El Salvador]]
+|asistencia   = 219
+|refe         = Mario Salvo
+|reporte      = https://www.campeonatochileno.cl/match/cobresal-cobreloa-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|7|2026}}, 12:30
+|local        = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio_Calama.png|18x18px]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[File:Flag maroon HEX-7B1018.svg|18px|border]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal   = [[Juan Ignacio Duma|Duma]] {{gol|60}}
+|golesvisita  = 
+|estadio      = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad       = [[Calama]]
+|asistencia   = 2.538
+|refe         = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/cobreloa-deportes-la-serena-2026-07-12/
+|competición  = Fecha 6
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|7|2026}}, 12:30
+|local        = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:600px bisection vertical White HEX-0033CC.svg|18px]]
+|resultado    = 1:0''' (1:0)
+|visita       = [[Archivo:600px_Bianco_Arancio_e_Bianco.png|18x18px|border]] [[Club de Deportes Cobresal|Cobresal]]
+|goleslocal   = [[Brayan Hurtado|Hurtado]] {{gol|29}}
+|golesvisita  = 
+|estadio      = [[Municipal]]
+|ciudad       = [[Mejillones]]
+|asistencia   = 427
+|refe         = Fabián Reyes
+|reporte      = https://www.campeonatochileno.cl/match/deportes-antofagasta-cobresal-2026-07-12/
+|competición  = Fecha 6
+}}
+
+== Grupo D ==
+{{#section-h:Copa Chile 2026|Grupo D}}
+===Partidos===
+{{Partido
+|fecha        = {{fecha|1|2|2026}}, 18:00
+|local        = [[Club Deportivo Unión San Felipe|Unión San Felipe]] [[Archivo:Blanco con franjas rojas verticales.png|20px]]
+|resultado    = 2:1''' (1:1)
+|visita       = [[Archivo:600px Verde e Bianco2.svg|18px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|goleslocal   = [[Nicolás Brun|Brun]] {{gol|25}}<br>[[Byron Guajardo|Guajardo]] {{gol|59}}
+|golesvisita  = {{gol|40}} [[Cristóbal Ponce|Ponce]]
+|estadio      = [[Estadio Municipal Javier Muñoz Delgado|Javier Muñoz]]
+|ciudad       = [[San Felipe (Chile)|San Felipe]]
+|asistencia   = 1.759
+|refe         = Claudio Díaz
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-san-felipe-santiago-wanderers-2026-02-01/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|6|2026}}, 19:30
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 3:3''' (2:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Joaquín Soto|Soto]] {{gol|32}}<br>[[Matías Campos López|Campos]] {{gol|40}}<br>[[Sebastián Sáez|Sáez]] {{gol|46}}
+|golesvisita  = {{gol|6}} [[Agustín Arce|Arce]]<br>{{gol|74||85}} [[Ignacio Vásquez (futbolista chileno)|Vásquez]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 0 {{refn|group=n.|name=CastigoULC|El partido se jugó sin público debido a los incidentes ocurridos en el clásico ante San Luis de Quillota el 20 de mayo de 2025 por Copa Chile. El castigo para Unión La Calera fue de cuatro partidos de local en Copa Chile sin público.}}
+|refe         = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-universidad-de-chile-2026-06-24/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|7|2|2026}}, 19:00
+|local        = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco2.svg|18px]]
+|resultado    = 3:1''' (2:0)
+|visita       = [[Archivo:Blanco con franjas rojas verticales.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|goleslocal   = [[Marcos Camarda|Camarda]] {{gol|37}}<br>[[Joaquín Silva|Silva]] {{gol|45+4}}<br>[[Jorge Luna (futbolista)|Luna]] {{gol|47|pen.}}
+|golesvisita  = {{gol|75}} [[Bruno Vides|Vides]]
+|estadio      = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad       = [[Valparaíso]]
+|asistencia   = 4.166
+|refe         = Francisco Soriano
+|reporte      = https://www.campeonatochileno.cl/match/santiago-wanderers-uni%c3%b3n-san-felipe-2026-02-07/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|7|2026}}, 20:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = 
+|golesvisita  = {{gol|48}} [[Francisco Pozzo|Pozzo]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]]
+|asistencia   = 7.114
+|refe         = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-uni%c3%b3n-la-calera-2026-07-01/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2026}}, 15:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 0:2''' (0:1)
+|visita       = [[Archivo:Blanco con franjas rojas verticales.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|goleslocal   = 
+|golesvisita  = {{gol|24}} [[Valentín Perales|Perales]]<br>{{gol|53}} [[Bairo Riveros|Riveros]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 0 {{refn|group=n.|name=CastigoULC|El partido se jugó sin público debido a los incidentes ocurridos en el clásico ante San Luis de Quillota el 20 de mayo de 2025 por Copa Chile. El castigo para Unión La Calera fue de cuatro partidos de local en Copa Chile sin público.}}
+|refe         = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-uni%c3%b3n-san-felipe-2026-06-21/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2026}}, 17:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 4:1''' (2:0)
+|visita       = [[Archivo:600px Verde e Bianco2.svg|18px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|goleslocal   = [[Christopher Valenzuela|Valenzuela]] {{gol|22|a.g.}}<br>[[Maximiliano Guerrero|Guerrero]] {{gol|41}}<br>[[Agustín Arce|Arce]] {{gol|49}}<br>[[Ignacio Vásquez (futbolista chileno)|Vásquez]] {{gol|90}}
+|golesvisita  = {{gol|46}} [[Marcos Camarda|Camarda]]
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]]
+|asistencia   = 8.824
+|refe         = Manuel Vergara
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-santiago-wanderers-2026-06-21/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 15:00
+|local        = [[Club de Deportes Unión La Calera|Unión La Calera]] [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]]
+|resultado    = 4:0''' (1:0)
+|visita       = [[Archivo:600px Verde e Bianco2.svg|18px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|goleslocal   = [[Bayron Oyarzo|Oyarzo]] {{gol|1||52}}<br>[[Francisco Pozzo|Pozzo]] {{gol|48}}<br>[[Martín Hiriart|Hiriart]] {{gol|89}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 0 {{refn|group=n.|name=CastigoULC|El partido se jugó sin público debido a los incidentes ocurridos en el clásico ante San Luis de Quillota el 20 de mayo de 2025 por Copa Chile. El castigo para Unión La Calera fue de cuatro partidos de local en Copa Chile sin público.}}
+|refe         = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-la-calera-santiago-wanderers-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 17:30
+|local        = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:Blanco con franjas rojas verticales.png|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|goleslocal   = [[Juan Martín Lucero|Lucero]] {{gol|41}}<br>[[Agustín Arce|Arce]] {{gol|47}}
+|golesvisita  = 
+|estadio      = [[Estadio Nacional Julio Martínez Prádanos|Nacional]] 
+|ciudad       = [[Ñuñoa]]
+|asistencia   = 11.101
+|refe         = Mario Salvo
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-chile-uni%c3%b3n-san-felipe-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|7|2026}}, 15:00
+|local        = [[Club Deportivo Unión San Felipe|Unión San Felipe]] [[Archivo:Blanco con franjas rojas verticales.png|20px]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = [[Mariano Galleguillos|Galleguillos]] {{gol|90+6}}
+|golesvisita  = {{gol|90+2}} [[Francisco Pozzo|Pozzo]]
+|estadio      = [[Estadio Municipal Javier Muñoz Delgado|Javier Muñoz]]
+|ciudad       = [[San Felipe (Chile)|San Felipe]]
+|asistencia   = 804
+|refe         = Franco Jiménez
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-san-felipe-uni%c3%b3n-la-calera-2026-07-04/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 12:30
+|local        = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco2.svg|18px]]
+|resultado    = 2:3''' (1:2)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = [[Marcos Camarda|Camarda]] {{gol|29||73}}
+|golesvisita  = {{gol|13||45+3}} [[Maximiliano Guerrero|Guerrero]]<br>{{gol|54}} [[Javier Altamirano|Altamirano]]
+|estadio      = [[Estadio Elías Figueroa Brander|Elías Figueroa]]
+|ciudad       = [[Valparaíso]]
+|asistencia   = 4.204
+|refe         = Claudio Díaz
+|reporte      = https://www.campeonatochileno.cl/match/santiago-wanderers-universidad-de-chile-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|8|2026}}, 18:00
+|local        = [[Club Deportivo Unión San Felipe|Unión San Felipe]] [[Archivo:Blanco con franjas rojas verticales.png|20px]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal   = 
+|golesvisita  = {{gol|8}} [[Nicolás Fernández Muñoz|Fernández]]
+|estadio      = [[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|ciudad       = [[La Calera (Chile)|La Calera]]
+|asistencia   = 2.111
+|refe         = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-san-felipe-universidad-de-chile-2026-08-05/
+|competición  = Fecha 6
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|8|2026}}, 18:00
+|local        = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] [[Archivo:600px Verde e Bianco2.svg|18px]]
+|resultado    = 0:4''' (0:3)
+|visita       = [[Archivo:600px_solid_HEX-FF0000.svg|18x18px|border]] [[Club de Deportes Unión La Calera|Unión La Calera]]
+|goleslocal   = 
+|golesvisita  = {{gol|9}} [[Matías Campos López|Campos]]<br>{{gol|11}} [[Yerko Leiva|Leiva]]<br>{{gol|45+2}} [[Christopher Díaz|Díaz]]<br>{{gol|64}} [[Maximiliano Fernández|Fernández]]
+|estadio      = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad       = [[La Pintana]]
+|asistencia   = 162
+|refe         = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/santiago-wanderers-uni%c3%b3n-la-calera-2026-08-06/
+|competición  = Fecha 6
+}}
+
+== Grupo E ==
+{{#section-h:Copa Chile 2026|Grupo E}}
+===Partidos===
+{{Partido
+|fecha        = {{fecha|1|2|2026}}, 18:00
+|local        = [[Club de Deportes Recoleta|Deportes Recoleta]] [[Archivo:Bianco e Blu.svg|20px]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px]] [[Unión Española]]
+|goleslocal   = 
+|golesvisita  = {{gol|14}} [[Ignacio Núñez Estrada|Núñez]]
+|estadio      = [[Estadio Municipal Leonel Sánchez Lineros|Leonel Sánchez]]
+|ciudad       = [[Recoleta (Chile)|Recoleta]]
+|asistencia   = 1.048
+|refe         = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/deportes-recoleta-uni%c3%b3n-espa%c3%b1ola-2026-02-01/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|6|2026}}, 19:30
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 3:2''' (2:0)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Maximiliano Romero|Romero]] {{gol|24}}<br>[[Joaquín Sosa (futbolista)|Sosa]] {{gol|39}}<br>[[Felipe Raipán|Raipán]] {{gol|90+1}}
+|golesvisita  = {{gol|79}} [[Felipe Faúndez González|Faúndez]]<br>{{gol|82}} [[Thiago Vecino|Vecino]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 19.318 
+|refe         = José Cabero
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-ohiggins-2026-06-25/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|2|2026}}, 18:00
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px]]
+|resultado    = 1:2''' (0:1)
+|visita       = [[Archivo:Bianco e Blu.svg|20px]] [[Club de Deportes Recoleta|Deportes Recoleta]]
+|goleslocal   = [[Ignacio Núñez Estrada|Núñez]] {{gol|57}}
+|golesvisita  = {{gol|9|pen.}} [[Germán Estigarribia|Estigarribia]]<br>{{gol|64}} [[Gonzalo Álvarez|Álvarez]]
+|estadio      = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad       = [[La Pintana]]
+|asistencia   = 1.442
+|refe         = Fabián Reyes
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-deportes-recoleta-2026-02-08/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|7|2026}}, 20:30
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 4:1''' (2:0)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Francisco Agustín González|González]] {{gol|12}}<br>[[Thiago Vecino|Vecino]] {{gol|41}}<br>[[Arnaldo Castillo|Castillo]] {{gol|68||90}}
+|golesvisita  = {{gol|90+3|pen.}} [[Arturo Vidal|Vidal]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 3.757
+|refe         = Franco Jiménez
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-colo-colo-2026-07-02/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|6|2026}}, 17:30
+|local        = [[Club de Deportes Recoleta|Deportes Recoleta]] [[Archivo:Bianco e Blu.svg|20px]]
+|resultado    = 0:3''' (0:2)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = 
+|golesvisita  = {{gol|6}} [[Tomás Alarcón|Alarcón]]<br>{{gol|37|pen.}} [[Arturo Vidal|Vidal]]<br>{{gol|55|pen.}} [[Maximiliano Romero|Romero]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 7.572
+|refe         = Franco Jiménez
+|reporte      = https://www.campeonatochileno.cl/match/deportes-recoleta-colo-colo-2026-06-20/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2026}}, 20:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:1''' (0:1)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px]] [[Unión Española]]
+|goleslocal   = [[Rodrigo Godoy|Godoy]] {{gol|63}}
+|golesvisita  = {{gol|21}} [[Patricio Rubio|Rubio]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 2.572 
+|refe         = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-uni%c3%b3n-espa%c3%b1ola-2026-06-21/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 17:00
+|local        = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado    = 1:1''' (0:0)
+|visita       = [[Archivo:Bianco e Blu.svg|20px]] [[Club de Deportes Recoleta|Deportes Recoleta]]
+|goleslocal   = [[Esteban Moreira|Moreira]] {{gol|90+6}}
+|golesvisita  = {{gol|86}} [[Felipe Flores Chandía|Flores]]
+|estadio      = [[Estadio El Teniente|El Teniente]]
+|ciudad       = [[Rancagua]]
+|asistencia   = 1.369
+|refe         = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/ohiggins-deportes-recoleta-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|29|6|2026}}, 19:30
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px]]
+|resultado    = 0:3''' (0:1)
+|visita       = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = 
+|golesvisita  = {{gol|25||63}} [[Maximiliano Romero|Romero]]<br>{{gol|50|pen.}} [[Leandro Hernández|Hernández]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 3.380
+|refe         = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-colo-colo-2026-06-29/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 17:30
+|local        = [[Unión Española]] [[Archivo:Rosso_e_Giallo.png|18x18px]]
+|resultado    = 1:2''' (1:2)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Andrés Vilches|Vilches]] {{gol|16}}
+|golesvisita  = {{gol|5}} [[Bastián Yáñez|Yáñez]]<br>{{gol|12|pen.}} [[Arnaldo Castillo|Castillo]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 1.435
+|refe         = Manuel Vergara
+|reporte      = https://www.campeonatochileno.cl/match/uni%c3%b3n-espa%c3%b1ola-ohiggins-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|7|2026}}, 19:30
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 2:2''' (1:1)
+|visita       = [[Archivo:Bianco e Blu.svg|20px]] [[Club de Deportes Recoleta|Deportes Recoleta]]
+|goleslocal   = [[Maximiliano Romero|Romero]] {{gol|27}}<br>[[Arturo Vidal|Vidal]] {{gol|59}}
+|golesvisita  = {{gol|20|pen.}} [[Branco Provoste|Provoste]]<br>{{gol|78}} [[Carlos González Acevedo|González]]
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 13.788
+|refe         = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-deportes-recoleta-2026-07-06/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|8|2026}}, 20:30
+|local        = [[Club de Deportes Recoleta|Deportes Recoleta]] [[Archivo:Bianco e Blu.svg|20px]]
+|resultado    = 1:3''' (1:1)
+|visita       = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal   = [[Christian Cepeda|Cepeda]] {{gol|42}}
+|golesvisita  = {{gol|40|pen.}} [[Thiago Vecino|Vecino]]<br>{{gol|73}} [[Tomás Avilés|Avilés]]<br>{{gol|80}} [[Joaquín Tapia|Tapia]]
+|estadio      = [[Estadio Municipal de La Pintana|Municipal]]
+|ciudad       = [[La Pintana]]
+|asistencia   = 493
+|refe         = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/deportes-recoleta-ohiggins-2026-08-26/
+|competición  = Fecha 6
+}}
+----
+{{Partido
+|fecha        = {{fecha|26|8|2026}}, 20:30
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado    = 3:0''' (2:0)
+|visita       = [[Archivo:Rosso_e_Giallo.png|18x18px]] [[Unión Española]]
+|goleslocal   = [[Maximiliano Romero|Romero]] {{gol|22}}<br>[[Marcos Bolados|Bolados]] {{gol|45+4}}<br>[[Felipe Raipán|Raipán]] {{gol|51}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 20.816
+|refe         = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/colo-colo-uni%c3%b3n-espa%c3%b1ola-2026-08-26/
+|competición  = Fecha 6
+}}
+
+== Grupo F ==
+{{#section-h:Copa Chile 2026|Grupo F}}
+===Partidos===
+{{Partido
+|fecha        = {{fecha|1|2|2026}}, 20:30
+|local        = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rosso.png|18px]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px horizontal Black Red HEX-FF221A.svg|18x18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal   = 
+|golesvisita  = {{gol|37}} [[Claudio Servetti|Servetti]]
+|estadio      = [[Estadio Municipal Joaquín Muñoz García|Joaquín Muñoz]]
+|ciudad       = [[Santa Cruz (Chile)|Santa Cruz]]
+|asistencia   = 1.200
+|refe         = Manuel Vergara
+|reporte      = https://www.campeonatochileno.cl/match/curic%c3%b3-unido-rangers-de-talca-2026-02-01/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|25|6|2026}}, 19:30
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 4:2''' (1:1)
+|visita       = [[Archivo:600px Giallo e Blu3-Flag.svg|18px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal   = [[Alex Valdés|Valdés]] {{gol|7}}<br>[[Franco Rami|Rami]] {{gol|48|pen.}}<br>[[Diego Sanhueza|Sanhueza]] {{gol|65}}<br>[[Ignacio Jeraldino|Jeraldino]] {{gol|80}}
+|golesvisita  = {{gol|34}} [[Cristhofer Mesías|Mesías]]<br>{{gol|63}} [[Osvaldo González|González]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 3.302
+|refe         = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-universidad-de-concepci%c3%b3n-2026-06-25/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|8|2|2026}}, 18:00
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px horizontal Black Red HEX-FF221A.svg|18x18px]]
+|resultado    = 1:2''' (0:0)
+|visita       = [[Archivo:600px Bianco con diagonale Rosso.png|18px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal   = [[Sebastián Ribas|Ribas]] {{gol|71}}
+|golesvisita  = {{gol|46}} [[Leandro Benegas|Benegas]]<br>{{gol|58}} [[Nicolás Martín Fernández|Fernández]]
+|estadio      = [[Estadio Bicentenario Iván Azócar Bernales|Iván Azócar]]
+|ciudad       = [[Talca]]
+|asistencia   = 7.869 
+|refe         = Héctor Jona
+|reporte      = https://www.campeonatochileno.cl/match/rangers-de-talca-curic%c3%b3-unido-2026-02-08/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|7|2026}}, 15:00
+|local        = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu3-Flag.svg|18px]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = 
+|golesvisita  = {{gol|65|pen.}} [[Matías Plaza|Plaza]]
+|estadio      = [[Estadio Municipal Federico Schwager|Federico Schwager]]{{refn|group=n.|name=EstadioUDC|Universidad de Concepción hizo de local en el estadio Federico Schwager de Coronel, mientras el estadio Ester Roa Rebolledo se encuentra en reparaciones.}}
+|ciudad       = [[Coronel (Chile)|Coronel]]
+|asistencia   = 370
+|refe         = Cristian Galaz
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-concepci%c3%b3n-%c3%b1ublense-2026-07-01/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|6|2026}}, 18:00
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px horizontal Black Red HEX-FF221A.svg|18x18px]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px Giallo e Blu3-Flag.svg|18px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal   = [[Tomás Gómez Mondaca|Gómez]] {{gol|81}}<br>[[Manuel Vicuña Martínez|Vicuña]] {{gol|88}}
+|golesvisita  = {{gol|52}} [[Jeison Fuentealba|Fuentealba]]
+|estadio      = [[Estadio Bicentenario Iván Azócar Bernales|Iván Azócar]]
+|ciudad       = [[Talca]]
+|asistencia   = 3.718 
+|refe         = Miguel Araos
+|reporte      = https://www.campeonatochileno.cl/match/rangers-de-talca-universidad-de-concepci%c3%b3n-2026-06-20/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|6|2026}}, 18:00
+|local        = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rosso.png|18px]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = [[Joaquín Alfaro|Alfaro]] {{gol|47}}
+|golesvisita  = 
+|estadio      = [[Estadio La Granja|La Granja]]
+|ciudad       = [[Curicó]]
+|asistencia   = 2.612
+|refe         = Nicolás Gamboa
+|reporte      = https://www.campeonatochileno.cl/match/curic%c3%b3-unido-%c3%b1ublense-2026-06-20/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 16:00
+|local        = [[Club de Deportes Provincial Curicó Unido|Curicó Unido]] [[Archivo:600px Bianco con diagonale Rosso.png|18px]]
+|resultado    = 2:2''' (2:2)
+|visita       = [[Archivo:600px Giallo e Blu3-Flag.svg|18px]] [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|goleslocal   = [[Benjamín Inostroza|Inostroza]] {{gol|25||35}}
+|golesvisita  = {{gol|6||43|pen.}} [[Facundo Mater|Mater]]
+|estadio      = [[Estadio Municipal Joaquín Muñoz García|Joaquín Muñoz]]
+|ciudad       = [[Santa Cruz (Chile)|Santa Cruz]]
+|asistencia   = 2.190
+|refe         = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/curic%c3%b3-unido-universidad-de-concepci%c3%b3n-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 17:00
+|local        = [[Club Social de Deportes Rangers|Rangers]] [[Archivo:600px horizontal Black Red HEX-FF221A.svg|18x18px]]
+|resultado    = 0:1''' (0:1)
+|visita       = [[Archivo:600px Rosso e Nero.svg|18x18px|border]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal   = 
+|golesvisita  = {{gol|45+2}} [[Lucas Molina Canto|Molina]]
+|estadio      = [[Estadio Bicentenario Iván Azócar Bernales|Iván Azócar]]
+|ciudad       = [[Talca]]
+|asistencia   = 4.835
+|refe         = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/rangers-de-talca-%c3%b1ublense-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 15:00
+|local        = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu3-Flag.svg|18px]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px horizontal Black Red HEX-FF221A.svg|18x18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal   = [[Facundo Mater|Mater]] {{gol|41}}<br>[[Harol Salgado|Salgado]] {{gol|75}}
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Federico Schwager|Federico Schwager]]{{refn|group=n.|name=EstadioUDC|Universidad de Concepción hizo de local en el estadio Federico Schwager de Coronel, mientras el estadio Ester Roa Rebolledo se encuentra en reparaciones.}}
+|ciudad       = [[Coronel (Chile)|Coronel]]
+|asistencia   = 356 
+|refe         = Héctor Jona
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-concepci%c3%b3n-rangers-de-talca-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 15:00
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 2:2''' (0:0)
+|visita       = [[Archivo:600px Bianco con diagonale Rosso.png|18px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal   = [[Ignacio Jeraldino|Jeraldino]] {{gol|63}}<br>[[Jovanny Campusano|Campusano]] {{gol|76}}
+|golesvisita  = {{gol|70}} [[Rodrigo Colombo|Colombo]]<br>{{gol|88}} [[Cristián Bustamante|Bustamante]]
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 3.973
+|refe         = Diego Flores
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-curic%c3%b3-unido-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|8|2026}}, 19:30
+|local        = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:600px Rosso e Nero.svg|18x18px|border]]
+|resultado    = 1:0''' (0:0)
+|visita       = [[Archivo:600px horizontal Black Red HEX-FF221A.svg|18x18px]] [[Club Social de Deportes Rangers|Rangers]]
+|goleslocal   = [[Bastián Muñoz|Muñoz]] {{gol|90+1}}
+|golesvisita  = 
+|estadio      = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad       = [[Chillán]]
+|asistencia   = 3.271
+|refe         = Reinerio Alvarado
+|reporte      = https://www.campeonatochileno.cl/match/%c3%b1ublense-rangers-de-talca-2026-08-04/
+|competición  = Fecha 6
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|8|2026}}, 19:30
+|local        = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]] [[Archivo:600px Giallo e Blu3-Flag.svg|18px]]
+|resultado    = 1:3''' (0:2)
+|visita       = [[Archivo:600px Bianco con diagonale Rosso.png|18px]] [[Club de Deportes Provincial Curicó Unido|Curicó Unido]]
+|goleslocal   = [[Álvaro Neira|Neira]] {{gol|90+1}}
+|golesvisita  = {{gol|14||61}} [[Cristián Bustamante|Bustamante]]<br>{{gol|20}} [[Mauro Lópes|Lópes]]
+|estadio      = [[Estadio Municipal de Los Ángeles|Estadio Municipal]]
+|ciudad       = [[Los Ángeles (Chile)|Los Ángeles]]
+|asistencia   = 291
+|refe         = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/universidad-de-concepci%c3%b3n-curic%c3%b3-unido-2026-08-04/
+|competición  = Fecha 6
+}}
+
+== Grupo G ==
+{{#section-h:Copa Chile 2026|Grupo G}}
+===Partidos===
+{{Partido
+|fecha        = {{fecha|31|1|2026}}, 20:00
+|local        = [[Club de Deportes Santa Cruz|Deportes Santa Cruz]] [[Archivo:600px bisection vertical HEX-005CA9 White.svg|18px]]
+|resultado    = 4:1''' (1:0)
+|visita       = [[Archivo:600px Celeste e Bianco (Strisce).png|18px]] [[Club Deportivo Magallanes|Magallanes]]
+|goleslocal   = [[Daniel Arias|Arias]] {{gol|3}}<br>[[Cristian Pardo|Pardo]] {{gol|78||90+5}}<br>[[Nicolás Barrios|Barrios]] {{gol|82}}
+|golesvisita  = {{gol|86}} [[Matías Fredes|Fredes]]
+|estadio      = [[Estadio Municipal Joaquín Muñoz García|Joaquín Muñoz]]
+|ciudad       = [[Santa Cruz (Chile)|Santa Cruz]]
+|asistencia   = 1.016
+|refe         = Cristián Droguett
+|reporte      = https://www.campeonatochileno.cl/match/club-deportes-santa-cruz-magallanes-2026-01-31/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|23|6|2026}}, 20:30
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 1:2''' (0:1)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Enzo Roco|Roco]] {{gol|81}}
+|golesvisita  = {{gol|37|a.g.}} [[Sebastián Pérez Kirby|Pérez]]<br>{{gol|90+6}} [[Franco Troyansky|Troyansky]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 1.069
+|refe         = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/palestino-audax-italiano-2026-06-23/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|2|2026}}, 18:00
+|local        = [[Club Deportivo Magallanes|Magallanes]] [[Archivo:600px Celeste e Bianco (Strisce).png|18px]]
+|resultado    = 1:2''' (0:0)
+|visita       = [[Archivo:600px bisection vertical HEX-005CA9 White.svg|18px]] [[Club de Deportes Santa Cruz|Deportes Santa Cruz]]
+|goleslocal   = [[Matías Fredes|Fredes]] {{gol|88}}
+|golesvisita  = {{gol|83||90+2}} [[Cristian Pardo|Pardo]]
+|estadio      = [[Estadio Municipal Luis Navarro Avilés|Luis Navarro]]
+|ciudad       = [[San Bernardo (Chile)|San Bernardo]]
+|asistencia   = 674
+|refe         = Matías Assadi
+|reporte      = https://www.campeonatochileno.cl/match/magallanes-club-deportes-santa-cruz-2026-02-06/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|30|6|2026}}, 18:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 3:2''' (1:1)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Federico Mateos|Mateos]] {{gol|16}}<br>[[Diego Coelho|Coelho]] {{gol|71}}<br>[[Giovani Chiaverano|Chiaverano]] {{gol|90+1}}
+|golesvisita  = {{gol|5}} [[Gonzalo Tapia Pérez|Tapia]]<br>{{gol|46}} [[Albert Gómez|Gómez]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 910
+|refe         = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-palestino-2026-06-30/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|19|6|2026}}, 19:00
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px bisection vertical HEX-005CA9 White.svg|18px]] [[Club de Deportes Santa Cruz|Deportes Santa Cruz]]
+|goleslocal   = 
+|golesvisita  = {{gol|61}} [[Felipe Orellana|Orellana]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 849
+|refe         = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-club-deportes-santa-cruz-2026-06-19/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|20|6|2026}}, 12:30
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 4:1''' (2:0)
+|visita       = [[Archivo:600px Celeste e Bianco (Strisce).png|18px]] [[Club Deportivo Magallanes|Magallanes]]
+|goleslocal   = [[Gonzalo Tapia Pérez|Tapia]] {{gol|36||67}}<br>[[Albert Gómez|Gómez]] {{gol|44|pen.}}<br>[[Matías Vásquez|Vásquez]] {{gol|57|a.g.}}
+|golesvisita  = {{gol|90}} [[Santiago Coronel|Coronel]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 1.052
+|refe         = Mario Salvo
+|reporte      = https://www.campeonatochileno.cl/match/magallanes-palestino-2026-06-20/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|6|2026}}, 17:00
+|local        = [[Club de Deportes Santa Cruz|Deportes Santa Cruz]] [[Archivo:600px bisection vertical HEX-005CA9 White.svg|18px]]
+|resultado    = 0:0
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Municipal Joaquín Muñoz García|Joaquín Muñoz]]
+|ciudad       = [[Santa Cruz (Chile)|Santa Cruz]]
+|asistencia   = 1.502
+|refe         = Rodrigo Farías
+|reporte      = https://www.campeonatochileno.cl/match/club-deportes-santa-cruz-palestino-2026-06-27/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|27|6|2026}}, 17:30
+|local        = [[Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px|border]]
+|resultado    = 2:1''' (2:0)
+|visita       = [[Archivo:600px Celeste e Bianco (Strisce).png|18px]] [[Club Deportivo Magallanes|Magallanes]]
+|goleslocal   = [[Enzo Ferrario|Ferrario]] {{gol|2}}<br>[[Franco Troyansky|Troyansky]] {{gol|41}}
+|golesvisita  = {{gol|82}} [[Milton Alegre|Alegre]]
+|estadio      = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad       = [[La Florida (Chile)|La Florida]]
+|asistencia   = 1.116
+|refe         = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/audax-italiano-magallanes-2026-06-27/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|4|7|2026}}, 15:00
+|local        = [[Club Deportivo Magallanes|Magallanes]] [[Archivo:600px Celeste e Bianco (Strisce).png|18px]]
+|resultado    = 1:2''' (1:2)
+|visita       = [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]] [[Club Deportivo Palestino|Palestino]]
+|goleslocal   = [[Facundo Peraza|Peraza]] {{gol|16}}
+|golesvisita  = {{gol|34}} [[Albert Gómez|Gómez]]<br>{{gol|45+1}} [[Gonzalo Tapia Pérez|Tapia]]
+|estadio      = [[Estadio Municipal Luis Navarro Avilés|Luis Navarro]]
+|ciudad       = [[San Bernardo (Chile)|San Bernardo]]
+|asistencia   = 430
+|refe         = Reinerio Alvarado
+|reporte      = https://www.campeonatochileno.cl/match/palestino-magallanes-2026-07-04/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 16:00
+|local        = [[Club de Deportes Santa Cruz|Deportes Santa Cruz]] [[Archivo:600px bisection vertical HEX-005CA9 White.svg|18px]]
+|resultado    = 2:1''' (0:1)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = [[Diego Plaza Ramos|Plaza]] {{gol|71}}<br>[[Diego Arias Quero|Arias]] {{gol|76}}
+|golesvisita  = {{gol|32}} [[Federico Mateos|Mateos]]
+|estadio      = [[Estadio Municipal Joaquín Muñoz García|Joaquín Muñoz]]
+|ciudad       = [[Santa Cruz (Chile)|Santa Cruz]]
+|asistencia   = 1.105
+|refe         = Cristian Galaz
+|reporte      = https://www.campeonatochileno.cl/match/club-deportes-santa-cruz-audax-italiano-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|11|7|2026}}, 15:00
+|local        = [[Club Deportivo Palestino|Palestino]] [[Archivo:600px_Verdibianco_e_Rosso_(Strisce_5V).png|18x18px|border]]
+|resultado    = 3:2''' (1:0)
+|visita       = [[Archivo:600px bisection vertical HEX-005CA9 White.svg|18px]] [[Club de Deportes Santa Cruz|Deportes Santa Cruz]]
+|goleslocal   = [[Bryan Carrasco|Carrasco]] {{gol|33|pen.}}<br>[[Jonathan Benítez|Benítez]] {{gol|75}}<br>[[Nelson Da Silva|Da Silva]] {{gol|84}}
+|golesvisita  = {{gol|51}} [[Diego Arias Quero|Arias]]<br>{{gol|89}} [[Hugo Herrera Gaete|Herrera]]
+|estadio      = [[Estadio Municipal de La Cisterna|Municipal]]
+|ciudad       = [[La Cisterna]]
+|asistencia   = 873
+|refe         = Mario Salvo
+|reporte      = https://www.campeonatochileno.cl/match/palestino-club-deportes-santa-cruz-2026-07-11/
+|competición  = Fecha 6
+}}
+----
+{{Partido
+|fecha        = {{fecha|11|7|2026}}, 15:00
+|local        = [[Club Deportivo Magallanes|Magallanes]] [[Archivo:600px Celeste e Bianco (Strisce).png|18px]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:Verde_e_Bianco.png|18x18px|border]] [[Audax Italiano]]
+|goleslocal   = 
+|golesvisita  = {{gol|65}} [[Favian Loyola|Loyola]]
+|estadio      = [[Estadio Municipal Luis Navarro Avilés|Luis Navarro]]
+|ciudad       = [[San Bernardo (Chile)|San Bernardo]]
+|asistencia   = 406
+|refe         = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/magallanes-audax-italiano-2026-07-11/
+|competición  = Fecha 6
+}}
+
+== Grupo H ==
+{{#section-h:Copa Chile 2026|Grupo H}}
+===Partidos===
+{{Partido
+|fecha        = {{fecha|31|1|2026}}, 18:00
+|local        = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] [[Archivo:Bianco e Verde2.svg|18px]]
+|resultado    = 1:1''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal   = [[Juan Jaime|Jaime]] {{gol|44}}
+|golesvisita  = {{gol|47}} [[Iván Campos|Campos]]
+|estadio      = [[Estadio Regional de Chinquihue|Chinquihue]]
+|ciudad       = [[Puerto Montt]]
+|asistencia   = 4.098
+|refe         = Rodrigo Carvajal
+|reporte      = https://www.campeonatochileno.cl/match/deportes-puerto-montt-deportes-temuco-2026-01-31/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|24|6|2026}}, 19:30
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado    = 3:2''' (1:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Matías Cavalleri|Cavalleri]] {{gol|44}}<br>[[Joaquín Larrivey|Larrivey]] {{gol|82}}<br>[[Carlos Escobar Ortiz|Escobar]] {{gol|90+6}}
+|golesvisita  = {{gol|60}} [[Lionel Altamirano|Altamirano]]<br>{{gol|74}} [[Cris Martínez|Martínez]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato]]{{refn|group=n.|name=EstadioCON|Deportes Concepción hizo de local en el estadio Huachipato-CAP Acero en Talcahuano, mientras el estadio Ester Roa Rebolledo se encuentra en reparaciones.}}
+|ciudad       = [[Talcahuano]]
+|asistencia   = 2.949
+|refe         = Nicolás Millas
+|reporte      = https://www.campeonatochileno.cl/match/deportes-concepci%c3%b3n-huachipato-2026-06-24/
+|competición  = Fecha 1
+}}
+----
+{{Partido
+|fecha        = {{fecha|7|2|2026}}, 18:00
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:Bianco e Verde2.svg|18px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|goleslocal   = [[Nicolás Rivera|Rivera]] {{gol|86}}<br>[[César Huanca|Huanca]] {{gol|90}}
+|golesvisita  = {{gol|78}} [[Gabriel Castillo|Castillo]]
+|estadio      = [[Estadio Germán Becker|Germán Becker]]
+|ciudad       = [[Temuco]]
+|asistencia   = 6.000
+|refe         = [[Piero Maza]]
+|reporte      = https://www.campeonatochileno.cl/match/deportes-temuco-deportes-puerto-montt-2026-02-07/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|2|7|2026}}, 18:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 1:2''' (1:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal   = [[Rafael Caroca|Caroca]] {{gol|22}}
+|golesvisita  = {{gol|49}} [[Mario Sandoval|Sandoval]]<br>{{gol|90+2}} [[Ethan Espinoza|Espinoza]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 3.163
+|refe         = Fernando Vejar
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-deportes-concepci%c3%b3n-2026-07-02/
+|competición  = Fecha 2
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2026}}, 12:30
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 0:2''' (0:0)
+|visita       = [[Archivo:Bianco e Verde2.svg|18px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|goleslocal   = 
+|golesvisita  = {{gol|82}} [[Reiner Castro|Castro]]<br>{{gol|90+5}} [[Richard Paredes|Paredes]]
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 1.195
+|refe         = Nicolás Pozo
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-deportes-puerto-montt-2026-06-21/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|21|6|2026}}, 15:00
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado    = 1:1''' (1:1)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal   = [[Sebastián Molina Molina|Molina]] {{gol|11}}
+|golesvisita  = {{gol|40}} [[Norman Rodríguez|Rodríguez]]
+|estadio      = [[Estadio Germán Becker|Germán Becker]]
+|ciudad       = [[Temuco]]
+|asistencia   = 4.156
+|refe         = Francisco Gaggero
+|reporte      = https://www.campeonatochileno.cl/match/deportes-temuco-deportes-concepci%c3%b3n-2026-06-21/
+|competición  = Fecha 3
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 15:00
+|local        = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal   = [[Mario Briceño|Briceño]] {{gol|36}}<br>[[Lionel Altamirano|Altamirano]] {{gol|52}}
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato-CAP]]
+|ciudad       = [[Talcahuano]]
+|asistencia   = 1.664
+|refe         = Gastón Philippe
+|reporte      = https://www.campeonatochileno.cl/match/huachipato-deportes-temuco-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|28|6|2026}}, 20:00
+|local        = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] [[Archivo:Bianco e Verde2.svg|18px]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[Archivo:Viola.svg|18px]] [[Club Social y de Deportes Concepción|Deportes Concepción]]
+|goleslocal   = [[Salvador Negrete|Negrete]] {{gol|46}}<br>[[Reiner Castro|Castro]] {{gol|61}}
+|golesvisita  = 
+|estadio      = [[Estadio Regional de Chinquihue|Chinquihue]]
+|ciudad       = [[Puerto Montt]]
+|asistencia   = 4.112
+|refe         = Reinerio Alvarado
+|reporte      = https://www.campeonatochileno.cl/match/deportes-puerto-montt-deportes-concepci%c3%b3n-2026-06-28/
+|competición  = Fecha 4
+}}
+----
+{{Partido
+|fecha        = {{fecha|5|7|2026}}, 15:00
+|local        = [[Club de Deportes Puerto Montt|Deportes Puerto Montt]] [[Archivo:Bianco e Verde2.svg|18px]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = [[Richard Paredes|Paredes]] {{gol|69}}<br>[[José Manuel Cárdenas|Cárdenas]] {{gol|85}}
+|golesvisita  = {{gol|89}} [[Mario Briceño|Briceño]]
+|estadio      = [[Estadio Regional de Chinquihue|Chinquihue]]
+|ciudad       = [[Puerto Montt]]
+|asistencia   = 4.214
+|refe         = Francisco Gilabert
+|reporte      = https://www.campeonatochileno.cl/match/deportes-puerto-montt-huachipato-2026-07-05/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|6|7|2026}}, 19:30
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado    = 2:0''' (1:0)
+|visita       = [[Archivo:600px Bianco Verdi Franjas.png|18px]] [[Club de Deportes Temuco|Deportes Temuco]]
+|goleslocal   = [[Joaquín Larrivey|Larrivey]] {{gol|23}}<br>[[Norman Rodríguez|Rodríguez]] {{gol|89}}
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato]]{{refn|group=n.|name=EstadioCON|Deportes Concepción hizo de local en el estadio Huachipato-CAP Acero en Talcahuano, mientras el estadio Ester Roa Rebolledo se encuentra en reparaciones.}}
+|ciudad       = [[Talcahuano]]
+|asistencia   = 3.117
+|refe         = Juan Sepúlveda
+|reporte      = https://www.campeonatochileno.cl/match/deportes-concepci%c3%b3n-deportes-temuco-2026-07-06/
+|competición  = Fecha 5
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|7|2026}}, 17:30
+|local        = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:Viola.svg|18px]]
+|resultado    = 2:0''' (0:0)
+|visita       = [[Archivo:Bianco e Verde2.svg|18px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+|goleslocal   = [[Fausto Grillo|Grillo]] {{gol|85}}<br>[[Ethan Espinoza|Espinoza]] {{gol|89}}
+|golesvisita  = 
+|estadio      = [[Estadio Huachipato-CAP Acero|Huachipato]]{{refn|group=n.|name=EstadioCON|Deportes Concepción hizo de local en el estadio Huachipato-CAP Acero en Talcahuano, mientras el estadio Ester Roa Rebolledo se encuentra en reparaciones.}}
+|ciudad       = [[Talcahuano]]
+|asistencia   = 3.734
+|refe         = Víctor Abarzúa
+|reporte      = https://www.campeonatochileno.cl/match/deportes-concepci%c3%b3n-deportes-puerto-montt-2026-07-12/
+|competición  = Fecha 6
+}}
+----
+{{Partido
+|fecha        = {{fecha|12|7|2026}}, 17:30
+|local        = [[Club de Deportes Temuco|Deportes Temuco]] [[Archivo:600px Bianco Verdi Franjas.png|18px]]
+|resultado    = 0:1''' (0:0)
+|visita       = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px|border]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal   = 
+|golesvisita  = {{gol|60}} [[Kevin Altez|Altez]]
+|estadio      = [[Estadio Germán Becker|Germán Becker]]
+|ciudad       = [[Temuco]]
+|asistencia   = 1.955
+|refe         = Francisco Soriano
+|reporte      = https://www.campeonatochileno.cl/match/deportes-temuco-huachipato-2026-07-12/
+|competición  = Fecha 6
+}}
+
+== Notas ==
+{{listaref|group=n.}}
+
+== Véase también ==
+* [[Anexo:Octavos de Final de la Copa Chile 2026|Octavos de Final de la Copa Chile 2026]]
+* [[Anexo:Cuartos de final de la Copa Chile 2026|Cuartos de final de la Copa Chile 2026]]
+* [[Anexo:Semifinales de la Copa Chile 2026|Semifinales de la Copa Chile 2026]]
+* [[Anexo:Final de la Copa Chile 2026|Final de la Copa Chile 2026]]
+
+== Referencias ==
+{{listaref}}
+{{Control de autoridades}}
+
+[[Categoría:Copa Chile 2026]]

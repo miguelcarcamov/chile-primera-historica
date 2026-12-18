@@ -1,0 +1,256 @@
+El '''Grupo 2 de la [[Copa Chile 2014-15|Copa Chile 2014-15]]''' está integrado por [[Club de Deportes Cobresal|Cobresal]], [[Coquimbo Unido]], [[Club de Deportes Copiapó|Deportes Copiapó]] y [[Club de Deportes La Serena|Deportes La Serena]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:Arancione e Bianco.svg|60px]]
+!width=25%|[[Archivo:Negro yellow.png|60px]]
+!width=25%|[[Archivo:600px Bianco con V Rossa.png|60px]]
+!width=25%|[[Archivo:600px Granato.png|60px]]
+|-
+![[Club de Deportes Cobresal|Cobresal]]
+![[Coquimbo Unido]]
+![[Club de Deportes Copiapó|Deportes Copiapó]]
+![[Club de Deportes La Serena|Deportes La Serena]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{| border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|[[File:Fotoestadio.jpg|215px|border]]
+|[[File:Estadio Francisco Sánchez Rumoroso2.jpg|215px|border]]
+|[[File:Estadio_Luis_Valenzuela_Hermosilla.jpg|215px|border]] 
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio El Cobre]]'''<br />
+Ciudad: [[El Salvador (Chile)|El Salvador]]<br />
+Capacidad: '''20.752'''<br />
+Club: [[Club de Deportes Cobresal|Cobresal]]
+|'''[[Estadio Francisco Sánchez Rumoroso]]'''<br />
+Ciudad:  [[Coquimbo]]<br />
+Capacidad: '''18.750'''<br />
+Club: [[Coquimbo Unido]] <br> [[Club de Deportes La Serena|Deportes La Serena]] 
+|'''[[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]'''<br />
+Ciudad: [[Copiapó]]<br />
+Capacidad: '''8.000'''<br />
+Club: [[Club de Deportes Copiapó|Deportes Copiapó]]
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=55%
+|- bgcolor=#006699 style="color:white;"
+!width=34% | Equipo
+!width=5% | Pts
+!width=5% | PJ
+!width=5% | PG
+!width=5% | PE
+!width=5% | PP
+!width=5% | GF
+!width=5% | GC
+!width=5% | Dif
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:Negro yellow.png|20px]] '''[[Coquimbo Unido]]'''
+|'''11'''||6||3||2||1||7||7||0
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:Arancione e Bianco.svg|20px]] '''[[Club de Deportes Cobresal|Cobresal]]'''
+|'''9'''||6||3||0||3||10||7||+3 
+|- align="center" 
+|style="text-align:left;"|[[Archivo:600px Granato.png|20px]] ''[[Club de Deportes La Serena|Deportes La Serena]]''
+|'''8'''||6||2||2||2||10||8||+2
+|- align="center" 
+|style="text-align:left;"|[[Archivo:600px Bianco con V Rossa.png|20px]] ''[[Club de Deportes Copiapó|Deportes Copiapó]]''
+|'''5'''||6||1||2||3||8||13||-5
+|}
+
+==Partidos==
+'''Fecha 1'''
+{{partidos
+|local       = [[Archivo:600px Bianco con V Rossa.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]] 
+|resultado   = 3:1''' (0:1)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 17 de mayo de 2014, 15:30
+|estadio     = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad      = [[Copiapó]]
+|asistencia  = 400
+|refe        = Marcelo González
+|goleslocal  = [[Anthony Tapia|Tapia]] {{gol|50}} {{gol|56}} <br> G. Williams {{gol|86}}
+|golesvisita = [[Lino Maldonado|Maldonado]] {{gol|19}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8536
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:Negro yellow.png|20px]] [[Coquimbo Unido]]
+|fecha       = 27 de agosto de 2014, 19:00
+|estadio     = [[Estadio Francisco Sánchez Rumoroso|F. Sánchez Rumoroso]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 1.994
+|refe        = Franco Arrué
+|goleslocal  = [[Aníbal Domeneghini|Domeneghini]] {{gol|22}}
+|golesvisita = [[Luis Aguirre|Aguirre]] {{gol|63}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/fixture/matchreport/108-copa-chile-2014/9172
+}}
+<hr>
+
+'''Fecha 2'''
+{{partidos
+|local       = [[Archivo:600px Bianco con V Rossa.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]] 
+|resultado   = 3:3''' (2:2)
+|visita      = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 21 de mayo de 2014, 15:30
+|estadio     = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad      = [[Copiapó]]
+|asistencia  = 450
+|refe        = Franco Arrué
+|goleslocal  = D. Muñoz {{gol|14}} <br> [[Carlos Valencia|Valencia]] {{gol|41}} <br> J. Rojas {{gol|88}}
+|golesvisita = [[Aníbal Domeneghini|Domeneghini]] {{gol|11|pen.}} {{gol|68}} <br> [[Miguel Ángel Estay|Estay]] {{gol|43}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8579
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = 3:0''' (1:0)
+|visita      = [[Archivo:Negro yellow.png|20px]] [[Coquimbo Unido]]
+|fecha       = 16 de julio de 2014, 15:30
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|asistencia  = 250
+|refe        = Marcelo González
+|goleslocal  = [[Cristian Rolando Ledesma|Ledesma]] {{gol|32}} <br> M. Flores {{gol|52}} <br> [[Víctor Sarabia|Sarabia]] {{gol|83}}
+|golesvisita = 
+|reporte     = http://www.enelcamarin.cl/index.php/fixture/matchreport/108-copa-chile-2014/9143
+}}
+<hr>
+
+'''Fecha 3'''
+{{partidos
+|local       = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 10 de septiembre de 2014, 15:30
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|asistencia  = 200
+|refe        = Marcelo González
+|goleslocal  = [[Mariano Torres|Torres]] {{gol|38}} <br> [[Cristhian Ledesma|Ledesma]] {{gol|74}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-31-52/goleadores/matchreport/108-copa-chile-2014/9235
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Bianco con V Rossa.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]] 
+|resultado   = 1:2''' (0:2)
+|visita      = [[Archivo:Negro yellow.png|20px]] [[Coquimbo Unido]]
+|fecha       = 24 de julio de 2014, 20:00
+|estadio     = [[Estadio Luis Valenzuela Hermosilla|Luis Valenzuela Hermosilla]]
+|ciudad      = [[Copiapó]]
+|asistencia  = 550
+|refe        = René de la Rosa
+|goleslocal  = [[Camilo Melivilú|Melivilú]] {{gol|88|pen.}}
+|golesvisita = R. Tarifeño {{gol|5}} <br> [[Alejandro Fiorina|Fiorina]] {{gol|35}} 
+|reporte     = http://anfp.cl/noticia/21539/coquimbo-unido-consigue-un-vital-triunfo-en-su-visita-a-copiapo
+}}
+<hr>
+
+'''Fecha 4'''
+{{partidos
+|local       = [[Archivo:Negro yellow.png|20px]] [[Coquimbo Unido]]
+|resultado   = 2:1''' (2:1)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 30 de julio de 2014, 15:30
+|estadio     = [[Estadio La Pampilla|La Pampilla]]
+|ciudad      = [[La Pampilla]]
+|asistencia  = 600
+|refe        = Nicolás Muñoz
+|goleslocal  = [[Richard Olivares|R. Olivares]] {{gol|33}} <br> M. Olivares {{gol|44}}
+|golesvisita = M. Flores {{gol|3|pen.}}
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/9159
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|resultado   = 4:0''' (2:0)
+|visita      = [[Archivo:600px Bianco con V Rossa.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]] 
+|fecha       = 28 de mayo de 2014, 19:00
+|estadio     = [[Estadio Francisco Sánchez Rumoroso|F. Sánchez Rumoroso]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 324
+|refe        = Cristián Droguett
+|goleslocal  = [[Aníbal Domeneghini|Domeneghini]] {{gol|3}} {{gol|36}} <br> E. Carvajal {{gol|55}} <br> [[Miguel Ángel Estay|Estay]] {{gol|60}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8607
+}}
+<hr>
+'''Fecha 5'''
+{{partidos
+|local       = [[Archivo:Negro yellow.png|20px]] [[Coquimbo Unido]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Archivo:600px Bianco con V Rossa.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]] 
+|fecha       = 31 de mayo de 2014, 16:00
+|estadio     = [[Estadio Francisco Sánchez Rumoroso|F. Sánchez Rumoroso]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 821
+|refe        = Francisco Gilabert
+|goleslocal  = M. Ávila {{gol|62}}
+|golesvisita = [[Anthony Tapia|Tapia]] {{gol|40}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8625
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|resultado   = 2:1''' (2:0)
+|visita      = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|fecha       = 1 de junio de 2014, 16:00
+|estadio     = [[Estadio Francisco Sánchez Rumoroso|F. Sánchez Rumoroso]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 677
+|refe        = René De la Rosa
+|goleslocal  = [[Gary Tello|Tello]] {{gol|1}} <br> B. Guajardo {{gol|34}}
+|golesvisita = F. Vásquez {{gol|78}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8635
+}}
+<hr>
+'''Fecha 6'''
+{{partidos
+|local       = [[Archivo:Arancione e Bianco.svg|20px]] [[Club de Deportes Cobresal|Cobresal]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Archivo:600px Bianco con V Rossa.png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]] 
+|fecha       = 4 de junio de 2014, 12:00
+|estadio     = [[Estadio El Cobre|El Cobre]]
+|ciudad      = [[El Salvador (Chile)|El Salvador]]
+|asistencia  = 100
+|refe        = Felipe González
+|goleslocal  = [[Lino Maldonado|Maldonado]] {{gol|42}} <br> N. Sepúlveda {{gol|90}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/8651
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Negro yellow.png|20px]] [[Coquimbo Unido]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px Granato.png|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|fecha       = 13 de agosto de 2014, 20:00
+|estadio     = [[Estadio Francisco Sánchez Rumoroso|F. Sánchez Rumoroso]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 3.067
+|refe        = Carlos Rumiano
+|goleslocal  = R. Tarifeño {{gol|57}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-01-21/2014-07-20-15-57-32/2014-02-03-21-22-06/tabla-de-posiciones/matchreport/108-copa-chile-2014/9196
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2014-15|2]]

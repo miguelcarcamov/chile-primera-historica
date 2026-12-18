@@ -1,0 +1,265 @@
+El '''Grupo 8 de la [[Copa Chile 2014-15|Copa Chile 2014-2015]]''' está integrado por [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]], [[Provincial Curicó Unido|Curicó Unido]], [[Club Deportivo Social y Cultural Iberia|Iberia]] y [[Club Deportivo Ñublense|Ñublense]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[File:Partial_view_of_Universidad_Católica_logo.jpg|60px]]
+!width=25%|[[Archivo:600px Bianco con diagonale Rossa.png|60px]]
+!width=25%|[[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|60px]]
+!width=25%|[[File:Flag red HEX-CE2931.svg|60px]]
+|-
+![[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+![[Provincial Curicó Unido|Curicó Unido]]
+![[Club Deportivo Social y Cultural Iberia|Iberia]]
+![[Club Deportivo Ñublense|Ñublense]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|
+|
+|
+|
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio San Carlos de Apoquindo|San Carlos]]'''<br />
+Ciudad:  [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''22.000'''<br />
+Club:  [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|'''[[Estadio La Granja]]'''<br />
+Ciudad:  [[Curicó]]<br />
+Capacidad: '''12.000'''<br />
+Club: [[Provincial Curicó Unido|Curicó Unido]]
+|'''[[Estadio Municipal de Los Ángeles|Municipal de Los Ángeles]]'''<br />
+Ciudad: [[Los Ángeles (Chile)|Los Ángeles]]<br />
+Capacidad: '''5.000'''<br />
+Club: [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|'''[[Estadio Bicentenario Municipal Nelson Oyarzún|Estadio Nelson Oyarzún]]'''<br />
+Ciudad: [[Chillán]]<br />
+Capacidad: '''12.000'''<br />
+Club: [[Club Deportivo Ñublense|Ñublense]]
+|}
+
+== Clasificación ==
+{|align="center" cellpadding="3" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=55%
+|- bgcolor=#006699 style="color:white;"
+!width=34% | Equipo
+!width=5% | Pts
+!width=5% | PJ
+!width=5% | PG
+!width=5% | PE
+!width=5% | PP
+!width=5% | GF
+!width=5% | GC
+!width=5% | Dif
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[File:Flag red HEX-CE2931.svg|20px]] '''[[Club Deportivo Ñublense|Ñublense]]'''
+|'''13'''||6||4||1||1||11||9||+2
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Bianco con diagonale Rossa.png|20px]] '''[[Provincial Curicó Unido|Curicó Unido]]'''
+|'''10'''||6||3||1||2||10||8||+2
+|- align="center" 
+|style="text-align:left;"|[[File:Partial_view_of_Universidad_Católica_logo.jpg|20px]] ''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]''
+|'''8'''||6||2||2||2||6||4||+2
+|- align="center" 
+|style="text-align:left;"|[[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] ''[[Club Deportivo Social y Cultural Iberia|Iberia]]''
+|'''2'''||6||0||2||4||5||11||-6
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{partidos
+|local       = [[File:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = 2:0''' (2:0)
+|visita      = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Provincial Curicó Unido|Curicó Unido]]
+|fecha       = 18 de mayo de 2014, 12:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes|Santiago (Las Condes)]]
+|asistencia  = 3.406
+|refe        = José Campusano
+|goleslocal  = [[Matías Jadue|Jadue]] {{gol|20}} {{gol|40}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8538
+}}
+<hr>
+{{partidos
+|local       = [[File:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|fecha       = 3 de septiembre de 2014, 15:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|asistencia  = 1.152
+|refe        = Cristián Andaur
+|goleslocal  = [[Gonzalo Godoy|Godoy]] {{gol|90}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-16-35/2014-07-28-19-30-08/tabla-acumulada/matchreport/108-copa-chile-2014/9236
+}}
+<hr>
+
+'''Fecha 2'''
+{{partidos
+|local       = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Provincial Curicó Unido|Curicó Unido]]
+|resultado   = 5:2''' (2:1)
+|visita      = [[File:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 21 de mayo de 2014, 15:30
+|estadio     = [[Estadio La Granja|Bicentenario La Granja]]
+|ciudad      = [[Curicó]]
+|asistencia  = 1.235
+|refe        = Francisco Gilabert
+|goleslocal  = [[Pablo Otárola|Otárola]] {{gol|14}} <br> [[Diego Barrios Suárez|Barrios]] {{gol|44}} {{gol|52}} <br> [[José Loncón|Loncón]] {{gol|69|pen.}} <br> F. Allende {{gol|90+2}}
+|golesvisita = [[Luciano Vázquez|Vázquez]] {{gol|9}} <br> [[Sebastián Varas|Varas]] {{gol|65}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8578
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|resultado   = 0:2''' (0:0)
+|visita      = [[File:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 23 de julio de 2014, 15:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzún|Bicentenario Nelson Oyarzún]]
+|ciudad      = [[Chillán]]
+|asistencia  = 872
+|refe        = Cristián Andaur
+|goleslocal  = 
+|golesvisita = [[Diego Rojas Orellana|Rojas]] {{gol|48}} <br> [[David Llanos|Llanos]] {{gol|69}}
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/9149
+}}
+<hr>
+
+'''Fecha 3'''
+{{partidos
+|local       = [[File:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[File:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 25 de mayo de 2014, 18:00
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzun|Bicentenario Nelson Oyarzun]]
+|ciudad      = [[Chillán]]
+|asistencia  = 2.388
+|refe        = Rafael Troncoso
+|goleslocal  = [[Luciano Vázquez|Vázquez]] {{gol|70}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8600
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|resultado   = 1:2''' (1:2)
+|visita      = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Provincial Curicó Unido|Curicó Unido]]
+|fecha       = 16 de julio de 2014, 15:30
+|estadio     = [[Estadio Municipal de Los Ángeles|Fiscal de Los Ángeles]]
+|ciudad      = [[Los Ángeles (Chile)|Los Ángeles]]
+|asistencia  = 971
+|refe        = Marcelo Sáez
+|goleslocal  = [[Eduardo Navea|Navea]] {{gol|6}}
+|golesvisita = [[Alejandro Camargo|Camargo]] {{gol|26}} <br> S. Catalán {{gol|44}}
+|reporte     = http://www.enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/9144
+}}
+<hr>
+
+'''Fecha 4'''
+{{partidos
+|local       = [[File:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[File:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 29 de mayo de 2014, 16:30
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes|Santiago (Las Condes)]]
+|asistencia  = 1.138
+|refe        = Christian Rojas
+|goleslocal  = [[Braulio Brizuela|Brizuela]] {{gol|63}}
+|golesvisita = [[Luciano Vázquez|Vázquez]] {{gol|55|pen.}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8612
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Provincial Curicó Unido|Curicó Unido]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|fecha       = 27 de julio de 2014, 15:30
+|estadio     = [[Estadio La Granja|Bicentenario La Granja]]
+|ciudad      = [[Curicó]]
+|asistencia  = 1.397
+|refe        = César Deischler
+|goleslocal  = [[Miguel Aceval|Aceval]] {{gol|11|pen.}}
+|golesvisita = [[Bryan Castillo|Castillo]] {{gol|70}}
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/9154
+}}
+<hr>
+
+'''Fecha 5'''
+{{partidos
+|local       = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Provincial Curicó Unido|Curicó Unido]]
+|resultado   = 1:0''' (0:0)
+|visita      = [[File:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha       = 1 de junio de 2014, 12:00
+|estadio     = [[Estadio La Granja|Bicentenario La Granja]]
+|ciudad      = [[Curicó]]
+|asistencia  = 2.360
+|refe        = Patricio Blanca
+|goleslocal  = [[José Loncón|Loncón]] {{gol|63}}
+|golesvisita = 
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-37-30/tabla-de-posiciones-2014/matchreport/108-copa-chile-2014/8629
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|resultado   = 2:4''' (2:4)
+|visita      = [[File:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|fecha       = 10 de septiembre de 2014, 15:30
+|estadio     = [[Estadio Municipal de Los Ángeles|Fiscal de Los Ángeles]]
+|ciudad      = [[Los Ángeles (Chile)|Los Ángeles]]
+|asistencia  = 185
+|refe        = Rafael Troncoso
+|goleslocal  = I. Herrera {{gol|34}} <br> [[Eduardo Navea|Navea]] {{gol|40}}
+|golesvisita = [[Jesús Silva|Silva]] {{gol|5}}, {{gol|41}} <br> [[Gabriel Rodríguez|Rodríguez]] {{gol|24}} <br> D. Cerda {{gol|43}}
+|reporte     = http://enelcamarin.cl/index.php/2014-02-03-21-31-52/goleadores/matchreport/108-copa-chile-2014/9229
+}}
+<hr>
+
+'''Fecha 6'''
+{{partidos
+|local       = [[File:Flag red HEX-CE2931.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+|resultado   = 2:1''' (0:1)
+|visita      = [[Archivo:600px Bianco con diagonale Rossa.png|20px]] [[Provincial Curicó Unido|Curicó Unido]]
+|fecha       = 13 de agosto de 2014, 15:30
+|estadio     = [[Estadio Bicentenario Municipal Nelson Oyarzun|Bicentenario Nelson Oyarzun]]
+|ciudad      = [[Chillán]]
+|asistencia  = 1.714
+|refe        = Marcelo Sáez
+|goleslocal  = J. Rojas {{gol|50}} <br> [[Tomás Lanzini|Lanzini]] {{gol|57}}
+|golesvisita = [[Martín Miguel Cortés|Cortés]] {{gol|18}}
+|reporte     = http://enelcamarin.cl/index.php/component/joomleague/matchreport/108-copa-chile-2014/9197
+}}
+<hr>
+{{partidos
+|local       = [[File:Partial_view_of_Universidad_Católica_logo.jpg|20px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado   = 1:1''' (1:1)
+|visita      = [[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]] [[Club Deportivo Social y Cultural Iberia|Iberia]]
+|fecha       = 13 de agosto de 2014, 20:00
+|estadio     = [[Estadio San Carlos de Apoquindo|San Carlos]]
+|ciudad      = [[Las Condes|Santiago (Las Condes)]]
+|asistencia  = 1.807
+|refe        = Franco Arrué
+|goleslocal  = [[Álvaro Ramos|Ramos]] {{gol|7}}
+|golesvisita = [[Cristián Muñoz Corrales|C. Muñoz]] {{gol|9}}
+|reporte     = http://www.enelcamarin.cl/index.php/2014-02-03-21-01-21/2014-07-20-15-57-32/2014-02-03-21-22-06/tabla-de-posiciones/matchreport/108-copa-chile-2014/9162
+}}
+<hr>
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2014-15]]

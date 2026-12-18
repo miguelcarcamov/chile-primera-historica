@@ -1,0 +1,413 @@
+{{AP|Copa Chile 2022}}
+Los cuartos de final de la Copa Chile 2022 correspondieron a la quinta instancia del torneo. Participaron ocho equipos y se jugaron cotejos de ida y vuelta con localías previamente designadas por sorteo. Los cuatro equipos clasificados avanzaron a semifinales.
+
+Cabe señalar que en cada partido disputado de Copa Chile, cada equipo debió incluir en cancha, en cualquier momento del encuentro, al menos tres jugadores chilenos nacidos desde el 1 de enero de 2001, los que debieron disputar, en conjunto, un mínimo de 180 minutos de juego.<ref name=basescopachile>{{Cita web|url=https://www.anfp.cl/documentos/53dd334e0460e8400b79a8a963c37726.pdf|título=Bases Campeonato Copa Chile Easy Temporada 2022}}</ref>
+
+== Enfrentamientos ==
+
+=== Ñublense vs. Huachipato ===
+{{Partido
+|fecha         = {{fecha|24|9|2022}}, 20:00
+|local         = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px Nero e Azzurro (Strisce)2.png|18px]]
+|resultado     = 1:0 {{sin negrita|(0:0)}}
+|visita        = [[Archivo:Flag red HEX-FF0000.svg|18px]] [[Club Deportivo Ñublense|Ñublense]]
+|goleslocal    = [[Cris Martínez|Martínez]] {{gol|70}}
+|golesvisita   = 
+|estadio       = [[Estadio Huachipato-CAP Acero|Huachipato]]
+|ciudad        = [[Talcahuano]]
+|asistencia    = 
+|refe          = Benjamín Saravia<ref name=arbitro4tosida>{{Cita web|url=https://campeonatochileno.cl/noticia/7718/los-arbitros-para-los-duelos-del-fin-de-semana|título=Designación de árbitros para la Copa Chile Easy, el Ascenso Betsson y la Segunda Grupo TX}}</ref>
+|reporte       = https://campeonatochileno.cl/noticia/7738/huachipato-logro-ajustado-triunfo-sobre-nublense
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_huachipato22h
+|pattern_b =_huachipato22h
+|pattern_ra=_huachipato22h
+|pattern_sh=
+|pattern_so=
+|leftarm=0000FF
+|body=0000FF
+|rightarm=0000FF
+|shorts=000000
+|socks=0000FF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la =_nublense22h
+|pattern_b=_nublense22h
+|pattern_ra =_nublense22h
+|pattern_sh =_shorts
+|pattern_so =_nublense22h
+|leftarm= FF0000
+|body = FF0000
+|rightarm= FF0000
+|shorts= FF0000
+|socks= FF0000
+}}
+|}
+{{Partido
+|fecha         = {{fecha|27|9|2022}}, 20:30
+|local         = [[Club Deportivo Ñublense|Ñublense]] [[Archivo:Flag red HEX-FF0000.svg|18px]]
+|resultado     = 2:1 {{sin negrita|(1:1)}}
+|global        = 2:2
+|visita        = [[Archivo:600px Nero e Azzurro (Strisce)2.png|18px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal    = [[Federico Mateos|Mateos]] {{gol|35}} <br> [[Alexander Aravena|Aravena]] {{gol|68}}
+|golesvisita   = {{gol|12}} [[Gonzalo Montes|Montes]]
+|estadio       = [[Estadio Bicentenario Municipal Nelson Oyarzún|Nelson Oyarzún]]
+|ciudad        = [[Chillán]]
+|asistencia    = 5.877
+|refe          = [[Piero Maza]]<ref name=arbitro4tosvuelta>{{Cita web|url=https://campeonatochileno.cl/noticia/7753/designacion-de-arbitros-para-la-copa-chile-easy|título=Designación de árbitros para la Copa Chile Easy}}</ref>
+|reporte       = https://campeonatochileno.cl/noticia/7761/huachipato-avanzo-a-semifinales-superando-a-nublense
+|penaltis1    = [[Bernardo Cerezo|Cerezo]] {{penfallo}} <br> [[Lorenzo Reyes|Reyes]] {{pengol}} <br> [[Fernando Cordero Fonseca|Cordero]] {{pengol}} <br> [[Federico Mateos|Mateos]] {{pengol}} <br> [[Manuel Rivera Zúñiga|Rivera]] {{pengol}} <br> [[Mathías Pinto|Pinto]] {{penfallo}} <br> [[Enzo Guerrero|Guerrero]] {{pengol}} <br> [[Cristián Meza|Meza]] {{penfallo}}
+|resultado penalti = 5:6
+|penaltis2    = {{pengol}} [[Gonzalo Montes|Montes]] <br> {{pengol}} [[Carlos Lobos Ubilla|Lobos]] <br> {{pengol}} [[Marcelo Cañete|Cañete]] <br> {{pengol}} [[Claudio Torres|Torres]] <br> {{penfallo}} [[Walter Mazzantti|Mazzantti]] <br> {{penfallo}} [[Benjamín Gazzolo|Gazzolo]] <br> {{pengol}} [[Yerko Urra|Urra]] <br> {{pengol}} [[Juan Córdova|Córdova]]
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la =_nublense22h
+|pattern_b=_nublense22h
+|pattern_ra =_nublense22h
+|pattern_sh =_shorts
+|pattern_so =_nublense22h
+|leftarm= FF0000
+|body = FF0000
+|rightarm= FF0000
+|shorts= FF0000
+|socks= FF0000
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_huachipato22a
+|pattern_b =_huachipato22a
+|pattern_ra=_huachipato22a
+|pattern_sh=
+|pattern_so=
+|leftarm=FFFFFF
+|body=FFFFFF
+|rightarm=FFFFFF
+|shorts=FFFFFF
+|socks=FFFFFF
+}}
+|}
+
+=== Cobreloa vs. Magallanes ===
+{{Partido
+|fecha         = {{fecha|23|9|2022}}, 12:30
+|local         = [[Deportes Magallanes|Magallanes]] [[Archivo:600px Celeste e Bianco (Strisce).png|18px]]
+|resultado     = 0:0
+|visita        = [[Archivo:Arancio Calama.png|18px]] [[Club de Deportes Cobreloa|Cobreloa]]
+|goleslocal    =
+|golesvisita   = 
+|estadio      = [[Estadio Municipal Luis Navarro Avilés|Luis Navarro]]
+|ciudad       = [[San Bernardo (Chile)|San Bernardo]]
+|asistencia    = 788
+|refe          = Héctor Jona<ref name=arbitro4tosida/>
+|reporte       = https://campeonatochileno.cl/noticia/7725/magallanes-y-cobreloa-no-se-hicieron-dano
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_whitestripes
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm= 99CCEE
+|body= 99CCEE
+|rightarm= 99CCEE
+|shorts=FFFFFF
+|socks=FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=
+|pattern_b=
+|pattern_ra=
+|pattern_sh=
+|pattern_so=
+|leftarm=FF6600
+|body=FF6600
+|rightarm=FF6600
+|shorts=FF6600
+|socks=FF7800
+|type_la=svg
+|type_b=svg
+|type_ra=svg
+|type_sh=svg
+|type_so=svg
+}}
+|}
+{{Partido
+|fecha         = {{fecha|29|9|2022}}, 17:30
+|local         = [[Club de Deportes Cobreloa|Cobreloa]] [[Archivo:Arancio Calama.png|18px]]
+|resultado     = 1:1 {{sin negrita|(0:0)}}
+|global        = 1:1
+|visita        = [[Archivo:600px Celeste e Bianco (Strisce).png|18px]] [[Deportes Magallanes|Magallanes]]
+|goleslocal    = [[David Escalante|Escalante]] {{gol|56|pen.}}
+|golesvisita   = {{gol|86}} [[Matías Vásquez|Vásquez]]
+|estadio       = [[Estadio Zorros del Desierto|Zorros del Desierto]]
+|ciudad        = [[Calama]]
+|asistencia    = 6.427
+|refe          = José Cabero<ref name=arbitro4tosvuelta/>
+|reporte       =
+|penaltis1    = [[Matías Cano|Cano]] {{penfallo}} <br> [[Bastián San Juan|San Juan]] {{pengol}} <br> [[Matías Ballini|Ballini]] {{penfallo}} <br> [[Brandon Cáceres|Cáceres]] {{pengol}}
+|resultado penalti = 2:4
+|penaltis2    = {{pengol}} [[César Cortés|Cortés]] <br> {{pengol}} [[Fernando Piñero|Piñero]] <br> {{pengol}} [[Felipe Flores Chandia|Flores]] <br> {{penfallo}} [[Tomás Aránguiz|Aránguiz]] <br> {{pengol}} [[David Salazar Bustamante|Salazar]]
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la =
+|pattern_b=
+|pattern_ra =
+|pattern_sh =
+|pattern_so =
+|leftarm=FF6600
+|body=FF6600
+|rightarm=FF6600
+|shorts=FF6600
+|socks=FF7800
+|type_la=svg
+|type_b=svg
+|type_ra=svg
+|type_sh=svg
+|type_so=svg
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_whitestripes
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm= 99CCEE
+|body= 99CCEE
+|rightarm= 99CCEE
+|shorts=FFFFFF
+|socks=FFFFFF
+}}
+|}
+
+=== Unión Española vs. Deportes Antofagasta ===
+{{Partido
+|fecha         = {{fecha|23|9|2022}}, 20:00
+|local         = [[Club de Deportes Antofagasta|Deportes Antofagasta]] [[Archivo:Bianco e Azzurro.png|18px]]
+|resultado     = 1:2 {{sin negrita|(1:2)}}
+|visita        = [[Archivo:Rosso e Giallo.png|18px]] [[Unión Española]]
+|goleslocal    = [[Ariel Uribe|Uribe]] {{gol|18}}
+|golesvisita   = {{gol|13}} [[Felipe Massri|Massri]] <br>  {{gol|43}} [[Octavio Rivero|Rivero]] 
+|estadio       = [[Estadio Regional Calvo y Bascuñán|Calvo y Bascuñán]]
+|ciudad        = [[Antofagasta]]
+|asistencia    = 
+|refe          = Ángelo Hermosilla<ref name=arbitro4tosida/>
+|reporte       = https://campeonatochileno.cl/noticia/7726/union-espanola-tomo-ventaja-sobre-antofagasta
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_antofagasta22h
+|pattern_b =_antofagasta22h
+|pattern_ra=_antofagasta22h
+|pattern_sh=_antofagasta22h
+|pattern_so=_antofagasta22h
+|leftarm= 1661D4
+|body = 1661D4
+|rightarm= FFFFFF
+|shorts= FFFFFF
+|socks= 062974
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_uespañola2021h
+|pattern_b=_uespañola2021h
+|pattern_ra=_uespañola2021h
+|pattern_sh=_uespañola2021h
+|pattern_so=_uespañola2021h
+|leftarm=D40000
+|body=D40000
+|rightarm=D40000
+|shorts=0048B6
+|socks=000000
+|type_la=svg
+|type_b=svg
+|type_ra=svg
+|type_sh=svg
+|type_so=svg
+}}
+|}
+{{Partido
+|fecha         = {{fecha|27|9|2022}}, 18:00
+|local         = [[Unión Española]] [[Archivo:Rosso e Giallo.png|18px]]
+|resultado     = 4:1 {{sin negrita|(1:1)}}
+|global        = 6:2
+|visita        = [[Archivo:Bianco e Azzurro.png|18px]] [[Club de Deportes Antofagasta|Deportes Antofagasta]]
+|goleslocal    = [[Diego Acevedo Godoy|Acevedo]] {{gol|27}} <br> [[Octavio Rivero|Rivero]] {{gol|68}} <br> [[Rodrigo Piñeiro|Piñeiro]] {{gol|71}} <br> [[Leandro Garate|Garate]] {{gol|85}}
+|golesvisita   = {{gol|32}} [[Bruno Pérez|Pérez]]
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 
+|refe          = [[Julio Bascuñán]]<ref name=arbitro4tosvuelta/>
+|reporte       = https://campeonatochileno.cl/noticia/7760/union-espanola-avanzo-a-semifinales-tras-golear-a-antofagasta
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_uespañola2021h
+|pattern_b=_uespañola2021h
+|pattern_ra=_uespañola2021h
+|pattern_sh=_uespañola2021h
+|pattern_so=_uespañola2021h
+|leftarm=D40000
+|body=D40000
+|rightarm=D40000
+|shorts=0048B6
+|socks=000000
+|type_la=svg
+|type_b=svg
+|type_ra=svg
+|type_sh=svg
+|type_so=svg
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_antofagasta22h
+|pattern_b =_antofagasta22h
+|pattern_ra=_antofagasta22h
+|pattern_sh=_antofagasta22h
+|pattern_so=_antofagasta22h
+|leftarm= 1661D4
+|body = 1661D4
+|rightarm= FFFFFF
+|shorts= FFFFFF
+|socks= 062974
+}}
+|}
+
+=== Universidad Católica vs. Universidad de Chile ===
+{{Partido
+|fecha         = {{fecha|25|9|2022}}, 17:30
+|local         = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px Blu.png|18px]]
+|resultado     = 1:0 {{sin negrita|(1:0)}}
+|visita        = [[Archivo:600px Bianco Con Striscia Blu.png|18px]] [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|goleslocal    = [[Cristian Palacios|Palacios]] {{gol|11}}
+|golesvisita   = 
+|estadio       = [[Estadio Santa Laura|Santa Laura]]
+|ciudad        = [[Independencia (Chile)|Independencia]]
+|asistencia    = 14.884
+|refe          = Nicolás Gamboa<ref name=arbitro4tosida/>
+|reporte       = https://campeonatochileno.cl/noticia/7749/universidad-de-chile-dio-el-primer-golpe-ante-la-uc
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la= _udechile22h
+|pattern_b = _udechile22h
+|pattern_ra= _udechile22h
+|pattern_sh= _udechile22h
+|pattern_so= _3_stripes_white
+|leftarm  = 0000FF
+|body     = 0000FF
+|rightarm = 0000FF
+|shorts   = 0000FF
+|socks    = 0000FF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la = _ucatolica2122h
+|pattern_b  = _ucatolica2122h
+|pattern_ra = _ucatolica2122h
+|pattern_sh = _shorts
+|pattern_so = _ucatolica1920h
+|leftarm  = FFFFFF
+|body     = FFFFFF
+|rightarm = FFFFFF
+|shorts   = FFFFFF
+|socks    = FFFFFF
+}}
+|}
+{{Partido
+|fecha         = {{fecha|13|10|2022}}, 19:00{{refn|group=n.|name=SuspUCUCH|El compromiso de vuelta estaba originalmente fijado el día 28 de septiembre en [[Valparaíso (Chile)|Valparaíso]]. Sin embargo, a los 5' del primer tiempo, el juez del compromiso determinó la suspensión del encuentro debido al lanzamiento de bombas de ruido al arquero [[Martín Parra]] de [[Club Universidad de Chile|Universidad de Chile]], lo que provocó que fuera trasladado a un centro asistencial de [[Santiago de Chile|Santiago]]<ref>{{cita web|título=Duelo entre la UC y la U en Copa Chile fue suspendido tras agresión al arquero Martín Parra|url=https://www.alairelibre.cl/noticias/deportes/futbol/copa-chile/duelo-entre-la-uc-y-la-u-en-copa-chile-fue-suspendido-tras-agresion-al/2022-09-28/180303.html|autor=Al Aire Libre|obra=alairelibre.cl|fecha=28 de septiembre de 2022|fechaacceso=29 de septiembre de 2022}}</ref>. Finalmente, en una reunión extraordinaria, la [[Federación de Fútbol de Chile]] resolvió que los minutos restantes del compromiso se deberán disputar a puertas cerradas en la fecha y hora señalada en [[Rancagua]].<ref>{{cita web|título=Duelo entre la UC y la U se terminará a puertas cerradas|url=https://www.alairelibre.cl/noticias/deportes/futbol/copa-chile/duelo-entre-la-uc-y-la-u-se-terminara-a-puertas-cerradas/2022-09-29/121014.html|autor=Al Aire Libre|obra=alairelibre.cl|fecha=29 de septiembre de 2022|fechaacceso=29 de septiembre de 2022}}</ref>. Además, el elenco cruzado no podrá recibir público el resto de esta edición de [[Copa Chile 2022|Copa Chile]].}}
+|local         = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] [[Archivo:600px Bianco Con Striscia Blu.png|18px]]
+|resultado     = 2:2 {{sin negrita|(1:1)}}
+|global        = 2:3
+|visita        = [[Archivo:600px Blu.png|18px]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Fernando Zampedri|Zampedri]] {{gol|5|pen.}} <br> [[Gonzalo Tapia|Tapia]] {{gol|90+2}}
+|golesvisita   = {{gol|13||67}} [[Cristian Palacios|Palacios]] 
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|asistencia    = 0
+|refe          = Felipe González<ref name=arbitro4tosvuelta/>
+|reporte       = https://campeonatochileno.cl/noticia/7870/la-u-es-el-ultimo-clasificado-a-semifinales
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la = _ucatolica2122h
+|pattern_b  = _ucatolica2122h
+|pattern_ra = _ucatolica2122h
+|pattern_sh = _ucatolica2122h
+|pattern_so = _ucatolica1920h
+|leftarm  = FFFFFF
+|body     = FFFFFF
+|rightarm = FFFFFF
+|shorts   = FFFFFF
+|socks    = FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la= _udechile22h
+|pattern_b = _udechile22h
+|pattern_ra= _udechile22h
+|pattern_sh= _udechile22a
+|pattern_so= _3_stripes_white
+|leftarm  = 0000FF
+|body     = 0000FF
+|rightarm = 0000FF
+|shorts   = 0000FF
+|socks    = 0000FF
+}}
+|}
+
+== Notas ==
+{{Listaref|group="n."}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2022]]

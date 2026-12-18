@@ -1,0 +1,247 @@
+El '''Grupo 2 de la [[Copa Chile 2012-2013]]''' está integrado por [[Club Deportes Concepción|Deportes Concepción]], [[Club de Deportes Lota Schwager|Lota Schwager]], [[Deportivo Ñublense|Ñublense]] y [[Club Deportivo Huachipato|Huachipato]]. Es uno de los dos grupos en esta edición del torneo que sus integrantes provengan de una sola región, en este caso, la [[Región del Biobio]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:Viola.svg|60px]]
+!width=25%|[[Archivo:Bianco Rosso e Verde.png|60px]]
+!width=25%|[[Archivo:600px Rosso e Rosso.png|60px]]
+!width=25%|[[Archivo:600px Nero e Azzurro (Strisce)2.png|60px]]
+|-
+![[Club Deportes Concepción|Deportes Concepción]]
+![[Club de Deportes Lota Schwager|Lota Schwager]]
+![[Deportivo Ñublense|Ñublense]]
+![[Club Deportivo Huachipato|Huachipato]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|[[Archivo:Estadio Collao.jpg|200px|border]]
+|[[Archivo:1parque alessandri.jpg|200px|border]]
+|[[Archivo:Estadio_Nelson_Oyarzún_de_Chillán.jpg|200px|border]]
+|[[Archivo:Gimnasiolatortugathno.jpg|200px|border]] 
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Municipal de Concepción|Estadio Collao]]'''<br />
+Ciudad:  [[Concepción (Chile)|Concepción]]<br />
+Capacidad: '''35.000'''<br />
+Club:  [[Club Deportes Concepción|Deportes Concepción]]
+|'''[[Estadio Municipal Federico Schwager|Estadio Federico Schwager]]'''<br />
+Ciudad:  [[Coronel (Chile)|Coronel]]<br />
+Capacidad: '''5.700'''<br />
+Club: [[Club de Deportes Lota Schwager|Lota Schwager]] 
+|'''[[Estadio Bicentenario Municipal Nelson Oyarzún|Estadio Nelson Oyarzún]]'''<br />
+Ciudad: [[Chillán]]<br />
+Capacidad: '''12.000'''<br />
+Club: [[Deportivo Ñublense|Ñublense]]
+|'''[[Estadio CAP]]'''<br />
+Ciudad: [[Talcahuano]]<br />
+Capacidad: '''10.500'''<br />
+Club: [[Club Deportivo Huachipato|Huachipato]]
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=50%
+|- bgcolor=#006699 style
+|- bgcolor=#006699 style="color:white;" align=center
+!width=50%|Equipo
+!width=6%|Pts
+!width=5%|PJ
+!width=5%|PG
+!width=5%|PE
+!width=6%|PP
+!width=6%|GF
+!width=6%|GC
+!width=6%|DG
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Nero e Azzurro (Strisce)2.png|20px]] '''[[Club Deportivo Huachipato|Huachipato]]'''
+|'''15'''||6||5||0||1||15||2||13
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:Bianco Rosso e Verde.png|20px]] '''[[Club de Deportes Lota Schwager|Lota Schwager]]'''
+|'''8'''||6||2||2||2||5||7||-2
+|- align=center 
+|style="text-align:left;"|[[Archivo:600px Rosso e Rosso.png|20px]] [[Deportivo Ñublense|Ñublense]] 
+|'''7'''||6||2||1||3||6||8||-2
+|- align=center 
+|style="text-align:left;"|[[Archivo:Viola.svg|20px]] [[Club Deportes Concepción|Deportes Concepción]]
+|'''4'''||6||1||1||4||4||13||-9
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{Partidos
+|local = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|resultado = 1:2''' (0:1)
+|visita = [[Club Deportes Concepción|Deportes Concepción]]
+|fecha = 8 de agosto de 2012
+|estadio = [[Estadio Municipal Federico Schwager|Estadio Federico Schwager]]
+|ciudad = [[Coronel (Chile)|Coronel]]
+|asistencia = 1.241
+|refe = Rafael Troncoso
+|goleslocal = [[Jordan Duran|Duran]] {{gol|55}}
+|golesvisita = [[José Torres (futbolista chileno)|Torres]] {{gol|11}}<br />[[Patricio Jerez Aguayo|Jerez]] {{gol|57}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=539&id_club_local=70&id_club_visita=65&imagen_local=/imagenes/clubes/thumbnail/d7d397a452dbba2efef8b7ef08e97c22.jpg&imagen_visita=/imagenes/clubes/thumbnail/5a2318a3b4254feb84213596217eb65c.jpg&local=Lota%20Schwager&visita=D%20Concepci%C3%B3n
+}}
+{{Partidos
+|local = [[Deportivo Ñublense|Ñublense]] 
+|resultado = 0:2''' (0:1)|
+|visita = [[Club Deportivo Huachipato|Huachipato]]
+|fecha = 8 de agosto de 2012
+|estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Estadio Nelson Oyarzún]]
+|ciudad = [[Chillán]]
+|asistencia = 2.148
+|refe = Cristián Andaur
+|goleslocal = 
+|golesvisita = [[Braian Rodríguez|Rodríguez]] {{gol|10}}<br />[[César Cortés|Cortés]] {{gol|66}} 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=540&id_club_local=50&id_club_visita=56&imagen_local=/imagenes/clubes/thumbnail/378cbcced037ab297f3809a87567f5e0.jpg&imagen_visita=/imagenes/clubes/thumbnail/d71489de07d0849ee5058f250932c860.jpg&local=%C3%91ublense&visita=Huachipato
+}}
+<br />'''Fecha 2'''
+{{Partidos
+|local = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|resultado = 1:0''' (1:0)|
+|visita = [[Deportivo Ñublense|Ñublense]]
+|fecha = 29 de agosto de 2012
+|estadio = [[Estadio Municipal Federico Schwager|Estadio Federico Schwager]]
+|ciudad = [[Coronel (Chile)|Coronel]]
+|asistencia = 1.037
+|refe = Nicolás Muñoz
+|goleslocal = [[Fabrizzio Cortés|Cortés]] {{gol|43}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=634&id_club_local=70&id_club_visita=50&imagen_local=/imagenes/clubes/thumbnail/d7d397a452dbba2efef8b7ef08e97c22.jpg&imagen_visita=/imagenes/clubes/thumbnail/378cbcced037ab297f3809a87567f5e0.jpg&local=Lota%20Schwager&visita=%C3%91ublense
+}}
+{{Partidos
+|local = [[Club Deportes Concepción|Deportes Concepción]]
+|resultado = 0:5''' (0:1)|
+|visita = [[Club Deportivo Huachipato|Huachipato]]
+|fecha = 29 de agosto de 2012
+|estadio = [[Estadio Municipal de Concepción|Estadio Municipal Alcaldesa Ester Roa]]
+|ciudad = [[Concepción (Chile)|Concepción]]
+|asistencia = 6.420
+|refe = Carlos Rumiano
+|goleslocal = 
+|golesvisita = [[Braian Rodríguez|Rodríguez]] {{gol|10}} {{gol|65}}<br />[[César Cortés|Cortés]] {{gol|50}}<br />[[Miguel Aceval|Aceval]] {{gol|72}}<br />[[Manuel Villalobos|Villalobos]] {{gol|90}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=635&id_club_local=65&id_club_visita=56&imagen_local=/imagenes/clubes/thumbnail/5a2318a3b4254feb84213596217eb65c.jpg&imagen_visita=/imagenes/clubes/thumbnail/d71489de07d0849ee5058f250932c860.jpg&local=D%20Concepci%C3%B3n&visita=Huachipato
+}}
+<br />'''Fecha 3'''
+{{Partidos
+|local = [[Deportivo Ñublense|Ñublense]]
+|resultado = 2:1''' (1:0)|
+|visita = [[Club Deportes Concepción|Deportes Concepción]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Estadio Nelson Oyarzún]]
+|ciudad = [[Chillán]]
+|asistencia = 4.682
+|refe = Cristián Andaur
+|goleslocal = [[Miguel Orellana|Orellana]] {{gol|25}} {{gol|67}}
+|golesvisita = [[Gustavo Ramírez (futbolista)|Ramírez]] {{gol|73}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=682&id_club_local=50&id_club_visita=65&imagen_local=/imagenes/clubes/thumbnail/378cbcced037ab297f3809a87567f5e0.jpg&imagen_visita=/imagenes/clubes/thumbnail/5a2318a3b4254feb84213596217eb65c.jpg&local=%C3%91ublense&visita=D%20Concepci%C3%B3n
+}}
+{{Partidos
+|local = [[Club Deportivo Huachipato|Huachipato]]
+|resultado = 3:0''' (2:0)|
+|visita = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio CAP]]
+|ciudad = [[Talcahuano]]
+|asistencia = 1.682
+|refe = José Henríquez
+|goleslocal = [[Nicolás Núñez|Núñez]] {{gol|9}}<br />[[Braian Rodríguez|Rodríguez]] {{gol|14}}<br />[[Miguel Aceval|Aceval]] {{gol|71}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=686&id_club_local=56&id_club_visita=70&imagen_local=/imagenes/clubes/thumbnail/d71489de07d0849ee5058f250932c860.jpg&imagen_visita=/imagenes/clubes/thumbnail/d7d397a452dbba2efef8b7ef08e97c22.jpg&local=Huachipato&visita=Lota%20Schwager
+}}
+<br />'''Fecha 4'''
+{{Partidos
+|local = [[Club Deportes Concepción|Deportes Concepción]]
+|resultado = 1:1''' (0:1)|
+|visita = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|fecha = 26 de septiembre de 2012
+|estadio = [[Estadio Municipal de Concepción|Estadio Municipal Alcaldesa Ester Roa]]
+|ciudad = [[Concepción (Chile)|Concepción]]
+|asistencia = 2.420
+|refe = Cristián Andaur
+|goleslocal = [[Darkin Serna|Serna]] {{gol|90+3}}
+|golesvisita = [[Alexis Salazar|Salazar]] {{gol|24|a.g.}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=700&id_club_local=65&id_club_visita=70&imagen_local=/imagenes/clubes/thumbnail/5a2318a3b4254feb84213596217eb65c.jpg&imagen_visita=/imagenes/clubes/thumbnail/d7d397a452dbba2efef8b7ef08e97c22.jpg&local=D%20Concepci%C3%B3n&visita=Lota%20Schwager
+}}
+{{Partidos
+|local = [[Club Deportivo Huachipato|Huachipato]]
+|resultado = 3:1''' (1:0)
+|visita = [[Deportivo Ñublense|Ñublense]]  
+|fecha = 3 de octubre de 2012
+|estadio = [[Estadio CAP]]
+|ciudad = [[Talcahuano]]
+|asistencia = 3.527
+|refe = Claudio Fuenzalida
+|goleslocal = [[Andrés Vilches|Vilches]] {{gol|11}}<br />[[Nicolás Núñez|Núñez]] {{gol|48}}<br />[[Daniel González Calvo|González]] {{gol|89}}
+|golesvisita = [[Isaac Díaz|Díaz]] {{gol|53}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=734&id_club_local=56&id_club_visita=50&imagen_local=/imagenes/clubes/thumbnail/d71489de07d0849ee5058f250932c860.jpg&imagen_visita=/imagenes/clubes/thumbnail/378cbcced037ab297f3809a87567f5e0.jpg&local=Huachipato&visita=%C3%91ublense
+}}
+<br />'''Fecha 5'''
+{{Partidos
+|local = [[Deportivo Ñublense|Ñublense]]
+|resultado = 1:1''' (1:0)|
+|visita = [[Club de Deportes Lota Schwager|Lota Schwager]] 
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio Bicentenario Municipal Nelson Oyarzún|Estadio Nelson Oyarzún]]
+|ciudad = [[Chillán]]
+|asistencia = 3.864
+|refe = Rafael Troncoso
+|goleslocal = [[Marcelo Jorquera|Jorquera]] {{gol|44}}
+|golesvisita = [[Patricio Jeria|Jeria]] {{gol|53}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=735&id_club_local=50&id_club_visita=70&imagen_local=/imagenes/clubes/thumbnail/378cbcced037ab297f3809a87567f5e0.jpg&imagen_visita=/imagenes/clubes/thumbnail/d7d397a452dbba2efef8b7ef08e97c22.jpg&local=%C3%91ublense&visita=Lota%20Schwager
+}}
+{{Partidos
+|local = [[Club Deportivo Huachipato|Huachipato]]
+|resultado = 2:0''' (1:0)|
+|visita = [[Club Deportes Concepción|Deportes Concepción]] 
+|fecha = 10 de octubre de 2012
+|estadio = [[Estadio CAP]]
+|ciudad = [[Talcahuano]]
+|asistencia = 5.379
+|refe = Cristián Andaur
+|goleslocal = [[Miguel Aceval|Aceval]] {{gol|29}}<br />[[Nicolás Núñez|Núñez]] {{gol|49}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=737&id_club_local=56&id_club_visita=65&imagen_local=/imagenes/clubes/thumbnail/d71489de07d0849ee5058f250932c860.jpg&imagen_visita=/imagenes/clubes/thumbnail/5a2318a3b4254feb84213596217eb65c.jpg&local=Huachipato&visita=D%20Concepci%C3%B3n
+}}
+<br />'''Fecha 6'''
+{{Partidos
+|local = [[Club de Deportes Lota Schwager|Lota Schwager]]
+|resultado = 1:0''' (0:0)|
+|visita = [[Club Deportivo Huachipato|Huachipato]] 
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Municipal Federico Schwager|Estadio Federico Schwager]]
+|ciudad = [[Coronel (Chile)|Coronel]]
+|asistencia = 635
+|refe = Rafael Troncoso
+|goleslocal = [[Jordan Durán|Durán]] {{gol|90}}
+|reporte = 
+}}
+{{Partidos
+|local = [[Club Deportes Concepción|Deportes Concepción]]
+|resultado = 0:2''' (0:2)|
+|visita = [[Deportivo Ñublense|Ñublense]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio El Morro|Estadio Ramón Unzaga]]
+|ciudad = [[Talcahuano]]
+|asistencia = 5.281
+|refe = José Henríquez
+|goleslocal = 
+|golesvisita = [[Cristóbal González|González]] {{gol|10}}<br />[[Richard Piñanez|Piñanez]] {{gol|25}}
+|reporte = 
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2012-2013]]

@@ -1,0 +1,487 @@
+{{AP|Copa Chile 2019}}
+En este anexo se muestra la Primera Fase de la [[Copa Chile 2019|Copa Chile MTS 2019]]. Participaron 32 equipos (5 de ellos invitados) y se jugó a partido único, los 16 equipos clasificados avanzaron a la [[Anexo:Segunda Fase de la Copa Chile 2019|Segunda Fase]]. En estos encuentros de partido único,  en el caso de igualdad en el marcador, apenas finalizado los 90 minutos de cada partido, estos se definieron mediante los [[tiros desde el punto penal]].
+
+== Participantes ==
+<!-- https://es.wikipedia.org/wiki/Plantilla:Geodatos_Chile para muestra de banderas de las regiones de Chile -->
+{| class="wikitable" style="font-size:90%; text-align: left; width: 100%;"
+|- align=center
+!Equipo
+!Categoría
+!Participaciones
+!Última participación
+!Mejor registro
+|- 
+| {{bandera|Región Metropolitana}} [[Athletic Club Barnechea|Barnechea]]
+| align=center rowspan=16 | [[Primera B de Chile|Primera B]]
+| align=center | 11
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2018|2018: Semifinales]]
+|- 
+| {{bandera|Antofagasta}} [[Club de Deportes Cobreloa|Cobreloa]]
+| align=center | 33
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Polla LAN Chile 1986#Campeón|1986: '''Campeón''']]
+|- 
+| {{bandera|Atacama}} [[Club de Deportes Copiapó|Deportes Copiapó]]
+| align=center | 13
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2015|2015: Cuartos de final]]
+|- 
+| {{bandera|Coquimbo}} [[Club de Deportes La Serena|Deportes La Serena]]
+| align=center | 35
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Preparación 1960|1960: '''Campeón''']]
+|- 
+| {{bandera|Región Metropolitana}} [[Club de Deportes Melipilla|Deportes Melipilla]]
+| align=center | 13
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2008-09|2008-09: Cuartos de final]]
+|- 
+| {{bandera|Los Lagos}} [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+| align=center | 21
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile Bicentenario|2010: Semifinales]]
+|- 
+| {{bandera|O'Higgins}} [[Club de Deportes Santa Cruz|Deportes Santa Cruz]]
+| align=center | 12
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2009#Tercera fase|2009: Tercera Fase]]
+|- 
+| {{bandera|Araucanía}} [[Club de Deportes Temuco|Deportes Temuco]]
+| align=center | 31
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile|1984, 1998: Semifinales]]
+|- 
+| {{bandera|Los Ríos}} [[Club de Deportes Valdivia|Deportes Valdivia]]
+| align=center | 12
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Coca-Cola DIGEDER 1989|1989: Semifinales]]
+|- 
+| {{bandera|Región Metropolitana}} [[Deportes Magallanes|Magallanes]]
+| align=center | 33
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2011|2011: Finalista]]
+|- 
+| {{bandera|Ñuble}} [[Club Deportivo Ñublense|Ñublense]]
+| align=center | 25
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 1995|1995: Semifinales]]
+|- 
+| {{bandera|Maule}} [[Club Social de Deportes Rangers|Rangers]]
+| align=center | 36
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 1996|1996: Finalista]]
+|- 
+| {{bandera|Valparaíso}} [[San Luis de Quillota|San Luis]]
+| align=center | 25
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 1958|1958: Semifinales]]
+|- 
+| {{bandera|Región Metropolitana}} [[Club de Deportes Santiago Morning|Santiago Morning]]
+| align=center | 23
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Apertura 2000|2000: Finalista]]
+|- 
+| {{bandera|Valparaíso}} [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+| align=center | 36
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile|1958, 1961, 2017: '''Campeón''']]
+|- 
+| {{bandera|Valparaíso}} [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+| align=center | 32
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2009|2009: '''Campeón''']]
+|- 
+| {{bandera|O'Higgins}} [[Colchagua Club de Deportes|Colchagua]]
+| align=center rowspan=11 | [[Segunda División Profesional de Chile|Segunda División Profesional]]
+| align=center | 18
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2018#Fase Final|2018: Octavos de final]]
+|- bgcolor=#DOE7FF
+| {{bandera|Región Metropolitana}} [[Deportes Colina]]
+| align=center | 1
+| align=center | ''Debutante''
+| align=center | -
+|- 
+| {{bandera|Región Metropolitana}} [[Club de Deportes Recoleta|Deportes Recoleta]]
+| align=center | 2
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2018#Primera Fase|2018: Primera Fase]]
+|- 
+| {{bandera|Atacama}} [[Club de Deportes Vallenar|Deportes Vallenar]]
+| align=center | 2
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2018#Primera Fase|2018: Primera Fase]]
+|- 
+| {{bandera|Biobío}} [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] 
+| align=center | 22
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Polla LAN Chile 1986#Final|1986: Finalista]]
+|- 
+| {{bandera|O'Higgins}} [[Club Deportivo General Velásquez|General Velásquez]]
+| align=center | 7
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2018#Segunda Fase|2018: Segunda Fase]]
+|- 
+| {{bandera|Biobío}} [[Deportes Iberia|Iberia]]
+| align=center | 10
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2017#Cuartos de Final|2017: Cuartos de final]]
+|- 
+| {{bandera|Maule}} [[Club de Deportes Independiente de Cauquenes|Independiente]]
+| align=center | 6
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2018#Segunda Fase|2018: Segunda Fase]]
+|- 
+| {{bandera|Región Metropolitana}} [[Lautaro de Buin]]
+| align=center | 4
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile 2011|2011 Fase Final - Ronda 1]]
+|- 
+|{{bandera|Valparaíso}} [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]]
+| align=center | 11
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile|1962, 1975, 2010, 2011, 2012-13: Segunda Fase]]
+|- 
+| {{bandera|Arica y Parinacota}} [[Club Deportivo San Marcos de Arica|San Marcos de Arica]]
+| align=center | 24
+| align=center | [[Copa Chile 2018|2018]]
+| align=center | [[Copa Chile|1982, 2014-15: Cuartos de final]]
+|- 
+| {{bandera|Biobío}} [[Club Social y de Deportes Concepción|Deportes Concepción]]
+| align=center rowspan=5 | [[Tercera División A de Chile|Tercera División A]]
+| align=center | 28
+| align=center | [[Copa Chile 2015|2015]]
+| align=center | [[Copa Chile Bicentenario|2010: Finalista]]
+|- 
+| {{bandera|O'Higgins}} [[Deportes Rengo]]
+| align=center | 3
+| align=center | [[Copa Chile 2011|2011]]
+| align=center | [[Copa Chile Bicentenario|2010: Tercera Ronda]]
+|- bgcolor=#DOE7FF 
+| {{bandera|Araucanía}} [[Deportivo Pilmahue]]
+| align=center | 1
+| align=center | ''Debutante''
+| align=center | -
+|- 
+| {{bandera|Los Lagos}} [[Club de Deportes Osorno|Provincial Osorno]]
+| align=center | 17
+| align=center | [[Copa Chile 2012-13|2012-13]]
+| align=center | [[Copa Chile 1989|1989: Cuartos de final]]
+|- 
+| {{bandera|Valparaíso}} [[Club Deportivo Trasandino de Los Andes|Trasandino]]
+| align=center | 21
+| align=center | [[Copa Chile 2012-13|2012-13]]
+| align=center | [[Copa Chile 1959|1959: Cuartos de final]]
+|}
+
+== Partidos ==
+* Programación - Fuente: [http://anfp.cl/programacion/copachile ANFP]
+
+{{Partido
+|local           = [[Deportes Colina]] [[Archivo:Sports flag icons - Yellow-green navy blue.svg|20px]]
+|visita          = [[Archivo:Bianco e Nero V.png|20px]] [[Club de Deportes Santiago Morning|Santiago Morning]]
+<!-- Datos generales -->
+|fecha           = {{fecha|23|3|2019}},  17:30
+|estadio         = [[Estadio Municipal de Lo Barnechea|Municipal]]
+|ciudad          = [[Lo Barnechea]]
+|asistencia      = 269
+|árbitro         = {{Bandera|CHI}} Cristián Droguett
+<!-- Estadísticas -->
+|resultado       = 1:3''' (0:1)
+|goleslocal      = [[Sebastián Julio|Julio]] {{gol|49}}
+|golesvisita     = [[Sebastián Contreras|Contreras]] {{gol|7}}<br> [[Jorge Gatica|Gatica]] {{gol|59}}<br> [[Gonzalo Reyes|Reyes]] {{gol|63}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/23/56501/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = Deportes Rengo [[Archivo:600px_Blu_Giallo_e_Blu_(Strisce_Orizzontali)_4.png|20px]]
+|visita          = [[Archivo:600px Blu Giallo e Blu (Strisce Orizzontali).png|20px]] [[Athletic Club Barnechea|Barnechea]]
+<!-- Datos generales -->
+|fecha           = {{fecha|23|3|2019}},  17:30
+|estadio         = [[Estadio Municipal Guillermo Guzmán Díaz|Guillermo Guzmán Díaz]]
+|ciudad          = [[Rengo (Chile)|Rengo]]
+|asistencia      = 
+|árbitro         = {{Bandera|CHI}} Nicolás Zamorano
+<!-- Estadísticas -->
+|resultado       = 2:3''' (0:1)
+|goleslocal      = [[Ernesto Rojas Gana|Rojas]] {{gol|55}}<br> [[José González|González]] {{gol|69}}
+|golesvisita     = [[Francisco Arriagada|Arriagada]] {{gol|45+1}}<br> [[Joaquín Díaz|Díaz]] {{gol|53}}<br>[[Allan Luttecke|Luttecke]] {{penalti|74}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/23/56512/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club Deportivo Trasandino de Los Andes|Trasandino]] [[Archivo:Verde e Bianco (Strisce)2.png|20px]]
+|visita          = [[Archivo:Giallo e Nero.svg|20px]] [[San Luis de Quillota]] 
+<!-- Datos generales -->
+|fecha           = {{fecha|23|3|2019}}, 17:30
+|estadio         = [[Estadio Regional de Los Andes|Regional]]
+|ciudad          = [[Los Andes (Chile)|Los Andes]]
+|asistencia      = 842
+|árbitro         = {{Bandera|CHI}} Claudio Cevasco
+<!-- Estadísticas -->
+|resultado       = 0:0
+|goleslocal      = 
+|golesvisita     = 
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/23/56523/
+|penaltis1 = [[Sebastián Pino|Pino]] {{pengol}}<br> [[Alejandro Fariña|Fariña]] {{pengol}}<br> [[Simón Arias|Arias]] {{pengol}}<br> [[Janson Novoa|Novoa]]] {{pengol}}
+|resultado penalti = 4:1
+|penaltis2 = {{pengol}} [[Sebastián Parada|Parada]] <br>{{penfallo}} [[Iván Sandoval|Sandoval]]<br>{{penfallo}} [[Felipe Escobar|Escobar]]
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club Social y Deportivo San Antonio Unido|San Antonio Unido]] [[Archivo:Viola.svg|20px]]
+|visita          = [[Archivo:Granata flag.svg|20px]] [[Club de Deportes La Serena|Deportes La Serena]]
+<!-- Datos generales -->
+|fecha           = {{fecha|23|3|2019}}, 17:30
+|estadio         = Municipal
+|ciudad          = [[Cartagena (Chile)|Cartagena]]
+|asistencia      = 
+|árbitro         = {{Bandera|CHI}} Felipe Jara
+<!-- Estadísticas -->
+|resultado       = 1:2''' (1:2)
+|goleslocal      = [[Luciano Díaz|Díaz]] {{gol|8}}
+|golesvisita     = [[Javier Bayk|Bayk]] {{gol|24}}<br>[[Sebastián Rivera|Rivera]] {{gol|41}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/23/56525/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Deportes Iberia|Iberia]] [[Archivo:600px vertical stripes Blue HEX-0E3193 Red HEX-FF0000.svg|20px]]
+|visita          = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Ñublense|Ñublense]]
+<!-- Datos generales -->
+|fecha           = {{fecha|23|3|2019}}, 18:00
+|estadio         = [[Estadio Municipal de Los Ángeles|Municipal]]
+|ciudad          = [[Los Ángeles (Chile)|Los Ángeles]]
+|asistencia      = 912
+|árbitro         = {{Bandera|CHI}} Fernando Vejar
+<!-- Estadísticas -->
+|resultado       = 1:2''' (0:1)
+|goleslocal      = [[Álex Díaz|Díaz]] {{gol|69}}
+|golesvisita     = [[David Escalante|Escalante]] {{gol|31}}<br> [[Brayan Valdivia|Valdivia]] {{gol|73}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/23/56527/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club de Deportes Vallenar|Deportes Vallenar]] [[Archivo:Verde e Bianco (Strisce)2.png|20px]]
+|visita          = [[Archivo:600px Bianco e Grigio (Strisce Orizzontali).png|20px]] [[Club de Deportes Copiapó|Deportes Copiapó]]
+<!-- Datos generales -->
+|fecha           = {{fecha|23|3|2019}}, 18:00
+|estadio         = [[Estadio Municipal Nelson Rojas|Nelson Rojas]]
+|ciudad          = [[Vallenar]]
+|asistencia      = 
+|árbitro         = {{Bandera|CHI}} Nicolás Medina
+<!-- Estadísticas -->
+|resultado       = 2:1''' (0:0)
+|goleslocal      = [[Fidel Córdova|Córdova]] {{gol|58}}, {{gol|70}}
+|golesvisita     = [[Francisco Vazzoler|Vazzoler]] {{gol|81}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/23/56529/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club Deportivo Arturo Fernández Vial|Fernández Vial]] [[Archivo:600px Nero e Giallo (Strisce).svg|20px]]
+|visita          = [[Archivo:600px Bianco Verdi Franjas.png|20px]] [[Club de Deportes Temuco|Deportes Temuco]]
+<!-- Datos generales -->
+|fecha           = {{fecha|23|3|2019}}, 20:00
+|estadio         = [[Estadio Ester Roa Rebolledo|Ester Roa]]
+|ciudad          = [[Concepción (Chile)|Concepción]]
+|asistencia      = 3.502
+|árbitro         = {{Bandera|CHI}} Nicolás Gamboa
+<!-- Estadísticas -->
+|resultado       = 2:2''' (1:1)
+|goleslocal      = [[Carlos Vásquez|Vásquez]] {{gol|4}}<br>[[Franco Ortega|Ortega]] {{gol|78}}
+|golesvisita     = [[Bryan Taiva|Taiva]] {{gol|42}}<br>[[Jonathan Requena|Requena]] {{gol|90+2}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/23/56531/
+|penaltis1 = [[Cristóbal Parry|Parry]] {{pengol}}<br>[[Vincent Salas|Salas]] {{pengol}}<br>[[Gerson Valle|Valle]] {{penfallo}}<br> [[Carlos Vásquez|Vásquez]] {{penfallo}}<br> [[José Navarrete|Navarrate]] {{penfallo}}
+|resultado penalti = 2:3
+|penaltis2 = {{penfallo}} [[Joaquín Aros|Aros]]<br>{{penfallo}} [[Sebastián Dominguez|Domínguez]]<br>{{pengol}} [[Reiner Castro|Castro]]<br>{{pengol}} [[Bryan Taiva|Taiva]]<br>{{pengol}} [[Leonardo Espinoza|Espinoza]]
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club de Deportes Osorno|Provincial Osorno]] [[Archivo:600px Blu e Bianco4.png|20px]]
+|visita          = [[Archivo:Bianco e Verde2.svg|20px]] [[Club de Deportes Puerto Montt|Deportes Puerto Montt]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 12:00
+|estadio         = [[Estadio Parque Municipal|Parque Municipal]]
+|ciudad          = [[Valdivia (Chile)|Valdivia]]
+|asistencia      = 352
+|árbitro         = {{Bandera|CHI}} Patricio Blanca
+<!-- Estadísticas -->
+|resultado       = 1:3''' (0:2)
+|goleslocal      = [[Bastián Lecaros|Lecaros]] {{penalti|51}}
+|golesvisita     = [[Jonathan Rebolledo|Rebolledo]] {{gol|15}}<br>[[Richard Barroilhet|Barroilhet]] {{gol|45}}<br>[[Ignacio Lemmo|Lemmo]] {{gol|72}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/56831/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club de Deportes Recoleta|Deportes Recoleta]] [[Archivo:Bianco e Blu.png|20px]]
+|visita          = [[Archivo:Flag red HEX-FF0000.svg|20px]] [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 17:30
+|estadio         = Leonel Sánchez
+|ciudad          = [[Recoleta (Chile)|Recoleta]]
+|asistencia      = 
+|árbitro         = {{Bandera|CHI}} Rodrigo Carvajal
+<!-- Estadísticas -->
+|resultado       = 0:0
+|goleslocal      = 
+|golesvisita     = 
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/56817/
+|penaltis1 = [[Diego Cuéllar|Cuéllar]] {{pengol}} <br> [[Luis Pacheco Báez|Pacheco]] {{pengol}} <br> [[Rodrigo Moya|Moya]] {{pengol}} <br> [[Leandro Cañete|Cañete]] {{pengol}} <br> [[Ángel Rojas Ortega|Rojas]] {{pengol}} <br> [[Vicente Starikoff]] {{pengol}} <br> [[Alejandro Hincapié|Hincapié]] {{penfallo}}
+|resultado penalti = 6:7
+|penaltis2 = {{pengol}} [[Franco Caballero|Caballero]] <br> {{pengol}} [[Bryan Cortés|Cortés]] <br> {{pengol}} [[Gonzalo Álvarez|Álvarez]] <br> {{pengol}} [[Leandro Fioravanti|Fioravanti]]  <br> {{pengol}} [[Ignacio Mesías|Mesías]] <br> {{pengol}} [[Bruno Martini|Martini]] <br> {{pengol}} [[Andrés Fernández|Fernández]]
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club Deportivo San Marcos de Arica|San Marcos de Arica]] [[Archivo:Blu e Azzurro.svg|20px]]
+|visita          = [[Archivo:Arancio Calama.png|20px]] [[Club de Deportes Cobreloa|Cobreloa]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 17:30
+|estadio         = [[Estadio Carlos Dittborn|Carlos Dittborn]]
+|ciudad          = [[Arica]]
+|asistencia      = 1.834
+|árbitro         = {{Bandera|CHI}} Miguel Araos
+<!-- Estadísticas -->
+|resultado       = 3:1''' (1:0)
+|goleslocal      = [[Mauricio Godoy|Godoy]] {{gol|20}}<br> [[Eduardo Vilches Araneda|Vilches]] {{penalti|63}}, {{gol|90+3}}
+|golesvisita     = [[Kevin Mundaca|Mundaca]] {{gol|79}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/56819/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Lautaro de Buin]] [[Archivo:Sports flag icons - Gold black gold bars.svg|20px]]
+|visita          = [[Archivo:Bianco e Blu.png|20px]] [[Club de Deportes Melipilla|Deportes Melipilla]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 17:30
+|estadio         = [[Estadio Municipal de San Bernardo|Luis Navarro Avilés]]
+|ciudad          = [[San Bernardo (Chile)|San Bernardo]]
+|asistencia      = 
+|árbitro         = {{Bandera|CHI}} Diego Vidal
+<!-- Estadísticas -->
+|resultado       = 0:3''' (0:1)
+|goleslocal      = 
+|golesvisita     = [[Diego Fuentes|Fuentes]] {{autogol|31}}<br>[[Nelson Sepúlveda|Sepúlveda]] {{gol|63}}<br>[[Gonzalo Sosa|Sosa]] {{gol|77}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/56822/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club Deportivo General Velásquez|General Velásquez]] [[Archivo:600px bisection vertical striped HEX-0B6238 White.svg|20px]]
+|visita          = [[Archivo:600px Celeste e Bianco (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 17:30
+|estadio         = [[Estadio Municipal Augusto Rodríguez|Augusto Rodríguez]]
+|ciudad          = [[San Vicente de Tagua Tagua|San Vicente]]
+|asistencia      = 872
+|árbitro         = {{Bandera|CHI}} Cristian Galaz
+<!-- Estadísticas -->
+|resultado       = 1:4''' (0:1)
+|goleslocal      = [[Nahuel Donadell|Donadell]] {{gol|67}}
+|golesvisita     = Thomas Jones {{gol|14}}<br> Diego Huerta {{gol|49}}<br> Matías Pinto {{gol|54}}<br>[[Albano Becica|Becica]] {{penalti|73}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/56825/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Colchagua Club de Deportes|Colchagua]] [[Archivo:600 px Bianco Azzurroe Blu.png|20px]]
+|visita          = [[Archivo:600px Bianco (Franje Grana-Blu).png|20px]] [[Club de Deportes Santa Cruz|Deportes Santa Cruz]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 17:30
+|estadio         = [[Estadio Municipal Jorge Silva Valenzuela|Jorge Silva]]
+|ciudad          = [[San Fernando (Chile)|San Fernando]]
+|asistencia      = 1.245
+|árbitro         = {{Bandera|CHI}} Víctor Abarzua
+<!-- Estadísticas -->
+|resultado       = 1:1''' (0:0)
+|goleslocal      = [[Roberto Riveros|Riveros]] {{gol|63}}
+|golesvisita     = [[Diego Urquieta|Urquieta]] {{gol|86}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/56827/
+|penaltis1 = [[Nicolas Carvajal|Carvajal]] {{pengol}} <br> [[Nicolás Astete|Astete]] {{pengol}} <br> [[Matías Rubio|Rubio]] {{pengol}} <br> [[Roberto Riveros|Riveros]] {{pengol}} <br> [[Lucas Martínez|Martínez]] {{penfallo}}
+|resultado penalti = 4:5
+|penaltis2 = {{pengol}} Diego Urquieta <br> {{pengol}} [[Christopher Penroz|Penroz]] <br> {{pengol}} [[Diego Silva Fuentes|Silva]] <br> {{pengol}} [[Andrés Segovia|Segovia]] <br> {{pengol}} [[Rodrigo Paillaqueo|Paillaqueo]]
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club de Deportes Independiente de Cauquenes|Independiente]] [[Archivo:Flag red HEX-FF0000.svg|20px]]
+|visita          = [[Archivo:600px pentasection vertical Black HEX-DE1100.svg|20px]] [[Club Social de Deportes Rangers|Rangers]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 17:30
+|estadio         = [[Estadio Municipal Miguel Alarcón Osores|Miguel Alarcón Osores]]
+|ciudad          = [[Cauquenes]]
+|asistencia      = 913
+|árbitro         = {{Bandera|CHI}} Manuel Vergara
+<!-- Estadísticas -->
+|resultado       = 2:2''' (2:1)
+|goleslocal      = [[José Torres Estrada|Torres]] {{gol|30}}<br> [[Cristopher Lara|Lara]] {{gol|42}}
+|golesvisita     = [[Michael Ríos|Ríos]] {{gol|6}}<br>[[Felipe Fritz|Fritz]] {{gol|78}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/57083/
+|penaltis1 = [[José Fabiano Torres|Torres]] {{pengol}} <br> [[Walter Aguilar|Aguilar]] {{penfallo}} <br> [[Gustavo León Morales|León]] {{pengol}} <br> [[Daniel Benavente|Benavente]] {{pengol}}
+|resultado penalti = 3:5
+|penaltis2 = {{pengol}} [[Michael Ríos|Ríos]] <br> {{pengol}} [[Christian Pavez|Pavez]] <br> {{pengol}} [[Cristian Arrué|Arrué]] <br> {{pengol}} [[Diego Pezoa|Pezoa]] <br> {{pengol}} [[Jorge Luna|Luna]]
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = Deportivo Pilmahue [[Archivo:600px VerdiCL.png|20px]]
+|visita          = [[Archivo:600px Bianco e Rosso.png|20px]] [[Club de Deportes Valdivia|Deportes Valdivia]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 17:30
+|estadio         = [[Estadio Municipal Matías Vidal Pérez|Matías Vidal Pérez]]
+|ciudad          = [[Villarrica (Chile)|Villarrica]]
+|asistencia      = 1.215
+|árbitro         = {{Bandera|CHI}} Cristián Andaur
+<!-- Estadísticas -->
+|resultado       = 0:2''' (0:0)
+|goleslocal      = 
+|golesvisita     = [[Francisco Ibáñez Campos|Ibáñez]] {{gol|59}}<br>[[Christopher Ojeda|Ojeda]] {{gol|88}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/56829/
+}}
+<hr style="border:1px dotted" />
+{{Partido
+|local           = [[Club Social y de Deportes Concepción|Deportes Concepción]] [[Archivo:600px ViolaClare.png|20px]]
+|visita          = [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+<!-- Datos generales -->
+|fecha           = {{fecha|24|3|2019}}, 17:30
+|estadio         = [[Estadio Ester Roa Rebolledo|Ester Roa]]
+|ciudad          = [[Concepción (Chile)|Concepción]]
+|asistencia      = 12.958
+|árbitro         = {{Bandera|CHI}} Juan Lara
+<!-- Estadísticas -->
+|resultado       = 1:4''' (0:2)
+|goleslocal      = [[Matías Reyes|Reyes]] {{gol|60}}
+|golesvisita     = [[Enzo Gutiérrez|Gutiérrez]] {{gol|8}}, {{gol|47}}<br>[[Francisco Castro|Castro]] {{gol|10}}<br>[[Matías Marín|Marín]] {{gol|62}}
+<!-- Pie -->
+|reporte         = https://enelcamarin.cl/2019/03/24/56833/
+}}
+
+== Véase también ==
+
+* [[Temporada 2019 del fútbol chileno]]
+* [[Primera División de Chile 2019|Primera División 2019]]
+* [[Primera B de Chile 2019|Primera B 2019]]
+* [[Segunda División Profesional de Chile 2019|Segunda División Profesional 2019]]
+* [[Tercera División A de Chile 2019|Tercera División A 2019]]
+* [[Tercera División B de Chile 2019|Tercera División B 2019]]
+* [[Anexo:Segunda Fase de la Copa Chile 2019|Segunda Fase de la Copa Chile 2019]]
+* [[Anexo:Octavos de Final de la Copa Chile 2019|Octavos de Final de la Copa Chile 2019]]
+* [[Anexo:Cuartos de Final de la Copa Chile 2019|Cuartos de Final de la Copa Chile 2019]]
+* [[Anexo:Semifinales de la Copa Chile 2019|Semifinales de la Copa Chile 2019]]
+* [[Anexo:Finales de la Copa Chile 2019|Finales de la Copa Chile 2019]]
+* [[Supercopa de Chile 2019]]
+* [[Canal del Fútbol|CDF]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2019]]
+[[Categoría:Detalle de resultados de la Copa Chile]]

@@ -1,0 +1,97 @@
+{{AP|Copa Chile 2025}}
+En este anexo se muestra las '''semifinales''' de la '''[[Copa Chile 2025]]'''. Participaron 4 equipos y se jugó partidos de ida y vuelta, los 2 equipos clasificados avanzaron a la [[Anexo:Final de la Copa Chile 2025|final]]. En estos encuentros no rigió la [[regla del gol de visitante]] y en el caso de igualdad en el marcador global estos se hubiesen definido mediante los [[tiros desde el punto penal]].<ref>{{cita web|url=https://www.alairelibre.cl/noticias/deportes/futbol/copa-chile/fixture-de-la-copa-chile-2025-partidos-equipos-llaves-formato/2025-01-20/171405.html|título=Fixture de la Copa Chile 2025: partidos, equipos, llaves, formato, calendario, cuadro y resultados|obra=[[Cooperativa Deportes|al aire libre]]|fechaacceso=12 de julio de 2025}}</ref><ref>{{cita web|url=https://chile.as.com/resultados/futbol/copa_chile/calendario/|título=Calendario Copa Chile 2025|obra=Chile.as|fechaacceso=12 de julio de 2025}}</ref><ref>{{cita web|url=https://cooperativa.cl/noticias/deportes/futbol/copa-chile/las-llaves-de-las-semifinales-de-la-copa-chile-2025/2025-07-16/200632.html|título=Las llaves de las semifinales de la Copa Chile 2025|obra=[[Cooperativa Deportes|al aire libre]]|fechaacceso=16 de julio de 2025}}</ref>
+
+== Clasificados ==
+: {{small|'''#.°:''' ranking actual de la [https://www.anfp.cl/wp-content/uploads/2025/01/Ranking-CopaChile-2025-VF.pdf Copa Chile]}}
+{| class="wikitable" style="background:#f9f9f9; white-space:nowrap; font-size:90%;"
+|- style="vertical-align:top;"
+!style="min-width:18em; background:#CCDDCC; color:#000000;"|Primera División
+|- style="vertical-align:top;"
+|
+* {{flagbdr|600px_Nero_e_Azzurro_(Strisce)2.png}} [[Club Deportivo Huachipato|Huachipato]] {{small|(9)}}<ref name="semis">{{cita web|url=https://www.t13.cl/noticia/deportes13/semifinales-copa-chile-2025-rivales-partidos-resultados-16-7-2025|título=Semifinales de la Copa Chile 2025: Rivales, partidos y resultados|obra=[[D13|Deportes 13]]|fechaacceso=16 de julio de 2025}}</ref>
+* {{flagbdr|Verde_e_Bianco.png}} [[Audax Italiano]] {{small|(11)}}<ref name="semis"/>
+* {{flagbdr|Flag maroon HEX-7B1018.svg}} [[Club de Deportes La Serena|Deportes La Serena]] {{small|(21)}}<ref name="semis"/>
+* {{flagbdr|600px solid HEX-FF0000.svg}} [[Club de Deportes Limache|Deportes Limache]] {{small|(41)}}<ref>{{cita web|url=https://redgol.cl/chile/coquimbo-unido-2-3-deportes-limache-cronica-y-goles-por-cuartos-de-final-vuelta-de-copa-chile|título=El Tomate Mecánico sin frenos: Limache saca del camino al líder Coquimbo de la Copa Chile|obra=redgol|fechaacceso=13 de julio de 2025}}</ref><ref>{{cita web|url=https://www.alairelibre.cl/noticias/site/artic/20250713/pags-amp/20250713171311.html|título=¡Sorpresa en la Copa Chile! Limache elimina al líder del fútbol chileno y avanza a semifinales|obra=[[Radio Cooperativa (Chile)|al aire libre]]|fechaacceso=13 de julio de 2025}}</ref>
+|}
+
+== Partidos ==
+:{{small|''Los horarios corresponden al [[huso horario]] de [[Chile]] ([[UTC-03:00|UTC-3]]).''}}
+
+=== Deportes La Serena vs. Deportes Limache ===
+{{Partido
+|fecha       = {{fecha|7|9|2025}}, 20:00
+|local       = [[Club de Deportes Limache|Deportes Limache]] [[Archivo:600px solid HEX-FF0000.svg|18px]]
+|resultado   = 2:0 {{sin negrita|(0:0)}}
+|visita      = [[Archivo:Flag maroon HEX-7B1018.svg|18px]] [[Club de Deportes La Serena|Deportes La Serena]]
+|goleslocal  = {{gol|55}} [[Luis Guerra|Guerra]]<br>{{gol|90+2}} [[César Pinares|Pinares]]
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña]]
+|ciudad      = [[Quillota]]
+|asistencia  =978 
+|refe        = Claudio Díaz
+|reporte     = https://www.campeonatochileno.cl/match/deportes-limache-deportes-la-serena-2025-09-07/
+}}
+----
+{{Partido
+|fecha       = {{fecha|12|10|2025}}, 15:00
+|local       = [[Club de Deportes La Serena|Deportes La Serena]] [[Archivo:Flag maroon HEX-7B1018.svg|18px]]
+|resultado   = 1:6 {{sin negrita|(1:2)}}
+|global      = 1:8
+|visita      = [[Archivo:600px solid HEX-FF0000.svg|18px]] [[Club de Deportes Limache|Deportes Limache]]
+|goleslocal  = [[Juan Fuentes|Fuentes]] {{gol|23}}
+|golesvisita = {{gol|3||56}} [[Facundo Pons|Pons]]<br>{{gol|9||54}} [[Daniel Castro Santibáñez|Castro]]<br>{{gol|70}} [[Luis Guerra|Guerra]]<br>{{gol|81|pen.}} [[Felipe Fritz|Fritz]]
+|estadio     = [[Estadio La Portada|La Portada]]
+|ciudad      = [[La Serena]]
+|asistencia  = 4.116
+|refe        = Juan Lara
+|reporte     = https://www.campeonatochileno.cl/match/deportes-la-serena-deportes-limache-2025-10-12/
+}}
+
+=== Huachipato vs. Audax Italiano ===
+{{Partido
+|fecha       = {{fecha|29|9|2025}}, 19:00
+|local       = [[Audax Italiano La Florida|Audax Italiano]] [[Archivo:Verde_e_Bianco.png|18x18px]]
+|resultado   = 1:0''' {{sin negrita|(0:0)}}
+|visita      = [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px]] [[Club Deportivo Huachipato|Huachipato]]
+|goleslocal  = [[Esteban Matus|Matus]] {{gol|67}}
+|golesvisita = 
+|estadio     = [[Estadio Bicentenario de La Florida|Bicentenario]]
+|ciudad      = [[La Florida (Chile)|La Florida]]
+|asistencia  = 3.200
+|refe        = Miguel Araos
+|reporte     = https://www.campeonatochileno.cl/match/audax-italiano-huachipato-2025-09-29/
+}}
+----
+{{Partido
+|fecha       = {{fecha|5|10|2025}}, 17:30
+|local       = [[Club Deportivo Huachipato|Huachipato]] [[Archivo:600px_Nero_e_Azzurro_(Strisce)2.png|18x18px]]
+|resultado   = 4:2 {{sin negrita|(2:1)}}
+|global      = 4:3
+|visita      = [[Archivo:Verde_e_Bianco.png|18x18px]] [[Audax Italiano La Florida|Audax Italiano]]
+|goleslocal  = [[Lionel Altamirano|Altamirano]] {{gol|26||39}}<br>[[Renzo Malanca|Malanca]] {{gol|51}}<br>[[Maximiliano Gutiérrez|Gutiérrez]] {{gol|89}}
+|golesvisita = {{gol|12}} [[Eduardo Vargas|Vargas]]<br>{{gol|79|pen.}} [[Leonardo Valencia (futbolista)|Valencia]]
+|estadio     = [[Estadio Huachipato-CAP Acero|Huachipato-CAP Acero]]
+|ciudad      = [[Talcahuano]]
+|asistencia  = 4.078
+|refe        = Gastón Philippe
+|reporte     = https://www.campeonatochileno.cl/match/huachipato-audax-italiano-2025-10-05/
+}}
+
+== Véase también ==
+
+* [[Temporada 2025 del fútbol chileno|Temporada 2025 - Chile]]
+* [[Liga de Primera 2025]]
+* [[Liga de Ascenso 2025]]
+* [[Supercopa de Chile 2025|Supercopa 2025]]
+* [[Anexo:Octavos de final de la Copa Chile 2025|Octavos de final de la Copa Chile 2025]]
+* [[Anexo:Cuartos de final de la Copa Chile 2025|Cuartos de final de la Copa Chile 2025]]
+* [[Anexo:Final de la Copa Chile 2025|Final de la Copa Chile 2025]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-sin-azucar/ Sitio oficial de la Copa Chile en anfp.cl].
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2025]]
+[[Categoría:Detalle de resultados de la Copa Chile]]

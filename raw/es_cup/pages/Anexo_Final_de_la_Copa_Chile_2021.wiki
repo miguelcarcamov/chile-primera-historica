@@ -1,0 +1,368 @@
+{{AP|Copa Chile 2021}}
+La '''Final''' de la '''[[Copa Chile 2021|Copa Chile Easy 2021]]'''<ref>{{Cita web|url=https://campeonatochileno.cl/noticias/43/1/copachile|título=Copa Chile Easy}}</ref> determinó al campeón del certamen después de dos años, cuando en la última edición ([[Copa Chile 2019|2019]]), [[Club Social y Deportivo Colo-Colo|Colo-Colo]] se alzó con el trofeo, tras derrotar a su acérrimo archirrival la [[Club Universidad de Chile|Universidad de Chile]] en la final que se realizó en [[Temuco]]. En el año 2020, el torneo fue cancelado, debido a la [[Pandemia de COVID-19 en Chile|pandemia de covid-19]].
+
+La final se disputó a partido único en un estadio neutral, con el ganador coronándose como campeón. En el caso de igualdad, el encuentro se definía mediante los [[tiros desde el punto penal]]. Además, desde las [[Anexo:Semifinales de la Copa Chile 2021|Semifinales]], se instauró el [[árbitro asistente de video]] (VAR).<ref>{{Cita web|url=https://www.anfp.cl/documentos/953b01b289ce14843be78a1e8e6f4822.pdf|título=Bases Copa Chile Easy 2021}}</ref>
+
+== Participantes ==
+<!-- https://es.wikipedia.org/wiki/Plantilla:Geodatos_Chile para muestra de banderas de las regiones de Chile -->
+{| class="wikitable" style="font-size:90%; text-align: left; width: 100%;"
+|- align=center
+!Equipo
+!Categoría
+!Participaciones
+!Última participación
+!Mejor registro
+|-
+| {{bandera|Región Metropolitana}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| align=center rowspan=4| [[Primera División de Chile|Primera División]]
+| align=center | 41
+| align=center | [[Copa Chile 2019|2019]]
+| align=center | [[Copa Chile|1958, 1974, 1981, 1982, 1985, 1988, 1989, 1990, 1994, 1996, 2016, 2019: '''Campeón''']]
+|-
+| {{bandera|Valparaíso}} [[Everton de Viña del Mar|Everton]]
+| align=center | 41
+| align=center | [[Copa Chile 2019|2019]]
+| align=center | [[Copa Chile 1984|1984: '''Campeón''']]
+|}
+
+== Partido ==
+=== Colo-Colo vs. Everton ===
+{{Partido
+|id            = CCL_EVE
+|fecha         = 4 de septiembre
+|hora          = 16:30 ([[UTC-04:00|UTC-4]])
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|18px]]
+|resultado     = 2:0''' (0:0)
+|visita        = [[Archivo:600px Blu con striscia Gialla.png|18px]] [[Everton de Viña del Mar|Everton]]
+|goleslocal    = [[Pablo Solari|Solari]] {{gol|55}} <br> [[Joan Cruz|Cruz]] {{gol|67}}
+|golesvisita   = 
+|estadio       = [[Estadio Fiscal de Talca|Estadio Fiscal]]
+|ciudad        = [[Talca]]
+|asistencia    = 3.071
+|refe          = Piero Maza<ref name=arbitrofinal>{{Cita web|url=https://campeonatochileno.cl/noticia/5468/los-arbitros-para-el-fin-de-semana|título=Designación de árbitros para la final de Copa Chile Easy, la fecha 20 del Campeonato PlanVital, la fecha 18 del Ascenso Betsson, la fecha 12 del Segunda Pullman Bus y la Fecha 13 del Femenino Caja Los Andes}}</ref>
+|var           = Christian Rojas<ref name=arbitrofinal/>
+|reporte       = https://campeonatochileno.cl/noticia/5475/colo-colo-es-bicampeon-copero-en-talca
+|estado        = no plegable
+}}
+{| style="background:transparent; font-size:smaller; text-align:center; width:750px; white-space:nowrap; margin:auto;"
+|width=400| {{Uniforme
+|pattern_la = _blackborder
+|pattern_b  = _colocolo2021t
+|pattern_ra = _blackborder
+|pattern_sh = _adidascondivo20bw
+|pattern_so = _adidasnegro
+|leftarm    = E0E0E0
+|body       = E0E0E0
+|rightarm   = E0E0E0
+|shorts     = 000000
+|socks      = FFFFFF
+|type_la    = svg
+|type_b     = svg
+|type_ra    = svg
+|type_so    = svg
+|}}
+!width= 40| vs.
+|width=400| {{Uniforme
+|pattern_la = _everton2020h1
+|pattern_b  = _everton2020h1
+|pattern_ra = _everton2020h1
+|pattern_sh = 
+|pattern_so = 
+|leftarm    = 003B7A
+|body       = 003B7A
+|rightarm   = 003B7A
+|shorts     = 003B7A
+|socks      = 000066
+|type_la    = svg
+|type_b     = svg
+|type_ra    = svg
+|type_sh    = svg
+|type_so    = svg
+|}}
+|}
+==== Detalles ====
+{{Ficha partido de fútbol
+| NOMBRE LOCAL = Colo-Colo
+| NOMBRE VISITA = Everton
+| RESULTADO LOCAL = 2
+| RESULTADO VISITA = 0
+| BANDERA LOCAL     = 600px Bianco e Nero.svg
+| BANDERA VISITA      = 600px Blu con striscia Gialla.png
+| JORNADA = Final de la [[Copa Chile 2021|Copa Chile Easy 2021]]
+| LUGAR = [[Estadio Fiscal de Talca|Estadio Fiscal]], [[Talca]]
+| FECHA = 4 de septiembre, 16:30 ([[UTC-04:00|UTC-4]])
+| ASISTENTES = 3071
+| ARBITRO CENTRAL = {{Bandera|CHI|tamaño=15px}} Piero Maza
+| ARBITRO ASISTENTE 1 = {{nowrap|{{Bandera|CHI|tamaño=15px}} Christian Schiemann}}
+| ARBITRO ASISTENTE 2 = {{Bandera|CHI|tamaño=15px}} Alejandro Molina
+| CUARTO ARBITRO = {{Bandera|CHI|tamaño=15px}} José Cabero
+| QUINTO ARBITRO = 
+| ARBITRO VAR = {{bandera|tamaño=15px|CHI}} Christian Rojas
+| ARBITRO VARASISTENTE 1 = {{bandera|tamaño=15px|CHI}} Gustavo Ahumada
+| ARBITRO VARASISTENTE 2 = {{bandera|tamaño=15px|CHI}} Claudio Urrutia
+| ARBITRO VARASISTENTE 3 = 
+| REPORTE = https://chile.as.com/chile/2021/09/04/futbol/1630783750_124991.html
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL= 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM LOCAL 1 = 1
+| POS LOCAL1 = {{POR}}
+| JUGADOR LOCAL 1 = {{Bandera|CHI}} [[Brayan Cortés]]
+| MIN CAMBIO LOCAL1 = 
+
+| NUM LOCAL 2 = 16
+| POS LOCAL 2 = {{DEF}}
+| JUGADOR LOCAL 2 = {{Bandera|CHI}} [[Óscar Opazo]]
+| MIN CAMBIO LOCAL 2 = 86
+
+| NUM LOCAL 3 = 37
+| POS LOCAL 3 = {{DEF}}
+| JUGADOR LOCAL 3 = {{Bandera|URU}} [[Maximiliano Falcón]]
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 15
+| POS LOCAL 4 = {{DEF}}
+| JUGADOR LOCAL 4 = {{Bandera|ARG}} [[Emiliano Amor]]
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = 17
+| POS LOCAL 5 = {{DEF}}
+| JUGADOR LOCAL 5 = {{Bandera|CHI}} [[Gabriel Suazo]] {{cap}}
+| MIN CAMBIO LOCAL 5 = 
+
+| NUM LOCAL 6 = 22
+| POS LOCAL 6 = {{MED}}
+| JUGADOR LOCAL 6 = {{Bandera|CHI}} [[Bryan Soto]]
+| MIN CAMBIO LOCAL 6 = 87
+
+| NUM LOCAL 7 = 34
+| POS LOCAL 7 = {{MED}}
+| JUGADOR LOCAL 7 = {{Bandera|CHI}} [[Vicente Pizarro]]
+| MIN CAMBIO LOCAL 7 = 45
+
+| NUM LOCAL 8 = 5
+| POS LOCAL 8 = {{MED}}
+| JUGADOR LOCAL 8 = {{Bandera|CHI}} [[Leonardo Gil]]
+| MIN CAMBIO LOCAL 8 = 
+
+| NUM LOCAL 9 = 36
+| POS LOCAL 9 = {{DEL}}
+| JUGADOR LOCAL 9 = {{Bandera|ARG}} [[Pablo Solari]] {{jugador del partido}}
+| MIN CAMBIO LOCAL 9 = 75
+
+| NUM LOCAL 10 = 11
+| POS LOCAL 10 = {{DEL}}
+| JUGADOR LOCAL 10 = {{Bandera|CHI}} [[Marcos Bolados]]
+| MIN CAMBIO LOCAL 10 = 
+
+| NUM LOCAL 11 = 9
+| POS LOCAL 11 = {{DEL}}
+| JUGADOR LOCAL 11 = {{Bandera|CHI}} [[Javier Parraguez]]
+| MIN CAMBIO LOCAL 11 = 90
+| D.T. LOCAL = {{Bandera|BOL}} [[Gustavo Quinteros]]
+<!-- Alineación Equipo Visita -->
+| TACTICA VISITA = 4-4-2 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM VISITA 1 = 1
+| POS VISITA 1 = {{POR}}
+| JUGADOR VISITA 1 = {{Bandera|URU}} [[Franco Torgnascioli]]
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 3
+| POS VISITA 2 = {{DEF}}
+| JUGADOR VISITA 2 = {{Bandera|HON}} [[Denil Maldonado]]
+| MIN CAMBIO VISITA 2 = 84
+
+| NUM VISITA 3 = 5
+| POS VISITA 3 = {{DEF}}
+| JUGADOR VISITA 3 = {{Bandera|CHI}} [[Julio Barroso]]
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = 24
+| POS VISITA 4 = {{DEF}}
+| JUGADOR VISITA 4 = {{Bandera|CHI}} [[Diego Oyarzún]]
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = 28
+| POS VISITA 5 = {{DEF}}
+| JUGADOR VISITA 5 = {{Bandera|CHI}} [[Dilan Zúñiga]]
+| MIN CAMBIO VISITA 5 = 
+
+| NUM VISITA 6 = 25
+| POS VISITA 6 = {{MED}}
+| JUGADOR VISITA 6 = {{Bandera|CHI}} [[Cristopher Medina]]
+| MIN CAMBIO VISITA 6 = 65
+
+| NUM VISITA 7 = 20
+| POS VISITA 7 = {{MED}}
+| JUGADOR VISITA 7 = {{Bandera|CHI}} [[Rodrigo Echeverría]]
+| MIN CAMBIO VISITA 7 = 
+
+| NUM VISITA 8 = 21
+| POS VISITA 8 = {{MED}}
+| JUGADOR VISITA 8 = {{Bandera|CHI}} [[Benjamín Berríos]]
+| MIN CAMBIO VISITA 8 = 65
+
+| NUM VISITA 9 = 8
+| POS VISITA 9 = {{MED}}
+| JUGADOR VISITA 9 = {{Bandera|CHI}} [[Gary Moya]]
+| MIN CAMBIO VISITA 9 = 71
+
+| NUM VISITA 10 = 10
+| POS VISITA 10 = {{DEL}}
+| JUGADOR VISITA 10 = {{Bandera|MEX}} [[Juan Cuevas]] {{cap}}
+| MIN CAMBIO VISITA 10 = 
+
+| NUM VISITA 11 = 16
+| POS VISITA 11 = {{DEL}}
+| JUGADOR VISITA 11 = {{Bandera|CHI}} [[Matías Leiva]]
+| MIN CAMBIO VISITA 11 = 64
+| D.T. VISITA = {{Bandera|ARG}} [[Roberto Sensini]]
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = 35
+| POS SUPL LOCAL 1 = {{mdc}}
+| SUPLENTE LOCAL 1 = {{Bandera|CHI}} [[Joan Cruz]] 
+| MIN CAMBIO SUPL LOCAL 1 = 45
+
+| NUM SUPL LOCAL 2 = 6
+| POS SUPL LOCAL 2 = {{mdc}}
+| SUPLENTE LOCAL 2 = {{Bandera|CHI}} [[César Fuentes]]
+| MIN CAMBIO SUPL LOCAL 2 = 75
+
+| NUM SUPL LOCAL 3 = 13
+| POS SUPL LOCAL 3 = {{def}}
+| SUPLENTE LOCAL 3 = {{Bandera|CHI}} [[Bruno Gutiérrez]]
+| MIN CAMBIO SUPL LOCAL 3 = 86
+
+| NUM SUPL LOCAL 4 = 30
+| POS SUPL LOCAL 4 = {{mdc}}
+| SUPLENTE LOCAL 4 = {{Bandera|CHI}} [[Ignacio Jara]] 
+| MIN CAMBIO SUPL LOCAL 4 = 87
+
+| NUM SUPL LOCAL 5 = 32
+| POS SUPL LOCAL 5 = {{del}}
+| SUPLENTE LOCAL 5 = {{Bandera|CHI}} [[Luciano Arriagada]]
+| MIN CAMBIO SUPL LOCAL 5 = 90
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = 7
+| POS SUPL VISITA 1 = {{del}} 
+| SUPLENTE VISITA 1 = {{Bandera|CHI}} [[Maximiliano Cerato]] 
+| MIN CAMBIO SUPL VISITA 1= 64
+
+| NUM SUPL VISITA 2 = 35
+| POS SUPL VISITA 2 = {{del}}
+| SUPLENTE VISITA 2 = {{Bandera|CHI}} [[Mitchell Wassenne]] 
+| MIN CAMBIO SUPL VISITA 2 = 65
+
+| NUM SUPL VISITA 3 = 14
+| POS SUPL VISITA 3 = {{mdc}}
+| SUPLENTE VISITA 3 = {{Bandera|CHI}} [[Christian Bravo]]
+| MIN CAMBIO SUPL VISITA 3 = 65
+
+| NUM SUPL VISITA 4 = 37
+| POS SUPL VISITA 4 = {{del}}
+| SUPLENTE VISITA 4 = {{Bandera|CHI}} [[Rodrigo Díaz Desidel|Rodrigo Díaz]] 
+| MIN CAMBIO SUPL VISITA 4 = 71
+
+| NUM SUPL VISITA 5 = 4
+| POS SUPL VISITA 5 = {{def}}
+| SUPLENTE VISITA 5 = {{Bandera|CHI}} [[Álex Ibacache]] 
+| MIN CAMBIO SUPL VISITA 5 = 84
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|55}}<br>{{gol|67}}
+| GOLES LOCAL = [[Pablo Solari]]<br>[[Joan Cruz]]
+| RESULTADO GOLES LOCAL = 1:0<br>2:0
+| MIN TARJETAS AMARILLAS LOCAL = {{yel|18}}<br>{{yel|37}}<br>{{yel|71}}
+| TARJETAS AMARILLAS LOCAL = [[Leonardo Gil]]<br>[[Maximiliano Falcón]]<br>[[Bryan Soto]]
+| MIN TARJETAS ROJAS LOCAL = 
+| TARJETAS ROJAS LOCAL = 
+| PENALES LOCAL = 
+| RESULTADO PENALES LOCAL = 
+| TIRADORES LOCAL = 
+
+| MIN GOLES VISITA = 
+| GOLES VISITA = 
+| RESULTADO GOLES VISITA = 
+| MIN TARJETAS AMARILLAS VISITA = {{yel|50}}<br>{{yel|59}}<br>{{yel|83}}
+| TARJETAS AMARILLAS VISITA = [[Gary Moya]]<br>[[Julio Barroso]]<br>[[Mitchell Wassenne]]
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+| PENALES VISITA                 = 
+| RESULTADO PENALES VISITA       = 
+| TIRADORES VISITA               = 
+<!-- Uniforme Equipo Local -->
+| LOCAL patrón_izq     = 
+| LOCAL patrón_cuerpo  = 
+| LOCAL patrón_der     = 
+| LOCAL patrón_pan     = 
+| LOCAL patrón_med     = 
+| LOCAL izquierdo      = 
+| LOCAL cuerpo         = 
+| LOCAL derecho        = 
+| LOCAL shorts         = 
+| LOCAL medias         = 
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq=
+| VISITA patrón_cuerpo=
+| VISITA patrón_der=
+| VISITA patrón_pan=
+| VISITA patrón_med=
+| VISITA izquierdo=
+| VISITA cuerpo=
+| VISITA derecho=
+| VISITA shorts=
+| VISITA medias=
+<!-- Formación -->
+| GRAFICO FORMACION       = Soccer Field Transparant.svg
+<!-- Estadísticas -->
+| POSESION LOCAL          = 61%
+| POSESION VISITA         = 39%
+| TIROS LOCAL             = 9
+| TIROS VISITA            = 9
+| TIROS AL ARCO LOCAL     = 6
+| TIROS AL ARCO VISITA    = 3
+| FALTAS LOCAL            = 8
+| FALTAS VISITA           = 15
+| ESQUINA LOCAL           = 3
+| ESQUINA VISITA          = 1
+| LIBRES LOCAL            = 15
+| LIBRES VISITA           = 8
+| PENAL LOCAL             = 0
+| PENAL VISITA            = 0
+| FUERAS LOCAL            = 1
+| FUERAS VISITA           = 4
+}}
+<br>
+{{Campeón
+|equipo = Colo-Colo
+|bandera = Región Metropolitana
+|logo = Bianco e Nero.svg
+|orden = 13
+}}
+{{clear}}
+
+== Véase también ==
+* [[Temporada 2021 del fútbol chileno]]
+* [[Primera División de Chile 2021|Primera División 2021]]
+* [[Primera B de Chile 2021|Primera B 2021]]
+* [[Segunda División Profesional de Chile 2021|Segunda División Profesional 2021]]
+* [[Anexo:Primera Fase de la Copa Chile 2021|Primera Fase de la Copa Chile 2021]]
+* [[Anexo:Segunda Fase de la Copa Chile 2021|Segunda Fase de la Copa Chile 2021]]
+* [[Anexo:Octavos de Final de la Copa Chile 2021|Octavos de Final de la Copa Chile 2021]]
+* [[Anexo:Semifinales de la Copa Chile 2021|Semifinales de la Copa Chile 2021]]
+* [[Supercopa de Chile 2021]]
+* [[TNT Sports (Chile)|TNT Sports Chile]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+== Referencias ==
+{{listaref}}
+
+{{sucesión
+|predecesor = [[Anexo:Final de la Copa Chile 2019|Detalle de resultados 2019]]<br /> 2019
+|título = Final Copa Chile<br />Detalle de resultados 2021
+|período = 2021
+|sucesor = [[Anexo:Final de la Copa Chile 2022|Detalle de resultados 2022]]<br /> 2022
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2021]]
+[[Categoría:Finales de la Copa Chile|2021]]
+[[Categoría:Temporada 2021 de fútbol en Chile]]

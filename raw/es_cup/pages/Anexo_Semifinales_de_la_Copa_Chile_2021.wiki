@@ -1,0 +1,103 @@
+{{AP|Copa Chile 2021}}
+En este anexo se muestra las '''Semifinales''' de la '''[[Copa Chile 2021|Copa Chile Easy 2021]]'''.<ref>{{cita web|url=https://campeonatochileno.cl/noticias/43/1/copachile|título=COPA CHILE EASY|obra=Campeonato Chileno|fechaacceso=24 de junio de 2021|idioma=}}</ref> Participarán 4 equipos y se jugará partidos de ida y vuelta, los 2 equipos clasificados avanzarán a la [[Anexo:Final de la Copa Chile 2021|Final]]. En estos encuentros no rige la [[regla del gol de visitante]] y en el caso de igualdad en el marcador global estos se definirán mediante los [[tiros desde el punto penal]]. Además, se utilizará a partir de esta fase, el [[árbitro asistente de video]] (VAR). El VAR se utilizará también en la Gran Final del certamen.
+
+En el sorteo realizado el 15 de junio de 2021, se le asignó un número a cada equipo. Los equipos que obtuvieron, por sorteo, el número más alto en cada llave, cerrarán la llave como local.<ref>{{cita web|url=https://campeonatochileno.cl/noticia/4985/asi-quedo-el-cuadro-de-la-etapa-final-de-la-copa-chile-easy|título=Sorteo Segunda Fase|obra=Campeonato Chileno|fechaacceso=15 de junio de 2021}}</ref>
+ <!-- NO BORRAR -->
+
+== Partidos  ==
+*''Los horarios corresponden al [[huso horario]] de [[Chile]] ([[UTC-04:00|UTC-4]])''.
+=== Coquimbo Unido vs. Everton ===
+{{Partido
+|fecha        = {{fecha|18|8|2021}}, 19:30
+|local        = [[Everton de Viña del Mar|Everton]] [[Archivo:600px Blu con striscia Gialla.png|18px]]
+|resultado    = 2:1''' (0:0)
+|visita       = [[Archivo:600px bisection vertical Black HEX-FFFF00.svg|18px]] [[Coquimbo Unido]]
+|goleslocal   = [[Rodrigo Echeverría|Echeverría]] {{gol|60}} <br> [[Cecilio Waterman|Waterman]] {{gol|90+5|pen.}}
+|golesvisita  = {{gol|83}} [[Sergio Felipe|Felipe]]
+|estadio      = [[Estadio Sausalito|Sausalito]]
+|ciudad       = [[Viña del Mar]]
+|asistencia   = 
+|refe         = Héctor Jona<ref name=arbitro1>{{Cita web|url=https://campeonatochileno.cl/noticia/5334/arbitros-para-los-partidos-del-futbol-chileno|título=Designación de árbitros para las semifinales ida de la Copa Chile Easy y los partidos pendientes del Ascenso Betsson y Segunda Pullman Bus}}</ref>
+|var          = Felipe González Alveal<ref name=arbitro1/>
+|reporte      = https://campeonatochileno.cl/noticia/5341/everton-dio-el-primer-golpe
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|9|2021}}, 16:30
+|local        = [[Coquimbo Unido]] [[Archivo:600px bisection vertical Black HEX-FFFF00.svg|18px]]
+|resultado    = 0:0
+|global       = 1:2
+|visita       = [[Archivo:600px Blu con striscia Gialla.png|18px]] [[Everton de Viña del Mar|Everton]] 
+|goleslocal   = 
+|golesvisita  = 
+|estadio      = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]  <!-- NO MODIFICAR -->
+|ciudad       = [[Coquimbo]]
+|asistencia   = 3.582
+|refe         = Christian Rojas<ref name=arbitro2>{{Cita web|url=https://campeonatochileno.cl/noticia/5446/arbitros-para-la-copa-chile-easy-y-el-ascenso-betsson|título=Designación de árbitros para las semifinales vuelta de la Copa Chile Easy y la fecha 18 del Ascenso Betsson}}</ref>
+|var          = Rodrigo Carvajal<ref name=arbitro2/>
+|reporte      = https://campeonatochileno.cl/noticia/5456/everton-es-el-primer-finalista
+}}
+
+=== Colo-Colo vs. Unión Española ===
+{{Partido
+|fecha        = {{fecha|18|8|2021}}, 17:00
+|local        = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco e Nero.svg|18px]]
+|resultado    = 4:0''' (1:0)
+|visita       = [[Archivo:Rosso e Giallo.png|18px]] [[Unión Española]]
+|goleslocal   = [[Iván Morales Bravo|Morales]] {{gol|45+2|pen.|||55}} <br> [[Gabriel Costa Heredia|Costa]] {{gol|73}} <br> [[Emiliano Amor|Amor]] {{gol|90+1}}
+|golesvisita  = 
+|estadio      = [[Estadio Monumental (Chile)|Monumental]]
+|ciudad       = [[Macul]]
+|asistencia   = 4.488
+|refe         = José Cabero<ref name=arbitro1/>
+|var          = Benjamín Saravia<ref name=arbitro1/>
+|reporte      = https://campeonatochileno.cl/noticia/5340/colo-colo-se-ilusiona-con-la-final
+}}
+----
+{{Partido
+|fecha        = {{fecha|1|9|2021}}, 19:00
+|local        = [[Unión Española]] [[Archivo:Rosso e Giallo.png|18px]]
+|resultado    = 2:3 {{sin negrita|(1:2)}}
+|global       = 2:7
+|visita       = [[Archivo:Bianco e Nero.svg|18px]]  [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal   = [[Cristian Palacios|Palacios]] {{gol|38|pen.}} <br> [[Gabriel Norambuena|Norambuena]] {{gol|90+5}} 
+|golesvisita  = {{gol|43||45+1}} [[Pablo Solari|Solari]] <br> {{gol|65}} [[Marcos Bolados|Bolados]]
+|estadio      = [[Estadio Santa Laura|Santa Laura]]
+|ciudad       = [[Independencia (Chile)|Independencia]]
+|asistencia   = 794
+|refe         = Héctor Jona<ref name=arbitro2/>
+|var          = Benjamín Saravia<ref name=arbitro2/>
+|reporte      = https://campeonatochileno.cl/noticia/5457/colo-colo-cerro-su-pase-a-la-final
+}}
+
+== Véase también ==
+* [[Temporada 2021 del fútbol chileno]]
+* [[Primera División de Chile 2021|Primera División 2021]]
+* [[Primera B de Chile 2021|Primera B 2021]]
+* [[Segunda División Profesional de Chile 2021|Segunda División Profesional 2021]]
+* [[Anexo:Primera Fase de la Copa Chile 2021|Primera fase de la Copa Chile 2021]]
+* [[Anexo:Segunda Fase de la Copa Chile 2021|Segunda fase de la Copa Chile 2021]]
+* [[Anexo:Octavos de Final de la Copa Chile 2021|Octavos de final de la Copa Chile 2021]]
+* [[Anexo:Cuartos de Final de la Copa Chile 2021|Cuartos de final de la Copa Chile 2021]]
+* [[Anexo:Final de la Copa Chile 2021|Final de la Copa Chile 2021]]
+* [[Supercopa de Chile 2021]]
+* [[TNT Sports (Chile)|TNT Sports Chile]]
+* [[Asociación Nacional de Fútbol Profesional de Chile]]
+
+== Notas ==
+{{Listaref|group="n."}}
+
+== Referencias ==
+{{listaref|2}}
+
+{{sucesión
+|predecesor = [[Anexo:Semifinales de la Copa Chile 2019|Detalle de resultados 2019]]<br /> 2019
+|título = Semifinales Copa Chile<br />Detalle de resultados 2021
+|período = 2021
+|sucesor = [[Anexo:Semifinales de la Copa Chile 2022|Detalle de resultados 2022]]<br /> 2022
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2021]]
+[[Categoría:Detalle de resultados de la Copa Chile]]
+[[Categoría:Temporada 2021 de fútbol en Chile]]

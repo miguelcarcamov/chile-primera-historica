@@ -1,0 +1,412 @@
+En las '''Semifinales de la [[Copa Chile 2009]]''', participarán los 4 equipos ganadores de los cuartos de final. Las llaves se jugarán a partido único, y los 2 clasificados avanzarán a la [[Anexo:Final de la Copa Chile 2009|Final]]. En caso de terminar igualados los 90 minutos, se define al clasificado mediante [[tiros desde el punto penal|lanzamientos penales]].<ref name="BasesCCh2009">{{cita web| editor = ANFP|urlarchivo=https://web.archive.org/web/20090206084901/http://anfp.cl/descargas/6.pdf |título= Bases Copa Chile 2009|formato = PDF|url = http://anfp.cl/descargas/6.pdf | fechaarchivo = 6 de febrero de 2009 | fechaacceso = 24 de julio de 2023 }}</ref><ref>{{Cita web|url=https://m.alairelibre.cl/noticias/deportes/futbol/copa-chile/la-copa-chile-dirime-este-miercoles-a-sus-finalistas/2009-11-09/114131.html|título= La Copa Chile dirime este miércoles a sus finalistas|fecha= 9 de noviembre de 2009}}</ref>
+
+== Partidos ==
+* Programación - Fuente: [http://web.archive.org/web/20091112093045/http://www.anfp.cl/noticia.php?id_noticia=4630 ANFP]
+
+=== Unión San Felipe - Universidad de Concepción ===
+
+{{Partidos
+|local       = [[Club Deportivo Unión San Felipe|Unión San Felipe]]
+|resultado   = 2:0''' (1:0)
+|visita      = [[Club Deportivo Universidad de Concepción (fútbol)|Universidad de Concepción]]
+|fecha       = 11 de noviembre de 2009, 18:00
+|estadio     = [[Estadio Municipal Javier Muñoz Delgado|Municipal]]
+|ciudad      = [[San Felipe (Chile)|San Felipe]]
+|asistencia  = 2.000
+|refe        = [[Eduardo Gamboa]]
+|goleslocal  = [[Esteban Carvajal|Carvajal]] {{gol|40}} <br> [[Jonathan Domínguez|Domínguez]] {{gol|87}}
+|golesvisita = [[Hugo Bascuñán|Bascuñán]] {{expulsado|0|84}}
+|reporte     = https://m.alairelibre.cl/noticias/deportes/futbol/copa-chile/san-felipe-dejo-en-el-camino-a-u-de-concepcion-y-va-por-el-titulo-en-la/2009-11-11/200721.html
+|suceso      = 
+}}
+
+{| width=100%
+|width=17%|{{Uniforme|color completo=FFFFFF|color brazos=EE0000|tipo_cuerpo=svg|trama cuerpo=_sanfelipe2009h}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #FFCFD0; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#B22222 style="color:white;"
+!width=50%|[[Archivo:600px Bianco e Rosso (biline).png|50px]]<br>Unión San Felipe<br />2</big>
+!width=50%|[[Archivo:Giallo e Blu2.png|50px]]<br>Universidad de Concepción<br />0</big>
+|- bgcolor=#B22222 style="color:white;"
+|colspan=2|11 de noviembre de 2009 - 18:00 (UTC-3)<br />{{tc|Estadio Municipal Javier Muñoz Delgado|Estadio Municipal}}, {{tc|San Felipe (Chile)|San Felipe}}</span> — 2.000 espectadores.
+|- style="border-bottom:1px solid #aaa;"
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;&nbsp;&nbsp;1||width=10%|[[Guardameta (fútbol)|ARQ]]||width=65%|{{Bandera|Argentina}} [[Lucas Giovini]]||
+|- 
+|&nbsp;&nbsp;&nbsp;&nbsp;4||[[Defensa (fútbol)|DEF]]||{{Bandera|Argentina}} [[Hernán Silva]]||
+|- 
+|&nbsp;&nbsp;&nbsp;&nbsp;3||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Felipe Miranda Reyes|Felipe Miranda]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;16||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Manuel Ormazábal]]||
+|- 
+|&nbsp;&nbsp;15||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Esteban Carvajal]]||
+|- 
+|&nbsp;&nbsp;&nbsp;&nbsp;2||[[Centrocampista|MED]]||{{Bandera|Chile}} [[David Fernández Flores|David Fernández]]||
+|- 
+|&nbsp;&nbsp;&nbsp;&nbsp;6||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Patricio Pérez Díaz|Patricio Pérez]] [[Archivo:Captain sports.svg|12px|link=Capitán (fútbol)|Capitán]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;&nbsp;&nbsp;8||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Juan Toloza]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;26||[[Centrocampista|MED]]||{{Bandera|Argentina}} [[Daniel Aráoz (futbolista)|Daniel Aráoz]]||[[Archivo:Red Arrow Down.svg|10px]] 77'
+|- 
+|&nbsp;&nbsp;14||[[Delantero|DEL]]||{{Bandera|Argentina}} [[Jonathan Domínguez]]||[[Archivo:Red Arrow Down.svg|10px]] 88'
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;&nbsp;&nbsp;9||[[Delantero|DEL]]||{{Bandera|Argentina}} [[Ángel Vildozo]]||
+|-
+!colspan=2|DT
+|{{Bandera|Argentina}} [[Roberto Mariani (director técnico)|Roberto Mariani]]
+|}
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;&nbsp;&nbsp;1||width=10%|[[Guardameta (fútbol)|ARQ]]||width=65%|{{Bandera|Chile}} [[Franco Cabrera]]||
+|-
+|&nbsp;&nbsp;13||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Felipe Muñoz Flores|Felipe Muñoz]]||
+|-
+|&nbsp;&nbsp;23||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Fernando Solís Núñez|Fernando Solís]] [[Archivo:Captain sports.svg|12px|link=Capitán (fútbol)|Capitán]]||
+|-
+|&nbsp;&nbsp;&nbsp;&nbsp;3||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Claudio Muñoz]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;&nbsp;&nbsp;5||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Alejandro Gaete]]||
+|-
+|&nbsp;&nbsp;15||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Michael Lepe]]||[[Archivo:Red Arrow Down.svg|10px]] 57'
+|-
+|&nbsp;&nbsp;&nbsp;&nbsp;6||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Mauricio Aros]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;24||[[Centrocampista|MED]]||{{Bandera|Paraguay}} [[Fernando Giménez]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;10||[[Centrocampista|MED]]||{{Bandera|Argentina}} [[Gustavo Lorenzetti]] {{lesionado|12px}}||[[Archivo:Red Arrow Down.svg|10px]] 18'
+|- 
+|&nbsp;&nbsp;&nbsp;&nbsp;9||[[Delantero|DEL]]||{{Bandera|Chile}} [[Gabriel Vargas (futbolista)|Gabriel Vargas]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;25||[[Delantero|DEL]]||{{Bandera|Paraguay}} [[Otelo Ocampos]]||
+|-
+!colspan=2|DT
+|{{Bandera|Chile}} [[Jorge Pellicer]]
+|}
+|-
+!colspan=2|Sustituciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|&nbsp;&nbsp;&nbsp;&nbsp;7||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|Chile}} [[Daniel Briceño Jalabert|Daniel Briceño]]||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 77'
+|-
+|width=10%|&nbsp;&nbsp;11||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|Chile}} [[Marcelo Corrales]]||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 88'
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|&nbsp;&nbsp;28||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|Argentina}} [[Franco Valori]]||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 18'
+|[[Archivo:Red Arrow Down.svg|10px]] 45'
+|-
+|width=10%|&nbsp;&nbsp;17||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|Chile}} [[Hugo Bascuñán]]||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 45'
+|-
+|width=10%|&nbsp;&nbsp;11||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|Chile}} [[Pedro Muñoz Zúñiga|Pedro Muñoz]]||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 57'
+|}
+|-
+!colspan=2|Anotaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|40'||Esteban Carvajal
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|87'||Jonathan Domínguez
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|}
+|-
+!colspan=2|Amonestaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%| ||Hernán Silva
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%| ||David Fernández
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%| ||Manuel Ormazábal
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|35'||Gabriel Vargas
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%| ||Claudio Muñoz
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%| ||Franco Cabrera
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%| ||Hugo Bascuñán
+|}
+|-
+!colspan=2|Expulsiones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFDO; border-collapse: collapse; font-size: 90%;" width=100%
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|width=10% align=center|[[Archivo:Red card.svg|10px]]||width=10%|84'||Hugo Bascuñán
+|}
+|-
+|colspan=2 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=60%
+|-
+!Árbitro
+|align=left|[[Eduardo Gamboa]]
+|- valign=top
+|}
+<small>[http://anfp.cl/noticia.php?id_noticia=4714 Reporte ANFP.cl]</small>
+|}
+|width=17%|{{Uniforme|color completo=FFFF00|color pantalón=003399|color medias=003399|tipo_cuerpo=svg|trama cuerpo=_Lottoblue-grey}}
+|-
+| || 
+|}
+{{clear}}
+
+=== Municipal Iquique - Santiago Morning ===
+
+{{Partidos
+|local       = [[Club de Deportes Iquique|Municipal Iquique]]
+|resultado   = 1:1''' (0:1)
+|visita      = [[Club de Deportes Santiago Morning|Santiago Morning]]
+|fecha       = 11 de noviembre de 2009, 22:00
+|estadio     = [[Estadio Tierra de Campeones (Chile)|Tierra de Campeones]]
+|ciudad      = [[Iquique]]
+|asistencia  = 2.500
+|refe        = Eduardo Ponce
+|goleslocal  = [[Fernando Fica|Fica]] {{gol|67}}
+|golesvisita = [[Michael Ríos|Ríos]] {{gol|29}}
+|resultado penalti = 4:2
+|penaltis1 = [[Cristian Campozano|Campozano]] {{pengol}}<br />[[Boris Sagredo|Sagredo]] {{pengol}}<br />[[Rodrigo Naranjo|Naranjo]] {{pengol}}<br />[[Rodrigo Pérez Albornoz|Pérez]] {{pengol}}
+|penaltis2 = {{penfallo|atajado}} [[Cristián Basaure|Basaure]]<br />{{pengol}} [[Michael Ríos|Ríos]]<br />{{pengol}} [[Reinaldo Navia|Navia]]<br />{{penfallo|atajado}} [[Felipe Díaz Henríquez|Díaz]]
+|reporte     = http://web.archive.org/web/20091115063014/http://www.anfp.cl/noticia.php?id_noticia=4716
+|suceso      = 
+}}
+
+{| width=100%
+|width=17%|{{Uniforme|color completo=87CEFF|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|trama camiseta=_iquique09h}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #FFCFD0; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#B22222 style="color:white;"
+!width=50%|[[Archivo:600px Celeste Detalle Marron.png|50px]]<br>Municipal Iquique<br />1(4)</big>
+!width=50%|[[Archivo:Bianco e Nero V.png|50px]]<br>Santiago Morning<br />1(2)</big>
+|- bgcolor=#B22222 style="color:white;"
+|colspan=2|11 de noviembre de 2009 - 22:00 (UTC-3)<br />{{tc|Estadio Tierra de Campeones (Chile)|Estadio Tierra de Campeones}}, {{tc|Iquique}}</span> — 2.500 espectadores.
+|- style="border-bottom:1px solid #aaa;"
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;&nbsp;&nbsp;1||width=10%|[[Guardameta (fútbol)|ARQ]]||width=65%|{{Bandera|Chile}} [[Rodrigo Naranjo]] [[Archivo:Captain sports.svg|12px|link=Capitán (fútbol)|Capitán]]||
+|-
+|&nbsp;&nbsp;23||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} Marcelo Muñoz<sup>1</sup>||[[Archivo:Red Arrow Down.svg|10px]] 54'
+|-
+|&nbsp;&nbsp;21||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Cristián Camilo]]||
+|-
+|&nbsp;&nbsp;&nbsp;&nbsp;3||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Rubén Taucare]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;&nbsp;&nbsp;8||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Rodrigo Pérez Albornoz|Rodrigo Pérez]]||
+|-
+|&nbsp;&nbsp;22||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Fernando Fica]]||
+|-
+|&nbsp;&nbsp;15||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Germán Navea]]<sup>2</sup>||[[Archivo:Red Arrow Down.svg|10px]] 54'
+|-
+|&nbsp;&nbsp;11||[[Centrocampista|MED]]||{{Bandera|Chile}} [[César Talma]]||
+|- 
+|&nbsp;&nbsp;16||[[Centrocampista|MED]]||{{Bandera|Argentina}} [[Leonardo Mas]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;18||[[Centrocampista|MED]]||{{Bandera|Argentina}} [[Cristian Ríos]]<sup>3</sup>||[[Archivo:Red Arrow Down.svg|10px]] 54'
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;19||[[Delantero|DEL]]||{{Bandera|Argentina}} [[Cristian Campozano]]||
+|-
+!colspan=2|DT
+|{{Bandera|Chile}} [[Gustavo Huerta]]
+|}
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;&nbsp;&nbsp;1||width=10%|[[Guardameta (fútbol)|ARQ]]||width=65%|{{Bandera|Chile}} [[Víctor Loyola]]||
+|-
+|&nbsp;&nbsp;25||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Pedro Rivera]]||[[Archivo:Red Arrow Down.svg|10px]] 56'
+|-
+|&nbsp;&nbsp;&nbsp;&nbsp;4||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Washington Torres]]||
+|-
+|&nbsp;&nbsp;&nbsp;&nbsp;5||[[Defensa (fútbol)|DEF]]||{{Bandera|Chile}} [[Cristián Basaure]] [[Archivo:Captain sports.svg|12px|link=Capitán (fútbol)|Capitán]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;&nbsp;&nbsp;2||[[Defensa (fútbol)|DEF]]||{{Bandera|Argentina}} [[Alejandro Kruchowski]]||[[Archivo:Red Arrow Down.svg|10px]] 79'
+|-
+|&nbsp;&nbsp;27||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Michael Ríos]]||
+|-
+|&nbsp;&nbsp;16||[[Centrocampista|MED]]||{{Bandera|Paraguay}} [[Fidencio Oviedo]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;&nbsp;&nbsp;7||[[Centrocampista|MED]]||{{Bandera|Chile}} [[Felipe Díaz Henríquez|Felipe Díaz]]||
+|- 
+|&nbsp;&nbsp;22||[[Delantero|DEL]]||{{Bandera|Argentina}} [[Sergio Comba]]||[[Archivo:Red Arrow Down.svg|10px]] 58'
+|- 
+|&nbsp;&nbsp;&nbsp;&nbsp;8||[[Delantero|DEL]]||{{Bandera|Chile}} [[Reinaldo Navia]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;&nbsp;&nbsp;9||[[Delantero|DEL]]||{{Bandera|Argentina}} [[Diego Rivarola]]||
+|-
+!colspan=2|DT
+|{{Bandera|Argentina}} {{Bandera|España}} [[Juan Antonio Pizzi]]
+|}
+|-
+!colspan=2|Sustituciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|&nbsp;&nbsp;20||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|Paraguay}} [[Marcelo Rolón]]<sup>1</sup>||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 54'
+|-
+|width=10%|&nbsp;&nbsp;&nbsp;&nbsp;9||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|Paraguay}} [[Néstor Bareiro]]<sup>2</sup>||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 54'
+|-
+|width=10%|&nbsp;&nbsp;14||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|Chile}} [[Boris Sagredo]]<sup>3</sup>||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 54'
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|&nbsp;&nbsp;21||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|Chile}} [[José Luis Cabión]]||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 56'
+|-
+|width=10%|&nbsp;&nbsp;30||width=10%|[[Centrocampista|MED]]||width=65%|{{Bandera|Chile}} [[Roque Arancibia]]||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 58'
+|-
+|width=10%|&nbsp;&nbsp;11||width=10%|[[Delantero|DEL]]||width=65%|{{Bandera|Chile}} [[Miguel Hernández Ortiz|Miguel Hernández]]||width=15%|[[Archivo:Green Arrow Up.svg|10px]] 79'
+|}
+|-
+!colspan=2|Anotaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|67'||Fernando Fica
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Soccerball.svg|10px]]||width=10%|29'||Michael Ríos
+|}
+|-
+!colspan=2|[[Tiros desde el punto penal]]
+|- style="border-bottom:1px solid #aaa;" valign=top
+|colspan=2 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=42.5% align=right|Cristian Campozano
+!width=5%|{{pengol}}
+!width=5%|1:0
+!width=5%|
+|width=42.5% align=left|
+|-
+|align=right|
+!
+!1:0
+!{{penfallo|atajado}}
+|align=left|Cristián Basaure
+|-
+|align=right|Boris Sagredo
+!{{pengol}}
+!2:0
+!
+|align=left|
+|-
+|align=right|
+!
+!2:1
+!{{pengol}}
+|align=left|Michael Ríos
+|-
+|align=right|Rodrigo Naranjo
+!{{pengol}}
+!3:1
+!
+|align=left|
+|-
+|align=right|
+!
+!3:2
+!{{pengol}}
+|align=left|Reinaldo Navia
+|-
+|align=right|Rodrigo Pérez
+!{{pengol}}
+!4:2
+!
+|align=left|
+|-
+|align=right|
+!        
+!4:2
+!{{penfallo|atajado}}
+|align=left|Felipe Díaz
+|}
+|-
+!colspan=2|Amonestaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|18'||Cristian Ríos
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|34'||Rodrigo Pérez
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|72'||Rubén Taucare
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|80'||Cristian Campozano
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|87'||Boris Sagredo
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|40'||Felipe Díaz
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|45+1'||Alejandro Kruchowski
+|-
+|width=10% align=center|[[Archivo:Yellow card.svg|10px]]||width=10%|61'||Roque Arancibia
+|}
+<!--
+|-
+!colspan=2|Expulsiones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFDO; border-collapse: collapse; font-size: 90%;" width=100%
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=100%
+|}
+-->
+|-
+|colspan=2 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #FFCFD0; border-collapse: collapse; font-size: 90%;" width=60%
+|-
+!Árbitro
+|align=left|Eduardo Ponce
+|- valign=top
+|}
+<small>[https://web.archive.org/web/20091115063014/http://www.anfp.cl/noticia.php?id_noticia=4716 Reporte ANFP.cl]</small>
+|}
+|width=17%|{{Uniforme|color camiseta=FFFFFF|color pantalón=DF0101|color medias=000000|tipo_izq=svg|tipo_cuerpo=svg|tipo_der=svg|tipo_pan=svg|trama brazos=_o'higgins09h|trama cuerpo=_morning09h|trama pantalón=_bordeennegro}}
+|-
+| || 
+|}
+{{clear}}
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+* [[Temporada 2009 del fútbol chileno]]
+* [[Torneo Clausura 2009 (Chile)|Torneo Clausura 2009]]
+* [[Primera B de Chile 2009|Primera B 2009]]
+* [[Anexo:Cuartos de Final de la Copa Chile 2009]]
+* [[Anexo:Final de la Copa Chile 2009]]
+* [[CDF (canal de televisión)|CDF]]
+* [[Canal 13 (Chile)|Canal 13]]
+* [[Asociación Nacional de Fútbol Profesional|ANFP]]
+
+{{Control de autoridades}}
+[[Categoría:Detalle de resultados de la Copa Chile]]
+[[Categoría:Temporada 2009 de fútbol en Chile]]

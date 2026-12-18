@@ -1,0 +1,100 @@
+{{AP|Copa Chile 2026}}
+En este anexo se muestra las '''semifinales''' de la '''[[Copa Chile 2026]]'''. Participaron 4 equipos y se jugaron partidos de ida y vuelta, los 2 equipos clasificados avanzaron a la [[Anexo:Final de la Copa Chile 2026|final]].<ref>{{cita web|url=https://redgol.cl/chile/minuto-a-minuto-ohiggins-concepcion-cuartos-final-vuelta-goles-copa-chile|título=O’Higgins supera a Concepción y es el primer semifinalista de Copa Chile|obra=Redgol|fechaacceso=2026-10-09|nombre=Felipe|apellido=Pavez Farías|fecha=2026-10-04}}</ref> En estos encuentros no regiría la [[regla del gol de visitante]] y en el caso de igualdad en el marcador global estos se hubieran definido mediante los [[tiros desde el punto penal]].<ref>{{cita web|url=https://www.t13.cl/noticia/deportes13/asi-se-jugaran-las-semifinales-copa-chile-2026-4-10-2026|título=Así se jugarán las semifinales de la Copa Chile 2026|obra=T13|fechaacceso=2026-10-09|nombre=Homero|apellido=Ramirez Leiva|fecha=2026-10-25}}</ref><ref>{{cita web|url=https://www.365scores.com/es/news/semifinales-de-copa-chile-2026-llaves/|título=Semifinales de Copa Chile 2026: llaves y cómo se arman los cruces|obra=365 Scores|fechaacceso=2026-10-09|nombre=Agustín|apellido=Jaime|fecha=2026-10-04}}</ref><ref>{{cita web|url=https://www.espn.cl/futbol/chile/nota/_/id/16215655/copa-chile-2026-fixture-dia-hora-resultados-partidos|título=El fixture de la Copa Chile 2026: fecha, hora y resultados de los partidos|obra=ESPN Chile|fechaacceso=2026-10-09}}</ref>
+
+== Clasificados ==
+: {{small|'''#.°:''' ranking actual de la [https://www.anfp.cl/wp-content/uploads/2025/01/Ranking-CopaChile-2025-VF.pdf Copa Chile]}}
+{| class="wikitable" style="background:#f9f9f9; white-space:nowrap; font-size:90%;"
+|- style="vertical-align:top;"
+!style="min-width:18em; background:#CCDDCC; color:#000000;"|Liga de Primera
+|- style="vertical-align:top;"
+|
+* {{flagbdr|Bianco e Nero.svg}} [[Club Social y Deportivo Colo-Colo|Colo-Colo]] {{small|(1)}}
+* {{flagbdr|Flag blue HEX-0434B1.svg}} [[Club Universidad de Chile|Universidad de Chile]] {{small|(2)}}
+* {{flagbdr|Giallo e Nero.svg}} [[Coquimbo Unido]] {{small|(12)}}
+* {{flagbdr|Flag blue HEX-99CBFF.svg}} [[Club Deportivo O'Higgins|O'Higgins]] {{small|(13)}}
+|}
+
+== Partidos ==
+:{{small|''Los horarios corresponden al [[huso horario]] de [[Chile]] ([[UTC-03:00|UTC-3]]).''}}
+
+=== Universidad de Chile vs. Coquimbo Unido ===
+{{Partido
+|fecha       = {{fecha|3|12|2026}}, 18:00
+|local       = [[Coquimbo Unido]] [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]]
+|resultado   = 0:2 {{sin negrita|(0:1)}}
+|visita      = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal  = 
+|golesvisita = {{gol|14}} [[Charles Aránguiz|Aránguiz]]<br>{{gol|64}} [[Agustín Arce|Arce]]
+|estadio     = [[Estadio Francisco Sánchez Rumoroso|Francisco Sánchez]]
+|ciudad      = [[Coquimbo]]
+|asistencia  = 10.379
+|refe        = Gastón Philippe
+|var         = Franco Jiménez
+|reporte     = https://www.campeonatochileno.cl/match/coquimbo-unido-universidad-de-chile-2026-12-03/
+}}
+----
+{{Partido
+|fecha       = {{fecha|10|12|2026}}, 18:00
+|local       = [[Club Universidad de Chile|Universidad de Chile]] [[Archivo:600px_Blu.png|18x18px|border]]
+|resultado   = 3:0 {{sin negrita|(2:0)}}
+|global      = 5:0
+|visita      = [[Archivo:600px_bisection_vertical_Black_HEX-FFFF00.svg|18x18px|border]] [[Coquimbo Unido]]
+|goleslocal  = [[Eduardo Vargas|Vargas]] {{gol|26}}<br>[[Igor Lichnovsky|Lichnovsky]] {{gol|37}}<br>[[Maximiliano Guerrero|Guerrero]] {{gol|47}}
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|asistencia  = 10.053
+|refe        = Franco Jiménez
+|var         = Rodrigo Carvajal
+|reporte     = https://www.campeonatochileno.cl/match/universidad-de-chile-coquimbo-unido-2026-12-10/
+}}
+
+=== Colo-Colo vs. O'Higgins ===
+{{Partido
+|fecha       = {{fecha|2|12|2026}}, 19:00
+|local       = [[Club Deportivo O'Higgins|O'Higgins]] [[Archivo:Azzurro.png|18x18px|border]]
+|resultado   = 2:5''' (0:2)
+|visita      = [[Archivo:Bianco_e_Nero.svg|18x18px|border]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+|goleslocal  = [[Esteban Moreira|Moreira]] {{gol|64}}<br>[[Ignacio Schor|Schor]] {{gol|70}}
+|golesvisita = {{gol|4}} [[Maximiliano Romero|Romero]]<br>{{gol|13}} [[Álvaro Madrid|Madrid]]<br>{{gol|56}} [[Francisco Marchant|Marchant]]<br>{{gol|73||90+1}} [[Lautaro Pastrán|Pastrán]]
+|estadio     = [[Estadio El Teniente|El Teniente]]
+|ciudad      = [[Rancagua]]
+|asistencia  = 7.135
+|refe        = Francisco Gilabert
+|var         = Nicolás Millas
+|reporte     = https://www.campeonatochileno.cl/match/ohiggins-colo-colo-2026-12-02/
+}}
+----
+{{Partido
+|fecha       = {{fecha|10|12|2026}}, 18:00
+|local       = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado   = 3:0 {{sin negrita|(2:0)}}
+|global      = 8:2
+|visita      = [[Archivo:Azzurro.png|18x18px|border]] [[Club Deportivo O'Higgins|O'Higgins]]
+|goleslocal  = [[Gedeón Díaz|Díaz]] {{gol|22}}<br>[[Álvaro Madrid|Madrid]] {{gol|45+1}}<br>[[Francisco Marchant|Marchant]] {{gol|56}}
+|estadio     = [[Estadio Bicentenario Iván Azócar Bernales|Iván Azócar]]
+|ciudad      = [[Talca]]
+|asistencia  = 7.470 
+|refe        = Piero Maza
+|var         = Nicolás Millas
+|reporte     = https://www.campeonatochileno.cl/match/colo-colo-ohiggins-2026-12-10/
+}}
+
+== Véase también ==
+* [[Anexo:Temporada 2026 del fútbol chileno|Temporada 2026 - Chile]]
+* [[Liga de Primera 2026]]
+* [[Liga de Ascenso de Chile 2026|Liga de Ascenso 2026]]
+* [[Supercopa de Chile 2026|Supercopa 2026]]
+* [[Anexo:Fase Zonal de la Copa Chile 2026|Fase Zonal de la Copa Chile 2026]]
+* [[Anexo:Octavos de final de la Copa Chile 2026|Octavos de final de la Copa Chile 2026]]
+* [[Anexo:Cuartos de final de la Copa Chile 2026|Cuartos de final de la Copa Chile 2026]]
+* [[Anexo:Final de la Copa Chile 2026|Final de la Copa Chile 2026]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-zero-azucar/ Sitio oficial de la Copa Chile en anfp.cl].
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2026]]
+[[Categoría:Detalle de resultados de la Copa Chile]]

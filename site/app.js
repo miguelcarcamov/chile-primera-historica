@@ -3,7 +3,7 @@
 
 const S = { matches: [], standings: [], clubs: [], seasons: [], name: {}, eras: {}, raw: {}, base: "data/", current: {} };
 const TABLES = ["matches", "stages", "tournaments", "seasons", "clubs", "standings", "sources", "validation", "club_names", "club_eras",
-  "crosscheck", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote"];
+  "crosscheck", "discrepancies", "crosscheck_rsssf_summary", "discrepancies_rsssf_vote", "crosscheck_referees_cup"];
 const LAZY = ["referees", "goals", "players"];   // only for the SQL tab
 const $ = (s) => document.querySelector(s);
 const NUM = new Set(["year", "home_goals", "away_goals", "leg", "pos", "pld", "w", "d", "l", "gf", "ga", "pts",
@@ -248,6 +248,12 @@ function viewDatos() {
     { k: "club", label: "Club", cls: "l" }, { k: "first_season", label: "Desde" }, { k: "last_season", label: "Hasta" },
     { k: "name", label: "Nombre", cls: "l" }, { k: "note", label: "Nota", cls: "l" },
   ], S.eraRows, { sort: "first_season", dir: 1 });
+  { const c = S.refcup.filter((r) => r.referee_en && r.referee_es), ok = c.filter((r) => r.status === "coincide").length;
+    $("#d-refcup-sum").textContent = `${c.length} partidos de Copa Chile con árbitro en en y en es (de ${S.refcup.length} emparejados por fecha y marcador): coinciden ${ok} (${pct(ok / c.length)}), difieren ${c.length - ok}. Se publica el de en; el de es queda aquí para revisión.`; }
+  table($("#d-refcup"), [
+    { k: "date", label: "Fecha", cls: "l" }, { k: "home", label: "Local", cls: "l" }, { k: "away", label: "Visita", cls: "l" },
+    { k: "referee_en", label: "Árbitro (en)", cls: "l" }, { k: "referee_es", label: "Árbitro (es)", cls: "l" },
+  ], S.refcup.filter((r) => r.status === "difiere"), { sort: "date", dir: 1 });
   table($("#d-disc"), [
     { k: "match_id", label: "Partido", cls: "l" }, { k: "season", label: "Temp.", cls: "l" },
     { k: "home", label: "Local (en)", cls: "l" }, { k: "en_score", label: "en" }, { k: "es_score", label: "es" },
@@ -362,6 +368,7 @@ async function init() {
     added: (c.only_es || 0) + (c.only_es_no_en || 0) }));
   const mById = by(S.matches, "match_id");
   S.rsssf = D.crosscheck_rsssf_summary;
+  S.refcup = D.crosscheck_referees_cup;
   const vote = by(D.discrepancies_rsssf_vote, "match_id");
   S.disc = D.discrepancies.map((d) => { const m = mById[d.match_id] || {};
     return { ...d, season: m.season_id, home: tn(m.home_id, m.year), away: tn(m.away_id, m.year), rsssf: vote[d.match_id]?.rsssf_supports || "" }; });

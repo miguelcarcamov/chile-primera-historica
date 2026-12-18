@@ -1,0 +1,247 @@
+El '''Grupo 4 de la [[Copa Chile 2012-2013]]''' está integrado por [[Deportes Magallanes|Magallanes]], [[Audax Italiano La Florida|Audax Italiano]], [[Club Unión Española|Unión Española]] y [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]. Es uno de los dos grupos en esta edición del torneo que sus integrantes provienen de una sola región, en este caso, la [[Región Metropolitana de Santiago|Región Metropolitana]].
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:600px Bianco e Celeste (Strisce).png|60px]]
+!width=25%|[[Archivo:600px Verde Rosso Bianco Verde.png|60px]]
+!width=25%|[[Archivo:Rosso e Giallo.png|60px]]
+!width=25%|[[Archivo:600px Bianco Con Striscia Blu.png|60px]]
+|-
+![[Deportes Magallanes|Magallanes]] 
+![[Audax Italiano La Florida|Audax Italiano]] 
+![[Club Unión Española|Unión Española]] 
+![[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]] 
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Estadios ==
+{|border=0 cellspacing=1 cellpadding=0 style="font-size: 90%;" width=85% align=center
+|width=33%|
+|width=33%|
+|width=33%|
+|- align="center"
+|[[File:Estadio Santiago Bueras 2011.jpg|200px|border]]
+|[[File:Estadio Municipal.jpg|200px|border]]
+|[[File:Tribuna Santa Laura.jpg|200px|border]]
+|[[File:Estadio San Carlos de Apoquindo 2010 2.JPG|200px|border]] 
+|- align="center" valign="top" bgcolor="87CEEB" style="border:1px solid #aaa;"
+|'''[[Estadio Santiago Bueras]]'''<br />
+Ciudad:  [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''8.000'''<br />
+Club:  [[Deportes Magallanes|Magallanes]] 
+|'''[[Estadio Bicentenario Municipal de La Florida|Estadio Municipal de La Florida]]'''<br />
+Ciudad:  [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''12.000'''<br />
+Club: [[Audax Italiano La Florida|Audax Italiano]] 
+|'''[[Estadio Santa Laura]]'''<br />
+Ciudad: [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''22.000'''<br />
+Club: [[Club Unión Española|Unión Española]]
+|'''[[Estadio San Carlos de Apoquindo]]'''<br />
+Ciudad: [[Santiago de Chile|Santiago]]<br />
+Capacidad: '''20.000'''<br />
+Club: [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|}
+
+== Clasificación ==
+{| align="center" cellpadding="3" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=50%
+|- bgcolor=#006699 style
+|- bgcolor=#006699 style="color:white;" align=center
+!width=50%|Equipo
+!width=6%|Pts
+!width=5%|PJ
+!width=5%|PG
+!width=5%|PE
+!width=6%|PP
+!width=6%|GF
+!width=6%|GC
+!width=6%|DG
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:Rosso e Giallo.png|20px]] '''[[Club Unión Española|Unión Española]]'''
+|'''16'''||6||5||1||0||19||4||15
+|- align=center bgcolor=#D0E7FF
+|style="text-align:left;"|[[Archivo:600px Bianco Con Striscia Blu.png|20px]]  '''[[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]'''
+|'''9'''||6||3||0||3||12||12 ||0
+|- align=center 
+|style="text-align:left;"|[[Archivo:600px Bianco e Celeste (Strisce).png|20px]] [[Deportes Magallanes|Magallanes]]
+|'''6'''||6||1||3||2||9||15||-6
+|- align=center 
+|style="text-align:left;"|[[Archivo:600px Verde Rosso Bianco Verde.png|20px]] [[Audax Italiano La Florida|Audax Italiano]] 
+|'''2'''||6||0||2||4||7||16||-9
+|}
+
+== Partidos ==
+'''Fecha 1'''
+{{Partidos
+|local = [[Deportes Magallanes|Magallanes]]
+|resultado = 2:2''' (1:0)
+|visita = [[Club Unión Española|Unión Española]] 
+|fecha = 8 de agosto de 2012
+|estadio = [[Estadio Santiago Bueras]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 3.967
+|refe = José Henríquez
+|goleslocal = [[Carlos Cisternas|Cisternas]] {{gol|7}}<br>[[Paulo Cárdenas|Cárdenas]] {{gol|67}}
+|golesvisita = [[Eduardo Lobos|Lobos]] {{gol|56|p}}<br>[[Braulio Leal|Leal]] {{gol|63}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=543&id_club_local=68&id_club_visita=51&imagen_local=/imagenes/clubes/thumbnail/e08d56b9863084eb2266dafe1523a97d.jpg&imagen_visita=/imagenes/clubes/thumbnail/1cbc4a61e2b85ce33cf2c307e6a60ccd.jpg&local=Magallanes&visita=Uni%C3%B3n%20Espa%C3%B1ola
+}}
+{{Partidos
+|local = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado = 0:3''' (0:1) 
+|visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha = 15 de agosto de 2012
+|estadio = [[Estadio Bicentenario Municipal de La Florida|Estadio Municipal de La Florida]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 4.324 
+|refe = Carlos Rumiano
+|goleslocal = 
+|golesvisita = [[Pablo González Reyes|González]] {{gol|36}}<br> [[Francisco Pizarro Cartes|Pizarro]] {{gol|51}}<br> [[Matías Rubio|Rubio]] {{gol|75}}<br> 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=544&id_club_local=44&id_club_visita=47&imagen_local=/imagenes/clubes/thumbnail/eb698680de4e5501239a60c9f9e8f98c.jpg&imagen_visita=/imagenes/clubes/thumbnail/d01105ee6df81f19d3d25c2736c7d6ae.jpg&local=Audax%20Italiano&visita=U%20Cat%C3%B3lica
+}}
+<br />'''Fecha 2'''
+{{Partidos
+|local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado = 1:2''' (0:1)|
+|visita = [[Club Unión Española|Unión Española]]
+|fecha = 9 de septiembre de 2012 
+|estadio = [[Estadio San Carlos de Apoquindo]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 4.342
+|refe = Carlos Rumiano
+|goleslocal = [[Roberto Ovelar|Ovelar]] {{gol|87}}
+|golesvisita = [[Gonzalo Barriga|Barriga]] {{gol|19}}<br/> [[Sebastián Jaime|Jaime]] {{gol|66}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=685&id_club_local=47&id_club_visita=51&imagen_local=/imagenes/clubes/thumbnail/d01105ee6df81f19d3d25c2736c7d6ae.jpg&imagen_visita=/imagenes/clubes/thumbnail/1cbc4a61e2b85ce33cf2c307e6a60ccd.jpg&local=U%20Cat%C3%B3lica&visita=Uni%C3%B3n%20Espa%C3%B1ola
+}}
+{{Partidos
+|local = [[Deportes Magallanes|Magallanes]]
+|resultado = 2:2''' (0:1)|
+|visita = [[Audax Italiano La Florida|Audax Italiano]] 
+|fecha = 3 de octubre de 2012
+|estadio = [[Estadio Santiago Bueras]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 2.957
+|refe = Cristián Basso
+|goleslocal = [[Alexis Delgado|Delgado]] {{gol|47}}<br>[[Rodrigo Soto|Soto]] {{gol|75}}
+|golesvisita = [[Diego Valdés(futbolista chileno)|Valdés]] {{gol|25}}<br>[[Gabriel Rodríguez|Rodríguez]] {{gol|66}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=637&id_club_local=68&id_club_visita=44&imagen_local=/imagenes/clubes/thumbnail/e08d56b9863084eb2266dafe1523a97d.jpg&imagen_visita=/imagenes/clubes/thumbnail/eb698680de4e5501239a60c9f9e8f98c.jpg&local=Magallanes&visita=Audax%20Italiano
+}}
+<br />'''Fecha 3'''
+{{Partidos
+|local = [[Club Unión Española|Unión Española]]
+|resultado = 2:0''' (0:0)|
+|visita = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 2.314
+|refe = Claudio Fuenzalida
+|goleslocal = [[Emilio Hernández|Hernández]] {{gol|60}}<br> [[Gonzalo Barriga|Barriga]] {{gol|64}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=683&id_club_local=51&id_club_visita=44&imagen_local=/imagenes/clubes/thumbnail/1cbc4a61e2b85ce33cf2c307e6a60ccd.jpg&imagen_visita=/imagenes/clubes/thumbnail/eb698680de4e5501239a60c9f9e8f98c.jpg&local=Uni%C3%B3n%20Espa%C3%B1ola&visita=Audax%20Italiano
+}}
+{{Partidos
+|local = [[Deportes Magallanes|Magallanes]]
+|resultado = 1:0''' (0:0)|
+|visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha = 5 de septiembre de 2012
+|estadio = [[Estadio Nacional de Chile|Estadio Nacional]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 4.348
+|refe = Manuel Acosta
+|goleslocal = [[David Allende|Allende]] {{gol|74}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=679&id_club_local=68&id_club_visita=47&imagen_local=/imagenes/clubes/thumbnail/e08d56b9863084eb2266dafe1523a97d.jpg&imagen_visita=/imagenes/clubes/thumbnail/d01105ee6df81f19d3d25c2736c7d6ae.jpg&local=Magallanes&visita=U%20Cat%C3%B3lica
+}}
+<br />'''Fecha 4'''
+{{Partidos
+|local = [[Club Unión Española|Unión Española]]
+|resultado = 4:0''' (1:0)
+|visita = [[Deportes Magallanes|Magallanes]]
+|fecha = 26 de septiembre de 2012
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 1.549
+|refe = Álvaro García
+|goleslocal = [[Dagoberto Currimilla|Currimilla]] {{gol|40}}<br>[[Gonzalo Barriga|Barriga]] {{gol|50}}<br>[[Patricio Rubio|Rubio]] {{gol|55}}<br>[[Fabián Saavedra|Saavedra]] {{gol|89}}
+|golesvisita = 
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=701&id_club_local=51&id_club_visita=68&imagen_local=/imagenes/clubes/thumbnail/1cbc4a61e2b85ce33cf2c307e6a60ccd.jpg&imagen_visita=/imagenes/clubes/thumbnail/e08d56b9863084eb2266dafe1523a97d.jpg&local=Uni%C3%B3n%20Espa%C3%B1ola&visita=Magallanes
+}}
+{{Partidos
+|local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado = 3:2 '''(2:2)
+|visita = [[Audax Italiano La Florida|Audax Italiano]]
+|fecha = 14 de octubre de 2012
+|estadio = [[Estadio San Carlos de Apoquindo]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 5.109
+|refe = 
+|goleslocal = [[Francisco Pizarro (futbolista)|Pizarro]] {{gol|1}} <br /> [[Gonzalo Sepúlveda|Sepúlveda]] {{gol|40}} <br /> [[Daúd Gazale|Gazale]] {{gol|71}}
+|golesvisita = [[Sebastián Sáez|Sáez]] {{gol|30}} {{gol|35}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=742&id_club_local=47&id_club_visita=44&imagen_local=/imagenes/clubes/thumbnail/d01105ee6df81f19d3d25c2736c7d6ae.jpg&imagen_visita=/imagenes/clubes/thumbnail/eb698680de4e5501239a60c9f9e8f98c.jpg&local=U%20Cat%C3%B3lica&visita=Audax%20Italiano
+}}
+<br />'''Fecha 5'''
+{{Partidos
+|local = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado = 3:3''' (1:1)|
+|visita = [[Deportes Magallanes|Magallanes]] 
+|fecha = 11 de octubre de 2012
+|estadio = [[Estadio Bicentenario Municipal de La Florida|Estadio Municipal de La Florida]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 1.624
+|refe = Álvaro Segueida
+|goleslocal = [[Gabriel Rodríguez|Rodríguez]] {{gol|45}}<br>[[Marco Medel|Medel]] {{gol|77}}<br>[[Sebastián Sáez|Sáez]] {{gol|90+3}}
+|golesvisita = [[David Allende|Allende]] {{gol|18}}<br>[[Cristián Oviedo|Oviedo]] {{gol|53|a.g.}}<br>[[Alexis Delgado|Delgado]] {{gol|62}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=743&id_club_local=44&id_club_visita=68&imagen_local=/imagenes/clubes/thumbnail/eb698680de4e5501239a60c9f9e8f98c.jpg&imagen_visita=/imagenes/clubes/thumbnail/e08d56b9863084eb2266dafe1523a97d.jpg&local=Audax%20Italiano&visita=Magallanes
+}}
+{{Partidos
+|local = [[Club Unión Española|Unión Española]]
+|resultado = 6:1 ''' (6:0)
+|visita = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|fecha = 11 de octubre de 2012
+|estadio = [[Estadio Santa Laura]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 4.628
+|refe = [[Enrique Osses]]
+|goleslocal = [[Enzo Ruiz|Ruiz]] {{gol|5}}<br>[[Patricio Rubio|Rubio]] {{gol|14}}<br>[[Mauro Díaz|Díaz]] {{gol|16}}<br>[[Emiliano Vecchio|Vecchio]] {{gol|27|p}} {{gol|37}} {{gol|45+1}}
+|golesvisita = [[Nicolas Trecco|Trecco]] {{gol|57}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=744&id_club_local=51&id_club_visita=47&imagen_local=/imagenes/clubes/thumbnail/1cbc4a61e2b85ce33cf2c307e6a60ccd.jpg&imagen_visita=/imagenes/clubes/thumbnail/d01105ee6df81f19d3d25c2736c7d6ae.jpg&local=Uni%C3%B3n%20Espa%C3%B1ola&visita=U%20Cat%C3%B3lica
+}}
+<br />'''Fecha 6'''
+{{Partidos
+|local = [[Audax Italiano La Florida|Audax Italiano]]
+|resultado = 0:3 '''(0:1)
+|visita = [[Club Unión Española|Unión Española]]
+|fecha = 17 de octubre de 2012
+|estadio = [[Estadio Bicentenario Municipal de La Florida|Estadio Municipal de La Florida]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 2.305
+|refe = 
+|goleslocal = 
+|golesvisita = [[Fabián Saavedra|Saavedra]] {{gol|15}} {{gol|81}} <br /> [[Rodrigo Gattas|Gattas]] {{gol|70}}
+|reporte = http://www.anfp.cl/mostrarInfo.php?id=745&id_club_local=44&id_club_visita=51&imagen_local=/imagenes/clubes/thumbnail/eb698680de4e5501239a60c9f9e8f98c.jpg&imagen_visita=/imagenes/clubes/thumbnail/1cbc4a61e2b85ce33cf2c307e6a60ccd.jpg&local=Audax%20Italiano&visita=Uni%C3%B3n%20Espa%C3%B1ola
+}}
+{{Partidos
+|local = [[Club Deportivo Universidad Católica (fútbol)|Universidad Católica]]
+|resultado = 4:1 '''(2:0)
+|visita = [[Deportes Magallanes|Magallanes]]
+|fecha = 18 de octubre de 2012
+|estadio = [[Estadio San Carlos de Apoquindo]]
+|ciudad = [[Santiago de Chile|Santiago]]
+|asistencia = 4.067
+|refe = 
+|goleslocal = [[Hans Martínez|Martínez]] {{gol|31}} <br />[[Nicolás Castillo|Castillo]] {{gol|35}} <br /> [[Kevin Harbottle|Harbottle]] {{gol|54}} {{gol|55}}
+|golesvisita = [[Joan Abrigo|Abrigo]] {{gol|68}}
+|reporte = 
+}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2012-2013]]

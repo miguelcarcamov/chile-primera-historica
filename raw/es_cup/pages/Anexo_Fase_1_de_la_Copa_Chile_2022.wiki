@@ -1,0 +1,561 @@
+{{AP|Copa Chile 2022}}
+La '''Fase 1''' de la Copa Chile 2022 fue la primera instancia de la copa nacional, en donde se enfrentaron equipos provenientes de la [[Asociación Nacional de Fútbol Amateur (Chile)|ANFA]] contra los equipos de la [[Segunda División Profesional de Chile|Segunda División Profesional]], en llaves de partidos únicos.<ref>{{cita web
+|url=https://puntoseguido.cl/anfp-modifica-inicio-del-torneo-primera-a-y-copa-chile-2022/
+|título=ANFP modifica inicio de Campeonatos y Copa Chile
+|sitioweb=puntoseguido.cl}}</ref>
+
+Los clasificados avanzaron a la [[Anexo:Fase 2 de la Copa Chile 2022|Fase 2]], donde se enfrentaron a los 17 equipos de la [[Primera B de Chile|Primera B]].<ref>{{cita web|url=https://www.emol.com/noticias/Deportes/2022/03/18/1055337/programacion-copa-chile-inicio.html|título=Programación|sitioweb=emol.cl}}</ref>
+
+== Enfrentamientos ==
+=== Partido 1 ===
+{{Football box collapsible
+|date      =19/03/2022
+|time      =12:00
+|score     =1:4''' (0:1)
+|report    = https://campeonatochileno.cl/noticia/6566/limache-y-quintero-unido-le-dieron-el-vamos-al-torneo
+|team1     =Quintero Unido
+|goals1    = [[Bastián Marchant|Marchant]] {{gol|48}}
+|team2     =Deportes Limache
+|goals2    = {{gol|20}} [[Alexander Espinoza (futbolista chileno)|Espinoza]] <br> {{gol|59}} [[Abel Herrera (futbolista chileno)|Herrera]] <br> {{gol|90+1}} Á. Díaz <br> {{gol|90+2}} [[Hugo Toro|Toro]]
+|stadium   =[[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|location  =[[La Calera (Chile)|La Calera]]
+|attendance=
+|referee   =Víctor Abarzúa
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 66CCFF
+|body      = 66CCFF
+|rightarm  = 66CCFF
+|shorts    = 000000
+|socks     = 000000
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 000000
+|body      = DD4040
+|rightarm  = 000000
+|shorts    = 000000
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 2 ===
+{{Football box collapsible
+|date      =19/03/2022
+|time      =18:00
+|score     =1:4''' (1:2)
+|report    = https://campeonatochileno.cl/noticia/6570/atractiva-jornada-sabatina-en-la-copa-chile-easy
+|team1     =La Obra
+|goals1    = [[Jhimmy Louis|Louis]] {{gol|19}}
+|team2     =Colo-Colito
+|goals2    = {{gol|21}} [[Ulises Castagnoli|Castagnoli]]<br>{{gol|44}} [[Justo Macaya|Macaya]]<br>{{gol|50}} [[Jeison Tegue|Tegue]]<br>{{gol|74}} [[Nicolás Mendoza|Mendoza]]
+|stadium   =[[Estadio Fiscal de Talca|Fiscal de Talca]]
+|location  =[[Talca (Chile)|Talca]]
+|attendance=
+|referee   =Juan Comas
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFF00
+|body      = FFFF00
+|rightarm  = FFFF00
+|shorts    = 0040BB
+|socks     = FFFF00
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = 000000
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 3 ===
+{{Football box collapsible
+|date      =19/03/2022
+|time      =18:00
+|score     = 0:1''' (0:0)
+|report    = https://campeonatochileno.cl/noticia/6570/atractiva-jornada-sabatina-en-la-copa-chile-easy
+|team1     =Brujas
+|goals1    =
+|team2     =Real San Joaquín
+|goals2    ={{gol|72}} [[Kevin Campillay|Campillay]]
+|stadium   =Municipal de Salamanca
+|location  =[[Salamanca (Chile)|Salamanca]]
+|attendance=
+|referee   =Franco Jiménez
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = 00A060
+|socks     = FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_whiteredblackwhitehorizontal
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 003399
+|body      = 003399
+|rightarm  = 003399
+|shorts    = 003399
+|socks     = 003399
+}}
+|}
+
+=== Partido 4 ===
+{{Football box collapsible
+|date      =19/03/2022
+|time      =18:00
+|score     = 1:1''' (0:0)
+|penaltyscore= 4:5
+|report    = https://campeonatochileno.cl/noticia/6570/atractiva-jornada-sabatina-en-la-copa-chile-easy
+|team1     =Unión Compañías
+|goals1    =[[Lucas Portilla|Portilla]] {{gol|73}}
+|team2     =Trasandino
+|goals2    ={{gol|63}} [[Harrison Orrego|Orrego]]
+|stadium   =[[Estadio La Portada|La Portada]]
+|location  =[[La Serena]]
+|attendance=
+|referee   =Claudio Aranda
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 00BBFF
+|body      = 00BBFF
+|rightarm  = 00BBFF
+|shorts    = 00BBFF
+|socks     = 00BBFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 00A040
+|body      = 00A040
+|rightarm  = 00A040
+|shorts    = FFFFFF
+|socks     = 00A040
+}}
+|}
+
+=== Partido 5 ===
+{{Football box collapsible
+|date      =19/03/2022
+|time      =18:00
+|score     = 1:3''' (1:2)
+|report    = https://campeonatochileno.cl/noticia/6570/atractiva-jornada-sabatina-en-la-copa-chile-easy
+|team1     =Deportes Rengo
+|goals1    =[[Matías Recabal|Recabal]] {{gol|4}}
+|team2     =San Antonio Unido
+|goals2    ={{gol|14}} [[Jaime Valdés|Valdés]]<br>{{gol|24}} [[Flavio Rojas|Rojas]]<br>{{gol|49}} [[Ricardo Matamala|Matamala]]
+|stadium   =Guillermo Guzmán
+|location  =[[Rengo]]
+|attendance=
+|referee   =Claudio Cevasco
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_yellowhorizontal
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 003060
+|body      = 003060
+|rightarm  = 003060
+|shorts    = 003060
+|socks     = 003060
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = 9966AE
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 6 ===
+{{Football box collapsible
+|date      ={{Color|Red|Cancelado}}
+|time      =
+|score     =0:3
+|report    = 
+|team1     =Dante
+|goals1    =
+|team2     =Deportes Concepción
+|goals2    =
+|stadium   =
+|location  =
+|attendance=
+|referee   = 
+}}
+
+=== Partido 7 ===
+{{Football box collapsible
+|date      ={{Color|Red|Cancelado}}
+|time      =
+|score     =0:3
+|report    = 
+|team1     =Tricolor Municipal
+|goals1    =
+|team2     =Lautaro de Buin
+|goals2    =
+|stadium   =
+|location  =
+|attendance=
+|referee   = 
+}}
+
+=== Partido 8 ===
+{{Football box collapsible
+|date      =20/03/2022
+|time      =12:00
+|score     =2:2''' (1:1)
+|penaltyscore=4:3
+|report    = https://campeonatochileno.cl/noticia/6576/la-higuera-velasquez-y-cauquenes-avanzan-de-fase
+|team1     =La Higuera
+|goals1    =[[Esteban Bravo|Bravo]] {{gol|43||83}}
+|team2     =San Bernardo Unido
+|goals2    ={{gol|22}} [[Christopher Maldonado|Maldonado]] <br> {{gol|70}} [[Alan Ortiz|Ortiz]]
+|stadium   =[[Estadio Municipal Nicolás Chahuán Nazar|Nicolás Chahuán]]
+|location  =[[La Calera (Chile)|La Calera]]
+|attendance=
+|referee   =Diego Yáñez
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_greenborder
+|pattern_b =_body
+|pattern_ra=_greenborder
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 204040
+|body      = 204040
+|rightarm  = 204040
+|shorts    = 204040
+|socks     = 204040
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 0040BF
+|body      = FFDF00
+|rightarm  = 0040BF
+|shorts    = 000000
+|socks     = 000000
+}}
+|}
+
+=== Partido 9 ===
+{{Football box collapsible
+|date      =20/03/2022
+|time      =18:00
+|score     = 0:6''' (0:2)
+|report    = https://campeonatochileno.cl/noticia/6576/la-higuera-velasquez-y-cauquenes-avanzan-de-fase
+|team1     =Cóndor
+|goals1    =
+|team2     =General Velásquez
+|goals2    ={{gol|5}} [[Jorge Uribe|Uribe]] <br> {{gol|45}} [[Kevin Serrano|Serrano]] <br> {{gol|50}} [[Jhon Alegría|Alegría]] <br> {{gol|77||82}} [[Tomás Pino|Pino]] <br> {{gol|89}} [[Álvaro López Ojeda|López]]
+|stadium   =[[Estadio Municipal Joaquín Muñoz García|Joaquín Muñoz]]
+|location  =[[Santa Cruz (Chile)| Santa Cruz]]
+|attendance=
+|referee   =Reinerio Alvarado
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 10 ===
+{{Football box collapsible
+|date      =20/03/2022
+|time      =18:00
+|score     = 7:0''' (4:0)
+|report    = https://campeonatochileno.cl/noticia/6576/la-higuera-velasquez-y-cauquenes-avanzan-de-fase
+|team1     =Independiente
+|goals1    = [[Diego Vallejos|Vallejos]] {{gol|20||60}} <br> [[Joaquín Navarro|Navarro]] {{gol|34}} <br> Á. Díaz {{gol|35}} <br> [[Tomás González (futbolista)|González]] {{gol|39}} <br> [[Oscar Aravena|Aravena]] {{gol|48}} <br> [[Mauricio Godoy|Godoy]] {{gol|90}}
+|team2     =Unión Bellavista
+|goals2    =
+|stadium   =[[Estadio Fiscal de Talca|Fiscal de Talca]]
+|location  =[[Talca (Chile)|Talca]]
+|attendance=
+|referee   =Felipe Jara
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = FFFFFF
+|body      = FFFFFF
+|rightarm  = FFFFFF
+|shorts    = FFFFFF
+|socks     = FFFFFF
+}}
+|}
+
+=== Partido 11 ===
+{{Football box collapsible
+|date      =20/03/2022
+|time      =18:00
+|score     = 4:3''' (3:1)
+|report    = https://campeonatochileno.cl/noticia/6577/ranco-y-ovalle-dan-la-sorpresa-avanzando-de-ronda
+|team1     =Provincial Ranco
+|goals1    = [[Benjamín Mellado|Mellado]] {{gol|5}} <br> [[Diego Sánchez (futbolista)|Sánchez]] {{gol|23}} <br> [[Darwin Roa|Roa]] {{gol|41||58}}
+|team2     =Deportes Valdivia
+|goals2    = {{gol|45}} [[Nicolás Álvarez (futbolista)|Álvarez]] <br> {{gol|52}} [[Josué Filún|Filún]] <br> {{gol|57}} [[Cesar Cárdenas|Cárdenas]]
+|stadium   =[[Estadio Municipal Carlos Vogel Meyer|Carlos Vogel]]
+|location  =[[La Unión (Chile)|La Unión]]
+|attendance=
+|referee   =Mathías Riquelme
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_left
+|pattern_b =_body
+|pattern_ra=_right
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 0033AA
+|body      = FFEE00
+|rightarm  = 0033AA
+|shorts    = 0033AA
+|socks     = FFEE00
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_whiteborder
+|pattern_b =_body
+|pattern_ra=_whiteborder
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = EE0000
+|body      = EE0000
+|rightarm  = EE0000
+|shorts    = EE0000
+|socks     = EE0000
+}}
+|}
+
+=== Partido 12 ===
+{{Football box collapsible
+|date      =20/03/2022
+|time      =18:00
+|score     = 1:1''' (0:1)
+|penaltyscore= 3:2
+|report    = https://campeonatochileno.cl/noticia/6577/ranco-y-ovalle-dan-la-sorpresa-avanzando-de-ronda
+|team1     =Provincial Ovalle
+|goals1    =[[Camilo Leyton|Leyton]] {{gol|90+7}}
+|team2     =San Marcos de Arica
+|goals2    ={{gol|40}} [[Ignacio Mesías|Mesías]]
+|stadium   =[[Estadio Diaguita|Diaguita]]
+|location  =[[Ovalle]]
+|attendance=
+|referee   =Franco Arrué
+}}
+{| class="collapsible collapsed" style="background:transparent; width:100%;"
+|- 
+!colspan=3 width=500|Uniformes
+|- 
+|width=400|
+{{Uniforme
+|pattern_la=_yellowborder
+|pattern_b =_yellowhorizontal
+|pattern_ra=_yellowborder
+|pattern_sh=_shorts
+|pattern_so=_socks
+|leftarm   = 000080
+|body      = 000080
+|rightarm  = 000080
+|shorts    = 000080
+|socks     = FFFFFF
+}}
+!width= 40|v
+|width=400|
+{{Uniforme
+|pattern_la=_whiteborder
+|pattern_b =_whitecollar
+|pattern_ra=_whiteborder
+|pattern_sh=_whitebottom
+|pattern_so=_socks
+|leftarm   = EE0000
+|body      = EE0000
+|rightarm  = EE0000
+|shorts    = EE0000
+|socks     = EE0000
+}}
+|}
+
+=== Partido 13 ===
+{{Football box collapsible
+|date      ={{Color|Red|Cancelado}}
+|time      =
+|score     =0:3
+|report    = 
+|team1     =Deportes Quillón
+|goals1    =
+|team2     =Iberia
+|goals2    =
+|stadium   =
+|location  =
+|attendance=
+|referee   = 
+}}
+
+=== Partido 14 ===
+{{Football box collapsible
+|date      ={{Color|Red|Cancelado}}
+|time      =
+|score     =0:3 
+|report    = 
+|team1     =Aguará
+|goals1    =
+|team2     =Rodelindo Román
+|goals2    =
+|stadium   =
+|location  =
+|attendance=
+|referee   = 
+}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2022]]

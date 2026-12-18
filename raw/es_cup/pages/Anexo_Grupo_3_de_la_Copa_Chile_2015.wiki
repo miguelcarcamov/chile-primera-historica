@@ -1,0 +1,233 @@
+El '''Grupo 3 de la [[Copa Chile 2015]]''' está integrado por [[Everton de Viña del Mar|Everton]], [[San Luis de Quillota|San Luis]], [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] y [[Deportes Unión La Calera|Unión La Calera]]. 
+
+== Participantes ==
+{| width=100%
+|- valign=center
+!width=25%|[[Archivo:600px Blu con striscia Gialla.png|60px]]  
+!width=25%|[[Archivo:600px Yellow with Franje Nerro.png|60px]]
+!width=25%|[[File:600px Verde e Bianco.png|60px]]
+!width=25%|[[Archivo:Calera.png|60px]]
+|-
+![[Everton de Viña del Mar|Everton]]
+![[San Luis de Quillota|San Luis]]
+![[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+![[Deportes Unión La Calera|Unión La Calera]]
+|-
+!
+!
+!
+!
+|- align=center
+!
+!  
+!
+!
+|}
+
+== Clasificación ==
+{| style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" cellpadding="3" cellspacing="0" width="55%"
+|- style="color:white;" bgcolor="#006699"
+! width="34%" | Equipo
+! width="5%" | Pts
+! width="5%" | PJ
+! width="5%" | PG
+! width="5%" | PE
+! width="5%" | PP
+! width="5%" | GF
+! width="5%" | GC
+! width="5%" | Dif
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" | [[File:Giallo.png|20px]] [[San Luis de Quillota|San Luis]]
+|'''10'''||6||2||4||0||8||4||+4
+|- align="center" bgcolor=#D0E7FF
+| style="text-align:left;" |[[File:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]] 
+|'''8'''||5||2||2||1||9||7||+2
+|- align="center" 
+| style="text-align:left;" | [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]] 
+|'''6'''||5||1||3||1||9||8||+1
+|- align="center"
+| style="text-align:left;" | [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|'''3'''||6||0||3||3||8||15||-7
+|}
+
+== Partidos ==
+
+=== Fecha 1 ===
+{{partidos
+|local       = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = 4:4''' (3:2)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 8 de julio de 2015, 19:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 866
+|refe        = Claudio Aranda
+|goleslocal  = [[Patricio Vidal|Vidal]] {{gol|8}}, {{gol|21}} <br> [[Ignacio Jeraldino|Jeraldino]] {{gol|44}} <br> [[Carlos Sepúlveda|Sepúlveda]] {{gol|85}}
+|golesvisita = [[Camilo Ponce|Ponce]] {{gol|14}}, {{gol|64}} <br> [[Gabriel Díaz (futbolista argentino)|Díaz]] {{gol|25}} <br> Riffo {{gol|90+5}}
+|reporte     = http://anfp.cl/noticia/24173/el-monarca-debuto-con-un-triunfo-y-la-emocion-sigue-en-todo-el-pais
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Giallo.png|20px]] [[San Luis de Quillota|San Luis]]
+|fecha       = 8 de julio de 2015, 19:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]
+|ciudad      = [[Valparaíso]]
+|asistencia  = 4566
+|refe        = Angelo Hermosilla
+|goleslocal  = [[Carlos González Espínola|González]] {{gol|69}}
+|golesvisita = [[Franz Schultz|Schultz]] {{gol|79|a.g.}}
+|reporte     = http://anfp.cl/noticia/24173/el-monarca-debuto-con-un-triunfo-y-la-emocion-sigue-en-todo-el-pais
+}}
+
+=== Fecha 2 ===
+{{partidos
+|local       = [[Archivo:Giallo.png|20px]] [[San Luis de Quillota|San Luis]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 12 de julio de 2015, 16:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 2101
+|refe        = Nicolás Muñoz
+|goleslocal  = [[Claudio Meneses|Meneses]] {{gol|62}}
+|golesvisita = [[Carlos Sepúlveda|Sepúlveda]] {{gol|90+1}}
+|reporte     = http://anfp.cl/noticia/24191/muchos-clasicos-regionales-destacaron-en-la-jornada-copera
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|resultado   = 1:1''' (0:1)<ref name="mas2">Partido suspendido antes de iniciar por disturbios entre hinchas de Santiago Wanderers y Everton. Fue reprogramado para el 5 de agosto del 2015 a las 15:30 horas.</ref>
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 5 de agosto de 2015, 15:30
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|asistencia  = 1914
+|refe        = [[Eduardo Gamboa]]
+|goleslocal  = [[Fernando Saavedra|Saavedra]] {{gol|67}}
+|golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|7}}
+|reporte     = http://anfp.cl/noticia/24337/el-clasico-porteno-termino-igualado-en-el-cierre-de-la-jornada-copera
+}}
+
+=== Fecha 3 ===
+{{partidos
+|local       = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = 2:2''' (2:0)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 15 de julio de 2015, 19:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 1032
+|refe        = César Deischler
+|goleslocal  = [[Ignacio Jeraldino|Jeraldino]] {{gol|16}} <br> [[Matías Arrua|Arrua]] {{gol|30}}
+|golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|52|pen.}} <br> [[Carlos González Espínola|González]] {{gol|90+3}}
+|reporte     = http://anfp.cl/noticia/24216/deportes-antofagasta-y-huachipato-quedan-a-la-cabeza-de-sus-grupos
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|resultado   = 0:1''' (0:0)
+|visita      = [[Archivo:Giallo.png|20px]] [[San Luis de Quillota|San Luis]]
+|fecha       = 16 de julio de 2015, 16:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 1480
+|refe        = Christian Rojas
+|goleslocal  = 
+|golesvisita = [[Carlos Escobar Ortiz|Escobar]] {{gol|76}}
+|reporte     = http://anfp.cl/noticia/24217/siguen-las-emociones-y-sorpresas-en-la-tercera-jornada-copera
+}}
+
+=== Fecha 4 ===
+{{partidos
+|local       = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = 1:3''' (0:1)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|fecha       = 19 de julio de 2015, 12:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]
+|ciudad      = [[Valparaíso]]
+|asistencia  = 4314<ref name=>Partido jugado sin público visitante debido a los hechos ocurridos en el Estadio Sausalito.</ref>
+|refe        = [[Enrique Osses]]
+|goleslocal  = [[Jorge Ormeño|Ormeño]] {{gol|76}}
+|golesvisita = Gálvez {{gol|7}} <br> [[Fernando Saavedra|Saavedra]] {{gol|68}}, {{gol|71}}
+|reporte     = http://anfp.cl/noticia/24226/everton-se-quedo-con-el-clasico-porteno-en-valparaiso
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|resultado   = 0:3''' (0:1)
+|visita      = [[Archivo:Giallo.png|20px]] [[San Luis de Quillota|San Luis]]
+|fecha       = 19 de julio de 2015, 16:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 2721
+|refe        = [[Claudio Puga]]
+|goleslocal  = 
+|golesvisita = [[Boris Sagredo|Sagredo]] {{gol|45}} <br> [[Jean Meneses|Meneses]] {{gol|66}} <br> [[Carlos Escobar Ortiz|Escobar]] {{gol|71}}
+|reporte     = http://anfp.cl/noticia/24229/san-luis-y-deportes-iquique-celebraron-triunfos-en-la-jornada-dominical
+}}
+
+=== Fecha 5 ===
+{{partidos
+|local       = [[Archivo:Giallo.png|20px]] [[San Luis de Quillota|San Luis]]
+|resultado   = 1:1''' (0:0)
+|visita      = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|fecha       = 29 de julio de 2015, 19:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 1535
+|refe        = [[Piero Maza]]
+|goleslocal  = [[Guillermo Pacheco|Pacheco]] {{gol|73}}
+|golesvisita = [[Carlos Muñoz Rojas|Muñoz]] {{gol|78}}
+|reporte     = http://anfp.cl/noticia/24307/con-dos-triunfos-y-un-empate-se-baja-el-telon-de-la-jornada-copera-de-dia-miercoles
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]]
+|resultado   = 1:0''' (1:0)
+|visita      = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 30 de julio de 2015, 19:00
+|estadio     = [[Estadio Sausalito|Sausalito]]
+|ciudad      = [[Viña del Mar]]
+|asistencia  = 1070
+|refe        = Franco Arrué
+|goleslocal  = Riffo {{gol|34}}
+|golesvisita = 
+|reporte     = http://anfp.cl/noticia/24312/union-espanola-y-coquimbo-unido-timbran-su-paso-a-octavos-de-final
+}}
+
+=== Fecha 6 ===
+{{partidos
+|local       = [[Archivo:600px Verde e Bianco.png|20px]] [[Club de Deportes Santiago Wanderers|Santiago Wanderers]]
+|resultado   = 4:1''' (1:1)
+|visita      = [[Archivo:Calera.png|20px]] [[Deportes Unión La Calera|Unión La Calera]]
+|fecha       = 2 de agosto de 2015, 12:00
+|estadio     = [[Estadio Elías Figueroa Brander|Elías Figueroa Brander]]
+|ciudad      = [[Valparaíso]]
+|asistencia  = 2868
+|refe        = [[Eduardo Gamboa]]
+|goleslocal  = [[Ronnie Fernández|Fernández]] {{gol|29}} {{gol|49}} <br> [[Carlos Muñoz Rojas|Muñoz]] {{gol|58}} <br> [[Ezequiel Luna|Luna]] {{gol|62}}
+|golesvisita = [[Ignacio Jeraldino|Jeraldino]] {{gol|19}}
+|reporte     = http://anfp.cl/noticia/24321/santiago-wanderers-sigue-en-carrera-tras-vencer-a-union-la-calera
+}}
+<hr>
+{{partidos
+|local       = [[Archivo:Giallo.png|20px]] [[San Luis de Quillota|San Luis]]
+|resultado   = 1:1''' (1:0)
+|visita      = [[Archivo:600px Blu con striscia Gialla.png|20px]] [[Everton de Viña del Mar|Everton]] 
+|fecha       = 2 de agosto de 2015, 16:00
+|estadio     = [[Estadio Municipal Lucio Fariña Fernández|Lucio Fariña Fernández]]
+|ciudad      = [[Quillota]]
+|asistencia  = 1757
+|refe        = [[Julio Bascuñán]]
+|goleslocal  = [[Guillermo Pacheco|Pacheco]] {{gol|39|pen.}}
+|golesvisita = [[Lucas Concistre|Concistre]] {{gol|88}}
+|reporte     = http://anfp.cl/noticia/24325/varios-clasicos-se-tomaron-la-jornada-dominical
+}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Copa Chile 2015|3]]

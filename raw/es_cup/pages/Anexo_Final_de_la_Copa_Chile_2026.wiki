@@ -1,0 +1,340 @@
+{{AP|Copa Chile 2026}}
+La '''Final''' de la '''[[Copa Chile 2026]]''' corresponderá a la última instancia del torneo. Este duelo se desarrollará el 13 de diciembre de 2026 a partido único. En caso de igualdad en el marcador al término de los 90 minutos, el campeón se definirá mediante los [[Tiros desde el punto penal|tiros desde el punto penal]].
+<ref>{{cita web|url=https://redgol.cl/chile/el-estadio-en-que-se-jugara-la-gran-final-de-la-copa-chile-sera-un-superclasico|título=El estadio en que se jugará la gran final de la Copa Chile: ¿Será un Superclásico?|obra=Redgol|fechaacceso=10 de diciembre de 2026}}</ref>
+
+Los clasificados fueron [[Club Social y Deportivo Colo-Colo|Colo-Colo]] y [[Club Universidad de Chile|Universidad de Chile]], quienes jugaron su partido de vuelta el mismo día a la misma hora, superando a [[Club Deportivo O'Higgins|O'Higgins]] y [[Coquimbo Unido]] respectivamente.
+<ref>{{cita web|url=https://www.campeonatochileno.cl/noticias/habra-superclasico-en-la-final-de-la-copa-chile-coca-cola-zero-azucar-colo-colo-y-universidad-de-chile-van-por-el-titulo/|título=¡Habrá Superclásico en la final de la Copa Chile Coca-Cola Zero Azúcar! Colo-Colo y Universidad de Chile van por el título|obra=ANFP|fechaacceso=10 de diciembre de 2026}}</ref>
+
+Esta es la cuarta ocasión en que ambos equipos se encuentran en una final de [[Copa Chile]]. La última vez que esto ocurrió, fue en la [[Copa Chile 2019|edición 2019]], final que se llevarían los albos. La penúltima vez fue la [[Copa Chile 2015|edición 2015]], la cual se llevarían los azules. La primera vez que se enfrentaron ambas escuadras en una final fue en la [[Copa Polla Gol 1979|edición 1979]], donde salió victorioso el equipo universitario.<ref>{{Cita web|url=https://www.adnradio.cl/2026/12/10/del-penal-decisivo-de-herrera-al-golpe-de-parraguez-en-temuco-asi-han-sido-todas-las-finales-de-copa-chile-entre-colo-colo-y-la-u/|título=Del penal decisivo de Herrera al golpe de Parraguez en Temuco: Así han sido todas las finales de Copa Chile entre Colo Colo y la U|fechaacceso=2026-12-11|apellido=Miranda|nombre=Gonzalo|fecha=2026-12-10|sitioweb=ADN Radio|idioma=es}}</ref>
+
+== Participantes ==
+{| style="background:#f9f9f9; margin:auto; border-collapse:collapse; border:1px #aaa solid; white-space:nowrap; font-size:90%; width:600px;"
+|- style="background:#336699; color:#FFFFFF; text-align:center;
+!Equipo
+!Categoría
+!Última participación
+!Mejor registro
+|- style="background:#def;"
+| [[Archivo:Bianco_e_Nero.svg|15px]] [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| [[Liga de Primera]]
+| {{center|[[Copa Chile 2025|2025]]}}
+| [[Copa Chile#Palmarés|Campeón (14):]] [[Copa Chile 1958|1958]], [[Copa Chile 1974|1974]], [[Copa Polla Gol 1981|1981]], [[Copa Polla Gol 1982|1982]], [[Copa Polla Gol 1985|1985]], [[Copa DIGEDER 1988|1988]], [[Copa Coca-Cola DIGEDER 1989|1989]], [[Copa Digeder 1990|1990]], [[Copa Chile 1994|1994]], [[Copa Chile 1996|1996]], [[Copa Chile 2016|2016]], [[Copa Chile 2019|2019]], [[Copa Chile 2021|2021]], [[Copa Chile 2023|2023]]
+|- style="background:#eef;"
+| [[Archivo:600px_Blu.png|15px]] [[Club Universidad de Chile|Universidad de Chile]]
+| [[Liga de Primera]]
+| {{center|[[Copa Chile 2025|2025]]}}
+| [[Copa Chile#Palmarés|Campeón (6):]] [[Copa Polla Gol 1979|1979]], [[Copa Apertura 1998|1998]], [[Copa Apertura 2000|2000]], [[Copa Chile 2012-13|2012]], [[Copa Chile 2015|2015]], [[Copa Chile 2024|2024]]
+|}
+
+== Partido ==
+=== Colo-Colo vs. Universidad de Chile ===
+
+{{Partido
+|fecha         = {{fecha|13|12|2026}}, 18:00
+|local         = [[Club Social y Deportivo Colo-Colo|Colo-Colo]] [[Archivo:Bianco_e_Nero.svg|18x18px|border]]
+|resultado     = 1:1 {{sin negrita|(0:1)}}
+|visita        = [[Archivo:600px_Blu.png|18x18px|border]] [[Club Universidad de Chile|Universidad de Chile]]
+|goleslocal    = [[Arturo Vidal|Vidal]] {{gol|90+11|pen.}}
+|golesvisita   = {{gol|23}} [[Agustín Arce|Arce]]
+|estadio       = [[Estadio El Teniente|El Teniente]]
+|ciudad        = [[Rancagua]]
+|resultado penalti = 2:3
+|penaltis1     = [[Arturo Vidal|Vidal]] {{pengol}}<br>[[Joaquín Sosa (futbolista)|Sosa]] {{penfallo}}<br>[[Francisco Marchant|Marchant]] {{penfallo}}<br>[[Jeyson Rojas|Rojas]] {{pengol}}<br>[[Lautaro Pastrán|Pastrán]] {{penfallo}}
+|penaltis2     = {{pengol}} [[Matías Zaldivia|Zaldivia]]<br>{{penfallo}} [[Juan Martín Lucero|Lucero]]<br>{{pengol}} [[Marcelo Morales Suárez|Morales]]<br>{{pengol}} [[Agustín Arce|Arce]]
+|asistencia    = 
+|refe          = Cristián Garay
+|var           = Rodrigo Carvajal
+|reporte       = https://www.campeonatochileno.cl/match/colo-colo-universidad-de-chile-2026-12-13/
+}}
+
+==== Detalles ====
+
+{{Ficha partido de fútbol
+| NOMBRE LOCAL = [[Club Social y Deportivo Colo-Colo|Colo-Colo]]
+| NOMBRE VISITA = [[Club Universidad de Chile|Universidad de Chile]]
+| RESULTADO LOCAL = 1
+| RESULTADO VISITA  = 1
+| DEFINIDO POR PENALES = Sí
+| RESULTADO PENAL LOCAL = 2
+| RESULTADO PENAL VISITA = 3
+| BANDERA LOCAL     = Bianco_e_Nero.svg
+| BANDERA VISITA      = 600px_Blu.png
+| JORNADA = Final de la [[Copa Chile 2026|Copa Chile Coca-Cola Sin Azúcar 2026]]
+| LUGAR = [[Estadio El Teniente|El Teniente]], [[Rancagua]]
+| FECHA = Domingo 13 de diciembre de 2026 - 18:00
+| ASISTENTES = 10.000
+| ARBITRO CENTRAL = {{bandera|CHI}} [[Cristián Garay]] 
+| ARBITRO ASISTENTE 1 = {{bandera|CHI}} Alejandro Molina 
+| ARBITRO ASISTENTE 2 = {{bandera|CHI}} José Retamal
+| CUARTO ARBITRO = {{bandera|CHI}} Héctor Jona
+| QUINTO ARBITRO = 
+| ARBITRO VAR = {{bandera|CHI}} Rodrigo Carvajal
+| ARBITRO VARASISTENTE 1 = {{bandera|CHI}} Joaquín Arrué
+
+| REPORTE = 
+<!-- Alineación Equipo Local -->
+| TACTICA LOCAL = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM LOCAL 1 = 29
+| POS LOCAL 1 = {{POR}}
+| JUGADOR LOCAL 1 = {{bandera|CPV}} [[Vozinha]]
+| MIN CAMBIO LOCAL 1 = 
+
+| NUM LOCAL 2 = 28
+| POS LOCAL 2 = {{DEF}}
+| JUGADOR LOCAL 2 = {{bandera|CHI}} [[Jeyson Rojas]]
+| MIN CAMBIO LOCAL 2 = 
+
+| NUM LOCAL 3 = 2
+| POS LOCAL 3 = {{DEF}}
+| JUGADOR LOCAL 3 = {{bandera|CHI}} [[Jonathan Villagra]]
+| MIN CAMBIO LOCAL 3 = 
+
+| NUM LOCAL 4 = 4
+| POS LOCAL 4 = {{DEF}}
+| JUGADOR LOCAL 4 = {{bandera|URU}} [[Joaquín Sosa (futbolista)|Joaquín Sosa]]
+| MIN CAMBIO LOCAL 4 = 
+
+| NUM LOCAL 5 = 26
+| POS LOCAL 5 = {{DEF}}
+| JUGADOR LOCAL 5 = {{bandera|CHI}} [[Diego Ulloa Núñez|Diego Ulloa]]
+| MIN CAMBIO LOCAL 5 = 45
+
+| NUM LOCAL 6 = 23
+| POS LOCAL 6 = {{MED}}
+| JUGADOR LOCAL 6 = {{bandera|CHI}} [[Arturo Vidal]] {{cap}}
+| MIN CAMBIO LOCAL 6 = 
+
+| NUM LOCAL 7 = 5
+| POS LOCAL 7 = {{MED}}
+| JUGADOR LOCAL 7 = {{bandera|CHI}} [[Víctor Felipe Méndez]]
+| MIN CAMBIO LOCAL 7 = 79
+
+| NUM LOCAL 8 = 8
+| POS LOCAL 8 = {{MED}}
+| JUGADOR LOCAL 8 = {{bandera|CHI}} [[Álvaro Madrid]]
+| MIN CAMBIO LOCAL 8 = 64
+
+| NUM LOCAL 9 = 7
+| POS LOCAL 9 = {{DEL}}
+| JUGADOR LOCAL 9 = {{bandera|CHI}} [[Francisco Marchant]]
+| MIN CAMBIO LOCAL 9 =
+
+| NUM LOCAL 10 = 19
+| POS LOCAL 10 = {{DEL}}
+| JUGADOR LOCAL 10 = {{bandera|ARG}} [[Maximiliano Romero]]
+| MIN CAMBIO LOCAL 10 = 90
+
+| NUM LOCAL 11 = 54
+| POS LOCAL 11 = {{DEL}}
+| JUGADOR LOCAL 11 = {{bandera|CHI}} [[Gedeón Díaz]]
+| MIN CAMBIO LOCAL 11 = 79
+
+| D.T. LOCAL = {{bandera|ARG}} [[Fernando Ortiz (futbolista)|Fernando Ortiz]]
+<!-- Alineación Equipo Visitante -->
+| TACTICA VISITA = 4-3-3 <!-- 4-4-2, 4-5-1, 3-5-2, 4-3-3, 3-4-3, 5-4-1, 5-3-2, 2-3-5, 4-2-4, 5-2-3 o dejar en blanco.-->
+| NUM VISITA 1 = 25 
+| POS VISITA 1 = {{POR}}
+| JUGADOR VISITA 1 = {{bandera|CHI}} [[Gabriel Castellón]] {{jugador del partido}}
+| MIN CAMBIO VISITA 1 = 
+
+| NUM VISITA 2 = 17
+| POS VISITA 2 = {{DEF}}
+| JUGADOR VISITA 2 = {{bandera|CHI}} [[Fabián Hormazábal]]
+| MIN CAMBIO VISITA 2 = 45
+
+| NUM VISITA 3 = 22
+| POS VISITA 3 = {{DEF}}
+| JUGADOR VISITA 3 = {{bandera|CHI}} [[Matías Zaldivia]]
+| MIN CAMBIO VISITA 3 = 
+
+| NUM VISITA 4 = 5
+| POS VISITA 4 = {{DEF}}
+| JUGADOR VISITA 4 = {{bandera|CHI}} [[Nicolás Ramírez Aguilera|Nicolás Ramírez]]
+| MIN CAMBIO VISITA 4 = 
+
+| NUM VISITA 5 = 14
+| POS VISITA 5 = {{DEF}}
+| JUGADOR VISITA 5 = {{bandera|CHI}} [[Marcelo Morales Suárez|Marcelo Morales]]
+| MIN CAMBIO VISITA 5 = 
+
+| NUM VISITA 6 = 15
+| POS VISITA 6 = {{MED}}
+| JUGADOR VISITA 6 = {{bandera|ARG}} [[Tobías Reinhart]]
+| MIN CAMBIO VISITA 6 = 67
+
+| NUM VISITA 7 = 20
+| POS VISITA 7 = {{MED}}
+| JUGADOR VISITA 7 = {{bandera|CHI}} [[Charles Aránguiz]] {{cap}}
+| MIN CAMBIO VISITA 7 = 81
+
+| NUM VISITA 8 = 29
+| POS VISITA 8 = {{MED}}
+| JUGADOR VISITA 8 = {{bandera|ARG}} [[Lucas Barrera (futbolista)|Lucas Barrera]]
+| MIN CAMBIO VISITA 8 = 90+12
+
+| NUM VISITA 9 = 7
+| POS VISITA 9 = {{DEL}}
+| JUGADOR VISITA 9 = {{bandera|CHI}} [[Maximiliano Guerrero]]
+| MIN CAMBIO VISITA 9 = 
+
+| NUM VISITA 10 = 11
+| POS VISITA 10 = {{DEL}}
+| JUGADOR VISITA 10 = {{bandera|CHI}} [[Eduardo Vargas]]
+| MIN CAMBIO VISITA 10 = 81
+
+| NUM VISITA 11 = 28
+| POS VISITA 11 = {{DEL}}
+| JUGADOR VISITA 11 = {{bandera|CHI}} [[Agustín Arce]]
+| MIN CAMBIO VISITA 11 = 
+| D.T. VISITA = {{bandera|ARG}} [[Fernando Gago]]
+<!-- Cambios Equipo Local -->
+| NUM SUPL LOCAL 1 = 10
+| POS SUPL LOCAL 1 = {{del}}
+| SUPLENTE LOCAL 1 = {{bandera|CHI}} [[Lautaro Pastrán]]
+| MIN CAMBIO SUPL LOCAL 1= 46
+
+
+| NUM SUPL LOCAL 2 = 24 
+| POS SUPL LOCAL 2 = {{del}}
+| SUPLENTE LOCAL 2 = {{bandera|CHI}} [[Leandro Hernández]]
+| MIN CAMBIO SUPL LOCAL 2= 64
+
+
+| NUM SUPL LOCAL 3 = 6
+| POS SUPL LOCAL 3 = {{mdc}}
+| SUPLENTE LOCAL 3 = {{bandera|CHI}} [[Tomás Alarcón]]
+| MIN CAMBIO SUPL LOCAL 3= 79
+
+
+| NUM SUPL LOCAL 4 = 17
+| POS SUPL LOCAL 4 = {{def}}
+| SUPLENTE LOCAL 4 = {{bandera|CHI}} [[Iván Román]]
+| MIN CAMBIO SUPL LOCAL 4= 79
+
+| NUM SUPL LOCAL 5 = 20
+| POS SUPL LOCAL 5 = {{def}}
+| SUPLENTE LOCAL 5 = {{bandera|URU}} [[Óscar Javier Méndez|Javier Méndez]]
+| MIN CAMBIO SUPL LOCAL 5= 90
+
+<!-- Cambios Equipo Visitante -->
+| NUM SUPL VISITA 1 = 6
+| POS SUPL VISITA 1 = {{def}}
+| SUPLENTE VISITA 1 = {{bandera|CHI}} [[Nicolás Fernández Muñoz|Nicolás Fernández]]
+| MIN CAMBIO SUPL VISITA 1= 46 
+
+
+| NUM SUPL VISITA 2 = 8
+| POS SUPL VISITA 2 = {{mdc}}
+| SUPLENTE VISITA 2 = {{bandera|CHI}} [[Israel Poblete]]
+| MIN CAMBIO SUPL VISITA 2= 67
+
+
+| NUM SUPL VISITA 3 = 18
+| POS SUPL VISITA 3 = {{del}}
+| SUPLENTE VISITA 3 = {{bandera|ARG}} [[Juan Martín Lucero]]
+| MIN CAMBIO SUPL VISITA 3= 81
+
+
+| NUM SUPL VISITA 4 = 19
+| POS SUPL VISITA 4 = {{mdc}}
+| SUPLENTE VISITA 4 = {{bandera|CHI}} [[Javier Altamirano]]
+| MIN CAMBIO SUPL VISITA 4= 81
+
+| NUM SUPL VISITA 5 = 9
+| POS SUPL VISITA 5 = {{del}}
+| SUPLENTE VISITA 5 = {{bandera|URU}} [[Octavio Rivero]]
+| MIN CAMBIO SUPL VISITA 5= 90+12
+
+<!-- Datos de Juego -->
+| MIN GOLES LOCAL = {{gol|90+10|pen.}}
+| GOLES LOCAL = {{bandera|CHI}} [[Arturo Vidal]]
+| RESULTADO GOLES LOCAL = 1:1
+| MIN TARJETAS AMARILLAS LOCAL = {{yel|40}}<br>{{yel|50}}<br>{{yel|56}}<br>{{yel|90+3}}
+| TARJETAS AMARILLAS LOCAL = {{bandera|CHI}} [[Víctor Felipe Méndez]]<br>{{bandera|CHI}} [[Arturo Vidal]]<br>{{bandera|CHI}} [[Jeyson Rojas]]<br>{{bandera|CHI}} [[Iván Román]]
+| MIN TARJETAS ROJAS LOCAL = {{roj}} 85'
+| TARJETAS ROJAS LOCAL = {{bandera|CHI}} [[Tomás Alarcón]]
+| PENALES LOCAL = {{pengol}} <br> {{penfallo}} <br> {{penfallo}} <br> {{pengol}} <br> {{penfallo}}  
+| RESULTADO PENALES LOCAL = 1:0 <br> 1:1 <br> 1:1 <br> 2:2 <br> 2:3
+| TIRADORES LOCAL = [[Arturo Vidal]] <br> [[Joaquín Sosa (futbolista)|Joaquín Sosa]] <br> [[Francisco Marchant]] <br> [[Jeyson Rojas]] <br> [[Lautaro Pastrán]]
+
+| MIN GOLES VISITA = {{gol|23}}
+| GOLES VISITA = {{bandera|CHI}} [[Agustín Arce]]
+| RESULTADO GOLES VISITA = 0:1
+| MIN TARJETAS AMARILLAS VISITA = {{yel|33}}<br>{{yel|45+8}}<br>{{yel|48}}<br>{{yel|90+6}}<br>{{yel|90+7}}
+| TARJETAS AMARILLAS VISITA = {{bandera|CHI}} [[Fabián Hormazábal]]<br>{{bandera|CHI}} [[Eduardo Vargas]]<br>{{bandera|CHI}} [[Marcelo Morales Suárez|Marcelo Morales]]<br>{{bandera|ARG}} [[Lucas Barrera (futbolista)|Lucas Barrera]]<br>{{bandera|CHI}} [[Matías Zaldivia]]
+| MIN TARJETAS ROJAS VISITA = 
+| TARJETAS ROJAS VISITA = 
+| PENALES VISITA = {{pengol}} <br> {{penfallo}} <br> {{pengol}} <br> {{pengol}}
+| RESULTADO PENALES VISITA = 1:1 <br> 1:1 <br> 1:2 <br> 2:3 
+| TIRADORES VISITA = [[Matías Zaldivia]] <br> [[Juan Martín Lucero]] <br> [[Marcelo Morales Suárez|Marcelo Morales]] <br> [[Agustín Arce]]
+<!-- Uniforme Equipo Local -->
+| LOCAL patrón_izq      = 
+| LOCAL patrón_cuerpo   = 
+| LOCAL patrón_der      = 
+| LOCAL patrón_pan      = 
+| LOCAL patrón_med      = 
+| LOCAL izquierdo       = 
+| LOCAL cuerpo          = 
+| LOCAL derecho         = 
+| LOCAL shorts          = 
+| LOCAL medias          = 
+<!-- Uniforme Equipo Visitante -->
+| VISITA patrón_izq     = 
+| VISITA patrón_cuerpo  = 
+| VISITA patrón_der     = 
+| VISITA patrón_pan     = 
+| VISITA patrón_med     = 
+| VISITA izquierdo      = 
+| VISITA cuerpo         = 
+| VISITA derecho        = 
+| VISITA shorts         = 
+| VISITA medias         = 
+<!-- Formación -->
+| GRAFICO FORMACION     = Soccer Field Transparant.svg
+<!-- Estadísticas -->
+| POSESION LOCAL        = 
+| POSESION VISITA       = 
+| TIROS LOCAL           = 
+| TIROS VISITA          =
+| TIROS AL ARCO LOCAL   = 
+| TIROS AL ARCO VISITA  = 
+| FALTAS LOCAL          = 
+| FALTAS VISITA         = 
+| ESQUINA LOCAL         = 
+| ESQUINA VISITA        = 
+| LIBRES LOCAL          = 
+| LIBRES VISITA         = 
+| PENAL LOCAL           = 
+| PENAL VISITA          = 
+| FUERAS LOCAL          = 
+| FUERAS VISITA         = 
+}}
+
+== Campeón ==
+{| width="100%" style="margin: auto; font-size: 90%; text-align: left;"
+| align="center" |[[Archivo:Copa_Chile.png|220x220px|Copa Chile]]
+|-
+| align="center" |'''[[Club Universidad de Chile|Universidad de Chile]]'''
+'''7.º título'''
+|}
+
+== Véase también ==
+
+* [[Anexo:Temporada 2026 del fútbol chileno|Temporada 2026 - Chile]]
+* [[Liga de Primera 2026]]
+* [[Liga de Ascenso de Chile 2026|Liga de Ascenso 2026]]
+* [[Supercopa de Chile 2026|Supercopa 2026]]
+* [[Anexo:Octavos de final de la Copa Chile 2026|Octavos de final de la Copa Chile 2026]]
+* [[Anexo:Cuartos de final de la Copa Chile 2026|Cuartos de final de la Copa Chile 2026]]
+* [[Anexo:Semifinales de la Copa Chile 2026|Semifinales de la Copa Chile 2026]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-sin-azucar/ Sitio oficial de la Copa Chile en anfp.cl].
+
+{{Control de autoridades}}
+[[Categoría:Finales de la Copa Chile|2026]]
+[[Categoría:Copa Chile 2026]]
+[[Categoría:Detalle de resultados de la Copa Chile]]
